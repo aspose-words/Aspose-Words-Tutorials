@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Đối Tượng Ole Vào Word Với Gói Ole
 
 ## Giới thiệu
@@ -110,14 +104,3 @@ Có, Aspose.Words hỗ trợ cả .NET Framework và .NET Core.
 
 ### Tôi có thể chỉnh sửa đối tượng OLE nhúng trong tài liệu Word không?
 Không, bạn không thể chỉnh sửa đối tượng OLE trực tiếp trong Word. Bạn cần mở nó trong ứng dụng gốc của nó.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

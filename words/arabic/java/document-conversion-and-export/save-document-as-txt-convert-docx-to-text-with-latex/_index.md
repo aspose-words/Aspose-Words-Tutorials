@@ -22,10 +22,6 @@ title: حفظ المستند كملف TXT – تحويل DOCX إلى نص باس
 url: /ar/java/document-conversion-and-export/save-document-as-txt-convert-docx-to-text-with-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف TXT – تحويل DOCX إلى نص باستخدام LaTeX
 
 هل احتجت يومًا إلى **save document as txt** لكن لم تكن متأكدًا من كيفية الحفاظ على الرياضيات سليمة؟ أنت لست وحدك. في العديد من المشاريع—فكر في خطوط أنابيب علم البيانات أو مولّدات المواقع الثابتة—ستحتاج إلى نسخة نصية عادية من ملف Word، وستريد أيضًا أن تبقى المعادلات محفوظة أثناء التحويل.  
@@ -223,8 +219,3 @@ namespace DocxToTxtConverter
 ## الخلاصة
 
 لقد أوضحنا للتو كيفية **save document as txt**، **convert docx to txt**، و** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать документ Word с помощью Aspose.Words
 В этом примере показано, как использовать библиотеку Aspose.Words for .NET для программного создания документа Word. Используя класс DocumentBuilder, вы можете вставлять в документ стилизованные абзацы с настраиваемыми параметрами шрифта. Это руководство проведет вас через каждый шаг, гарантируя, что вы сможете эффективно создавать документы Word для своих приложений.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/insert-paragraph" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 1. Установите библиотеку Aspose.Words:
    - Установить Aspose.Words для .NET можно через диспетчер пакетов NuGet в Visual Studio:
@@ -46,13 +34,3 @@
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

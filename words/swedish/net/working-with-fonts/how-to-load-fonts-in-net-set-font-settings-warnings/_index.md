@@ -50,10 +50,6 @@ title: Hur man laddar teckensnitt i .NET – Ställ in teckensnittsinställninga
 url: /sv/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så laddar du teckensnitt i .NET – Ställ in teckensnittinställningar & varningar
 
 Har du någonsin undrat **hur man laddar teckensnitt** i ett .NET-dokument utan att dra i håret? Du är inte ensam. Saknade glyfer, tysta reservteckensnitt och kryptiska varningar kan förvandla en enkel rapportgenerator till en mardröm.  
@@ -249,8 +245,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Ställ in teckensnittsmappsystem och anpassad mapp](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [Hur man upptäcker teckensnitt i Aspose.Words – Hantera varningar & inställningar](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

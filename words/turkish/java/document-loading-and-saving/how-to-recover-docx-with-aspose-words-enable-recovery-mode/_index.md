@@ -24,10 +24,6 @@ title: Aspose.Words ile docx dosyasını nasıl kurtarılır – Kurtarma Modunu
 url: /tr/java/document-loading-and-saving/how-to-recover-docx-with-aspose-words-enable-recovery-mode/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX Dosyalarını Aspose.Words ile Nasıl Kurtarılır – Kurtarma Modunu Etkinleştirme
 
 Hiç **docx nasıl kurtarılır** diye merak ettiniz mi, dosya açılmayı reddettiğinde? Belki istemci‑tarafından oluşturulan bir rapor aldınız ve görüntüleyiciniz çöküyor, ya da bir ağ sorunu Word belgesini yarım bırakmış. Bu anlarda sayfaları elle yeniden inşa etmeye başlamak en son istediğiniz şeydir—daha iyi bir yol var.
@@ -188,8 +184,3 @@ Aspose.Words’un kurtarma modunu etkinleştirerek, bozuk bir belgeyi yükleyere
 Artık **recovery mode nasıl etkinleştirilir** bildiğinize göre, bu mantığı herhangi bir belge‑işleme hattına entegre edebilirsiniz—ister otomatik e‑posta eki tarayıcısı, ister toplu geçiş aracı, ister kullanıcı‑yönelimli yükleme servisi olsun. Sonraki adımlar `RecoveryWarning` ayrıntılarını keşfetmek veya demoyu PDF ve diğer Office formatlarını da işleyebilecek şekilde genişletmek olabilir.
 
 Daha fazla sorunuz mu var? Yorum bırakın, kodla deneyler yapın ve iyi kurtarmalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

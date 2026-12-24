@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter les polices en base 64
 
 ## Introduction
@@ -86,7 +80,6 @@ Assurez-vous que « Rendering.docx » se trouve dans votre répertoire spécif
 
 Pour exporter des polices en Base64, nous devons configurer le `HtmlSaveOptions`.
 
-
 Créer une instance de `HtmlSaveOptions` et définissez le `ExportFontsAsBase64` propriété à `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Étape 4 : Enregistrer le document au format HTML
 
 Enfin, enregistrons le document avec les options configurées.
-
 
 Utilisez le `Save` méthode de la `Document` classe pour enregistrer votre document :
 
@@ -126,15 +118,3 @@ Aucun problème ! Aspose.Words pour .NET intégrera toutes les polices utilisé
 
 ### L'utilisation d'Aspose.Words pour .NET est-elle gratuite ?
 Aspose.Words pour .NET est une bibliothèque commerciale. Vous pouvez toutefois télécharger une version d'essai gratuite depuis le site [Sorties d'Aspose](https://releases.aspose.com/) page.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

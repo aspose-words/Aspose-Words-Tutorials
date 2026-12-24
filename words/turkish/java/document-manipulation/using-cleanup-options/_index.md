@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Words'de Temizleme Seçeneklerini Kullanma
-
 
 ## Aspose.Words for Java'da Temizleme Seçeneklerinin Kullanımına Giriş
 
@@ -183,14 +176,3 @@ Noktalama işaretli paragrafların kaldırılmasını etkinleştirmek için, `cl
 ### Aspose.Words for Java'da temizleme seçeneklerini özelleştirebilir miyim?
 
 Evet, temizleme seçeneklerini özel ihtiyaçlarınıza göre özelleştirebilirsiniz. Hangi temizleme seçeneklerinin uygulanacağını seçebilir ve bunları belge temizleme gereksinimlerinize göre yapılandırabilir, böylece nihai belgenizin istediğiniz standartları karşılamasını sağlayabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

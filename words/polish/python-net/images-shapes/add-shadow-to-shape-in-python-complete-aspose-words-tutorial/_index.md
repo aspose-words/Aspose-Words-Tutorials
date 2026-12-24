@@ -54,10 +54,6 @@ title: Dodaj cień do kształtu w Pythonie – Kompletny samouczek Aspose.Words
 url: /pl/python/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj cień do kształtu w Python – Kompletny samouczek Aspose.Words
 
 Zastanawiałeś się kiedyś, jak **dodać cień do kształtu** podczas generowania dokumentu przy użyciu Aspose.Words dla Pythona? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz szablon raportu, ulotkę marketingową, czy diagram techniczny, subtelny cień może sprawić, że prostokąt wyróżni się i będzie wyglądał bardziej profesjonalnie.  
@@ -226,8 +222,3 @@ Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają 
 
 - [Skonfiguruj licencję Aspose.Words w Pythonie](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
 - [Utwórz prostokątny kształt w Wordzie przy użyciu Aspose.Words – przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

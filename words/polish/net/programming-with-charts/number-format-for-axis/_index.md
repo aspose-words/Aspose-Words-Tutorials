@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format liczbowy dla osi na wykresie
 
 ## Wstęp
@@ -128,15 +122,3 @@ Tak, Aspose.Words dla .NET jest kompatybilny z dowolnym językiem .NET, w tym VB
 
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację?
 Szczegółowa dokumentacja jest dostępna na stronie [Strona dokumentacji Aspose.Words dla .NET](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

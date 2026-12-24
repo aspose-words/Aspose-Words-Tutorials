@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Richiamo di salvataggio della pagina
 
 ## Introduzione
@@ -113,14 +107,3 @@ Per i documenti di grandi dimensioni, si consiglia di elaborare le pagine in bat
 
 ### Dove posso trovare maggiori informazioni su Aspose.Words per .NET?  
 Dai un'occhiata al [documentazione](https://reference.aspose.com/words/net/) per guide ed esempi completi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

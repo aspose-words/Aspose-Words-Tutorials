@@ -24,10 +24,6 @@ title: Créer une grille PNG à partir d'un document Word – Guide étape par �
 url: /fr/net/programming-with-imagesaveoptions/create-png-grid-from-word-document-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une grille PNG à partir d'un document Word – Tutoriel complet C#
 
 Vous avez déjà eu besoin de **créer une grille PNG** à partir d'un fichier Word multi‑pages et vous vous êtes demandé comment le faire sans assembler manuellement les images ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting ou d'archivage, vous avez un long .docx et vous souhaitez une image unique affichant plusieurs pages à la fois—pensez à une feuille de vignettes ou à un aperçu rapide.
@@ -194,8 +190,3 @@ Toutes ces solutions reposent sur les mêmes concepts de base de **conversion de
 Vous disposez maintenant d’une méthode complète et prête pour la production afin de **créer une grille PNG** à partir de n’importe quel document Word multi‑pages. En chargeant le document, en configurant `ImageSaveOptions` pour une disposition en grille, et en enregistrant avec un seul appel, vous avez couvert tout, de la **conversion de Word en PNG** à la **définition de la résolution de l'image** et à **l'enregistrement du docx en PNG**.  
 
 Essayez, ajustez le nombre de colonnes, jouez avec le DPI, et voyez à quelle vitesse vous pouvez générer des feuilles d’aperçu à l’aspect professionnel. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

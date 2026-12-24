@@ -34,10 +34,6 @@ title: Skapa rektangelform och gruppera flera former i C#
 url: /sv/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa rektangelform och gruppera flera former i C#
 
 Om du behöver **create rectangle shape** i ett Word‑dokument visar den här handledningen en komplett lösning. Du kommer att se hur du **add multiple shapes**, **add shapes to a group** och **insert group shape** med Aspose.Words API för .NET.
@@ -229,8 +225,3 @@ Nästa steg är att utforska relaterade ämnen som **positioning shapes relative
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verklein de PDF-documentgrootte door afbeeldingen te downsamplen
 
 ## Invoering
@@ -96,14 +90,3 @@ De ideale resolutie hangt af van uw specifieke behoeften. Voor webafbeeldingen w
 
 ### Is Aspose.Words voor .NET gratis?
 Aspose.Words voor .NET is een commercieel product, maar u kunt een gratis proefversie downloaden [hier](https://releases.aspose.com/) of een aanvraag indienen voor een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

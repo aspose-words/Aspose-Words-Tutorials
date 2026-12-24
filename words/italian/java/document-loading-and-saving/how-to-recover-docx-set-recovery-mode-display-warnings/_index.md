@@ -26,10 +26,6 @@ title: Come recuperare DOCX – Impostare la modalità di recupero e visualizzar
 url: /it/java/document-loading-and-saving/how-to-recover-docx-set-recovery-mode-display-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Recuperare DOCX – Impostare la Modalità di Recupero e Visualizzare gli Avvisi
 
 Hai mai aperto un file **DOCX** per vedere testo incomprensibile o un paragrafo mancante? È in quel momento che ti chiedi *come recuperare docx* senza perdere ore di lavoro. La buona notizia è che Aspose.Words per Java offre una modalità di recupero integrata che può individuare i problemi, conservare le parti valide e persino dirti cosa è andato storto.
@@ -205,8 +201,3 @@ Abbiamo appena coperto **come recuperare docx** configurando **load options**, *
 Prossimi passi? Prova a sostituire `RECOVER_WITH_WARNINGS` con `RECOVER_SILENTLY` in un lavoro ad alto volume, o integra l'elenco degli avvisi nel tuo sistema di monitoraggio. Potresti anche esplorare altre funzionalità di Aspose.Words come **document protection** o **format conversion**—tutte rispettano le stesse impostazioni di recupero.
 
 Hai altre domande sul recupero dei documenti, sulla gestione di altri formati Office o sulla personalizzazione delle impostazioni di Aspose.Words? Lascia un commento, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

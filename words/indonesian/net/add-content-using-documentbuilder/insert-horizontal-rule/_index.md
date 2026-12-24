@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Aturan Horizontal Dalam Dokumen Word
 
 ## Perkenalan
@@ -134,14 +128,3 @@ Itu [Dokumentasi Aspose.Words](https://reference.aspose.com/words/net/) adalah t
 ### Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?
 
 Anda bisa mendapatkan dukungan dengan mengunjungi [Forum dukungan Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

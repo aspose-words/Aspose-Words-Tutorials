@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลายเซ็นดิจิทัลในเอกสาร
 
 ## การแนะนำ
@@ -157,14 +151,3 @@ DigitalSignatureUtil.sign(getArtifactsDir() + "SignDocuments.SignatureLineProvid
 
 ### ฉันสามารถเรียนรู้เพิ่มเติมเกี่ยวกับ Aspose.Words ได้จากที่ใด
 คุณสามารถสำรวจได้ [เอกสารประกอบ Aspose.Words](https://reference.aspose.com/words/java/) สำหรับรายละเอียดเพิ่มเติมและคุณลักษณะขั้นสูง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

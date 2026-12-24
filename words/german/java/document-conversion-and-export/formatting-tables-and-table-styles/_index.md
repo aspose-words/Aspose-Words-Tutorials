@@ -69,10 +69,6 @@ url: /de/java/document-conversion-and-export/formatting-tables-and-table-styles/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Rahmen in Tabellenzellen mit Aspose.Words für Java ändert
 
 ## Einführung
@@ -282,11 +278,3 @@ Sie verfügen nun über ein vollständiges Werkzeugset, um **Rahmen in Tabellenz
 - [Aspose.Words Java Formatierungs‑ & Stil‑Tutorials – Verbessern Sie Ihre Dokumente](/words/java/formatting-styles/)
 - [Erweiterte Dokumentenrahmen mit Aspose.Words für Java: Ein umfassender Leitfaden](/words/java/headers-footers-page-setup/advanced-document-borders-aspose-words-java/)
 - [Wasserzeichen zu einem Dokument hinzufügen mit Aspose.Words für Java](/words/java/document-conversion-and-export/using-watermarks-to-documents/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,23 +45,11 @@ og_description: Aspose.Words を使って Word のチャート系列にすばや
 og_image_alt: Aspose.Words for .NET を使用して作成されたラベル付きデータ系列を含むヒストグラム チャートが表示された Word 文書のスクリーンショット
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用して Word のヒストグラム チャートに名前付きデータ系列を追加する
 このチュートリアルでは、Aspose.Words for .NET を使用して Word 文書を作成し、ヒストグラム チャートを挿入し、名前と値を受け取る ChartSeriesCollection.Add のオーバーロードでラベル付きデータ系列を追加する方法を示します。系列に名前を付けることで、チャート内の各データセットを明確に識別でき、視覚的な出力が読みやすく解釈しやすくなります。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/add-named-series" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -101,12 +89,3 @@ A: このオーバーロードは `double[]` を期待します。`int[]` や他
 
 **Q: 指定した系列名は自動的にチャートに表示されますか？**  
 A: 最初の引数として渡した文字列（例: "Demo Series"）は系列のタイトルとして使用され、デフォルトでチャートの凡例に表示されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: C# ile düz metin içerik denetimi içeren boş bir Word belgesi nasıl o
 url: /tr/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile düz metin içerik denetimi içeren boş Word belgesi nasıl oluşturulur
 
 Eğer **boş bir Word belgesi** programlı olarak oluşturmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Aspose.Words for .NET kullanarak boş bir dosyayla başlayabilir, düz‑metin StructuredDocumentTag (SDT) ekleyebilir, ona bir başlık verebilir ve faydalı bir yer tutucu ekleyebilirsiniz—hepsi birkaç satır C# içinde.
@@ -193,8 +189,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
 - [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

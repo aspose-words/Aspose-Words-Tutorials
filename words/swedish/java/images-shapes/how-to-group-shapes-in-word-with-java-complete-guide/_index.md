@@ -53,10 +53,6 @@ title: Hur man grupperar former i Word med Java – komplett guide
 url: /sv/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man grupperar former i Word med Java – komplett guide
 
 Om du behöver **gruppera former i Word** programatiskt, ger den här handledningen dig en färdig‑att‑köra lösning. Du kommer att se hur du **lägger till en rektangelform**, justerar dess storlek, sätter formens dimensioner och slutligen sparar en DOCX‑fil som innehåller en grupperad rektangel och en ellips.
@@ -243,8 +239,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Word‑dokument Java – Lägg till rektangelform med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Skapa rektangelform i Word med Java – Fullständig guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

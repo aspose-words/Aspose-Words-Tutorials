@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliser des caractères de contrôle
 
 ## Introduction
@@ -125,15 +119,3 @@ Des connaissances de base en C# sont utiles, mais la bibliothèque est conçue p
 
 ### Où puis-je trouver plus d’informations ou obtenir de l’aide ?
 Découvrez le [Documentation d'Aspose.Words](https://reference.aspose.com/words/net/) ou visitez le [forum d'assistance](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

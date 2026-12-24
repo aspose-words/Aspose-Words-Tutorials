@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ulangi Baris Pada Halaman Berikutnya
 
 ## Perkenalan
@@ -127,14 +121,3 @@ Ya, Anda dapat mengubah tabel yang ada dengan mengaksesnya melalui `Document` ob
 
 ### Apa saja pilihan pemformatan tabel lain yang tersedia di Aspose.Words untuk .NET?
 Aspose.Words untuk .NET menawarkan berbagai pilihan pemformatan tabel, termasuk penggabungan sel, pengaturan batas, dan perataan tabel. Lihat [dokumentasi](https://reference.aspose.com/words/net/) untuk lebih jelasnya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kódolás betöltése Word dokumentumban
 
 ## Bevezetés
@@ -96,15 +90,3 @@ Teljesen! Az Aspose.Words támogatja a dokumentumok betöltését streamekből. 
 
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 Meglátogathatod a [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8) segítségért a közösségtől és az Aspose támogató csapatától.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

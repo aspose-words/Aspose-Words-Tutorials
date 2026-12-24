@@ -7,14 +7,7 @@
 "weight": 810
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement de texte avec Markdown
-
 
 Traitement de texte avec Markdown est une ressource complète pour apprendre à utiliser le format Markdown avec la bibliothèque Aspose.Words pour .NET. Les tutoriels fournissent des explications détaillées, le code source complet et des exemples pratiques pour manipuler et générer des documents Markdown, notamment l'importation de fichiers Markdown, la conversion de documents Word en Markdown, la personnalisation du style Markdown, l'exportation au format PDF, etc. Cette ressource est essentielle pour les développeurs qui souhaitent maîtriser Markdown avec Aspose.Words pour .NET et exploiter pleinement ses fonctionnalités avancées pour la génération de contenu textuel.
 
@@ -40,13 +33,3 @@ Traitement de texte avec Markdown est une ressource complète pour apprendre à 
 | [Lire le document Markdown](./read-markdown-document/) Apprenez à lire et manipuler des documents Markdown avec Aspose.Words pour .NET grâce à ce tutoriel détaillé, étape par étape. Idéal pour les développeurs de tous niveaux. |
 | [Emphases](./emphases/) | Apprenez à créer du texte mis en valeur en Markdown avec Aspose.Words pour .NET. Ce guide couvre les styles gras, italique et combinés, avec des instructions étape par étape. |
 | [Utiliser la source d'avertissement](./use-warning-source/) | Maîtrisez Aspose.Words pour .NET grâce à ce guide étape par étape sur l'utilisation de la classe WarningSource pour gérer les avertissements Markdown. Idéal pour les développeurs C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

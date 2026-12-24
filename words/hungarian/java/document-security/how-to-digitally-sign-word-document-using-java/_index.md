@@ -34,10 +34,6 @@ title: Hogyan lehet digitálisan aláírni egy Word dokumentumot Java-val
 url: /hu/java/document-security/how-to-digitally-sign-word-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet digitálisan aláírni Word dokumentumot Java-val
 
 Ha Java alkalmazásban **digitálisan alá kell írni egy Word dokumentumot**, ez az útmutató bemutatja a pontos lépéseket. Megmutatjuk, hogyan adhat **digital signature for Word file** és hogyan **add digital signature to docx** a GroupDocs.Signature (vagy egy hasonló könyvtár) segítségével.  
@@ -270,8 +266,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
 - [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
 - [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

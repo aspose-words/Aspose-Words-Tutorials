@@ -69,10 +69,6 @@ title: Docx'i markdown olarak kaydet ve denklemleri LaTeX'e aktar
 url: /tr/python/document-conversion/save-docx-as-markdown-and-export-equations-to-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx dosyasını markdown olarak kaydedin ve denklemleri LaTeX'e aktarın
 
 Karmaşık Office Math denklemlerini koruyarak **docx dosyasını markdown olarak kaydetmeniz** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Doğru dışa aktarma modunu yapılandırarak **word denklemlerini latex'e dönüştürebilir** ve herhangi bir statik site oluşturucu ya da dokümantasyon hattı ile çalışan temiz bir Markdown dosyası üretebilirsiniz.
@@ -242,9 +238,3 @@ Kodlamaktan keyif alın ve Word'den Markdown'a tam LaTeX desteğiyle sorunsuz k�
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

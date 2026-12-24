@@ -26,10 +26,6 @@ title: Charger un document Word corrompu – Détecter les problèmes et récup�
 url: /fr/net/programming-with-loadoptions/load-corrupted-word-document-detect-issues-recover-damaged-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger un document Word corrompu – Détecter les problèmes et récupérer un docx endommagé
 
 Vous avez déjà essayé d'ouvrir un fichier Word qui refuse soudainement de se charger, affichant des erreurs vagues ? Vous n'êtes pas seul. **Load corrupted word document** est un scénario que de nombreux développeurs rencontrent lorsqu'ils traitent des téléchargements d'utilisateurs, des pipelines automatisés ou des archives anciennes. Bonne nouvelle ? Avec Aspose.Words, vous pouvez à la fois **detect corrupted word file** instantanément et décider d'abandonner ou de tenter une réparation. Dans ce tutoriel, nous allons parcourir *how to recover damaged docx* en utilisant la classe `LoadOptions` — sans outils externes requis.
@@ -256,8 +252,3 @@ Next, you might explore:
 - **Récupération avancée** – utiliser `DocumentVisitor` pour parcourir le document réparé et ne collecter que les éléments qui vous intéressent (tableaux, images, etc.).
 
 Essayez, ajustez les options de récupération à votre scénario, et laissez la bibliothèque faire le gros du travail. Si vous rencontrez des problèmes, laissez un commentaire ou consultez la référence API d'Aspose.Words pour une personnalisation plus poussée. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

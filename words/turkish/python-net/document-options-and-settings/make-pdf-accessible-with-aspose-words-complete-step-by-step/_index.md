@@ -62,10 +62,6 @@ title: Aspose.Words ile PDF'yi Erişilebilir Hale Getirin – Tam Adım Adım K�
 url: /tr/python/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi Aspose.Words ile Erişilebilir Hale Getirin – Tam Adım‑Adım Kılavuz
 
 PDF'yi **erişilebilir hâle getirmek** için ayarları saatlerce ayarlamadan nasıl yapabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle devlet veya eğitim portalları için PDF/UA (Evrensel Erişilebilirlik) standartlarını karşılayan PDF'ler üretmenin güvenilir bir yoluna ihtiyaç duyuyor.  
@@ -256,8 +252,3 @@ Bir deneyin, seçenekleri projenize göre ayarlayın ve PDF'lerinizin herkesle�
 - [Erişilebilir PDF Oluşturma – PDF/UA Uyumluluğu için Adım‑Adım Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
 - [Aspose.Words for Python ile Gelişmiş PDF Manipülasyonu: Kapsamlı Kılavuz](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose.Words for Python Kullanarak PDF Yer İmlerini Optimize Etme](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

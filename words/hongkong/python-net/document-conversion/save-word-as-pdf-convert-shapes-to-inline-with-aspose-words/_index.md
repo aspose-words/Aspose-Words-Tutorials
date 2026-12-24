@@ -57,10 +57,6 @@ title: 將 Word 儲存為 PDF – 使用 Aspose.Words 將圖形轉換為內嵌
 url: /zh-hant/python/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 儲存為 PDF – 使用 Aspose.Words 轉換形狀為行內
 
 有沒有想過在 **save Word as PDF** 的同時，保持那些惱人的浮動形狀恰好位於您想要的位置？您並不孤單——許多開發者在 DOCX 包含圖片、文字方塊或圖表時，最終產生的 PDF 內容會出現錯位。  
@@ -219,8 +215,3 @@ A: 全域旗標會套用於 *所有* 浮動形狀。若要選擇性轉換，需�
 
 - [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

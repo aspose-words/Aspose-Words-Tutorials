@@ -23,10 +23,6 @@ title: Enregistrer le document au format PDF avec Java – Guide complet étape 
 url: /fr/java/document-conversion-and-export/save-document-as-pdf-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un document au format PDF avec Java – Guide complet étape par étape
 
 Vous avez déjà eu besoin d'**enregistrer un document au format PDF** depuis une application Java mais vous ne saviez pas quelle appel d'API utiliser ? Vous n'êtes pas seul ; de nombreux développeurs rencontrent ce problème lorsqu'ils automatisent des rapports, des factures ou tout flux de travail basé sur Word. La bonne nouvelle ? En quelques lignes de code, vous pouvez **convertir Word en PDF** instantanément, et vous aurez également le contrôle sur la façon dont les formes flottantes sont rendues.
@@ -192,8 +188,3 @@ Vous disposez maintenant d'une recette claire, de bout en bout, pour **enregistr
 Prêt pour le prochain défi ? Essayez d'ajouter un filigrane, de chiffrer le PDF, ou d'assembler plusieurs PDFs ensemble — tout cela est possible avec Aspose.Words et sa bibliothèque sœur, Aspose.Pdf. Bon codage !
 
 ![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

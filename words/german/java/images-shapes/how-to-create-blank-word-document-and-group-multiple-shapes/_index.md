@@ -36,10 +36,6 @@ title: Wie man ein leeres Word‑Dokument erstellt und mehrere Formen gruppiert
 url: /de/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein leeres Word‑Dokument erstellt und mehrere Formen gruppiert
 
 Wenn Sie **ein leeres Word‑Dokument** programmgesteuert erstellen müssen, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie sehen, wie Sie eine Gruppenform einfügen und dann **ein Rechteck** zu dieser Gruppe hinzufügen – der komplette Workflow von einem leeren Dokument bis zu einer gruppierten Zeichnung.
@@ -155,13 +151,7 @@ Passen Sie den Code gern an Ihre eigenen Reporting‑ oder Diagrammgenerierungs�
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to create blank Word document and group shapes in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [How to group shapes in Word and add shapes to Word document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Deteksi Daftar Induk & Penanganan Teks di Java dengan Aspose.Words: Panduan Lengkap
 
 ## Perkenalan
@@ -218,14 +211,3 @@ Untuk mengoptimalkan kinerja:
 ## Kesimpulan
 
 Dengan memanfaatkan Aspose.Words untuk Java, Anda dapat mengelola data tekstual dalam dokumen teks biasa secara efisien. Dari mendeteksi daftar yang dipisahkan oleh spasi hingga menangani arah teks dan hyperlink, alat-alat canggih ini memungkinkan manipulasi dokumen yang kuat. Untuk eksplorasi lebih lanjut, lihat [Dokumentasi Aspose.Words](https://reference.aspose.com/words/java/) atau coba uji coba gratis.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

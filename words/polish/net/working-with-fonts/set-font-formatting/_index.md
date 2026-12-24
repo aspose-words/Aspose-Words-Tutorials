@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw formatowanie czcionki
 
 ## Wstęp
@@ -110,14 +104,3 @@ Możesz uzyskać wsparcie od społeczności Aspose i zespołu wsparcia [Tutaj](h
 
 ### Czy mogę inaczej sformatować określone fragmenty tekstu?
 Tak, możesz zastosować różne formatowanie do określonych części tekstu, dostosowując `Font` właściwości `DocumentBuilder` w razie potrzeby.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

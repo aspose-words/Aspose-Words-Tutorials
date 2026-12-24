@@ -49,10 +49,6 @@ title: Laad markdown‑onderstreping in Java – volledige programmeergids
 url: /nl/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laad markdown‑onderstreping in Java – volledige programmeergids
 
 Als je **markdown‑onderstreping wilt laden** tijdens het converteren van een Markdown‑bestand naar een `Document`‑object, laat deze gids je precies zien hoe je dat doet. Je leert ook hoe je **markdown in document kunt laden** zonder onderstrepingsstijlen te verliezen, zodat de oorspronkelijke Markdown‑opmaak volledig behouden blijft.
@@ -208,8 +204,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Beheers Markdown Load Options met Aspose.Words voor Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Beheers Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

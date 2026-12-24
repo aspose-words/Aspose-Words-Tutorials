@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Markdown betöltési opciók elsajátítása Aspose.Words-ben Java-hoz
 
 Tanuld meg, hogyan használhatod ki az Aspose.Words for Java erejét a Markdown dokumentumok hatékony kezeléséhez. Ez az útmutató bemutatja, hogyan őrizheted meg az üres sorokat és hogyan ismerheted fel az aláhúzott formázást a projektjeidben.
@@ -187,13 +180,3 @@ A3: Az Aspose.Words a legtöbb Markdown funkciót jól kezeli, de a kimenetet ma
 - **Támogatás**: [Aspose fórumok segítségért](https://forum.aspose.com/c/words/10)
 
 Ezekkel a meglátásokkal és forrásokkal felkészülhetsz arra, hogy az Aspose.Words for Java-t a Markdown-to-Word projektjeidben hasznosítsd. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

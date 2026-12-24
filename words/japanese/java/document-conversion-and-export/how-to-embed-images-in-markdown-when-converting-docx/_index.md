@@ -52,10 +52,6 @@ title: DOCX を変換する際の markdown への画像埋め込み方法
 url: /ja/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX を Markdown に変換する際の画像埋め込み方法
 
 Word 文書から生成された Markdown ファイルに **画像を埋め込む方法** を疑問に思ったことはありませんか？ あなたは一人ではありません。多くの開発者が、変換時に画像が抜け落ちたり、最終的なレイアウトを壊す形で保存されてしまう問題に直面します。
@@ -286,11 +282,3 @@ A: はい。Aspose.Words for Java はプラットフォーム非依存で、互�
 - [Save Word Images Convert Docx To Markdown With Java](/words/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
 - [Upload Images To CDN While Converting Docx To Markdown Full](/words/java/document-conversion-and-export/upload-images-to-cdn-while-converting-docx-to-markdown-full/)
 - [Convert Docx To Markdown Complete Java Guide](/words/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

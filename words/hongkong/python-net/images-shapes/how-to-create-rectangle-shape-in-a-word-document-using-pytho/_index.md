@@ -33,10 +33,6 @@ title: 如何使用 Python 在 Word 文件中建立矩形形狀
 url: /zh-hant/python/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 在 Word 文件中建立矩形形狀
 
 如果您需要在 Word 檔案中**建立矩形形狀**，本教學將提供完整且可執行的解決方案。您將會看到如何加入形狀、套用陰影效果、調整模糊程度，最後**儲存含形狀的 Word**，讓結果可以在 Microsoft Word 或任何相容的檢視器中開啟。
@@ -196,8 +192,3 @@ print(f"Document saved to {output_path}")
 以下教學與本指南緊密相關，能進一步深化您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並探索在專案中的其他實作方式。
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

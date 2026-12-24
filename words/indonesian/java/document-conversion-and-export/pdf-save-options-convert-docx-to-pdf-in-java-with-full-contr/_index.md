@@ -24,10 +24,6 @@ title: opsi penyimpanan pdf – Konversi DOCX ke PDF di Java dengan Kontrol Penu
 url: /id/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-in-java-with-full-contr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # opsi penyimpanan pdf – Mengonversi DOCX ke PDF di Java
 
 Pernah membutuhkan **pdf save options** saat Anda mengonversi file Word ke PDF? Mungkin Anda sudah mencoba ekspor cepat dan menyadari bahwa bidang formulir menghilang atau transparansi menghilang. Itu membuat frustrasi, terutama ketika Anda menyerahkan dokumen siap‑pakai untuk klien.  
@@ -195,8 +191,3 @@ Jika Anda siap melangkah lebih jauh, pertimbangkan untuk menjelajahi:
 Silakan bereksperimen—ganti `setPreserveGraphicsState(false)` dan lihat perbedaan visualnya, atau tambahkan `pdfSaveOptions.setCompliance(PdfCompliance.PdfA1b)` untuk PDF tingkat arsip.
 
 > *Selamat coding! Jika panduan ini membantu Anda, beri bintang pada repo, bagikan dengan rekan tim, atau tinggalkan komentar di bawah.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

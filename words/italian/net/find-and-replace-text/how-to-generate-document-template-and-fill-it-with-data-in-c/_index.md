@@ -33,10 +33,6 @@ title: Come generare un modello di documento e riempirlo con i dati in C#
 url: /it/net/find-and-replace-text/how-to-generate-document-template-and-fill-it-with-data-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare un modello di documento e riempirlo con dati in C#
 
 Se hai bisogno di **generare modelli di documento** che possano essere riutilizzati per fatture, contratti o report, questa guida ti mostra esattamente come fare. Imparerai a **popolare template Word** segnaposto, sostituirli con valori reali e infine **riempire template docx** programmaticamente.
@@ -218,7 +214,6 @@ Sperimenta con queste varianti per costruire un motore di generazione documenti 
 
 ---
 
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -226,8 +221,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Documento Word - Trova e sostituisci testo](/words/english/net/find-and-replace-text/)
 - [Genera documento Word](/words/english/java/word-processing/generate-word-document/)
 - [Recupera DOCX corrotto – Apri e carica documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

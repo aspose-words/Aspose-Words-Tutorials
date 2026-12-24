@@ -53,10 +53,6 @@ title: Erstelle ein leeres Word‑Dokument und füge eine Rechteckform hinzu
 url: /de/net/programming-with-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein leeres Word-Dokument und fügen Sie eine Rechteckform hinzu
 
 Wenn Sie eine **blank word document**-Erstellung benötigen, die außerdem eine Form enthält, die nicht im Layout erscheinen soll, zeigt Ihnen dieser Leitfaden genau, wie Sie dies mit Aspose.Words für .NET umsetzen. Sie sehen ein vollständiges, ausführbares Beispiel, das ein neues Dokument erstellt, eine Rechteckform hinzufügt, diese Form ausblendet und die Datei speichert – ohne zusätzliche Werkzeuge.
@@ -226,9 +222,3 @@ Eine versteckte Form fügt dieselbe XML‑Payload wie eine sichtbare hinzu, soda
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Shrňte Word dokument pomocí lokálního LLM – krok za krokem průvodc
 url: /cs/net/ai-powered-document-processing/summarize-word-document-with-a-local-llm-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shrňte Word dokument pomocí lokálního LLM – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **summarize word document** automaticky, ale vaše organizace odmítá posílat data do cloudu? Nejste sami. V mnoha regulovaných prostředích je jediný bezpečný způsob **run LLM locally** a nechat ho provádět těžkou práci on‑premises. Tento tutoriál vám ukáže přesně, jak **connect to local llm**, načíst Word soubor do Aspose.Words a **generate document summary** během několika řádků C#.
@@ -221,8 +217,3 @@ Nyní víte, jak **summarize word document** obsah pomocí **connecting to a loc
 Další kroky? Zkuste nahradit volání `Summarize` za `ExtractKeyPhrases` nebo `TranslateDocument`—obě jsou k dispozici v `DocumentAI`. Můžete také experimentovat s různými LLM (např. `phi‑3`, `gemma‑2b`) a porovnat kvalitu a latenci. Vzor zůstává stejný: načíst, připojit, zavolat a spotřebovat.
 
 Šťastné programování a neváhejte sdílet své zkušenosti nebo klást doplňující otázky v komentářích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

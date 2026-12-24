@@ -22,10 +22,6 @@ title: สร้าง PDF ที่เข้าถึงได้ – คู่
 url: /th/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่เข้าถึงได้ – คอร์สสอน C# ฉบับเต็ม
 
 เคยสงสัยไหมว่า **สร้าง PDF ที่เข้าถึงได้** อย่างไรโดยไม่ต้องใช้เวลานานอ่านสเปค? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนต้อง **ทำให้ PDF เข้าถึงได้** สำหรับผู้ใช้สกรีนรีดเดอร์ แต่ API มักรู้สึกเหมือนเขาวงกต  
@@ -221,8 +217,3 @@ namespace AccessiblePdfDemo
 ลองทำดู, ทดลองกับ PDF หลายไฟล์, แล้วดูว่าคุณสามารถทำให้พวกมันผ่านการตรวจสอบ PDF/UA ได้เร็วแค่ไหน หากเจออุปสรรค ข้อความผิดพลาดจาก `PdfValidator` มักจะชัดเจนมาก—เพียงทำตามคำแนะนำคุณก็จะกลับมาทำงานได้ตามปกติ
 
 **พร้อมจะยกระดับกระบวนการเอกสารของคุณหรือยัง?** แสดงความคิดเห็นพร้อมกรณีการใช้งานของคุณ, หรือแชร์สแนปเป็ตของ PDF ที่ท้าทายที่คุณกำลังพยายามทำให้เข้าถึงได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

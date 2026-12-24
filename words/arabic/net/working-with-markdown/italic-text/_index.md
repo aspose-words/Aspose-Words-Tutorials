@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نص مائل
 
 ## مقدمة
@@ -97,14 +91,3 @@ builder.Writeln("This text will be Italic");
 
 ### ماذا لو أردت عمل نص مائل بحجم خط أو لون معين؟
 يمكنك تعيين خصائص إضافية مثل `builder.Font.Size = 14;` أو `builder.Font.Color = Color.Red;` لتخصيص مظهر النص بشكل أكبر.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

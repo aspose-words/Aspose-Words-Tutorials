@@ -37,10 +37,6 @@ title: In Word-Dokument ein Inhaltssteuerelement mit Aspose.Words hinzufügen
 url: /de/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhaltssteuerelement in Word‑Dokument mit Aspose.Words hinzufügen
 
 Wenn Sie programmgesteuert **Inhaltssteuerelement in Word‑Dokument** hinzufügen müssen, zeigt Ihnen dieses Tutorial genau, wie Sie dies mit Aspose.Words für .NET tun. Egal, ob Sie einen Dokument‑Generierungs‑Service aufbauen oder die Formularerstellung automatisieren, Sie lernen, ein Plain‑Text Structured Document Tag (SDT) einzufügen und ihm einen sinnvollen Titel zu geben.
@@ -229,8 +225,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Inhalt mit Document Builder in Aspose.Words für .NET hinzufügen](/words/english/net/add-content-using-document-builder/)
 - [Inline‑Bild in Word‑Dokument einfügen mit Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
 - [Word‑Dokument mit Tabelle erstellen mit Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

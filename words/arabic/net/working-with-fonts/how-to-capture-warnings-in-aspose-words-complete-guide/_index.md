@@ -21,10 +21,6 @@ title: كيفية التقاط التحذيرات في Aspose.Words – الدل
 url: /ar/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التقاط التحذيرات في Aspose.Words – دليل كامل
 
 هل تساءلت يومًا **كيف يمكنك التقاط التحذيرات** التي تظهر عندما يقوم Aspose.Words بتحميل مستند؟ في العديد من المشاريع الواقعية ستصادف تنبيهات استبدال الخطوط، ملاحظات حول ميزات مهجورة، أو حتى رسائل متعلقة بالأمان. تجاهلها يشبه القيادة بزجاج أمامي متشقق—قد تصل إلى وجهتك، لكنك لن تعرف متى سيحدث عطل ما.
@@ -267,8 +263,3 @@ public class HtmlWarningHandler : IWarningCallback
 ما الخطوة التالية؟ جرّب استبدال استدعاءات `Console.WriteLine` بمسجل منظم مثل Serilog، أو ادفع التحذيرات إلى Application Insights للمراقبة في الوقت الحقيقي. يمكنك أيضًا استكشاف نمط `DocumentVisitor` إذا احتجت إلى فحص محتوى المستند بعد التحميل.
 
 هل لديك أسئلة حول أنواع تحذير أخرى أو استراتيجيات تضمين الخطوط؟ اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

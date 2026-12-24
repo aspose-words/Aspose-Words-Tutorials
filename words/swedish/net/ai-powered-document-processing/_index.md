@@ -7,12 +7,6 @@
 "weight": 1461
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI-driven dokumentbehandling med Aspose.Words
 
 ## Introduktion
@@ -64,10 +58,3 @@ Slutligen, glöm inte att kolla in våra [Arbeta med sammanfattningsalternativ](
 
 | [Hur man AI‑sammanfattar Word‑dokument med Aspose.Words](./how-to-ai-summarize-word-document-using-aspose-words/) | Lär dig att automatiskt sammanfatta Word‑dokument med AI och Aspose.Words i C#. |
 | [Hur du översätter docx till franska med Aspose.Words AI](./how-to-translate-docx-to-french-with-aspose-words-ai/) | Lär dig att översätta DOCX-filer till franska med hjälp av Aspose.Words AI i en steg‑för‑steg‑guide. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: เพิ่มเงาให้รูปทรงใน Word – คู
 url: /th/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเงาให้กับรูปร่างใน Word – คู่มือ Aspose.Words ฉบับสมบูรณ์
 
 เคยต้องการ **เพิ่มเงาให้กับรูปร่าง** ในเอกสาร Word แต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถาม *วิธีเปลี่ยนสีเงาใน Word* เมื่อพวกเขาต้องการความโดดเด่นเพิ่มเติม  
@@ -245,8 +241,3 @@ System.Console.WriteLine($"Blur: {s.BlurRadius}, OffsetX: {s.OffsetX}, OffsetY: 
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ อย่าลืมแชร์ให้ทีม, กดดาวที่รีโปของ Aspose.Words, หรือแสดงความคิดเห็นพร้อมการทดลองของคุณเอง ขอให้เขียนโค้ดอย่างสนุก!  
 
 ![รูปร่าง Word พร้อมเงาสีฟ้า – ตัวอย่างการเพิ่มเงาให้กับรูปร่าง](https://example.com/images/shape-shadow.png "ตัวอย่างการเพิ่มเงาให้กับรูปร่าง")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

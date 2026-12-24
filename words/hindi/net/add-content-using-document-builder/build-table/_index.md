@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके टेबल के साथ एक वर्ड दस्तावेज़ बनाएँ
   
 यह उदाहरण दर्शाता है कि .NET के लिए Aspose.Words लाइब्रेरी का उपयोग करके टेबल के साथ Word दस्तावेज़ कैसे बनाया जाता है। कोड एक नया दस्तावेज़ आरंभ करता है, दो पंक्तियों वाली एक तालिका बनाता है, और विभिन्न शैलियों और अभिविन्यासों के साथ कोशिकाओं को प्रारूपित करता है। आप सेल सामग्री, संरेखण में हेरफेर करना और प्रोग्रामेटिक रूप से एक संरचित दस्तावेज़ बनाना सीखेंगे।
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-document-builder/build-table" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश:  
 1. .NET के लिए Aspose.Words स्थापित करें:
    - NuGet पैकेज मैनेजर का उपयोग करना:
@@ -38,13 +26,3 @@
 ## यह भी देखें
 [.NET दस्तावेज़ीकरण के लिए Aspose.Word](https://docs.aspose.com/words/net/)
 [.NET संदर्भों के लिए Aspose.Word](https://reference.aspose.com/words/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

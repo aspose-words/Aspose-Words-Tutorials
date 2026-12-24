@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εσοχή κώδικα
 
 ## Εισαγωγή
@@ -104,14 +98,3 @@ builder.Writeln("This is an indented code block.");
 
 ### Πώς μπορώ να ανοίξω το αποθηκευμένο έγγραφο μετά τη δημιουργία του;  
 Μπορείτε να ανοίξετε το έγγραφο χρησιμοποιώντας οποιοδήποτε πρόγραμμα επεξεργασίας κειμένου, όπως το Microsoft Word ή συμβατό λογισμικό, για να δείτε το στυλιζαρισμένο περιεχόμενο.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

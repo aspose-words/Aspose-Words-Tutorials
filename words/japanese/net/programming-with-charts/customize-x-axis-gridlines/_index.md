@@ -51,23 +51,11 @@ og_description: Aspose.Words for .NET を使用して、Word チャートの主 
 og_image_alt: Aspose.Words for .NET を使用し、主 X 軸の主要グリッドラインがカスタムカラーで強調表示された列グラフを含む Word 文書を示すガイド。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for .NET を使用した列グラフの X 軸グリッドラインのカスタマイズ
 このチュートリアルでは、Word 文書の作成、列グラフの挿入、デフォルト データの置き換え、そして主 X 軸の主要グリッドラインを有効にする方法を学びます。また、デザインに合わせてグリッドラインの線の色を変更する方法も紹介します。ステップバイステップのコードに従って、X 軸グリッドラインの表示とスタイルを正確に制御しましょう。
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/programming-with-charts/customize-x-axis-gridlines" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -107,12 +95,3 @@ A: `horizontalAxis.Format.Stroke.Weight` を使用し、倍精度の数値（例
 
 **Q: X 軸の主要グリッドラインの破線パターンを変更できますか？**  
 A: はい、`horizontalAxis.Format.Stroke.DashStyle` に `DashStyle.Dash` や `DashStyle.Dot` などの `DashStyle` 列挙値を設定します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

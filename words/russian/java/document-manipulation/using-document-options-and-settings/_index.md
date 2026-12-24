@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование параметров и настроек документа в Aspose.Words для Java
-
 
 ## Введение в использование параметров и настроек документа в Aspose.Words для Java
 
@@ -133,7 +126,6 @@ public void addJapaneseAsEditingLanguages() throws Exception
 
 Языки редактирования играют важную роль в обработке документов. С Aspose.Words для Java вы можете устанавливать и настраивать языки редактирования в соответствии с лингвистическими потребностями вашего документа.
 
-
 ## Заключение
 
 В этом руководстве мы углубились в различные параметры и настройки документов, доступные в Aspose.Words for Java. От оптимизации и отображения ошибок до очистки стилей и параметров просмотра, эта мощная библиотека предлагает обширные возможности для управления и настройки ваших документов.
@@ -187,14 +179,3 @@ doc.getViewOptions().setViewType(ViewType.PAGE_LAYOUT);
 doc.getViewOptions().setZoomPercent(50);
 doc.save("Your Directory Path" + "CustomView.docx");
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

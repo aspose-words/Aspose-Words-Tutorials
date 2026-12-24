@@ -35,10 +35,6 @@ title: Aspose.Words ile bir grup şeklin içine elips ve dikdörtgen şekilleri 
 url: /tr/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words ile bir grup şekil içinde elips ve dikdörtgen şekilleri nasıl eklenir
 
 Programlı olarak bir Word belgesine **elips nasıl eklenir** bilmeniz gerekiyorsa, bu kılavuz tam süreci gösterir. Ayrıca **dikdörtgen nasıl eklenir** şeklini görecek, **imleci şekle taşıma** yöntemini öğrenecek ve birden fazla çizim nesnesi tutan **grup şekil nasıl oluşturulur** keşfedeceksiniz.
@@ -170,8 +166,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [Boş Word belgesi oluşturma ve C#'ta gizli bir elips şekli ekleme](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
 - [C#'ta grup şekil docx oluşturma ve etkileşimli denetimler ekleme](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Jak vytvořit prázdný dokument Word se seskupenými tvary
 url: /cs/java/images-shapes/how-to-create-blank-word-document-with-grouped-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit prázdný dokument Word se seskupenými tvary
 
 Pokud potřebujete **vytvořit prázdný dokument Word**, který obsahuje vlastní grafiku, tento průvodce vám přesně ukáže, jak na to. Naučíte se **vložit obdélníkový tvar**, **seskupit více tvarů** a **přidat tvary do skupiny** pomocí Aspose.Words pro .NET.
@@ -213,8 +209,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vkládání tvarů do dokumentů Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/insert-shape/)
 - [Vytvoření skupinového tvaru v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

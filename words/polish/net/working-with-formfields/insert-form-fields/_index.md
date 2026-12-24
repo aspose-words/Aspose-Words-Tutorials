@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw pola formularza
 
 ## Wstęp
@@ -41,7 +35,6 @@ Teraz zajmiemy się przewodnikiem krok po kroku, jak wstawić pole formularza ty
 ## Krok 1: Utwórz nowy dokument
 
 Najpierw musisz utworzyć nowy dokument Word. Ten dokument będzie służył jako kanwa do dodawania pól formularza.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Tak, Aspose.Words dla .NET obsługuje różne typy pól formularzy, w tym pola w
 ### Jak mogę wypróbować Aspose.Words dla .NET przed zakupem?
 
 Możesz pobrać bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/) i poproś o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

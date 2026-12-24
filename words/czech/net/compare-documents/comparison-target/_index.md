@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cíl porovnání v dokumentu Word
 
 ## Zavedení
@@ -128,15 +122,3 @@ Rozhodně! Aspose.Words nabízí řadu možností, jak přizpůsobit srovnání 
 ### Kde najdu podrobnější dokumentaci?
 
 Můžete si prohlédnout komplexní dokumentaci [zde](https://reference.aspose.com/words/net/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

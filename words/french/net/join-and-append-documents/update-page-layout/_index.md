@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour la mise en page
 
 ## Introduction
@@ -115,7 +109,6 @@ Cette dernière opération de sauvegarde capturera les modifications que vous av
 
 Mettre à jour la mise en page de vos documents Word avec Aspose.Words pour .NET est un moyen efficace de garantir l'apparence souhaitée de vos documents. En suivant ces étapes, vous pouvez charger votre document, appliquer des modifications, mettre à jour la mise en page et enregistrer vos modifications en toute simplicité. Que vous ajustiez les polices, les orientations ou les marges, ce processus contribue à préserver l'intégrité visuelle de vos documents.
 
-
 ## FAQ
 
 ### À quoi sert Aspose.Words pour .NET ?  
@@ -132,14 +125,3 @@ Aspose propose une version d'essai gratuite de la bibliothèque, que vous pouvez
 
 ### Où puis-je obtenir de l'aide pour Aspose.Words pour .NET ?  
 Vous pouvez obtenir de l'aide via le [Forum d'assistance Aspose](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

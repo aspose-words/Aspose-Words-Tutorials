@@ -38,10 +38,6 @@ title: Aspose.Words का उपयोग करके दस्तावेज
 url: /hi/python/document-conversion/how-to-save-document-as-pdf-with-accessibility-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words का उपयोग करके एक्सेसिबिलिटी के साथ दस्तावेज़ को PDF के रूप में सहेजें
 
 यदि आपको **दस्तावेज़ को PDF के रूप में सहेजना** है और साथ ही PDF/UA एक्सेसिबिलिटी मानकों को पूरा करना है, तो यह गाइड आपको ठीक‑ठीक बताता है कैसे करना है। आप Python में Aspose.Words की बिल्ट‑इन सुविधाओं का उपयोग करके Word फ़ाइल से एक एक्सेसिबल PDF उत्पन्न करना सीखेंगे।
@@ -205,8 +201,3 @@ Successfully saved accessible PDF to YOUR_DIRECTORY/accessible.pdf
 - [Generate Accessible PDF with Python – Complete Step‑by‑Step Guide](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
 - [How to export Word to PDF and generate an accessible PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 - [Create PDF from Word Document in Python – Step‑by‑Step Guide](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giảm kích thước tài liệu PDF bằng cách giảm kích thước hình ảnh
 
 ## Giới thiệu
@@ -96,14 +90,3 @@ Có, bằng cách thiết lập `ResolutionThreshold`, bạn có thể kiểm so
 
 ### Aspose.Words cho .NET có miễn phí không?
 Aspose.Words cho .NET là một sản phẩm thương mại, nhưng bạn có thể tải xuống bản dùng thử miễn phí [đây](https://releases.aspose.com/) hoặc nộp đơn xin một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

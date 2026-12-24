@@ -70,10 +70,6 @@ title: Αποθήκευση εγγράφου ως PDF με το Aspose.Words Jav
 url: /el/java/document-conversion-and-export/save-document-as-pdf-with-aspose-words-java-full-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου ως PDF με Aspose.Words Java – Οδηγός Πλήρους Προσβασιμότητας
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε ένα έγγραφο ως PDF** διατηρώντας το προσβάσιμο για προγράμματα ανάγνωσης οθόνης; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να *μετατρέψουν docx σε pdf* και να τηρήσουν τα πρότυπα PDF/UA‑2, ειδικά όταν η πηγή περιέχει οριζόντιες γραμμές που πρέπει να επισημαίνονται σωστά. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα τις ακριβείς ενέργειες για **αποθήκευση εγγράφου ως PDF** χρησιμοποιώντας το Aspose.Words for Java, αυτόματα **προσθέτοντας προσβασιμότητα στο PDF**, και διασφαλίζοντας ότι κάθε οριζόντια γραμμή είναι **επισημασμένη** ως τεχνητό στοιχείο.
@@ -271,8 +267,3 @@ public class PdfUaHorizontalRule {
 - [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Πώς να μετατρέψετε Word σε PDF χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
 - [aspose word to pdf – Μετατροπή DOCX σε PDF σε Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

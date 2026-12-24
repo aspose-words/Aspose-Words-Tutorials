@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και Διαχείριση Λιστών σε Έγγραφα του Word
-
 
 Οι λίστες αποτελούν θεμελιώδες στοιχείο πολλών εγγράφων, παρέχοντας έναν δομημένο και οργανωμένο τρόπο παρουσίασης πληροφοριών. Με το Aspose.Words για Python, μπορείτε να δημιουργείτε και να διαχειρίζεστε απρόσκοπτα λίστες στα έγγραφά σας στο Word. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία εργασίας με λίστες χρησιμοποιώντας το Aspose.Words Python API.
 
@@ -131,14 +124,3 @@ for text in list_item_texts:
 
 ### Πώς μπορώ να αποθηκεύσω το έγγραφό μου μετά τη δημιουργία λιστών;
 Μπορείτε να αποθηκεύσετε το έγγραφό σας χρησιμοποιώντας το `doc.save()` μέθοδος και καθορίζοντας την επιθυμητή μορφή εξόδου, όπως DOCX ή PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

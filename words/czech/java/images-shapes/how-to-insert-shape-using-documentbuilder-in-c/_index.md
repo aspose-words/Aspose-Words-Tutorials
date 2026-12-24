@@ -53,10 +53,6 @@ title: Jak vložit tvar pomocí DocumentBuilder v C#
 url: /cs/java/images-shapes/how-to-insert-shape-using-documentbuilder-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit tvar pomocí DocumentBuilder v C#
 
 Pokud potřebujete **vložit tvar pomocí DocumentBuilder** do souboru .docx, tento tutoriál vám přesně ukáže, jak to provést s Aspose.Words pro .NET. Ať už generujete smlouvy, zprávy nebo vlastní diagramy, naučíte se vytvořit skupinový tvar, přidat obdélník a uložit výsledek – vše během několika stručných řádků C#.
@@ -256,8 +252,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit tvar a seskupit více tvarů pomocí Aspose.Words DocumentBuilder v C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [Vytvoření Group Shape v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Vkládání obsahu pomocí DocumentBuilder v Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

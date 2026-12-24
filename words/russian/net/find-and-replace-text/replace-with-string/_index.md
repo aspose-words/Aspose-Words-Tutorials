@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменить на строку
-
 
 ## Введение
 
@@ -111,14 +104,3 @@ Aspose.Words для .NET — платная библиотека, но вы мо
 
 ### Как получить поддержку по Aspose.Words для .NET?
 Вы можете получить поддержку от [Сообщество Aspose](https://forum.aspose.com/c/words/8) или приобретите премиум-поддержку при необходимости.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

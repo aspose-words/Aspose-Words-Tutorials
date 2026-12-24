@@ -25,10 +25,6 @@ title: Salvar Word como PDF com Aspose Words – Guia Completo em C#
 url: /pt/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Word como PDF com Aspose  Words – Guia Completo em C#
 
 Já se perguntou como **salvar Word como PDF** sem perder a fidelidade do layout? Talvez você já tenha experimentado alguns conversores gratuitos e acabou com imagens fora do lugar ou tabelas quebradas. Essa frustração é muito comum, especialmente ao lidar com formas flutuantes que adoram pular.  
@@ -199,8 +195,3 @@ Em apenas algumas linhas de C# você agora sabe como **salvar Word como PDF** de
 Sinta-se à vontade para ajustar o código, adicionar seu próprio registro de logs ou integrá‑lo a uma API web. O céu é o limite quando você tem uma base sólida para tarefas de *convert word document pdf*.
 
 Bom código, e que seus PDFs sempre renderizem exatamente como você espera!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

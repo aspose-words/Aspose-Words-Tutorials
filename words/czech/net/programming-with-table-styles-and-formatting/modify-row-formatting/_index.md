@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava formátování řádků
 
 ## Zavedení
@@ -121,14 +115,3 @@ Ano, pevnou výšku můžete nastavit pomocí `HeightRule` vlastnost a zadání 
 
 ### Je možné použít různé formátování na různé části dokumentu?
 Rozhodně! Aspose.Words pro .NET poskytuje rozsáhlou podporu pro formátování jednotlivých sekcí, odstavců a prvků v dokumentu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

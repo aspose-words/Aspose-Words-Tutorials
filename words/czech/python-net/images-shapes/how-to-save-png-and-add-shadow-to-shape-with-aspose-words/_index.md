@@ -49,10 +49,6 @@ title: Jak uložit PNG a přidat stín k tvaru pomocí Aspose.Words
 url: /cs/python/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit PNG a přidat stín k tvaru pomocí Aspose.Words
 
 Pokud potřebujete **jak uložit PNG** ze souboru Word, tento průvodce vám poskytne kompletní, spustitelné řešení. Také uvidíte, jak **přidat stín k tvaru**, **uložit dokument jako PDF** a **exportovat Word do PNG** aniž byste opustili prostředí Aspose.Words.
@@ -247,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

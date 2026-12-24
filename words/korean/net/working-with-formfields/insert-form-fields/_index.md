@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 양식 필드 삽입
 
 ## 소개
@@ -41,7 +35,6 @@ using Aspose.Words.Tables;
 ## 1단계: 새 문서 만들기
 
 먼저 새 Word 문서를 만들어야 합니다. 이 문서는 양식 필드를 추가하는 캔버스 역할을 합니다.
-
 
 ```csharp
 Document doc = new Document();
@@ -107,14 +100,3 @@ Aspose.Words의 다양한 속성과 메서드를 사용하여 양식 필드의 �
 ### 구매하기 전에 Aspose.Words for .NET을 어떻게 사용할 수 있나요?
 
 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/) 그리고 임시 면허를 요청하세요 [여기](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

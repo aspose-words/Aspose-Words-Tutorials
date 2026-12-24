@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuw Word-document maken
 
 ## Invoering
@@ -112,15 +106,3 @@ kunt DOC, DOCX, PDF, HTML en vele andere formaten maken en bewerken.
 ### Waar kan ik meer documentatie en voorbeelden vinden?
 
 Bekijk de [Aspose.Words voor .NET-documentatie](https://reference.aspose.com/words/net/) voor meer voorbeelden en gedetailleerde handleidingen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Style-Verhalten
 
 ## Einführung
@@ -138,15 +132,3 @@ Dieses Tutorial bezieht sich speziell auf Word-Dokumente (.docx). Für andere Fo
 
 ### Wo erhalte ich Unterstützung, wenn Probleme auftreten?
 Bei Problemen besuchen Sie die [Aspose.Words Support-Forum](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

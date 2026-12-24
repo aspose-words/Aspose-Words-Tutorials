@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words を使用してヘッダーとフッター付きの Word 文書を作成する
 
 この例では、Aspose.Words for .NET を使用して、主要なヘッダーとフッターを含む Word 文書を作成する方法を示します。このガイドでは、新しい文書の初期化、ヘッダーとフッターのセクションへの移動、カスタムテキストの追加、そして文書を DOCX 形式で保存する手順を順を追って説明します。Aspose.Words の強力な DocumentBuilder クラスにより、Word 文書の操作がシームレスかつ効率的になります。ブランド要素やページ番号を追加する場合でも、この例は Word 文書をプログラムでカスタマイズするための基礎となります。  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/header-footer-formatting/create-header-footer" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 1. Aspose.Words for .NETをダウンロード: 最新バージョンは以下から入手できます。 [Aspose リリースページ](https://releases。aspose.com/words/net/).  
 2. Aspose.Words をインストールします。  
@@ -40,12 +28,3 @@
 ## こちらもご覧ください
 [Aspose.Word for .NET ドキュメント](https://docs.aspose.com/words/net/)
 [Aspose.Word for .NET リファレンス](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

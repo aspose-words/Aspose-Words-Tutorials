@@ -10,12 +10,6 @@ url: /hu/java/document-loading-and-saving/determining-document-format/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java dokumentumformátum felismerése az Aspose.Words for Java segítségével
 
 Amikor **detect document format java**-ra van szükség egy fájlkészletben, a fájlok automatikus rendezése a megfelelő mappákba órákat takaríthat meg a kézi munka terén. Ebben a bemutatóban megmutatjuk, hogyan teszi egyszerűvé az Aspose.Words for Java a Word, RTF, HTML, ODT és számos más formátum azonosítását, majd **move files by format** segítségével rendezett könyvtárakba helyezi őket.
@@ -242,11 +236,3 @@ Az **detect document format java** használatával az Aspose.Words segítségév
 **Utoljára frissítve:** 2026-02-22  
 **Tesztelve:** Aspose.Words for Java 24.12 (legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

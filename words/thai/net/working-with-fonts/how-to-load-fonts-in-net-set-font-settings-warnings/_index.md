@@ -46,10 +46,6 @@ title: วิธีโหลดฟอนต์ใน .NET – ตั้งค่
 url: /th/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warnings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดฟอนต์ใน .NET – ตั้งค่าฟอนต์และคำเตือน
 
 เคยสงสัย **วิธีโหลดฟอนต์** ในเอกสาร .NET โดยไม่ต้องบิดหัวไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา การขาด glyph, การสลับฟอนต์โดยเงียบ ๆ, และคำเตือนที่เข้าใจยาก สามารถทำให้เครื่องมือสร้างรายงานง่าย ๆ กลายเป็นฝันร้าย  
@@ -245,8 +241,3 @@ Loaded font sources:
 
 - [ตั้งค่าโฟลเดอร์ฟอนต์ระบบและโฟลเดอร์กำหนดเอง](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
 - [วิธีตรวจจับฟอนต์ใน Aspose.Words – จัดการคำเตือนและการตั้งค่า](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

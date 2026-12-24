@@ -60,10 +60,6 @@ title: Dokumentum összefoglaló létrehozása C#‑ban – Teljes OpenAI útmut
 url: /hu/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum összefoglaló létrehozása C#‑ban – Teljes OpenAI útmutató
 
 Gondolkodtál már azon, hogyan **hozhatsz létre dokumentum összefoglalót** egy hatalmas Word fájlból anélkül, hogy egész éjszakát hackathonra szánnál? Nem vagy egyedül. Akár egy gyors tájékoztatásra van szükséged egy ügyfélnek, akár egy automatizált összefoglalóra egy jelentéscsővezetékben, a `.docx` átalakítása egy tömör szövegrészletté gyakori fájdalompont.
@@ -306,8 +302,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

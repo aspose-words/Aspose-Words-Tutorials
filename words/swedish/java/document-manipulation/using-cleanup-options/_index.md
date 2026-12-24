@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda rensningsalternativ i Aspose.Words för Java
-
 
 ## Introduktion till användning av rensningsalternativ i Aspose.Words för Java
 
@@ -183,14 +176,3 @@ För att aktivera borttagning av stycken med skiljetecken kan du ställa in `cle
 ### Kan jag anpassa rensningsalternativen i Aspose.Words för Java?
 
 Ja, du kan anpassa rensningsalternativen efter dina specifika behov. Du kan välja vilka rensningsalternativ du vill använda och konfigurera dem enligt dina dokumentrensningskrav, vilket säkerställer att ditt slutliga dokument uppfyller dina önskade standarder.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

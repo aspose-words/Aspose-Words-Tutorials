@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdésformázás Word dokumentumban
 
 ## Bevezetés
@@ -116,14 +110,3 @@ Abszolút! Az Aspose.Words for .NET széleskörű formázási lehetőségeket t�
 
 ### Hol találok részletesebb dokumentációt és támogatást?
 A részletes dokumentációhoz hozzáférhet [itt](https://reference.aspose.com/words/net/) és támogatást kérni [itt](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

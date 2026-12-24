@@ -20,10 +20,6 @@ title: Aspose.Wordsで図形に影を設定する方法 – 完全ガイド
 url: /ja/java/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words で図形に影を設定する方法 – 完全ガイド
 
 無限に続く API ドキュメントを読むことなく **図形に影を設定する方法** を知りたくありませんか？ あなたは一人ではありません。多くの開発者が、Word 文書内の図、ロゴ、またはコールアウトにさりげないドロップシャドウを付けようとして壁にぶつかります。 良いニュースは、Aspose.Words for Java を使えば数行のコードで簡単に実現できるということです。
@@ -227,8 +223,3 @@ shadowFormat.setColor(Color.fromArgb(0, 0, 255));
 このガイドが役に立ったら、コメントを残したり、独自のバリエーションを共有したり、**図形の書式設定**、**テキスト効果**、**文書変換** に関する他のチュートリアルもぜひご覧ください。ハッピーコーディング！
 
 ![図形に影を設定する例](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

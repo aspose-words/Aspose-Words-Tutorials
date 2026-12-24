@@ -23,10 +23,6 @@ title: Word を Markdown に保存 – 完全 C# ガイド
 url: /ja/net/programming-with-markdownsaveoptions/save-word-as-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を Markdown として保存 – 完全 C# ガイド
 
 Word を **Markdown に保存** したいけれど、数式を失わずに変換できるライブラリがどれか分からない、ということはありませんか？ あなただけではありません。ドキュメントジェネレータや静的サイトパイプライン、学術ブログなど、多くのプロジェクトで開発者は `.docx` ファイルを見て、魔法のようにクリーンな Markdown に変換できたらいいなと思っています。  
@@ -183,8 +179,3 @@ Aspose.Words を使って **Word を Markdown として保存** する方法、*
 次は何をしますか？ HTML が必要なら `MarkdownSaveOptions` を `HtmlSaveOptions` に置き換えてみるか、`ExportImagesAsBase64` フラグを使って画像を Markdown に直接埋め込んでみてください。単一ファイルの Markdown ペイロードが欲しいときに便利です。
 
 変換中に奇妙なテーブルレイアウトや未対応の Word 機能に遭遇したら、遠慮なくコメントを残してください。**convert word to markdown** のシンプルさを楽しみながら、快適に変換作業を進めましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

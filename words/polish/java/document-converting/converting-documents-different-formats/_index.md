@@ -10,12 +10,6 @@ url: /pl/java/document-converting/converting-documents-different-formats/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument jako PDF i konwertuj dokumenty do różnych formatów
 
 ## Wprowadzenie do konwertowania dokumentów do różnych formatów
@@ -125,14 +119,6 @@ A: Oba używają tej samej metody `save`; różnica jest jedynie semantyczna. AP
 
 **Q: Czy istnieje sposób na konwersję Word do HTML przy zachowaniu stylów CSS?**  
 A: Ustaw `HtmlSaveOptions` z `ExportCssClassNames = true` przed wywołaniem `save`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -23,10 +23,6 @@ title: วิธีส่งออก Markdown จาก Word – คู่ม�
 url: /th/java/document-conversion-and-export/how-to-export-markdown-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก Markdown จาก Word – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **วิธีส่งออก markdown** จากเอกสาร Word โดยไม่สูญเสียรูปภาพที่ฝังอยู่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องการไฟล์ Markdown ที่สะอาดและโฟลเดอร์รูปภาพที่เป็นระเบียบสำหรับ static‑site generators, เว็บไซต์เอกสาร, หรือไฟล์ README ของ GitHub.  
@@ -228,8 +224,3 @@ public class Main {
 ---  
 
 ![แผนภาพอธิบายวิธีส่งออก markdown จาก Word – กระบวนการจาก DOCX ไปยัง Markdown พร้อมรูปภาพในโฟลเดอร์ย่อย](https://example.com/placeholder.png "แผนภาพวิธีส่งออก markdown")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

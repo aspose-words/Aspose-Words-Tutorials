@@ -54,10 +54,6 @@ title: Локальный учебник по LLM – Как вызвать ло
 url: /ru/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по локальному LLM – Вызов локального LLM и проверка грамматики
 
 Задумывались ли вы когда‑нибудь, как **выполнять проверку грамматики** в файле Word, не отправляя ничего в облако? В этом **учебнике по локальному LLM** мы подключим самохостинг‑модель large language model, загрузим файл `.docx` и позволим ИИ привести текст в порядок. Без API‑ключей, без внешнего трафика — только ваш собственный компьютер, который делает всю тяжелую работу.
@@ -258,8 +254,3 @@ doc.Save(@"C:\Projects\GrammarDemo\output_corrected.docx", result.CorrectedText)
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

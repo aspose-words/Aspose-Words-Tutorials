@@ -46,10 +46,6 @@ title: Cara membuat diagram kolom Python dengan Aspose.Words
 url: /id/python/images-shapes/how-to-create-column-chart-python-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat diagram kolom python dengan Aspose.Words
 
 Jika Anda perlu membuat diagram kolom python, panduan ini menunjukkan kode dan penjelasan yang tepat yang Anda butuhkan. Dengan menggunakan Aspose.Words chart API, Anda dapat menentukan dimensi yang tepat, menerapkan gaya bawaan, dan mengekspor hasilnya tanpa meninggalkan Python.
@@ -184,8 +180,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Sisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
 - [Sisipkan Diagram Kolom Sederhana di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

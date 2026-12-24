@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einbetten von Teilmengen von Schriftarten in PDF-Dokumente
 
 ## Einführung
@@ -91,15 +85,3 @@ Aspose.Words für .NET unterstützt die Einbettung von Teilmengen für alle im D
 
 ### Wie kann ich überprüfen, welche Schriftarten in meiner PDF eingebettet sind?
 Sie können die PDF-Datei in Adobe Acrobat Reader öffnen und die Eigenschaften unter der Registerkarte „Schriftarten“ überprüfen, um die eingebetteten Schriftarten anzuzeigen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

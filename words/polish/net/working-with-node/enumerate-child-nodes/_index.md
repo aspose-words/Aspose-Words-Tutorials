@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wylicz węzły podrzędne
 
 ## Wstęp
@@ -111,15 +105,3 @@ Możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licen
 
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji?
 Odwiedź [Dokumentacja Aspose.Words dla .NET API](https://reference.aspose.com/words/net/) aby zobaczyć więcej przykładów i szczegółową dokumentację.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

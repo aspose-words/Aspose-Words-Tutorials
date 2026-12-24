@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoudsopgavestijl wijzigen in Word-document
 
 ## Invoering
@@ -89,14 +83,3 @@ Nee, Aspose.Words voor .NET vereist niet dat Microsoft Word op uw computer geïn
 
 ### Waar kan ik meer documentatie vinden over Aspose.Words voor .NET?
 Meer gedetailleerde documentatie vindt u hier [hier](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

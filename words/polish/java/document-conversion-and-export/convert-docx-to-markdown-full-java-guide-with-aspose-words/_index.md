@@ -52,10 +52,6 @@ title: Jak ustawić rozdzielczość podczas konwertowania docx na markdown
 url: /pl/java/document-conversion-and-export/convert-docx-to-markdown-full-java-guide-with-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić rozdzielczość podczas konwertowania docx na markdown
 
 Czy kiedykolwiek potrzebowałeś **konwertować docx na markdown**, ale nie byłeś pewien, która biblioteka poradzi sobie z równaniami, obrazami i formatowaniem bez problemów? Nie jesteś sam. W wielu projektach — generatorach statycznych stron, pipeline’ach dokumentacji lub po prostu przenoszeniu treści do formatu przyjaznego systemom kontroli wersji — przekształcenie pliku Word w czysty Markdown jest częstym wymaganiem.
@@ -249,11 +245,3 @@ Masz pytania dotyczące przypadków brzegowych lub chcesz podzielić się, jak z
 - [Jak konwertować Docx na Markdown przy użyciu Aspose Words dla Java](/words/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 - [Konwertuj Docx na Markdown, eksportuj równania matematyczne do LaTeX](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [Przewodnik Java konwersji Docx na Markdown z wyodrębnianiem obrazów](/words/java/document-conversion-and-export/convert-docx-to-markdown-java-guide-with-image-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

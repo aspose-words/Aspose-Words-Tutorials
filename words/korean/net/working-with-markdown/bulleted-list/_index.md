@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글머리 기호 목록
 
 ## 소개
@@ -105,14 +99,3 @@ builder.ListFormat.ListOutdent(); // 메인 목록 레벨로 돌아가기
 
 ### 여러 열로 구성된 글머리 기호 목록을 어떻게 만들 수 있나요?
    표 서식을 사용하면 각 셀에 별도의 글머리 기호 목록이 포함된 다중 열 목록을 만들 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

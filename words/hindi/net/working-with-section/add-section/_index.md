@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड में अनुभाग जोड़ें
-
 
 ## परिचय
 
@@ -138,14 +131,3 @@ doc.Save("YourPath/YourDocument.docx");
 ### मैं Aspose.Words पर और अधिक संसाधन कहां पा सकता हूं?
 
 अधिक जानकारी के लिए आप यहां जा सकते हैं [Aspose.Words दस्तावेज़ीकरण](https://reference.aspose.com/words/net/) या [सहयता मंच](https://forum.aspose.com/c/words/8) सहायता और चर्चा के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

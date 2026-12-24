@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kurangi Ukuran PDF dengan Menonaktifkan Font yang Disematkan
 
 ## Perkenalan
@@ -94,15 +88,3 @@ Ya, Aspose.Words untuk .NET menyediakan fungsionalitas yang dibutuhkan untuk men
 
 ### Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?
 Anda dapat mengunjungi [Forum dukungan](https://forum.aspose.com/c/words/8) untuk bantuan terkait masalah yang Anda hadapi.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

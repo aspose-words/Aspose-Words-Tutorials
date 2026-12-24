@@ -34,10 +34,6 @@ title: 使用 C# 在 Word 中插入矩形形狀 – 完整指南
 url: /zh-hant/java/images-shapes/insert-rectangle-shape-in-word-using-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 C# 插入矩形形狀 – 完整指南
 
 如果你需要在 Word 文件中使用 C# **插入矩形形狀**，本教學會一步步示範。你亦會學習 **如何在 Word 中群組形狀**、**將文件儲存為 docx**，以及 **如何使用 Builder** 以撰寫乾淨且易於維護的程式碼。
@@ -222,8 +218,3 @@ class Program
 - [使用 Aspose.Words for .NET 在 Word 文件中建立群組形狀](/words/english/net/working-with-shapes/add-group-shape/)
 - [使用 Aspose.Words for .NET 在 Word 文件中插入形狀](/words/english/net/working-with-shapes/insert-shape/)
 - [使用 Aspose.Words 在 Word 中建立矩形形狀 – 步驟指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

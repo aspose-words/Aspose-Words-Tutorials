@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Sürüm Kontrolü ve Geçmişi
-
 
 ## giriiş
 
@@ -103,14 +96,3 @@ Kesinlikle, Aspose.Words for Java, belge işleme yeteneklerini geliştirmek içi
 ### Daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Aspose.Words for Java için kapsamlı belgelere ve ek kaynaklara şu adresten erişebilirsiniz: [Burada](https://reference.aspose.com/words/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

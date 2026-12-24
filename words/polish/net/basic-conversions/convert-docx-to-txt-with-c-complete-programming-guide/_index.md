@@ -57,10 +57,6 @@ title: Konwertuj docx na txt w C# – Kompletny przewodnik programistyczny
 url: /pl/net/basic-conversions/convert-docx-to-txt-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie docx do txt w C# – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **convert docx to txt**, ale nie byłeś pewien, jak zachować równania w nienaruszonym stanie? Nie jesteś sam — większość programistów napotyka problem, gdy dokument zawiera obiekty OfficeMath, które w pliku tekstowym pojawiają się jako zniekształcone znaki.
@@ -245,8 +241,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zapisz docx jako txt – Eksportuj matematykę Word do LaTeX w C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Zapisz dokument jako Txt – Eksportuj matematykę Word do LaTeX w C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Zapisz dokument jako TXT – Kompletny przewodnik C# do konwersji DOCX na czysty tekst](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Konversi DOCX ke TXT – Panduan Lengkap C# untuk Persamaan LaTeX
 url: /id/net/basic-conversions/convert-docx-to-txt-complete-c-guide-for-latex-equations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi DOCX ke TXT – Panduan Lengkap C# untuk Persamaan LaTeX
 
 Pernah perlu **mengonversi DOCX ke TXT** tetapi khawatir kehilangan persamaan yang rumit? Anda tidak sendirian. Dalam banyak laporan bisnis atau makalah akademik, persamaan adalah inti dokumen, dan output teks biasa sering diperlukan untuk pemrosesan lanjutan.  
@@ -220,8 +216,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Simpan docx sebagai txt – Ekspor Word Math ke LaTeX dengan C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
 - [Simpan Dokumen sebagai TXT – Panduan Lengkap C# untuk Mengonversi DOCX ke Teks Biasa](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

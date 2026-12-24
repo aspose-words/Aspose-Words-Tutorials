@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendezett lista
 
 ## Bevezetés
@@ -103,14 +97,3 @@ Igen, folytathatja a számozást ugyanazzal a listaformátummal. Az Aspose.Words
 
 ### Hogyan tudom eltávolítani a lista formátumot?  
 A lista formátumát a következő meghívásával távolíthatja el: `ListFormat.RemoveNumbers()`Ez a listaelemeket visszaállítja normál bekezdésekké.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширение функциональности документа с помощью веб-расширений
-
 
 ## Введение
 
@@ -122,14 +115,3 @@ Aspose.Words поддерживает различные форматы сохр
 ### Есть ли способ оптимизировать производительность веб-расширений?
 
 Чтобы оптимизировать производительность веб-расширений, минимизируйте внешние запросы, используйте асинхронную загрузку и проводите тщательное тестирование на разных браузерах и устройствах.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

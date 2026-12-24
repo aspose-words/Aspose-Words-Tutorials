@@ -45,10 +45,6 @@ title: Créer un nouveau document Word – Guide étape par étape pour ajouter 
 url: /fr/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau document Word – Ajouter une balise de document structuré
 
 Vous êtes‑vous déjà demandé comment **créer un nouveau document Word** qui contient déjà un espace réservé prêt à l'emploi pour la saisie de l'utilisateur ? Vous n'êtes pas le seul. Dans de nombreuses applications professionnelles, vous avez besoin d'un fichier Word avec un contrôle—pensez à un champ de formulaire qui indique « Enter text here » jusqu'à ce que l'utilisateur saisisse quelque chose.  
@@ -212,8 +208,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un nouveau document Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
 - [Créer un document Word avec Aspose.Words pour .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
 - [Créer un document Word avec un tableau en utilisant Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

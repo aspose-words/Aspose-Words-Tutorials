@@ -66,10 +66,6 @@ title: 使用 Python 產生可存取 PDF – 完整步驟指南
 url: /zh-hant/python/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 生成可存取的 PDF – 完整逐步指南
 
 是否曾需要從 Word 文件 **產生可存取的 PDF** 檔案，但不確定如何符合 PDF/UA 標準？您並不孤單。在許多行業——政府、教育、金融——製作真正可存取的 PDF 並非可選，而是法律要求。幸好，Aspose.Words for Python 只需幾行程式碼，即可輕鬆 **讓 PDF 可存取**。
@@ -275,8 +271,3 @@ if __name__ == "__main__":
 - [使用 Aspose.Words for Python 最佳化 PDF 書籤](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
 - [使用 Aspose.Words for Python 的進階 PDF 操作：完整指南](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
 - [Aspose Words Python PDF 操作](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

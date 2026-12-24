@@ -43,10 +43,6 @@ title: 如何設定從 DOCX 匯出圖像的回呼函式
 url: /zh-hant/python/content-extraction-and-manipulation/how-to-set-callback-for-exporting-images-from-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何為從 DOCX 匯出圖像設定回呼
 
 有沒有想過 **如何設定回呼**，以便在將 DOCX 轉換為 Markdown 時 **匯出圖像**？你並不是唯一有此疑問的人。許多開發者在預設轉換會把所有圖像丟到一個通用資料夾，甚至更糟的是會完全遺失 SVG 圖形時，卡住了。  
@@ -258,9 +254,3 @@ md_options.export_svg = True  # Keep original SVG markup
 ## 接下來該學什麼？
 
 以下教學與本篇內容緊密相關，能進一步擴展你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或探索其他實作方式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

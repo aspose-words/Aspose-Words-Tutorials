@@ -7,12 +7,6 @@
 "weight": 1640
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegfeldolgozás a Txtloadoptions segítségével
 
 Az Aspose.Words for .NET oktatóanyagok bemutatják a szövegszerkesztés különböző funkcióit és aspektusait az Aspose.Words segítségével, amely egy hatékony Word-dokumentumok feldolgozására szolgáló könyvtár. A „Szövegszerkesztés TxtLoadOptions segítségével” oktatóanyag bemutatja, hogyan tölthet be és kezelhet szövegfájlokat az Aspose.Words programban. Megtanulod, hogyan adhatsz meg betöltési beállításokat, hogyan kinyerhetsz szöveget egy szövegfájlból és hogyan illesztheted be egy Word-dokumentumba, valamint hogyan végezhetsz egyéb szövegszerkesztési műveleteket.
@@ -27,14 +21,3 @@ Az Aspose.Words használatával hatékonyan automatizálhatja a Word dokumentumf
 | [Számozás észlelése szóközökkel](./detect-numbering-with-whitespaces/) | Ismerje meg, hogyan használható az Aspose.Words for .NET a szóközöket tartalmazó számozás észlelésére a sima szöveges dokumentumokban, és hogyan biztosítható a listák helyes felismerése. |
 | [Szóközök kezelése beállítások](./handle-spaces-options/) | Tanulja meg, hogyan kezelheti a szöveges dokumentumok kezdő és záró szóközeit az Aspose.Words for .NET segítségével. Ez az oktatóanyag útmutatót nyújt a szövegformázás tisztításához. |
 | [Dokumentum szövegiránya](./document-text-direction/) | Tanulja meg, hogyan állíthatja be a dokumentum szövegirányát Wordben az Aspose.Words for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Tökéletes a jobbról balra író nyelvek kezeléséhez. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة الهيكل والمحتوى في مستندات Word
-
 
 في عصرنا الرقمي، يُعد إنشاء وإدارة المستندات المعقدة جزءًا أساسيًا من مختلف القطاعات. سواءً كان الأمر يتعلق بإنشاء التقارير، أو صياغة المستندات القانونية، أو إعداد المواد التسويقية، فإن الحاجة إلى أدوات إدارة مستندات فعّالة أمر بالغ الأهمية. تتناول هذه المقالة كيفية إدارة بنية ومحتوى مستندات Word باستخدام واجهة برمجة تطبيقات Aspose.Words بلغة بايثون. سنقدم لك دليلًا تفصيليًا، مزودًا بمقاطع برمجية، لمساعدتك على الاستفادة القصوى من قوة هذه المكتبة متعددة الاستخدامات.
 
@@ -205,14 +198,3 @@ pip install aspose-words
 ```python
 doc.save("output_document.pdf", SaveFormat.PDF)
 ```
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

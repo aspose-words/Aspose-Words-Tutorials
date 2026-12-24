@@ -7,12 +7,6 @@
 "weight": 1000
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie słów za pomocą Node
 
 Węzły w Aspose.Words dla .NET reprezentują różne elementy dokumentu Word, takie jak akapity, tabele, obrazy i inne. Poprzez manipulowanie tymi węzłami programiści mogą programowo modyfikować zawartość i formatowanie dokumentu Word. Węzły zapewniają hierarchiczną strukturę dokumentu, umożliwiając łatwą nawigację i manipulowanie określonymi elementami.
@@ -28,14 +22,3 @@ Aby pracować z węzłami w Aspose.Words dla .NET, programiści mogą wykorzysta
 | [Wylicz węzły podrzędne](./enumerate-child-nodes/) | Dowiedz się, jak wyliczać węzły podrzędne w dokumencie programu Word za pomocą Aspose.Words dla platformy .NET, korzystając z tego samouczka krok po kroku. |
 | [Dostęp wpisywany](./typed-access/) | Dowiedz się, jak używać Typed Access w Aspose.Words dla .NET, aby łatwo manipulować elementami dokumentu, takimi jak tabele i wiersze. Ten przewodnik krok po kroku upraszcza Twój przepływ pracy. |
 | [Utwórz i dodaj węzeł akapitu](./create-and-add-paragraph-node/) | Dowiedz się, jak utworzyć i dodać węzeł akapitu w dokumencie za pomocą Aspose.Words dla .NET, korzystając z tego szczegółowego samouczka krok po kroku. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

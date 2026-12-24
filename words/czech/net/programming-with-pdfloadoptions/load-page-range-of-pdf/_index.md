@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst rozsah stránek PDF
 
 ## Zavedení
@@ -112,17 +106,3 @@ Rozhodně! Po načtení můžete se stránkami manipulovat jako s jakýmkoli jin
 
 ### Kde najdu podrobnější dokumentaci?
 Komplexní dokumentaci k Aspose.Words pro .NET naleznete na webu [zde](https://reference.aspose.com/words/net/).
-
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

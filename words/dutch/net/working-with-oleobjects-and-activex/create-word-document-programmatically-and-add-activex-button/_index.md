@@ -51,10 +51,6 @@ title: Maak een Word-document via code en voeg een ActiveX-knop toe
 url: /nl/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Word-document programmatisch aan en voeg ActiveX-knop toe
 
 Als je **een Word-document programmatisch wilt maken**, leidt deze gids je door het volledige proces met Aspose.Words for .NET. Je leert ook hoe je **ActiveX‑besturingselementen voor Word** kunt toevoegen en **ActiveX‑opdrachtknoppen** kunt invoegen in één zelf‑bevat voorbeeld.
@@ -222,8 +218,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak Groepvorm in Word-document met Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Maak Word-document met kop‑ en voettekst met Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Voeg inline‑afbeelding in Word-document in met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

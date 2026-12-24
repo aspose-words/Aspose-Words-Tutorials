@@ -48,10 +48,6 @@ title: Exportar docx a txt con Java – Guía completa de programación
 url: /es/java/document-conversion-and-export/export-docx-to-txt-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar docx a txt con Java – Guía completa de programación
 
 ¿Alguna vez necesitaste **exportar docx a txt** pero temías perder caracteres especiales? No eres el único. Cuando conviertes documentos de Word a archivos de texto plano, los símbolos Unicode, las tablas e incluso el formato simple pueden desaparecer como por arte de magia.  
@@ -215,8 +211,3 @@ Acabas de aprender cómo **exportar docx a txt** con Java, garantizando que cada
 - [Convertir Docx a Txt](/words/english/net/basic-conversions/docx-to-txt/)
 - [aspose word to pdf – Convertir DOCX a PDF en Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
 - [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera teckensnitt som bas 64
 
 ## Introduktion
@@ -86,7 +80,6 @@ Se till att "Rendering.docx" finns i den angivna katalogen.
 
 För att exportera teckensnitt som Base64 måste vi konfigurera `HtmlSaveOptions`.
 
-
 Skapa en instans av `HtmlSaveOptions` och ställ in `ExportFontsAsBase64` egendom till `true`:
 
 ```csharp
@@ -96,7 +89,6 @@ HtmlSaveOptions saveOptions = new HtmlSaveOptions { ExportFontsAsBase64 = true }
 ## Steg 4: Spara dokumentet som HTML
 
 Slutligen, låt oss spara dokumentet med de konfigurerade alternativen.
-
 
 Använd `Save` metod för `Document` klass för att spara ditt dokument:
 
@@ -126,15 +118,3 @@ Inga problem! Aspose.Words för .NET kommer att bädda in alla teckensnitt som a
 
 ### Är Aspose.Words för .NET gratis att använda?
 Aspose.Words för .NET är ett kommersiellt bibliotek. Du kan dock ladda ner en gratis provversion från [Aspose-utgåvor](https://releases.aspose.com/) sida.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

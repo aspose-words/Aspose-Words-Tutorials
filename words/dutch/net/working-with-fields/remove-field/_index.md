@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veld verwijderen
 
 ## Invoering
@@ -96,14 +90,3 @@ Nadat u het document hebt verwijderd en opgeslagen, kunt u de actie niet meer on
 
 ### Werkt deze methode met alle Word-documentformaten?
 Ja, het werkt met DOCX, DOC en andere Word-formaten die door Aspose.Words worden ondersteund.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

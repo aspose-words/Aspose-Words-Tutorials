@@ -24,10 +24,6 @@ title: Tutorial de sustitución de fuentes Aspose – Manejar fuentes faltantes
 url: /es/java/document-loading-and-saving/aspose-font-substitution-tutorial-handle-missing-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de sustitución de fuentes Aspose – Manejo de fuentes faltantes
 
 ¿Alguna vez necesitaste un **aspose font substitution tutorial** porque un DOCX que cargas de repente se ve mal? No estás solo—las fuentes faltantes son una fuente furtiva de errores que pueden convertir un informe perfectamente formateado en un desastre confuso. La buena noticia es que Aspose.Words te ofrece una forma limpia de **handle missing fonts** antes de que rompan tu diseño.
@@ -165,8 +161,3 @@ A partir de aquí podrías explorar:
 - Extender el callback para recopilar estadísticas a lo largo de un lote de documentos.
 
 Pruébalo, ajusta las fuentes de respaldo y permite que tus documentos sigan luciendo hermosos incluso cuando las tipografías originales desaparezcan. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

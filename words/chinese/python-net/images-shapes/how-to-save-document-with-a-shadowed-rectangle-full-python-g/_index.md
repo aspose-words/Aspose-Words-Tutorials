@@ -28,10 +28,6 @@ title: 如何使用带阴影矩形保存文档——完整 Python 指南
 url: /zh/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用带阴影的矩形保存文档 – 完整 Python 指南
 
 是否曾想过 **如何保存文档** 中包含一个精美的带阴影矩形？也许你正在构建报告生成器，需要那额外的视觉冲击——​你并不孤单。在本教程中，我们将逐步演示 **如何为形状添加阴影**、**如何创建矩形**、**如何应用阴影**，以及最后 **如何设置不透明度**，随后 **保存文档**。
@@ -199,15 +195,9 @@ print(f"Document saved successfully at: {output_file}")
 
 祝编码愉快，如遇问题欢迎留言交流！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在项目中进一步运用这些技术。每篇资源都提供完整可运行的代码示例以及逐步解释，助你掌握更多 API 功能并探索替代实现方式。
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

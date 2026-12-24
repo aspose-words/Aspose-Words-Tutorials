@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Bidang Dalam Paragraf
 
 ## Perkenalan
@@ -99,14 +93,3 @@ Metode ini tidak akan membuat perubahan apa pun, karena tidak ada bidang yang pe
 
 ### Bisakah saya mengembalikan perubahan setelah menghapus tautan bidang?
 Tidak, setelah bidang dilepaskan tautannya dan diubah menjadi teks biasa, Anda tidak dapat mengembalikannya ke bidang.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

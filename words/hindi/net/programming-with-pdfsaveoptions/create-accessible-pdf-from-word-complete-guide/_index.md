@@ -22,10 +22,6 @@ title: वर्ड से सुलभ पीडीएफ बनाएं – �
 url: /hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से Accessible PDF बनाएं – पूर्ण गाइड
 
 क्या आपको कभी **Word दस्तावेज़ से accessible PDF** बनाना था लेकिन सही सेटिंग्स नहीं पता थीं? आप अकेले नहीं हैं। कई डेवलपर्स तब रुक जाते हैं जब वे देखते हैं कि साधारण PDF निर्यात अक्सर स्क्रीन‑रीडर उपयोगकर्ताओं को जानकारी नहीं देता।  
@@ -198,8 +194,3 @@ namespace AccessiblePdfDemo
 याद रखें, एक accessible PDF सिर्फ एक “nice‑to‑have” नहीं है—यह समावेशी सॉफ़्टवेयर का आवश्यक हिस्सा है। इसे आज़माएँ, विकल्पों को अपने प्रोजेक्ट के अनुसार समायोजित करें, और अपने उपयोगकर्ताओं को ऐसा कंटेंट दें जो सभी के लिए काम करे।
 
 Happy coding, and may your PDFs always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Word-dokumentum létrehozása programozott módon és ActiveX gomb hozzá
 url: /hu/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum programozott létrehozása és ActiveX gomb hozzáadása
 
 Ha szükséged van **word dokumentum programozott létrehozására**, ez az útmutató végigvezet a teljes folyamaton az Aspose.Words for .NET segítségével. Megtanulod, hogyan **adj hozzá activex vezérlő word** elemeket és **illessz be activex parancsgomb** objektumokat egyetlen, önálló példában.
@@ -222,8 +218,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
 - [Word dokumentum létrehozása fejléc és lábléc használatával az Aspose.Words segítségével](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

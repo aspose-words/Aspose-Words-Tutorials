@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar con codificación en documento de Word
 
 ## Introducción
@@ -96,15 +90,3 @@ Aspose.Words ofrece una prueba gratuita que puedes descargar [aquí](https://rel
 
 ### ¿Dónde puedo obtener ayuda si tengo problemas?
 Puedes visitar el [Foro de soporte de Aspose.Words](https://forum.aspose.com/c/words/8) para obtener ayuda de la comunidad y del equipo de soporte de Aspose.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

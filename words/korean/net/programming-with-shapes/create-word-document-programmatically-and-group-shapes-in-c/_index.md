@@ -82,10 +82,6 @@ title: C#를 사용하여 워드 문서를 프로그래밍 방식으로 생성�
 url: /ko/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워드 문서를 프로그래밍 방식으로 생성하고 도형 그룹화하기
 
 프로그래밍 방식으로 **워드 문서를 생성**해야 한다면, 이 튜토리얼에서는 Aspose.Words를 사용하여 DOCX 파일을 만드는 방법과 **워드에서 여러 도형을 그룹화**하는 방법을 보여줍니다. 또한 **워드에 사각형 추가**와 **그룹 도형 생성 방법**을 다루며, 사각형과 타원을 모두 포함하고 사용자 입력을 위한 일반 텍스트 StructuredDocumentTag를 포함합니다.
@@ -245,8 +241,3 @@ doc.Save("GroupAndSDT.pdf", SaveFormat.Pdf);
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 전체 작동 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Aspose.Words for .NET을 사용하여 워드 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

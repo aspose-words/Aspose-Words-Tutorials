@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Różne ustawienia strony
 
 ## Wstęp
@@ -145,15 +139,3 @@ Tak, `ImportFormatMode.KeepSourceFormatting` opcja ta zapewnia zachowanie styló
 
 ### Gdzie mogę uzyskać więcej pomocy na temat Aspose.Words?
 Sprawdź [Dokumentacja Aspose.Words](https://reference.aspose.com/words/net/) lub odwiedź ich [forum wsparcia](https://forum.aspose.com/c/words/8) Aby uzyskać dalszą pomoc.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

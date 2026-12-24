@@ -22,10 +22,6 @@ title: LaTeX Matematik Dışa Aktarma ile DOCX'i TXT Olarak Kaydetme
 url: /tr/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'i LaTeX Matematik Dışa Aktarımlı TXT Olarak Kaydetme
 
 Hiç **docx'i nasıl kaydederim** dosyalarını düz metin olarak saklarken matematik denklemlerinin okunabilir kalmasını merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, bir Word belgesinin hafif bir `.txt` sürümüne sürüm kontrolü ya da arama indekslemesi için ihtiyaç duyduklarında bu engelle karşılaşıyor.  
@@ -189,8 +185,3 @@ Sonraki adımlar?
 - Aspose.Words'ün diğer dışa aktarma formatlarını (HTML, PDF) keşfederek resim ve stilin nasıl işlendiğine bakın.  
 
 Kodu özelleştirmekten çekinmeyin, yorumlarda kendi ipuçlarınızı paylaşın ve kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

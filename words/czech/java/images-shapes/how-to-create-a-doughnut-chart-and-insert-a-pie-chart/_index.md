@@ -33,10 +33,6 @@ title: Jak vytvořit prstencový graf a vložit koláčový graf
 url: /cs/java/images-shapes/how-to-create-a-doughnut-chart-and-insert-a-pie-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit donutový graf a vložit koláčový graf
 
 Pokud potřebujete **vytvořit donutový graf** v Javě, tento tutoriál vás provede přesnými kroky. Také ukážeme, jak **vložit koláčový graf** pomocí stejného builder API, takže můžete snadno přepínat mezi vizuálními styly. Na konci průvodce budete mít kompletní, spustitelný program, který vytváří oba typy grafů a demonstruje běžná přizpůsobení.
@@ -192,8 +188,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit donutový graf ve Word dokumentu pomocí Javy](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
 - [Uložit Word dokument po úpravě donutového grafu v Javě](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
 - [Vložit koláčový graf v Javě – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumok felosztása a Content Builderrel a pontosság érdekében
-
 
 Az Aspose.Words for Python egy robusztus API-t biztosít a Word-dokumentumokkal való munkához, lehetővé téve a különféle feladatok hatékony elvégzését. Az egyik alapvető funkció a dokumentumok Content Builderrel történő felosztása, amely segít a dokumentumok pontosságának és rendszerezésének elérésében. Ebben az oktatóanyagban azt vizsgáljuk meg, hogyan használható az Aspose.Words for Python dokumentumok felosztására a Content Builder modul segítségével.
 
@@ -110,15 +103,3 @@ Abszolút! Az Aspose.Words for Python széles körben használt eszköz különf
 
 ### Hol férhetek hozzá a dokumentációhoz és a letöltésekhez?
 Látogassa meg a [Aspose.Words Pythonhoz készült dokumentáció](https://reference.aspose.com/words/python-net/) és töltsd le a könyvtárat innen [Aspose.Words Python kiadások](https://releases.aspose.com/words/python/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

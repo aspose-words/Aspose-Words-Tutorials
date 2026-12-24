@@ -8,12 +8,6 @@ url: /java/document-conversion-and-export/using-office-math-objects/
 date: 2025-12-15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Office Math Objects in Aspose.Words for Java
 
 ## Introduction to Using Office Math Objects in Aspose.Words for Java
@@ -62,7 +56,6 @@ First, load the document that contains the Office Math equation you want to work
 Document doc = new Document("Your Directory Path" + "OfficeMath.docx");
 ```
 
-
 ### Step 2: Access the Office Math Object
 
 Retrieve the first `OfficeMath` node (you can loop later if you have many):
@@ -78,7 +71,6 @@ Control whether the equation appears inline with surrounding text or on its own 
 ```java
 officeMath.setDisplayType(OfficeMathDisplayType.DISPLAY);
 ```
-
 
 ### Step 4: Set the Justification
 
@@ -139,11 +131,3 @@ A: You can download the latest release from the official site: [Download Aspose.
 **Last Updated:** 2025-12-15  
 **Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

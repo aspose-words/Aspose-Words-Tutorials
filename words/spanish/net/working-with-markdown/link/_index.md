@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enlace
 
 ## Introducción
@@ -89,14 +83,3 @@ Sí, puedes crear hipervínculos de correo electrónico mediante el `mailto:` pr
 
 ### ¿Qué pasa si necesito vincularme a un documento almacenado en un servicio en la nube?
 Puede vincular a cualquier URL, incluidas aquellas que apuntan a documentos almacenados en servicios en la nube, siempre que la URL sea accesible.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

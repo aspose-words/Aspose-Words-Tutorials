@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tipi Biçimlendirme
 
 ## giriiş
@@ -98,14 +92,3 @@ Birden fazla kullan `DocumentBuilder` örnekler veya yazı tipi ayarlarını de�
 
 ### Aspose.Words for .NET DOCX dışında başka belge formatlarını da destekliyor mu?
 Evet, PDF, HTML, EPUB ve daha fazlası dahil olmak üzere çeşitli formatları destekler. 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

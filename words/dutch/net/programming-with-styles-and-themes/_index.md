@@ -7,12 +7,6 @@
 "weight": 1410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thema's en stijlen gebruiken in een Word-document
 
 De Aspose.Words voor .NET-zelfstudies over het gebruik van thema's en stijlen in Word-documenten vormen een uitstekende bron om te leren werken met stijlen en thema's in Word-documenten. Deze gedetailleerde zelfstudies leiden u stap voor stap door verschillende aspecten, zoals het maken, toepassen en wijzigen van stijlen, en het gebruik van de vooraf gedefinieerde thema's. U leert ook hoe u stijlen en thema's kunt aanpassen door eigenschappen zoals lettertype, grootte, kleur, randen en meer aan te passen.
@@ -29,14 +23,3 @@ Of je nu een beginner of een ervaren ontwikkelaar bent, de Aspose.Words voor .NE
 | [Eigenschappen van documentthema's in Word ophalen](./get-theme-properties/) Ontdek hoe u de eigenschappen van documentthema's in Word kunt openen en beheren met Aspose.Words voor .NET. Leer hoe u lettertypen en kleuren kunt ophalen met onze gids. |
 | [Thema-eigenschappen instellen in Word-document](./set-theme-properties/) | Leer hoe u thema-eigenschappen in Word-documenten instelt met Aspose.Words voor .NET. Volg onze stapsgewijze handleiding om lettertypen en kleuren eenvoudig aan te passen. |
 | [Documentstijlscheidingsteken invoegen in Word](./insert-style-separator/) | Leer hoe u een scheidingsteken in documentstijlen in Word invoegt met Aspose.Words voor .NET. Deze handleiding biedt instructies en tips voor het beheren van documentstijlen. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

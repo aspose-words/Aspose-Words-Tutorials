@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Değişkenleri Al
 
 ## giriiş
@@ -101,7 +95,6 @@ Bu adım bir kitabı açmak gibidir. Programımıza sadece belgeyi nerede bulaca
     Console.WriteLine("\nDocument has the following variables: " + variables);
     ```
 
-
 Bu adımı, kitabı karıştırmak ve tüm önemli notları not etmek olarak düşünün. Belgeyi inceliyoruz, anahtar-değer çiftlerini çıkarıyoruz ve daha sonra görüntülemek üzere bir dizgede saklıyoruz.
 
 ## Çözüm
@@ -124,15 +117,3 @@ Evet, Aspose.Words'ü web uygulamalarına, masaüstü uygulamalarına ve daha fa
 
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Şuna bir göz atın: [Aspose.Words belgeleri](https://reference.aspose.com/words/net/) Daha fazla örnek ve detaylı rehberler için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

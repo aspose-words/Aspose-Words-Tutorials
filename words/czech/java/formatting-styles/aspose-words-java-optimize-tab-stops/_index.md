@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tabulátorů v dokumentech Word pomocí Aspose.Words pro Javu
 
 ## Zavedení
@@ -203,13 +196,3 @@ Navštivte oficiální dokumentaci na adrese [Referenční příručka k Aspose.
 - **Nákup**: [Koupit Aspose.Words](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Žádost o dočasnou licenci](https://releases.aspose.com/words/java/)
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/words/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

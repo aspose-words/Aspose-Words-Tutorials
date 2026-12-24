@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar un gráfico de áreas en un documento de Word
 
 ## Introducción
@@ -124,14 +118,3 @@ Sí, Aspose.Words para .NET admite varios tipos de gráficos, incluidos gráfico
 
 ### ¿Dónde puedo obtener una licencia temporal de Aspose.Words para .NET?
 Puede obtener una licencia temporal en [aquí](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

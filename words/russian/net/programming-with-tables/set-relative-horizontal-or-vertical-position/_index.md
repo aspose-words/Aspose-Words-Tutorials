@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить относительное горизонтальное или вертикальное положение
 
 ## Введение
@@ -109,14 +103,3 @@ Aspose.Words разработан в первую очередь для .NET, н
 
 ### Где я могу найти более подробную документацию?  
 Более подробную информацию можно найти в документации Aspose.Words. [здесь](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีดักจับคำเตือนใน Aspose.Words �
 url: /th/net/working-with-fonts/how-to-capture-warnings-in-aspose-words-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจับคำเตือนใน Aspose.Words – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีจับคำเตือน** ที่ปรากฏขึ้นเมื่อคุณโหลดเอกสาร Word ด้วย Aspose.Words หรือไม่? บางทีคุณอาจเห็นการเปลี่ยนแปลงฟอนต์ที่แปลก ๆ และต้องการรู้เหตุผลที่แน่ชัด สั้น ๆ คือคุณสามารถเชื่อมต่อกับระบบคำเตือนของไลบรารี, **รับข้อความคำเตือน**, และแม้กระทั่ง **จัดการฟอนต์ที่หายไป** ก่อนที่มันจะทำลายเลย์เอาต์ของคุณ  
@@ -249,8 +245,3 @@ class Program
 - ขยาย callback เพื่อแทนที่ฟอนต์ที่หายไปด้วยแบบอักษรเฉพาะแบรนด์ของคุณโดยอัตโนมัติ  
 
 ลองทดลองดู – สลับฟอนต์สำรอง, เพิ่มเอกสารหลายไฟล์ใน batch, หรือรวม warning collector เข้าไปใน pipeline CI ที่ตรวจจับการถดถอยของฟอนต์ Happy coding, และขอให้เอกสารของคุณแสดงผลตามที่คุณคาดหวังเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

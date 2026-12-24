@@ -52,10 +52,6 @@ title: Konwertuj Word na dostępny PDF za pomocą Aspose.Words – Kompletny prz
 url: /pl/net/programming-with-pdfsaveoptions/convert-word-to-accessible-pdf-with-aspose-words-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj Word na dostępny PDF – Pełny samouczek Aspose.Words
 
 Potrzebujesz **konwertować Word na dostępny PDF**? Nie jesteś sam. Wielu programistów zmaga się z przekształceniem `.docx` w PDF spełniający rygorystyczne standardy dostępności PDF/UA‑2, szczególnie gdy wynik musi przejść automatyczne audyty. W tym przewodniku przeprowadzimy Cię przez czyste, kompleksowe rozwiązanie, które robi dokładnie to — przy użyciu Aspose.Words dla .NET, sprawdzonej biblioteki, która zajmuje się ciężką pracą za Ciebie.
@@ -238,15 +234,8 @@ Te wskazówki utrzymują Twój **pipeline dostępności dokumentów** w dobrej k
 
 Czasami trzeba oznaczyć konkretny akapit jako *uwaga* dla technologii wspomagających. Oto szybki sposób, aby wstrzyknąć własny tag przed zapisem:
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Konwertuj dokument Word na PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

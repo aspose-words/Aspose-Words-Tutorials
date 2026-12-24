@@ -35,10 +35,6 @@ title: Hoe een corrupte docx te herstellen en naar markdown te converteren
 url: /nl/python/document-conversion/how-to-recover-corrupted-docx-and-convert-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe corrupte docx te herstellen en om te zetten naar markdown
 
 Als je **corrupte docx**‑bestanden moet **herstellen**, laat deze gids je een betrouwbare manier zien om dit te doen met Aspose.Words for Python. Daarnaast leer je hoe je **docx naar markdown** kunt **converteren**, een PDF met inline‑vormen kunt genereren, en het uiterlijk van de eerste vorm kunt verfijnen.
@@ -179,8 +175,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to recover corrupted docx files using Aspose.Words for Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
 - [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
 - [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Неограниченный раздел в документе Word
 
 ## Введение
@@ -150,14 +144,3 @@ Aspose.Words поддерживает несколько типов защиты
 
 ### Как проверить, защищен ли раздел?
 Вы можете проверить `ProtectedForForms` свойство раздела, чтобы определить, защищено ли оно.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή και τροποποίηση περιεχομένου σε έγγραφα του Word
-
 
 ## Εισαγωγή στο Aspose.Words για Python
 
@@ -150,14 +143,3 @@ doc.save("path/to/converted/document.pdf", asposewords.SaveFormat.PDF)
 ### Σε ποιες άλλες μορφές μπορώ να μετατρέψω τα έγγραφά μου στο Word;
 
 Το Aspose.Words υποστηρίζει μετατροπή σε διάφορες μορφές όπως PDF, HTML, EPUB και άλλα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

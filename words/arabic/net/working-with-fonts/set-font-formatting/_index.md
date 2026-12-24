@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تنسيق الخط
 
 ## مقدمة
@@ -110,14 +104,3 @@ Aspose.Words for .NET هي مكتبة فعّالة لإنشاء مستندات W
 
 ### هل يمكنني تنسيق أجزاء معينة من النص بشكل مختلف؟
 نعم، يمكنك تطبيق تنسيقات مختلفة على أجزاء معينة من النص عن طريق ضبط `Font` خصائص `DocumentBuilder` حسب الحاجة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

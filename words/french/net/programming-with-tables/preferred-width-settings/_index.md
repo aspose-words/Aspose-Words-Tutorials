@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paramètres de largeur préférés
 
 ## Introduction
@@ -137,14 +131,3 @@ Oui, vous pouvez appliquer différents styles et formats aux cellules, quels que
 
 ### Que se passe-t-il si la largeur totale du tableau est inférieure à la somme de toutes les largeurs de cellules ?
 Le tableau ajustera automatiquement la largeur des cellules pour s'adapter à l'espace disponible, ce qui peut entraîner le rétrécissement de certaines cellules.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

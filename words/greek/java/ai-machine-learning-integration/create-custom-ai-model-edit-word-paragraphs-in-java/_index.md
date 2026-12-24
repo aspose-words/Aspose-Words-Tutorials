@@ -25,10 +25,6 @@ title: Δημιουργία Προσαρμοσμένου Μοντέλου AI –
 url: /el/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσαρμοσμένου Μοντέλου AI – Επεξεργασία Παραγράφων Word σε Java
 
 Έχετε ποτέ χρειαστεί να **create custom AI model** που μπορεί να βελτιώσει μια παράγραφο μέσα σε ένα αρχείο Word; Ίσως έχετε μια σειρά συμβάσεων που ακούγονται λίγο πολύ ανεπίσημες, και θα θέλατε να κάνετε το κείμενο πιο επίσημο με μια μόνο γραμμή κώδικα. Τα καλά νέα είναι ότι μπορείτε να το κάνετε ακριβώς αυτό—χωρίς εξωτερικές υπηρεσίες, χωρίς βαριά SDKs, μόνο το Aspose.Words for Java και ένα OpenAI‑compatible endpoint.
@@ -223,8 +219,3 @@ public class LlmDemo {
 ## Συμπέρασμα
 
 Σας δείξαμε πώς να **create custom AI model** με το Aspose.Words, να το συνδέσετε με ένα OpenAI‑compatible endpoint, και στη συνέχεια να **edit paragraph with AI** για να **make text more formal**. Ακολουθώντας τα έξι βήματα—ορισμός του endpoint, φόρτωση του εγγράφου, αρχικοποίηση του μοντέλου,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

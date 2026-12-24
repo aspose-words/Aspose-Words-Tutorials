@@ -55,10 +55,6 @@ title: 如何使用 Aspose.Words 將 docx 另存為含 LaTeX 的 Markdown
 url: /zh-hant/python/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 將 docx 儲存為含 LaTeX 的 markdown
 
 如果您需要 **save docx as markdown** 同時保留複雜的方程式，此指南將完整說明操作步驟。您還會了解如何 **convert Word to markdown** 以及以 LaTeX 格式 **export math**，全部只需幾行 Python 程式碼。
@@ -235,8 +231,3 @@ python convert_to_markdown.py
 
 - [如何從 Word 儲存 Markdown – 完整 Python 指南](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [將 DOCX 轉換為 Markdown – 使用 Aspose.Words 的完整指南](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

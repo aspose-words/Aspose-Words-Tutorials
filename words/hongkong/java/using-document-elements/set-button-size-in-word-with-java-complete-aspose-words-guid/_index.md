@@ -53,10 +53,6 @@ title: 使用 Java 在 Word 中設定按鈕大小 – 完整 Aspose.Words 使用
 url: /zh-hant/java/using-document-elements/set-button-size-in-word-with-java-complete-aspose-words-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 Java 設定按鈕大小 – 完整 Aspose.Words 指南
 
 有沒有想過如何在不開啟 UI 的情況下在 Word 檔案中 **set button size**？你並不是唯一有此需求的人。當你需要即時產生填寫好的表單文件——例如，包含「Submit」按鈕的入職套件——以程式方式完成可節省大量手動工作時間。
@@ -231,8 +227,3 @@ public class InsertCommandButtonDemo {
 - [如何在 Aspose.Words for Java 中設定 LoadOptions](/words/english/java/document-loading-and-saving/using-load-options/)
 - [如何使用 Aspose.Words for Java 移除 Word 文件的頁腳](/words/english/java/document-manipulation/removing-content-from-documents/)
 - [Aspose.Words Java&#58; Word 文件處理完整指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

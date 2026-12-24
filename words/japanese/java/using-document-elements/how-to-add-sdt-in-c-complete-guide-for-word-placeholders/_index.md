@@ -35,10 +35,6 @@ title: C#でSDTを追加する方法 – Wordプレースホルダーの完全�
 url: /ja/java/using-document-elements/how-to-add-sdt-in-c-complete-guide-for-word-placeholders/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でSDTを追加する方法 – Wordプレースホルダーの完全ガイド
 
 Wordファイルに **how to add sdt** を追加する必要がある場合、このチュートリアルでは Aspose.Words for .NET を使用した正確な手順を示します。ガイドの最後までに、エンドユーザーが文書内に直接入力できる **create word placeholder** タグを作成でき、**insert plain text control** を確実に挿入する方法が理解できるようになります。
@@ -222,8 +218,3 @@ After the SDT
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
 - [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

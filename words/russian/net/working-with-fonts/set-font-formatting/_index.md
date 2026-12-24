@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить форматирование шрифта
 
 ## Введение
@@ -110,14 +104,3 @@ Aspose.Words for .NET — мощная библиотека для создан�
 
 ### Могу ли я по-разному форматировать отдельные части текста?
 Да, вы можете применить различное форматирование к определенным частям текста, настроив `Font` свойства `DocumentBuilder` по мере необходимости.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

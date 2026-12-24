@@ -22,10 +22,6 @@ title: 创建可访问的 PDF – 将 Word 转换为 PDF 的分步指南
 url: /zh/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可访问 PDF – 完整指南
 
 是否曾经需要从 Word 文档 **创建可访问 PDF**，但不确定哪些 API 设置真正保证 PDF/UA 合规？您并不孤单。在许多企业中，法律团队会拒绝未标记可访问性的 PDF，即使其视觉布局完美。
@@ -201,8 +197,3 @@ for (File file : folder.listFiles((d, n) -> n.endsWith(".docx"))) {
 ![Screenshot of an accessible PDF opened in Adobe Acrobat showing the PDF/UA tag in the document properties](/images/accessible-pdf-properties.png){: .center-image alt="在 Acrobat 中打开的可访问 PDF 示例"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 손상된 DOCX 복구 – Python용 Aspose.Words를 이용한 완전 가�
 url: /ko/python/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 DOCX 복구 – Aspose.Words for Python을 사용한 완전 가이드
 
 손상된 **docx 복구** 파일을 열어보려다 “파일이 손상되었습니다”라는 경고를 본 적이 있나요? 당신만 그런 것이 아닙니다—갑작스러운 종료나 네트워크 오류 후에 Office 문서는 생각보다 자주 손상됩니다. 좋은 소식은 Aspose.Words for Python을 사용하면 내용을 복구할 뿐만 아니라 **Word를 Markdown으로 내보내기**하거나 **수식을 LaTeX로 변환**하는 등 다양한 변환도 할 수 있다는 점입니다.
@@ -234,8 +230,3 @@ A: 로드 후 `doc.get_child_nodes(aw.NodeType.SHAPE, True)` 를 순회하면서
 
 - [docx 복구 – 손상된 Word 파일을 위한 C# 가이드](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
 - [docx를 markdown으로 변환 – 단계별 C# 가이드](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

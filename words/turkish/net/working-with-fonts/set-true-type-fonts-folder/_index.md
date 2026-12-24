@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # True Type Yazı Tipleri Klasörünü Ayarla
 
 ## giriiş
@@ -103,14 +97,3 @@ Evet, Aspose.Words farklı cihazlarda tutarlılığı sağlamak için yazı tipl
 
 ### Belgelerimi hangi formatlarda kaydedebilirim?
 Aspose.Words, PDF, DOCX, HTML ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

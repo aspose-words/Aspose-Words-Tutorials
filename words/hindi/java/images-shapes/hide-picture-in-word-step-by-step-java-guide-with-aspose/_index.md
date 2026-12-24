@@ -35,10 +35,6 @@ title: Word में चित्र छुपाएँ – Aspose के स�
 url: /hi/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide picture in Word – चरण‑दर‑चरण Java गाइड Aspose के साथ
 
 यदि आपको प्रोग्रामेटिक रूप से **hide picture in Word** करने की आवश्यकता है, तो यह गाइड पूरी समाधान दिखाता है। आप देखेंगे कि कैसे एक इमेज को लोकेट करें, hidden फ़्लैग लागू करें, और अपडेटेड फ़ाइल को डिस्क पर लिखें।
@@ -175,8 +171,3 @@ public class HidePictureExample {
 - [Word दस्तावेज़ में चार्ट एक्सिस को छिपाएँ](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Word दस्तावेज़ में बुकमार्क्ड कंटेंट को दिखाएँ/छिपाएँ](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Aspose.Words का उपयोग करके Word दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

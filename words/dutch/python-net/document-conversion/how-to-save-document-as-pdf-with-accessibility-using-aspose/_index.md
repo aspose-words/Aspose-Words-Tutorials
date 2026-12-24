@@ -37,10 +37,6 @@ title: Hoe een document opslaan als PDF met toegankelijkheid met Aspose.Words
 url: /nl/python/document-conversion/how-to-save-document-as-pdf-with-accessibility-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document opslaan als PDF met toegankelijkheid met Aspose.Words
 
 Als je **document als PDF wilt opslaan** terwijl je voldoet aan de PDF/UA-toegankelijkheidsnormen, laat deze gids je precies zien hoe. Je leert een toegankelijke PDF te genereren vanuit een Word‑bestand in Python, met de ingebouwde functies van Aspose.Words.
@@ -202,8 +198,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Genereer toegankelijke PDF met Python – Complete stap‑voor‑stap gids](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
 - [Hoe Word exporteren naar PDF en een toegankelijke PDF/UA genereren](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
 - [PDF maken vanuit Word‑document in Python – Stap‑voor‑stap gids](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

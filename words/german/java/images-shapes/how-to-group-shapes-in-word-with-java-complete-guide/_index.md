@@ -53,10 +53,6 @@ title: Wie man Formen in Word mit Java gruppiert – vollständige Anleitung
 url: /de/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So gruppieren Sie Formen in Word mit Java – vollständige Anleitung
 
 Wenn Sie **Formen in Word** programmgesteuert **gruppieren** müssen, bietet Ihnen dieses Tutorial eine sofort einsatzbereite Lösung. Sie sehen, wie Sie **ein Rechteck hinzufügen**, seine Größe anpassen, Formabmessungen festlegen und schließlich eine DOCX‑Datei speichern, die ein gruppiertes Rechteck und eine Ellipse enthält.
@@ -236,7 +232,6 @@ Sie wissen jetzt, wie Sie **group shapes in Word** mit Java **gruppieren**, wie 
 
 Fühlen Sie sich frei zu experimentieren, den **rectangle shape code** anzupassen und Ihre Ergebnisse zu teilen
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -244,8 +239,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Word‑Dokument mit Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Rechteckform in Word mit Java erstellen – Vollständige Anleitung](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
 - [Gruppenform in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

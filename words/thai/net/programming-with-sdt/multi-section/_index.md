@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หลายส่วน
 
 ## การแนะนำ
@@ -109,8 +103,6 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ### ฉันสามารถรับความช่วยเหลือเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ .NET ได้จากที่ใด
 หากต้องการความช่วยเหลือเพิ่มเติม คุณสามารถเยี่ยมชม [ฟอรั่มสนับสนุน Aspose.Words](https://forum-aspose.com/c/words/8).
 
-
-
 ### ตัวอย่างซอร์สโค้ดสำหรับ Multi Section โดยใช้ Aspose.Words สำหรับ .NET 
 
 ```csharp
@@ -124,14 +116,3 @@ foreach (StructuredDocumentTagRangeStart tag in tags)
 ```
 
 เสร็จเรียบร้อย! คุณได้เรียกค้นและประมวลผลแท็กเอกสารที่มีโครงสร้างหลายส่วนในเอกสาร Word ของคุณสำเร็จแล้วโดยใช้ Aspose.Words สำหรับ .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

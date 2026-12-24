@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování textu s možností ukládání textu
 
 Výukové programy Aspose.Words pro .NET vás provedou různými funkcemi a využitím knihovny v kontextu manipulace s dokumenty Word. Jeden z výukových programů se zaměřuje na zpracování textu s možnostmi ukládání TXT a ukazuje vám, jak generovat textové soubory z dokumentů Word a zároveň zachovat formátování a strukturu obsahu. Naučíte se, jak používat různé dostupné možnosti k přizpůsobení převodu dokumentů do textových souborů, například určení oddělovače sloupců a správa bílých mezer.
@@ -42,13 +36,3 @@ Díky těmto tutoriálům budete schopni plně využít funkce Aspose.Words pro 
 | [Jak exportovat LaTeX z Wordu – Kompletní průvodce exportem LaTeXu](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | Naučte se, jak pomocí Aspose.Words pro .NET exportovat dokumenty Word do formátu LaTeX pomocí podrobného průvodce. |
 | [Uložení docx jako txt – Kompletní průvodce exportem rovnic Word do LaTeXu](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | Naučte se, jak převést soubory DOCX na TXT a exportovat rovnice Word do formátu LaTeX pomocí Aspose.Words pro .NET. |
 | [Uložení docx jako txt – Export matematiky do LaTeXu s Aspose.Words](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | Naučte se, jak uložit soubor DOCX jako TXT a exportovat rovnice do LaTeXu pomocí Aspose.Words pro .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

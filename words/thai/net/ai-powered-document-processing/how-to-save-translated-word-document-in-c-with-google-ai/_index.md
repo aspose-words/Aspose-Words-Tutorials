@@ -36,10 +36,6 @@ title: วิธีบันทึกเอกสาร Word ที่แปล�
 url: /th/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเอกสาร Word ที่แปลแล้วใน C# ด้วย Google AI
 
 หากคุณต้องการ **บันทึกเอกสาร Word ที่แปลแล้ว** อย่างอัตโนมัติ คู่มือนี้จะแสดงขั้นตอนอย่างละเอียด คุณจะโหลดไฟล์ .docx ที่มีอยู่ ส่งข้อความของย่อหน้าต่างๆ ไปยังบริการแปลด้วย AI ของ Google แทนที่เนื้อหาเดิม และสุดท้าย **บันทึกเอกสาร Word ที่แปลแล้ว** ลงดิสก์
@@ -279,8 +275,3 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 - [วิธีบันทึกเอกสาร Word ด้วย SDT โดยใช้ Aspose.Words ใน C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
 - [แทรกวันที่หัวเรื่องแบบไดนามิกในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
 - [เพิ่มลายน้ำข้อความในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

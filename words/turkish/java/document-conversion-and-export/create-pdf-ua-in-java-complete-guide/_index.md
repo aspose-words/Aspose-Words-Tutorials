@@ -69,10 +69,6 @@ title: Java'da Word'ı PDF'ye dönüştürme ve PDF UA oluşturma
 url: /tr/java/document-conversion-and-export/create-pdf-ua-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PDF'ye dönüştürme ve Java'da PDF UA oluşturma
 
 Word belgesini PDF'ye dönüştürürken PDF/UA 1.0 erişilebilirliğini garanti etmek düşündüğünüzden daha kolay. Bu rehberde Aspose.Words for Java kullanarak **convert word to pdf**, **save docx as pdf**, ve **generate accessible pdf** dosyalarını sadece birkaç satır kodla oluşturacaksınız. Sonunda **how to set compliance**'i doğru şekilde ayarlamayı da öğrenecek ve ortaya çıkan PDF, hükümet sözleşmeleri veya kapsayıcı dijital yayıncılık için gereken sıkı PDF/UA doğrulama kontrollerini geçecektir.
@@ -247,10 +243,3 @@ public class PdfUaGenerator {
 - [Java Geliştiricileri için Word'ten PDF Oluşturma Adım Adım Kılavuzu](/words/java/document-conversion-and-export/create-pdf-from-word-step-by-step-guide-for-java-developers/)
 - [Aspose Words ile Word'ü PDF Olarak Kaydetme Adım Adım Java Kılavuzu](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
 - [Java'da Docx'i PDF'ye Dönüştürme Adım Adım Kılavuzu](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

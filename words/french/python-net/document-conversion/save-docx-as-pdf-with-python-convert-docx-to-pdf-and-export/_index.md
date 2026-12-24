@@ -32,10 +32,6 @@ title: Enregistrer un docx en pdf avec Python – convertir docx en pdf et expor
 url: /fr/python/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # enregistrer docx en pdf – Guide complet Python
 
 Vous vous êtes déjà demandé **comment enregistrer docx en pdf** sans perdre ces formes flottantes compliquées ? Peut‑être avez‑vous essayé un copier‑coller rapide et vous êtes retrouvé avec un PDF illisible, ou le vérificateur d’accessibilité s’est mis à crier. Vous n’êtes pas le seul à rencontrer ce problème.  
@@ -188,8 +184,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment enregistrer un document en pdf avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Créer un PDF accessible à partir de DOCX – Guide complet](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
 - [Comment convertir Word en PDF avec Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

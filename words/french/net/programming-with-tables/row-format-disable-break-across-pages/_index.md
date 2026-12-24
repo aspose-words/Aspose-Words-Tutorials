@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format de ligne Désactiver le saut de page
 
 ## Introduction
@@ -93,14 +87,3 @@ Vous pouvez vérifier si une ligne permet une répartition sur plusieurs pages e
 
 ### Existe-t-il un moyen d’appliquer ce paramètre à tous les tableaux d’un document ?  
 Oui, vous pouvez parcourir tous les tableaux du document et appliquer ce paramètre à chacun d'eux.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

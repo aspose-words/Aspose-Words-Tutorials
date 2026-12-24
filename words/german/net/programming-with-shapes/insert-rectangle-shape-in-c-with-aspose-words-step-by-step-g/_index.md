@@ -65,10 +65,6 @@ title: Rechteckform in C# mit Aspose.Words einfügen – Schritt‑für‑Schrit
 url: /de/net/programming-with-shapes/insert-rectangle-shape-in-c-with-aspose-words-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteckform in C# mit Aspose.Words – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **eine Rechteckform** in ein Word‑Dokument aus C# einfügen müssen, zeigt Ihnen dieses Handbuch genau, wie das geht. Sie sehen, wie Sie die Füllfarbe festlegen, die Form ausblenden, sodass sie im endgültigen Layout nicht erscheint, und die Datei speichern – alles mit nur wenigen Code‑Zeilen.
@@ -278,8 +274,3 @@ Passen Sie den Code gerne an Ihr eigenes Projekt an und teilen Sie uns in den Ko
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Handbuch gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Gruppenform in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Δημιουργήστε ένα κενό έγγραφο Word και πρ�
 url: /el/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε ένα κενό έγγραφο Word και προσθέστε ένα σχήμα ορθογωνίου
 
 Αν χρειάζεστε **να δημιουργήσετε ένα κενό έγγραφο Word**, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με το Aspose.Words for .NET. Θα μάθετε επίσης **πώς να εισάγετε σχήμα**—συγκεκριμένα ένα ορθογώνιο—και **να κρύψετε το σχήμα** ώστε να μην επηρεάζει τη διάταξη.
@@ -196,8 +192,3 @@ class Program
 - [Δημιουργία εγγράφου Word – Πώς να προσθέσετε σχήμα ορθογωνίου και σκιά](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
 - [Δημιουργία ομαδικού σχήματος σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Δημιουργία κενού εγγράφου Word με κρυφό σχήμα έλλειψης – Πλήρης οδηγός C#](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: How to save PDF and convert DOCX to Markdown
 url: /python/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save PDF and convert DOCX to Markdown
 
 If you need to **how to save PDF** from a Word document while also converting the same file to Markdown, this guide shows you a complete, end‑to‑end solution. You’ll learn how to recover a corrupted DOCX, export embedded Office Math as LaTeX, and tag floating shapes as inline elements—all with a few lines of Python code.
@@ -178,15 +174,8 @@ You now know **how to save PDF** from a Word document, how to **convert DOCX to 
 
 Next, explore related topics such as **batch processing multiple DOCX files**, **embedding custom fonts in PDFs**, or **using the Aspose.Words Cloud API** for server‑less conversions. Experiment with the options shown here to fine‑tune output for your specific workflow. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

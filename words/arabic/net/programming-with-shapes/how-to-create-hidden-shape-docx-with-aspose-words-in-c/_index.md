@@ -35,10 +35,6 @@ title: كيفية إنشاء شكل مخفي في ملف docx باستخدام
 url: /ar/net/programming-with-shapes/how-to-create-hidden-shape-docx-with-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند docx يحتوي على شكل مخفي باستخدام Aspose.Words في C#
 
 إذا كنت بحاجة إلى **إنشاء مستند docx يحتوي على شكل مخفي** برمجيًا، فإن هذا الدليل يوضح الخطوات الدقيقة باستخدام Aspose.Words for .NET. سترى كيفية **تعيين لون تعبئة الشكل** بحيث يكون الشكل مرئيًا أثناء التحرير، ثم **إخفاء الشكل في مستند Word** بحيث لا يراه المستخدم النهائي إلا إذا تم عرض الكائنات المخفية.
@@ -164,8 +160,3 @@ class Program
 
 - [إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

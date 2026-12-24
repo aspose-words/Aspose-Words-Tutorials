@@ -7,23 +7,11 @@ keywords: [Aspose.Words for .NET, insert check box, check box form field, .NET D
 url: /net/add-content-using-documentbuilder/insert-check-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте поле формы с флажком в документ Word с помощью Aspose.Words
 Этот учебник показывает, как создать новый документ Word и использовать DocumentBuilder из Aspose.Words for .NET для вставки поля формы с флажком. Следуя инструкциям, вы увидите точный код, необходимый для добавления интерактивного элемента, а затем сохраните документ в файл. Это быстрый способ программно создавать простые Word‑файлы с поддержкой форм.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/add-content-using-documentbuilder/insert-check-box" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -61,12 +49,3 @@ A: Сначала загрузите документ (например, `Docume
 
 **Q: Как прочитать состояние вставленного флажка после сохранения документа?**
 A: Получите поле формы через `doc.Range.FormFields["CheckBox"]` и проверьте его свойство `Checked`, чтобы увидеть, отмечено ли оно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Δημιουργία Περίληψης Εγγράφου σε C# – Πλ
 url: /el/net/ai-powered-document-processing/create-document-summary-in-c-complete-openai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Περίληψης Εγγράφου σε C# – Πλήρης Οδηγός OpenAI
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε περίληψη εγγράφου** από ένα τεράστιο αρχείο Word χωρίς να χρειαστεί μια όλη νύχτα hackathon; Δεν είστε οι μόνοι. Είτε χρειάζεστε μια γρήγορη ενημέρωση για έναν πελάτη είτε μια αυτοματοποιημένη σύνοψη για μια αλυσίδα αναφορών, η μετατροπή ενός `.docx` σε ένα σύντομο κείμενο είναι ένα συχνό πρόβλημα.
@@ -306,8 +302,3 @@ class Program
 - [Αποθήκευση Εγγράφου ως TXT – Πλήρης Οδηγός C# για τη Μετατροπή DOCX σε Απλό Κείμενο](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
 - [Αποθήκευση Εγγράφου ως Txt – Εξαγωγή Μαθηματικών Word σε LaTeX σε C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
 - [Δημιουργία Νέου Εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

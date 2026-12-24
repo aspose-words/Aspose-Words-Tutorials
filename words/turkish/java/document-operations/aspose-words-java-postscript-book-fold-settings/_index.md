@@ -11,12 +11,6 @@ url: /tr/java/document-operations/aspose-words-java-postscript-book-fold-setting
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PostScript'e Kitap Katlama Ayarlarıyla Java'da Dönüştür
 
 Aspose.Words for Java kullanarak **Word'ü PostScript'e** zahmetsizce dönüştürmeyi ve profesyonel görünümlü kitapçıklar oluşturmayı keşfedin. Bu adım‑adım kılavuz, Java ortamınızı kurmanız, gerekli kaydetme seçeneklerini yapılandırmanız ve yüksek kaliteli çıktı için kitap katlama baskı ayarlarını uygulamanız konusunda size rehberlik eder.
@@ -224,11 +218,3 @@ C: Ayar bölüm bazında uygulanır; her bölümün kitapçık sayfalama için d
 **Son Güncelleme:** 2026-02-06  
 **Test Edilen Versiyon:** Aspose.Words 25.3 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

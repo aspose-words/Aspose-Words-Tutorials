@@ -24,15 +24,6 @@ title: Zapisz dokument jako PDF przy użyciu Aspose.Words – Kompletny przewodn
 url: /pl/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument jako PDF przy użyciu Aspose.Words – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **zapisania dokumentu jako PDF**, ale nie byłeś pewien, jak zachować wszystkie czcionki? Nie jesteś sam. W wielu projektach korporacyjnych otrzymywane pliki Word odwołują się do czcionek, które po prostu nie są zainstalowane na serwerze, a konwersja cicho je zamienia.
@@ -235,8 +226,3 @@ Właśnie przeszliśmy przez **workflow zapisu dokumentu jako PDF**, który nie 
 Podsumowując w jednym zdaniu: *Wczytaj plik Word, dołącz kolekcję ostrzeżeń, zapisz jako PDF, a następnie przeiteruj ostrzeżenia, aby zalogować podmiany czcionek.*  
 
 Jeśli chcesz **konwertować Word do PDF** w innych kontekstach, rozważ zaawansowane opcje Aspose.Words, takie jak `PdfSaveOptions` do kompresji obrazów, zgodności PDF/A czy podpisów cyfrowych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

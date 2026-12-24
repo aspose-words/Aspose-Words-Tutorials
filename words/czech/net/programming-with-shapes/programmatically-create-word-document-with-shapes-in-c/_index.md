@@ -47,10 +47,6 @@ title: Programově vytvořit Word dokument s tvary v C#
 url: /cs/net/programming-with-shapes/programmatically-create-word-document-with-shapes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programaticky vytvořit Word dokument s tvary v C#
 
 Pokud potřebujete **programaticky vytvořit Word dokument**, který obsahuje vlastní grafiku, tento průvodce vám ukáže, jak to provést pomocí Aspose.Words pro .NET. Naučíte se vložit obdélníkový tvar, přidat další tvary, seskupit je a nakonec zapsat tvary do Wordu – vše během několika řádků C#.
@@ -172,8 +168,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Word dokument – vložit obdélníkový tvar a stín v C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
 - [Vytvořit Word dokument programaticky a seskupit tvary v C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programaticky vytvořit Word dokument se skupinovým tvarem](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

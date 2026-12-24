@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج المستندات ومقارنتها
 
 ## مقدمة لدمج المستندات ومقارنتها باستخدام Aspose.Words
@@ -48,13 +42,3 @@
 أمّن مستنداتك بحماية متقدمة باستخدام Aspose.Words لـ Python. تعلّم كيفية إضافة كلمات مرور، وتشفير المحتوى، وتطبيق التوقيعات الرقمية، والمزيد.
 ### [إدارة التوقيعات الرقمية والمصداقية](./manage-digital-signatures/)
 تعلّم كيفية إدارة التوقيعات الرقمية وضمان صحة المستندات باستخدام Aspose.Words للغة بايثون. دليل خطوة بخطوة مع الكود المصدري.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

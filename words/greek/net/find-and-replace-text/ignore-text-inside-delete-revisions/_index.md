@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αγνόηση κειμένου μέσα σε διαγραφή αναθεωρήσεων
 
 ## Εισαγωγή
@@ -93,15 +87,3 @@ Console.WriteLine(doc.GetText());
 
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Words για .NET;
 Μπορείτε να εξερευνήσετε την ολοκληρωμένη τεκμηρίωση και να λάβετε υποστήριξη από την κοινότητα Aspose.Words for .NET στη διεύθυνση [Φόρουμ Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

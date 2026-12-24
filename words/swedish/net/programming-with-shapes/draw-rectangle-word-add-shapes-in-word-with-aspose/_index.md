@@ -36,10 +36,6 @@ title: rita rektangel i Word – Lägg till former i Word med Aspose
 url: /sv/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # draw rectangle word – Komplett guide för att lägga till former i Word
 
 Har du någonsin undrat hur man **draw rectangle word** dokument utan att öppna UI varje gång? Du är inte ensam. Många utvecklare behöver generera Word‑filer i farten, och det enklaste sättet är att låta ett bibliotek göra det tunga arbetet. I den här handledningen visar vi exakt **how to add shapes**—specifikt en rektangel och en linje—med Aspose.Words för .NET, och vi håller fokus på frasen *draw rectangle word* så att du aldrig går vilse.
@@ -210,8 +206,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Skapa rektangel‑form i Word med Aspose.Words – Steg‑för‑steg‑guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
 - [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/insert-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

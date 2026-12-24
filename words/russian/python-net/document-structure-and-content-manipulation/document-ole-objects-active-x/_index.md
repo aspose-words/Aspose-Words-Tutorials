@@ -7,17 +7,9 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Внедрение объектов OLE и элементов управления ActiveX в документы Word
 
-
 В сегодняшнюю цифровую эпоху создание насыщенных и интерактивных документов имеет решающее значение для эффективной коммуникации. Aspose.Words для Python предоставляет мощный набор инструментов, который позволяет вам встраивать объекты OLE (Object Linking and Embedding) и элементы управления ActiveX непосредственно в ваши документы Word. Эта функция открывает целый мир возможностей, позволяя вам создавать документы со встроенными электронными таблицами, диаграммами, мультимедиа и многим другим. В этом руководстве мы проведем вас через процесс встраивания объектов OLE и элементов управления ActiveX с помощью Aspose.Words для Python.
-
 
 ## Начало работы с Aspose.Words для Python
 
@@ -78,14 +70,3 @@ doc.save(ARTIFACTS_DIR + "WorkingWithOleObjectsAndActiveX.insert_ole_object.docx
 ## Заключение
 
 Внедрение объектов OLE и элементов управления ActiveX с помощью Aspose.Words для Python открывает целый мир возможностей для создания динамических и интерактивных документов Word. Независимо от того, хотите ли вы встроить электронные таблицы, мультимедиа или интерактивные формы, эта функция позволяет вам эффективно доносить свои идеи.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

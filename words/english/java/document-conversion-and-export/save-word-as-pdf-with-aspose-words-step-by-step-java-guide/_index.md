@@ -22,10 +22,6 @@ title: Save Word as PDF with Aspose.Words – Step‑by‑Step Java Guide
 url: /java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Word as PDF with Aspose.Words – Complete Java Tutorial
 
 Ever needed to **save word as pdf** but weren't sure which API call would keep your layout intact? You're not alone. Many developers hit a snag when their DOCX contains floating images or text boxes, and the default conversion either drops those shapes or misplaces them.  
@@ -204,8 +200,3 @@ We’ve just demonstrated a complete, production‑ready way to **save word as p
 Feel free to experiment: swap `BLOCK` for `INLINE`, enable PDF/A compliance, or batch‑process a folder of Word files. The same pattern scales effortlessly.
 
 Got questions about other Aspose.Words features—like preserving hyperlinks or embedding fonts? Drop a comment, and we’ll dive deeper together. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

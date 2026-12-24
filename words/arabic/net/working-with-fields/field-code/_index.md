@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رمز الحقل
 
 ## مقدمة
@@ -124,14 +118,3 @@ foreach(Field field in doc.Range.Fields)
 ### أين يمكنني الحصول على مزيد من المعلومات حول Aspose.Words؟
 
 للحصول على وثائق مفصلة، ودروس تعليمية، ودعم، قم بزيارة [توثيق Aspose.Words](https://reference.aspose.com/words/net/)، [صفحة التحميل](https://releases.aspose.com/words/net/)، أو [منتدى الدعم](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

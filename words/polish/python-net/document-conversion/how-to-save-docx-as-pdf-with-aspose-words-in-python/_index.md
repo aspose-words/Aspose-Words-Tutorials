@@ -33,10 +33,6 @@ title: Jak zapisać plik docx jako pdf przy użyciu Aspose.Words w Pythonie
 url: /pl/python/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać docx jako pdf przy użyciu Aspose.Words w Pythonie
 
 Jeśli potrzebujesz **zapisać docx jako pdf** programowo, Aspose.Words for Python ułatwia to zadanie. Ten samouczek pokazuje dokładnie, jak **konwertować Word na pdf**, dając kontrolę nad obsługą kształtów pływających, jakością obrazów i innymi niuansami konwersji.
@@ -208,8 +204,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zapisz docx jako pdf przy użyciu Aspose.Words – Kompletny przewodnik Java](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [zapisz docx jako pdf przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
 - [Jak zapisać dokument jako pdf przy użyciu Aspose.Words dla Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /hi/java/document-manipulation/cloning-and-combining-documents/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words for Java के साथ कई Word फ़ाइलों को मिलाएँ
 
 ## Aspose.Words for Java में क्लोनिंग और दस्तावेज़ संयोजन का परिचय
@@ -142,11 +136,3 @@ Aspose.Words for Java के साथ कई Word फ़ाइलों को 
 **अंतिम अद्यतन:** 2026-01-01  
 **परीक्षित संस्करण:** Aspose.Words for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

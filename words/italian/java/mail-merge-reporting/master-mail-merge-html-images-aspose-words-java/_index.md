@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la stampa unione con HTML e immagini utilizzando Aspose.Words per Java
 
 ## Introduzione
@@ -235,13 +228,3 @@ Hai ora scoperto come sfruttare Aspose.Words per Java per eseguire operazioni av
 - **Supporto**: [Supporto del forum Aspose](https://forum.aspose.com/c/words/10)
 
 Seguendo questa guida, sarai pronto a utilizzare Aspose.Words per Java nei tuoi progetti di stampa unione, il che ti consentirà di creare documenti avanzati e dinamici con facilità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

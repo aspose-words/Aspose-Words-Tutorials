@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiff oldaltartomány lekérése
 
 ## Bevezetés
@@ -114,14 +108,3 @@ Igen, az Aspose.Words segítségével jegyzeteket vagy vízjeleket adhatsz a Wor
 ### Milyen más képformátumokat támogat az Aspose.Words for .NET?
 
 Az Aspose.Words for .NET számos képformátumot támogat, beleértve a PNG, JPEG, BMP és GIF fájlokat. A kívánt formátumot a `ImageSaveOptions`.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

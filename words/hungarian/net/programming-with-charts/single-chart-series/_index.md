@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyetlen diagramsorozat testreszabása egy diagramban
 
 ## Bevezetés
@@ -130,14 +124,3 @@ Abszolút! Az Aspose.Words különféle diagramtípusokat támogat, például s�
 
 ### Hol találok további dokumentációt?
 Nézd meg a [dokumentáció](https://reference.aspose.com/words/net/) részletesebb útmutatókért és példákért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Cara menerjemahkan docx ke bahasa Prancis dengan Aspose.Words AI
 url: /id/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-aspose-words-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menerjemahkan docx ke Prancis dengan Aspose.Words AI
 
 Jika Anda perlu **menerjemahkan docx ke Prancis**, tutorial ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara menerjemahkan dokumen Word, mengonversi bahasa Inggris ke bahasa Prancis, dan menerjemahkan seluruh dokumen hanya dengan beberapa baris kode C#.
@@ -208,8 +204,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menerjemahkan DOCX ke Prancis dan mengotomatisasi terjemahan dokumen](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
 - [Buat dokumen Word kosong dan terjemahkan ke Prancis](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
 - [Cara menerjemahkan docx ke Prancis dengan AI dalam C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak uložit docx jako txt – převést docx, extrahovat LaTeX
 url: /cs/net/basic-conversions/how-to-save-docx-as-txt-convert-docx-extract-latex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak uložit docx jako txt – kompletní průvodce v C#
 
 Už jste se někdy zamýšleli, **jak uložit docx** soubory jako prostý text a přitom zachovat vložené rovnice ve formátu LaTeX? Nejste jediní. Mnoho vývojářů narazí na problém, když potřebují rychlý programový způsob, jak převést Word dokument na soubor `.txt` **a** zachovat matematické značky pro další zpracování.  
@@ -131,8 +127,3 @@ license.SetLicense(@"YOUR_DIRECTORY\Aspose.Words.lic");
 ```
 
 Umístěte tento
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

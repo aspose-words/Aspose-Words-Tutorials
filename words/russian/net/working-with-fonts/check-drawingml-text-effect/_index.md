@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверьте текстовый эффект DrawingML
 
 ## Введение
@@ -90,7 +84,6 @@ Console.WriteLine(runFont.HasDmlEffect(TextDmlEffect.Fill));
 
 Поздравляем! Вы только что узнали, как проверять текстовые эффекты DrawingML в документах Word с помощью Aspose.Words for .NET. Эта мощная функция позволяет программно обнаруживать и управлять сложным форматированием текста, предоставляя вам больший контроль над задачами обработки документов.
 
-
 ## Часто задаваемые вопросы
 
 ### Что такое текстовый эффект DrawingML?
@@ -107,14 +100,3 @@ Console.WriteLine(runFont.HasDmlEffect(TextDmlEffect.Fill));
 
 ### Где я могу найти дополнительную документацию по Aspose.Words для .NET?
 Подробную документацию вы можете найти на [Страница документации Aspose.Words для .NET](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

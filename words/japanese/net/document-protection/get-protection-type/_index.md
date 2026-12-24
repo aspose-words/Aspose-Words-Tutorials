@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書の保護タイプを取得する
 
 ## 導入
@@ -93,14 +87,3 @@ Aspose.Words は、NoProtection、ReadOnly、AllowOnlyRevisions、AllowOnlyComme
 
 ### Aspose.Words は .NET Core と互換性がありますか?
 はい、Aspose.Words は .NET Framework と .NET Core の両方と互換性があります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

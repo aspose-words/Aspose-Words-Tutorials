@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar criptografado no documento do Word
 
 ## Introdução
@@ -78,15 +72,3 @@ Sim, o Aspose.Words oferece várias opções para criptografar documentos, inclu
 
 ### Existe um limite para o tamanho do documento que pode ser criptografado?
 Não, o Aspose.Words pode lidar com documentos de qualquer tamanho, sujeito às limitações de memória do seu sistema.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

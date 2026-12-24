@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegmező-sorozat ellenőrzése Wordben
 
 ## Bevezetés
@@ -160,14 +154,3 @@ Igen, az egyes szövegdobozokban lévő szöveget külön-külön formázhatja, 
 
 ### Hol találok további forrásokat a szövegdobozokkal való munkáról az Aspose.Words-ben?
 További információkért tekintse meg a [Aspose.Words dokumentáció](https://reference.aspose.com/words/net/) és [támogatási fórum](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

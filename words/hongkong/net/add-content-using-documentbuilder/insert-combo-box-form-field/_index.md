@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 文件中插入組合方塊表單網域
 
 ## 介紹
@@ -127,14 +121,3 @@ Aspose.Words for .NET 是一個強大的程式庫，可讓開發人員以程式�
 
 ### 在哪裡可以找到更多文件？  
 您可以找到有關 [Aspose.Words 文件頁面](https://reference。aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

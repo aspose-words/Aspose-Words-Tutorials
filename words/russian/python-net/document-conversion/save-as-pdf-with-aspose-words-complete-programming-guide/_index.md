@@ -52,10 +52,6 @@ title: Сохранение в PDF с помощью Aspose.Words – Полн�
 url: /ru/python/document-conversion/save-as-pdf-with-aspose-words-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить как PDF с Aspose.Words – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **save as PDF** из документа Word, но вы беспокоитесь о доступности или о том, что потеряются сложные уравнения? Вы не одиноки. В этом руководстве мы пройдем реальный сценарий: загрузка потенциально повреждённого *.docx*, конвертация его в доступный PDF, преобразование того же файла в Markdown с **export equations latex**, и даже добавление пользовательской формы с тенью в конечный PDF.  
@@ -256,8 +252,3 @@ print("All tasks completed successfully.")
 - [Как экспортировать LaTeX из Word: конвертировать DOCX в Markdown и сохранить как PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
 - [Как сохранить документ как PDF с Aspose.Words для Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
 - [Сохранить docx как PDF с Aspose.Words – Полное руководство по C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

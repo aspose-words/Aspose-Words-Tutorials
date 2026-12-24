@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得表格位置
 
 ## 介紹
@@ -110,14 +104,3 @@ Aspose.Words for .NET 是一個強大的文件處理庫，使開發人員能夠�
 ### 有試用版嗎？
 
 是的，你可以得到 [免費試用](https://releases.aspose.com/) 或 [臨時執照](https://purchase.aspose.com/temporary-license/) 嘗試 Aspose.Words for .NET。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

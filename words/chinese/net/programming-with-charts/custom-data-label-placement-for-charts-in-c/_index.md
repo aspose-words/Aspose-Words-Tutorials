@@ -33,10 +33,6 @@ title: C# 图表的自定义数据标签放置
 url: /zh/net/programming-with-charts/custom-data-label-placement-for-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的自定义数据标签位置
 
 **Custom Data‑Label Placement for Charts** 让您能够精确控制 Word 文档中图表上每个标签的显示位置。在本教程中，您将学习如何使用 C# 和 Aspose.Words 图表 API 将每个切片的所有数据标签居中。
@@ -214,8 +210,3 @@ class Program
 - [自定义图表数据标签](/words/english/net/programming-with-charts/chart-data-label/)
 - [格式化图表中数据标签的数字](/words/english/net/programming-with-charts/format-number-of-data-label/)
 - [图表数据标签](/words/german/net/programming-with-charts/chart-data-label/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

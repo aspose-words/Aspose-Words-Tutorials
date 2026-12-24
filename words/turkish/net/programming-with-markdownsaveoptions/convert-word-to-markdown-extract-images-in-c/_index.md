@@ -23,14 +23,6 @@ title: Word'ü Markdown'a Dönüştür – C#'ta Görselleri Çıkar
 url: /tr/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extract-images-in-c/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown'a Dönüştür – Görselleri C# ile Çıkar
 
 Her zaman **Word'ü Markdown'a dönüştürürken** bir `.docx` dosyasındaki tüm resimleri çıkarmak ister misiniz? Tek başınıza değilsiniz. Bir sözleşme, bir blog gönderisi ya da teknik bir spesifikasyon gibi Word'de hazırlanmış bir içeriğin temiz bir markdown sürümüne ihtiyacınız olduğunda birçok geliştirici takılıp kalıyor. İyi haber? Aspose.Words for .NET ile bunu birkaç satır kodla yapabilirsiniz ve sonuç olarak bir markdown dosyası *artı* orijinal görsellerin bulunduğu bir klasör elde edersiniz.
@@ -214,8 +206,3 @@ Bu çözüm, 50 satırın altında C# kodu ile tamamlanır.
 Denemeler yapmaktan çekinmeyin—geri çağırma mantığını değiştirin, kaydetme seçeneklerini ayarlayın veya bu kodu daha büyük bir belge‑akışına entegre edin. İmkanlar sınırsız ve artık **Word'den markdown üretme** projeleriniz için sağlam bir temele sahipsiniz.
 
 İyi kodlamalar, markdown'ınız her zaman temiz, görselleriniz ise her zaman bulunur olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

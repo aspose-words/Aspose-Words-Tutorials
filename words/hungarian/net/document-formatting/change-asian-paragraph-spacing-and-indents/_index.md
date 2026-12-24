@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ázsiai bekezdések térközének és behúzásainak módosítása Word dokumentumban
 
 ## Bevezetés
@@ -115,15 +109,3 @@ Természetesen! Végigmehetsz dokumentumok egy gyűjteményén, és programozott
 
 ### Mi van, ha problémákba ütközöm vagy kérdéseim vannak?
 Ha bármilyen problémába ütközik, vagy további kérdései vannak, a [Aspose.Words támogatói fórum](https://forum.aspose.com/c/words/8) remek hely a segítségkérésre.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

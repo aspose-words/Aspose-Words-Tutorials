@@ -35,10 +35,6 @@ title: Skapa Word-dokument i Java – dölj form och sätt fyllningsfärg
 url: /sv/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Word-dokument java – dölja form och ange fyllningsfärg
 
 Om du behöver **create word document java** med programmatisk hantering av former, visar den här handledningen hur du gör. Du kommer att lära dig att infoga en form, ange dess fyllningsfärg och dölja formen i Word med Aspose.Words för Java.
@@ -149,8 +145,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger vidare på t
 
 - [Skapa Word-dokument Java – Lägg till rektangelform med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Skapa gruppform i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

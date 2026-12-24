@@ -33,10 +33,6 @@ title: Word에서 그림 숨기기 – Aspose와 함께하는 단계별 Java 가
 url: /ko/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 그림 숨기기 – Aspose와 함께하는 단계별 Java 가이드
 
 프로그램matically **Word에서 그림을 숨겨야** 할 경우, 이 가이드는 전체 솔루션을 보여줍니다. 이미지 위치를 찾고, hidden 플래그를 적용한 뒤, 업데이트된 파일을 디스크에 저장하는 방법을 확인할 수 있습니다.
@@ -175,8 +171,3 @@ public class HidePictureExample {
 - [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
 - [Show Hide Bookmarked Content In Word Document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
 - [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

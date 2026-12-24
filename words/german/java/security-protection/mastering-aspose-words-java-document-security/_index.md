@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dokumentensicherheit und -optimierung mit Aspose.Words Java meistern
 
 ## Einführung
@@ -215,13 +208,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/DocSaveOptions.CompressMetafiles.docx", saveOpti
 ## Praktische Anwendungen
 1. **Sichere Weitergabe vertraulicher Berichte:** Verwenden Sie einen Kennwortschutz, um sicherzustellen, dass vertrauliche Geschäftsberichte nur von autorisiertem Personal abgerufen werden können.
 2. **Arbeitsabläufe für die gemeinsame Bearbeitung:** Bewahren Sie Laufzetteldaten für nahtlose Dokumentprüfungen und -genehmigungen in Teameinstellungen auf.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

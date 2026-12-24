@@ -49,10 +49,6 @@ title: 워드 문서를 프로그래밍 방식으로 생성하고 ActiveX 버튼
 url: /ko/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로그래밍 방식으로 Word 문서 만들기 및 ActiveX 버튼 추가
 
 If you need to **프로그래밍 방식으로 Word 문서 생성**, this guide walks you through the entire process with Aspose.Words for .NET. You’ll also learn how to **ActiveX 컨트롤 Word 요소 추가** and **ActiveX 커맨드 버튼 삽입** objects in a single, self‑contained example.
@@ -234,8 +230,3 @@ If the button does not show, ensure that Word’s security settings allow Active
 - [Aspose.Words for .NET을 사용하여 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
 - [Aspose.Words를 사용하여 헤더와 푸터가 있는 Word 문서 만들기](/words/english/net/header-footer-formatting/create-header-footer/)
 - [Aspose.Words를 사용하여 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

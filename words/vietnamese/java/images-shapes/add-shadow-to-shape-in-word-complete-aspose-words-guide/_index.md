@@ -21,10 +21,6 @@ title: Thêm bóng cho hình dạng trong Word – Hướng dẫn đầy đủ A
 url: /vi/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm bóng cho hình dạng trong Word – Hướng dẫn đầy đủ Aspose.Words
 
 Bạn đã bao giờ cần **thêm bóng cho hình dạng** trong tài liệu Word nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi *cách thay đổi màu bóng trong Word* khi họ muốn có hiệu ứng hình ảnh thêm.
@@ -241,8 +237,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử áp dụng các màu khác 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ với đồng nghiệp, star repo Aspose.Words, hoặc để lại bình luận với các thử nghiệm của mình. Chúc lập trình vui vẻ!  
 
 ![Hình dạng Word với bóng xanh – ví dụ thêm bóng cho hình dạng](https://example.com/images/shape-shadow.png "ví dụ thêm bóng cho hình dạng")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τροποποίηση μορφοποίησης γραμμής
 
 ## Εισαγωγή
@@ -121,14 +115,3 @@ firstRow.RowFormat.AllowBreakAcrossPages = true;
 
 ### Είναι δυνατή η εφαρμογή διαφορετικής μορφοποίησης σε διαφορετικά μέρη του εγγράφου;
 Απολύτως! Το Aspose.Words για .NET παρέχει εκτεταμένη υποστήριξη για τη μορφοποίηση μεμονωμένων ενοτήτων, παραγράφων και στοιχείων μέσα σε ένα έγγραφο.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

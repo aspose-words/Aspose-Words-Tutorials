@@ -33,10 +33,6 @@ title: Word'ü Markdown'a Dönüştürmek İçin Varlıklar Klasörü Oluştur
 url: /tr/net/programming-with-markdownsaveoptions/create-assets-folder-for-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü Markdown'a Dönüştürürken Assets Klasörü Oluşturma
 
 Word'ü **Markdown'a dönüştürürken** **assets klasörü** oluşturmanız gerektiğini hiç düşündünüz mü? Bir DOCX'ten resimleri çıkarıyorsanız, bu klasörü doğru şekilde ayarlamak sorunsuz bir dönüşümün ilk adımıdır.  
@@ -233,8 +229,3 @@ Herhangi bir sorunla karşılaşırsanız veya geliştirme öneriniz varsa, aşa
 
 - [Word Resimlerini Kaydet – Aspose ile Word'ü Markdown'a Dönüştür](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
 - [C# ile Word'ü Markdown'a Dönüştür – Resim Çıkarma ile Tam Kılavuz](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

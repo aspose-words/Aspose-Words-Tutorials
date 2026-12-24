@@ -7,10 +7,6 @@ weight: 14
 url: /tr/python-net/document-protection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Koruması
 
 Belge koruması, hassas bilgileri korumak ve belge güvenliğini sağlamak için önemlidir. Aspose.Words for Python, belge koruması hakkında kapsamlı eğitimler sunarak geliştiricilerin sağlam güvenlik önlemlerini uygulamasını ve belgelerine erişimi kontrol etmesini sağlar.
@@ -30,9 +26,3 @@ Geliştiriciler, Python için Aspose.Words ile belge korumada ustalaşarak belge
 ## Python ile Belge Koruması
 ### [Python ile Belge Güvenliği - Adım Adım Kılavuz](./document-security-python/)
 Hassas belgelerinizi Python için Aspose.Words ile güvenceye alın! Word dosyalarınıza erişimi programlı olarak şifreleyin, koruyun ve kontrol edin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

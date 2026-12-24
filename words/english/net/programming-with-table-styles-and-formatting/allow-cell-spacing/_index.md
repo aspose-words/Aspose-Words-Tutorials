@@ -7,13 +7,6 @@ weight: 10
 url: /net/programming-with-table-styles-and-formatting/allow-cell-spacing/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allow Cell Spacing
 
 ## Introduction
@@ -139,14 +132,3 @@ Yes, you can download a free trial from [here](https://releases.aspose.com/).
 ### Where can I find more documentation on Aspose.Words for .NET?
 
 You can find comprehensive documentation [here](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání názvu a popisu do tabulky ve Wordu pomocí Aspose.Words
 
 Tato příručka ukazuje, jak vylepšit dokumenty Word přidáním názvu a popisu k tabulkám pomocí Aspose.Words pro .NET. Naučíte se, jak manipulovat s vlastnostmi tabulky v existujícím dokumentu Word, konfigurovat možnosti ukládání pro požadovanou kompatibilitu a zajistit optimalizované formátování pro Word 2016. Ukázkový kód vás provede načtením dokumentu, aktualizací jeho vlastností tabulky a uložením souboru s přesným nastavením konfigurace.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/table-tittle-and-description" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci:
 
 Chcete-li začít s Aspose.Words pro .NET a spustit tento příklad, postupujte podle těchto jednoduchých kroků:
@@ -39,12 +27,3 @@ Chcete-li začít s Aspose.Words pro .NET a spustit tento příklad, postupujte 
 ## Viz také
 [Dokumentace k Aspose.Word pro .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word pro .NET reference](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

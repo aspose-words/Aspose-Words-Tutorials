@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्ड दस्तावेज़ में पैराग्राफ़ फ़ॉर्मेटिंग
 
 ## परिचय
@@ -116,14 +110,3 @@ Word दस्तावेज़ में पैराग्राफ़ को
 
 ### मुझे अधिक विस्तृत दस्तावेज और सहायता कहां मिल सकती है?
 आप विस्तृत दस्तावेज़ तक पहुँच सकते हैं [यहाँ](https://reference.aspose.com/words/net/) और समर्थन मांगें [यहाँ](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

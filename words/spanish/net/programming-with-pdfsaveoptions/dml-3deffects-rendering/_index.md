@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar efectos 3D DML 3D en un documento PDF
 
 ## Introducción
@@ -101,14 +95,3 @@ Si su documento carece de efectos 3D, aún puede convertirlo a PDF, pero las opc
 ### ¿Dónde puedo encontrar documentación más detallada?
 
 Puede encontrar documentación completa [aquí](https://reference.aspose.com/words/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinea-stijlscheidingsteken in Word-document verkrijgen
-
 
 ## Invoering
 
@@ -108,14 +101,3 @@ U kunt ondersteuning krijgen van de [Aspose.Words forum](https://forum.aspose.co
 
 ### Kan ik Aspose.Words gratis gebruiken?
 Aspose.Words biedt een [gratis proefperiode](https://releases.aspose.com/) en biedt ook [tijdelijke licenties](https://purchase.aspose.com/temporary-license/) voor evaluatie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πίνακες και Μορφοποίηση
-
-
 
 ## Εισαγωγή στους πίνακες και τη μορφοποίηση στο Aspose.Words - Εκπαιδευτικά σεμινάρια
 
@@ -48,13 +40,3 @@
 Μάθετε πώς να βελτιστοποιείτε πίνακες για την παρουσίαση δεδομένων σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για Python. Βελτιώστε την αναγνωσιμότητα και την οπτική ελκυστικότητα με βήμα προς βήμα οδηγίες και παραδείγματα πηγαίου κώδικα.
 ### [Στυλ και μορφοποίηση πίνακα εγγράφων](./document-table-styles-formatting/)
 Μάθετε πώς να διαμορφώνετε και να διαμορφώνετε πίνακες εγγράφων χρησιμοποιώντας το Aspose.Words για Python. Δημιουργήστε, προσαρμόστε και εξαγάγετε πίνακες με οδηγούς βήμα προς βήμα και παραδείγματα κώδικα. Βελτιώστε τις παρουσιάσεις των εγγράφων σας σήμερα! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

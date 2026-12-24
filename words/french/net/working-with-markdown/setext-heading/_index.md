@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Titre du texte séquentiel
 
 ## Introduction
@@ -150,14 +144,3 @@ Aspose propose une [essai gratuit](https://releases.aspose.com/) que vous pouvez
 
 ### Où puis-je obtenir de l'aide pour Aspose.Words pour .NET ?
 Vous pouvez obtenir du soutien de la communauté Aspose sur leur [forum d'assistance](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

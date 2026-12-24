@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar documento en Reemplazar
 
 ## Introducción
@@ -177,14 +171,3 @@ Puede obtener ayuda visitando el [Foro de Aspose.Words](https://forum.aspose.com
 
 ### ¿Puedo conservar el formato del documento insertado?
 Sí, el `NodeImporter` La clase le permite especificar cómo se maneja el formato al importar nodos de un documento a otro.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

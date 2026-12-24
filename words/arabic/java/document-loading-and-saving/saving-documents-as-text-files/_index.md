@@ -10,12 +10,6 @@ url: /ar/java/document-loading-and-saving/saving-documents-as-text-files/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملف نص عادي باستخدام Aspose.Words للـ Java
 
 ## مقدمة حول حفظ المستندات كملفات نصية في Aspose.Words للـ Java
@@ -187,11 +181,3 @@ saveOptions.getListIndentation().setCharacter('\t');
 **آخر تحديث:** 2025-12-24  
 **تم الاختبار مع:** Aspose.Words للـ Java 24.12 (الأحدث)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع قوائم المستندات
-
 
 هل أنت مستعد للانغماس في عالم معالجة المستندات بلغة جافا باستخدام Aspose.Words؟ في هذا الدليل الشامل، سنستكشف تعقيدات العمل مع قوائم المستندات باستخدام Aspose.Words لجافا. سنزودك بتعليمات خطوة بخطوة وأمثلة على أكواد المصدر لمساعدتك على الاستفادة القصوى من واجهة برمجة تطبيقات جافا متعددة الاستخدامات هذه. هيا بنا نبدأ!
 
@@ -103,7 +96,6 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 في هذا الدليل الشامل، استكشفنا عالم العمل مع قوائم المستندات باستخدام Aspose.Words لجافا. تعلمت كيفية إنشاء قوائم المستندات وتعديلها واستخراج المعلومات منها، كل ذلك بفضل قوة ومرونة Aspose.Words لجافا. ابدأ بتطبيق هذه التقنيات في مشاريع جافا الخاصة بك اليوم، وحسّن أداء أتمتة مستنداتك.
 
-
 ## الأسئلة الشائعة
 
 ### كيف أضيف نقاطًا إلى قائمة المستندات؟
@@ -120,14 +112,3 @@ for (Paragraph paragraph : (Iterable<Paragraph>) paragraphs) {
 
 ### هل يدعم Aspose.Words for Java العمل مع الجداول في المستندات؟
 نعم، يوفر Aspose.Words for Java دعمًا واسع النطاق للعمل مع الجداول، مما يسمح لك بإنشاء البيانات الجدولية وتعديلها واستخراجها بسهولة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,25 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение границы контура к таблице в Word с помощью Aspose.Words
 
 Aspose.Words для .NET — мощная библиотека для обработки документов Word. В этом примере показано, как форматировать таблицу, применяя контурную границу, центрируя таблицу и добавляя светло-зеленый фон к ячейкам таблицы. Независимо от того, работаете ли вы со сложными документами Word или вам нужен точный контроль над форматированием, Aspose.Words упрощает этот процесс. Улучшайте свои документы Word программно с помощью надежных и настраиваемых функций, предоставляемых этой библиотекой.
 
-
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-table-styles-and-formatting/apply-outline-border" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 
 ### Предпосылки  
@@ -48,12 +35,3 @@ Aspose.Words для .NET — мощная библиотека для обраб
 ## Также см.
 [Документация Aspose.Word для .NET](https://docs.aspose.com/words/net/)
 [Aspose.Word для .NET Ссылки](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

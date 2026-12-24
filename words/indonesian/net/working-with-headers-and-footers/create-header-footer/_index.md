@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Header dan Footer
 
 ## Perkenalan
@@ -196,15 +190,3 @@ Anda dapat menemukan dokumentasi lengkap di [Halaman dokumentasi API Aspose.Word
 ### Apakah ada dukungan yang tersedia untuk Aspose.Words?
 
 Ya, Aspose menawarkan dukungan melalui [forum dukungan](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

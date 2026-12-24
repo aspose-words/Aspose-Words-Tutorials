@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật dữ liệu dấu trang trong tài liệu Word
 
 ## Giới thiệu
@@ -132,14 +126,3 @@ Có, Aspose.Words cung cấp `Remove` phương pháp trên `Bookmarks` bộ sưu
 ### Có giới hạn nào về nội dung đánh dấu không?
 
 Mặc dù bạn có thể chèn văn bản và thậm chí là HTML được định dạng trong dấu trang, nhưng có thể có những hạn chế liên quan đến các đối tượng phức tạp như hình ảnh hoặc bảng. Tham khảo tài liệu để biết thông tin chi tiết cụ thể.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

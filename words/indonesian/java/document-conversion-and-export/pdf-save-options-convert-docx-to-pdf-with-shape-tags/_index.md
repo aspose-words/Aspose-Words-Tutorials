@@ -24,10 +24,6 @@ title: 'opsi penyimpanan PDF: Konversi DOCX ke PDF dengan Tag Bentuk'
 url: /id/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – Mengonversi DOCX ke PDF dan Mengekspor Bentuk sebagai Tag Inline
 
 Pernah bertanya-tanya bagaimana **pdf save options** dapat membantu Anda **convert docx to pdf** sambil menjaga bentuk mengambang tetap rapi? Anda bukan satu-satunya. Banyak pengembang mengalami masalah ketika dokumen Word mereka berisi gambar, kotak teks, atau objek gambar yang melompat setelah konversi.  
@@ -186,8 +182,3 @@ Cobalah, sesuaikan opsi sesuai kebutuhan proyek Anda, dan biarkan pustaka melaku
 ---
 
 ![Diagram yang menggambarkan pdf save options dalam aksi](image.png "diagram pdf save options")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

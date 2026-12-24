@@ -10,12 +10,6 @@ url: /cs/java/document-loading-and-saving/saving-html-documents-with-fixed-layou
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML s pevnou rozlohou pomocí Aspose.Words pro Java
 
 V tomto tutoriálu se dozvíte **jak uložit html** dokumenty s pevnou rozlohou při zachování původního formátování Wordu. Ať už potřebujete **převést Word do HTML**, **exportovat Word HTML** pro prohlížení na webu, nebo jednoduše **uložit dokument jako html** pro archivaci, níže uvedené kroky vás provedou celým procesem pomocí Aspose.Words pro Java.
@@ -114,11 +108,3 @@ Nyní víte **jak uložit html** dokumenty s pevnou rozlohou pomocí Aspose.Word
 **Last Updated:** 2025-12-27  
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

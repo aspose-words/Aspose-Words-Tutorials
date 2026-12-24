@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement de documents au format OOXML dans Aspose.Words pour Java
-
 
 ## Introduction à l'enregistrement de documents au format OOXML dans Aspose.Words pour Java
 
@@ -185,14 +178,3 @@ Oui, vous pouvez définir des propriétés personnalisées pour un document avan
 ### Quel est le niveau de compression par défaut lors de l'enregistrement d'un document au format OOXML ?
 
 Le niveau de compression par défaut lors de l'enregistrement d'un document au format OOXML à l'aide d'Aspose.Words pour Java est `NORMAL`. Vous pouvez modifier le niveau de compression pour `SUPER_FAST` ou `MAXIMUM` selon les besoins.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

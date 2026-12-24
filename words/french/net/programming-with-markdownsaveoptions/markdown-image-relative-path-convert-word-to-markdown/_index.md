@@ -25,10 +25,6 @@ title: Chemin relatif d’image markdown – Convertir Word en Markdown
 url: /fr/net/programming-with-markdownsaveoptions/markdown-image-relative-path-convert-word-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chemin d'image markdown relatif – Convertir Word en Markdown
 
 Vous avez déjà eu besoin d'un **chemin d'image markdown relatif** pendant que vous **convertissez Word en markdown** ? Vous n'êtes pas seul. La plupart des développeurs rencontrent un problème lorsque le Markdown généré pointe vers des images dans un dossier plat, rompant la structure de liens relatifs que vous attendez dans un site statique ou un dépôt GitHub.
@@ -200,8 +196,3 @@ Vous disposez maintenant d’un programme C# entièrement fonctionnel qui **conv
 Prochaines étapes ? Essayez d’alimenter le markdown généré dans un générateur de site statique comme Hugo ou Jekyll, ou expérimentez avec le rappel pour intégrer directement les images en chaînes Base64. Si vous rencontrez des cas particuliers—par ex. des images SVG ou des fichiers très volumineux—revenez au tableau « Pièges courants » ; un petit ajustement résout généralement le problème.
 
 Bon codage, et que votre markdown pointe toujours vers le bon dossier !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

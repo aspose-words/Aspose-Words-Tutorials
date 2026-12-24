@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Revisions trong Aspose.Words cho Java
-
 
 Nếu bạn là một nhà phát triển Java muốn làm việc với các tài liệu và cần triển khai các điều khiển sửa đổi, Aspose.Words for Java cung cấp một bộ công cụ mạnh mẽ giúp bạn quản lý các bản sửa đổi hiệu quả. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn sử dụng bản sửa đổi trong Aspose.Words for Java từng bước. 
 
@@ -150,15 +143,3 @@ Có, bạn sẽ cần phải có giấy phép để sử dụng Aspose.Words cho
 Đối với bất kỳ câu hỏi hoặc vấn đề nào, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose.Words cho Java](https://forum.aspose.com/).
 
 Bắt đầu sử dụng Aspose.Words for Java ngay hôm nay và hợp lý hóa quy trình quản lý tài liệu của bạn.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

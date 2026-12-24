@@ -31,10 +31,6 @@ title: Crear documento de Word en Java – Guía para agregar sombra a una forma
 url: /es/java/images-shapes/create-word-document-java-add-shadow-to-shape-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento Word Java – Guía para agregar sombra a una forma
 
 ¿Alguna vez necesitaste **crear documento word java** con código que produzca un archivo DOCX pulido sin abrir Microsoft Word? No estás solo. En muchas aplicaciones empresariales debemos generar informes, facturas o certificados al instante, y hacerlo directamente desde Java ahorra tiempo y licencias.  
@@ -194,17 +190,10 @@ Si tienes preguntas sobre licencias, consejos de rendimiento para documentos gra
 
 ![Crear documento word java con forma sombreada](/images/create-word-document-java-shadow.png "ejemplo de crear documento word java con sombra")
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Crear documento Word Java – Agregar forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
 - [Aspose.Words Java&#58; Guía completa para el procesamiento de documentos Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
 - [Control de cambios en documentos Word usando Aspose.Words Java: Guía completa de revisiones de documentos](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

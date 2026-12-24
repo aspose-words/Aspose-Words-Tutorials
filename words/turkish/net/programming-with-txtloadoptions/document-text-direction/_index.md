@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Metin Yönü
 
 ## giriiş
@@ -114,14 +108,3 @@ Karışık metin yönlerine sahip belgeler için, biçimlendirmeyi paragraf baz�
 ### Aspose.Words for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Daha fazla ayrıntı için şuraya bakın: [Aspose.Words .NET Belgeleri için](https://reference.aspose.com/words/net/)Ayrıca şu gibi ek kaynakları da keşfedebilirsiniz: [İndirme bağlantısı](https://releases.aspose.com/words/net/), [Satın almak](https://purchase.aspose.com/buy), [Ücretsiz deneme](https://releases.aspose.com/), [Geçici lisans](https://purchase.aspose.com/temporary-license/), Ve [Destek](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

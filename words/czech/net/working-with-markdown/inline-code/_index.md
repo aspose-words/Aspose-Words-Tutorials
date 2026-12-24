@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložený kód
 
 ## Zavedení
@@ -121,14 +115,3 @@ Chcete-li použít styly na existující text, musíte nejprve text vybrat a pot
 
 ### Mohu použít Aspose.Words pro jiné formáty dokumentů?
 Aspose.Words je navržen speciálně pro dokumenty Wordu. Pro jiné formáty může být nutné použít jiné knihovny nebo převést dokumenty do kompatibilního formátu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

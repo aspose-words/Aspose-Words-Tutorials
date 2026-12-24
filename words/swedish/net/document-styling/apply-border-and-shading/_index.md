@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda ramar och skuggning på stycke i Aspose.Words
 Aspose.Words för .NET ger utvecklare möjlighet att skapa rikt formaterade Word-dokument programmatiskt. Det här exemplet visar hur man tillämpar ramar och skuggning på ett stycke i ett Word-dokument med hjälp av Aspose.Words. Du lär dig att ställa in dubbla linjer och diagonal korsskuggning med anpassade färger för ett elegant och professionellt utseende. Den medföljande C#-kodavsnittet förenklar implementeringsprocessen, vilket gör det till en idealisk lösning för utvecklare som vill förbättra dokumentens estetik programmatiskt.  
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/document-styling/apply-border-and-shading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar  
 
 1. Ladda ner Aspose.Words för .NET  
@@ -39,16 +27,6 @@ Aspose.Words för .NET ger utvecklare möjlighet att skapa rikt formaterade Word
    using Aspose.Words.Drawing;
    ```  
 
-
 ## Se även
 [Aspose.Word för .NET-dokumentation](https://docs.aspose.com/words/net/)
 [Aspose.Word för .NET-referenser](https://reference.aspose.com/words/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

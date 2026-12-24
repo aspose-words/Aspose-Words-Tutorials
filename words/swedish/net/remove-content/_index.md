@@ -7,12 +7,6 @@
 "weight": 1370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-dokument - Hur man tar bort innehåll
 
 Ta bort innehåll från ett dokument guidar dig steg för steg för att förstå hur du använder Aspose.Words-biblioteket för att ta bort specifikt innehåll, till exempel text, bilder eller tabeller, från ett Word-dokument. Du kommer att lära dig hur du använder sök- och borttagningsfunktionerna i Aspose.Words för att förenkla dokumenthanteringsprocessen och förbättra automatiseringen av dina uppgifter.
@@ -29,13 +23,3 @@ Oavsett om du behöver manipulera, skapa, konvertera eller generera Word-dokumen
 | [Ta bort sidfot i Word-dokument](./remove-footers/) | Lär dig hur du tar bort sidfot från Word-dokument med Aspose.Words för .NET med den här omfattande steg-för-steg-guiden. |
 | [Ta bort innehållsförteckning i Word-dokument](./remove-table-of-contents/) | Lär dig hur du tar bort innehållsförteckningen i ett Word-dokument med Aspose.Words för .NET. |
 | [Hur man anropar LLM i C# – Komplett guide med lokal modell](./how-to-call-llm-in-c-complete-guide-with-local-model/) | Lär dig hur du anropar en stor språkmodell i C# med en lokal modell, steg-för-steg med kodexempel. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

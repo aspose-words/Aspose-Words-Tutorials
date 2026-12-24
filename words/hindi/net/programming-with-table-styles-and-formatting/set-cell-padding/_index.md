@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सेल पैडिंग सेट करें
 
 ## परिचय
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTableStylesAndFormatting.SetCellPadding.docx");
 
 ### क्या मैं माइक्रोसॉफ्ट वर्ड का उपयोग करके सेल पैडिंग सेट कर सकता हूँ?
 हां, आप माइक्रोसॉफ्ट वर्ड में सेल पैडिंग सेट कर सकते हैं, लेकिन .NET के लिए Aspose.Words का उपयोग स्वचालित और प्रोग्राम योग्य दस्तावेज़ हेरफेर की अनुमति देता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

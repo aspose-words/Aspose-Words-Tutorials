@@ -7,12 +7,6 @@
 "weight": 1420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento de palavras com índice
 
 Os tutoriais do Aspose.Words para .NET sobre Processamento de Texto com Sumário orientam você nas etapas para manipular e personalizar sumários em seus documentos do Word. Você aprenderá a criar, atualizar e personalizar sumários para organizar o conteúdo dos seus documentos de forma eficaz.
@@ -26,14 +20,3 @@ Seja você um desenvolvedor iniciante ou experiente, estes tutoriais ajudarão v
 | --- | --- |
 | [Alterar estilo de sumário em documento do Word](./change-style-of-toc-level/) | Aprenda a alterar o estilo do sumário em documentos do Word usando o Aspose.Words para .NET com este guia passo a passo. Personalize seu sumário sem esforço. |
 | [Alterar paradas de tabulação de sumário em documento do Word](./change-toc-tab-stops/) | Aprenda a alterar as paradas de tabulação do sumário em documentos do Word usando o Aspose.Words para .NET. Este guia passo a passo ajudará você a criar um sumário com aparência profissional. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

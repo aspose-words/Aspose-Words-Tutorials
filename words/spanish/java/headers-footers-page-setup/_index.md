@@ -5,12 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriales de encabezados, pies de página y configuración de página para Aspose.Words Java
 
 Explora guías paso a paso completas para encabezados, pies de página y configuración de páginas con Aspose.Words para Java. Estos tutoriales incluyen ejemplos de código completos y explicaciones detalladas.
@@ -46,13 +40,3 @@ Aprenda a convertir fácilmente los márgenes de página entre puntos, pulgadas,
 - [Foro de Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

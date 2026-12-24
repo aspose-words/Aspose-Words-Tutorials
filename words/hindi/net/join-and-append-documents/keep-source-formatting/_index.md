@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्रोत स्वरूपण रखें
 
 ## परिचय
@@ -103,14 +97,3 @@ Aspose.Words बड़े दस्तावेज़ों के साथ क
 
 ### मैं Aspose.Words के लिए अधिक संसाधन और समर्थन कहां पा सकता हूं?
 दौरा करना [.NET दस्तावेज़ीकरण के लिए Aspose.Words](https://reference.aspose.com/words/net/) विस्तृत API संदर्भ, उदाहरण और मार्गदर्शिका के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

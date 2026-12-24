@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het beheren van digitale handtekeningen en authenticiteit
 
 ## Inleiding tot digitale handtekeningen
@@ -105,14 +99,3 @@ Aspose.Words ondersteunt X.509-certificaten, inclusief PFX-bestanden, die veel w
 ### Zijn digitale handtekeningen juridisch geldig?
 
 Ja, digitale handtekeningen zijn in veel landen rechtsgeldig en worden vaak beschouwd als gelijkwaardig aan handgeschreven handtekeningen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

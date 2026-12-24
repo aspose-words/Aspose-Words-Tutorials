@@ -46,10 +46,6 @@ title: कमांड बटन के साथ खाली वर्ड द�
 url: /hi/java/using-document-elements/create-blank-word-document-with-a-command-button-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कमांड बटन के साथ खाली Word दस्तावेज़ बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको **खाली Word दस्तावेज़** बनाना है जिसमें एक इंटरैक्टिव बटन हो, तो यह ट्यूटोरियल Aspose.Words for .NET के साथ इसे कैसे करें, बिल्कुल दिखाता है। आप **कमांड बटन डालना**, उसकी उपस्थिति समायोजित करना, और उसे क्लिक करने योग्य बनाना सीखेंगे—सभी कुछ C# की कुछ लाइनों में।
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
 - [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

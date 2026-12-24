@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chování v chytrém stylu
 
 ## Zavedení
@@ -138,15 +132,3 @@ Tento tutoriál je určen konkrétně pro dokumenty Word (.docx). Pro jiné form
 
 ### Kde mohu získat podporu, pokud narazím na problémy?
 V případě jakýchkoli problémů navštivte [Fórum podpory Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

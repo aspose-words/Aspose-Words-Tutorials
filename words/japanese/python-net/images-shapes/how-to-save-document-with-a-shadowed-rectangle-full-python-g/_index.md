@@ -28,10 +28,6 @@ title: 影付き矩形で文書を保存する方法 – 完全Pythonガイド
 url: /ja/python/images-shapes/how-to-save-document-with-a-shadowed-rectangle-full-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # シャドウ付き長方形で文書を保存する方法 – 完全な Python ガイド
 
 **シャドウ付きの長方形** を含む文書を **保存する方法** を知りたくありませんか？レポートジェネレータを作成していて、視覚的なインパクトが必要なときに役立ちます。このチュートリアルでは、**シェイプにシャドウを追加する方法**、**長方形を作成する方法**、**シャドウを適用する方法**、そして最終的に **不透明度を設定して文書を保存する方法** を順を追って解説します。
@@ -205,8 +201,3 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
 - [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

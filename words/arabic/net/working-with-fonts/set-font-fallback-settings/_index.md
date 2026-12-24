@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين إعدادات الخط الاحتياطي
 
 ## مقدمة
@@ -124,14 +118,3 @@ Font Fallback هي ميزة تسمح باستبدال الخطوط عندما ل
 ### س5: هل هناك دعم متاح لـ Aspose.Words؟
 
 نعم، يمكنك العثور على الدعم على [منتدى دعم Aspose.Words](https://forum.aspose.com/c/words/8).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

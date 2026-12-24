@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Words for Java 中使用 OLE 物件和 ActiveX 控件
 
 在本教學中，我們將探討如何在 Aspose.Words for Java 中使用 OLE（物件連結和嵌入）物件和 ActiveX 控制項。 OLE 物件和 ActiveX 控制項是強大的工具，可讓您透過嵌入或連結外部內容（例如電子表格、多媒體檔案或互動式控制項）來增強文件。跟隨我們深入研究程式碼範例並學習如何有效地使用這些功能。
@@ -140,15 +134,3 @@ public void readActiveXControlProperties() throws Exception
    - 您可以從以下位置下載 Aspose.Words for Java [這裡](https://releases。aspose.com/words/java/).
 
 立即開始使用 Aspose.Words for Java 並釋放文件自動化和自訂的全部潛力！
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

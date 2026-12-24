@@ -24,10 +24,6 @@ title: Betöltési beállítások létrehozása Java-ban – Hiányzó betűtíp
 url: /hu/java/document-loading-and-saving/create-load-options-in-java-detect-missing-fonts-how-to-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Options létrehozása Java-ban – Hiányzó betűkészletek észlelése és DOCX betöltése
 
 Gondolkodtál már azon, hogyan **hozz létre load options**-t, amely nem csak egy DOCX-et olvas be, hanem azt is jelzi, ha egy betűkészlet hiányzik? Nem vagy egyedül. A hiányzó betűkészletek egy tökéletesen formázott dokumentumot összezavart szöveggé változtathatnak, és a korai észlelés órákat spórol a hibakeresésben. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan **észleld a hiányzó betűkészleteket**, miközben megmutatjuk, **hogyan tölts be DOCX** fájlokat egy egyedi figyelmeztető visszahívással.
@@ -179,8 +175,3 @@ Nyugodtan kísérletezz: cseréld le a `Document` konstruktort egy stream‑re (
 Megmutattuk, hogyan **hozz létre load options**‑t Java‑ban, állíts be egy visszahívást, amely **észleli a hiányzó betűkészleteket**, és végül **biztonságosan betölts egy DOCX**‑et. Csak három tömör lépés, és már van egy újrahasználható minta, amely bármely Aspose.Words projektbe beilleszthető.
 
 Van kérdésed más fájlformátumokkal kapcsolatban, vagy segítségre van szükséged a visszahívás finomhangolásához a saját környezetedben? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

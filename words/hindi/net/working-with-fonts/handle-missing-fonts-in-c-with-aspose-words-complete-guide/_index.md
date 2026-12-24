@@ -25,10 +25,6 @@ title: C# में Aspose.Words के साथ गायब फ़ॉन्�
 url: /hi/net/working-with-fonts/handle-missing-fonts-in-c-with-aspose-words-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Missing Fonts को संभालें Aspose.Words के साथ – पूर्ण गाइड
 
 क्या आपको C# में Word दस्तावेज़ लोड करते समय **missing fonts को संभालना** पड़ा है और आश्चर्य हुआ है कि आउटपुट अजीब क्यों दिख रहा है? आप अकेले नहीं हैं। जब स्रोत फ़ाइल ऐसी फ़ॉन्ट का संदर्भ देती है जो मशीन पर स्थापित नहीं है, तो Aspose.Words चुपचाप किसी अन्य फ़ॉन्ट को प्रतिस्थापित कर देता है, जिससे आपका लेआउट या ब्रांडिंग टूट सकता है।  
@@ -217,8 +213,3 @@ static void Main()
 अब आप **missing फ़ॉन्ट्स को एम्बेड करने** (`FontSettings.SubstitutionSettings`) या **कॉर्पोरेट फ़ॉन्ट सर्वर से स्वचालित रूप से डाउनलोड करने** (`FontSettings.SubstitutionSettings`) जैसी संभावनाओं का अन्वेषण कर सकते हैं—ये दोनों वही पैटर्न के प्राकृतिक विस्तार हैं जो हमने अभी बनाया है।
 
 **Aspose.Words फ़ॉन्ट चेतावनी**, **C# LoadOptions**, या **missing फ़ॉन्ट्स के साथ दस्तावेज़ लोडिंग** के बारे में और प्रश्न हैं? टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

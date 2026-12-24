@@ -24,10 +24,6 @@ title: 'pdf kaydetme seçenekleri: DOCX''i Şekil Etiketleriyle PDF''ye dönüş
 url: /tr/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pdf-with-shape-tags/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf save options – DOCX'i PDF'e Dönüştürme ve Şekilleri Satır İçi Etiketler Olarak Dışa Aktarma
 
 PDF kaydetme seçeneklerinin **pdf save options** nasıl **convert docx to pdf** yapmanıza yardımcı olabileceğini hiç merak ettiniz mi ve yüzen şekilleri düzenli tutarken? Tek başınıza değilsiniz. Birçok geliştirici, Word belgelerinde görüntüler, metin kutuları veya çizim nesneleri bulunduğunda ve dönüşüm sonrası etrafta zıpladığında sorun yaşıyor.  
@@ -184,8 +180,3 @@ Deneyin, projenize uygun olacak şekilde seçenekleri ayarlayın ve kütüphanen
 ---
 
 ![pdf kaydetme seçeneklerinin eylemde gösterildiği diyagram](image.png "pdf kaydetme seçenekleri diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Save Document as Markdown with C# – Full Guide
 url: /net/programming-with-markdownsaveoptions/save-document-as-markdown-with-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document as Markdown – Complete Programming Tutorial
 
 Ever needed to **save document as markdown** but weren’t sure how to keep the images, CSS files, and other external assets in the right place? You’re not the only one. In many projects, developers export Word or HTML content to Markdown and then stumble over broken links because the resources were never saved or their URIs weren’t rewritten.
@@ -243,8 +239,3 @@ If you’re ready for the next step, try experimenting with:
 Happy coding, and may your Markdown always stay tidy! 
 
 ![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

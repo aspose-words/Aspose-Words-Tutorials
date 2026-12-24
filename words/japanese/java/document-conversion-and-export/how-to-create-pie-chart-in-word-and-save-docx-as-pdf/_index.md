@@ -33,10 +33,6 @@ title: Wordで円グラフを作成し、docxをPDFとして保存する方法
 url: /ja/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wordで円グラフを作成し、docxをPDFとして保存する方法
 
 If you need to **create pie chart** inside a Word document and then **save docx as PDF**, this tutorial shows you exactly how. You’ll see a complete, runnable example that converts a .docx file to a PDF while embedding a pie chart, so you can answer “how to add chart” without hunting for scattered snippets.
@@ -241,8 +237,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java を使用して Word 文書に円グラフを挿入する方法](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 - [Java で Word を PDF に保存し、アクセシブル PDF を作成する方法](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
 - [Java と Aspose.Words を使用して Word にチャートを作成する方法](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

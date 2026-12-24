@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer carpetas de fuentes
 
 ## Introducción
@@ -111,14 +105,3 @@ Aspose.Words admite una amplia gama de formatos de archivos, incluidos DOCX, DOC
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Words?
 
 Puedes obtener una [licencia temporal](https://purchase.aspose.com/temporary-license/) desde el sitio web de Aspose para probar las funciones completas de Aspose.Words.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

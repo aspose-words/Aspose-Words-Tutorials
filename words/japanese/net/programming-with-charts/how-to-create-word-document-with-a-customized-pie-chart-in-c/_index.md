@@ -34,10 +34,6 @@ title: C#でカスタマイズされた円グラフを含むWord文書の作成�
 url: /ja/net/programming-with-charts/how-to-create-word-document-with-a-customized-pie-chart-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でカスタマイズした円グラフを含む Word 文書を作成する方法
 
 プログラムで **Word 文書を作成** したい場合、このチュートリアルでは Aspose.Words for .NET を使用して **円グラフを挿入** し、データ ラベルをカスタマイズする方法を示します。また、完全にスタイルが適用されたグラフを含む **Word ファイルを生成** する手順も学べます。プロジェクトのセットアップから最終文書の保存まで、外部ツールは Aspose.Words ライブラリ以外不要で、完全なサンプルコードも提供されているのでそのままコピーして実行できます。
@@ -167,8 +163,3 @@ Happy coding, and feel free to share your results or ask follow‑up questions i
 - [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
 - [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
 - [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: 손상된 DOCX 복구 – 완전한 파이썬 가이드
 url: /ko/python/document-operations/recover-corrupted-docx-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 손상된 DOCX 복구 – 완전한 Python 가이드
 
 손상된 DOCX 파일을 **복구**하려고 시도했지만 막다른 길에 부딪힌 적이 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 충돌, 중단된 업로드, 혹은 악성 매크로 때문에 DOCX가 손상될 수 있으며, 일반적인 `Document` 생성자는 예외를 발생시킵니다. 다행히 Aspose.Words for Python은 복구 모드를 제공하여 **손상된 DOCX 열기**를 전체 프로세스가 중단되지 않게 해줍니다.
@@ -232,7 +228,6 @@ try:
     print("✅ Document loaded
 ```
 
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방법을 탐색하도록 돕습니다.
@@ -240,8 +235,3 @@ try:
 - [손상된 DOCX 복구 – Word 문서 열기 및 로드](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
 - [손상된 DOCX 복구 및 Word를 Markdown으로 변환](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
 - [docx 복구 방법 – 복구 모드 설정 및 손상된 Word 파일 열기](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

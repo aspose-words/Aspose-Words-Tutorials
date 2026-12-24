@@ -7,12 +7,6 @@
 "weight": 1510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 옵션 및 설정을 사용한 단어 처리
 
 Aspose.Words for .NET의 "문서 옵션 및 설정을 사용한 워드 프로세싱" 튜토리얼은 Aspose.Words for .NET에서 문서 옵션 및 설정을 조작하는 다양한 기능과 기법을 안내합니다. 이 튜토리얼은 업로드 설정 사용자 지정, 글꼴, 문서 형식, 템플릿 관리 등을 이해하는 데 도움이 됩니다.
@@ -31,14 +25,3 @@ Aspose.Words for .NET의 "문서 옵션 및 설정을 사용한 워드 프로세
 | [편집 언어로 일본어 추가](./add-japanese-as-editing-languages/) Aspose.Words for .NET을 사용하여 문서에 편집 언어로 일본어를 추가하는 방법을 이 자세하고 단계별 가이드를 통해 알아보세요. |
 | [기본 편집 언어로 러시아어 설정](./set-russian-as-default-editing-language/) | Aspose.Words for .NET을 사용하여 Word 문서에서 러시아어를 기본 편집 언어로 설정하는 방법을 알아보세요. 자세한 내용은 단계별 가이드를 참조하세요. |
 | [페이지 설정 및 섹션 서식 설정](./set-page-setup-and-section-formatting/) | Aspose.Words for .NET을 사용하여 Word 문서의 페이지 설정 및 섹션 서식을 설정하는 방법을 단계별 가이드를 통해 알아보세요. 문서의 프레젠테이션을 손쉽게 향상시켜 보세요. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

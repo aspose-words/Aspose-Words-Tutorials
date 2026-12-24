@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi Macro VBA của một tài liệu Word
 
 ## Giới thiệu
@@ -138,14 +132,3 @@ Nếu bạn lưu tài liệu Word có macro VBA mà không bật chúng, macro s
 
 ### Tôi có thể mua Aspose.Words cho .NET ở đâu?  
 Bạn có thể mua Aspose.Words cho .NET từ [trang mua hàng](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

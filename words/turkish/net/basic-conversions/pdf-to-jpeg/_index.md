@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi Jpeg olarak kaydet
 
 ## giriiş
@@ -100,15 +94,3 @@ Gerçekten de öyle. Aspose.Words hem .NET Framework'ü hem de .NET Core'u deste
 
 ### Aspose.Words hakkında daha fazla öğreticiyi nerede bulabilirim?
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/words/net/) Çok sayıda öğretici ve kılavuz için.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

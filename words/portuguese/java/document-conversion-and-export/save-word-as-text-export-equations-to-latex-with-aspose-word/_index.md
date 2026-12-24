@@ -22,10 +22,6 @@ title: Salvar Word como Texto – Exportar Equações para LaTeX com Aspose.Word
 url: /pt/java/document-conversion-and-export/save-word-as-text-export-equations-to-latex-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Word como Texto – Exportar Equações para LaTeX com Aspose.Words
 
 Precisa **salvar Word como texto** mantendo aquelas irritantes fórmulas matemáticas intactas? Você não está sozinho. Em muitos fluxos de trabalho científicos o entregável final é um arquivo de texto puro que ainda contém equações prontas para LaTeX. Felizmente, o Aspose.Words for Java torna isso simples — basta definir as opções corretas e deixar a biblioteca fazer o trabalho pesado.
@@ -152,8 +148,3 @@ Percorremos uma solução completa e autônoma para **salvar Word como texto** e
 A seguir, você pode explorar **exportar equações word latex** para outros formatos, como HTML ou Markdown, ou experimentar o modo `OMathXml` para processamento customizado de equações. De qualquer forma, agora você tem uma base confiável para transformar documentos Word ricos em arquivos de texto leves, prontos para LaTeX.
 
 Tem dúvidas ou encontrou uma equação capciosa que se recusa a renderizar? Deixe um comentário abaixo, e boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

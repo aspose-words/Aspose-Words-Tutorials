@@ -72,10 +72,6 @@ title: Cara menyimpan Word sebagai PDF dan membuat PDF yang dapat diakses di Jav
 url: /id/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan word sebagai pdf dan membuat PDF yang dapat diakses di Java
 
 Pernah membutuhkan untuk **membuat PDF yang dapat diakses** dari dokumen Word tetapi tidak yakin API mana yang harus dipilih? Anda tidak sendirian—aksesibilitas kini menjadi keharusan, dan kode yang tepat membuatnya sangat mudah. Dalam tutorial ini kami akan membahas cara mengonversi DOCX menjadi PDF yang dapat diakses menggunakan Java, dengan fokus pada kepatuhan PDF/UA‑2.
@@ -287,10 +283,3 @@ A: Ketika `PdfCompliance.PDF_UA_2` diatur, Aspose.Words membuat struktur pohon y
 - [Simpan Docx Sebagai Pdf Dengan Panduan Lengkap Aspose Words Java](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
 - [Ekspor Docx Ke Pdf Panduan Lengkap Membuat Pdf yang Dapat Diakses](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
 - [Konversi Docx Ke Pdf Di Java Panduan Langkah demi Langkah](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

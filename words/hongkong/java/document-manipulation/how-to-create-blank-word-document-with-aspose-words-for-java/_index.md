@@ -33,10 +33,6 @@ title: 如何使用 Aspose.Words for Java 建立空白 Word 文件
 url: /zh-hant/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 建立空白 Word 文件
 
 如果您需要以程式方式 **create blank word document**，本指南會提供完整、可直接執行的解決方案。您將會看到如何加入 **plain text content control**、為其設定有意義的標題、提供佔位文字，最後 **save docx** 到磁碟——全部使用 Aspose.Words for Java 函式庫。
@@ -211,8 +207,3 @@ public class SDTDemo {
 - [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [如何使用 Aspose.Words for Java 建立純文字檔案](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
 - [如何加入浮水印 – 使用 Aspose.Words for Java 進行文件轉換與匯出](/words/english/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

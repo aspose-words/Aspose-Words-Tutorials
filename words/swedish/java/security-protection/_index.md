@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Säkerhets- och skyddshandledning för Aspose.Words Java
 
 Utforska omfattande steg-för-steg-guider för säkerhets- och skyddsåtgärder med Aspose.Words för Java. Dessa handledningar innehåller kompletta kodexempel och detaljerade förklaringar.
@@ -48,13 +42,3 @@ Lär dig hur du sömlöst integrerar digitala signaturer i dina Java-applikation
 - [Aspose.Words Forum](https://forum.aspose.com/c/words/8)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

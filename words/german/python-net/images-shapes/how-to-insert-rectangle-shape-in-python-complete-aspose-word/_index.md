@@ -46,10 +46,6 @@ title: Wie man in Python ein Rechteck-Shape einfügt – Vollständiger Aspose.W
 url: /de/python/images-shapes/how-to-insert-rectangle-shape-in-python-complete-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So fügen Sie ein Rechteck in Python ein – Vollständiger Aspose.Words Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man ein Rechteck** in ein Word‑Dokument mit Python einfügt? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie Berichte automatisieren oder Vorlagen erstellen. Die gute Nachricht: Aspose.Words macht das kinderleicht, und in diesem Tutorial führen wir Sie durch den gesamten Prozess, vom Zeichnen des Rechtecks bis zum Hinzufügen eines schicken äußeren Schattens.
@@ -205,15 +201,8 @@ Wenn Ihnen dieses Tutorial geholfen hat, geben Sie ihm einen Daumen hoch, teilen
 
 ![Diagramm, das zeigt, wie man ein Rechteck mit einem äußeren Schatten in einem Word‑Dokument einfügt](/images/rectangle-shadow.png)
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

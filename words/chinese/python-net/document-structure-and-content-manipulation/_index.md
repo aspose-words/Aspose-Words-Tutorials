@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档结构和内容操作
-
 
 ## Aspose.Words教程中的文档结构和内容操作简介
 
@@ -70,13 +63,3 @@
 使用 Aspose.Words Python 增强文档视觉效果！逐步学习如何在 Word 文档中创建和自定义文本框。提升内容布局、格式和样式，打造引人入胜的文档。
 ### [使用 Word 文档中的 VBA 宏解锁高级自动化](./document-vba-macros/)
 使用 Aspose.Words Python API 和 VBA 宏解锁 Word 文档的高级自动化功能。通过源代码和常见问题解答逐步学习。立即提升生产力。访问 [链接]。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

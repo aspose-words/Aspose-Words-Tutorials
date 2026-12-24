@@ -22,10 +22,6 @@ title: DOCX를 Markdown으로 변환 – Aspose.Words를 활용한 완전 가이
 url: /ko/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX를 Markdown으로 변환 – Aspose.Words를 사용한 완전 가이드
 
 DOCX를 **markdown으로 변환**해야 했지만, 바로 LaTeX‑ready 수식을 제공하는 라이브러리를 찾지 못했나요? 당신만 그런 것이 아닙니다. 많은 문서 파이프라인에서 Word 파일이 진실의 원본이지만, 최종 출력은 GitHub에 markdown 형식으로 존재합니다.  
@@ -221,8 +217,3 @@ class ConvertDemo
 다음 단계는 무엇인가요? GitHub Action으로 자동화해 문서를 항상 최신 상태로 유지하거나, `MarkdownSaveOptions`의 다양한 옵션(`ExportHeadersAsHtml` 등)을 실험해 보세요. 혹은 Aspose.Words PDF 내보내기를 활용해 다중 포맷 파이프라인을 구축해 보는 것도 좋습니다. 가능성은 무한하고, 이제 개발자 도구 상자에 새로운 무기가 추가되었습니다.
 
 코딩 즐겁게! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

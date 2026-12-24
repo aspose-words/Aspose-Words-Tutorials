@@ -50,10 +50,6 @@ title: Cara Mengatur Bayangan di Aspose.Words – Contoh Python
 url: /id/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Bayangan di Aspose.Words – Contoh Python
 
 Pernah bertanya-tanya **cara mengatur bayangan** pada bentuk Word tanpa membuka dokumen secara manual? Anda bukan satu-satunya—banyak pengembang mengalami kendala ini saat mengotomatisasi laporan atau membuat templat yang konsisten dengan merek. Kabar baik? Dengan Aspose.Words untuk Python Anda dapat menyesuaikan bayangan bentuk, opasitas, blur, dan jarak hanya dengan beberapa baris kode.
@@ -263,8 +259,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Cara Menerapkan Komentar dan Balasan dalam Dokumen Word menggunakan Aspose.Words untuk Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
 - [Cara Mengelola Variabel Dokumen dengan Aspose.Words dalam Python: Panduan Lengkap](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

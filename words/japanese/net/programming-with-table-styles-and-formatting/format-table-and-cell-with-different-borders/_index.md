@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表とセルを異なる境界線で書式設定する
 
 ## 導入
@@ -71,7 +65,6 @@ table.SetBorders(LineStyle.Single, 2.0, Color.Black);
 
 セルに網掛けを適用して、視覚的に区別しやすくします。この例では、最初のセルの背景色を赤に設定します。
 
-
 ```csharp
 // このセルのセルの網掛けを設定します。
 builder.CellFormat.Shading.BackgroundPatternColor = Color.Red;
@@ -93,7 +86,6 @@ builder.EndRow();
 ## ステップ6: セルの書式をクリアする
 
 前の操作からのセルの書式設定をクリアして、次のセルが同じスタイルを継承しないようにします。
-
 
 ```csharp
 // 以前の操作によるセルの書式設定をクリアします。
@@ -153,14 +145,3 @@ Aspose.Words はセルの背景として画像を直接サポートしていま�
 
 ### 表内のセルを結合するにはどうすればいいですか?
 セルを結合するには、 `CellFormat.HorizontalMerge` そして `CellFormat.VerticalMerge` プロパティ。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

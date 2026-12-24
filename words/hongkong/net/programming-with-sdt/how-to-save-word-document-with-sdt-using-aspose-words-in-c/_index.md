@@ -46,10 +46,6 @@ title: 如何在 C# 中使用 Aspose.Words 保存帶有 SDT 的 Word 文檔
 url: /zh-hant/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words 在 C# 中儲存含 SDT 的 Word 文件
 
 如果您需要 **how to save word document with sdt**，本教學提供一個即時可執行的解決方案。您將會看到如何建立 Structured Document Tag (SDT)、加入預設內容，並將變更寫入磁碟——全部使用 Aspose.Words for .NET。
@@ -235,8 +231,3 @@ class Program
 
 - [將 Word 另存為 PDF（Aspose.Words）– 完整 C# 教學](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
 - [使用 Aspose.Words 在 Word 文件中插入行內圖片](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

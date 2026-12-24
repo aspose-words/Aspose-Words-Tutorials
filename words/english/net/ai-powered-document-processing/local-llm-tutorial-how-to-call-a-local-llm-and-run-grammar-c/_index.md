@@ -53,10 +53,6 @@ title: Local LLM Tutorial – How to Call a Local LLM and Run Grammar Check
 url: /net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-local-llm-and-run-grammar-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Local LLM Tutorial – Call a Local LLM and Run Grammar Check
 
 Ever wondered how to **run grammar check** on a Word file without sending anything to the cloud? In this **local llm tutorial** we’ll wire up a self‑hosted large language model, load a `.docx` file, and let the AI tidy up the prose. No API keys, no external traffic—just your own machine doing the heavy lifting.
@@ -254,17 +250,10 @@ Each of those ideas builds on the core concepts covered in this **local llm tuto
 
 *Happy coding! If you hit a snag, drop a comment below and we’ll troubleshoot together.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
 - [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
 - [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

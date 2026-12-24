@@ -22,10 +22,6 @@ title: C#로 Word에서 사각형 도형 만들기 – 단계별 가이드
 url: /ko/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Word에서 사각형 모양 만들기 – 완전 프로그래밍 튜토리얼
 
 Word 파일에 **create rectangle shape**을 만들어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 프로그래밍으로 문서를 생성할 때 처음 마주치는 장벽이 바로 이것입니다. 좋은 소식은 몇 줄의 C# 코드만으로 사각형을 삽입하고 **add shadow to shape**, **apply shadow effect**를 적용할 수 있다는 점입니다. 이 가이드에서는 **create blank document**부터 최종 **save word document**를 디스크에 저장하기까지 전체 과정을 단계별로 안내합니다.
@@ -197,8 +193,3 @@ Microsoft Word에서 *shadowed_rectangle.docx*를 열면 첫 페이지 상단 �
 우리는 C#를 사용해 Word 파일에서 **create rectangle shape**, **add shadow to shape**, **apply shadow effect**를 구현했습니다. 다섯 단계만 따라 하면 어떤 문서 자동화 시나리오에도 재사용 가능한 패턴을 얻게 되며, **save word document**를 안정적으로 수행할 수 있습니다. 차원, 색상, 혹은 사각형을 다른 기하학 형태로 교체하는 등 자유롭게 조정해 보세요—Aspose.Words가 모든 과정을 간단하게 만들어 줍니다.
 
 이 튜토리얼이 도움이 되었다면 GitHub에 별을 달아 주시거나 댓글로 여러분만의 변형을 공유해 주세요. 즐거운 코딩 되시고, 여러분의 문서가 언제나 이 그림자 사각형처럼 깔끔하게 보이길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

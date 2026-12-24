@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة المحتوى وتحسينه في مستندات Word
-
 
 ## مقدمة حول إزالة المحتوى وتحسينه في مستندات Word
 
@@ -150,14 +143,3 @@ pip install aspose-words
 ### أين يمكنني الوصول إلى وثائق Aspose.Words لـ Python؟
 
 يمكنك العثور على وثائق مفصلة ومراجع API على [توثيق Aspose.Words للغة بايثون](https://reference.aspose.com/words/python-net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

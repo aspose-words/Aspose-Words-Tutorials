@@ -56,10 +56,6 @@ title: Jak načíst Markdown v Javě – Kompletní průvodce
 url: /cs/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst Markdown v Javě – Kompletní průvodce
 
 Už jste se někdy zamysleli nad tím, **jak načíst markdown** v Java aplikaci, aniž byste si trhali vlasy? Nejste v tom sami. Ať už vytváříte generátor statických stránek, portál dokumentace, nebo jen potřebujete převést Markdown do PDF za běhu, zvládnutí tohoto procesu je skutečným zvýšením produktivity.
@@ -295,8 +291,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
 - [Master Markdown Load Options Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

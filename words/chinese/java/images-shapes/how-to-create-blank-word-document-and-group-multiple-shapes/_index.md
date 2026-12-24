@@ -32,10 +32,6 @@ title: 如何创建空白Word文档并对多个形状进行组合
 url: /zh/java/images-shapes/how-to-create-blank-word-document-and-group-multiple-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建空白 Word 文档并对多个形状进行分组
 
 如果您需要以编程方式 **创建空白 Word 文档**，本教程将为您详细演示。您将看到如何插入一个组形状，然后 **添加矩形** 到该组，完整覆盖从空文档到分组绘图的工作流程。
@@ -155,8 +151,3 @@ class Program
 
 - [How to create blank Word document and group shapes in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
 - [How to group shapes in Word and add shapes to Word document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

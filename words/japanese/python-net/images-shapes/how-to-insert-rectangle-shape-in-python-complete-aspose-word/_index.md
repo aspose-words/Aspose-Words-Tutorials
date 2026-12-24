@@ -42,10 +42,6 @@ title: Pythonで矩形シェイプを挿入する方法 – 完全なAspose.Word
 url: /ja/python/images-shapes/how-to-insert-rectangle-shape-in-python-complete-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで長方形シェイプを挿入する方法 – 完全な Aspose.Words ガイド
 
 Word 文書に **長方形シェイプを挿入する方法** を Python で知りたくありませんか？ 同じ問題に直面している開発者は多く、レポートの自動化やテンプレート作成で悩むことがよくあります。良いニュースは、Aspose.Words を使えばこの作業がとても簡単になることです。本チュートリアルでは、長方形を描画し、外側の影を付けるまでの全工程を解説します。
@@ -201,14 +197,8 @@ print(f"✅ Document generated: {output_path}")
 
 ![Diagram showing how to insert rectangle shape with an outer shadow applied in a Word document](/images/rectangle-shadow.png)
 
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

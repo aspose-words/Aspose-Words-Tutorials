@@ -23,10 +23,6 @@ title: Lưu tài liệu dưới dạng PDF trong C# – Hướng dẫn đầy đ
 url: /vi/net/programming-with-pdfsaveoptions/save-document-as-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu dưới dạng PDF trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save document as pdf** trực tiếp từ một tệp Word mà không cần dùng các bộ chuyển đổi của bên thứ ba? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần một PDF có khả năng truy cập và tuân thủ PDF/UA‑1, đặc biệt trong các ngành công nghiệp được quy định. Tin tốt? Chỉ với vài dòng C# và thư viện Aspose.Words, bạn có thể **convert word to pdf**, **generate accessible pdf**, và **export docx to pdf** trong một quy trình duy nhất, có thể lặp lại.
@@ -228,8 +224,3 @@ Chúng ta đã bao quát mọi thứ bạn cần để **save document as pdf** 
 Sẵn sàng cho bước tiếp theo? Hãy thử thêm watermark, bảo vệ bằng mật khẩu, hoặc thậm chí hợp nhất nhiều PDF lại với nhau — Aspose.Words làm cho các mở rộng này cũng dễ dàng. Nếu gặp bất kỳ vấn đề nào, hãy xem lại bảng “Những lỗi thường gặp” hoặc khởi chạy công cụ xác thực PDF/UA để giữ PDF luôn tuân thủ.
 
 Happy coding, and may your PDFs always be both beautiful *
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملاءمة الجدول تلقائيًا للمحتويات
 
 ## مقدمة
@@ -109,14 +103,3 @@ doc.Save(dataDir + "WorkingWithTables.AutoFitTableToContents.docx");
 
 ### كيف أعرف إذا كان التثبيت التلقائي ناجحًا؟
 افتح المستند المحفوظ وتحقق من تخطيط الجدول. يجب أن يتوافق مع المحتوى.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter posição na tabela
 
 ## Introdução
@@ -110,14 +104,3 @@ Você precisará navegar pela árvore de nós do documento para acessar tabelas 
 ### Existe uma versão de teste disponível?
 
 Sim, você pode obter um [teste gratuito](https://releases.aspose.com/) ou um [licença temporária](https://purchase.aspose.com/temporary-license/) para experimentar o Aspose.Words para .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Tworzenie wykresu kołowego w Wordzie przy użyciu Javy – przewodnik kr
 url: /pl/java/using-document-elements/create-pie-chart-in-word-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres kołowy w Wordzie przy użyciu Java – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć wykres kołowy w Wordzie** programowo, ten przewodnik pokaże Ci dokładnie, jak to zrobić w Javie i Aspose.Words. Poznasz kompletny przepływ pracy, od wstawiania wykresu po dodawanie punktów danych i obracanie pierwszego segmentu.
@@ -202,8 +198,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
 - [Jak utworzyć pola formularza i dodać zawartość przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
 - [Jak konwertować Word do PDF przy użyciu Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

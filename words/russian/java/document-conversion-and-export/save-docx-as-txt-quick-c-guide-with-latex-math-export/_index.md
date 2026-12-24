@@ -24,10 +24,6 @@ title: Сохранить docx как txt – Краткое руководст
 url: /ru/java/document-conversion-and-export/save-docx-as-txt-quick-c-guide-with-latex-math-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить docx как txt – Полный учебник C# (включая экспорт LaTeX‑математики)
 
 Ever wondered how to **save docx as txt** without losing the math you spent hours typing? You're not alone. Many developers need a plain‑text dump of a Word file *and* a clean LaTeX representation of the equations inside. In this guide we’ll walk through a concise, production‑ready solution that does both.
@@ -172,8 +168,3 @@ namespace DocxToTxtWithLatex
 Следующие шаги? Попробуйте связать эту конвертацию со статическим генератором сайтов, чтобы автоматически создавать LaTeX‑готовую документацию, или передать вывод TXT в пользовательский парсер, извлекающий только уравнения для базы данных, ориентированной на математику. Вы также можете исследовать **convert word file txt** для многоязычных корпусов или поэкспериментировать с флагом `convert word math latex` на сложных научных статьях.
 
 Не стесняйтесь оставить комментарий, если столкнётесь с проблемой, или поделиться своими доработками. Счастливого кодинга, пусть ваши текстовые файлы всегда будут чистыми, а LaTeX безупречным!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

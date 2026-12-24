@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vergelijk voor gelijkheid in Word-document
 
 ## Invoering
@@ -99,15 +93,3 @@ U kunt het document opslaan met behulp van de `Save` methode en de revisies word
 
 ### Ondersteunt Aspose.Words voor .NET vergelijkingen in andere talen dan Engels?
 Ja, Aspose.Words voor .NET ondersteunt documentvergelijking in meerdere talen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

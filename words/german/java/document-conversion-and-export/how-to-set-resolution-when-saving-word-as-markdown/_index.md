@@ -25,10 +25,6 @@ title: Wie man die Auflösung beim Speichern von Word als Markdown festlegt
 url: /de/java/document-conversion-and-export/how-to-set-resolution-when-saving-word-as-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Auflösung beim Speichern von Word als Markdown festlegt
 
 Haben Sie sich jemals gefragt, **wie man die Auflösung** für Bilder festlegt, die in einer aus einem Word‑Dokument generierten Markdown‑Datei erscheinen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn die standardmäßig gerasterten mathematischen Bilder unscharf aussehen, besonders auf hochauflösenden Bildschirmen.  
@@ -179,8 +175,3 @@ Bereit für den nächsten Schritt? Kombinieren Sie diesen Ansatz mit Aspose.PDF,
 Wenn Ihnen dieser Leitfaden geholfen hat, geben Sie ihm einen Stern auf GitHub, teilen Sie ihn mit Kolleg*innen oder hinterlassen Sie unten einen Kommentar mit Ihren eigenen Tipps. Happy coding!  
 
 ![Wie man die Auflösung festlegt Beispiel](resolution.png "Wie man die Auflösung beim Speichern von Word als Markdown festlegt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

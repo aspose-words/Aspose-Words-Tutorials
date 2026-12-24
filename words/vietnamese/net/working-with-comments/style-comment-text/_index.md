@@ -75,23 +75,11 @@ og_description: Xem cách lập trình thêm comment và gán cho chúng một k
 og_image_alt: Ảnh chụp màn hình hiển thị tài liệu Word với văn bản comment đã được định dạng, được tạo bằng Aspose.Words for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Kiểu Tùy chỉnh cho Văn bản Comment trong Tài liệu Word bằng Aspose.Words
 Hướng dẫn này cho thấy cách sử dụng Aspose.Words for .NET để lập trình thêm comment vào tệp Word và sau đó áp dụng kiểu đoạn văn tùy chỉnh cho mọi đoạn comment. Bằng cách định dạng văn bản comment, bạn có thể đảm bảo mọi ghi chú đều tuân theo thương hiệu công ty mà không cần định dạng thủ công. Ví dụ bao gồm việc tạo comment, định nghĩa một kiểu, và gán kiểu đó cho mỗi khối comment.
 
 ---
 
-{{< tutorial-widget sourcePath="words/net/working-with-comments/style-comment-text" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Words for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/words/net/).
@@ -134,12 +122,3 @@ A: Nó trả về mọi nút `Comment` trong cây tài liệu, bao gồm các ph
 
 **Q: Nếu tôi chạy mã nhiều lần trên cùng một tài liệu, sẽ có các kiểu "BrandComment" trùng lặp được tạo ra không?**  
 A: Không, `document.Styles.Add` chỉ tạo kiểu nếu chưa tồn tại kiểu có cùng tên; các lần chạy sau sẽ sử dụng lại kiểu "BrandComment" đã có.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

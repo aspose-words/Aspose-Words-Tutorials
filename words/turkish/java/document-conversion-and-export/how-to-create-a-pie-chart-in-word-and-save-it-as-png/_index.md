@@ -51,10 +51,6 @@ title: Word'de pasta grafiği nasıl oluşturulur ve PNG olarak kaydedilir
 url: /tr/java/document-conversion-and-export/how-to-create-a-pie-chart-in-word-and-save-it-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de pasta grafiği nasıl oluşturulur ve PNG olarak kaydedilir
 
 Eğer bir Microsoft Word dosyası içinde **pie chart** nesneleri oluşturmanız gerekiyorsa, bu kılavuz Java ile bunu tam olarak nasıl yapacağınızı gösterir. Ayrıca **add data series**'i grafiğe eklemeyi ve **save chart as PNG**'yi öğrenerek görseli Word dışına yeniden kullanılabilir hale getireceksiniz.
@@ -167,8 +163,6 @@ Aşağıdaki sınıfı projenize kopyalayın, dosya yollarını ayarlayın ve ç
 3. **Save the chart as PNG** (`radial.png`).
 4. Değiştirilmiş Word dosyasını `output.docx` olarak kaydet.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri içerir.
@@ -176,8 +170,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Java için Aspose.Words kullanarak sütun grafiği nasıl oluşturulur](/words/english/java/document-conversion-and-export/using-charts/)
 - [.NET için Aspose.Words kullanarak Word Dağılım Grafiği Oluşturma](/words/english/net/working-with-charts/insert-scatter-chart/)
 - [.NET için Aspose.Words kullanarak Word'e Sütun Grafiği Ekleme](/words/english/net/working-with-charts/insert-column-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: C#'ta Word'te özel şekillerle nasıl çalışılır
 url: /tr/java/images-shapes/how-to-work-with-custom-shapes-word-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta özel şekillerle Word nasıl çalışılır
 
 Bir .docx dosyasında özel şekillerle çalışmanız gerekiyorsa, bu kılavuz size tam süreci gösterir. Aspose.Words for .NET kullanarak dikdörtgen şekli eklemeyi, birden fazla şekli gruplamayı ve Word şekli gizlemeyi öğreneceksiniz.
@@ -266,17 +262,10 @@ Artık C#'ta **özel şekillerle Word** kullanarak dikdörtgen şekli ekleyebili
 
 Kodu denemekten, boyutları ayarlamaktan veya şekillerin içine metin eklemekten çekinmeyin. Özel şekillerle Word otomasyonu, yalnızca düz metnin ötesine geçen sofistike çözümler sunar. Kodlamanın tadını çıkarın!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Aspose.Words DocumentBuilder kullanarak C#'ta şekil ekleme ve birden fazla şekli gruplama](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
 - [C#'ta dikdörtgen şekli oluşturma ve birden fazla şekli gruplama](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
 - [C# ve Aspose.Words kullanarak Word'de şekilleri gruplama](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

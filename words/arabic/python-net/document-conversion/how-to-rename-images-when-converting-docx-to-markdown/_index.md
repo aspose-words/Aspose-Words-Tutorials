@@ -56,10 +56,6 @@ title: كيفية إعادة تسمية الصور عند تحويل DOCX إلى
 url: /ar/python/document-conversion/how-to-rename-images-when-converting-docx-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إعادة تسمية الصور عند تحويل DOCX إلى Markdown
 
 هل تساءلت يومًا **عن كيفية إعادة تسمية الصور** تلقائيًا عند تحويل ملف DOCX إلى Markdown؟ لست وحدك. في العديد من خطوط توثيق المستندات تصبح أسماء الصور الافتراضية (مثل `image1.png`) كابوسًا لتتبعها، خاصةً عندما يتم التحكم في نسخة الـ markdown نفسها عبر الفرق.  
@@ -226,15 +222,8 @@ new_name = f"{hash}{ext}"
 
 ## سكريبت كامل يعمل – انسخ، الصق، شغّل  
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
 - [حفظ docx كـ markdown – دليل C# كامل مع استخراج الصور](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

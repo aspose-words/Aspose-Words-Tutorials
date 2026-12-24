@@ -62,10 +62,6 @@ title: जावा में भ्रष्ट DOCX को पुनर्प�
 url: /hi/java/document-loading-and-saving/recover-corrupted-docx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में भ्रष्ट DOCX को पुनर्प्राप्त करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी ऐसा DOCX खोलने की कोशिश की है जो अचानक लोड होने से इनकार कर देता है? आप संभवतः एक *corrupted* फ़ाइल को देख रहे हैं और सोच रहे हैं कि क्या कोई आशा है। **Recover corrupted docx** फ़ाइलों को जावा में पुनर्प्राप्त करना आपके सोचे से आसान है—Aspose.Words आपको एक अंतर्निहित रिकवरी इंजन देता है जो अधिकांश समस्याओं को स्वचालित रूप से साफ़ कर सकता है।
@@ -277,8 +273,3 @@ public class RecoveryModeDemo {
 - [भ्रष्ट docx को पुनर्प्राप्त करें – दस्तावेज़ों को ठीक करने और प्रोसेस करने के लिए पूर्ण गाइड](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
 - [जावा में DOCX को PNG में कैसे कनवर्ट करें – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
 - [Aspose.Words for Java का उपयोग करके कई DOCX फ़ाइलों को कैसे मर्ज करें](/words/english/java/document-merging/using-document-merging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

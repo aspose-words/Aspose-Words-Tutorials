@@ -31,10 +31,6 @@ title: Word'den Erişilebilir PDF Oluşturma – Tam Programlama Rehberi
 url: /tr/python/document-conversion/create-accessible-pdf-from-word-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den Erişilebilir PDF Oluşturma – Tam Programlama Rehberi
 
 Hiç **erişilebilir PDF** dosyalarını doğrudan bir Word belgesinden, ayarlarla boğuşmadan oluşturmayı düşündünüz mü? Tek değilsiniz—erişilebilirlik, özellikle PDF/UA‑1 standartlarını karşılaması gereken yasal, eğitim ya da kurumsal içerikler için bir zorunluluktur. Bu rehberde, bir `.docx` dosyasını tamamen uyumlu bir PDF'e dönüştürmeyi adım adım inceleyeceğiz.
@@ -171,8 +167,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili 
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
 - [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

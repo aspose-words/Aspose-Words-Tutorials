@@ -7,12 +7,6 @@
 "weight": 1700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordbehandling med Txtsaveoptions
 
 Aspose.Words för .NET-handledningar guidar dig genom bibliotekets olika funktioner och användningsområden i samband med manipulering av Word-dokument. En av handledningarna fokuserar på ordbehandling med TXT-sparalternativ och visar hur du genererar textfiler från Word-dokument samtidigt som du bibehåller innehållsformatering och struktur. Du kommer att lära dig hur du använder de olika tillgängliga alternativen för att anpassa konverteringen av dokument till textfiler, till exempel att ange kolumnavgränsare och hantera vita mellanslag.
@@ -41,13 +35,3 @@ Tack vare dessa handledningar kommer du att kunna utnyttja funktionerna i Aspose
 | [Hur man exporterar LaTeX från Word – Komplett guide för att exportera LaTeX](./how-to-export-latex-from-word-complete-guide-to-export-latex/) | Lär dig hur du med Aspose.Words för .NET exporterar Word-dokument till LaTeX-format med en komplett C#-guide. |
 | [Spara docx som txt – Komplett guide för att exportera Word-ekvationer till LaTeX](./save-docx-as-txt-complete-guide-to-exporting-word-equations/) | Lär dig hur du sparar docx-filer som txt och exporterar Word-ekvationer till LaTeX med Aspose.Words för .NET. |
 | [Spara docx som txt – Exportera matematik till LaTeX med Aspose.Words](./save-docx-as-txt-export-math-to-latex-with-aspose-words/) | Lär dig hur du sparar DOCX-filer som TXT och exporterar matematiska ekvationer till LaTeX med Aspose.Words för .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

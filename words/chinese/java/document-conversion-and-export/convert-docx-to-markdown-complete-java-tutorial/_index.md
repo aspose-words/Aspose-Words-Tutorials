@@ -83,10 +83,6 @@ title: 将 DOCX 转换为 Markdown – 完整的 Java 教程
 url: /zh/java/document-conversion-and-export/convert-docx-to-markdown-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 DOCX 转换为 Markdown – 完整 Java 教程
 
 有没有想过如何 **将 DOCX 转换为 Markdown**，同时不丢失 Word 文件中嵌入的图片？你并不是唯一的疑问者。在许多项目中——文档生成器、静态站点流水线，或仅仅是备份报告——开发者都需要一种可靠的方法，将 `.docx` 转换为干净的 Markdown，并完整保留每个嵌入的图像。
@@ -255,8 +251,3 @@ A: 完全可以。将 `Document` 的加载与保存逻辑放入循环中，每�
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
 - [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
 - [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

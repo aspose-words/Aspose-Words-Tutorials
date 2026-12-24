@@ -68,10 +68,6 @@ url: /zh-hant/java/content-management/aspose-words-java-document-variable-manipu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 建立發票範本
 
 在本教學中，您將**建立發票範本**，並學習如何使用 Aspose.Words for Java **操作文件變數**。無論您是構建計費系統、產生動態報告，或自動化合約建立，精通變數集合都能讓您快速且可靠地將個人化資料注入 Word 文件。
@@ -246,12 +242,3 @@ Aspose.Words 主要處理 Word 格式，但您可以先將 PDF 轉為 DOCX，再
 - [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並加入內容](/words/java/document-manipulation/adding-content-using-documentbuilder/)
 - [使用 Aspose.Words for Java 完整掌握 Word 文件表格操作指南](/words/java/tables-lists/aspose-words-java-table-manipulation/)
 - [使用 Aspose.Words 在 Java 中自動化文件簽署：完整指南](/words/java/mail-merge-reporting/aspose-words-java-document-signing-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

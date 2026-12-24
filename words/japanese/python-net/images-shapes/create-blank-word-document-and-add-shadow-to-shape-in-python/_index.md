@@ -33,10 +33,6 @@ title: Pythonで空白のWord文書を作成し、図形に影を追加する
 url: /ja/python/images-shapes/create-blank-word-document-and-add-shadow-to-shape-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで空白のWord文書を作成し、図形に影を追加する
 
 Aspose.Words for Python を使用して **空白のWord文書を作成** する方法をこのガイドで正確に解説します。また、**図形に影を追加** する方法、**影効果を適用** する方法、そして **影の不透明度を変更** してプロフェッショナルな外観にする方法も紹介します。
@@ -203,8 +199,3 @@ Python で **空白のWord文書を作成** し、**図形に影を追加**、**
 - [空白のWord文書を作成し、図形に影を追加する – 完全なPythonガイド](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
 - [PythonでWord図形に影を追加する方法](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
 - [PythonでWordの図形に影を追加 – 完全ガイド](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

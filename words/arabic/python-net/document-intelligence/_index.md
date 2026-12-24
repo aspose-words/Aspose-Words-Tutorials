@@ -7,12 +7,7 @@ weight: 12
 url: /ar/python-net/document-intelligence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخبارات المستندات
-
 
 يعد Document Intelligence مجالًا متطورًا يستفيد من الذكاء الاصطناعي والتعلم الآلي لاستخراج الأفكار من المستندات. يقدم Aspose.Words for Python دروسًا تعليمية شاملة حول Document Intelligence، مما يمكّن المطورين من اكتشاف القيمة المخفية في مستنداتهم.
 
@@ -31,9 +26,3 @@ url: /ar/python-net/document-intelligence/
 ## دروس ذكاء المستندات باستخدام بايثون
 ### [استخبارات المستندات الرئيسية](./master-document-intelligence/)
 أتقن التعامل مع المستندات باستخدام Aspose.Words for Python. قم بأتمتة سير العمل وتحليل البيانات ومعالجة المستندات بكفاءة. ابدأ الآن!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

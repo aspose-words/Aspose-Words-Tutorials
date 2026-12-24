@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Words for Java を使用して読み取り専用ドキュメントに編集可能な範囲を作成する方法
 
 読み取り専用ドキュメント内に編集可能範囲を作成することは、機密情報を保護しながら、特定のユーザーまたはグループに変更を許可できる強力な機能です。このチュートリアルでは、Aspose.Words for Java を使用してこれらの編集可能範囲を実装および管理する方法を解説します。作成、ネスト、編集権限の制限、例外処理について説明します。
@@ -189,13 +182,3 @@ builder.startEditableRange();
 - サポート： [Asposeフォーラム](https://forum.aspose.com/c/words/10)
 
 今すぐドキュメントに編集可能な範囲を実装して、特定のユーザーまたはグループの編集プロセスを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

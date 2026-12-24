@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verplaatsen naar kopteksten en voetteksten in Word-document
 
 ## Invoering
@@ -125,15 +119,3 @@ kunt tabellen, afbeeldingen en diverse opmaakopties van Aspose.Words gebruiken o
 
 ### Waar kan ik meer voorbeelden en tutorials vinden?
 Bekijk de [documentatie](https://reference.aspose.com/words/net/) en de [ondersteuningsforum](https://forum.aspose.com/c/words/8) voor meer voorbeelden en community-ondersteuning.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

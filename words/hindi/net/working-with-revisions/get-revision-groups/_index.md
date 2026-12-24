@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संशोधन समूह प्राप्त करें
 
 ## परिचय
@@ -110,14 +104,3 @@ Aspose.Words for .NET का उपयोग करके Word दस्ता�
 ### मैं .NET के लिए Aspose.Words कैसे खरीद सकता हूँ?
 
 आप .NET के लिए Aspose.Words खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}
