@@ -50,10 +50,6 @@ title: How to create pie chart in Word using Java
 url: /ko/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Word에서 원형 차트 만들기
 
 Java를 사용하여 Word에서 원형 차트를 만드는 것은 보고서나 대시보드를 프로그래밍 방식으로 생성할 때 흔히 요구되는 작업입니다. 이 튜토리얼에서는 **Aspose.Words for Java**를 사용해 Word 문서에 원형 차트를 삽입하고, 차트를 서식 지정하며, 폭발 거리(`explosion distance`)를 설정해 슬라이스를 강조하는 방법을 배웁니다.
@@ -187,8 +183,6 @@ System.out.println("Document saved to: " + outputPath);
 
 ## 완전한 실행 예제
 
-
-
 ## 다음에 배워야 할 내용
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
@@ -196,8 +190,3 @@ System.out.println("Document saved to: " + outputPath);
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [How to create pie chart in Word and save docx as PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

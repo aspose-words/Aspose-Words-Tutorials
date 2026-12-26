@@ -35,10 +35,6 @@ title: Java에서 빈 Word 문서를 만들고 ActiveX 버튼을 추가하기
 url: /ko/java/document-manipulation/create-blank-word-document-and-add-activex-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 Word 문서를 만들고 Java에서 ActiveX 버튼 추가하기
 
 Java에서 **빈 Word 문서를 만들** 필요가 있다면, 이 가이드는 Aspose.Words를 사용하여 방법을 보여줍니다. 또한 **ActiveX 버튼을 삽입하는 방법**, 크기 설정 및 최종 파일 저장 방법을 배울 수 있습니다. 이 단계는 최신 JDK와 무료 Aspose.Words for Java 체험판에서도 작동합니다.
@@ -194,8 +190,3 @@ public class InsertCommandButtonDemo {
 - [빈 Word 문서를 만들고 ActiveX 버튼을 추가하기 (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
 - [Java를 사용하여 Word 문서에 커맨드 버튼 삽입 방법](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Aspose.Words for Java로 빈 Word 문서 만들기](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипуляции с документами
-
-
 
 Хотите овладеть искусством работы с документами в Java? Не ищите дальше! В этой статье мы проведем вас через мир учебных пособий Aspose.Words для Java, снабдив вас знаниями и навыками, необходимыми для преуспевания в обработке документов.
 
@@ -151,11 +143,3 @@ Aspose.Words для Java — это мощный и универсальный A
 
 ### [Вставка кнопки команды в документ с использованием ActiveX‑элементов управления](./insert-command-button-into-a-document-using-activex-controls/)
 Вставьте кнопку команды в документ с помощью ActiveX. Узнайте, как добавить интерактивную кнопку, установить её текст и добавить элемент управления ActiveX за несколько шагов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

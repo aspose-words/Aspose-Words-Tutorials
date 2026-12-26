@@ -53,10 +53,6 @@ title: Kép beszúrása docx-be és alakzat elrejtése Wordben Java-val
 url: /hu/java/images-shapes/insert-image-into-docx-and-hide-shape-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép beszúrása docx-be és alakzat elrejtése Word-ben Java-val
 
 Ha **insert image into docx**-t kell beillesztenie, miközben a képet láthatatlanná teszi az elrendezésben, ez a bemutató pontosan megmutatja, hogyan. Az Aspose.Words for Java segítségével logót adhat hozzá, elrejtheti az alakzatot, és néhány kódsorral menthet egy tiszta Word-fájlt.
@@ -262,8 +258,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan rejtsünk el képet Word dokumentumban Java-val](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
 - [Word dokumentum létrehozása Java‑val – Képek beszúrása és elrejtése Aspose.Words segítségével](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Kép elrejtése Word‑ben – lépésről‑lépésre Java útmutató Aspose‑val](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

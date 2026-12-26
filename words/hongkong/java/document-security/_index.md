@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件安全
-
 
 在文字處理和文件處理中，確保文件安全至關重要。 Aspose.Words for Java 提供全面的文件安全教程，涵蓋文件保護的各個方面。開發人員將學習如何實施強大的安全措施來保護敏感資訊並防止未經授權的存取。
 
@@ -61,13 +54,3 @@
 了解如何在 Java 中使用 Aspose.Words 為 docx 文件簽名的逐步指南。
 ### [如何使用憑證在 Java 中簽署 Word 文件](./how-to-sign-a-word-document-with-a-certificate-in-java/)
 了解如何使用 Aspose.Words for Java 透過憑證簽署 Word 文件，確保文件完整性與安全性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

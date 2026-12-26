@@ -33,10 +33,6 @@ title: 如何在 Java 中使用证书对 Word 文档进行签名
 url: /zh/java/document-security/how-to-sign-a-word-document-with-a-certificate-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用证书对 Word 文档进行签名
 
 如果您需要以编程方式 **签署 Word 文档**，本指南将为您展示在 Java 中的完整解决方案。您将学习如何使用 PKCS#12 文件 **使用证书签署文档**，并一步步了解 **如何签署 Word 文件** 的具体操作。
@@ -242,7 +238,6 @@ public class SignWordDemo {
 
 ---
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在已有技术基础上进一步深入。每篇资源都提供完整的可运行代码示例和逐步解释，助您掌握更多 API 功能并在项目中尝试不同实现方式。
@@ -250,8 +245,3 @@ public class SignWordDemo {
 - [如何使用 PFX 证书签署 docx 文件 – 步骤指南](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
 - [如何使用 Java 对 Word 文档进行数字签名](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
 - [使用 Aspose.Words 在 Java 中签署 Word 文档 – 完整指南](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

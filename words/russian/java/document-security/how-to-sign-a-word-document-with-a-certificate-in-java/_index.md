@@ -33,10 +33,6 @@ title: Как подписать документ Word сертификатом 
 url: /ru/java/document-security/how-to-sign-a-word-document-with-a-certificate-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как подписать документ Word сертификатом в Java
 
 Если вам нужно **подписать документ Word** программно, это руководство покажет полное решение на Java. Вы узнаете, как **подписать документ с сертификатом** с использованием файла PKCS#12 и увидите точно **как подписать файл Word** шаг за шагом.
@@ -240,7 +236,6 @@ public class SignWordDemo {
 
 ---
 
-
 ## Что вам стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -248,8 +243,3 @@ public class SignWordDemo {
 - [Как подписать файлы docx сертификатом PFX – пошаговое руководство](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
 - [Как цифрово подписать документ Word с помощью Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
 - [Подписать документ Word в Java с Aspose.Words – Полное руководство](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

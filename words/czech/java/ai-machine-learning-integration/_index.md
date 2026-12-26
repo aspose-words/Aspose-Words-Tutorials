@@ -74,10 +74,6 @@ url: /cs/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI a integrace strojového učení – tutoriály pro Aspose.Words Java
 
 Integrace **AI** do vašich pracovních postupů s dokumenty již není futuristickým konceptem – je to praktický způsob, jak zvýšit produktivitu a vytvořit *inteligentní zpracování dokumentů* řešení. V tomto průvodci se naučíte **jak generovat docx pomocí AI** s využitím Aspose.Words pro Java, což umožňuje AI‑řízený extrakci dat, generování obsahu a překlad dokumentů v reálném čase pomocí moderních modelů strojového učení.
@@ -130,13 +126,13 @@ Načtěte svá zdrojová data, odešlete je do AI modelu, přijměte vygenerovan
 
 ## Dostupné tutoriály
 
-### [Mistrovské zpracování textu v Javě: používání Aspose.Words a AI modelů pro sumarizaci a překlad]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [Mistrovské zpracování textu v Javě: používání Aspose.Words a AI modelů pro sumarizaci a překlad](java-aspose-words-text-processing/)
 Naučte se automatizovat sumarizaci textu a překlad pomocí Aspose.Words pro Java s GPT‑4 od OpenAI a Gemini od Google. Vylepšete své Java aplikace ještě dnes.
 
-### [Vytvořit vlastní AI model – úprava odstavců Word v Javě]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [Vytvořit vlastní AI model – úprava odstavců Word v Javě](create-custom-ai-model-edit-word-paragraphs-in-java/)
 Naučte se vytvořit vlastní AI model a integrovat jej pro programovou úpravu odstavců Word pomocí Aspose.Words pro Java.
 
-### [Vytvořit Word dokument v Javě s vlastním LLM kontrolou gramatiky]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [Vytvořit Word dokument v Javě s vlastním LLM kontrolou gramatiky](create-word-document-java-with-custom-llm-grammar-check/)
 Naučte se generovat Word dokumenty v Javě a integrovat vlastní LLM pro pokročilou kontrolu gramatiky.
 
 ### [Mistrovské zpracování textu v Javě: používání Aspose.Words a AI modelů pro sumarizaci a překlad](./java-aspose-words-text-processing/)
@@ -177,14 +173,6 @@ A: Pro většinu případů použití fungují předtrénované modely dobře. P
 **Testováno s:** Aspose.Words for Java 24.12  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -197,11 +185,3 @@ A: Pro většinu případů použití fungují předtrénované modely dobře. P
 
 - [Vytvořit, upravit a konvertovat DOCX a PDF dokumenty pomocí Aspose.Words pro Java API](/words/java/document-manipulation/)
 - [Přidat vodoznak do DOCX dokumentů s Aspose.Words pro Java – konverze a export](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

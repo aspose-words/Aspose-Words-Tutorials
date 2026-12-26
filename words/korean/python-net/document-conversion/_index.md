@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 변환
-
 
 문서 변환은 문서 관리 및 워드 문서 처리에 있어 매우 중요한 부분입니다. Aspose.Words for Python은 문서 변환에 대한 포괄적인 튜토리얼을 제공하여 개발자가 다양한 형식의 문서를 원활하게 변환할 수 있도록 지원합니다.
 
@@ -148,12 +141,3 @@ Python을 사용하여 Word 수식을 LaTeX로 내보내기. 이 가이드는 Wo
 
 ### [Python과 Aspose.Words를 사용하여 docx를 markdown으로 변환하기](./convert-docx-to-markdown-with-python-and-aspose-words/)
 Aspose.Words for Python을 사용하여 docx를 markdown으로 변환합니다. 이 가이드는 Word 문서를 markdown으로 저장하고 수식을 LaTeX로 내보내는 방법을 세 단계만에 보여줍니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

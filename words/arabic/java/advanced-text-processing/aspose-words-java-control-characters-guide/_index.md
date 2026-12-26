@@ -80,10 +80,6 @@ url: /ar/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء فاتورة PDF وإتقان أحرف التحكم باستخدام Aspose.Words for Java
 
 ## المقدمة
@@ -299,11 +295,3 @@ builder.write("Text at end of column 1." + ControlChar.COLUMN_BREAK + "Text at b
 - [كيفية إنشاء مستندات PDF باستخدام Aspose.Words for Java | Document Processing API](/words/java/)
 - [حفظ Word كـ PDF باستخدام دليل Aspose Words الكامل للـ Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/)
 - [إنشاء مستند Word فارغ باستخدام دليل Aspose Words الكامل للـ Java](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

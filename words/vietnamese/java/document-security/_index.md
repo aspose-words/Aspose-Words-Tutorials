@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo mật tài liệu
-
 
 Đảm bảo bảo mật tài liệu là tối quan trọng trong xử lý văn bản và xử lý tài liệu. Aspose.Words for Java cung cấp hướng dẫn bảo mật tài liệu toàn diện, bao gồm nhiều khía cạnh khác nhau của bảo vệ tài liệu. Các nhà phát triển sẽ học cách triển khai các biện pháp bảo mật mạnh mẽ để bảo vệ thông tin nhạy cảm và ngăn chặn truy cập trái phép.
 
@@ -61,13 +54,3 @@ Hướng dẫn chi tiết cách ký số tài liệu Word bằng Java với Aspo
 Hướng dẫn cách ký tài liệu Word bằng chứng chỉ trong Java sử dụng Aspose.Words, bao gồm mã nguồn mẫu và các bước thực hiện.
 ### [Tệp PFX Chữ ký số trong Java – Hướng dẫn toàn diện](./digital-signature-pfx-file-in-java-complete-guide/)
 Hướng dẫn chi tiết cách sử dụng tệp PFX để ký số tài liệu trong Java bằng Aspose.Words, bao gồm mã nguồn và các bước cấu hình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

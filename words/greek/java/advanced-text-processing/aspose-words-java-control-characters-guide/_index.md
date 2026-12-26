@@ -82,10 +82,6 @@ url: /el/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF τιμολόγησης και να ελέγξετε τους χαρακτήρες ελέγχου με το Aspose.Words για Java
 
 ## Εισαγωγή
@@ -306,11 +302,3 @@ A: Visit the Aspose.Words documentation and the official API reference for addit
 - [Πώς να δημιουργήσετε PDF έγγραφα με το Aspose.Words for Java | Document Processing API](/words/java/)
 - [Αποθήκευση Word ως PDF με πλήρη οδηγό Aspose Words για Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/)
 - [Δημιουργία κενής Word εγγράφου με Java – Πλήρης οδηγός Aspose Words](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

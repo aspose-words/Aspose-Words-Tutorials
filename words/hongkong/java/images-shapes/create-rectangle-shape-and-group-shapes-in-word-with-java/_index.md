@@ -32,10 +32,6 @@ title: 使用 Java 在 Word 中建立矩形形狀並將形狀群組
 url: /zh-hant/java/images-shapes/create-rectangle-shape-and-group-shapes-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 Word 中建立矩形形狀並將形狀分組
 
 如果您需要在 Word 文件中使用 Java **建立矩形形狀**，本指南將逐步說明。您還將學習 **在 Word 中分組形狀**、**新增線條形狀**、**設定填充顏色** 以及 **設定線條顏色**——全部於一個可執行的範例中完成。
@@ -219,8 +215,3 @@ java -cp ".:aspose-words-23.12.jar" InsertGroupShapeDemo
 - [在 Java 中新增矩形形狀並分組形狀](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
 - [如何使用 Aspose.Words 在 Word 文件的群組形狀中建立並插入橢圓與矩形形狀](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [使用 Java 建立 Word 文件 – 隱藏形狀並設定填充顏色](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de elementos del documento
-
 
 Si eres desarrollador Java y buscas aprovechar el potencial de Aspose.Words para Java en tus tareas de procesamiento de documentos, estás en el lugar indicado. En este artículo, te guiaremos en el uso eficaz de los elementos del documento mediante tutoriales de Aspose.Words para Java.
 
@@ -52,7 +45,6 @@ Aprenda a guardar el documento Word tras modificar un gráfico de rosquilla usan
 ### [Cómo crear un docx que contenga ActiveX con Java y Aspose.Words](./how-to-create-docx-containing-activex-with-java-and-aspose-w/)
 Aprenda a crear documentos DOCX con controles ActiveX usando Java y Aspose.Words.
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [Crear un documento Word en blanco y agregar un botón ActiveX (Java)](./create-a-blank-word-document-and-add-an-activex-button-java/)
 Aprenda a crear un documento Word vacío y añadir un botón ActiveX usando Aspose.Words para Java.
@@ -148,13 +140,3 @@ Aprenda a insertar etiquetas de documento estructurado en documentos Word usando
 Aprenda a crear un gráfico de pastel en documentos Word usando Aspose.Words para Java con esta guía paso a paso.
 ### [Cómo crear un gráfico de pastel en Word usando Java](./how-to-create-pie-chart-in-word-using-java/)
 Aprenda a crear un gráfico de pastel en documentos Word usando Java y Aspose.Words paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

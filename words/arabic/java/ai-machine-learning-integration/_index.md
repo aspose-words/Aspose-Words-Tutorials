@@ -72,10 +72,6 @@ url: /ar/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج الذكاء الاصطناعي وتعلم الآلة لـ Aspose.Words Java
 
 Integrating **AI** into your document workflows is no longer a futuristic concept—it's a practical way to boost productivity and create *smart document processing* solutions. In this guide you’ll learn **how to generate docx with AI** using Aspose.Words for Java, enabling AI‑driven data extraction, content generation, and real‑time translation of documents with modern machine‑learning models.
@@ -128,13 +124,13 @@ Load your source data, send it to an AI model, receive the generated text, and f
 
 ## الدروس المتاحة
 
-### [إتقان معالجة النصوص في Java: استخدام Aspose.Words ونماذج الذكاء الاصطناعي للتلخيص والترجمة]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [إتقان معالجة النصوص في Java: استخدام Aspose.Words ونماذج الذكاء الاصطناعي للتلخيص والترجمة](java-aspose-words-text-processing/)
 Learn how to automate text summarization and translation using Aspose.Words for Java with OpenAI's GPT‑4 and Google's Gemini. Enhance your Java applications today.
 
-### [إنشاء نموذج ذكاء اصطناعي مخصص – تعديل فقرات Word في Java]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [إنشاء نموذج ذكاء اصطناعي مخصص – تعديل فقرات Word في Java](create-custom-ai-model-edit-word-paragraphs-in-java/)
 Learn how to build a custom AI model and integrate it to edit Word paragraphs programmatically using Aspose.Words for Java.
 
-### [إنشاء مستند Word في Java مع فحص القواعد اللغوية LLM مخصص]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [إنشاء مستند Word في Java مع فحص القواعد اللغوية LLM مخصص](create-word-document-java-with-custom-llm-grammar-check/)
 Learn how to generate Word documents in Java and integrate a custom LLM for advanced grammar checking.
 
 ### [إتقان معالجة النصوص في java: استخدام Aspose.Words ونماذج الذكاء الاصطناعي للتلخيص والترجمة](./java-aspose-words-text-processing/)
@@ -173,14 +169,6 @@ Learn how to create a Java grammar checker using Aspose.Words and AI models to d
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -193,11 +181,3 @@ Learn how to create a Java grammar checker using Aspose.Words and AI models to d
 
 - [إنشاء، تحرير، وتحويل مستندات DOCX و PDF باستخدام Aspose.Words API لـ Java](/words/java/document-manipulation/)
 - [إضافة علامة مائية إلى مستندات DOCX باستخدام Aspose.Words لـ Java – التحويل والتصدير](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

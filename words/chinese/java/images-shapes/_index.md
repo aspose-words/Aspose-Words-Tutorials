@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java 图像和形状教程
 
 探索使用 Aspose.Words for Java 进行图像和形状操作的全面分步指南。这些教程包含完整的代码示例和详细的解释。
@@ -29,7 +23,6 @@
 ## 可用教程
 
 ### [Create rectangle shape and group shapes in Word with Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
-
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
@@ -186,12 +179,3 @@ Aspose.Words Java 代码教程
 - [Aspose.Words 论坛](https://forum.aspose.com/c/words/8)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

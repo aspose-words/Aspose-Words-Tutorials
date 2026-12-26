@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Öğelerini Kullanma
-
 
 Belge işleme görevlerinizde Aspose.Words for Java'nın gücünden yararlanmak isteyen bir Java geliştiricisiyseniz, doğru yerdesiniz. Bu makalede, Aspose.Words for Java eğitimlerini kullanarak belge öğelerini etkili bir şekilde kullanmanız konusunda size rehberlik edeceğiz.
 
@@ -44,7 +37,6 @@ Unutmayın, pratik mükemmelleştirir ve Aspose.Words for Java ile kısa sürede
 
 ## Belge Öğelerini Kullanma Eğitimleri
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [Java için Aspose.Words'de Yorumları Kullanma](./using-comments/)
 Java için Aspose.Words'de yorumların nasıl kullanılacağını öğrenin. Belgelerinize yorum eklemek ve özelleştirmek için adım adım eğitim.
@@ -144,13 +136,3 @@ Java kullanarak Word belgesine pasta grafiği eklemeyi adım adım öğrenin.
 
 ### [Java için Aspose.Words'de yapılandırılmış belge etiketi ekleme](./how-to-insert-structured-document-tag-in-java/)
 Java'da Aspose.Words kullanarak yapılandırılmış belge etiketi eklemeyi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

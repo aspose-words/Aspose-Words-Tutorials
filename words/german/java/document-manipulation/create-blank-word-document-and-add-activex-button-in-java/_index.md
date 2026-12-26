@@ -38,10 +38,6 @@ title: Create blank Word document and add ActiveX button in Java
 url: /de/java/document-manipulation/create-blank-word-document-and-add-activex-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle ein leeres Word‑Dokument und füge einen ActiveX‑Button in Java hinzu
 
 Wenn Sie **ein leeres Word‑Dokument** in Java erstellen möchten, zeigt Ihnen diese Anleitung, wie das mit Aspose.Words funktioniert. Sie lernen außerdem **wie man einen ActiveX‑Button einfügt**, seine Größe konfiguriert und die fertige Datei speichert. Die Schritte funktionieren mit jeder aktuellen JDK und der kostenlosen Aspose.Words for Java‑Testversion.
@@ -190,17 +186,10 @@ public class InsertCommandButtonDemo {
 
 Durch das Befolgen dieses Tutorials wissen Sie jetzt, wie man **ein leeres Word‑Dokument erstellt**, **einen ActiveX‑Befehlsknopf einfügt** und **die Button‑Abmessungen** mit Java festlegt. Der Ansatz funktioniert mit jeder aktuellen JDK und gibt Ihnen volle programmgesteuerte Kontrolle über Word‑Dateien, wodurch die automatisierte Dokumentenerstellung für Berichte, Formulare und interaktive Vorlagen ermöglicht wird.
 
-
 ## Was solltest du als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Erstelle ein leeres Word‑Dokument und füge einen ActiveX‑Button hinzu (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
 - [Wie man einen CommandButton in ein Word‑Dokument mit Java einfügt](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Wie man ein leeres Word‑Dokument mit Aspose.Words for Java erstellt](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

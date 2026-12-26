@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 보안
-
 
 워드 프로세싱 및 문서 처리에서 문서 보안을 유지하는 것은 매우 중요합니다. Aspose.Words for Java는 문서 보호의 다양한 측면을 다루는 포괄적인 문서 보안 튜토리얼을 제공합니다. 개발자는 민감한 정보를 보호하고 무단 접근을 방지하기 위한 강력한 보안 조치를 구현하는 방법을 배우게 됩니다.
 
@@ -61,13 +54,3 @@ Aspose.Words for Java를 사용해 PFX 파일로 디지털 서명을 적용하�
 Aspose.Words for Java를 사용해 Word 문서에 디지털 서명을 적용하는 단계별 가이드입니다.
 ### [Java에서 인증서로 Word 문서에 서명하는 방법](./how-to-sign-a-word-document-with-a-certificate-in-java/)
 Aspose.Words for Java를 사용해 인증서로 Word 문서를 서명하고 검증하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

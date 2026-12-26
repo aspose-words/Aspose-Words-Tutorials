@@ -47,10 +47,6 @@ title: Converteer docx naar markdown met Python en Aspose.Words
 url: /nl/python/document-conversion/convert-docx-to-markdown-with-python-and-aspose-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer docx naar markdown met Python en Aspose.Words
 
 Als je **docx naar markdown wilt converteren**, biedt deze tutorial een kant‑klaar oplossing. Je ziet hoe je **Word als markdown opslaat**, LaTeX‑export voor vergelijkingen configureert, en een schoon `.md`‑bestand krijgt in slechts drie stappen.
@@ -261,8 +257,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Sla docx op als markdown – Complete gids om Word naar Markdown te converteren](/words/english/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
 - [Hoe Word opslaan als PDF en DOCX naar Markdown converteren](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
 - [Hoe Word opslaan als Markdown met LaTeX‑vergelijkingen met Aspose.Words voor Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

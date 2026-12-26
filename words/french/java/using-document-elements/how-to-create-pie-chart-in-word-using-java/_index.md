@@ -52,10 +52,6 @@ title: Comment créer un diagramme circulaire dans Word avec Java
 url: /fr/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un diagramme circulaire dans Word avec Java
 
 Créer un diagramme circulaire dans Word avec Java est une exigence courante lorsque vous générez des rapports ou des tableaux de bord de manière programmatique. Dans ce tutoriel, vous apprendrez comment insérer un diagramme circulaire dans un document Word avec **Aspose.Words for Java**, le formater et mettre en évidence une tranche en définissant sa distance d'explosion.
@@ -189,8 +185,6 @@ Si le graphique est absent ou que la tranche n’est pas éclatée, revérifiez 
 
 ## Exemple complet, exécutable
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -198,8 +192,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [How to create pie chart in Word and save docx as PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

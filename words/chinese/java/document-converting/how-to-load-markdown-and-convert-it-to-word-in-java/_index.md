@@ -56,10 +56,6 @@ title: 如何在 Java 中加载 Markdown 并将其转换为 Word
 url: /zh/java/document-converting/how-to-load-markdown-and-convert-it-to-word-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中加载 Markdown 并转换为 Word
 
 如果你需要 **在 Java 应用中加载 markdown**，本教程将展示完整步骤。阅读完本指南后，你还将了解如何使用 Aspose.Words 库 **将 markdown 转换为 docx** 并 **将 markdown 保存为 Word**。
@@ -180,7 +176,6 @@ Conversion complete. File saved as FromMarkdown.docx
 
 *祝编码愉快！如果本指南对你有帮助，请考虑与团队分享或在 GitHub 上为 Aspose.Words 项目加星。*
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步使用 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步说明。
@@ -188,8 +183,3 @@ Conversion complete. File saved as FromMarkdown.docx
 - [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [How to convert markdown to docx with Java and Aspose.Words](/words/english/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
 - [How to save Markdown as DOCX using Aspose.Words for Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Cách ký tài liệu Word bằng chứng chỉ trong Java
 url: /vi/java/document-security/how-to-sign-a-word-document-with-a-certificate-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách ký tài liệu Word bằng chứng chỉ trong Java
 
 Nếu bạn cần **sign word document** một cách lập trình, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh bằng Java. Bạn sẽ học cách **sign document with certificate** bằng tệp PKCS#12 và xem chính xác **how to sign word file** từng bước.
@@ -247,8 +243,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách ký các tệp docx bằng chứng chỉ PFX – hướng dẫn từng bước](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
 - [Cách ký số tài liệu Word bằng Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
 - [Ký tài liệu Word trong Java với Aspose.Words – Hướng dẫn đầy đủ](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

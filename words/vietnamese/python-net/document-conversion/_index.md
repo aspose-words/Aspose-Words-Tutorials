@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tài liệu
-
 
 Chuyển đổi tài liệu là một khía cạnh quan trọng của quản lý tài liệu và xử lý tài liệu Word. Aspose.Words for Python cung cấp hướng dẫn toàn diện về chuyển đổi tài liệu, cho phép các nhà phát triển chuyển đổi tài liệu giữa nhiều định dạng khác nhau một cách liền mạch.
 
@@ -215,11 +208,3 @@ Chuyển đổi docx sang pdf trong khi giữ nguyên khả năng truy cập. T�
 
 ### [Chuyển đổi docx sang markdown bằng Python và Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
 Chuyển đổi docx sang markdown bằng Aspose.Words cho Python. Hướng dẫn này cho thấy cách lưu Word dưới dạng markdown và xuất các phương trình sang LaTeX chỉ trong ba bước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

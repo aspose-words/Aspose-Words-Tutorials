@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Dokumentelementen
-
 
 Wenn Sie Java-Entwickler sind und die Leistungsfähigkeit von Aspose.Words für Java für Ihre Dokumentverarbeitung nutzen möchten, sind Sie hier genau richtig. In diesem Artikel zeigen wir Ihnen die effektive Nutzung von Dokumentelementen mithilfe von Aspose.Words für Java-Tutorials.
 
@@ -151,13 +144,3 @@ Erfahren Sie, wie Sie Inhaltssteuerelemente (SDT) in C# hinzufügen und Word-Pla
 
 ### [Wie man ein strukturiertes Dokument-Tag in Java einfügt](./how-to-insert-structured-document-tag-in-java/)
 Erfahren Sie, wie Sie mit Aspose.Words für Java strukturierte Dokument‑Tags programmgesteuert einfügen und nutzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

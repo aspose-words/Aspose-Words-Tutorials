@@ -52,10 +52,6 @@ title: How to create pie chart in Word using Java
 url: /tr/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word’de Java Kullanarak Pasta Grafiği Nasıl Oluşturulur
 
 Word’de Java kullanarak pasta grafiği oluşturmak, raporlar veya panoları programlı olarak üretirken yaygın bir gereksinimdir. Bu öğreticide **Aspose.Words for Java** ile bir Word belgesine pasta grafiği eklemeyi, biçimlendirmeyi ve dilimi patlatma (explosion) mesafesini ayarlayarak vurgulamayı öğreneceksiniz.
@@ -189,8 +185,6 @@ Grafik eksikse ya da dilim patlatılmamışsa, Aspose.Words 24.10+ kullandığ
 
 ## Tam, çalıştırılabilir örnek
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri sunar; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
@@ -198,8 +192,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın ko
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [How to create pie chart in Word and save docx as PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

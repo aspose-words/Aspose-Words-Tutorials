@@ -51,10 +51,6 @@ title: जावा का उपयोग करके वर्ड में �
 url: /hi/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word में Java का उपयोग करके पाई चार्ट कैसे बनाएं
 
 Word में Java का उपयोग करके पाई चार्ट बनाना एक सामान्य आवश्यकता है जब आप प्रोग्रामेटिक रूप से रिपोर्ट या डैशबोर्ड जनरेट करते हैं। इस ट्यूटोरियल में आप सीखेंगे कि **Aspose.Words for Java** के साथ Word दस्तावेज़ में पाई चार्ट कैसे डालें, उसे फॉर्मेट करें, और स्लाइस को उसकी एक्सप्लोजन दूरी सेट करके कैसे हाइलाइट करें।
@@ -188,8 +184,6 @@ System.out.println("Document saved to: " + outputPath);
 
 ## पूर्ण, चलाने योग्य उदाहरण
 
-
-
 ## अब आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
@@ -197,8 +191,3 @@ System.out.println("Document saved to: " + outputPath);
 - [Java में पाई स्लाइस को एक्सप्लोड कैसे करें – Aspose.Words चार्ट ट्यूटोरियल](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Word में पाई चार्ट कैसे बनाएं और docx को PDF के रूप में सहेजें](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [Java का उपयोग करके Word दस्तावेज़ में पाई चार्ट कैसे डालें](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

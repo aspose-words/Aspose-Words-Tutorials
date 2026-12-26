@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentmanipulation
-
-
 
 Vill du bemästra konsten att manipulera dokument i Java? Leta inte längre! I den här artikeln guidar vi dig genom Aspose.Words-handledning för Java och utrustar dig med den kunskap och de färdigheter som behövs för att utmärka dig inom dokumentbehandling.
 
@@ -58,12 +50,9 @@ Börja din inlärningsresa idag och lås upp de oändliga möjligheterna för do
 ## Handledningar för dokumenthantering
 ### [Create word document with a plain text content control](./create-word-document-with-a-plain-text-content-control/)
 
-
 ### [Hur man infogar en vanlig textinnehållskontroll i ett Word-dokument med C#](./how-to-insert-plain-text-content-control-in-a-word-document/)
 
-
 ### [Hur man infogar en innehållskontroll och anger platshållartext i Word med Java](./how-to-insert-content-control-set-placeholder-text-word-in-j/)
-
 
 ### [Använda rensningsalternativ i Aspose.Words för Java](./using-cleanup-options/)
 Förbättra dokumenttydligheten med Aspose.Words för Java-rensningsalternativ. Lär dig hur du tar bort tomma stycken, oanvända regioner och mer.
@@ -164,13 +153,3 @@ Infoga en kommandoknapp i ett dokument med ActiveX. Lär dig hur du lägger till
 ### [Skapa ett tomt Word-dokument och lägg till en ActiveX‑knapp i Java](./create-blank-word-document-and-add-activex-button-in-java/)
 
 Lär dig skapa ett tomt Word-dokument och infoga en ActiveX‑knapp med Aspose.Words för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

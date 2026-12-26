@@ -35,10 +35,6 @@ title: Utwórz prostokątny kształt i grupuj kształty w Wordzie przy użyciu J
 url: /pl/java/images-shapes/create-rectangle-shape-and-group-shapes-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kształt prostokąta i grupuj kształty w Wordzie przy użyciu Javy
 
 Jeśli potrzebujesz **create rectangle shape** w dokumencie Word przy użyciu Javy, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Dowiesz się także, jak **group shapes in Word**, **add line shape**, **set fill color** i **set line color** — wszystko w jednym, gotowym do uruchomienia przykładzie.
@@ -224,8 +220,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Dodaj prostokąt i grupuj kształty w Javie](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
 - [Jak tworzyć i wstawiać elipsy oraz prostokąty wewnątrz grupy kształtów w dokumencie Word przy użyciu Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Utwórz dokument Word w Javie – ukryj kształt i ustaw kolor wypełnienia](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

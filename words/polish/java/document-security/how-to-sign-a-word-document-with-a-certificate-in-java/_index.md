@@ -33,10 +33,6 @@ title: Jak podpisać dokument Word certyfikatem w Javie
 url: /pl/java/document-security/how-to-sign-a-word-document-with-a-certificate-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podpisać dokument Word certyfikatem w Javie
 
 Jeśli potrzebujesz **podpisać dokument Word** programowo, ten przewodnik pokazuje kompletną rozwiązanie w Javie. Nauczysz się jak **podpisać dokument przy użyciu certyfikatu** przy użyciu pliku PKCS#12 i zobaczysz dokładnie **jak podpisać plik Word** krok po kroku.
@@ -242,17 +238,10 @@ Następnie eksploruj powiązane tematy, takie jak **dodawanie autorytetów znacz
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak podpisać pliki docx certyfikatem PFX – przewodnik krok po kroku](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
 - [Jak cyfrowo podpisać dokument Word przy użyciu Javy](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
 - [Podpisz dokument Word w Javie przy użyciu Aspose.Words – Kompletny przewodnik](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bilder- und Formen-Tutorials für Aspose.Words Java
 
 Entdecken Sie umfassende Schritt-für-Schritt-Anleitungen für Bild- und Formoperationen mit Aspose.Words für Java. Diese Tutorials enthalten vollständige Codebeispiele und detaillierte Erklärungen.
@@ -33,7 +27,6 @@ In der Dokumentenverarbeitung ist die Integration von Bildern und Formen entsche
 ### [Wie man ein Shape in Word mit Aspose.Words ausblendet](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
 
 ### [Benutzerdefiniertes Speichern von Seiten und Bildern in Java mit Aspose.Words-Rückrufen](./aspose-words-java-callback-custom-savings/)
 Ein Code-Tutorial für Aspose.Words Java
@@ -224,15 +217,6 @@ Form mit DocumentBuilder in C# einfügen, um gruppierte Formen in einer DOCX‑D
 
 ### [Wie man mit benutzerdefinierten Formen in Word in C# arbeitet](./how-to-work-with-custom-shapes-word-in-c/)
 Erfahren Sie, wie Sie benutzerdefinierte Word‑Formen in C# verwenden, um ein Rechteck einzufügen, mehrere Formen zu gruppieren und Word‑Formen in einem Word‑Dokument auszublenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ### [Wie man ein leeres Word-Dokument erstellt und mehrere Formen gruppiert](./how-to-create-blank-word-document-and-group-multiple-shapes/)
 

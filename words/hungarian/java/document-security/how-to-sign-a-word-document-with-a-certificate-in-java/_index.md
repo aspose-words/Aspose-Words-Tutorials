@@ -34,10 +34,6 @@ title: Hogyan lehet aláírni egy Word-dokumentumot tanúsítvánnyal Java-ban
 url: /hu/java/document-security/how-to-sign-a-word-document-with-a-certificate-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan aláírjunk egy Word dokumentumot tanúsítvánnyal Java-ban
 
 Ha programozott módon kell **Word dokumentum aláírása** elvégezni, ez az útmutató egy teljes megoldást mutat be Java-ban. Megtanulja, hogyan **tanúsítvánnyal aláírja a dokumentumot** egy PKCS#12 fájl használatával, és pontosan **hogyan aláírjunk egy Word fájlt** lépésről lépésre.
@@ -241,7 +237,6 @@ Ezután fedezze fel a kapcsolódó témákat, például **adding timestamp autho
 
 ---
 
-
 ## Mit érdemes következőként megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -249,8 +244,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to sign docx files with a PFX certificate – step‑by‑step guide](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
 - [How to digitally sign Word document using Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
 - [Sign Word Document in Java with Aspose.Words – Complete Guide](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

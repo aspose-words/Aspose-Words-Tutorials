@@ -57,10 +57,6 @@ title: How to insert structured document tag in Java
 url: /java/using-document-elements/how-to-insert-structured-document-tag-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert structured document tag in Java – complete guide
 
 If you need to **insert structured document tag** in a Word file, this tutorial shows you exactly how to do it with Aspose.Words for Java. You’ll get a ready‑to‑run example, a clear explanation of each line, and tips for extending the solution to real‑world scenarios.
@@ -286,17 +282,10 @@ You now know how to **insert structured document tag** in a Word document using 
 
 Next, explore related topics such as **Java content control** validation, **Word document automation** with mail‑merge, and integrating the solution into a Spring Boot REST endpoint that generates personalized contracts on the fly. Experiment with different tag types to build rich, interactive Word forms that fit your business workflow.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Using Structured Document Tags (SDT) in Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
 - [How to create structured document tag in Java using Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
 - [How to add content control word in a Word document using Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

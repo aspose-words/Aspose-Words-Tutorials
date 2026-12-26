@@ -36,10 +36,6 @@ title: Buat bentuk persegi panjang dan grupkan bentuk di Word dengan Java
 url: /id/java/images-shapes/create-rectangle-shape-and-group-shapes-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat bentuk persegi panjang dan mengelompokkan bentuk di Word dengan Java
 
 Jika Anda perlu **membuat bentuk persegi panjang** dalam dokumen Word menggunakan Java, panduan ini menunjukkan cara melakukannya secara tepat. Anda juga akan belajar **mengelompokkan bentuk di Word**, **menambahkan bentuk garis**, **mengatur warna isi**, dan **mengatur warna garis**—semua dalam satu contoh yang dapat dijalankan.
@@ -218,17 +214,10 @@ Selanjutnya, pertimbangkan untuk mengeksplorasi:
 
 Silakan bereksperimen dengan warna, ukuran, dan transformasi grup yang berbeda untuk memenuhi kebutuhan pelaporan atau pembuatan diagram Anda sendiri. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Add rectangle shape and group shapes in Java](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Create word document java – hide shape and set fill color](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java için Görüntüler ve Şekiller Eğitimleri
 
 Aspose.Words for Java kullanarak resim ve şekil işlemleri için kapsamlı adım adım kılavuzları keşfedin. Bu eğitimler eksiksiz kod örnekleri ve ayrıntılı açıklamalar içerir.
@@ -30,20 +24,15 @@ Belge işleme alanında, görsel olarak çekici ve bilgilendirici içerik oluşt
 
 ### [How to group shapes in Word and set their dimensions programmatically](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
-
 ### [How to use Aspose to insert image and hide it in a Word document](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
-
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
-
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 ### [Aspose.Words kullanarak Word'de şekli gizleme](./how-to-hide-shape-in-word-using-aspose-words/)
 
-
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
 
 ### [Aspose.Words Geri Aramaları ile Java'da Özel Sayfa ve Resim Kaydetme](./aspose-words-java-callback-custom-savings/)
 Aspose.Words Java için bir kod eğitimi
@@ -230,13 +219,3 @@ C#'ta Word'te özel şekilleri kullanarak dikdörtgen şekli eklemeyi, birden fa
 - [Aspose.Words Forum](https://forum.aspose.com/c/words/8)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

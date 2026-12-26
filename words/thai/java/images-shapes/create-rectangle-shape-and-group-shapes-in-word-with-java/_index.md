@@ -34,10 +34,6 @@ title: สร้างรูปสี่เหลี่ยมผืนผ้า�
 url: /th/java/images-shapes/create-rectangle-shape-and-group-shapes-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปสี่เหลี่ยมและจัดกลุ่มรูปใน Word ด้วย Java
 
 หากคุณต้องการ **สร้างรูปสี่เหลี่ยม** ในเอกสาร Word ด้วย Java คู่มือนี้จะแสดงวิธีทำอย่างละเอียด คุณยังจะได้เรียนรู้การ **จัดกลุ่มรูปใน Word**, **เพิ่มรูปเส้น**, **ตั้งค่าสีเติม**, และ **ตั้งค่าสีเส้น** — ทั้งหมดในตัวอย่างที่สามารถรันได้ในครั้งเดียว
@@ -223,8 +219,3 @@ java -cp ".:aspose-words-23.12.jar" InsertGroupShapeDemo
 - [Add rectangle shape and group shapes in Java](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Create word document java – hide shape and set fill color](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

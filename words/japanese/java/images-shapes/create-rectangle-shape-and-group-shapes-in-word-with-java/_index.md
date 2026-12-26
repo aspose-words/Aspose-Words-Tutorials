@@ -33,10 +33,6 @@ title: JavaでWordに矩形シェイプを作成し、シェイプをグルー�
 url: /ja/java/images-shapes/create-rectangle-shape-and-group-shapes-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWordに長方形シェイプを作成し、シェイプをグループ化する
 
 Javaを使用してWord文書に**長方形シェイプを作成**する必要がある場合、このガイドが正確な手順を示します。また、**Wordでシェイプをグループ化**、**線シェイプの追加**、**塗りつぶし色の設定**、**線の色の設定**を、すべて単一の実行可能な例で学べます。
@@ -220,8 +216,3 @@ JavaでWord文書に**長方形シェイプを作成**し、**Wordでシェイ�
 - [Javaで長方形シェイプを追加し、シェイプをグループ化する](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
 - [Aspose.Words を使用して Word 文書のグループシェイプ内に楕円形と長方形シェイプを作成・挿入する方法](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [JavaでWord文書を作成 – シェイプを非表示にし塗りつぶし色を設定する](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

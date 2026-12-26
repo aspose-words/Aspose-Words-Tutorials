@@ -49,10 +49,6 @@ title: Java を使用して Word で円グラフを作成する方法
 url: /ja/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して Word に円グラフを作成する方法
 
 Java を使用して Word に円グラフを作成することは、レポートやダッシュボードをプログラムで生成する際の一般的な要件です。このチュートリアルでは、**Aspose.Words for Java** を使って Word 文書に円グラフを挿入し、書式設定を行い、スライスの爆発距離を設定して強調表示する方法を学びます。
@@ -186,8 +182,6 @@ System.out.println("Document saved to: " + outputPath);
 
 ## 完全な実行可能サンプル
 
-
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -195,8 +189,3 @@ System.out.println("Document saved to: " + outputPath);
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [How to create pie chart in Word and save docx as PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

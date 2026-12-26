@@ -53,10 +53,6 @@ title: Bild in docx einfügen und Form in Word mit Java ausblenden
 url: /de/java/images-shapes/insert-image-into-docx-and-hide-shape-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in docx einfügen und Form in Word mit Java ausblenden
 
 Wenn Sie **ein Bild in docx einfügen** müssen, während das Bild im Layout unsichtbar bleibt, zeigt Ihnen dieses Tutorial genau, wie das geht. Mit Aspose.Words für Java können Sie ein Logo hinzufügen, die Form ausblenden und eine saubere Word‑Datei mit nur wenigen Codezeilen speichern.
@@ -263,8 +259,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Bild in einem Word‑Dokument mit Java ausblendet](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
 - [Word‑Dokument mit Java erstellen – Bilder einfügen und ausblenden mit Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Bild in Word ausblenden – Schritt‑für‑Schritt‑Java‑Leitfaden mit Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

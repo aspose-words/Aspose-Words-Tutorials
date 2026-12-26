@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumelemek használata
-
 
 Ha Java fejlesztő vagy, és szeretnéd kihasználni az Aspose.Words for Java erejét a dokumentumfeldolgozási feladataidban, akkor jó helyen jársz. Ebben a cikkben végigvezetünk a dokumentumelemek hatékony használatán az Aspose.Words for Java oktatóanyagok segítségével.
 
@@ -49,7 +42,6 @@ Tanuld meg, hogyan adhatod hozzá a Forms2OleControl elemet a DOCX dokumentumokh
 ### [Word dokumentum létrehozása programozottan és gomb beszúrása](./create-word-document-programmatically-and-insert-a-button/)
 Tanuld meg, hogyan hozhatsz létre Word dokumentumot programból, és szúrj be gombot interaktív funkciókkal.
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [Kördiagram beszúrása Wordben – adatcímke százalék hozzáadása](./how-to-insert-pie-chart-in-word-add-data-label-percent/)
 Tanuld meg, hogyan szúrj be kördiagramot a Word dokumentumba, és add hozzá az adatcímkék százalékos értékét.
@@ -135,11 +127,3 @@ Tanuld meg, hogyan szúrj be kördiagramot egy Word dokumentumba Java segítség
 ### [Makró gomb létrehozása Word dokumentumban az Aspose.Words for Java segítségével](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 
 ### [Helyőrző szöveg beállítása Word tartalomvezérlőben C#-val](./set-placeholder-text-in-a-word-content-control-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

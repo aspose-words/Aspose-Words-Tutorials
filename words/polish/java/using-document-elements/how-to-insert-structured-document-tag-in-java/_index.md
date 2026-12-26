@@ -59,10 +59,6 @@ title: Jak wstawić znacznik strukturalnego dokumentu w Javie
 url: /pl/java/using-document-elements/how-to-insert-structured-document-tag-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw znacznik strukturalny dokumentu w Javie – kompletny przewodnik
 
 Jeśli potrzebujesz **wstawić znacznik strukturalny dokumentu** w pliku Word, ten samouczek pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Words for Java. Otrzymasz gotowy do uruchomienia przykład, jasne wyjaśnienie każdej linii oraz wskazówki, jak rozszerzyć rozwiązanie na scenariusze rzeczywiste.
@@ -295,8 +291,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Używanie znaczników strukturalnych dokumentu (SDT) w Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
 - [Jak utworzyć znacznik strukturalny dokumentu w Javie przy użyciu Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
 - [Jak dodać kontrolkę treści w dokumencie Word przy użyciu Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

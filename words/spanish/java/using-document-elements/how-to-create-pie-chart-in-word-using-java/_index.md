@@ -51,10 +51,6 @@ title: Cómo crear un gráfico de pastel en Word usando Java
 url: /es/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un gráfico circular en Word usando Java
 
 Crear un gráfico circular en Word usando Java es un requisito frecuente cuando generas informes o paneles de forma programática. En este tutorial aprenderás a insertar un gráfico circular en un documento Word con **Aspose.Words for Java**, formatearlo y enfatizar una porción estableciendo su distancia de explosión.
@@ -188,8 +184,6 @@ Si el gráfico falta o la porción no está explotada, revisa que estés usando 
 
 ## Ejemplo completo y ejecutable
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -197,8 +191,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [How to create pie chart in Word and save docx as PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /ru/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF‑счёт и управлять управляющими символами с помощью Aspose.Words для Java
 
 ## Введение
@@ -302,11 +298,3 @@ A: Посетите документацию Aspose.Words и официальн�
 - [Как создать PDF‑документы с Aspose.Words for Java | Document Processing API](/words/java/)
 - [Сохранить Word как PDF с полным руководством Aspose Words для Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/)
 - [Создать пустой Word‑документ с Java: полное руководство Aspose Words](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文檔元素
-
 
 如果您是 Java 開發人員，希望在文件處理任務中利用 Aspose.Words for Java 的強大功能，那麼您來對地方了。在本文中，我們將指導您使用 Aspose.Words for Java 教學有效地使用文件元素。
 
@@ -44,7 +37,6 @@
 
 ## 使用文件元素教學
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [在 Aspose.Words for Java 中使用註釋](./using-comments/)
 了解如何在 Aspose.Words for Java 中使用註解。有關在文件中新增和自訂註解的逐步教學。
@@ -156,13 +148,3 @@
 
 ### [在 Word 內容控制項中使用 C# 設定佔位文字](./set-placeholder-text-in-a-word-content-control-with-c/)
 ### [如何在 Java 中使用 Aspose.Words 建立結構化文件標記](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumkonverzió
-
 
 A dokumentumkonvertálás a dokumentumkezelés és a Word-dokumentumfeldolgozás kulcsfontosságú aspektusa. Az Aspose.Words for Python átfogó oktatóanyagokat kínál a dokumentumkonvertálásról, lehetővé téve a fejlesztők számára, hogy zökkenőmentesen konvertálják a dokumentumokat a különböző formátumok között.
 
@@ -33,9 +26,7 @@ Az Aspose.Words for Python segítségével történő dokumentumkonvertálás el
 ## Python dokumentumkonverziós oktatóanyagok
 ### [How to export markdown from a DOCX using Aspose.Words for Python](./how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
 
-
 ### [Hogyan mentse a Markdown-et egy DOCX fájlból az Aspose.Words for Python használatával](./how-to-save-markdown-from-a-docx-file-using-aspose-words-for/)
-
 
 ### [Python dokumentumkonverzió - Teljes útmutató](./python-document-conversion/)
 Tanuld meg a Python dokumentumkonvertálást az Aspose.Words for Python segítségével. Konvertálj, szerkeszd és szabd testre a dokumentumokat könnyedén. Növeld a termelékenységedet most!
@@ -127,11 +118,3 @@ Konvertálja a docx-et pdf-re, miközben megőrzi az akadálymentességet. Tanul
 
 ### [DOCX konvertálása markdown formátumba Python és Aspose.Words segítségével](./convert-docx-to-markdown-with-python-and-aspose-words/)
 A docx konvertálása markdown formátumba az Aspose.Words for Python segítségével. Ez az útmutató megmutatja, hogyan lehet a Word dokumentumot markdownként menteni, és a képleteket LaTeX-be exportálni mindössze három lépésben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

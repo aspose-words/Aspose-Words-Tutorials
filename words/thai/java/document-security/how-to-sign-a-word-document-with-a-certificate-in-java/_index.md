@@ -32,10 +32,6 @@ title: วิธีลงนามเอกสาร Word ด้วยใบร�
 url: /th/java/document-security/how-to-sign-a-word-document-with-a-certificate-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลงลายเซ็นเอกสาร Word ด้วยใบรับรองใน Java
 
 หากคุณต้องการ **ลงลายเซ็นเอกสาร word** อย่างอัตโนมัติ คู่มือนี้จะแสดงวิธีแก้ไขแบบครบถ้วนใน Java คุณจะได้เรียนรู้วิธี **ลงลายเซ็นเอกสารด้วยใบรับรอง** โดยใช้ไฟล์ PKCS#12 และเห็นขั้นตอน **วิธีลงลายเซ็นไฟล์ word** อย่างละเอียดทีละขั้นตอน
@@ -241,17 +237,10 @@ public class SignWordDemo {
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
 - [How to sign docx files with a PFX certificate – step‑by‑step guide](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
 - [How to digitally sign Word document using Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
 - [Sign Word Document in Java with Aspose.Words – Complete Guide](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

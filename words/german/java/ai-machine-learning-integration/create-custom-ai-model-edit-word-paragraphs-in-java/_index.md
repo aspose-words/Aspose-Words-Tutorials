@@ -50,10 +50,6 @@ title: Erstelle ein benutzerdefiniertes KI-Modell zum Bearbeiten von Word-Absät
 url: /de/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle benutzerdefiniertes KI‑Modell – Word‑Absätze in Java bearbeiten
 
 Haben Sie jemals **benutzerdefiniertes KI‑Modell erstellen** benötigt, das einen Absatz in einer Word‑Datei verfeinern kann? Vielleicht haben Sie einen Stapel Verträge, die alle ein wenig zu lässig klingen, und Sie möchten den Text mit einer einzigen Codezeile formeller machen. Die gute Nachricht ist, dass Sie genau das tun können – ohne externe Dienste, ohne schwere SDKs, nur Aspose.Words für Java und einen OpenAI‑kompatiblen Endpunkt.
@@ -286,10 +282,3 @@ Wir haben Ihnen gezeigt, wie Sie mit Aspose.Words ein **benutzerdefiniertes KI�
 - [Word‑Dokument in Java mit benutzerdefinierter LLM‑Grammatikprüfung erstellen](/words/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/)
 - [KI mit Aspose.Words für Java API integrieren, um DOCX‑ und PDF‑Dokumentenverarbeitung zu automatisieren – KI & ML](/words/java/ai-machine-learning-integration/)
 - [Java Aspose Words Textverarbeitung](/words/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

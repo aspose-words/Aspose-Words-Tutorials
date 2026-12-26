@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Dönüştürme
-
 
 Belge dönüştürme, belge yönetimi ve kelime belge işlemenin önemli bir yönüdür. Aspose.Words for Python, belge dönüştürme konusunda kapsamlı eğitimler sunarak geliştiricilerin belgeleri çeşitli biçimler arasında sorunsuz bir şekilde dönüştürmesini sağlar.
 
@@ -33,15 +26,12 @@ Geliştiriciler, Python için Aspose.Words ile belge dönüştürme konusunda uz
 ## Python Belge Dönüştürme Eğitimleri
 ### [Create accessible PDF from Word with Aspose.Words for Python](./create-accessible-pdf-from-word-with-aspose-words-for-python/)
 
-
 ### [How to save Word as PDF and convert DOCX to Markdown](./how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-
 
 ### [Python Belge Dönüştürme - Tam Kılavuz](./python-document-conversion/)
 Python için Aspose.Words ile Python belge dönüşümünü öğrenin. Belgeleri zahmetsizce dönüştürün, düzenleyin ve özelleştirin. Şimdi üretkenliği artırın!
 
 ### [Word'den Markdown Kaydetme – Tam Python Kılavuzu](./how-to-save-markdown-from-word-complete-python-guide/)
-
 
 ### [Word'ü Markdown Olarak Kaydet – Tam Python Kılavuzu](./save-word-as-markdown-complete-python-guide/)
 
@@ -181,11 +171,3 @@ erişilebilirliği koruyarak docx'i pdf'ye dönüştür. Python'da PDF/UA uyumlu
 
 ### [Python ve Aspose.Words ile docx'i markdown'a dönüştür](./convert-docx-to-markdown-with-python-and-aspose-words/)
 Convert docx to markdown using Aspose.Words for Python. This guide shows how to save word as markdown and export equations to LaTeX in just three steps.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

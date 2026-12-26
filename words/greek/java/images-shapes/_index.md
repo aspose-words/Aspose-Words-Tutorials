@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκπαιδευτικά βίντεο για εικόνες και σχήματα για το Aspose.Words Java
 
 Εξερευνήστε αναλυτικούς οδηγούς βήμα προς βήμα για λειτουργίες εικόνων και σχημάτων χρησιμοποιώντας το Aspose.Words για Java. Αυτά τα σεμινάρια περιλαμβάνουν πλήρη παραδείγματα κώδικα και λεπτομερείς εξηγήσεις.
@@ -37,7 +31,6 @@
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
 ### [Πώς να δημιουργήσετε σχήμα ορθογωνίου και να ομαδοποιήσετε σχήματα σε Word χρησιμοποιώντας C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
-
 
 ### [Προσαρμοσμένη αποθήκευση σελίδων και εικόνων σε Java με Aspose.Words Callbacks](./aspose-words-java-callback-custom-savings/)
 Ένα σεμινάριο κώδικα για το Aspose.Words Java
@@ -156,13 +149,3 @@
 - [Φόρουμ Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

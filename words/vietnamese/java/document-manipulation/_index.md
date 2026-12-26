@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác tài liệu
-
-
 
 Bạn đang muốn thành thạo nghệ thuật xử lý tài liệu trong Java? Không cần tìm đâu xa! Trong bài viết này, chúng tôi sẽ hướng dẫn bạn qua thế giới hướng dẫn Aspose.Words dành cho Java, trang bị cho bạn kiến thức và kỹ năng cần thiết để thành thạo trong xử lý tài liệu.
 
@@ -165,11 +157,3 @@ Tìm hiểu cách thêm điều khiển ActiveX trong C# — chèn điều khi�
 
 ### [Chèn nút lệnh vào tài liệu bằng điều khiển ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 Chèn nút lệnh vào tài liệu bằng ActiveX. Tìm hiểu cách thêm nút tương tác, đặt văn bản cho nút và thêm điều khiển ActiveX trong vài bước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

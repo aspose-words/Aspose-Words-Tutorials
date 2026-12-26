@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentelementen gebruiken
-
 
 Ben je een Java-ontwikkelaar die de kracht van Aspose.Words voor Java wil benutten voor je documentverwerking? Dan ben je hier aan het juiste adres. In dit artikel leggen we je uit hoe je documentelementen effectief kunt gebruiken met behulp van Aspose.Words voor Java-tutorials.
 
@@ -127,13 +120,3 @@ Leer hoe u een gestructureerde documenttag maakt in Java met Aspose.Words. Staps
 ### [Hoe een gestructureerde documenttag in Java in te voegen](./how-to-insert-structured-document-tag-in-java/)
 
 Leer hoe u een gestructureerde documenttag in Java toevoegt met Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

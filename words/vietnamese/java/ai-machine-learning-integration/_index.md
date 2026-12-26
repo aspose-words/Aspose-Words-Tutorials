@@ -73,10 +73,6 @@ url: /vi/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn tích hợp AI & học máy cho Aspose.Words Java
 
 Tích hợp **AI** vào quy trình tài liệu của bạn không còn là khái niệm tương lai—đó là cách thực tiễn để tăng năng suất và tạo ra các giải pháp *xử lý tài liệu thông minh*. Trong hướng dẫn này, bạn sẽ học **cách tạo docx với AI** bằng Aspose.Words cho Java, cho phép trích xuất dữ liệu, tạo nội dung và dịch tài liệu theo thời gian thực bằng các mô hình máy học hiện đại.
@@ -129,13 +125,13 @@ Tải dữ liệu nguồn của bạn, gửi nó tới mô hình AI, nhận văn
 
 ## Các hướng dẫn có sẵn
 
-### [Làm chủ xử lý văn bản trong Java: sử dụng Aspose.Words & mô hình AI để tóm tắt và dịch]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [Làm chủ xử lý văn bản trong Java: sử dụng Aspose.Words & mô hình AI để tóm tắt và dịch](java-aspose-words-text-processing/)
 Tìm hiểu cách tự động hoá tóm tắt và dịch văn bản bằng Aspose.Words cho Java với OpenAI GPT‑4 và Google Gemini. Nâng cao ứng dụng Java của bạn ngay hôm nay.
 
-### [Tạo mô hình AI tùy chỉnh – chỉnh sửa đoạn Word trong Java]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [Tạo mô hình AI tùy chỉnh – chỉnh sửa đoạn Word trong Java](create-custom-ai-model-edit-word-paragraphs-in-java/)
 Tìm hiểu cách xây dựng mô hình AI tùy chỉnh và tích hợp nó để chỉnh sửa các đoạn Word một cách lập trình bằng Aspose.Words cho Java.
 
-### [Tạo tài liệu Word Java với Kiểm tra Ngữ pháp LLM Tùy chỉnh]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [Tạo tài liệu Word Java với Kiểm tra Ngữ pháp LLM Tùy chỉnh](create-word-document-java-with-custom-llm-grammar-check/)
 Tìm hiểu cách tạo tài liệu Word trong Java và tích hợp LLM tùy chỉnh để kiểm tra ngữ pháp nâng cao.
 
 ### [Làm chủ xử lý văn bản trong java: sử dụng Aspose.Words & mô hình AI để tóm tắt và dịch](/java-aspose-words-text-processing/)
@@ -176,14 +172,6 @@ Tìm hiểu cách tạo công cụ kiểm tra ngữ pháp Java bằng Aspose.Wor
 **Kiểm tra với:** Aspose.Words cho Java 24.12  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -196,11 +184,3 @@ Tìm hiểu cách tạo công cụ kiểm tra ngữ pháp Java bằng Aspose.Wor
 
 - [Tạo, chỉnh sửa và chuyển đổi tài liệu DOCX và PDF bằng API Aspose.Words cho Java](/words/java/document-manipulation/)
 - [Thêm Watermark vào tài liệu DOCX với Aspose.Words cho Java – Chuyển đổi và Xuất](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

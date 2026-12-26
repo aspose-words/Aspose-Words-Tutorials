@@ -51,10 +51,6 @@ title: Πώς να δημιουργήσετε διάγραμμα πίτας στ
 url: /el/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε διάγραμμα πίτας στο Word χρησιμοποιώντας Java
 
 Η δημιουργία διαγράμματος πίτας στο Word χρησιμοποιώντας Java είναι μια κοινή απαίτηση όταν δημιουργείτε αναφορές ή πίνακες ελέγχου προγραμματιστικά. Σε αυτό το tutorial θα μάθετε πώς να εισάγετε ένα διάγραμμα πίτας σε ένα έγγραφο Word με **Aspose.Words for Java**, να το μορφοποιήσετε και να τονίσετε ένα τμήμα ορίζοντας την απόσταση έκρηξης του.
@@ -188,8 +184,6 @@ System.out.println("Document saved to: " + outputPath);
 
 ## Πλήρες, εκτελέσιμο παράδειγμα
 
-
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -197,8 +191,3 @@ System.out.println("Document saved to: " + outputPath);
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [How to create pie chart in Word and save docx as PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

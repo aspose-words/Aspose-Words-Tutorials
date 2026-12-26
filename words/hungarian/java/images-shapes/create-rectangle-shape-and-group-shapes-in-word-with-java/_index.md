@@ -35,10 +35,6 @@ title: Create rectangle shape and group shapes in Word with Java
 url: /hu/java/images-shapes/create-rectangle-shape-and-group-shapes-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakzat létrehozása és alakzatok csoportosítása Wordben Java-val
 
 Ha Java-val szeretne **create rectangle shape**-t létrehozni egy Word dokumentumban, ez az útmutató pontosan megmutatja, hogyan. Emellett megtanulja, hogyan **group shapes in Word**, **add line shape**, **set fill color**, és **set line color**—mindegyik egyetlen, futtatható példában.
@@ -222,8 +218,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Téglalap alakzat hozzáadása és alakzatok csoportosítása Java-ban](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
 - [Hogyan hozhatunk létre és szúrhatunk be ellipszis és téglalap alakzatokat egy csoportos alakzatba egy Word dokumentumban az Aspose.Words használatával](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Word dokumentum létrehozása Java-val – alakzat elrejtése és kitöltőszín beállítása](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

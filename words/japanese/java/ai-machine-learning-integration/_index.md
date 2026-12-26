@@ -72,10 +72,6 @@ url: /ja/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java の AI と機械学習統合チュートリアル
 
 Integrating **AI** into your document workflows is no longer a futuristic concept—it's a practical way to boost productivity and create *smart document processing* solutions. In this guide you’ll learn **how to generate docx with AI** using Aspose.Words for Java, enabling AI‑driven data extraction, content generation, and real‑time translation of documents with modern machine‑learning models.
@@ -130,13 +126,13 @@ Aspose.Words の Maven 依存関係と、AI サービスを呼び出すために
 
 ## 利用可能なチュートリアル
 
-### [Java でテキスト処理をマスター：Aspose.Words と AI モデルを使用した要約と翻訳]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [Java でテキスト処理をマスター：Aspose.Words と AI モデルを使用した要約と翻訳](java-aspose-words-text-processing/)
 Aspose.Words for Java と OpenAI の GPT‑4、Google の Gemini を使用して、テキスト要約と翻訳を自動化する方法を学びます。Java アプリケーションを今すぐ強化しましょう。
 
-### [カスタム AI モデルを作成 – Java で Word 段落を編集]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [カスタム AI モデルを作成 – Java で Word 段落を編集](create-custom-ai-model-edit-word-paragraphs-in-java/)
 カスタム AI モデルを構築し、Aspose.Words for Java を使用してプログラムで Word の段落を編集する方法を学びます。
 
-### [カスタム LLM 文法チェックで Java の Word ドキュメントを作成]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [カスタム LLM 文法チェックで Java の Word ドキュメントを作成](create-word-document-java-with-custom-llm-grammar-check/)
 Java で Word ドキュメントを生成し、カスタム LLM を統合して高度な文法チェックを行う方法を学びます。
 
 ### [Java でテキスト処理をマスター：Aspose.Words と AI モデルを使用した要約と翻訳](./java-aspose-words-text-processing/)
@@ -177,14 +173,6 @@ A: 多くのユースケースでは、事前学習済みモデルで十分で�
 **テスト済み:** Aspose.Words for Java 24.12  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -197,11 +185,3 @@ A: 多くのユースケースでは、事前学習済みモデルで十分で�
 
 - [Aspose.Words for Java API を使用した DOCX と PDF ドキュメントの作成、編集、変換](/words/java/document-manipulation/)
 - [Aspose.Words for Java で DOCX ドキュメントに透かしを追加 – 変換とエクスポート](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /hu/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI & gépi tanulás integrációs útmutatók az Aspose.Words Java-hoz
 
 Az **AI** integrálása a dokumentumfolyamatokba már nem futurisztikus koncepció—gyakorlati módja a termelékenység növelésének és az *okos dokumentumfeldolgozási* megoldások létrehozásának. Ebben az útmutatóban megtanulja, **hogyan generáljon docx-et AI-val** az Aspose.Words for Java használatával, lehetővé téve az AI‑vezérelt adatkinyerést, tartalomgenerálást és a dokumentumok valós idejű fordítását modern gépi tanulási modellekkel.
@@ -129,13 +125,13 @@ Töltse be a forrásadatokat, küldje el egy AI modellnek, fogadja a generált s
 
 ## Elérhető útmutatók
 
-### [Mesteri szövegfeldolgozás Java-ban: Aspose.Words és AI modellek használata összefoglaláshoz és fordításhoz]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [Mesteri szövegfeldolgozás Java-ban: Aspose.Words és AI modellek használata összefoglaláshoz és fordításhoz](java-aspose-words-text-processing/)
 Ismerje meg, hogyan automatizálhatja a szövegösszefoglalást és fordítást az Aspose.Words for Java segítségével az OpenAI GPT‑4 és a Google Gemini használatával. Fejlessze Java alkalmazásait még ma.
 
-### [Egyedi AI modell létrehozása – Word bekezdések szerkesztése Java-ban]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [Egyedi AI modell létrehozása – Word bekezdések szerkesztése Java-ban](create-custom-ai-model-edit-word-paragraphs-in-java/)
 Ismerje meg, hogyan építhet fel egy egyedi AI modellt, és integrálhatja azt a Word bekezdések programozott szerkesztéséhez az Aspose.Words for Java használatával.
 
-### [Word dokumentum létrehozása Java-ban egyedi LLM nyelvhelyesség-ellenőrzéssel]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [Word dokumentum létrehozása Java-ban egyedi LLM nyelvhelyesség-ellenőrzéssel](create-word-document-java-with-custom-llm-grammar-check/)
 Ismerje meg, hogyan generálhat Word dokumentumokat Java-ban, és integrálhat egy egyedi LLM-et a fejlett nyelvhelyesség-ellenőrzéshez.
 
 ### [Mesteri szövegfeldolgozás java-ban: Aspose.Words és AI modellek használata összefoglaláshoz és fordításhoz](./java-aspose-words-text-processing/)
@@ -174,14 +170,6 @@ V: A legtöbb esetben a előre‑tréningezett modellek jól működnek. Ha nagy
 **Tesztelve a következővel:** Aspose.Words for Java 24.12  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -194,11 +182,3 @@ V: A legtöbb esetben a előre‑tréningezett modellek jól működnek. Ha nagy
 
 - [DOCX és PDF dokumentumok létrehozása, szerkesztése és konvertálása az Aspose.Words for Java API használatával](/words/java/document-manipulation/)
 - [Vízjel hozzáadása DOCX dokumentumokhoz az Aspose.Words for Java‑val – konvertálás és exportálás](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

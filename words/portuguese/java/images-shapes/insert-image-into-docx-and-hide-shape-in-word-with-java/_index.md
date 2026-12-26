@@ -52,10 +52,6 @@ title: Inserir imagem em docx e ocultar forma no Word com Java
 url: /pt/java/images-shapes/insert-image-into-docx-and-hide-shape-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir imagem em docx e ocultar forma no Word com Java
 
 Se você precisa **inserir imagem em docx** enquanto mantém a figura invisível no layout, este tutorial mostra exatamente como fazer. Usando Aspose.Words para Java você pode adicionar um logotipo, ocultar a forma e salvar um arquivo Word limpo em apenas algumas linhas de código.
@@ -264,8 +260,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como ocultar imagem word em um documento Word usando Java](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
 - [Criar documento Word Java – Inserir e ocultar imagens com Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Ocultar imagem no Word – guia passo a passo Java com Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation de documents
-
-
 
 Vous souhaitez maîtriser l'art de la manipulation de documents en Java ? Ne cherchez plus ! Dans cet article, nous vous guiderons à travers les tutoriels Aspose.Words pour Java, vous fournissant les connaissances et les compétences nécessaires pour exceller dans le traitement de documents.
 
@@ -155,11 +147,3 @@ Apprenez à ajouter des contrôles ActiveX en C# — insérer un contrôle Activ
 
 ### [Insérer un bouton de commande dans un document à l'aide de contrôles ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 Insérez un bouton de commande dans un document avec ActiveX. Apprenez comment ajouter un bouton interactif, définir le texte du bouton et ajouter un contrôle ActiveX en quelques étapes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

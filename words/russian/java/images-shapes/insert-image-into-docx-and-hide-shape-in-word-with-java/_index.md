@@ -54,10 +54,6 @@ title: Вставка изображения в docx и скрытие фигу�
 url: /ru/java/images-shapes/insert-image-into-docx-and-hide-shape-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка изображения в docx и скрытие фигуры в Word с помощью Java
 
 Если вам нужно **вставить изображение в docx** и одновременно сделать картинку невидимой в макете, этот учебник покажет, как это сделать. С помощью Aspose.Words for Java вы можете добавить логотип, скрыть фигуру и сохранить чистый файл Word всего в несколько строк кода.
@@ -263,8 +259,3 @@ for (Node node : (Iterable<Node>) shapes) {
 - [Как скрыть изображение в документе Word с помощью Java](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
 - [Создание Word Document Java – Вставка и скрытие изображений с Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Скрыть изображение в Word – пошаговое руководство Java с Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Δημιουργία σχήματος ορθογωνίου και ομα�
 url: /el/java/images-shapes/create-rectangle-shape-and-group-shapes-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σχήματος ορθογωνίου και ομαδοποίηση σχημάτων στο Word με Java
 
 Αν χρειάζεστε **να δημιουργήσετε σχήμα ορθογωνίου** σε ένα έγγραφο Word χρησιμοποιώντας Java, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε επίσης **να ομαδοποιείτε σχήματα στο Word**, **να προσθέτετε σχήμα γραμμής**, **να ορίζετε χρώμα γεμίσματος**, και **να ορίζετε χρώμα γραμμής**—όλα σε ένα ενιαίο, εκτελέσιμο παράδειγμα.
@@ -224,8 +220,3 @@ java -cp ".:aspose-words-23.12.jar" InsertGroupShapeDemo
 - [Add rectangle shape and group shapes in Java](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
 - [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Create word document java – hide shape and set fill color](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

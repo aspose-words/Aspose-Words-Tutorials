@@ -34,10 +34,6 @@ title: Create rectangle shape and group shapes in Word with Java
 url: /cs/java/images-shapes/create-rectangle-shape-and-group-shapes-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obdélníkového tvaru a seskupení tvarů ve Wordu pomocí Javy
 
 Pokud potřebujete **create rectangle shape** v dokumentu Word pomocí Javy, tento návod vám přesně ukáže, jak na to. Také se naučíte **group shapes in Word**, **add line shape**, **set fill color** a **set line color** — vše v jednom spustitelném příkladu.
@@ -221,8 +217,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidání obdélníkového tvaru a seskupení tvarů v Javě](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
 - [Jak vytvořit a vložit elipsové a obdélníkové tvary uvnitř skupinového tvaru v dokumentu Word pomocí Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Vytvoření Word dokumentu v Javě – skrytí tvaru a nastavení barvy výplně](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

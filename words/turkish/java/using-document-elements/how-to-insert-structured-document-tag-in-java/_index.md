@@ -58,10 +58,6 @@ title: Java'da yapılandırılmış belge etiketi nasıl eklenir
 url: /tr/java/using-document-elements/how-to-insert-structured-document-tag-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da yapılandırılmış belge etiketi ekleme – tam rehber
 
 Bir Word dosyasına **insert structured document tag** eklemeniz gerekiyorsa, bu eğitim Aspose.Words for Java ile bunu tam olarak nasıl yapacağınızı gösterir. Hazır‑çalıştır bir örnek, her satırın net açıklaması ve çözümü gerçek‑dünya senaryolarına genişletmek için ipuçları alacaksınız.
@@ -292,8 +288,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından
 - [Using Structured Document Tags (SDT) in Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
 - [How to create structured document tag in Java using Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
 - [How to add content control word in a Word document using Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriais de imagens e formas para Aspose.Words Java
 
 Explore guias passo a passo abrangentes para operações com imagens e formas usando o Aspose.Words para Java. Esses tutoriais incluem exemplos de código completos e explicações detalhadas.
@@ -34,7 +28,6 @@ No âmbito do processamento de documentos, a integração de imagens e formas é
 
 ### [Create Word document programmatically and add a shape in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
 
-
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 ### [Como ocultar forma no Word usando Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
@@ -44,7 +37,6 @@ No âmbito do processamento de documentos, a integração de imagens e formas é
 ### [Como criar forma retangular e agrupar formas no Word usando C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
 ### [Criar forma retangular em um documento Word usando Java](./create-rectangle-shape-in-a-word-document-using-java/)
-
 
 ### [Salvamento personalizado de páginas e imagens em Java com retornos de chamada Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Um tutorial de código para Aspose.Words Java
@@ -184,13 +176,3 @@ Aprenda a usar formas personalizadas do Word em C# para inserir uma forma retang
 - [Fórum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

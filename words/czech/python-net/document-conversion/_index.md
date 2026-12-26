@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konverze dokumentů
-
 
 Konverze dokumentů je klíčovým aspektem správy dokumentů a zpracování dokumentů v aplikaci Word. Aspose.Words pro Python nabízí komplexní návody na konverzi dokumentů, které vývojářům umožňují bezproblémově převádět dokumenty mezi různými formáty.
 
@@ -264,11 +257,3 @@ Převést docx na pdf při zachování přístupnosti. Naučte se exportovat dok
 
 ### [Převod docx na markdown pomocí Pythonu a Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
 Převést docx na markdown pomocí Aspose.Words pro Python. Tento průvodce ukazuje, jak uložit Word jako markdown a exportovat rovnice do LaTeXu ve třech krocích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

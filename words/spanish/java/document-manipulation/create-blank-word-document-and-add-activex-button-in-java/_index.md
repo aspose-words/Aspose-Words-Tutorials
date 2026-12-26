@@ -35,10 +35,6 @@ title: Create blank Word document and add ActiveX button in Java
 url: /es/java/document-manipulation/create-blank-word-document-and-add-activex-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento Word en blanco y agregar un botón ActiveX en Java
 
 Si necesitas **crear un documento Word en blanco** en Java, esta guía te muestra cómo hacerlo usando Aspose.Words. También aprenderás **cómo insertar un botón ActiveX**, configurar su tamaño y guardar el archivo final. Los pasos funcionan con cualquier JDK reciente y la versión de prueba gratuita de Aspose.Words for Java.
@@ -187,17 +183,10 @@ public class InsertCommandButtonDemo {
 
 Al seguir este tutorial ahora sabes cómo **crear un documento Word en blanco**, **insertar un botón de comando ActiveX** y **establecer las dimensiones del botón** usando Java. El enfoque funciona con cualquier JDK reciente y te brinda control total programático sobre archivos Word, permitiendo la generación automática de documentos para informes, formularios y plantillas interactivas.
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Create a blank Word document and add an ActiveX button (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
 - [How to insert command button in a Word document using Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [How to create blank word document with Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

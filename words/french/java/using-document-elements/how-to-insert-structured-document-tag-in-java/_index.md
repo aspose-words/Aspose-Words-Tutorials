@@ -58,10 +58,6 @@ title: Comment insérer une balise de document structuré en Java
 url: /fr/java/using-document-elements/how-to-insert-structured-document-tag-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une balise de document structuré dans Java – guide complet
 
 Si vous devez **insérer une balise de document structuré** dans un fichier Word, ce tutoriel vous montre exactement comment le faire avec Aspose.Words for Java. Vous obtiendrez un exemple prêt à l’exécution, une explication claire de chaque ligne, et des astuces pour étendre la solution à des scénarios réels.
@@ -294,8 +290,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Using Structured Document Tags (SDT) in Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
 - [How to create structured document tag in Java using Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
 - [How to add content control word in a Word document using Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion de documents
-
 
 La conversion de documents est un aspect crucial de la gestion documentaire et du traitement de documents Word. Aspose.Words pour Python propose des tutoriels complets sur la conversion de documents, permettant aux développeurs de convertir facilement des documents entre différents formats.
 
@@ -387,11 +380,3 @@ convertir docx en pdf tout en préservant l'accessibilité. Apprenez à exporter
 
 ### [Convertir docx en markdown avec Python et Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
 Convert docx to markdown using Aspose.Words for Python. This guide shows how to save word as markdown and export equations to LaTeX in just three steps.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

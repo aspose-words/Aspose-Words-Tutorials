@@ -72,10 +72,6 @@ url: /ko/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI 및 머신러닝 통합 튜토리얼 for Aspose.Words Java
 
 AI를 문서 워크플로에 **통합**하는 것은 더 이상 미래적인 개념이 아니라 생산성을 높이고 *스마트 문서 처리* 솔루션을 만드는 실용적인 방법입니다. 이 가이드에서는 Aspose.Words for Java를 사용하여 **AI로 docx를 생성하는 방법**을 배우게 되며, AI 기반 데이터 추출, 콘텐츠 생성 및 최신 머신러닝 모델을 활용한 문서 실시간 번역을 가능하게 합니다.
@@ -128,13 +124,13 @@ Aspose.Words Maven 의존성과 AI 서비스를 호출할 HTTP 클라이언트�
 
 ## 사용 가능한 튜토리얼
 
-### [Java에서 텍스트 처리 마스터: Aspose.Words 및 AI 모델을 사용한 요약 및 번역]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [Java에서 텍스트 처리 마스터: Aspose.Words 및 AI 모델을 사용한 요약 및 번역](java-aspose-words-text-processing/)
 OpenAI의 GPT‑4와 Google의 Gemini를 사용하여 Aspose.Words for Java로 텍스트 요약 및 번역을 자동화하는 방법을 배웁니다. 오늘 Java 애플리케이션을 향상시키세요.
 
-### [맞춤형 AI 모델 만들기 – Java에서 Word 단락 편집]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [맞춤형 AI 모델 만들기 – Java에서 Word 단락 편집](create-custom-ai-model-edit-word-paragraphs-in-java/)
 맞춤형 AI 모델을 구축하고 Aspose.Words for Java를 사용해 Word 단락을 프로그래밍 방식으로 편집하는 방법을 배웁니다.
 
-### [Java에서 맞춤형 LLM 문법 검사와 함께 Word 문서 만들기]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [Java에서 맞춤형 LLM 문법 검사와 함께 Word 문서 만들기](create-word-document-java-with-custom-llm-grammar-check/)
 Java에서 Word 문서를 생성하고 맞춤형 LLM을 통합하여 고급 문법 검사를 수행하는 방법을 배웁니다.
 
 ### [Java에서 텍스트 처리 마스터: Aspose.Words 및 AI 모델을 사용한 요약 및 번역](./java-aspose-words-text-processing/)
@@ -175,14 +171,6 @@ A: 대부분의 경우 사전 학습된 모델로 충분합니다. 더 높은 �
 **테스트 환경:** Aspose.Words for Java 24.12  
 **작성자:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -195,11 +183,3 @@ A: 대부분의 경우 사전 학습된 모델로 충분합니다. 더 높은 �
 
 - [Aspose.Words for Java API를 사용한 DOCX 및 PDF 문서 생성, 편집 및 변환](/words/java/document-manipulation/)
 - [Aspose.Words for Java로 DOCX 문서에 워터마크 추가 – 변환 및 내보내기](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

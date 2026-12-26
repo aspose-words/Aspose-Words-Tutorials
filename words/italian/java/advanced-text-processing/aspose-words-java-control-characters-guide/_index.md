@@ -82,10 +82,6 @@ url: /it/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare PDF di fattura e gestire i caratteri di controllo con Aspose.Words per Java
 
 ## Introduzione
@@ -308,10 +304,3 @@ A: Visita la documentazione di Aspose.Words e il riferimento API ufficiale per u
 - [Come creare documenti PDF con Aspose.Words per Java | Document Processing API](/words/java/)
 - [Salva Word come PDF con Aspose Words Guida completa Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/)
 - [Crea documento Word vuoto con Java Guida completa Aspose Words](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

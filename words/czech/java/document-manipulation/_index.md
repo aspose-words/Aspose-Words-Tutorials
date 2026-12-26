@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s dokumenty
-
-
 
 Chcete zvládnout umění manipulace s dokumenty v Javě? Už nehledejte! V tomto článku vás provedeme světem tutoriálů Aspose.Words pro Javu a vybavíme vás znalostmi a dovednostmi potřebnými k vynikajícímu zpracování dokumentů.
 
@@ -155,11 +147,3 @@ Kompletní průvodce vytvořením ActiveX tlačítka v souboru DOCX pomocí Aspo
 Naučte se, jak vytvořit prázdný dokument Word a přidat do něj ActiveX tlačítko pomocí Aspose.Words pro Javu.
 ### [Vytvoření prázdného dokumentu s interaktivním tlačítkem v aplikaci Word pomocí Javy](./create-blank-document-with-an-interactive-command-button-in/)
 Naučte se, jak v Javě vytvořit prázdný dokument Word a přidat do něj interaktivní tlačítko příkazu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

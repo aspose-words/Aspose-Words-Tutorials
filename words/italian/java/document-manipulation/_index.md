@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione dei documenti
-
-
 
 Desideri padroneggiare l'arte della manipolazione dei documenti in Java? Non cercare oltre! In questo articolo, ti guideremo attraverso il mondo dei tutorial di Aspose.Words per Java, fornendoti le conoscenze e le competenze necessarie per eccellere nell'elaborazione dei documenti.
 
@@ -148,13 +140,3 @@ Scopri come aggiungere controlli ActiveX in C# — inserisci un controllo Active
 
 ### [Inserire un pulsante di comando in un documento usando i controlli ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 Inserisci un pulsante di comando in un documento con ActiveX. Scopri come aggiungere un pulsante interattivo, impostare il testo del pulsante e aggiungere il controllo ActiveX in pochi passaggi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

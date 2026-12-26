@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Güvenliği
-
 
 Belge güvenliğinin sağlanması, kelime işleme ve belge işlemede en önemli unsurdur. Aspose.Words for Java, belge korumasının çeşitli yönlerini kapsayan kapsamlı belge güvenliği eğitimleri sunar. Geliştiriciler, hassas bilgileri korumak ve yetkisiz erişimi önlemek için sağlam güvenlik önlemlerinin nasıl uygulanacağını öğrenecekler.
 
@@ -61,13 +54,3 @@ Java’da Aspose.Words kullanarak PFX dosyasıyla dijital imza oluşturma ve do�
 Java için Aspose.Words kullanarak docx dosyalarını nasıl imzalayacağınızı adım adım öğrenin.
 ### [Java'da bir Word belgesini sertifika ile imzalama](./how-to-sign-a-word-document-with-a-certificate-in-java/)
 Java ve Aspose.Words kullanarak bir Word belgesini sertifika ile güvenli bir şekilde imzalamayı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

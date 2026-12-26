@@ -52,10 +52,6 @@ title: How to create pie chart in Word using Java
 url: /ru/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать круговую диаграмму в Word с помощью Java
 
 Создание круговой диаграммы в Word с помощью Java является распространённой задачей при программной генерации отчётов или панелей мониторинга. В этом руководстве вы узнаете, как вставить круговую диаграмму в документ Word с помощью **Aspose.Words for Java**, отформатировать её и выделить сектор, задав расстояние взрыва.
@@ -189,8 +185,6 @@ System.out.println("Document saved to: " + outputPath);
 
 ## Полный, исполняемый пример
 
-
-
 ## Что вам следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -198,8 +192,3 @@ System.out.println("Document saved to: " + outputPath);
 - [Как взорвать сектор круговой диаграммы в Java – руководство по Aspose.Words chart](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Как создать круговую диаграмму в Word и сохранить docx как PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [Как вставить круговую диаграмму в документ Word с помощью Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

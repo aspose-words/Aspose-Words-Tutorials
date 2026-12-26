@@ -35,10 +35,6 @@ title: Java ile Word'de dikdörtgen şekli oluşturun ve şekilleri gruplayın
 url: /tr/java/images-shapes/create-rectangle-shape-and-group-shapes-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Word'de dikdörtgen şekli oluşturma ve şekilleri gruplama
 
 Java kullanarak bir Word belgesinde **create rectangle shape** oluşturmanız gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. Ayrıca **group shapes in Word**, **add line shape**, **set fill color**, ve **set line color** öğreneceksiniz — hepsi tek bir çalıştırılabilir örnek içinde.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java'da dikdörtgen şekli ekleme ve şekilleri gruplama](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
 - [Aspose.Words kullanarak bir Word belgesinde grup şekli içinde elips ve dikdörtgen şekilleri oluşturma ve ekleme](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [Java ile Word belgesi oluşturma – şekli gizleme ve dolgu rengi ayarlama](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

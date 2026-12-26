@@ -56,10 +56,6 @@ title: How to load markdown and convert it to Word in Java
 url: /java/document-converting/how-to-load-markdown-and-convert-it-to-word-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to load markdown and convert it to Word in Java
 
 If you need to **how to load markdown** in a Java application, this tutorial shows you the exact steps. By the end of the guide you’ll also know how to **convert markdown to docx** and **save markdown as Word** using the Aspose.Words library.
@@ -180,17 +176,10 @@ By mastering **how to load markdown** and **convert markdown to word**, you can 
 
 *Happy coding! If you found this guide useful, consider sharing it with teammates or starring the Aspose.Words repository on GitHub.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [How to convert markdown to docx with Java and Aspose.Words](/words/english/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
 - [How to save Markdown as DOCX using Aspose.Words for Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

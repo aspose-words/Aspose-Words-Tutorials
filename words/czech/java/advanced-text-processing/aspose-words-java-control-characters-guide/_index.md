@@ -80,10 +80,6 @@ url: /cs/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit fakturu PDF a ovládat řídicí znaky pomocí Aspose.Words pro Java
 
 ## Úvod
@@ -308,11 +304,3 @@ A: Navštivte dokumentaci Aspose.Words a oficiální referenci API pro další �
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/java/)
 - [Save Word As Pdf With Aspose Words Complete Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/)
 - [Create Blank Word Document With Java Full Aspose Words Guide](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Jak vložit strukturovanou značku dokumentu v Javě
 url: /cs/java/using-document-elements/how-to-insert-structured-document-tag-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení strukturovaného značky dokumentu v Javě – kompletní průvodce
 
 Pokud potřebujete **vložit strukturovanou značku dokumentu** do souboru Word, tento tutoriál vám přesně ukáže, jak to provést pomocí Aspose.Words pro Java. Dostanete připravený příklad, jasné vysvětlení každého řádku a tipy, jak rozšířit řešení pro reálné scénáře.
@@ -291,8 +287,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Použití Structured Document Tags (SDT) v Aspose.Words pro Java](/words/english/java/document-manipulation/using-structured-document-tags/)
 - [Jak vytvořit strukturovanou značku dokumentu v Javě pomocí Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
 - [Jak přidat content control word do Word dokumentu pomocí Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

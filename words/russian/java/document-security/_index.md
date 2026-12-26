@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Безопасность документов
-
 
 Обеспечение безопасности документов имеет первостепенное значение при обработке текстов и документов. Aspose.Words для Java предлагает комплексные руководства по безопасности документов, охватывающие различные аспекты защиты документов. Разработчики узнают, как реализовать надежные меры безопасности для защиты конфиденциальной информации и предотвращения несанкционированного доступа.
 
@@ -61,13 +54,3 @@
 Узнайте, как создать и использовать PFX‑файл цифровой подписи в Java с помощью Aspose.Words, включая генерацию, импорт и подпись документов.
 ### [Как подписать docx в Java – пошаговое руководство](./how-to-sign-docx-in-java-step-by-step-guide/)
 Пошаговое руководство по подписанию файлов docx в Java с использованием Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

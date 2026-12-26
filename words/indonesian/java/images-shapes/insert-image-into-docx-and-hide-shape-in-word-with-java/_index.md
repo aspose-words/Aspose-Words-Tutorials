@@ -53,10 +53,6 @@ title: Masukkan gambar ke dalam docx dan sembunyikan bentuk di Word dengan Java
 url: /id/java/images-shapes/insert-image-into-docx-and-hide-shape-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert image into docx and hide shape in Word with Java
 
 Jika Anda perlu **insert image into docx** sambil juga menjaga gambar tidak terlihat dalam tata letak, tutorial ini menunjukkan secara tepat cara melakukannya. Dengan menggunakan Aspose.Words for Java Anda dapat menambahkan logo, menyembunyikan bentuk, dan menyimpan file Word yang bersih hanya dengan beberapa baris kode.
@@ -262,8 +258,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menyembunyikan gambar word dalam dokumen Word menggunakan Java](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
 - [Buat Dokumen Word Java – Sisipkan dan Sembunyikan Gambar dengan Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Sembunyikan gambar di Word – panduan Java langkah demi langkah dengan Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

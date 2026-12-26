@@ -7,15 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Manipülasyonu
-
-
 
 Java'da belge düzenleme sanatında ustalaşmak mı istiyorsunuz? Daha fazla aramayın! Bu yazıda, sizi Aspose.Words for Java eğitimlerinin dünyasına götüreceğiz ve belge işlemede başarılı olmak için gereken bilgi ve becerileri size sağlayacağız.
 
@@ -140,13 +132,3 @@ C#'de ActiveX denetimlerini eklemeyi öğrenin—ActiveX denetimi ekleyin, komut
 
 ### [ActiveX denetimlerini kullanarak bir belgeye komut düğmesi ekleme](./insert-command-button-into-a-document-using-activex-controls/)
 ActiveX ile bir belgeye komut düğmesi ekleyin. Etkileşimli düğme eklemeyi, düğme metnini ayarlamayı ve birkaç adımda ActiveX kontrolü eklemeyi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Wie man ein strukturiertes Dokument‑Tag in Java einfügt
 url: /de/java/using-document-elements/how-to-insert-structured-document-tag-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Structured Document Tag in Java einfügen – vollständige Anleitung
 
 Wenn Sie **structured document tag** in einer Word‑Datei einfügen müssen, zeigt Ihnen dieses Tutorial genau, wie Sie dies mit Aspose.Words für Java erledigen. Sie erhalten ein sofort ausführbares Beispiel, eine klare Erklärung jeder Zeile und Tipps, wie Sie die Lösung auf reale Szenarien erweitern können.
@@ -287,17 +283,10 @@ Sie wissen jetzt, wie Sie **structured document tag** in einem Word‑Dokument m
 
 Als nächstes können Sie verwandte Themen erkunden, etwa **Java content control**‑Validierung, **Word document automation** mit Seriendruck und die Integration der Lösung in einen Spring Boot‑REST‑Endpoint, der on‑the‑fly personalisierte Verträge erzeugt. Experimentieren Sie mit verschiedenen Tag‑Typen, um reichhaltige, interaktive Word‑Formulare zu bauen, die in Ihren Geschäfts‑Workflows passen.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Using Structured Document Tags (SDT) in Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
 - [How to create structured document tag in Java using Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
 - [How to add content control word in a Word document using Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

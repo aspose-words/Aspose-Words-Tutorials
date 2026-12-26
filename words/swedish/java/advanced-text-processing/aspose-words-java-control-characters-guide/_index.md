@@ -81,10 +81,6 @@ url: /sv/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar faktura‑PDF och behärskar kontrolltecken med Aspose.Words för Java
 
 ## Introduktion
@@ -302,11 +298,3 @@ A: Besök Aspose.Words‑dokumentationen och den officiella API‑referensen fö
 - [Hur man skapar PDF-dokument med Aspose.Words för Java | Document Processing API](/words/java/)
 - [Spara Word som PDF med Aspose Words komplett Java‑guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/)
 - [Skapa tomt Word‑dokument med Java fullständig Aspose Words‑guide](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z elementów dokumentu
-
 
 Jeśli jesteś programistą Java i chcesz wykorzystać moc Aspose.Words for Java w zadaniach przetwarzania dokumentów, trafiłeś we właściwe miejsce. W tym artykule przeprowadzimy Cię przez efektywne używanie elementów dokumentu za pomocą samouczków Aspose.Words for Java.
 
@@ -48,7 +41,6 @@ Dowiedz się, jak w Aspose.Words for Java wygenerować wykres kołowy w dokumenc
 ### [Jak utworzyć wykres kołowy w Wordzie przy użyciu Java](./how-to-create-pie-chart-in-word-using-java/)
 
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [Korzystanie z komentarzy w Aspose.Words dla Java](./using-comments/)
 Dowiedz się, jak używać komentarzy w Aspose.Words dla Java. Samouczek krok po kroku dotyczący dodawania i dostosowywania komentarzy w dokumentach.
@@ -111,13 +103,3 @@ Dowiedz się, jak dodać przycisk makra do dokumentu Word przy pomocy Aspose.Wor
 ### [Jak utworzyć znacznik strukturalny dokumentu w Javie przy użyciu Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 Dowiedz się, jak w Aspose.Words for Java utworzyć znacznik strukturalny dokumentu, aby organizować zawartość i ułatwić przetwarzanie.
 ### [Jak wstawić znacznik strukturalny dokumentu w Javie](./how-to-insert-structured-document-tag-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

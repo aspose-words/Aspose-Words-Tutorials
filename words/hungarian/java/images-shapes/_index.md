@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek és alakzatok oktatóanyagai Aspose.Words Java-hoz
 
 Fedezz fel átfogó, lépésről lépésre bemutató útmutatókat a kép- és alakzatműveletekhez az Aspose.Words for Java használatával. Ezek az oktatóanyagok teljes kódpéldákat és részletes magyarázatokat tartalmaznak.
@@ -30,17 +24,13 @@ dokumentumfeldolgozás területén a képek és alakzatok integrálása kulcsfon
 
 ### [Create Word document programmatically and add a shape in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
 
-
 ### [How to insert ellipse and rectangle shapes inside a group shape with Aspose.Words](./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 ### [Hogyan rejtsünk el alakzatot a Wordben az Aspose.Words használatával](./how-to-hide-shape-in-word-using-aspose-words/)
 
-
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
 
 ### [Egyéni oldal és kép mentése Java-ban Aspose.Words visszahívásokkal](./aspose-words-java-callback-custom-savings/)
 Kód oktatóanyag az Aspose.Words Java-hoz
@@ -212,11 +202,6 @@ Ismerje meg, hogyan hozhat létre üres Word dokumentumot és csoportosíthatja 
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
-
-
-
-
-
 ### [Téglalap alakzat hozzáadása és alakzatok csoportosítása Word-ben Java-val](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
 
 ### [Hogyan adjunk hozzá alakzatot Word dokumentumokhoz az Aspose.Words for Java-val](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
@@ -229,9 +214,3 @@ Alakzat beszúrása a DocumentBuilder segítségével C#-ban, csoportosított al
 
 ### [Hogyan dolgozzunk egyéni alakzatokkal a Wordben C#-ban](./how-to-work-with-custom-shapes-word-in-c/)
 Tanulja meg, hogyan használja az egyéni Word‑alakzatokat C#‑ban a téglalap alakzat beszúrásához, több alakzat csoportosításához és a Word‑alakzat elrejtéséhez egy Word‑dokumentumban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

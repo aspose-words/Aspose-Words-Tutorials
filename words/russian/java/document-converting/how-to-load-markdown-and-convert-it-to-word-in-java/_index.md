@@ -58,10 +58,6 @@ title: Как загрузить markdown и конвертировать его
 url: /ru/java/document-converting/how-to-load-markdown-and-convert-it-to-word-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить markdown и конвертировать его в Word на Java
 
 Если вам нужно **how to load markdown** в Java‑приложении, этот учебник покажет вам точные шаги. К концу руководства вы также узнаете, как **convert markdown to docx** и **save markdown as Word** с использованием библиотеки Aspose.Words.
@@ -189,8 +185,3 @@ Conversion complete. File saved as FromMarkdown.docx
 - [Как прочитать и загрузить файл Markdown в Java с помощью Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [Как конвертировать markdown в docx с помощью Java и Aspose.Words](/words/english/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
 - [Как сохранить Markdown как DOCX, используя Aspose.Words for Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

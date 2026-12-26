@@ -49,10 +49,6 @@ title: How to create pie chart in Word using Java
 url: /zh/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 在 Word 中创建饼图
 
 如何使用 Java 在 Word 中创建饼图是一个在程序化生成报告或仪表板时的常见需求。在本教程中，您将学习如何使用 **Aspose.Words for Java** 将饼图插入 Word 文档、对其进行格式化，并通过设置爆炸距离来突出显示某个切片。
@@ -186,8 +182,6 @@ System.out.println("Document saved to: " + outputPath);
 
 ## 完整、可运行的示例
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步掌握 API 功能并探索替代实现方案，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -195,8 +189,3 @@ System.out.println("Document saved to: " + outputPath);
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [How to create pie chart in Word and save docx as PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

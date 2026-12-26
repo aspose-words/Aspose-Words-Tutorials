@@ -72,10 +72,6 @@ url: /zh/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java 的 AI 与机器学习集成教程
 
 将 **AI** 融入文档工作流已不再是未来概念——它是一种提升生产力并创建 *智能文档处理* 解决方案的实用方式。在本指南中，您将学习如何使用 Aspose.Words for Java **通过 AI 生成 docx**，实现 AI 驱动的数据提取、内容生成以及使用现代机器学习模型对文档进行实时翻译。
@@ -128,13 +124,13 @@ Aspose.Words 让您以编程方式操作 DOCX、PDF 和 HTML，同时将智能�
 
 ## 可用教程
 
-### [掌握 Java 文本处理：使用 Aspose.Words 与 AI 模型进行摘要和翻译]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [掌握 Java 文本处理：使用 Aspose.Words 与 AI 模型进行摘要和翻译](java-aspose-words-text-processing/)
 了解如何使用 Aspose.Words for Java 与 OpenAI 的 GPT‑4 和 Google 的 Gemini 自动化文本摘要和翻译。立即提升您的 Java 应用程序。
 
-### [创建自定义 AI 模型 – 在 Java 中编辑 Word 段落]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [创建自定义 AI 模型 – 在 Java 中编辑 Word 段落](create-custom-ai-model-edit-word-paragraphs-in-java/)
 了解如何构建自定义 AI 模型并将其集成到使用 Aspose.Words for Java 以编程方式编辑 Word 段落的流程中。
 
-### [使用自定义 LLM 语法检查在 Java 中创建 Word 文档]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [使用自定义 LLM 语法检查在 Java 中创建 Word 文档](create-word-document-java-with-custom-llm-grammar-check/)
 了解如何在 Java 中生成 Word 文档并集成自定义 LLM 进行高级语法检查。
 
 ### [掌握 Java 文本处理：使用 Aspose.Words 与 AI 模型进行摘要和翻译](./java-aspose-words-text-processing/)
@@ -175,14 +171,6 @@ A: 对大多数使用场景，预训练模型已足够。如果需要更高的�
 **测试环境：** Aspose.Words for Java 24.12  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -195,11 +183,3 @@ A: 对大多数使用场景，预训练模型已足够。如果需要更高的�
 
 - [使用 Aspose.Words for Java API 创建、编辑和转换 DOCX 与 PDF 文档](/words/java/document-manipulation/)
 - [使用 Aspose.Words for Java 为 DOCX 文档添加水印 – 转换与导出](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

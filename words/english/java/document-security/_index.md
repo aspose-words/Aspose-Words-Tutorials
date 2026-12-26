@@ -7,15 +7,7 @@ weight: 17
 url: /java/document-security/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document Security
-
 
 Ensuring document security is paramount in word processing and document processing. Aspose.Words for Java offers comprehensive document security tutorials, covering various aspects of document protection. Developers will learn how to implement robust security measures to safeguard sensitive information and prevent unauthorized access.
 
@@ -62,13 +54,3 @@ Learn how to create and use PFX files for digital signatures in Aspose.Words for
 Learn how to digitally sign DOCX files in Java using Aspose.Words with a clear step‑by‑step guide and sample code.
 ### [How to sign a Word document with a certificate in Java](./how-to-sign-a-word-document-with-a-certificate-in-java/)
 Learn how to sign Word documents using a certificate in Java with Aspose.Words. Step-by-step guide with sample code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

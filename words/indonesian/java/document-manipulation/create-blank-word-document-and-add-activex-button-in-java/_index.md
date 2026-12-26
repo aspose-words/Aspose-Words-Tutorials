@@ -35,10 +35,6 @@ title: Create blank Word document and add ActiveX button in Java
 url: /id/java/document-manipulation/create-blank-word-document-and-add-activex-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dokumen Word kosong dan tambahkan tombol ActiveX di Java
 
 Jika Anda perlu **membuat dokumen Word kosong** di Java, panduan ini menunjukkan cara melakukannya menggunakan Aspose.Words. Anda juga akan belajar **cara menyisipkan tombol ActiveX**, mengonfigurasi ukurannya, dan menyimpan file akhir. Langkah-langkah ini bekerja dengan JDK terbaru apa pun dan versi percobaan gratis Aspose.Words untuk Java.
@@ -194,8 +190,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Buat dokumen Word kosong dan tambahkan tombol ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
 - [Cara menyisipkan tombol perintah dalam dokumen Word menggunakan Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Cara membuat dokumen Word kosong dengan Aspose.Words untuk Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

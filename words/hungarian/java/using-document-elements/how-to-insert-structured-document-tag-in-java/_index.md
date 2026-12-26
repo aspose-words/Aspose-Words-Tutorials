@@ -58,10 +58,6 @@ title: Hogyan illesszünk be strukturált dokumentum címkét Java-ban
 url: /hu/java/using-document-elements/how-to-insert-structured-document-tag-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strukturált dokumentumcímke beszúrása Java-ban – teljes útmutató
 
 Ha **strukturált dokumentumcímkét** kell beszúrni egy Word fájlba, ez a bemutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Words for Java segítségével. Kész, futtatható példát, minden sor részletes magyarázatát és tippeket kapsz a megoldás valós környezetben való bővítéséhez.
@@ -292,8 +288,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Strukturált dokumentumcímkék (SDT) használata az Aspose.Words for Java-ban](/words/english/java/document-manipulation/using-structured-document-tags/)
 - [Hogyan hozzunk létre strukturált dokumentumcímkét Java-ban az Aspose.Words használatával](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
 - [Hogyan adjunk hozzá tartalomvezérlő szót egy Word dokumentumba az Aspose.Words használatával](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

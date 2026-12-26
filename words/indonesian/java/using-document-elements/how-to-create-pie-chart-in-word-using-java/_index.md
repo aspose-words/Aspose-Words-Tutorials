@@ -51,10 +51,6 @@ title: Cara membuat diagram lingkaran di Word menggunakan Java
 url: /id/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat diagram lingkaran di Word menggunakan Java
 
 Membuat diagram lingkaran di Word menggunakan Java adalah kebutuhan umum ketika Anda menghasilkan laporan atau dasbor secara programatis. Dalam tutorial ini Anda akan belajar cara menyisipkan diagram lingkaran ke dalam dokumen Word dengan **Aspose.Words for Java**, memformatnya, dan menekankan sebuah irisan dengan mengatur jarak ledakan.
@@ -188,8 +184,6 @@ Jika diagram tidak muncul atau irisan tidak meledak, periksa kembali bahwa Anda 
 
 ## Contoh lengkap yang dapat dijalankan
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -197,8 +191,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara meledakkan irisan diagram lingkaran di Java – tutorial diagram Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Cara membuat diagram lingkaran di Word dan menyimpan docx sebagai PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [Cara menyisipkan diagram lingkaran ke dalam dokumen Word menggunakan Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

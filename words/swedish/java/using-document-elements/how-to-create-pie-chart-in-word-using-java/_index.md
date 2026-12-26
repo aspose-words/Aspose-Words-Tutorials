@@ -51,10 +51,6 @@ title: How to create pie chart in Word using Java
 url: /sv/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett cirkeldiagram i Word med Java
 
 Att skapa ett cirkeldiagram i Word med Java är ett vanligt krav när du genererar rapporter eller instrumentpaneler programmässigt. I den här handledningen kommer du att lära dig hur du infogar ett cirkeldiagram i ett Word‑dokument med **Aspose.Words for Java**, formaterar det och framhäver en del genom att ange dess explosionsavstånd.
@@ -188,8 +184,6 @@ Om diagrammet saknas eller delen inte är exploderad, dubbelkolla att du använd
 
 ## Fullständigt, körbart exempel
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -197,8 +191,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man exploderar en cirkelsektion i Java – Aspose.Words diagramhandledning](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Hur man skapar ett cirkeldiagram i Word och sparar docx som PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [Hur man infogar ett cirkeldiagram i ett Word‑dokument med Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /id/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial integrasi AI & pembelajaran mesin untuk Aspose.Words Java
 
 Mengintegrasikan **AI** ke dalam alur kerja dokumen Anda tidak lagi menjadi konsep futuristik—ini adalah cara praktis untuk meningkatkan produktivitas dan membuat solusi *pemrosesan dokumen cerdas*. Dalam panduan ini Anda akan belajar **cara menghasilkan docx dengan AI** menggunakan Aspose.Words untuk Java, memungkinkan ekstraksi data berbasis AI, pembuatan konten, dan terjemahan dokumen secara real‑time dengan model pembelajaran mesin modern.
@@ -129,13 +125,13 @@ Muat data sumber Anda, kirim ke model AI, terima teks yang dihasilkan, dan berik
 
 ## Tutorial yang Tersedia
 
-### [Menguasai pemrosesan teks di Java: menggunakan Aspose.Words & model AI untuk ringkasan dan terjemahan]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [Menguasai pemrosesan teks di Java: menggunakan Aspose.Words & model AI untuk ringkasan dan terjemahan](java-aspose-words-text-processing/)
 Pelajari cara mengotomatiskan ringkasan teks dan terjemahan menggunakan Aspose.Words untuk Java dengan OpenAI GPT‑4 dan Google Gemini. Tingkatkan aplikasi Java Anda hari ini.
 
-### [Buat model AI khusus – edit paragraf Word di Java]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [Buat model AI khusus – edit paragraf Word di Java](create-custom-ai-model-edit-word-paragraphs-in-java/)
 Pelajari cara membangun model AI khusus dan mengintegrasikannya untuk mengedit paragraf Word secara programatik menggunakan Aspose.Words untuk Java.
 
-### [Buat dokumen Word Java dengan Pemeriksaan Tata Bahasa LLM Kustom]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [Buat dokumen Word Java dengan Pemeriksaan Tata Bahasa LLM Kustom](create-word-document-java-with-custom-llm-grammar-check/)
 Pelajari cara menghasilkan dokumen Word di Java dan mengintegrasikan LLM kustom untuk pemeriksaan tata bahasa lanjutan.
 
 ### [Menguasai pemrosesan teks di java: menggunakan Aspose.Words & model AI untuk ringkasan dan terjemahan](./java-aspose-words-text-processing/)
@@ -176,14 +172,6 @@ J: Untuk kebanyakan kasus penggunaan, model pra‑latih sudah cukup baik. Jika A
 **Diuji Dengan:** Aspose.Words for Java 24.12  
 **Penulis:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -196,11 +184,3 @@ J: Untuk kebanyakan kasus penggunaan, model pra‑latih sudah cukup baik. Jika A
 
 - [Buat, Edit, dan Konversi Dokumen DOCX dan PDF Menggunakan API Aspose.Words untuk Java](/words/java/document-manipulation/)
 - [Tambahkan Watermark ke Dokumen DOCX dengan Aspose.Words untuk Java – Konversi dan Ekspor](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

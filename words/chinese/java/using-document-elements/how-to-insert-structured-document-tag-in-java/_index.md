@@ -55,10 +55,6 @@ title: 如何在 Java 中插入结构化文档标签
 url: /zh/java/using-document-elements/how-to-insert-structured-document-tag-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中插入结构化文档标签 – 完整指南
 
 如果您需要在 Word 文件中 **插入结构化文档标签**，本教程将向您展示如何使用 Aspose.Words for Java 完成此操作。您将获得一个可直接运行的示例、对每行代码的清晰解释，以及将解决方案扩展到实际场景的技巧。
@@ -291,8 +287,3 @@ public class InsertSDTDemo {
 - [Using Structured Document Tags (SDT) in Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
 - [How to create structured document tag in Java using Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
 - [How to add content control word in a Word document using Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

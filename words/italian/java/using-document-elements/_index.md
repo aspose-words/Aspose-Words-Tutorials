@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo degli elementi del documento
-
 
 Se sei uno sviluppatore Java che desidera sfruttare la potenza di Aspose.Words per Java nelle sue attività di elaborazione documenti, sei nel posto giusto. In questo articolo, ti guideremo nell'utilizzo efficace degli elementi dei documenti grazie ai tutorial di Aspose.Words per Java.
 
@@ -145,13 +138,3 @@ Scopri come inserire un grafico a torta in Word e aggiungere le percentuali alle
 Impara a creare un tag di documento strutturato in Java con Aspose.Words.
 
 ### [Come inserire un tag di documento strutturato in Java](./how-to-insert-structured-document-tag-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

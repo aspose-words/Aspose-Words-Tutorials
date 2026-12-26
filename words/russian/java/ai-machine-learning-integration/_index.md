@@ -74,10 +74,6 @@ url: /ru/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководства по интеграции ИИ и машинного обучения для Aspose.Words Java
 
 Интеграция **ИИ** в ваши документооборотные процессы уже не футуристическая концепция — это практический способ повысить продуктивность и создать *умные решения для обработки документов*. В этом руководстве вы узнаете, **как генерировать docx с помощью ИИ** с использованием Aspose.Words for Java, позволяя выполнять ИИ‑управляемый извлечение данных, генерацию контента и перевод документов в реальном времени с современными моделями машинного обучения.
@@ -130,13 +126,13 @@ Aspose.Words позволяет программно работать с DOCX, P
 
 ## Доступные руководства
 
-### [Мастерство обработки текста в Java: использование Aspose.Words и ИИ‑моделей для резюмирования и перевода]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [Мастерство обработки текста в Java: использование Aspose.Words и ИИ‑моделей для резюмирования и перевода](java-aspose-words-text-processing/)
 Узнайте, как автоматизировать резюмирование и перевод текста с помощью Aspose.Words for Java, OpenAI GPT‑4 и Google Gemini. Улучшите свои Java‑приложения уже сегодня.
 
-### [Создание пользовательской ИИ‑модели – редактирование абзацев Word в Java]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [Создание пользовательской ИИ‑модели – редактирование абзацев Word в Java](create-custom-ai-model-edit-word-paragraphs-in-java/)
 Узнайте, как построить собственную ИИ‑модель и интегрировать её для программного редактирования абзацев Word с помощью Aspose.Words for Java.
 
-### [Создание Word‑документа в Java с пользовательской проверкой грамматики LLM]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [Создание Word‑документа в Java с пользовательской проверкой грамматики LLM](create-word-document-java-with-custom-llm-grammar-check/)
 Узнайте, как генерировать Word‑документы в Java и интегрировать пользовательскую LLM для продвинутой проверки грамматики.
 
 ### [Мастерство обработки текста в java: использование Aspose.Words & ИИ‑моделей для резюмирования и перевода](./java-aspose-words-text-processing/)
@@ -177,14 +173,6 @@ Aspose.Words позволяет программно работать с DOCX, P
 **Тестировано с:** Aspose.Words for Java 24.12  
 **Автор:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -197,11 +185,3 @@ Aspose.Words позволяет программно работать с DOCX, P
 
 - [Создание, редактирование и конвертация DOCX и PDF документов с использованием Aspose.Words for Java API](/words/java/document-manipulation/)
 - [Добавление водяного знака в DOCX документы с Aspose.Words for Java – конвертация и экспорт](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Wie man ein Kreisdiagramm in Word mit Java erstellt
 url: /de/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Kreisdiagramm in Word mit Java erstellt
 
 Ein Kreisdiagramm in Word mit Java zu erstellen ist eine häufige Anforderung, wenn Sie Berichte oder Dashboards programmgesteuert erzeugen. In diesem Tutorial lernen Sie, wie Sie ein Kreisdiagramm in ein Word‑Dokument mit **Aspose.Words for Java** einfügen, formatieren und einen Abschnitt durch Festlegen seiner Explosionsdistanz hervorheben.
@@ -188,8 +184,6 @@ Falls das Diagramm fehlt oder der Abschnitt nicht explodiert ist, überprüfen S
 
 ## Vollständiges, ausführbares Beispiel
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -197,8 +191,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Kreisdiagramm‑Segment in Java explodiert – Aspose.Words Diagramm‑Tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Wie man ein Kreisdiagramm in Word erstellt und docx als PDF speichert](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [Wie man ein Kreisdiagramm in ein Word‑Dokument mit Java einfügt](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

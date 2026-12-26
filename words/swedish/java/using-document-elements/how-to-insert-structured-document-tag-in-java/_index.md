@@ -57,10 +57,6 @@ title: Hur man infogar strukturerad dokumenttagg i Java
 url: /sv/java/using-document-elements/how-to-insert-structured-document-tag-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga strukturerad dokumenttagg i Java – komplett guide
 
 Om du behöver **infoga strukturerad dokumenttagg** i en Word‑fil, visar den här handledningen exakt hur du gör det med Aspose.Words för Java. Du får ett färdigt exempel som kan köras, en tydlig förklaring av varje rad och tips för att utöka lösningen till verkliga scenarier.
@@ -291,8 +287,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Använda Structured Document Tags (SDT) i Aspose.Words för Java](/words/english/java/document-manipulation/using-structured-document-tags/)
 - [Hur man skapar strukturerad dokumenttagg i Java med Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
 - [Hur man lägger till innehållskontroll i ett Word‑dokument med Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

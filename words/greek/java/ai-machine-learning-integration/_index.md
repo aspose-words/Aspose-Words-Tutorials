@@ -74,10 +74,6 @@ url: /el/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγοί ενσωμάτωσης AI & μηχανικής μάθησης για Aspose.Words Java
 
 Η ενσωμάτωση **AI** στις ροές εργασίας εγγράφων σας δεν είναι πια μια φουτουριστική ιδέα—είναι ένας πρακτικός τρόπος για να αυξήσετε την παραγωγικότητα και να δημιουργήσετε λύσεις *έξυπνης επεξεργασίας εγγράφων*. Σε αυτόν τον οδηγό θα μάθετε **πώς να δημιουργείτε docx με AI** χρησιμοποιώντας το Aspose.Words for Java, επιτρέποντας εξαγωγή δεδομένων, δημιουργία περιεχομένου και μετάφραση εγγράφων σε πραγματικό χρόνο με σύγχρονα μοντέλα μηχανικής μάθησης.
@@ -130,13 +126,13 @@ weight: 20
 
 ## Διαθέσιμα μαθήματα
 
-### [Αριστεία επεξεργασία κειμένου σε Java: χρήση Aspose.Words & μοντέλων AI για περίληψη και μετάφραση]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [Αριστεία επεξεργασία κειμένου σε Java: χρήση Aspose.Words & μοντέλων AI για περίληψη και μετάφραση](java-aspose-words-text-processing/)
 Μάθετε πώς να αυτοματοποιείτε την περίληψη κειμένου και τη μετάφραση χρησιμοποιώντας το Aspose.Words for Java με το GPT‑4 της OpenAI και το Gemini της Google. Αναβαθμίστε τις Java εφαρμογές σας σήμερα.
 
-### [Δημιουργία προσαρμοσμένου μοντέλου AI – επεξεργασία παραγράφων Word σε Java]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [Δημιουργία προσαρμοσμένου μοντέλου AI – επεξεργασία παραγράφων Word σε Java](create-custom-ai-model-edit-word-paragraphs-in-java/)
 Μάθετε πώς να δημιουργήσετε ένα προσαρμοσμένο μοντέλο AI και να το ενσωματώσετε για την επεξεργασία παραγράφων Word προγραμματιστικά με το Aspose.Words for Java.
 
-### [Δημιουργία εγγράφου Word σε Java με προσαρμοσμένο έλεγχο γραμματικής LLM]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [Δημιουργία εγγράφου Word σε Java με προσαρμοσμένο έλεγχο γραμματικής LLM](create-word-document-java-with-custom-llm-grammar-check/)
 Μάθετε πώς να δημιουργείτε έγγραφα Word σε Java και να ενσωματώνετε ένα προσαρμοσμένο LLM για προχωρημένο έλεγχο γραμματικής.
 
 ### [Αριστεία επεξεργασία κειμένου σε Java: χρήση Aspose.Words & μοντέλων AI για περίληψη και μετάφραση](./java-aspose-words-text-processing/)
@@ -177,14 +173,6 @@ A: Για τις περισσότερες περιπτώσεις, τα προ‑
 **Δοκιμή με:** Aspose.Words for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -197,11 +185,3 @@ A: Για τις περισσότερες περιπτώσεις, τα προ‑
 
 - [Δημιουργία, Επεξεργασία και Μετατροπή εγγράφων DOCX και PDF χρησιμοποιώντας το Aspose.Words για Java API](/words/java/document-manipulation/)
 - [Προσθήκη υδατογραφήματος σε έγγραφα DOCX με Aspose.Words για Java – Μετατροπή και Εξαγωγή](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

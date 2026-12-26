@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen en vormen tutorials voor Aspose.Words Java
 
 Ontdek uitgebreide stapsgewijze handleidingen voor het bewerken van afbeeldingen en vormen met Aspose.Words voor Java. Deze tutorials bevatten complete codevoorbeelden en gedetailleerde uitleg.
@@ -36,14 +30,11 @@ In de wereld van documentverwerking is het integreren van afbeeldingen en vormen
 
 ### [How to insert ellipse and rectangle shapes inside a group shape with Aspose.Words](./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 
-
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 ### [Hoe een vorm verbergen in Word met Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
-
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
 
 ### [Aangepaste pagina's en afbeeldingen opslaan in Java met Aspose.Words callbacks](./aspose-words-java-callback-custom-savings/)
 Een codetutorial voor Aspose.Words Java
@@ -217,13 +208,3 @@ Leer hoe je aangepaste Word‑vormen in C# gebruikt om een rechthoekvorm in te v
 - [Aspose.Words Forum](https://forum.aspose.com/c/words/8)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

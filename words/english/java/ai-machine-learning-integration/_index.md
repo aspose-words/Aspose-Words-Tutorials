@@ -76,10 +76,6 @@ url: /java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI & machine learning integration tutorials for Aspose.Words Java
 
 Integrating **AI** into your document workflows is no longer a futuristic concept—it's a practical way to boost productivity and create *smart document processing* solutions. In this guide you’ll learn **how to generate docx with AI** using Aspose.Words for Java, enabling AI‑driven data extraction, content generation, and real‑time translation of documents with modern machine‑learning models.
@@ -132,13 +128,13 @@ Load your source data, send it to an AI model, receive the generated text, and f
 
 ## Available tutorials
 
-### [Master text processing in Java: using Aspose.Words & AI models for summarization and translation]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [Master text processing in Java: using Aspose.Words & AI models for summarization and translation](java-aspose-words-text-processing/)
 Learn how to automate text summarization and translation using Aspose.Words for Java with OpenAI's GPT‑4 and Google's Gemini. Enhance your Java applications today.
 
-### [Create custom AI model – edit Word paragraphs in Java]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [Create custom AI model – edit Word paragraphs in Java](create-custom-ai-model-edit-word-paragraphs-in-java/)
 Learn how to build a custom AI model and integrate it to edit Word paragraphs programmatically using Aspose.Words for Java.
 
-### [Create Word document Java with Custom LLM Grammar Check]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [Create Word document Java with Custom LLM Grammar Check](create-word-document-java-with-custom-llm-grammar-check/)
 Learn how to generate Word documents in Java and integrate a custom LLM for advanced grammar checking.
 
 ### [Master text processing in java: using Aspose.Words & AI models for summarization and translation](./java-aspose-words-text-processing/)
@@ -179,14 +175,6 @@ A: For most use cases, pre‑trained models work well. If you need higher accura
 **Tested With:** Aspose.Words for Java 24.12  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -199,11 +187,3 @@ A: For most use cases, pre‑trained models work well. If you need higher accura
 
 - [Create, Edit, and Convert DOCX and PDF Documents Using Aspose.Words for Java API](/words/java/document-manipulation/)
 - [Add Watermark to DOCX Documents with Aspose.Words for Java – Convert and Export](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

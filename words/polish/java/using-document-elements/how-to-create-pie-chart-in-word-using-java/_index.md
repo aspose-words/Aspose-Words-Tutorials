@@ -52,10 +52,6 @@ title: Jak stworzyć wykres kołowy w Wordzie przy użyciu Javy
 url: /pl/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wykres kołowy w Wordzie przy użyciu Javy
 
 Tworzenie wykresu kołowego w Wordzie przy użyciu Javy jest powszechnym wymaganiem, gdy generujesz raporty lub pulpity nawigacyjne programowo. W tym samouczku nauczysz się, jak wstawić wykres kołowy do dokumentu Word przy użyciu **Aspose.Words for Java**, sformatować go oraz podkreślić wycinek, ustawiając odległość jego wybuchu.
@@ -189,8 +185,6 @@ Jeśli wykres jest nieobecny lub wycinek nie został wybuchnięty, sprawdź pono
 
 ## Pełny, działający przykład
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -198,8 +192,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wybuchnąć wycinek koła w Javie – samouczek wykresów Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [Jak utworzyć wykres kołowy w Wordzie i zapisać docx jako PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [Jak wstawić wykres kołowy do dokumentu Word przy użyciu Javy](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

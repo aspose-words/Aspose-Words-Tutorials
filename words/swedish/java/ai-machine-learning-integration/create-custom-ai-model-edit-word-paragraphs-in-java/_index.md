@@ -48,10 +48,6 @@ title: Skapa en anpassad AI-modell för att redigera Word-paragrafer i Java
 url: /sv/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa anpassad AI-modell – redigera Word-paragrafer i Java
 
 Har du någonsin behövt **create custom AI model** som kan förbättra ett stycke i en Word‑fil? Kanske har du en mängd kontrakt som alla låter lite för informella, och du skulle vilja göra texten mer formell med en enda kodrad. Den goda nyheten är att du kan göra exakt det—utan externa tjänster, utan tunga SDK:er, bara Aspose.Words för Java och en OpenAI‑compatible endpoint.
@@ -288,10 +284,3 @@ Vi har visat dig hur du **create custom AI model** med Aspose.Words, ansluter de
 - [Skapa Word-dokument Java med anpassad LLM‑grammatikgranskning](/words/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/)
 - [Integrera AI med Aspose.Words för Java API för att automatisera DOCX‑ och PDF‑dokumentbehandling – AI & ML](/words/java/ai-machine-learning-integration/)
 - [Java Aspose Words textbehandling](/words/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

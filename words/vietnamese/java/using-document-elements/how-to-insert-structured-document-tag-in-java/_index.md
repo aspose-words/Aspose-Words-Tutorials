@@ -57,10 +57,6 @@ title: How to insert structured document tag in Java
 url: /vi/java/using-document-elements/how-to-insert-structured-document-tag-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn thẻ tài liệu có cấu trúc trong Java – hướng dẫn toàn diện
 
 Nếu bạn cần **chèn thẻ tài liệu có cấu trúc** vào một tệp Word, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng Aspose.Words for Java. Bạn sẽ nhận được một ví dụ sẵn sàng chạy, giải thích rõ ràng từng dòng, và các mẹo mở rộng giải pháp cho các kịch bản thực tế.
@@ -293,8 +289,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Using Structured Document Tags (SDT) in Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
 - [How to create structured document tag in Java using Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
 - [How to add content control word in a Word document using Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

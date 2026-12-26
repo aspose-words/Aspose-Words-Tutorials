@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java를 위한 이미지 및 모양 튜토리얼
 
 Aspose.Words for Java를 사용하여 이미지 및 도형 작업에 대한 포괄적인 단계별 가이드를 살펴보세요. 이 튜토리얼에는 완전한 코�드 예제와 자세한 설명이 포함되어 있습니다.
@@ -33,7 +27,6 @@ Aspose.Words for Java를 사용하여 이미지 및 도형 작업에 대한 포�
 ### [Aspose.Words를 사용해 Word에서 도형 숨기기](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
 
 ### [Aspose.Words 콜백을 사용한 Java에서 사용자 정의 페이지 및 이미지 저장](./aspose-words-java-callback-custom-savings/)
 Aspose.Words Java에 대한 코드 튜얼리얼
@@ -200,7 +193,6 @@ C#에서 DocumentBuilder를 사용하여 도형을 삽입하고 DOCX 파일에 �
 ### [C#에서 Word의 사용자 정의 도형을 사용하는 방법](./how-to-work-with-custom-shapes-word-in-c/)
 C#에서 사용자 정의 도형을 사용하여 사각형 도형을 삽입하고, 여러 도형을 그룹화하며, Word 문서에서 도형을 숨기는 방법을 배워보세요.
 
-
 ## 추가 자료
 
 - [Java 문서용 Aspose.Words](https://reference.aspose.com/words/java/)
@@ -209,13 +201,3 @@ C#에서 사용자 정의 도형을 사용하여 사각형 도형을 삽입하�
 - [Aspose.Words 포럼](https://forum.aspose.com/c/words/8)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Java에서 Word 단락을 편집하기 위한 맞춤형 AI 모델 만들�
 url: /ko/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 AI 모델 만들기 – Java에서 Word 단락 편집
 
 Word 파일 안의 단락을 다듬을 수 있는 **create custom AI model**이 필요했던 적이 있나요? 계약서가 너무 격식 없게 느껴져서 한 줄의 코드만으로 텍스트를 더 격식 있게 만들고 싶을 수도 있습니다. 좋은 소식은 바로 그것을 할 수 있다는 것입니다—외부 서비스도 없고, 무거운 SDK도 없으며, Aspose.Words for Java와 OpenAI‑compatible 엔드포인트만 있으면 됩니다.
@@ -275,10 +271,3 @@ public class LlmDemo {
 - [Custom LLM 문법 검사를 사용한 Java Word 문서 만들기](/words/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/)
 - [Aspose.Words for Java API와 AI 통합하여 DOCX 및 PDF 문서 처리 자동화 – AI & ML](/words/java/ai-machine-learning-integration/)
 - [Java Aspose Words 텍스트 처리](/words/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

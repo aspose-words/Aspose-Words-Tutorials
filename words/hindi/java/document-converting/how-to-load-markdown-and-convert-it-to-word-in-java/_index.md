@@ -58,10 +58,6 @@ title: जावा में मार्कडाउन को लोड क�
 url: /hi/java/document-converting/how-to-load-markdown-and-convert-it-to-word-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में मार्कडाउन लोड करने और उसे वर्ड में कनवर्ट करने का तरीका
 
 यदि आपको जावा एप्लिकेशन में **how to load markdown** की आवश्यकता है, तो यह ट्यूटोरियल आपको सटीक चरण दिखाता है। गाइड के अंत तक आप **convert markdown to docx** और **save markdown as Word** को Aspose.Words लाइब्रेरी का उपयोग करके करना भी जान जाएंगे।
@@ -189,8 +185,3 @@ Conversion complete. File saved as FromMarkdown.docx
 - [Aspose.Words के साथ जावा में Markdown फ़ाइल को पढ़ने और लोड करने का तरीका](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [जावा और Aspose.Words के साथ markdown को docx में कनवर्ट करने का तरीका](/words/english/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
 - [Aspose.Words for Java का उपयोग करके Markdown को DOCX के रूप में सहेजने का तरीका](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

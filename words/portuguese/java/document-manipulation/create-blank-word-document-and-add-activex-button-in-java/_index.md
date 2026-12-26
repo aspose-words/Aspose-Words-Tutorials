@@ -35,10 +35,6 @@ title: Criar documento Word em branco e adicionar botão ActiveX em Java
 url: /pt/java/document-manipulation/create-blank-word-document-and-add-activex-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento Word em branco e adicionar botão ActiveX em Java
 
 Se você precisa **criar um documento Word em branco** em Java, este guia mostra como fazer isso usando Aspose.Words. Você também aprenderá **como inserir um botão ActiveX**, configurar seu tamanho e salvar o arquivo final. As etapas funcionam com qualquer JDK recente e a versão de avaliação gratuita do Aspose.Words for Java.
@@ -187,17 +183,10 @@ public class InsertCommandButtonDemo {
 
 Seguindo este tutorial você agora sabe como **criar um documento Word em branco**, **inserir um botão de comando ActiveX** e **definir as dimensões do botão** usando Java. A abordagem funciona com qualquer JDK recente e oferece controle total programático sobre arquivos Word, possibilitando a geração automatizada de documentos para relatórios, formulários e modelos interativos.
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Create a blank Word document and add an ActiveX button (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
 - [How to insert command button in a Word document using Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [How to create blank word document with Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

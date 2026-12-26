@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по изображениям и фигурам для Aspose.Words Java
 
 Изучите комплексные пошаговые руководства по операциям с изображениями и фигурами с использованием Aspose.Words для Java. Эти руководства включают полные примеры кода и подробные объяснения.
@@ -35,7 +29,6 @@
 ### [Вставить изображение в docx и скрыть фигуру в Word с помощью Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
 
 ### [Сохранение пользовательских страниц и изображений в Java с помощью обратных вызовов Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Учебник по коду для Aspose.Words Java
@@ -212,10 +205,6 @@
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 
-
-
-
-
 ### [Как использовать Aspose для вставки изображения и скрытия его в документе Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
 Узнайте, как вставить изображение в документ Word и скрыть его с помощью Aspose.Words для Java.
@@ -236,9 +225,3 @@
 
 ### [Как работать с пользовательскими фигурами Word в C#](./how-to-work-with-custom-shapes-word-in-c/)
 Узнайте, как использовать пользовательские фигуры Word в C# для вставки прямоугольной фигуры, группировки нескольких фигур и скрытия фигур Word в документе Word.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: How to load markdown and convert it to Word in Java
 url: /vi/java/document-converting/how-to-load-markdown-and-convert-it-to-word-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải markdown và chuyển đổi nó sang Word trong Java
 
 Nếu bạn cần **cách tải markdown** trong một ứng dụng Java, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Khi kết thúc hướng dẫn, bạn cũng sẽ biết cách **chuyển đổi markdown sang docx** và **lưu markdown dưới dạng Word** bằng thư viện Aspose.Words.
@@ -188,8 +184,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách đọc và tải tệp Markdown trong Java với Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [Cách chuyển đổi markdown sang docx với Java và Aspose.Words](/words/english/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
 - [Cách lưu Markdown dưới dạng DOCX bằng Aspose.Words cho Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

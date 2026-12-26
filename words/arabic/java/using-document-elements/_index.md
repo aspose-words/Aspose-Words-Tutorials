@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام عناصر المستند
-
 
 إذا كنت مطور جافا وترغب في الاستفادة من إمكانيات Aspose.Words for Java في معالجة مستنداتك، فأنت في المكان المناسب. في هذه المقالة، سنرشدك إلى كيفية استخدام عناصر المستندات بفعالية من خلال دروس Aspose.Words for Java.
 
@@ -44,7 +37,6 @@
 
 ## دروس تعليمية حول استخدام عناصر المستند
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [استخدام التعليقات في Aspose.Words للغة Java](./using-comments/)
 تعرّف على كيفية استخدام التعليقات في Aspose.Words لجافا. دليل خطوة بخطوة لإضافة التعليقات وتخصيصها في مستنداتك.
@@ -133,12 +125,3 @@
 ### [كيفية إنشاء Structured Document Tag في Java باستخدام Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 ### [كيفية إدراج علامة مستند منظم في Java](./how-to-insert-structured-document-tag-in-java/)
 دليل خطوة بخطوة لإدراج Structured Document Tag في مستندات Java باستخدام Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

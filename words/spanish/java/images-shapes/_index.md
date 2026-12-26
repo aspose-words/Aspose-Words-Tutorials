@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriales de imágenes y formas para Aspose.Words Java
 
 Explora guías paso a paso completas para operaciones con imágenes y formas con Aspose.Words para Java. Estos tutoriales incluyen ejemplos de código completos y explicaciones detalladas.
@@ -30,13 +24,11 @@ En el ámbito del procesamiento de documentos, la integración de imágenes y fo
 
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
 
-
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 ### [Cómo ocultar una forma en Word usando Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
-
 
 ### [Guardado de páginas e imágenes personalizadas en Java con devoluciones de llamada de Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Un tutorial de código para Aspose.Words Java
@@ -156,7 +148,6 @@ Aprenda a crear un documento Word vacío y agregar formas agrupadas usando Aspos
 
 ### [Cómo insertar formas de elipse y rectángulo dentro de una forma de grupo con Aspose.Words](./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 
-
 ### [Crear un documento Word en blanco y añadir una forma rectangular](./create-a-blank-word-document-and-add-a-rectangle-shape/)
 Aprenda a crear un documento Word vacío y añadir una forma rectangular usando Aspose.Words para Java.
 
@@ -227,12 +218,3 @@ Aprende a usar formas personalizadas de Word en C# para insertar una forma recta
 - [Foro de Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

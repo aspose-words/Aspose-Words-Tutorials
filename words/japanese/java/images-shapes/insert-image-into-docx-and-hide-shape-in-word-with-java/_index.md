@@ -50,10 +50,6 @@ title: Javaでdocxに画像を挿入し、Wordでシェイプを非表示にす�
 url: /ja/java/images-shapes/insert-image-into-docx-and-hide-shape-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WordでJavaを使用して画像をdocxに挿入し、シェイプを非表示にする
 
 レイアウト上で画像を見えなくしたまま **insert image into docx** が必要な場合、このチュートリアルでその手順を正確に示します。Aspose.Words for Java を使用すれば、ロゴを追加し、シェイプを非表示にし、数行のコードだけでクリーンな Word ファイルを保存できます。
@@ -259,8 +255,3 @@ for (Node node : (Iterable<Node>) shapes) {
 - [Java を使用して Word 文書で画像を非表示にする方法](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
 - [Word Document Java 作成 – Aspose.Words で画像を挿入および非表示](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Word で画像を非表示にする – Aspose を使用したステップバイステップ Java ガイド](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

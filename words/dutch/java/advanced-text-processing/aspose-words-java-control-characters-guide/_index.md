@@ -81,10 +81,6 @@ url: /nl/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe factuur‑PDF te maken en controle‑tekens te beheersen met Aspose.Words voor Java
 
 ## Inleiding
@@ -309,11 +305,3 @@ A: Visit the Aspose.Words documentation and the official API reference for addit
 - [Hoe PDF‑documenten te maken met Aspose.Words voor Java | Documentverwerkings‑API](/words/java/)
 - [Word opslaan als PDF met Aspose Words Complete Java‑gids](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/)
 - [Leeg Word‑document maken met Java volledige Aspose Words‑gids](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

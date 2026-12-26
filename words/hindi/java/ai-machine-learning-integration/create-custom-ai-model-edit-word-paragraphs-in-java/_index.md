@@ -48,10 +48,6 @@ title: जावा में Word पैराग्राफ संपाद�
 url: /hi/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम AI मॉडल बनाएं – Java में Word पैराग्राफ संपादित करें
 
 क्या आपको कभी **create custom AI model** की आवश्यकता पड़ी है जो Word फ़ाइल के भीतर एक पैराग्राफ को सुधार सके? शायद आपके पास अनुबंधों का एक बैच है जो थोड़ा बहुत अनौपचारिक लगता है, और आप एक ही कोड लाइन से टेक्स्ट को अधिक औपचारिक बनाना चाहते हैं। अच्छी खबर यह है कि आप बिल्कुल यही कर सकते हैं—कोई बाहरी सेवाएँ नहीं, कोई भारी SDK नहीं, सिर्फ Aspose.Words for Java और एक OpenAI‑compatible endpoint।
@@ -289,10 +285,3 @@ public class LlmDemo {
 - [कस्टम LLM व्याकरण जांच के साथ Java में Word दस्तावेज़ बनाएं](/words/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/)
 - [AI को Aspose.Words for Java API के साथ एकीकृत करके DOCX और PDF दस्तावेज़ प्रोसेसिंग को स्वचालित करें – AI & ML](/words/java/ai-machine-learning-integration/)
 - [Java Aspose Words टेक्स्ट प्रोसेसिंग](/words/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

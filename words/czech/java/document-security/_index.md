@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpečení dokumentů
-
 
 Zajištění zabezpečení dokumentů je v textových editorech a dalších nástrojích pro zpracování dokumentů prvořadé. Aspose.Words pro Javu nabízí komplexní tutoriály o zabezpečení dokumentů, které pokrývají různé aspekty ochrany dokumentů. Vývojáři se naučí, jak implementovat robustní bezpečnostní opatření k ochraně citlivých informací a zabránění neoprávněnému přístupu.
 
@@ -60,13 +53,3 @@ Kompletní návod, jak vytvořit a použít PFX soubor pro digitální podpisy v
 Naučte se, jak pomocí Aspose.Words pro Javu přidat digitální podpis do souboru Word a zajistit integritu dokumentu.
 ### [Jak podepsat dokument Word pomocí certifikátu v Javě](./how-to-sign-a-word-document-with-a-certificate-in-java/)
 Naučte se, jak pomocí Aspose.Words pro Javu podepsat dokument Word certifikátem a zajistit jeho pravost.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

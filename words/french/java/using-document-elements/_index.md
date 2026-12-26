@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des éléments du document
-
 
 Si vous êtes développeur Java et souhaitez exploiter la puissance d'Aspose.Words pour Java dans vos tâches de traitement de documents, vous êtes au bon endroit. Dans cet article, nous vous guiderons dans l'utilisation efficace des éléments de document grâce aux tutoriels Aspose.Words pour Java.
 
@@ -151,13 +144,3 @@ Apprenez à insérer un diagramme circulaire dans un document Word avec Aspose.W
 
 ### [Set placeholder text in a Word content control with C#](./set-placeholder-text-in-a-word-content-control-with-c/)
 ### [How to create structured document tag in Java using Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

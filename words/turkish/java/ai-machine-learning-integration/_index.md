@@ -74,10 +74,6 @@ url: /tr/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java için AI ve makine öğrenimi entegrasyon öğreticileri
 
 Belge iş akışlarınıza **AI** entegrasyonu artık gelecekteki bir kavram değil—verimliliği artırmanın ve *akıllı belge işleme* çözümleri oluşturmanın pratik bir yolu. Bu rehberde Aspose.Words for Java kullanarak **AI ile docx nasıl oluşturulur** öğrenecek, AI‑destekli veri çıkarımı, içerik üretimi ve modern makine‑öğrenimi modelleriyle belgelerin gerçek zamanlı çevirisini etkinleştireceksiniz.
@@ -130,13 +126,13 @@ Kaynak verilerinizi yükleyin, bir AI modeline gönderin, oluşturulan metni al�
 
 ## Mevcut öğreticiler
 
-### [Java'da metin işleme ustalığı: Aspose.Words & AI modelleriyle özetleme ve çeviri]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [Java'da metin işleme ustalığı: Aspose.Words & AI modelleriyle özetleme ve çeviri](java-aspose-words-text-processing/)
 Aspose.Words for Java'i OpenAI'nin GPT‑4 ve Google'ın Gemini'siyle kullanarak metin özetleme ve çeviriyi otomatikleştirmeyi öğrenin. Java uygulamalarınızı bugün geliştirin.
 
-### [Özel AI modeli oluştur – Java'da Word paragraflarını düzenle]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [Özel AI modeli oluştur – Java'da Word paragraflarını düzenle](create-custom-ai-model-edit-word-paragraphs-in-java/)
 Aspose.Words for Java kullanarak özel bir AI modeli oluşturmayı ve Word paragraflarını programlı olarak düzenlemeyi öğrenin.
 
-### [Java'da Word belgesi oluştur – Özel LLM Dilbilgisi Kontrolü]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [Java'da Word belgesi oluştur – Özel LLM Dilbilgisi Kontrolü](create-word-document-java-with-custom-llm-grammar-check/)
 Java'da Word belgeleri oluşturmayı ve gelişmiş dilbilgisi denetimi için özel bir LLM entegrasyonunu öğrenin.
 
 ### [Java'da metin işleme ustalığı: Aspose.Words & AI modelleriyle özetleme ve çeviri](./java-aspose-words-text-processing/)
@@ -177,14 +173,6 @@ C: Çoğu kullanım senaryosu için önceden eğitilmiş modeller yeterlidir. Da
 **Test Edilen Versiyon:** Aspose.Words for Java 24.12  
 **Yazar:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -197,11 +185,3 @@ C: Çoğu kullanım senaryosu için önceden eğitilmiş modeller yeterlidir. Da
 
 - [Aspose.Words for Java API Kullanarak DOCX ve PDF Belgeleri Oluşturma, Düzenleme ve Dönüştürme](/words/java/document-manipulation/)
 - [Aspose.Words for Java ile DOCX Belgelerine Filigran Ekle – Dönüştür ve Dışa Aktar](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

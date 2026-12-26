@@ -48,10 +48,6 @@ title: Tạo mô hình AI tùy chỉnh để chỉnh sửa đoạn văn Word tro
 url: /vi/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mô hình AI tùy chỉnh – chỉnh sửa đoạn văn Word trong Java
 
 Bạn đã bao giờ cần **create custom AI model** có thể chỉnh sửa một đoạn văn trong tệp Word? Có thể bạn có một loạt hợp đồng đều hơi quá thân mật, và bạn muốn làm cho văn bản trở nên trang trọng hơn chỉ với một dòng lệnh. Tin tốt là bạn có thể làm chính xác điều đó—không cần dịch vụ bên ngoài, không cần SDK nặng, chỉ cần Aspose.Words for Java và một endpoint tương thích OpenAI.
@@ -277,10 +273,3 @@ Chúng tôi đã chỉ cho bạn cách **create custom AI model** với Aspose.W
 - [Tạo tài liệu Word Java với kiểm tra ngữ pháp LLM tùy chỉnh](/words/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/)
 - [Tích hợp AI với Aspose.Words cho Java API để tự động xử lý tài liệu DOCX và PDF – AI & ML](/words/java/ai-machine-learning-integration/)
 - [Xử lý văn bản Java Aspose Words](/words/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Java ile docx dosyasına resim ekleyin ve Word’te şekli gizleyin
 url: /tr/java/images-shapes/insert-image-into-docx-and-hide-shape-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile docx'e resim ekleme ve Word'de şekli gizleme
 
 Eğer **docx'e resim eklemeniz** gerekirken resmi düzen içinde görünmez tutmak istiyorsanız, bu öğretici tam olarak nasıl yapılacağını gösterir. Aspose.Words for Java kullanarak bir logo ekleyebilir, şekli gizleyebilir ve sadece birkaç satır kodla temiz bir Word dosyası kaydedebilirsiniz.
@@ -264,8 +260,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Java kullanarak bir Word belgesinde resmi nasıl gizlersiniz](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
 - [Word Belgesi Java Oluştur – Aspose.Words ile Resim Ekleme ve Gizleme](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
 - [Word'de resmi gizleme – Aspose ile adım adım Java rehberi](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

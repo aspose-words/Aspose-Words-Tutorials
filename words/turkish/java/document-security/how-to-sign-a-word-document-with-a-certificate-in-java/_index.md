@@ -33,10 +33,6 @@ title: Java'da bir sertifika ile Word belgesini nasıl imzalarsınız
 url: /tr/java/document-security/how-to-sign-a-word-document-with-a-certificate-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da bir sertifika ile Word belgesini nasıl imzalarsınız
 
 Programlı olarak **word belgesini imzalamanız** gerekiyorsa, bu rehber Java’da tam bir çözüm sunar. PKCS#12 dosyası kullanarak **belgeyi sertifika ile imzalamayı** öğrenecek ve **word dosyasını nasıl imzalayacağınızı** adım adım göreceksiniz.
@@ -247,8 +243,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [PFX sertifikasıyla docx dosyalarını nasıl imzalarsınız – adım adım rehber](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
 - [Java kullanarak Word belgesini dijital olarak nasıl imzalarız](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
 - [Aspose.Words ile Java'da Word belgesini imzalama – Tam Kılavuz](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

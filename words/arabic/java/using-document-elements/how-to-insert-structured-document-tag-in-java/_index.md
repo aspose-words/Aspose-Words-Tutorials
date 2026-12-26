@@ -57,10 +57,6 @@ title: How to insert structured document tag in Java
 url: /ar/java/using-document-elements/how-to-insert-structured-document-tag-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج علامة مستند منسق في Java – دليل كامل
 
 إذا كنت بحاجة إلى **إدراج علامة مستند منسق** في ملف Word، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Words for Java. ستحصل على مثال جاهز للتنفيذ، شرح واضح لكل سطر، ونصائح لتوسيع الحل لتطبيقات العالم الحقيقي.
@@ -291,8 +287,3 @@ public class InsertSDTDemo {
 - [استخدام Structured Document Tags (SDT) في Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
 - [كيفية إنشاء Structured Document Tag في Java باستخدام Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
 - [كيفية إضافة عنصر تحكم محتوى في مستند Word باستخدام Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

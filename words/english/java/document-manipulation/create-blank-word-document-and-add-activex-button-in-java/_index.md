@@ -35,10 +35,6 @@ title: Create blank Word document and add ActiveX button in Java
 url: /java/document-manipulation/create-blank-word-document-and-add-activex-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create blank Word document and add ActiveX button in Java
 
 If you need to **create a blank Word document** in Java, this guide shows you how using Aspose.Words. You will also learn **how to insert an ActiveX button**, configure its size, and save the final file. The steps work with any recent JDK and the free Aspose.Words for Java trial.
@@ -187,17 +183,10 @@ public class InsertCommandButtonDemo {
 
 By following this tutorial you now know how to **create a blank Word document**, **insert an ActiveX command button**, and **set button dimensions** using Java. The approach works with any recent JDK and gives you full programmatic control over Word files, enabling automated document generation for reports, forms, and interactive templates.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create a blank Word document and add an ActiveX button (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
 - [How to insert command button in a Word document using Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [How to create blank word document with Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

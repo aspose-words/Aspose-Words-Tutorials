@@ -34,10 +34,6 @@ title: Come firmare un documento Word con un certificato in Java
 url: /it/java/document-security/how-to-sign-a-word-document-with-a-certificate-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come firmare un documento Word con un certificato in Java
 
 Se hai bisogno di **firmare un documento Word** programmaticamente, questa guida ti mostra una soluzione completa in Java. Imparerai come **firmare un documento con certificato** usando un file PKCS#12 e vedrai esattamente **come firmare un file Word** passo dopo passo.
@@ -248,8 +244,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [How to sign docx files with a PFX certificate – step‑by‑step guide](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
 - [How to digitally sign Word document using Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
 - [Sign Word Document in Java with Aspose.Words – Complete Guide](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

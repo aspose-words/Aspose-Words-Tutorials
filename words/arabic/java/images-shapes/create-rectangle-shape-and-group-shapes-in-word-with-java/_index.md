@@ -34,10 +34,6 @@ title: إنشاء شكل مستطيل وتجميع الأشكال في Word با
 url: /ar/java/images-shapes/create-rectangle-shape-and-group-shapes-in-word-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل مستطيل وتجميع الأشكال في Word باستخدام Java
 
 إذا كنت بحاجة إلى **إنشاء شكل مستطيل** في مستند Word باستخدام Java، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعلم أيضًا **تجميع الأشكال في Word**، **إضافة شكل خط**، **تعيين لون التعبئة**، و**تعيين لون الخط**—كل ذلك في مثال واحد قابل للتنفيذ.
@@ -221,8 +217,3 @@ java -cp ".:aspose-words-23.12.jar" InsertGroupShapeDemo
 - [إضافة شكل مستطيل وتجميع الأشكال في Java](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
 - [كيفية إنشاء وإدراج أشكال إهليلجية ومستطيلة داخل شكل مجموعة في مستند Word باستخدام Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 - [إنشاء مستند Word باستخدام Java – إخفاء الشكل وتعيين لون التعبئة](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

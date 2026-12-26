@@ -74,10 +74,6 @@ url: /nl/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI‑ en machine‑learning‑integratietutorials voor Aspose.Words Java
 
 Het integreren van **AI** in uw documentworkflows is niet langer een futuristisch concept—het is een praktische manier om de productiviteit te verhogen en *slimme documentverwerking*oplossingen te creëren. In deze gids leert u **hoe u docx kunt genereren met AI** met Aspose.Words voor Java, waardoor AI‑gedreven gegevensextractie, inhoudsgeneratie en realtime vertaling van documenten met moderne machine‑learning‑modellen mogelijk zijn.
@@ -130,13 +126,13 @@ Laad uw brongegevens, stuur ze naar een AI‑model, ontvang de gegenereerde teks
 
 ## Beschikbare tutorials
 
-### [Beheers tekstverwerking in Java: gebruik Aspose.Words & AI‑modellen voor samenvatting en vertaling]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [Beheers tekstverwerking in Java: gebruik Aspose.Words & AI‑modellen voor samenvatting en vertaling](java-aspose-words-text-processing/)
 Leer hoe u tekstsamenvatting en vertaling kunt automatiseren met Aspose.Words voor Java en OpenAI's GPT‑4 en Google's Gemini. Verbeter vandaag nog uw Java‑applicaties.
 
-### [Maak een aangepast AI‑model – bewerk Word‑paragrafen in Java]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [Maak een aangepast AI‑model – bewerk Word‑paragrafen in Java](create-custom-ai-model-edit-word-paragraphs-in-java/)
 Leer hoe u een aangepast AI‑model kunt bouwen en integreren om Word‑paragrafen programmatisch te bewerken met Aspose.Words voor Java.
 
-### [Maak Word‑document Java met aangepaste LLM‑grammatica‑controle]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [Maak Word‑document Java met aangepaste LLM‑grammatica‑controle](create-word-document-java-with-custom-llm-grammar-check/)
 Leer hoe u Word‑documenten kunt genereren in Java en een aangepast LLM kunt integreren voor geavanceerde grammatica‑controle.
 
 ### [Beheers tekstverwerking in java: gebruik Aspose.Words & AI‑modellen voor samenvatting en vertaling](./java-aspose-words-text-processing/)
@@ -175,14 +171,6 @@ A: Voor de meeste use cases werken voorgetrainde modellen goed. Als u een hogere
 **Getest met:** Aspose.Words voor Java 24.12  
 **Auteur:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -195,11 +183,3 @@ A: Voor de meeste use cases werken voorgetrainde modellen goed. Als u een hogere
 
 - [Maak, bewerk en converteer DOCX‑ en PDF‑documenten met de Aspose.Words voor Java API](/words/java/document-manipulation/)
 - [Voeg watermerk toe aan DOCX‑documenten met Aspose.Words voor Java – converteer en exporteer](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Create blank Word document and add ActiveX button in Java
 url: /el/java/document-manipulation/create-blank-word-document-and-add-activex-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής εγγράφου Word και προσθήκη κουμπιού ActiveX σε Java
 
 Αν χρειάζεστε **να δημιουργήσετε ένα κενό έγγραφο Word** σε Java, αυτός ο οδηγός σας δείχνει πώς να το κάνετε χρησιμοποιώντας το Aspose.Words. Θα μάθετε επίσης **πώς να εισάγετε ένα κουμπί ActiveX**, να ρυθμίσετε το μέγεθός του και να αποθηκεύσετε το τελικό αρχείο. Τα βήματα λειτουργούν με οποιοδήποτε πρόσφατο JDK και τη δωρεάν δοκιμαστική έκδοση του Aspose.Words for Java.
@@ -196,8 +192,3 @@ public class InsertCommandButtonDemo {
 - [Δημιουργία κενής εγγράφου Word και προσθήκη κουμπιού ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
 - [Πώς να εισάγετε κουμπί εντολής σε έγγραφο Word χρησιμοποιώντας Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Πώς να δημιουργήσετε κενό έγγραφο Word με Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

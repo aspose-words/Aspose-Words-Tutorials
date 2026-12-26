@@ -44,10 +44,6 @@ title: 在 Java 中建立自訂 AI 模型以編輯 Word 段落
 url: /zh-hant/java/ai-machine-learning-integration/create-custom-ai-model-edit-word-paragraphs-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立自訂 AI 模型 – 在 Java 中編輯 Word 段落
 
 是否曾需要 **create custom AI model** 來潤飾 Word 檔案中的段落？也許你有一批合約聽起來有點太隨意，你希望只用一行程式碼就能讓文字更正式。好消息是，你完全可以做到——不需要外部服務，也不需要龐大的 SDK，只要 Aspose.Words for Java 和一個相容 OpenAI 的端點。
@@ -285,11 +281,3 @@ public class LlmDemo {
 - [Create Word Document Java With Custom Llm Grammar Check](/words/java/ai-machine-learning-integration/create-word-document-java-with-custom-llm-grammar-check/)
 - [Integrate AI with Aspose.Words for Java API to Automate DOCX and PDF Document Processing – AI & ML](/words/java/ai-machine-learning-integration/)
 - [Java Aspose Words Text Processing](/words/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

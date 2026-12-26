@@ -56,10 +56,6 @@ title: Jak wczytać Markdown i przekonwertować go na Word w Javie
 url: /pl/java/document-converting/how-to-load-markdown-and-convert-it-to-word-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wczytać markdown i przekonwertować go na Word w Javie
 
 Jeśli potrzebujesz **how to load markdown** w aplikacji Java, ten tutorial pokazuje dokładne kroki. Po zakończeniu przewodnika będziesz także wiedział, jak **convert markdown to docx** i **save markdown as Word** przy użyciu biblioteki Aspose.Words.
@@ -187,8 +183,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak odczytać i wczytać plik Markdown w Javie przy użyciu Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
 - [Jak konwertować markdown na docx w Javie i Aspose.Words](/words/english/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
 - [Jak zapisać Markdown jako DOCX przy użyciu Aspose.Words dla Javy](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

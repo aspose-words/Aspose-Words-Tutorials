@@ -78,10 +78,6 @@ url: /zh-hant/java/advanced-text-processing/aspose-words-java-control-characters
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 建立發票 PDF 並掌握控制字元
 
 ## 介紹
@@ -306,11 +302,3 @@ A: 請參閱 Aspose.Words 官方文件與 API 參考，內含更多程式碼片�
 - [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/java/)
 - [Save Word As Pdf With Aspose Words Complete Java Guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/)
 - [Create Blank Word Document With Java Full Aspose Words Guide](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

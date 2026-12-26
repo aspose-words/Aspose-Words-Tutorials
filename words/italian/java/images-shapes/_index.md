@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial su immagini e forme per Aspose.Words Java
 
 Esplora guide complete e dettagliate per le operazioni su immagini e forme utilizzando Aspose.Words per Java. Questi tutorial includono esempi di codice completi e spiegazioni dettagliate.
@@ -29,7 +23,6 @@ Nell'ambito dell'elaborazione dei documenti, l'integrazione di immagini e forme 
 ## Tutorial disponibili
 
 ### [How to create a doughnut chart and insert a pie chart](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
-
 
 ### [Create a blank Word document and add a rectangle shape](./create-a-blank-word-document-and-add-a-rectangle-shape/)
 
@@ -149,7 +142,6 @@ Impara a generare un documento Word vuoto e inserire forme personalizzate usando
 ### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
 ### [Come raggruppare le forme in Word e impostare le loro dimensioni programmaticamente](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 Impara a raggruppare forme e definire le dimensioni in modo programmatico.
-
 
 ### [Crea documento Word programmaticamente e aggiungi una forma in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
 
@@ -1251,14 +1243,6 @@ Impara a raggruppare forme e definire le dimensioni in modo programmatico.
 
 ### [Come nascondere la parola immagine in un documento Word usando Java](./how-to-hide-image-word-in-a-word-document-using-java/)
 nascondere la parola immagine
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ### [Inserire immagine in docx e nascondere forma in Word con Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
 Scopri come inserire un'immagine in un file docx e nascondere la forma in Word usando Java.

@@ -72,10 +72,6 @@ url: /zh-hant/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java 的 AI 與機器學習整合教學
 
 將 **AI** 整合到文件工作流程已不再是未來概念——它是一種提升生產力、打造 *智慧文件處理* 解決方案的實用方式。在本指南中，您將學習 **如何使用 AI 產生 docx**，使用 Aspose.Words for Java，實現 AI 驅動的資料擷取、內容生成以及使用現代機器學習模型的即時文件翻譯。
@@ -128,13 +124,13 @@ Aspose.Words 讓您以程式方式操作 DOCX、PDF 與 HTML，同時將智慧�
 
 ## 可用教學
 
-### [精通 Java 文本處理：使用 Aspose.Words 與 AI 模型進行摘要與翻譯]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [精通 Java 文本處理：使用 Aspose.Words 與 AI 模型進行摘要與翻譯](java-aspose-words-text-processing/)
 了解如何使用 Aspose.Words for Java 搭配 OpenAI 的 GPT‑4 與 Google 的 Gemini，自動化文字摘要與翻譯。立即提升您的 Java 應用程式。
 
-### [建立自訂 AI 模型 – 在 Java 中編輯 Word 段落]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [建立自訂 AI 模型 – 在 Java 中編輯 Word 段落](create-custom-ai-model-edit-word-paragraphs-in-java/)
 學習如何建構自訂 AI 模型，並將其整合至 Aspose.Words for Java，以程式方式編輯 Word 段落。
 
-### [使用自訂 LLM 文法檢查在 Java 中建立 Word 文件]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [使用自訂 LLM 文法檢查在 Java 中建立 Word 文件](create-word-document-java-with-custom-llm-grammar-check/)
 了解如何在 Java 中產生 Word 文件，並整合自訂 LLM 進行進階文法檢查。
 
 ### [精通 Java 文本處理：使用 Aspose.Words 與 AI 模型進行摘要與翻譯](./java-aspose-words-text-processing/)
@@ -185,10 +181,3 @@ Aspose.Words 讓您以程式方式操作 DOCX、PDF 與 HTML，同時將智慧�
 
 - [使用 Aspose.Words for Java API 建立、編輯與轉換 DOCX 與 PDF 文件](/words/java/document-manipulation/)
 - [使用 Aspose.Words for Java 為 DOCX 文件加入浮水印 – 轉換與匯出](/words/java/document-conversion-and-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

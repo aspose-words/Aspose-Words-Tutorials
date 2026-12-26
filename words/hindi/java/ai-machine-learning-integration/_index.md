@@ -74,10 +74,6 @@ url: /hi/java/ai-machine-learning-integration/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI & मशीन लर्निंग इंटीग्रेशन ट्यूटोरियल्स फॉर Aspose.Words Java
 
 अपने दस्तावेज़ वर्कफ़्लो में **AI** को एकीकृत करना अब भविष्यवादी अवधारणा नहीं रही—यह उत्पादकता बढ़ाने और *स्मार्ट दस्तावेज़ प्रोसेसिंग* समाधान बनाने का एक व्यावहारिक तरीका है। इस गाइड में आप Aspose.Words for Java का उपयोग करके **AI के साथ docx कैसे जेनरेट करें** सीखेंगे, जिससे AI‑ड्रिवेन डेटा एक्सट्रैक्शन, कंटेंट जेनरेशन, और आधुनिक मशीन‑लर्निंग मॉडलों के साथ दस्तावेज़ों का रियल‑टाइम ट्रांसलेशन संभव हो सकेगा।
@@ -130,13 +126,13 @@ Aspose.Words Maven डिपेंडेंसी और वह HTTP क्ल�
 
 ## उपलब्ध ट्यूटोरियल्स
 
-### [जावा में टेक्स्ट प्रोसेसिंग में महारत: सारांश और अनुवाद के लिए Aspose.Words & AI मॉडल्स का उपयोग]({{< relref "java-aspose-words-text-processing/_index.md" >}})
+### [जावा में टेक्स्ट प्रोसेसिंग में महारत: सारांश और अनुवाद के लिए Aspose.Words & AI मॉडल्स का उपयोग](java-aspose-words-text-processing/)
 Aspose.Words for Java का उपयोग करके OpenAI के GPT‑4 और Google के Gemini के साथ टेक्स्ट सारांश और अनुवाद को ऑटोमेट करना सीखें। आज ही अपने Java एप्लिकेशन को बेहतर बनाएं।
 
-### [कस्टम AI मॉडल बनाएं – जावा में Word पैराग्राफ़ संपादित करें]({{< relref "create-custom-ai-model-edit-word-paragraphs-in-java/_index.md" >}})
+### [कस्टम AI मॉडल बनाएं – जावा में Word पैराग्राफ़ संपादित करें](create-custom-ai-model-edit-word-paragraphs-in-java/)
 कस्टम AI मॉडल बनाना और Aspose.Words for Java का उपयोग करके Word पैराग्राफ़ को प्रोग्रामेटिकली संपादित करने के लिए इसे इंटीग्रेट करना सीखें।
 
-### [जावा में कस्टम LLM ग्रामर चेक के साथ Word डॉक्यूमेंट बनाएं]({{< relref "create-word-document-java-with-custom-llm-grammar-check/_index.md" >}})
+### [जावा में कस्टम LLM ग्रामर चेक के साथ Word डॉक्यूमेंट बनाएं](create-word-document-java-with-custom-llm-grammar-check/)
 जावा में Word डॉक्यूमेंट जेनरेट करना और उन्नत ग्रामर चेकिंग के लिए कस्टम LLM को इंटीग्रेट करना सीखें।
 
 ### [जावा में टेक्स्ट प्रोसेसिंग में महारत: सारांश और अनुवाद के लिए Aspose.Words & AI मॉडल्स का उपयोग](/java-aspose-words-text-processing/)
@@ -177,14 +173,6 @@ A: अधिकांश उपयोग मामलों के लिए प
 **परीक्षित संस्करण:** Aspose.Words for Java 24.12  
 **लेखक:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -197,11 +185,3 @@ A: अधिकांश उपयोग मामलों के लिए प
 
 - [Aspose.Words for Java API का उपयोग करके DOCX और PDF दस्तावेज़ बनाएं, संपादित करें और कन्वर्ट करें](/words/java/document-manipulation/)
 - [Aspose.Words for Java के साथ DOCX दस्तावेज़ों में वाटरमार्क जोड़ें – कन्वर्ट और एक्सपोर्ट](/words/java/document-conversion-and-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

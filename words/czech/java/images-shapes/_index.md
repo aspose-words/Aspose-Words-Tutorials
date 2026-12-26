@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukové programy pro obrázky a tvary v Aspose.Words v Javě
 
 Prozkoumejte komplexní podrobné návody pro operace s obrázky a tvary pomocí Aspose.Words pro Javu. Tyto návody obsahují kompletní příklady kódu a podrobná vysvětlení.
@@ -43,7 +37,6 @@ oblasti zpracování dokumentů je integrace obrázků a tvarů klíčová pro v
 ### [Jak seskupit tvary ve Wordu a nastavit jejich rozměry programově](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
 ### [Jak vytvořit obdélníkový tvar a seskupit tvary ve Wordu pomocí C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
-
 
 ### [Ukládání vlastních stránek a obrázků v Javě pomocí zpětných volání Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Výukový program pro Aspose.Words v Javě
@@ -220,12 +213,3 @@ Naučte se, jak v C# použít vlastní tvary ve Wordu k vložení obdélníkové
 - [Fórum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

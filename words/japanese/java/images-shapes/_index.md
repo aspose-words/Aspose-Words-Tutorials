@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Words Java 用画像と図形のチュートリアル
 
 Aspose.Words for Java を使用した画像と図形の操作方法を、ステップバイステップで解説する包括的なガイドをご覧ください。これらのチュートリアルには、完全なコードサンプルと詳細な説明が含まれています。
@@ -33,7 +27,6 @@ Aspose.Words for Java を使用した画像と図形の操作方法を、ステ�
 ### [JavaでWordに矩形シェイプを作成し、シェイプをグループ化する](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
 
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
-
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
@@ -215,13 +208,3 @@ C#でカスタムシェイプ（Word）を使用して矩形シェイプを挿�
 - [Aspose.Words フォーラム](https://forum.aspose.com/c/words/8)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

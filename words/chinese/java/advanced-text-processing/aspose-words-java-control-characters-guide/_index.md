@@ -80,10 +80,6 @@ url: /zh/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Words for Java 创建发票 PDF 并掌握控制字符
 
 ## 介绍
@@ -306,11 +302,3 @@ A: 请访问 Aspose.Words 文档和官方 API 参考，获取更多代码片段�
 - [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/java/)
 - [使用 Aspose Words 完整 Java 指南将 Word 保存为 PDF](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/)
 - [使用 Java 创建空白 Word 文档的完整 Aspose Words 指南](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

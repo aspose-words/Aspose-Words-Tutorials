@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda dokumentelement
-
 
 Om du är en Java-utvecklare som vill utnyttja kraften hos Aspose.Words för Java i dina dokumentbehandlingsuppgifter har du kommit till rätt ställe. I den här artikeln guidar vi dig genom att använda dokumentelement effektivt med hjälp av Aspose.Words för Java-handledningar.
 
@@ -44,7 +37,6 @@ Kom ihåg att övning ger färdighet, och med Aspose.Words för Java kommer du a
 
 ## Handledningar för att använda dokumentelement
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [Använda kommentarer i Aspose.Words för Java](./using-comments/)
 Lär dig hur du använder kommentarer i Aspose.Words för Java. Steg-för-steg-handledning för att lägga till och anpassa kommentarer i dina dokument.
@@ -135,13 +127,3 @@ Lär dig hur du lägger till ett cirkeldiagram i ett Word-dokument med Java med 
 
 ### [Hur man skapar ett cirkeldiagram i Word med Java](./how-to-create-pie-chart-in-word-using-java/)
 Lär dig hur du skapar ett cirkeldiagram i ett Word-dokument med Java och Aspose.Words.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

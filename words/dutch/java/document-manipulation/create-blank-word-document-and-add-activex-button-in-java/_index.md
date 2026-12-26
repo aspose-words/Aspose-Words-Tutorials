@@ -36,10 +36,6 @@ title: Maak een leeg Word‑document en voeg een ActiveX‑knop toe in Java
 url: /nl/java/document-manipulation/create-blank-word-document-and-add-activex-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een leeg Word‑document en voeg een ActiveX‑knop toe in Java
 
 Als je een **leeg Word‑document** in Java moet maken, laat deze gids je zien hoe dat met Aspose.Words. Je leert ook **hoe je een ActiveX‑knop invoegt**, de grootte ervan configureert en het uiteindelijke bestand opslaat. De stappen werken met elke recente JDK en de gratis Aspose.Words for Java‑trial.
@@ -195,8 +191,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak een leeg Word‑document en voeg een ActiveX‑knop toe (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
 - [Hoe een commandoknop in een Word‑document in te voegen met Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [Hoe een leeg Word‑document te maken met Aspose.Words voor Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

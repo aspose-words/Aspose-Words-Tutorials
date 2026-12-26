@@ -35,10 +35,6 @@ title: Создать пустой документ Word и добавить к�
 url: /ru/java/document-manipulation/create-blank-word-document-and-add-activex-button-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать пустой документ Word и добавить кнопку ActiveX на Java
 
 Если вам нужно **создать пустой документ Word** на Java, это руководство покажет, как сделать это с помощью Aspose.Words. Вы также узнаете, **как вставить кнопку ActiveX**, настроить её размер и сохранить окончательный файл. Шаги работают с любой современной JDK и бесплатной пробной версией Aspose.Words for Java.
@@ -187,17 +183,10 @@ public class InsertCommandButtonDemo {
 
 Следуя этому руководству, вы теперь знаете, как **создать пустой документ Word**, **вставить кнопку ActiveX**, и **задать размеры кнопки** с помощью Java. Этот подход работает с любой современной JDK и даёт вам полный программный контроль над файлами Word, позволяя автоматизировать генерацию документов для отчётов, форм и интерактивных шаблонов.
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Create a blank Word document and add an ActiveX button (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
 - [How to insert command button in a Word document using Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
 - [How to create blank word document with Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

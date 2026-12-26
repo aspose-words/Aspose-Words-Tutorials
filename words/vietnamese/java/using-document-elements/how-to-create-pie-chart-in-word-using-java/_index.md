@@ -52,10 +52,6 @@ title: How to create pie chart in Word using Java
 url: /vi/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ tròn trong Word bằng Java
 
 Cách tạo biểu đồ tròn trong Word bằng Java là một yêu cầu phổ biến khi bạn tạo báo cáo hoặc bảng điều khiển một cách tự động. Trong hướng dẫn này, bạn sẽ học cách chèn biểu đồ tròn vào tài liệu Word bằng **Aspose.Words for Java**, định dạng nó và nhấn mạnh một lát cắt bằng cách đặt khoảng cách nổ (explosion distance).
@@ -189,8 +185,6 @@ Nếu biểu đồ không xuất hiện hoặc lát cắt không bị nổ, hãy
 
 ## Ví dụ đầy đủ, có thể chạy
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -198,8 +192,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [How to create pie chart in Word and save docx as PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

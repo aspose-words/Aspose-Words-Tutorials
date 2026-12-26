@@ -58,10 +58,6 @@ title: How to insert structured document tag in Java
 url: /el/java/using-document-elements/how-to-insert-structured-document-tag-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή ετικέτας δομημένου εγγράφου σε Java – πλήρης οδηγός
 
 Αν χρειάζεστε **insert structured document tag** σε αρχείο Word, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Words for Java. Θα λάβετε ένα έτοιμο προς εκτέλεση παράδειγμα, μια σαφή εξήγηση κάθε γραμμής, και συμβουλές για την επέκταση της λύσης σε πραγματικά σενάρια.
@@ -292,8 +288,3 @@ public class InsertSDTDemo {
 - [Χρήση Structured Document Tags (SDT) στο Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
 - [Πώς να δημιουργήσετε ετικέτα δομημένου εγγράφου σε Java χρησιμοποιώντας Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
 - [Πώς να προσθέσετε έλεγχο περιεχομένου σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

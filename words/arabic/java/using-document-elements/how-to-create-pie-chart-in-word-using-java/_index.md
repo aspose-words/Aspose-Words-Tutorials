@@ -50,10 +50,6 @@ title: كيفية إنشاء مخطط دائري في Word باستخدام Java
 url: /ar/java/using-document-elements/how-to-create-pie-chart-in-word-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط دائري في Word باستخدام Java
 
 إنشاء مخطط دائري في Word باستخدام Java هو طلب شائع عند توليد تقارير أو لوحات معلومات برمجياً. في هذا الدرس ستتعلم كيفية إدراج مخطط دائري في مستند Word باستخدام **Aspose.Words for Java**، وتنسيقه، وتأكيد شريحة معينة عن طريق ضبط مسافة الانفجار الخاصة بها.
@@ -187,8 +183,6 @@ System.out.println("Document saved to: " + outputPath);
 
 ## مثال كامل قابل للتنفيذ
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -196,8 +190,3 @@ System.out.println("Document saved to: " + outputPath);
 - [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 - [How to create pie chart in Word and save docx as PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
 - [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

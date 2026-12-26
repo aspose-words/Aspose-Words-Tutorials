@@ -80,10 +80,6 @@ url: /vi/java/advanced-text-processing/aspose-words-java-control-characters-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF hóa đơn và kiểm soát các ký tự đặc biệt với Aspose.Words cho Java
 
 ## Giới thiệu
@@ -306,11 +302,3 @@ A: Visit the Aspose.Words documentation and the official API reference for addit
 - [Cách tạo tài liệu PDF với Aspose.Words cho Java | Document Processing API](/words/java/)
 - [Lưu Word thành PDF với Hướng dẫn đầy đủ Aspose Words cho Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-complete-java-guide/)
 - [Tạo tài liệu Word trống bằng Java - Hướng dẫn đầy đủ Aspose Words](/words/java/document-loading-and-saving/create-blank-word-document-with-java-full-aspose-words-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

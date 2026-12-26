@@ -5,12 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس الصور والأشكال لـ Aspose.Words Java
 
 استكشف أدلةً شاملةً خطوة بخطوة لعمليات الصور والأشكال باستخدام Aspose.Words لجافا. تتضمن هذه الدروس أمثلةً برمجيةً كاملةً وشروحاتٍ مفصلة.
@@ -29,7 +23,6 @@
 ## البرامج التعليمية المتاحة
 
 ### [Create rectangle shape and group shapes in Word with Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
-
 
 ### [حفظ الصفحات والصور المخصصة في Java باستخدام استدعاءات Aspose.Words](./aspose-words-java-callback-custom-savings/)
 برنامج تعليمي لبرمجة Aspose.Words في Java
@@ -214,13 +207,3 @@
 - [منتدى Aspose.Words](https://forum.aspose.com/c/words/8)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Πώς να υπογράψετε ένα έγγραφο Word με πιστ
 url: /el/java/document-security/how-to-sign-a-word-document-with-a-certificate-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να υπογράψετε ένα έγγραφο Word με πιστοποιητικό σε Java
 
 Αν χρειάζεστε να **υπογράψετε έγγραφο word** προγραμματιστικά, αυτός ο οδηγός σας παρουσιάζει μια πλήρη λύση σε Java. Θα μάθετε πώς να **υπογράψετε έγγραφο με πιστοποιητικό** χρησιμοποιώντας ένα αρχείο PKCS#12 και θα δείτε ακριβώς **πώς να υπογράψετε αρχείο word** βήμα προς βήμα.
@@ -247,8 +243,3 @@ public class SignWordDemo {
 - [Πώς να υπογράψετε αρχεία docx με πιστοποιητικό PFX – οδηγός βήμα‑βήμα](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
 - [Πώς να υπογράψετε ψηφιακά έγγραφο Word χρησιμοποιώντας Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
 - [Υπογραφή εγγράφου Word σε Java με Aspose.Words – Πλήρης Οδηγός](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

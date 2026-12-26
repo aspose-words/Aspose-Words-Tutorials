@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání prvků dokumentu
-
 
 Pokud jste vývojář v Javě a chcete využít sílu Aspose.Words pro Javu při zpracování dokumentů, jste na správném místě. V tomto článku vás provedeme efektivním používáním prvků dokumentu pomocí tutoriálů k Aspose.Words pro Javu.
 
@@ -56,7 +49,6 @@ Naučte se, jak v Aspose.Words pro Javu přidat vodící čáry do koláčových
 ### [Jak vytvořit dokument Word s místodržiteli a seznamy](./how-to-create-word-document-with-placeholders-and-lists/)
 Naučte se, jak v Aspose.Words pro Javu vytvořit dokument Word s placeholdery a seznamy.
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
-
 
 ### [Používání komentářů v Aspose.Words pro Javu](./using-comments/)
 Naučte se, jak používat komentáře v Aspose.Words pro Javu. Podrobný návod pro přidávání a úpravu komentářů v dokumentech.
@@ -1196,12 +1188,3 @@ Naučte se, jak pomocí Aspose.Words pro Javu vytvořit a vložit graf do dokume
 Naučte se, jak pomocí Aspose.Words pro Javu vytvořit a vložit koláčový graf do dokumentu Word.
 
 ### [Jak vytvořit koláčový graf ve Wordu pomocí Javy](./how-to-create-pie-chart-in-word-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}
