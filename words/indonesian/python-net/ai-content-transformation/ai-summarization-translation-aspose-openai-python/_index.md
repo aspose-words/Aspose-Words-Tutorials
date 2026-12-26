@@ -193,20 +193,20 @@ Siap untuk mempraktikkan pengetahuan ini? Cobalah menerapkan solusinya dalam pro
 
 ## Bagian FAQ
 
-**Q1: Apakah saya memerlukan langganan berbayar untuk Aspose.Words?**
-- **A:** Uji coba gratis tersedia, tetapi penggunaan jangka panjang memerlukan pembelian lisensi. Anda juga dapat memperoleh lisensi sementara.
+**Q1: Apakah saya memerlukan langganan berbayar untuk Aspose.Words?**  
+Uji coba gratis tersedia, tetapi penggunaan jangka panjang memerlukan pembelian lisensi. Anda juga dapat memperoleh lisensi sementara.
 
-**Q2: Apa yang terjadi jika kunci API saya dibobol?**
-- **A:** Segera cabut kunci lama dan buat yang baru melalui dasbor penyedia Anda.
+**Q2: Apa yang terjadi jika kunci API saya dibobol?**  
+Segera cabut kunci lama dan buat yang baru melalui dasbor penyedia Anda.
 
-**Q3: Dapatkah saya meringkas lebih dari dua dokumen sekaligus?**
-- **A:** Ya, itu `summarize` Metode ini mendukung serangkaian objek dokumen untuk peringkasan multi-dokumen.
+**Q3: Dapatkah saya meringkas lebih dari dua dokumen sekaligus?**  
+Ya, itu `summarize` Metode ini mendukung serangkaian objek dokumen untuk peringkasan multi-dokumen.
 
-**Q4: Bagaimana cara menangani kesalahan selama penerjemahan?**
-- **A:** Terapkan blok try-except di sekitar kode Anda untuk menangkap dan mengelola pengecualian secara efektif.
+**Q4: Bagaimana cara menangani kesalahan selama penerjemahan?**  
+Terapkan blok try-except di sekitar kode Anda untuk menangkap dan mengelola pengecualian secara efektif.
 
-**Q5: Apakah mungkin untuk menyesuaikan panjang ringkasan lebih lanjut?**
-- **A:** Ya, sesuaikan `summary_length` parameter dalam `SummarizeOptions` untuk pengendalian yang lebih tepat terhadap panjang keluaran.
+**Q5: Apakah mungkin untuk menyesuaikan panjang ringkasan lebih lanjut?**  
+Ya, sesuaikan `summary_length` parameter dalam `SummarizeOptions` untuk pengendalian yang lebih tepat terhadap panjang keluaran.
 
 ## Rekomendasi Kata Kunci
 - “Ringkasan AI Python”

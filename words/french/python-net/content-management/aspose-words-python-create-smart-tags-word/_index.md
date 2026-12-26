@@ -209,20 +209,20 @@ Les prochaines étapes incluent l’exploration de fonctionnalités plus avancé
 
 ## Section FAQ
 
-**Q1 : Quel est le but des balises intelligentes dans Word ?**
-- Les balises intelligentes reconnaissent et traitent automatiquement des types de données spécifiques, améliorant ainsi les fonctionnalités du document.
+**Q1: Quel est le but des balises intelligentes dans Word ?**  
+Les balises intelligentes reconnaissent et traitent automatiquement des types de données spécifiques, améliorant ainsi les fonctionnalités du document.
 
-**Q2 : Comment puis-je gérer efficacement des documents volumineux avec de nombreuses balises intelligentes ?**
-- Utilisez le traitement par lots et optimisez l’utilisation des propriétés XML pour gérer efficacement les ressources.
+**Q2: Comment puis-je gérer efficacement des documents volumineux avec de nombreuses balises intelligentes ?**  
+Utilisez le traitement par lots et optimisez l’utilisation des propriétés XML pour gérer efficacement les ressources.
 
-**Q3 : Puis-je modifier les balises intelligentes existantes à l’aide d’Aspose.Words pour Python ?**
-- Oui, vous pouvez accéder et mettre à jour les propriétés des balises intelligentes existantes comme démontré.
+**Q3: Puis-je modifier les balises intelligentes existantes à l’aide d’Aspose.Words pour Python ?**  
+Oui, vous pouvez accéder et mettre à jour les propriétés des balises intelligentes existantes comme démontré.
 
-**Q4 : Quelles sont les meilleures pratiques pour maintenir l’intégrité des documents lors de la modification des balises intelligentes ?**
-- Sauvegardez toujours vos documents avant d’effectuer des modifications en masse pour garantir la sécurité des données.
+**Q4: Quelles sont les meilleures pratiques pour maintenir l’intégrité des documents lors de la modification des balises intelligentes ?**  
+Sauvegardez toujours vos documents avant d’effectuer des modifications en masse pour garantir la sécurité des données.
 
-**Q5 : Comment résoudre les problèmes liés à la création de balises intelligentes dans Aspose.Words ?**
-- Assurez-vous de la configuration appropriée des propriétés XML et validez que toutes les conditions préalables sont remplies.
+**Q5: Comment résoudre les problèmes liés à la création de balises intelligentes dans Aspose.Words ?**  
+Assurez-vous de la configuration appropriée des propriétés XML et validez que toutes les conditions préalables sont remplies.
 
 ## Ressources
 

@@ -209,20 +209,20 @@ Los próximos pasos incluyen explorar características más avanzadas de Aspose.
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cuál es el propósito de las etiquetas inteligentes en Word?**
-- Las etiquetas inteligentes reconocen y procesan automáticamente tipos de datos específicos, mejorando la funcionalidad del documento.
+**P1: ¿Cuál es el propósito de las etiquetas inteligentes en Word?**  
+Las etiquetas inteligentes reconocen y procesan automáticamente tipos de datos específicos, mejorando la funcionalidad del documento.
 
-**P2: ¿Cómo puedo gestionar documentos grandes con muchas etiquetas inteligentes de manera eficiente?**
-- Utilice el procesamiento por lotes y optimice el uso de propiedades XML para administrar los recursos de manera eficaz.
+**P2: ¿Cómo puedo gestionar documentos grandes con muchas etiquetas inteligentes de manera eficiente?**  
+Utilice el procesamiento por lotes y optimice el uso de propiedades XML para administrar los recursos de manera eficaz.
 
-**P3: ¿Puedo modificar etiquetas inteligentes existentes usando Aspose.Words para Python?**
-- Sí, puede acceder y actualizar las propiedades de las etiquetas inteligentes existentes como se muestra.
+**P3: ¿Puedo modificar etiquetas inteligentes existentes usando Aspose.Words para Python?**  
+Sí, puede acceder y actualizar las propiedades de las etiquetas inteligentes existentes como se muestra.
 
-**P4: ¿Cuáles son las mejores prácticas para mantener la integridad del documento al modificar etiquetas inteligentes?**
-- Siempre haga una copia de seguridad de sus documentos antes de realizar cambios masivos para garantizar la seguridad de los datos.
+**P4: ¿Cuáles son las mejores prácticas para mantener la integridad del documento al modificar etiquetas inteligentes?**  
+Siempre haga una copia de seguridad de sus documentos antes de realizar cambios masivos para garantizar la seguridad de los datos.
 
-**P5: ¿Cómo puedo solucionar problemas con la creación de etiquetas inteligentes en Aspose.Words?**
-- Asegúrese de que la configuración de las propiedades XML sea la adecuada y valide que se cumplan todos los requisitos previos.
+**P5: ¿Cómo puedo solucionar problemas con la creación de etiquetas inteligentes en Aspose.Words?**  
+Asegúrese de que la configuración de las propiedades XML sea la adecuada y valide que se cumplan todos los requisitos previos.
 
 ## Recursos
 

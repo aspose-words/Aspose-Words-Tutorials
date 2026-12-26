@@ -209,20 +209,20 @@ Kolejne kroki obejmują eksplorację bardziej zaawansowanych funkcji Aspose.Word
 
 ## Sekcja FAQ
 
-**P1: Jaki jest cel tagów inteligentnych w programie Word?**
-- Tagi inteligentne automatycznie rozpoznają i przetwarzają określone typy danych, zwiększając funkcjonalność dokumentu.
+**P1: Jaki jest cel tagów inteligentnych w programie Word?**  
+Tagi inteligentne automatycznie rozpoznają i przetwarzają określone typy danych, zwiększając funkcjonalność dokumentu.
 
-**P2: Jak mogę wydajnie obsługiwać duże dokumenty zawierające wiele inteligentnych tagów?**
-- Wykorzystaj przetwarzanie wsadowe i zoptymalizuj wykorzystanie właściwości XML, aby efektywnie zarządzać zasobami.
+**P2: Jak mogę wydajnie obsługiwać duże dokumenty zawierające wiele inteligentnych tagów?**  
+Wykorzystaj przetwarzanie wsadowe i zoptymalizuj wykorzystanie właściwości XML, aby efektywnie zarządzać zasobami.
 
-**P3: Czy mogę modyfikować istniejące inteligentne tagi za pomocą Aspose.Words dla Pythona?**
-- Tak, można uzyskać dostęp i aktualizować właściwości istniejących tagów inteligentnych, jak pokazano na zdjęciu.
+**P3: Czy mogę modyfikować istniejące inteligentne tagi za pomocą Aspose.Words dla Pythona?**  
+Tak, można uzyskać dostęp i aktualizować właściwości istniejących tagów inteligentnych, jak pokazano na zdjęciu.
 
-**P4: Jakie są najlepsze praktyki zachowania integralności dokumentu podczas modyfikowania tagów inteligentnych?**
-- Zawsze wykonuj kopię zapasową dokumentów przed wprowadzeniem masowych zmian, aby zapewnić bezpieczeństwo danych.
+**P4: Jakie są najlepsze praktyki zachowania integralności dokumentu podczas modyfikowania tagów inteligentnych?**  
+Zawsze wykonuj kopię zapasową dokumentów przed wprowadzeniem masowych zmian, aby zapewnić bezpieczeństwo danych.
 
-**P5: Jak rozwiązywać problemy z tworzeniem inteligentnych tagów w Aspose.Words?**
-- Upewnij się, że właściwości XML są prawidłowo skonfigurowane i sprawdź, czy wszystkie wymagania wstępne zostały spełnione.
+**P5: Jak rozwiązywać problemy z tworzeniem inteligentnych tagów w Aspose.Words?**  
+Upewnij się, że właściwości XML są prawidłowo skonfigurowane i sprawdź, czy wszystkie wymagania wstępne zostały spełnione.
 
 ## Zasoby
 

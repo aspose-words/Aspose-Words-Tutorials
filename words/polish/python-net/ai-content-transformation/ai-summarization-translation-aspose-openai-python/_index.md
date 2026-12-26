@@ -193,20 +193,20 @@ Gotowy, aby wprowadzić tę wiedzę w życie? Spróbuj wdrożyć rozwiązanie w 
 
 ## Sekcja FAQ
 
-**P1: Czy Aspose.Words wymaga płatnej subskrypcji?**
-- **A:** Dostępna jest bezpłatna wersja próbna, ale długoterminowe użytkowanie wymaga zakupu licencji. Możesz również uzyskać licencje tymczasowe.
+**P1: Czy Aspose.Words wymaga płatnej subskrypcji?**  
+Dostępna jest bezpłatna wersja próbna, ale długoterminowe użytkowanie wymaga zakupu licencji. Możesz również uzyskać licencje tymczasowe.
 
-**P2: Co się stanie, jeśli mój klucz API zostanie naruszony?**
-- **A:** Natychmiast unieważnij stary klucz i wygeneruj nowy za pośrednictwem panelu swojego dostawcy.
+**P2: Co się stanie, jeśli mój klucz API zostanie naruszony?**  
+Natychmiast unieważnij stary klucz i wygeneruj nowy za pośrednictwem panelu swojego dostawcy.
 
-**P3: Czy mogę podsumować więcej niż dwa dokumenty na raz?**
-- **A:** Tak, `summarize` Metoda obsługuje tablicę obiektów dokumentów w celu podsumowania wielu dokumentów.
+**P3: Czy mogę podsumować więcej niż dwa dokumenty na raz?**  
+Tak, `summarize` Metoda obsługuje tablicę obiektów dokumentów w celu podsumowania wielu dokumentów.
 
-**P4: Jak radzić sobie z błędami podczas tłumaczenia?**
-- **A:** Zaimplementuj w kodzie bloki try-except, aby skutecznie wychwytywać i zarządzać wyjątkami.
+**P4: Jak radzić sobie z błędami podczas tłumaczenia?**  
+Zaimplementuj w kodzie bloki try-except, aby skutecznie wychwytywać i zarządzać wyjątkami.
 
-**P5: Czy istnieje możliwość dalszego dostosowania długości podsumowania?**
-- **A:** Tak, dostosuj `summary_length` parametr w `SummarizeOptions` dla dokładniejszej kontroli długości wyjściowej.
+**P5: Czy istnieje możliwość dalszego dostosowania długości podsumowania?**  
+Tak, dostosuj `summary_length` parametr w `SummarizeOptions` dla dokładniejszej kontroli długości wyjściowej.
 
 ## Rekomendacje słów kluczowych
 - „Podsumowanie AI Python”

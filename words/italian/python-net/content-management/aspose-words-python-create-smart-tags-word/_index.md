@@ -209,20 +209,20 @@ I prossimi passi prevedono l'esplorazione di funzionalità più avanzate di Aspo
 
 ## Sezione FAQ
 
-**D1: Qual è lo scopo dei tag intelligenti in Word?**
-- I tag intelligenti riconoscono ed elaborano automaticamente specifici tipi di dati, migliorando la funzionalità dei documenti.
+**D1: Qual è lo scopo dei tag intelligenti in Word?**  
+I tag intelligenti riconoscono ed elaborano automaticamente specifici tipi di dati, migliorando la funzionalità dei documenti.
 
-**D2: Come posso gestire in modo efficiente documenti di grandi dimensioni con molti smart tag?**
-- Utilizzare l'elaborazione batch e ottimizzare l'utilizzo delle proprietà XML per gestire le risorse in modo efficace.
+**D2: Come posso gestire in modo efficiente documenti di grandi dimensioni con molti smart tag?**  
+Utilizzare l'elaborazione batch e ottimizzare l'utilizzo delle proprietà XML per gestire le risorse in modo efficace.
 
-**D3: Posso modificare gli smart tag esistenti utilizzando Aspose.Words per Python?**
-- Sì, è possibile accedere e aggiornare le proprietà degli smart tag esistenti, come dimostrato.
+**D3: Posso modificare gli smart tag esistenti utilizzando Aspose.Words per Python?**  
+Sì, è possibile accedere e aggiornare le proprietà degli smart tag esistenti, come dimostrato.
 
-**D4: Quali sono le best practice per mantenere l'integrità del documento quando si modificano gli smart tag?**
-- Per garantire la sicurezza dei dati, esegui sempre il backup dei documenti prima di apportare modifiche in blocco.
+**D4: Quali sono le best practice per mantenere l'integrità del documento quando si modificano gli smart tag?**  
+Per garantire la sicurezza dei dati, esegui sempre il backup dei documenti prima di apportare modifiche in blocco.
 
-**D5: Come posso risolvere i problemi relativi alla creazione di smart tag in Aspose.Words?**
-- Assicurare la corretta configurazione delle proprietà XML e convalidare che tutti i prerequisiti siano soddisfatti.
+**D5: Come posso risolvere i problemi relativi alla creazione di smart tag in Aspose.Words?**  
+Assicurare la corretta configurazione delle proprietà XML e convalidare che tutti i prerequisiti siano soddisfatti.
 
 ## Risorse
 

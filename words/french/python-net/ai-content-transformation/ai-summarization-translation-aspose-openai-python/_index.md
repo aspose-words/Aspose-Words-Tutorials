@@ -193,20 +193,20 @@ Prêt à mettre ces connaissances en pratique ? Essayez d'intégrer la solution
 
 ## Section FAQ
 
-**Q1 : Ai-je besoin d'un abonnement payant pour Aspose.Words ?**
-- **UN:** Un essai gratuit est disponible, mais une utilisation à long terme nécessite l'achat d'une licence. Vous pouvez également obtenir des licences temporaires.
+**Q1: Ai-je besoin d'un abonnement payant pour Aspose.Words ?**  
+Un essai gratuit est disponible, mais une utilisation à long terme nécessite l'achat d'une licence. Vous pouvez également obtenir des licences temporaires.
 
-**Q2 : Que se passe-t-il si ma clé API est compromise ?**
-- **UN:** Révoquez immédiatement l'ancienne clé et générez-en une nouvelle via le tableau de bord de votre fournisseur.
+**Q2: Que se passe-t-il si ma clé API est compromise ?**  
+Révoquez immédiatement l'ancienne clé et générez-en une nouvelle via le tableau de bord de votre fournisseur.
 
-**Q3 : Puis-je résumer plus de deux documents à la fois ?**
-- **UN:** Oui, le `summarize` la méthode prend en charge un tableau d'objets de document pour la synthèse de plusieurs documents.
+**Q3: Puis-je résumer plus de deux documents à la fois ?**  
+Oui, le `summarize` la méthode prend en charge un tableau d'objets de document pour la synthèse de plusieurs documents.
 
-**Q4 : Comment gérer les erreurs lors de la traduction ?**
-- **UN:** Implémentez des blocs try-except autour de votre code pour détecter et gérer efficacement les exceptions.
+**Q4: Comment gérer les erreurs lors de la traduction ?**  
+Implémentez des blocs try-except autour de votre code pour détecter et gérer efficacement les exceptions.
 
-**Q5 : Est-il possible de personnaliser davantage la longueur du résumé ?**
-- **UN:** Oui, ajustez le `summary_length` paramètre dans `SummarizeOptions` pour un contrôle plus précis de la longueur de sortie.
+**Q5: Est-il possible de personnaliser davantage la longueur du résumé ?**  
+Oui, ajustez le `summary_length` paramètre dans `SummarizeOptions` pour un contrôle plus précis de la longueur de sortie.
 
 ## Recommandations de mots clés
 - « Résumé de l'IA Python »

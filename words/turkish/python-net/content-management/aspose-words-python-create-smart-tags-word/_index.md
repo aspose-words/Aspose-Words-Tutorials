@@ -209,20 +209,20 @@ Sonraki adımlar arasında Aspose.Words'ün daha gelişmiş özelliklerini keşf
 
 ## SSS Bölümü
 
-**S1: Word'de akıllı etiketlerin amacı nedir?**
-- Akıllı etiketler, belirli veri türlerini otomatik olarak tanır ve işler; böylece belge işlevselliğini artırır.
+**S1: Word'de akıllı etiketlerin amacı nedir?**  
+Akıllı etiketler, belirli veri türlerini otomatik olarak tanır ve işler; böylece belge işlevselliğini artırır.
 
-**S2: Çok sayıda akıllı etiket içeren büyük belgeleri verimli bir şekilde nasıl işleyebilirim?**
-- Kaynakları etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve XML özelliğinin kullanımını optimize edin.
+**S2: Çok sayıda akıllı etiket içeren büyük belgeleri verimli bir şekilde nasıl işleyebilirim?**  
+Kaynakları etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve XML özelliğinin kullanımını optimize edin.
 
-**S3: Aspose.Words for Python'ı kullanarak mevcut akıllı etiketleri değiştirebilir miyim?**
-- Evet, gösterildiği gibi mevcut akıllı etiketlerin özelliklerine erişebilir ve bunları güncelleyebilirsiniz.
+**S3: Aspose.Words for Python'ı kullanarak mevcut akıllı etiketleri değiştirebilir miyim?**  
+Evet, gösterildiği gibi mevcut akıllı etiketlerin özelliklerine erişebilir ve bunları güncelleyebilirsiniz.
 
-**S4: Akıllı etiketleri değiştirirken belge bütünlüğünü korumak için en iyi uygulamalar nelerdir?**
-- Verilerinizin güvenliğini sağlamak için toplu değişiklikler yapmadan önce mutlaka belgelerinizi yedekleyin.
+**S4: Akıllı etiketleri değiştirirken belge bütünlüğünü korumak için en iyi uygulamalar nelerdir?**  
+Verilerinizin güvenliğini sağlamak için toplu değişiklikler yapmadan önce mutlaka belgelerinizi yedekleyin.
 
-**S5: Aspose.Words'de akıllı etiket oluşturmayla ilgili sorunları nasıl giderebilirim?**
-- XML özelliklerinin doğru şekilde yapılandırıldığından emin olun ve tüm ön koşulların karşılandığını doğrulayın.
+**S5: Aspose.Words'de akıllı etiket oluşturmayla ilgili sorunları nasıl giderebilirim?**  
+XML özelliklerinin doğru şekilde yapılandırıldığından emin olun ve tüm ön koşulların karşılandığını doğrulayın.
 
 ## Kaynaklar
 

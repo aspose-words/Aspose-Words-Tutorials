@@ -193,20 +193,20 @@ Pronti a mettere in pratica queste conoscenze? Provate a implementare la soluzio
 
 ## Sezione FAQ
 
-**D1: Ho bisogno di un abbonamento a pagamento per Aspose.Words?**
-- **UN:** È disponibile una prova gratuita, ma per un utilizzo a lungo termine è necessario acquistare una licenza. È possibile ottenere anche licenze temporanee.
+**D1: Ho bisogno di un abbonamento a pagamento per Aspose.Words?**  
+È disponibile una prova gratuita, ma per un utilizzo a lungo termine è necessario acquistare una licenza. È possibile ottenere anche licenze temporanee.
 
-**D2: Cosa succede se la mia chiave API viene compromessa?**
-- **UN:** Revoca immediatamente la vecchia chiave e generane una nuova tramite la dashboard del tuo provider.
+**D2: Cosa succede se la mia chiave API viene compromessa?**  
+Revoca immediatamente la vecchia chiave e generane una nuova tramite la dashboard del tuo provider.
 
-**D3: Posso riassumere più di due documenti contemporaneamente?**
-- **UN:** Sì, il `summarize` Il metodo supporta una matrice di oggetti documento per la riepilogazione di più documenti.
+**D3: Posso riassumere più di due documenti contemporaneamente?**  
+Sì, il `summarize` Il metodo supporta una matrice di oggetti documento per la riepilogazione di più documenti.
 
-**D4: Come gestisco gli errori durante la traduzione?**
-- **UN:** Implementa blocchi try-except nel tuo codice per catturare e gestire efficacemente le eccezioni.
+**D4: Come gestisco gli errori durante la traduzione?**  
+Implementa blocchi try-except nel tuo codice per catturare e gestire efficacemente le eccezioni.
 
-**D5: È possibile personalizzare ulteriormente la lunghezza del riepilogo?**
-- **UN:** Sì, regola il `summary_length` parametro in `SummarizeOptions` per un controllo più preciso sulla lunghezza dell'output.
+**D5: È possibile personalizzare ulteriormente la lunghezza del riepilogo?**  
+Sì, regola il `summary_length` parametro in `SummarizeOptions` per un controllo più preciso sulla lunghezza dell'output.
 
 ## Consigli per le parole chiave
 - "Riepilogo AI Python"

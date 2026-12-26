@@ -193,20 +193,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển k
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có cần đăng ký trả phí cho Aspose.Words không?**
-- **MỘT:** Có bản dùng thử miễn phí, nhưng để sử dụng lâu dài cần phải mua giấy phép. Bạn cũng có thể mua giấy phép tạm thời.
+**Câu hỏi 1: Tôi có cần đăng ký trả phí cho Aspose.Words không?**  
+Có bản dùng thử miễn phí, nhưng để sử dụng lâu dài cần phải mua giấy phép. Bạn cũng có thể mua giấy phép tạm thời.
 
-**Câu hỏi 2: Điều gì xảy ra nếu khóa API của tôi bị xâm phạm?**
-- **MỘT:** Thu hồi ngay khóa cũ và tạo khóa mới thông qua bảng điều khiển của nhà cung cấp.
+**Câu hỏi 2: Điều gì xảy ra nếu khóa API của tôi bị xâm phạm?**  
+Thu hồi ngay khóa cũ và tạo khóa mới thông qua bảng điều khiển của nhà cung cấp.
 
-**Câu hỏi 3: Tôi có thể tóm tắt nhiều hơn hai tài liệu cùng một lúc không?**
-- **MỘT:** Vâng, `summarize` phương pháp này hỗ trợ một mảng các đối tượng tài liệu để tóm tắt nhiều tài liệu.
+**Câu hỏi 3: Tôi có thể tóm tắt nhiều hơn hai tài liệu cùng một lúc không?**  
+Vâng, `summarize` phương pháp này hỗ trợ một mảng các đối tượng tài liệu để tóm tắt nhiều tài liệu.
 
-**Câu hỏi 4: Tôi xử lý lỗi trong quá trình dịch như thế nào?**
-- **MỘT:** Triển khai các khối try-except xung quanh mã của bạn để phát hiện và quản lý các ngoại lệ một cách hiệu quả.
+**Câu hỏi 4: Tôi xử lý lỗi trong quá trình dịch như thế nào?**  
+Triển khai các khối try-except xung quanh mã của bạn để phát hiện và quản lý các ngoại lệ một cách hiệu quả.
 
-**Câu hỏi 5: Có thể tùy chỉnh thêm độ dài của bản tóm tắt không?**
-- **MỘT:** Vâng, điều chỉnh `summary_length` tham số trong `SummarizeOptions` để kiểm soát chính xác hơn độ dài đầu ra.
+**Câu hỏi 5: Có thể tùy chỉnh thêm độ dài của bản tóm tắt không?**  
+Vâng, điều chỉnh `summary_length` tham số trong `SummarizeOptions` để kiểm soát chính xác hơn độ dài đầu ra.
 
 ## Khuyến nghị từ khóa
 - "Tóm tắt AI Python"

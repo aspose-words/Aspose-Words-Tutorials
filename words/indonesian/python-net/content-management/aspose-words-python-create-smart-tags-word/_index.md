@@ -209,20 +209,20 @@ Langkah selanjutnya termasuk mengeksplorasi fitur Aspose.Words yang lebih canggi
 
 ## Bagian FAQ
 
-**Q1: Apa tujuan tag pintar di Word?**
-- Tag pintar secara otomatis mengenali dan memproses tipe data tertentu, meningkatkan fungsionalitas dokumen.
+**Q1: Apa tujuan tag pintar di Word?**  
+Tag pintar secara otomatis mengenali dan memproses tipe data tertentu, meningkatkan fungsionalitas dokumen.
 
-**Q2: Bagaimana saya dapat menangani dokumen besar dengan banyak tag pintar secara efisien?**
-- Memanfaatkan pemrosesan batch dan mengoptimalkan penggunaan properti XML untuk mengelola sumber daya secara efektif.
+**Q2: Bagaimana saya dapat menangani dokumen besar dengan banyak tag pintar secara efisien?**  
+Memanfaatkan pemrosesan batch dan mengoptimalkan penggunaan properti XML untuk mengelola sumber daya secara efektif.
 
-**Q3: Dapatkah saya memodifikasi tag pintar yang ada menggunakan Aspose.Words untuk Python?**
-- Ya, Anda dapat mengakses dan memperbarui properti tag pintar yang ada seperti yang ditunjukkan.
+**Q3: Dapatkah saya memodifikasi tag pintar yang ada menggunakan Aspose.Words untuk Python?**  
+Ya, Anda dapat mengakses dan memperbarui properti tag pintar yang ada seperti yang ditunjukkan.
 
-**Q4: Apa praktik terbaik untuk menjaga integritas dokumen saat memodifikasi tag pintar?**
-- Selalu buat cadangan dokumen Anda sebelum membuat perubahan massal untuk memastikan keamanan data.
+**Q4: Apa praktik terbaik untuk menjaga integritas dokumen saat memodifikasi tag pintar?**  
+Selalu buat cadangan dokumen Anda sebelum membuat perubahan massal untuk memastikan keamanan data.
 
-**Q5: Bagaimana cara memecahkan masalah pembuatan tag pintar di Aspose.Words?**
-- Pastikan konfigurasi properti XML yang tepat dan validasi bahwa semua prasyarat terpenuhi.
+**Q5: Bagaimana cara memecahkan masalah pembuatan tag pintar di Aspose.Words?**  
+Pastikan konfigurasi properti XML yang tepat dan validasi bahwa semua prasyarat terpenuhi.
 
 ## Sumber daya
 

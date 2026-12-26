@@ -209,20 +209,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Mục đích của thẻ thông minh trong Word là gì?**
-- Thẻ thông minh tự động nhận dạng và xử lý các loại dữ liệu cụ thể, nâng cao chức năng của tài liệu.
+**Câu hỏi 1: Mục đích của thẻ thông minh trong Word là gì?**  
+Thẻ thông minh tự động nhận dạng và xử lý các loại dữ liệu cụ thể, nâng cao chức năng của tài liệu.
 
-**Câu hỏi 2: Làm thế nào tôi có thể xử lý các tài liệu lớn với nhiều thẻ thông minh một cách hiệu quả?**
-- Sử dụng xử lý hàng loạt và tối ưu hóa việc sử dụng thuộc tính XML để quản lý tài nguyên hiệu quả.
+**Câu hỏi 2: Làm thế nào tôi có thể xử lý các tài liệu lớn với nhiều thẻ thông minh một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa việc sử dụng thuộc tính XML để quản lý tài nguyên hiệu quả.
 
-**Câu hỏi 3: Tôi có thể sửa đổi các thẻ thông minh hiện có bằng Aspose.Words cho Python không?**
-- Có, bạn có thể truy cập và cập nhật các thuộc tính của thẻ thông minh hiện có như đã trình bày.
+**Câu hỏi 3: Tôi có thể sửa đổi các thẻ thông minh hiện có bằng Aspose.Words cho Python không?**  
+Có, bạn có thể truy cập và cập nhật các thuộc tính của thẻ thông minh hiện có như đã trình bày.
 
-**Câu hỏi 4: Những biện pháp tốt nhất để duy trì tính toàn vẹn của tài liệu khi sửa đổi thẻ thông minh là gì?**
-- Luôn sao lưu tài liệu của bạn trước khi thực hiện nhiều thay đổi để đảm bảo an toàn dữ liệu.
+**Câu hỏi 4: Những biện pháp tốt nhất để duy trì tính toàn vẹn của tài liệu khi sửa đổi thẻ thông minh là gì?**  
+Luôn sao lưu tài liệu của bạn trước khi thực hiện nhiều thay đổi để đảm bảo an toàn dữ liệu.
 
-**Câu hỏi 5: Làm thế nào để khắc phục sự cố khi tạo thẻ thông minh trong Aspose.Words?**
-- Đảm bảo cấu hình đúng các thuộc tính XML và xác thực rằng tất cả các điều kiện tiên quyết đều được đáp ứng.
+**Câu hỏi 5: Làm thế nào để khắc phục sự cố khi tạo thẻ thông minh trong Aspose.Words?**  
+Đảm bảo cấu hình đúng các thuộc tính XML và xác thực rằng tất cả các điều kiện tiên quyết đều được đáp ứng.
 
 ## Tài nguyên
 

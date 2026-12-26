@@ -193,20 +193,20 @@ Pronto para colocar esse conhecimento em prática? Experimente implementar a sol
 
 ## Seção de perguntas frequentes
 
-**P1: Preciso de uma assinatura paga para o Aspose.Words?**
-- **UM:** Um teste gratuito está disponível, mas o uso a longo prazo exige a compra de uma licença. Você também pode obter licenças temporárias.
+**Preciso de uma assinatura paga para o Aspose.Words?**  
+Um teste gratuito está disponível, mas o uso a longo prazo exige a compra de uma licença. Você também pode obter licenças temporárias.
 
-**P2: O que acontece se minha chave de API for comprometida?**
-- **UM:** Revogue imediatamente a chave antiga e gere uma nova através do painel do seu provedor.
+**O que acontece se minha chave de API for comprometida?**  
+Revogue imediatamente a chave antiga e gere uma nova através do painel do seu provedor.
 
-**P3: Posso resumir mais de dois documentos de uma vez?**
-- **UM:** Sim, o `summarize` O método suporta uma matriz de objetos de documento para sumarização de vários documentos.
+**Posso resumir mais de dois documentos de uma vez?**  
+Sim, o `summarize` O método suporta uma matriz de objetos de documento para sumarização de vários documentos.
 
-**T4: Como lidar com erros durante a tradução?**
-- **UM:** Implemente blocos try-except em seu código para capturar e gerenciar exceções de forma eficaz.
+**Como lidar com erros durante a tradução?**  
+Implemente blocos try-except em seu código para capturar e gerenciar exceções de forma eficaz.
 
-**P5: É possível personalizar ainda mais o tamanho do resumo?**
-- **UM:** Sim, ajuste o `summary_length` parâmetro em `SummarizeOptions` para um controle mais preciso sobre o comprimento da saída.
+**É possível personalizar ainda mais o tamanho do resumo?**  
+Sim, ajuste o `summary_length` parâmetro em `SummarizeOptions` para um controle mais preciso sobre o comprimento da saída.
 
 ## Recomendações de palavras-chave
 - "Sumarização de IA em Python"

@@ -193,20 +193,20 @@ Ya aprendiste a implementar la función de resumen y traducción de IA con Aspos
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Necesito una suscripción paga para Aspose.Words?**
-- **A:** Hay una prueba gratuita disponible, pero para usarla a largo plazo es necesario adquirir una licencia. También puedes obtener licencias temporales.
+**¿Necesito una suscripción paga para Aspose.Words?**  
+Hay una prueba gratuita disponible, pero para usarla a largo plazo es necesario adquirir una licencia. También puedes obtener licencias temporales.
 
-**P2: ¿Qué sucede si mi clave API se ve comprometida?**
-- **A:** Revoca inmediatamente la clave antigua y genera una nueva a través del panel de control de tu proveedor.
+**¿Qué sucede si mi clave API se ve comprometida?**  
+Revoca inmediatamente la clave antigua y genera una nueva a través del panel de control de tu proveedor.
 
-**P3: ¿Puedo resumir más de dos documentos a la vez?**
-- **A:** Sí, el `summarize` El método admite una matriz de objetos de documento para el resumen de múltiples documentos.
+**¿Puedo resumir más de dos documentos a la vez?**  
+Sí, el `summarize` El método admite una matriz de objetos de documento para el resumen de múltiples documentos.
 
-**P4: ¿Cómo manejo los errores durante la traducción?**
-- **A:** Implemente bloques try-except alrededor de su código para capturar y administrar excepciones de manera efectiva.
+**¿Cómo manejo los errores durante la traducción?**  
+Implemente bloques try-except alrededor de su código para capturar y administrar excepciones de manera efectiva.
 
-**Q5: ¿Es posible personalizar aún más la longitud del resumen?**
-- **A:** Sí, ajusta el `summary_length` parámetro en `SummarizeOptions` para un control más preciso sobre la longitud de salida.
+**¿Es posible personalizar aún más la longitud del resumen?**  
+Sí, ajusta el `summary_length` parámetro en `SummarizeOptions` para un control más preciso sobre la longitud de salida.
 
 ## Recomendaciones de palabras clave
 - Resumen de IA en Python

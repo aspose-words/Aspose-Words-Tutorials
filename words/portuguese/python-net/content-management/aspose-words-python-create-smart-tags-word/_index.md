@@ -209,20 +209,20 @@ Os próximos passos incluem explorar recursos mais avançados do Aspose.Words ou
 
 ## Seção de perguntas frequentes
 
-**P1: Qual é a finalidade das tags inteligentes no Word?**
-- As etiquetas inteligentes reconhecem e processam automaticamente tipos de dados específicos, aprimorando a funcionalidade do documento.
+**Qual é a finalidade das tags inteligentes no Word?**  
+As etiquetas inteligentes reconhecem e processam automaticamente tipos de dados específicos, aprimorando a funcionalidade do documento.
 
-**P2: Como posso lidar com documentos grandes com muitas tags inteligentes de forma eficiente?**
-- Utilize o processamento em lote e otimize o uso de propriedades XML para gerenciar recursos de forma eficaz.
+**Como posso lidar com documentos grandes com muitas tags inteligentes de forma eficiente?**  
+Utilize o processamento em lote e otimize o uso de propriedades XML para gerenciar recursos de forma eficaz.
 
-**T3: Posso modificar tags inteligentes existentes usando o Aspose.Words para Python?**
-- Sim, você pode acessar e atualizar propriedades de tags inteligentes existentes, conforme demonstrado.
+**Posso modificar tags inteligentes existentes usando o Aspose.Words para Python?**  
+Sim, você pode acessar e atualizar propriedades de tags inteligentes existentes, conforme demonstrado.
 
-**T4: Quais são as melhores práticas para manter a integridade do documento ao modificar tags inteligentes?**
-- Sempre faça backup dos seus documentos antes de fazer alterações em massa para garantir a segurança dos dados.
+**Quais são as melhores práticas para manter a integridade do documento ao modificar tags inteligentes?**  
+Sempre faça backup dos seus documentos antes de fazer alterações em massa para garantir a segurança dos dados.
 
-**P5: Como soluciono problemas com a criação de tags inteligentes no Aspose.Words?**
-- Garanta a configuração adequada das propriedades XML e valide se todos os pré-requisitos foram atendidos.
+**Como soluciono problemas com a criação de tags inteligentes no Aspose.Words?**  
+Garanta a configuração adequada das propriedades XML e valide se todos os pré-requisitos foram atendidos.
 
 ## Recursos
 

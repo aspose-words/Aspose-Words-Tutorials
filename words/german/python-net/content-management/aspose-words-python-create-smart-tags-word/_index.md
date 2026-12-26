@@ -209,20 +209,20 @@ Zu den nächsten Schritten gehört die Erkundung erweiterter Funktionen von Aspo
 
 ## FAQ-Bereich
 
-**F1: Was ist der Zweck von Smarttags in Word?**
-- Smart Tags erkennen und verarbeiten bestimmte Datentypen automatisch und verbessern so die Dokumentfunktionalität.
+**F1: Was ist der Zweck von Smarttags in Word?**  
+Smart Tags erkennen und verarbeiten bestimmte Datentypen automatisch und verbessern so die Dokumentfunktionalität.
 
-**F2: Wie kann ich große Dokumente mit vielen Smarttags effizient verarbeiten?**
-- Nutzen Sie die Stapelverarbeitung und optimieren Sie die Verwendung von XML-Eigenschaften, um Ressourcen effektiv zu verwalten.
+**F2: Wie kann ich große Dokumente mit vielen Smarttags effizient verarbeiten?**  
+Nutzen Sie die Stapelverarbeitung und optimieren Sie die Verwendung von XML-Eigenschaften, um Ressourcen effektiv zu verwalten.
 
-**F3: Kann ich vorhandene Smarttags mit Aspose.Words für Python ändern?**
-- Ja, Sie können wie gezeigt auf die Eigenschaften vorhandener Smarttags zugreifen und diese aktualisieren.
+**F3: Kann ich vorhandene Smarttags mit Aspose.Words für Python ändern?**  
+Ja, Sie können wie gezeigt auf die Eigenschaften vorhandener Smarttags zugreifen und diese aktualisieren.
 
-**F4: Was sind die besten Vorgehensweisen zum Aufrechterhalten der Dokumentintegrität beim Ändern von Smarttags?**
-- Sichern Sie Ihre Dokumente immer, bevor Sie Massenänderungen vornehmen, um die Datensicherheit zu gewährleisten.
+**F4: Was sind die besten Vorgehensweisen zum Aufrechterhalten der Dokumentintegrität beim Ändern von Smarttags?**  
+Sichern Sie Ihre Dokumente immer, bevor Sie Massenänderungen vornehmen, um die Datensicherheit zu gewährleisten.
 
-**F5: Wie behebe ich Probleme bei der Smarttag-Erstellung in Aspose.Words?**
-- Stellen Sie die ordnungsgemäße Konfiguration der XML-Eigenschaften sicher und überprüfen Sie, ob alle Voraussetzungen erfüllt sind.
+**F5: Wie behebe ich Probleme bei der Smarttag-Erstellung in Aspose.Words?**  
+Stellen Sie die ordnungsgemäße Konfiguration der XML-Eigenschaften sicher und überprüfen Sie, ob alle Voraussetzungen erfüllt sind.
 
 ## Ressourcen
 

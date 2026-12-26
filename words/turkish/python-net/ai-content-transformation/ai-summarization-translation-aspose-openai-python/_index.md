@@ -193,20 +193,20 @@ Bu bilgiyi uygulamaya koymaya hazır mısınız? Çözümü bugün projelerinizd
 
 ## SSS Bölümü
 
-**S1: Aspose.Words için ücretli aboneliğe ihtiyacım var mı?**
-- **A:** Ücretsiz deneme mevcuttur, ancak uzun süreli kullanım için lisans satın alınması gerekir. Geçici lisanslar da alabilirsiniz.
+**S1: Aspose.Words için ücretli aboneliğe ihtiyacım var mı?**  
+Ücretsiz deneme mevcuttur, ancak uzun süreli kullanım için lisans satın alınması gerekir. Geçici lisanslar da alabilirsiniz.
 
-**S2: API anahtarım tehlikeye girerse ne olur?**
-- **A:** Eski anahtarınızı derhal iptal edin ve sağlayıcınızın kontrol paneli üzerinden yeni bir anahtar oluşturun.
+**S2: API anahtarım tehlikeye girerse ne olur?**  
+Eski anahtarınızı derhal iptal edin ve sağlayıcınızın kontrol paneli üzerinden yeni bir anahtar oluşturun.
 
-**S3: İkiden fazla belgeyi aynı anda özetleyebilir miyim?**
-- **A:** Evet, `summarize` yöntem, çoklu belge özetlemesi için bir dizi belge nesnesini destekler.
+**S3: İkiden fazla belgeyi aynı anda özetleyebilir miyim?**  
+Evet, `summarize` yöntem, çoklu belge özetlemesi için bir dizi belge nesnesini destekler.
 
-**S4: Çeviri sırasında oluşan hataları nasıl düzeltebilirim?**
-- **A:** İstisnaları etkili bir şekilde yakalamak ve yönetmek için kodunuzun etrafına try-except blokları uygulayın.
+**S4: Çeviri sırasında oluşan hataları nasıl düzeltebilirim?**  
+İstisnaları etkili bir şekilde yakalamak ve yönetmek için kodunuzun etrafına try-except blokları uygulayın.
 
-**S5: Özet uzunluğunu daha da özelleştirmek mümkün mü?**
-- **A:** Evet, ayarlayın `summary_length` parametre içinde `SummarizeOptions` Çıkış uzunluğu üzerinde daha hassas kontrol için.
+**S5: Özet uzunluğunu daha da özelleştirmek mümkün mü?**  
+Evet, ayarlayın `summary_length` parametre içinde `SummarizeOptions` Çıkış uzunluğu üzerinde daha hassas kontrol için.
 
 ## Anahtar Kelime Önerileri
 - "AI Özetleme Python"
