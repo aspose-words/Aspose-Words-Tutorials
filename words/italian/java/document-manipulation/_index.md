@@ -7,7 +7,15 @@
 "weight": 21
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Manipolazione dei documenti
+
+
 
 Desideri padroneggiare l'arte della manipolazione dei documenti in Java? Non cercare oltre! In questo articolo, ti guideremo attraverso il mondo dei tutorial di Aspose.Words per Java, fornendoti le conoscenze e le competenze necessarie per eccellere nell'elaborazione dei documenti.
 
@@ -113,6 +121,8 @@ Impara a creare PDF accessibili aggiungendo tag di struttura con Aspose.Words pe
 Impara a inserire un pulsante ActiveX in un documento DOCX usando Aspose.Words per Java con esempi di codice passo passo.
 ### [Creare un documento Word vuoto e aggiungere un pulsante ActiveX in C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Impara a creare un documento Word vuoto e aggiungere un pulsante ActiveX usando C# con Aspose.Words.
+### [Crea documento Word vuoto e aggiungi pulsante ActiveX in Java](./create-blank-word-document-and-add-activex-button-in-java/)
+
 ### [Come creare un documento Word in Java con Aspose.Words](./how-to-create-a-word-document-in-java-with-aspose-words/)
 Crea documenti Word in Java usando Aspose.Words con esempi pratici.
 ### [Aggiungere un controllo di contenuto in un documento Word con Aspose.Words](./add-content-control-in-word-document-with-aspose-words/)
@@ -138,3 +148,13 @@ Scopri come aggiungere controlli ActiveX in C# — inserisci un controllo Active
 
 ### [Inserire un pulsante di comando in un documento usando i controlli ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 Inserisci un pulsante di comando in un documento con ActiveX. Scopri come aggiungere un pulsante interattivo, impostare il testo del pulsante e aggiungere il controllo ActiveX in pochi passaggi.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

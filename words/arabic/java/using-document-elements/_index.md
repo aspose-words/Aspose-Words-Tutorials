@@ -7,7 +7,14 @@
 "weight": 24
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # استخدام عناصر المستند
+
 
 إذا كنت مطور جافا وترغب في الاستفادة من إمكانيات Aspose.Words for Java في معالجة مستنداتك، فأنت في المكان المناسب. في هذه المقالة، سنرشدك إلى كيفية استخدام عناصر المستندات بفعالية من خلال دروس Aspose.Words for Java.
 
@@ -37,6 +44,7 @@
 
 ## دروس تعليمية حول استخدام عناصر المستند
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
+
 
 ### [استخدام التعليقات في Aspose.Words للغة Java](./using-comments/)
 تعرّف على كيفية استخدام التعليقات في Aspose.Words لجافا. دليل خطوة بخطوة لإضافة التعليقات وتخصيصها في مستنداتك.
@@ -77,7 +85,7 @@
 ### [تعيين حجم الزر في Word باستخدام Java – دليل Aspose.Words الكامل](./set-button-size-in-word-with-java-complete-aspose-words-guid/)
 تعلم كيفية ضبط حجم الأزرار في مستندات Word باستخدام Aspose.Words for Java من خلال دليل شامل خطوة بخطوة.
 ### [إنشاء مخطط دائري باستخدام Aspose.Words Java – دليل كامل خطوة بخطوة](./create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
-تعلم كيفية إنشاء مخطط دائري في مستندات Word باستخدام Aspose.Words for Java من خلال دليل خطوة بخطوة شامل.
+تعلم كيفية إنشاء مخطط دائري في مستندات Word باستخدام Aspose.Words for Java خطوة بخطوة.
 ### [إضافة Forms2OleControl إلى DOCX – دليل Aspose.Words الكامل](./add-forms2olecontrol-to-docx-complete-aspose-words-guide/)
 تعلم خطوة بخطوة كيفية إضافة Forms2OleControl إلى مستند DOCX باستخدام Aspose.Words لجافا.
 ### [إدراج مخطط دائري في Word باستخدام Aspose.Words – دليل شامل](./insert-pie-chart-in-word-with-aspose-words-complete-guide/)
@@ -87,7 +95,7 @@
 تعلم كيفية إضافة SDT (عناصر الحجز) في C# لإنشاء مستندات Word ديناميكية بسهولة.
 ### [كيفية الحصول على الفاصل في مستندات Word باستخدام Java](./how-to-get-separator-in-word-docs-with-java/)
 تعلم كيفية استخراج الفواصل في مستندات Word باستخدام Aspose.Words لجافا.
-### [إنشاء مخطط دائري في Word باستخدام Java – دليل خطوة بخطوة](./create-pie-chart-in-word-with-java-step-by-step-guide/)
+### [إنشاء مخطط دائري في Word باستخدام Java – دليل خطوة بخطوة](./how-to-create-pie-chart-in-word-with-java-step-by-step-guide/)
 ### [كيفية إضافة خطوط القائد إلى مخطط الفطيرة في Java باستخدام Chart API](./how-to-add-leader-lines-to-pie-chart-in-java-with-the-chart/)
 تعلم كيفية إضافة خطوط القائد إلى مخطط الفطيرة في Java باستخدام Chart API خطوة بخطوة.
 ### [كيفية إنشاء مستند Word مع العناصر النائبة والقوائم](./how-to-create-word-document-with-placeholders-and-lists/)
@@ -108,6 +116,8 @@
 تعلم خطوة بخطوة كيفية إضافة مخطط دائري إلى مستند Word باستخدام Aspose.Words for Java.
 ### [كيفية إضافة مخطط دائري إلى مستند Word باستخدام Java](./how-to-add-pie-chart-to-a-word-document-using-java/)
 تعلم خطوة بخطوة كيفية إضافة مخطط دائري إلى مستند Word باستخدام Aspose.Words for Java.
+### [كيفية إنشاء مخطط دائري في Word باستخدام Java](./how-to-create-pie-chart-in-word-using-java/)
+تعلم خطوة بخطوة كيفية إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words for Java.
 ### [كيفية إضافة زر إلى مستند Word – دليل خطوة بخطوة](./how-to-add-button-to-word-document-step-by-step-guide/)
 ### [كيفية إنشاء زر ماكرو في مستند Word باستخدام Aspose.Words للغة Java](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 
@@ -121,3 +131,14 @@
 ### [تعيين نص العنصر النائب في عنصر تحكم محتوى Word باستخدام C#](./set-placeholder-text-in-a-word-content-control-with-c/)
 
 ### [كيفية إنشاء Structured Document Tag في Java باستخدام Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
+### [كيفية إدراج علامة مستند منظم في Java](./how-to-insert-structured-document-tag-in-java/)
+دليل خطوة بخطوة لإدراج Structured Document Tag في مستندات Java باستخدام Aspose.Words.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

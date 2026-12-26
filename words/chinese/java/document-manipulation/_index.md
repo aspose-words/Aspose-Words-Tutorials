@@ -7,7 +7,15 @@
 "weight": 21
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # 文档操作
+
+
 
 您想掌握 Java 文档操作的艺术吗？别再犹豫了！在本文中，我们将带您了解 Aspose.Words for Java 教程的世界，为您提供在文档处理方面出类拔萃所需的知识和技能。
 
@@ -66,6 +74,9 @@ Aspose.Words for Java 是一款功能强大且用途广泛的 API，允许开发
 ### [在 Aspose.Words for Java 中创建空白 Word 文档](./create-blank-word-document-in-java-with-aspose-words/)
 学习如何使用 Aspose.Words for Java 在 Java 中快速创建空白的 Word 文档。
 
+### [在 Java 中创建空白 Word 文档并添加 ActiveX 按钮](./create-blank-word-document-and-add-activex-button-in-java/)
+学习如何在 Java 使用 Aspose.Words 创建空白 Word 文档并嵌入 ActiveX 按钮。
+
 ### [在 Aspose.Words for Java 中使用清理选项](./using-cleanup-options/)
 使用 Aspose.Words for Java 清理选项增强文档清晰度。了解如何删除空段落、未使用的区域等。
 ### [在 Aspose.Words for Java 中使用字段](./using-fields/)
@@ -94,3 +105,13 @@ Aspose.Words for Java 是一款功能强大且用途广泛的 API，允许开发
 
 ### [使用 ActiveX 控件在文档中插入命令按钮](./insert-command-button-into-a-document-using-activex-controls/)
 使用 ActiveX 将命令按钮插入文档。了解如何添加交互式按钮、设置按钮文本以及在几步内添加 ActiveX 控件。
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

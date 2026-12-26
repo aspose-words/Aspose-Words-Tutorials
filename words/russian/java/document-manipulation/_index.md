@@ -7,7 +7,15 @@
 "weight": 21
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Манипуляции с документами
+
+
 
 Хотите овладеть искусством работы с документами в Java? Не ищите дальше! В этой статье мы проведем вас через мир учебных пособий Aspose.Words для Java, снабдив вас знаниями и навыками, необходимыми для преуспевания в обработке документов.
 
@@ -128,6 +136,8 @@ Aspose.Words для Java — это мощный и универсальный A
 Узнайте, как вставить простой текстовый элемент управления в документ Word с помощью C# и Aspose.Words.
 ### [Создать пустой документ Word и добавить кнопку ActiveX в C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Создайте пустой документ Word и вставьте кнопку ActiveX с помощью Aspose.Words для C#.
+### [Создание пустого документа Word и добавление кнопки ActiveX в Java](./create-blank-word-document-and-add-activex-button-in-java/)
+Создайте пустой документ Word и добавьте кнопку ActiveX с помощью Aspose.Words для Java.
 ### [Как сохранить DOCX с помощью DocumentBuilder и добавить текст после элемента управления](./how-to-save-docx-with-documentbuilder-and-add-text-after-a-c/)
 Сохраните документ DOCX с DocumentBuilder и вставьте текст сразу после управляющего элемента. 
 ### [Как создать пустой документ Word с помощью Aspose.Words для Java](./how-to-create-blank-word-document-with-aspose-words-for-java/)
@@ -141,3 +151,11 @@ Aspose.Words для Java — это мощный и универсальный A
 
 ### [Вставка кнопки команды в документ с использованием ActiveX‑элементов управления](./insert-command-button-into-a-document-using-activex-controls/)
 Вставьте кнопку команды в документ с помощью ActiveX. Узнайте, как добавить интерактивную кнопку, установить её текст и добавить элемент управления ActiveX за несколько шагов.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

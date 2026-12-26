@@ -7,7 +7,15 @@
 "weight": 21
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # ドキュメント操作
+
+
 
 Javaでドキュメント操作の技術を習得したいですか？もう探す必要はありません！この記事では、Aspose.Words for Javaチュートリアルの世界をご案内し、ドキュメント処理をマスターするために必要な知識とスキルを身につけていただけます。
 
@@ -109,6 +117,8 @@ Aspose.Words for JavaのWeb拡張機能でドキュメントを強化しまし�
 Aspose.Words for Java を使用して、PDF にアクセシビリティタグを付与し、アクセシブルな PDF を生成する方法を学びます。
 ### [JavaでdocxのActiveXボタンを作成する – 完全プログラミングガイド](./create-docx-activex-button-in-java-complete-programming-guid/)
 JavaでdocxにActiveXボタンを追加する完全ガイドです。ステップバイステップで実装方法を学びましょう。
+### [Javaで空白の Word 文書を作成し、ActiveX ボタンを追加する](./create-blank-word-document-and-add-activex-button-in-java/)
+Javaで空白の Word 文書を作成し、ActiveX ボタンを組み込む手順を詳しく解説します。
 ### [Aspose.Words を使用して Java で Word 文書を作成する方法](./how-to-create-a-word-document-in-java-with-aspose-words/)
 Aspose.Words for Java を使って新しい Word 文書を作成する手順を解説します。
 ### [Javaでインタラクティブなコマンドボタン付きの空白文書をWordで作成する](./create-blank-document-with-an-interactive-command-button-in/)
@@ -135,3 +145,11 @@ C#でActiveXコントロールを追加する方法を学びましょう—Activ
 
 ### [ActiveX コントロールを使用してドキュメントにコマンドボタンを挿入する](./insert-command-button-into-a-document-using-activex-controls/)
 ActiveX を使用して文書にコマンドボタンを挿入します。インタラクティブなボタンの追加方法、ボタンテキストの設定、ActiveX コントロールの追加を数ステップで学びましょう。
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

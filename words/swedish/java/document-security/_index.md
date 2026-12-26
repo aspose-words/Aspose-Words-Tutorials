@@ -7,7 +7,14 @@
 "weight": 17
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Dokumentsäkerhet
+
 
 Att säkerställa dokumentsäkerhet är av största vikt i ordbehandling och dokumenthantering. Aspose.Words för Java erbjuder omfattande handledningar om dokumentsäkerhet som täcker olika aspekter av dokumentskydd. Utvecklare kommer att lära sig hur man implementerar robusta säkerhetsåtgärder för att skydda känslig information och förhindra obehörig åtkomst.
 
@@ -52,3 +59,14 @@ Lär dig hur du implementerar digitala signaturer i Word-dokument med Aspose.Wor
 Lär dig hur du använder en PFX-fil för digital signering av dokument i Java med Aspose.Words. Komplett steg-för-steg-guide med kodexempel.
 ### [Hur du signerar docx i Java – steg‑för‑steg‑guide](./how-to-sign-docx-in-java-step-by-step-guide/)
 Lär dig hur du signerar docx‑filer i Java med Aspose.Words, steg för steg med kodexempel.
+### [Hur du signerar ett Word-dokument med ett certifikat i Java](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

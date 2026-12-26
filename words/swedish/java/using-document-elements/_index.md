@@ -7,7 +7,14 @@
 "weight": 24
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Använda dokumentelement
+
 
 Om du är en Java-utvecklare som vill utnyttja kraften hos Aspose.Words för Java i dina dokumentbehandlingsuppgifter har du kommit till rätt ställe. I den här artikeln guidar vi dig genom att använda dokumentelement effektivt med hjälp av Aspose.Words för Java-handledningar.
 
@@ -37,6 +44,7 @@ Kom ihåg att övning ger färdighet, och med Aspose.Words för Java kommer du a
 
 ## Handledningar för att använda dokumentelement
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
+
 
 ### [Använda kommentarer i Aspose.Words för Java](./using-comments/)
 Lär dig hur du använder kommentarer i Aspose.Words för Java. Steg-för-steg-handledning för att lägga till och anpassa kommentarer i dina dokument.
@@ -73,7 +81,7 @@ Lär dig skapa DOCX-filer som innehåller ActiveX-kontroller med Java och Aspose
 ### [Skapa ActiveX-kommandoknapp i Java](./how-to-create-activex-command-button-in-java/)
 Lär dig hur du skapar en ActiveX-kommandoknapp i Java med Aspose.Words.
 ### [Använda revisioner i Aspose.Words för Java](./using-revisions/)
-Lär dig att använda Aspose.Words för Javas revisionskontroller effektivt. Steg-för‑steg-guide för utvecklare. Optimera din dokumenthantering.
+Lär dig att använda Aspose.Words för Javas revisionskontroller effektivt. Steg‑för‑steg-guide för utvecklare. Optimera din dokumenthantering.
 ### [Använda sektioner i Aspose.Words för Java](./using-sections/)
 Utforska Aspose.Words för Java: En omfattande guide om hur man använder sektioner. Lägg till, ta bort, lägg till och klona sektioner med kodexempel.
 ### [Skapa cirkeldiagram med Aspose.Words Java – Fullständig steg‑för‑steg‑guide](./create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
@@ -89,22 +97,8 @@ Lär dig hur du skapar ett tomt Word-dokument och lägger till en kommandoknapp 
 Lär dig hur du skapar en makroknapp i ett Word-dokument med Aspose.Words för Java.
 
 ### [Hur du får separator i Aspose.Words för Java](./how-to-get-separator-in-word-docs-with-java/)
-Lär dig hur du extraherar separatorer i Word-dokument med Aspose.Words för Java i denna steg-för‑steg-handledning.
+Lär dig hur du extraherar separatorer i Word-dokument med Aspose.Words för Java i denna steg‑för‑steg‑handledning.
 ### [Hur man lägger till en knapp i Word‑dokument – steg‑för‑steg‑guide](./how-to-add-button-to-word-document-step-by-step-guide/)
-Lär dig hur du lägger till en knapp i ett Word‑dokument med Aspose.Words för Java. En tydlig steg‑för‑steg‑guide.
-### [Hur du lägger till en knapp i Word‑dokument – steg‑för‑steg‑guide](./how-to-add-button-to-word-document-step-by-step-guide/)
-Lär dig hur du lägger till en knapp i ett Word‑dokument med Aspose.Words för Java. En tydlig steg‑för‑steg‑guide.
-### [Hur du lägger till en knapp i Word‑dokument – steg‑för‑steg‑guide](./how-to-add-button-to-word-document-step-by-step-guide/)
-Lär dig hur du lägger till en knapp i ett Word‑dokument med Aspose.Words för Java. En tydlig steg‑för‑steg‑guide.
-### [Hur du lägger till en knapp i Word‑dokument – steg‑för‑steg‑guide](./how-to-add-button-to-word-document-step-by-step-guide/)
-Lär dig hur du lägger till en knapp i ett Word‑dokument med Aspose.Words för Java. En tydlig steg‑för‑steg‑guide.
-### [Hur du lägger till en knapp i Word‑dokument – steg‑för‑steg‑guide](./how-to-add-button-to-word-document-step-by-step-guide/)
-Lär dig hur du lägger till en knapp i ett Word‑dokument med Aspose.Words för Java. En tydlig steg‑för‑steg‑guide.
-### [Hur du lägger till en knapp i Word‑dokument – steg‑för‑steg‑guide](./how-to-add-button-to-word-document-step-by-step-guide/)
-Lär dig hur du lägger till en knapp i ett Word‑dokument med Aspose.Words för Java. En tydlig steg‑för‑steg‑guide.
-### [Hur du lägger till en knapp i Word‑dokument – steg‑för‑steg‑guide](./how-to-add-button-to-word-document-step-by-step-guide/)
-Lär dig hur du lägger till en knapp i ett Word‑dokument med Aspose.Words för Java. En tydlig steg‑för‑steg‑guide.
-### [Hur du lägger till en knapp i Word‑dokument – steg‑för‑steg‑guide](./how-to-add-button-to-word-document-step-by-step-guide/)
 Lär dig hur du lägger till en knapp i ett Word‑dokument med Aspose.Words för Java. En tydlig steg‑för‑steg‑guide.
 ### [Hur du lägger till en knapp i Word‑dokument – steg‑för‑steg‑guide](./how-to-add-button-to-word-document-step-by-step-guide/)
 Lär dig hur du lägger till en knapp i ett Word‑dokument med Aspose.Words för Java. En tydlig steg‑för‑steg‑guide.
@@ -131,8 +125,23 @@ Lär dig hur du lägger till en knapp i ett Word‑dokument med Aspose.Words fö
 ### [Ställ in platshållartext i en Word‑innehållskontroll med C#](./set-placeholder-text-in-a-word-content-control-with-c/)
 ### [Hur du skapar strukturerad dokumenttagg i Java med Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
 
+### [Hur man infogar strukturerad dokumenttagg i Java](./how-to-insert-structured-document-tag-in-java/)
+
 ### [Hur man infogar ett cirkeldiagram i ett Word-dokument med Java](./how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 Lär dig hur du infogar ett cirkeldiagram i ett Word-dokument med Aspose.Words för Java.
 
-### [Hur man lägger till ett cirkeldiagram i ett Word-dokument med Java](./how-to-add-a-pie-chart-to-a-word-document-using-java/)
+### [Hur du lägger till ett cirkeldiagram i ett Word-dokument med Java](./how-to-add-a-pie-chart-to-a-word-document-using-java/)
 Lär dig hur du lägger till ett cirkeldiagram i ett Word-dokument med Java med Aspose.Words. Steg‑för‑steg‑guide.
+
+### [Hur man skapar ett cirkeldiagram i Word med Java](./how-to-create-pie-chart-in-word-using-java/)
+Lär dig hur du skapar ett cirkeldiagram i ett Word-dokument med Java och Aspose.Words.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

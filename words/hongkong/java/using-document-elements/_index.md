@@ -7,7 +7,14 @@
 "weight": 24
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # 使用文檔元素
+
 
 如果您是 Java 開發人員，希望在文件處理任務中利用 Aspose.Words for Java 的強大功能，那麼您來對地方了。在本文中，我們將指導您使用 Aspose.Words for Java 教學有效地使用文件元素。
 
@@ -37,6 +44,7 @@
 
 ## 使用文件元素教學
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
+
 
 ### [在 Aspose.Words for Java 中使用註釋](./using-comments/)
 了解如何在 Aspose.Words for Java 中使用註解。有關在文件中新增和自訂註解的逐步教學。
@@ -131,6 +139,7 @@
 了解如何使用 Aspose.Words for Java 程式化建立 Word 文件，並在文件中加入可點擊的按鈕。
 ### [如何使用 Java 在 Word 文件中插入餅圖](./how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 ### [如何使用 Java 在 Word 文件中添加餅圖](./how-to-add-a-pie-chart-to-a-word-document-using-java/)
+### [如何在 Word 中使用 Java 建立餅圖](./how-to-create-pie-chart-in-word-using-java/)
 ### [在 Word 中插入餅圖 – 添加資料標籤百分比](./how-to-insert-pie-chart-in-word-add-data-label-percent/)
 了解如何在 Word 文檔中插入餅圖並顯示資料標籤的百分比。
 ### [在 Aspose.Words for Java 中爆炸餅圖切片](./how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
@@ -142,4 +151,18 @@
 
 ### [在 Word 內容控制項中使用 C# 設定佔位文字](./set-placeholder-text-in-a-word-content-control-with-c/)
 ### [如何在 Java 中使用 Aspose.Words 建立結構化文件標記](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
-了解如何在 Java 使用 Aspose.Words 建立結構化文件標記（SDT），以實作動態內容與表單功能。
+
+### [在 Java 中插入結構化文件標記](./how-to-insert-structured-document-tag-in-java/)
+
+### [在 Word 內容控制項中使用 C# 設定佔位文字](./set-placeholder-text-in-a-word-content-control-with-c/)
+### [如何在 Java 中使用 Aspose.Words 建立結構化文件標記](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

@@ -7,7 +7,14 @@
 "weight": 13
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Konversi Dokumen
+
 
 Konversi dokumen merupakan aspek penting dari manajemen dokumen dan pemrosesan dokumen word. Aspose.Words untuk Python menawarkan tutorial lengkap tentang konversi dokumen, yang memungkinkan pengembang mengonversi dokumen dengan mudah di antara berbagai format.
 
@@ -185,3 +192,14 @@ Ekspor persamaan Word ke LaTeX menggunakan Python. Panduan ini menunjukkan cara 
 
 ### [Cara mengonversi docx ke pdf dengan aksesibilitas menggunakan Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Konversi docx ke pdf sambil mempertahankan aksesibilitas. Pelajari cara mengekspor dokumen Word sebagai pdf dengan kepatuhan PDF/UA di Python.
+
+### [Konversi docx ke markdown dengan Python dan Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Konversi docx ke markdown menggunakan Aspose.Words untuk Python. Panduan ini menunjukkan cara menyimpan Word sebagai markdown dan mengekspor persamaan ke LaTeX dalam hanya tiga langkah.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

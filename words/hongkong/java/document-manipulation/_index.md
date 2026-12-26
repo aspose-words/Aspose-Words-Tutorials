@@ -7,7 +7,15 @@
 "weight": 21
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # 文檔操作
+
+
 
 您是否想掌握 Java 中文件操作的藝術？別再猶豫了！在本文中，我們將引導您了解 Aspose.Words for Java 教學課程的世界，為您提供出色文件處理所需的知識和技能。
 
@@ -131,12 +139,12 @@ Aspose.Words for Java 是一個功能強大且用途廣泛的 API，可讓開發
 了解如何在 Java 中使用 Aspose.Words 為 PDF 添加可及性標記，生成符合 WCAG 標準的可存取 PDF 文件。
 ### [在 Java 中建立 docx ActiveX 按鈕 – 完整程式設計指南](./create-docx-activex-button-in-java-complete-programming-guid/)
 在 Java 中使用 Aspose.Words 建立可在 Word 中執行的 ActiveX 按鈕的完整步驟與程式碼示例。
-### [使用 Aspose.Words 在 Java 中建立 Word 文件](./how-to-create-a-word-document-in-java-with-aspose-words/)
-了解如何使用 Aspose.Words for Java 從頭建立 Word 文件的步驟與程式碼範例。
+
+### [在 Java 中建立空白 Word 文件並加入 ActiveX 按鈕](./create-blank-word-document-and-add-activex-button-in-java/)
+示範如何使用 Aspose.Words for Java 建立空白 Word 文件，並在其中加入可點擊的 ActiveX 按鈕。
+
 ### [在 Aspose.Words for Java 中使用文字控制項建立空白 Word 文件](./how-to-create-a-blank-word-document-with-an-interactive-command-button-in/)
 示範如何使用 Aspose.Words for Java 建立空白文件，並在其中加入可點擊的指令按鈕。
-### [使用 Aspose.Words 程式化建立 Word 文件](./how-to-create-word-document-programmatically-with-aspose-wor/)
-示範如何使用 Aspose.Words 程式化建立 Word 文件，提供完整程式碼範例與操作說明。
 ### [在 Aspose.Words for Java 中使用純文字內容控制建立 Word 文件](./create-word-document-with-a-plain-text-content-control/)
 示範如何使用 Aspose.Words for Java 建立包含純文字內容控制的 Word 文件。
 ### [建立新 Word 文件 – 添加結構化標籤的逐步指南](./create-new-word-document-step-by-step-guide-to-adding-a-stru/)
@@ -162,3 +170,13 @@ Aspose.Words for Java 是一個功能強大且用途廣泛的 API，可讓開發
 
 ### [使用 ActiveX 控制項在文件中插入命令按鈕](./insert-command-button-into-a-document-using-activex-controls/)
 使用 ActiveX 在文件中插入命令按鈕。學習如何新增互動按鈕、設定按鈕文字，以及在幾個步驟內加入 ActiveX 控制項。
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

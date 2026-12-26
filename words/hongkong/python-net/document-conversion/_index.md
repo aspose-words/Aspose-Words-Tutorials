@@ -7,7 +7,14 @@
 "weight": 13
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # 文件轉換
+
 
 文檔轉換是文檔管理和文字文檔處理的一個重要方面。 Aspose.Words for Python 提供了全面的文件轉換教程，使開發人員能夠在各種格式之間無縫轉換文件。
 
@@ -128,3 +135,15 @@
 
 ### [如何使用 Python 將 docx 轉換為具無障礙功能的 PDF](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 將 docx 轉換為 pdf，同時保留無障礙功能。學習如何在 Python 中將 Word 文件匯出為符合 PDF/UA 標準的 pdf。
+
+### [使用 Python 與 Aspose.Words 將 docx 轉換為 markdown](./convert-docx-to-markdown-with-python-and-aspose-words/)
+使用 Aspose.Words for Python 將 docx 轉換為 markdown。本指南展示如何將 Word 保存為 markdown，並在僅三個步驟內將公式匯出為 LaTeX。
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

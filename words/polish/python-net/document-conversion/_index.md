@@ -7,7 +7,14 @@
 "weight": 13
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Konwersja dokumentów
+
 
 Konwersja dokumentów jest kluczowym aspektem zarządzania dokumentami i przetwarzania dokumentów tekstowych. Aspose.Words for Python oferuje kompleksowe samouczki dotyczące konwersji dokumentów, umożliwiając programistom bezproblemową konwersję dokumentów między różnymi formatami.
 
@@ -322,3 +329,14 @@ Eksportuj równania z Worda do LaTeX przy użyciu Pythona. Ten przewodnik pokazu
 
 ### [Jak przekonwertować plik docx na pdf z dostępnością przy użyciu Pythona](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 Konwertuj docx na pdf, zachowując dostępność. Dowiedz się, jak wyeksportować dokument Word jako pdf zgodny z PDF/UA w Pythonie.
+
+### [Konwertowanie docx do markdown przy użyciu Pythona i Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Convert docx to markdown using Aspose.Words for Python. This guide shows how to save word as markdown and export equations to LaTeX in just three steps.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

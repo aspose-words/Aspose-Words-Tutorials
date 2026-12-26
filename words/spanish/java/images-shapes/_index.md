@@ -1,9 +1,15 @@
 ---
 "description": "Mejore sus aplicaciones Java con los tutoriales de Aspose.Words sobre imágenes y formas. Aprenda a integrar elementos visuales en documentos para obtener resultados profesionales."
-"title": "Aspose.Words Java: Tutoriales de imágenes y formas | Domina tus documentos"
+"title": "Aspose.Words Java&#58; Tutoriales de imágenes y formas | Domina tus documentos"
 "url": "/es/java/images-shapes/"
 "weight": 6
 ---
+
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tutoriales de imágenes y formas para Aspose.Words Java
 
@@ -24,11 +30,13 @@ En el ámbito del procesamiento de documentos, la integración de imágenes y fo
 
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
 
+
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 ### [Cómo ocultar una forma en Word usando Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
+
 
 ### [Guardado de páginas e imágenes personalizadas en Java con devoluciones de llamada de Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Un tutorial de código para Aspose.Words Java
@@ -148,6 +156,7 @@ Aprenda a crear un documento Word vacío y agregar formas agrupadas usando Aspos
 
 ### [Cómo insertar formas de elipse y rectángulo dentro de una forma de grupo con Aspose.Words](./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
 
+
 ### [Crear un documento Word en blanco y añadir una forma rectangular](./create-a-blank-word-document-and-add-a-rectangle-shape/)
 Aprenda a crear un documento Word vacío y añadir una forma rectangular usando Aspose.Words para Java.
 
@@ -169,6 +178,13 @@ Aprenda a insertar una imagen oculta en un documento Word mediante Aspose.Words 
 
 ### [Cómo agregar una forma a documentos Word con Aspose.Words para Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 ### [Cómo agrupar formas en Word y establecer sus dimensiones programáticamente](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
+
+### [Crear forma rectangular y agrupar formas en Word con Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
+### [Cómo ocultar una forma en Word con C# y Aspose.Words](./how-to-hide-shape-in-word-with-c-and-aspose-words/)
+
+### [Insertar imagen en docx y ocultar forma en Word con Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Aprenda a insertar una imagen y ocultar una forma en documentos Word usando Java.
 
 ## Recursos adicionales
 
@@ -211,3 +227,12 @@ Aprende a usar formas personalizadas de Word en C# para insertar una forma recta
 - [Foro de Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

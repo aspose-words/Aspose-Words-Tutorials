@@ -7,7 +7,14 @@
 "weight": 13
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # การแปลงเอกสาร
+
 
 การแปลงเอกสารเป็นส่วนสำคัญของการจัดการเอกสารและการประมวลผลเอกสารคำ Aspose.Words for Python นำเสนอบทช่วยสอนที่ครอบคลุมเกี่ยวกับการแปลงเอกสาร ช่วยให้นักพัฒนาสามารถแปลงเอกสารระหว่างรูปแบบต่างๆ ได้อย่างราบรื่น
 
@@ -79,3 +86,15 @@
 
 ### [วิธีแปลง docx เป็น pdf พร้อมการเข้าถึงด้วย Python](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 แปลงไฟล์ docx เป็น pdf พร้อมคงความสามารถในการเข้าถึง เรียนรู้วิธีส่งออกเอกสาร Word เป็น pdf ที่สอดคล้องกับ PDF/UA ด้วย Python.
+
+### [แปลง docx เป็น markdown ด้วย Python และ Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Convert docx to markdown using Aspose.Words for Python. This guide shows how to save word as markdown and export equations to LaTeX in just three steps.
+
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

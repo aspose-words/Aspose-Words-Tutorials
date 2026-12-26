@@ -1,9 +1,15 @@
 ---
 "description": "Ulepsz swoje aplikacje Java dzięki samouczkom Aspose.Words dotyczącym obrazów i kształtów. Naucz się bezproblemowo integrować elementy wizualne z dokumentami, aby uzyskać wyniki klasy profesjonalnej."
-"title": "Aspose.Words Java: samouczki dotyczące obrazów i kształtów | Opanuj swoje dokumenty"
+"title": "Aspose.Words Java&#58; samouczki dotyczące obrazów i kształtów | Opanuj swoje dokumenty"
 "url": "/pl/java/images-shapes/"
 "weight": 6
 ---
+
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
 
 # Samouczki dotyczące obrazów i kształtów dla Aspose.Words Java
 
@@ -22,9 +28,14 @@ dziedzinie przetwarzania dokumentów integrowanie obrazów i kształtów jest kl
 
 ## Dostępne samouczki
 
+### [Create rectangle shape and group shapes in Word with Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
+
 ### [How to create a doughnut chart and insert a pie chart](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
 
+
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
+
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
@@ -33,6 +44,7 @@ dziedzinie przetwarzania dokumentów integrowanie obrazów i kształtów jest kl
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
 
 ### [Jak utworzyć prostokątny kształt i grupować kształty w Wordzie przy użyciu C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
+
 
 ### [Niestandardowe zapisywanie stron i obrazów w Javie z wywołaniami zwrotnymi Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Samouczek dotyczący kodu dla Aspose.Words Java
@@ -165,6 +177,8 @@ Dowiedz się, jak programowo utworzyć dokument Word i dodać do niego kształt 
 ### [Jak grupować kształty w Wordzie i programowo ustawiać ich wymiary](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 Dowiedz się, jak grupować kształty w Wordzie i ustawiać ich wymiary programowo przy użyciu Aspose.Words dla Java.
 
+### [Wstaw obraz do docx i ukryj kształt w Wordzie przy użyciu Javy](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
 ## Dodatkowe zasoby
 
 ### [Utwórz pusty dokument Word z ukrytym kształtem elipsy](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
@@ -191,7 +205,7 @@ Dowiedz się, jak w Javie utworzyć pusty dokument Word oraz grupować kształty
 Dowiedz się, jak w Javie utworzyć dokument Word zawierający ukryty obraz przy użyciu Aspose.Words.
 
 ### [Jak ukryć słowo‑obraz w dokumencie Word przy użyciu Javy](./how-to-hide-image-word-in-a-word-document-using-java/)
-ukryj obraz w dokumencie Word przy użyciu Javy – przewodnik krok po kroku, zawierający kod ukrywania obrazu, jak ukryć obraz, usunąć słowo obraz i uczynić kształt niewidzialnym.
+ukryj obraz w dokumencie Word przy użyciem Javy – przewodnik krok po kroku, zawierający kod ukrywania obrazu, jak ukryć obraz, usunąć słowo obraz i uczynić kształt niewidzialnym.
 
 ### [Jak wstawić kształt przy użyciu DocumentBuilder w C#](./how-to-insert-shape-using-documentbuilder-in-c/)
 Wstaw kształt przy użyciu DocumentBuilder w C#, aby utworzyć grupowane kształty w pliku DOCX. Postępuj zgodnie z tym szczegółowym przewodnikiem Aspose.Words z pełnym kodem.
@@ -206,3 +220,13 @@ Dowiedz się, jak w C# używać niestandardowych kształtów w Wordzie, aby wsta
 - [Forum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

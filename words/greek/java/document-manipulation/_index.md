@@ -7,7 +7,15 @@
 "weight": 21
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Χειρισμός εγγράφων
+
+
 
 Θέλετε να κατακτήσετε την τέχνη του χειρισμού εγγράφων σε Java; Μην ψάχνετε άλλο! Σε αυτό το άρθρο, θα σας καθοδηγήσουμε στον κόσμο των εκπαιδευτικών σεμιναρίων Aspose.Words για Java, εξοπλίζοντάς σας με τις γνώσεις και τις δεξιότητες που απαιτούνται για να διαπρέψετε στην επεξεργασία εγγράφων.
 
@@ -80,7 +88,11 @@
 ### [Δημιουργία κουμπιού ActiveX σε docx με Java – πλήρης προγραμματιστικός οδηγός](./create-docx-activex-button-in-java-complete-programming-guid/)
 Μάθετε πώς να ενσωματώσετε κουμπί ActiveX σε έγγραφα docx χρησιμοποιώντας Java.
 ### [Δημιουργία κενής Word εγγράφου και προσθήκη κουμπιού ActiveX σε C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
-Μάθετε πώς να δημιουργήσετε κενό έγγραφο Word και να ενσωματώσετε κουμπί ActiveX χρησιμοποιώντας C# και Aspose.Words.
+Μάθετε πώς να ενσωματώσετε κουμπί ActiveX σε έγγραφα docx χρησιμοποιώντας Java.
+### [Δημιουργία κενής Word εγγράφου και προσθήκη κουμπιού ActiveX σε Java](./create-blank-word-document-and-add-activex-button-in-java/)
+Μάθετε πώς να δημιουργήσετε κενό έγγραφο Word και να προσθέσετε κουμπί ActiveX σε Java.
+### [Δημιουργία κενής Word εγγράφου σε Java με Aspose.Words](./create-blank-word-document-in-java-with-aspose-words/)
+Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word χρησιμοποιώντας το Aspose.Words για Java.
 ### [Προσθήκη ελέγχου περιεχομένου σε έγγραφο Word με Aspose.Words](./add-content-control-in-word-document-with-aspose-words/)
 Μάθετε πώς να προσθέτετε ελέγχους περιεχομένου σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για Java.
 ### [Πώς να εισάγετε έλεγχο περιεχομένου, ορίσετε κείμενο placeholder σε Word με Java](./how-to-insert-content-control-set-placeholder-text-word-in-j/)
@@ -140,3 +152,13 @@
 
 ### [Εισαγωγή κουμπιού εντολής σε έγγραφο χρησιμοποιώντας ελέγχους ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 Εισαγάγετε κουμπί εντολής σε ένα έγγραφο με ActiveX. Μάθετε πώς να προσθέσετε διαδραστικό κουμπί, να ορίσετε το κείμενο του κουμπιού και να προσθέσετε έλεγχο ActiveX σε λίγα βήματα.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

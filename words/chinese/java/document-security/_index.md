@@ -7,7 +7,14 @@
 "weight": 17
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # 文档安全
+
 
 在文字处理和文档处理中，确保文档安全至关重要。Aspose.Words for Java 提供全面的文档安全教程，涵盖文档保护的各个方面。开发人员将学习如何实施强大的安全措施来保护敏感信息并防止未经授权的访问。
 
@@ -46,9 +53,21 @@
 使用 X509 证书在 C# 中对 Word 文档进行数字签名，确保文档完整性和真实性。
 ### [如何使用 Java 对 Word 文档进行数字签名](./how-to-digitally-sign-word-document-using-java/)
 使用 Aspose.Words for Java 为 Word 文档添加数字签名，确保文件完整性和真实性。
+### [如何在 Java 中使用证书签署 Word 文档](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+使用 Aspose.Words for Java 通过证书对 Word 文档进行签名，确保文件完整性和真实性。
 ### [Java 中的数字签名 PFX 文件 – 完整指南](./digital-signature-pfx-file-in-java-complete-guide/)
 学习如何在 Java 中使用 PFX 文件进行数字签名，提供分步指导和示例代码，确保文档安全。
 ### [如何在 Java 中签署 docx – 步骤指南](./how-to-sign-docx-in-java-step-by-step-guide/)
 使用 Aspose.Words for Java 实现 docx 文件的数字签名，提供分步说明和示例代码。
 ### [如何向Word文档添加数字签名](./how-to-add-a-digital-signature-to-a-word-document/)
 使用 Aspose.Words for Java 向 Word 文档添加数字签名，确保文档完整性和真实性。
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

@@ -1,9 +1,15 @@
 ---
 "description": "Vylepšete své Java aplikace s tutoriály o obrázcích a tvarech v Aspose.Words. Naučte se bezproblémově integrovat vizuální prvky do dokumentů a dosáhnout tak profesionálních výsledků."
-"title": "Aspose.Words Java: Návody na obrázky a tvary | Zvládněte své dokumenty"
+"title": "Aspose.Words Java&#58; Návody na obrázky a tvary | Zvládněte své dokumenty"
 "url": "/cs/java/images-shapes/"
 "weight": 6
 ---
+
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
 
 # Výukové programy pro obrázky a tvary v Aspose.Words v Javě
 
@@ -24,6 +30,8 @@ oblasti zpracování dokumentů je integrace obrázků a tvarů klíčová pro v
 
 ### [Add rectangle shape and group shapes in Java](./add-rectangle-shape-and-group-shapes-in-java/)
 
+### [Vytvořit obdélníkový tvar a seskupit tvary ve Wordu pomocí Javy](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
 ### [Jak přidat tvar do dokumentů Word pomocí Aspose.Words pro Javu](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
@@ -35,6 +43,7 @@ oblasti zpracování dokumentů je integrace obrázků a tvarů klíčová pro v
 ### [Jak seskupit tvary ve Wordu a nastavit jejich rozměry programově](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
 ### [Jak vytvořit obdélníkový tvar a seskupit tvary ve Wordu pomocí C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
+
 
 ### [Ukládání vlastních stránek a obrázků v Javě pomocí zpětných volání Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Výukový program pro Aspose.Words v Javě
@@ -54,7 +63,7 @@ Naučte se, jak aplikovat stínový efekt na tvary v C# pomocí Aspose.Words –
 Naučte se, jak přidat stín k tvarům v dokumentech Word pomocí Aspose.Words pro Javu.
 
 ### [Jak nastavit stín na tvar v C# – Přidejte stín tvaru snadno](./how-to-set-shadow-on-a-shape-in-c-add-shape-shadow-easily/)
-Naučte se, jak pomocí Aspose.Words pro C# přidat stín k tvarům ve Word dokumentu.
+Naučte se, jak pomocí Aspose.Words pro C# přidat stín tvarům ve Word dokumentu.
 
 ### [Vytvořit obdélníkový tvar v dokumentu Word v Javě – Kompletní průvodce krok za krokem](./create-rectangle-shape-in-java-word-document-full-step-by-st/)
 
@@ -116,7 +125,9 @@ Naučte se, jak vytvořit prázdný dokument Word a seskupit tvary pomocí Aspos
 Naučte se, jak vytvořit prázdný dokument a přidat do něj tvary pomocí Aspose.Words v C#.
 
 ### [Jak vložit obrázek do souboru docx a skrýt obrázek ve Wordu pomocí Javy](./how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-Naučte se, jak vložit obrázek do DOCX a poté jej skrýt ve Wordu pomocí Aspose.Words pro Javu.
+
+### [Jak vložit obrázek do souboru docx a skrýt tvar ve Wordu pomocí Javy](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
 ### [Jak seskupit tvary ve Wordu s Javou – kompletní průvodce](./how-to-group-shapes-in-word-with-java-complete-guide/)
 Naučte se, jak seskupit tvary v dokumentech Word pomocí Aspose.Words pro Javu.
 
@@ -209,3 +220,12 @@ Naučte se, jak v C# použít vlastní tvary ve Wordu k vložení obdélníkové
 - [Fórum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

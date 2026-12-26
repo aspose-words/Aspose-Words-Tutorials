@@ -1,9 +1,15 @@
 ---
 "description": "Verbeter je Java-applicaties met Aspose.Words-tutorials over afbeeldingen en vormen. Leer hoe je visuele elementen naadloos in documenten integreert voor professionele resultaten."
-"title": "Aspose.Words Java: Tutorials over afbeeldingen en vormen | Beheers uw documenten"
+"title": "Aspose.Words Java&#58; Tutorials over afbeeldingen en vormen | Beheers uw documenten"
 "url": "/nl/java/images-shapes/"
 "weight": 6
 ---
+
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
 
 # Afbeeldingen en vormen tutorials voor Aspose.Words Java
 
@@ -26,13 +32,18 @@ In de wereld van documentverwerking is het integreren van afbeeldingen en vormen
 
 ### [Rechthoekvorm toevoegen en vormen groeperen in Java](./add-rectangle-shape-and-group-shapes-in-java/)
 
+### [Rechthoekvorm maken en vormen groeperen in Word met Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
 ### [How to insert ellipse and rectangle shapes inside a group shape with Aspose.Words](./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 ### [Hoe een vorm verbergen in Word met Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
+
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
+
 
 ### [Aangepaste pagina's en afbeeldingen opslaan in Java met Aspose.Words callbacks](./aspose-words-java-callback-custom-savings/)
 Een codetutorial voor Aspose.Words Java
@@ -121,10 +132,16 @@ Leer hoe u een nieuw Word-document maakt en een verborgen afbeelding toevoegt me
 ### [Leeg document maken en vormen toevoegen met Aspose.Words in C#](./how-to-create-blank-document-and-add-shapes-with-aspose-word/)
 Leer hoe u een leeg Word‑document maakt en vormen toevoegt met Aspose.Words in C#.
 
-### [Afbeelding invoegen in docx en verbergen in Word met Java](./how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-Leer hoe u een afbeelding in een docx invoegt en deze verbergt in Word met Java.
+### [Afbeelding invoegen in docx en vorm verbergen in Word met Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Leer hoe u een afbeelding in een docx invoegt en vervolgens een vorm verbergt in Word met Aspose.Words voor Java.
+
+### [Afbeelding invoegen in docx en verbergen in Word – stapsgewijze Java‑handleiding](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Leer hoe u een afbeelding in een docx invoegt en vervolgens een vorm verbergt in Word met Aspose.Words voor Java.
+
+### [Afbeelding verbergen in Word – stap‑voor‑stap Java‑handleiding met Aspose](./hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+Leer hoe u een afbeelding in een Word‑document kunt verbergen met Aspose.Words voor Java.
 ### [Hoe vormen groeperen in Word met Java – complete gids](./how-to-group-shapes-in-word-with-java-complete-guide/)
-Leer hoe u meerdere vormen in een Word‑document groepeert met Aspose.Words voor Java.
+Leer hoe u meerdere vormen in een Word‑document groept met Aspose.Words voor Java.
 ### [Schaduw toevoegen aan vorm in Java – Complete programmeergids](./add-shadow-to-shape-in-java-complete-programming-guide/)
 Leer hoe u een vorm in een Word-document in Java een schaduweffect geeft met een stapsgewijze programmeergids.
 ### [Leeg Word-document maken met gegroepeerde vorm – Java-gids](./create-blank-word-document-with-grouped-shape-java-guide/)
@@ -200,3 +217,13 @@ Leer hoe je aangepaste Word‑vormen in C# gebruikt om een rechthoekvorm in te v
 - [Aspose.Words Forum](https://forum.aspose.com/c/words/8)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

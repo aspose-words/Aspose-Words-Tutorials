@@ -1,9 +1,15 @@
 ---
 "description": "Улучшите свои приложения Java с помощью учебных пособий Aspose.Words по изображениям и фигурам. Научитесь бесшовно интегрировать визуальные элементы в документы для получения результатов профессионального уровня."
-"title": "Aspose.Words Java: Учебники по изображениям и фигурам | Master Your Docs"
+"title": "Aspose.Words Java&#58; Учебники по изображениям и фигурам | Master Your Docs"
 "url": "/ru/java/images-shapes/"
 "weight": 6
 ---
+
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
 
 # Учебники по изображениям и фигурам для Aspose.Words Java
 
@@ -26,7 +32,10 @@
 
 ### [Как скрыть фигуру в Word с помощью Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
+### [Вставить изображение в docx и скрыть фигуру в Word с помощью Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
+
 
 ### [Сохранение пользовательских страниц и изображений в Java с помощью обратных вызовов Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Учебник по коду для Aspose.Words Java
@@ -166,6 +175,9 @@
 ### [Как создать прямоугольную фигуру и сгруппировать фигуры в Word с использованием C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 Полное руководство по созданию прямоугольной фигуры и группировке фигур в Word с помощью C#.
 
+### [Создать прямоугольную фигуру и сгруппировать фигуры в Word с Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+Узнайте, как создать прямоугольную фигуру и сгруппировать её с другими фигурами в документе Word с помощью Aspose.Words для Java.
+
 ## Дополнительные ресурсы
 
 ### [Создание пустого документа Word со скрытой эллипсой](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
@@ -200,6 +212,10 @@
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 
+
+
+
+
 ### [Как использовать Aspose для вставки изображения и скрытия его в документе Word](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
 Узнайте, как вставить изображение в документ Word и скрыть его с помощью Aspose.Words для Java.
@@ -220,3 +236,9 @@
 
 ### [Как работать с пользовательскими фигурами Word в C#](./how-to-work-with-custom-shapes-word-in-c/)
 Узнайте, как использовать пользовательские фигуры Word в C# для вставки прямоугольной фигуры, группировки нескольких фигур и скрытия фигур Word в документе Word.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+{{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

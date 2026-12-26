@@ -1,9 +1,15 @@
 ---
 "description": "Aprimore seus aplicativos Java com os tutoriais do Aspose.Words sobre imagens e formas. Aprenda a integrar elementos visuais em documentos com perfeição para obter resultados de nível profissional."
-"title": "Aspose.Words Java: Tutoriais de Imagens e Formas | Domine Seus Documentos"
+"title": "Aspose.Words Java&#58; Tutoriais de Imagens e Formas | Domine Seus Documentos"
 "url": "/pt/java/images-shapes/"
 "weight": 6
 ---
+
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tutoriais de imagens e formas para Aspose.Words Java
 
@@ -24,7 +30,10 @@ No âmbito do processamento de documentos, a integração de imagens e formas é
 
 ### [How to use Aspose to insert image and hide it in a Word document](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
+### [Inserir imagem em docx e ocultar forma no Word com Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
 ### [Create Word document programmatically and add a shape in Java](./create-word-document-programmatically-and-add-a-shape-in-jav/)
+
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
@@ -35,6 +44,7 @@ No âmbito do processamento de documentos, a integração de imagens e formas é
 ### [Como criar forma retangular e agrupar formas no Word usando C#](./how-to-create-rectangle-shape-and-group-shapes-in-word-using/)
 
 ### [Criar forma retangular em um documento Word usando Java](./create-rectangle-shape-in-a-word-document-using-java/)
+
 
 ### [Salvamento personalizado de páginas e imagens em Java com retornos de chamada Aspose.Words](./aspose-words-java-callback-custom-savings/)
 Um tutorial de código para Aspose.Words Java
@@ -93,119 +103,6 @@ Aprenda a criar um documento Word em branco e inserir formas agrupadas usando As
 
 ### [Criar documento Word Java – Adicionar forma com efeito de sombra](./create-word-document-java-add-shape-with-shadow-effect/)
 
-### [Criar forma retangular em Java com Aspose.Words – Guia completo](./create-rectangle-shape-in-java-with-aspose-words-full-guide/)
-Aprenda passo a passo como criar e personalizar formas retangulares em documentos Word usando Aspose.Words para Java.
-
-### [Como inserir forma de grupo em Java – Guia completo](./how-to-insert-group-shape-in-java-complete-guide/)
-
-### [Criar documento Word em branco com retângulos agrupados – Guia C#](./create-blank-word-document-with-grouped-rectangles-c-guide/)
-Aprenda a criar um documento Word em branco e adicionar retângulos agrupados usando Aspose.Words para C#.
-
-### [Criar documento Word em branco com forma agrupada – Guia Java](./create-blank-word-document-with-grouped-shape-java-guide/)
-Aprenda a criar um documento Word em branco e adicionar forma agrupada usando Aspose.Words para Java.
-
-### [Criar documento Word em branco com formas agrupadas – Guia Java](./create-blank-word-document-with-grouped-shapes-in-java/)
-Aprenda a criar um documento Word em branco e inserir formas agrupadas usando Aspose.Words para Java.
-
-### [Criar documento Word em branco e agrupar formas em Java](./how-to-create-blank-word-document-and-group-shapes-in-java/)
-
-### [Criar documento Word Java – Adicionar forma com efeito de sombra](./create-word-document-java-add-shape-with-shadow-effect/)
-
-### [Criar forma retangular em Java com Aspose.Words – Guia completo](./create-rectangle-shape-in-java-with-aspose-words-full-guide/)
-Aprenda passo a passo como criar e personalizar formas retangulares em documentos Word usando Aspose.Words para Java.
-
-### [Como inserir forma de grupo em Java – Guia completo](./how-to-insert-group-shape-in-java-complete-guide/)
-Aprenda a inserir e manipular formas de grupo em documentos Word usando Aspose.Words para Java, com exemplos passo a passo.
-
-### [Criar documento Word em branco com retângulos agrupados – Guia C#](./create-blank-word-document-with-grouped-rectangles-c-guide/)
-Aprenda a criar um documento Word em branco e adicionar retângulos agrupados usando Aspose.Words para C#.
-
-### [Criar documento Word em branco com forma agrupada – Guia Java](./create-blank-word-document-with-grouped-shape-java-guide/)
-Aprenda a criar um documento Word em branco e adicionar forma agrupada usando Aspose.Words para Java.
-
-### [Criar documento Word em branco com formas agrupadas – Guia Java](./create-blank-word-document-with-grouped-shapes-in-java/)
-Aprenda a criar um documento Word em branco e inserir formas agrupadas usando Aspose.Words para Java.
-
-### [Criar documento Word em branco e agrupar formas em Java](./how-to-create-blank-word-document-and-group-shapes-in-java/)
-
-### [Criar documento Word Java – Adicionar forma com efeito de sombra](./create-word-document-java-add-shape-with-shadow-effect/)
-
-### [Criar forma retangular em Java com Aspose.Words – Guia completo](./create-rectangle-shape-in-java-with-aspose-words-full-guide/)
-Aprenda passo a passo como criar e personalizar formas retangulares em documentos Word usando Aspose.Words para Java.
-
-### [Como inserir forma de grupo em Java – Guia completo](./how-to-insert-group-shape-in-java-complete-guide/)
-Aprenda a inserir e manipular formas de grupo em documentos Word usando Aspose.Words para Java, com exemplos passo a passo.
-
-### [Criar documento Word em branco com retângulos agrupados – Guia C#](./create-blank-word-document-with-grouped-rectangles-c-guide/)
-Aprenda a criar um documento Word em branco e adicionar retângulos agrupados usando Aspose.Words para C#.
-
-### [Criar documento Word em branco com forma agrupada – Guia Java](./create-blank-word-document-with-grouped-shape-java-guide/)
-Aprenda a criar um documento Word em branco e adicionar forma agrupada usando Aspose.Words para Java.
-
-### [Criar documento Word em branco com formas agrupadas – Guia Java](./create-blank-word-document-with-grouped-shapes-in-java/)
-Aprenda a criar um documento Word em branco e inserir formas agrupadas usando Aspose.Words para Java.
-
-### [Criar documento Word em branco e agrupar formas em Java](./how-to-create-blank-word-document-and-group-shapes-in-java/)
-
-### [Criar documento Word Java – Adicionar forma com efeito de sombra](./create-word-document-java-add-shape-with-shadow-effect/)
-
-### [Criar forma retangular em Java com Aspose.Words – Guia completo](./create-rectangle-shape-in-java-with-aspose-words-full-guide/)
-Aprenda passo a passo como criar e personalizar formas retangulares em documentos Word usando Aspose.Words para Java.
-
-### [Como inserir forma de grupo em Java – Guia completo](./how-to-insert-group-shape-in-java-complete-guide/)
-Aprenda a inserir e manipular formas de grupo em documentos Word usando Aspose.Words para Java, com exemplos passo a passo.
-
-### [Criar documento Word em branco com retângulos agrupados – Guia C#](./create-blank-word-document-with-grouped-rectangles-c-guide/)
-Aprenda a criar um documento Word em branco e adicionar retângulos agrupados usando Aspose.Words para C#.
-
-### [Criar documento Word em branco com forma agrupada – Guia Java](./create-blank-word-document-with-grouped-shape-java-guide/)
-Aprenda a criar um documento Word em branco e adicionar forma agrupada usando Aspose.Words para Java.
-
-### [Criar documento Word em branco com formas agrupadas – Guia Java](./create-blank-word-document-with-grouped-shapes-in-java/)
-Aprenda a criar um documento Word em branco e inserir formas agrupadas usando Aspose.Words para Java.
-
-### [Criar documento Word em branco e agrupar formas em Java](./how-to-create-blank-word-document-and-group-shapes-in-java/)
-
-### [Criar documento Word Java – Adicionar forma com efeito de sombra](./create-word-document-java-add-shape-with-shadow-effect/)
-
-### [Criar forma retangular em Java com Aspose.Words – Guia completo](./create-rectangle-shape-in-java-with-aspose-words-full-guide/)
-Aprenda passo a passo como criar e personalizar formas retangulares em documentos Word usando Aspose.Words para Java.
-
-### [Como inserir forma de grupo em Java – Guia completo](./how-to-insert-group-shape-in-java-complete-guide/)
-Aprenda a inserir e manipular formas de grupo em documentos Word usando Aspose.Words para Java, com exemplos passo a passo.
-
-### [Criar documento Word em branco com retângulos agrupados – Guia C#](./create-blank-word-document-with-grouped-rectangles-c-guide/)
-Aprenda a criar um documento Word em branco e adicionar retângulos agrupados usando Aspose.Words para C#.
-
-### [Criar documento Word em branco com forma agrupada – Guia Java](./create-blank-word-document-with-grouped-shape-java-guide/)
-Aprenda a criar um documento Word em branco e adicionar forma agrupada usando Aspose.Words para Java.
-
-### [Criar documento Word em branco com formas agrupadas – Guia Java](./create-blank-word-document-with-grouped-shapes-in-java/)
-Aprenda a criar um documento Word em branco e inserir formas agrupadas usando Aspose.Words para Java.
-
-### [Criar documento Word em branco e agrupar formas em Java](./how-to-create-blank-word-document-and-group-shapes-in-java/)
-
-### [Criar documento Word Java – Adicionar forma com efeito de sombra](./create-word-document-java-add-shape-with-shadow-effect/)
-
-### [Criar forma retangular em Java com Aspose.Words – Guia completo](./create-rectangle-shape-in-java-with-aspose-words-full-guide/)
-Aprenda passo a passo como criar e personalizar formas retangulares em documentos Word usando Aspose.Words para Java.
-
-### [Como inserir forma de grupo em Java – Guia completo](./how-to-insert-group-shape-in-java-complete-guide/)
-Aprenda a inserir e manipular formas de grupo em documentos Word usando Aspose.Words para Java, com exemplos passo a passo.
-
-### [Criar documento Word em branco com retângulos agrupados – Guia C#](./create-blank-word-document-with-grouped-rectangles-c-guide/)
-Aprenda a criar um documento Word em branco e adicionar retângulos agrupados usando Aspose.Words para C#.
-
-### [Criar documento Word em branco com forma agrupada – Guia Java](./create-blank-word-document-with-grouped-shape-java-guide/)
-Aprenda a criar um documento Word em branco e adicionar forma agrupada usando Aspose.Words para Java.
-
-### [Criar documento Word em branco com formas agrupadas – Guia Java](./create-blank-word-document-with-grouped-shapes-in-java/)
-Aprenda a criar um documento Word em branco e inserir formas agrupadas usando Aspose.Words para Java.
-
-### [Criar documento Word em branco e agrupar formas em Java](./how-to-create-blank-word-document-and-group-shapes-in-java/)
-
-### [Criar documento Word Java – Adicionar forma com efeito de sombra](./create-word-document-java-add-shape-with-shadow-effect/)
-
 ### [Adicionar forma retangular e agrupar formas em Java](./add-rectangle-shape-and-group-shapes-in-java/)
 
 ### [Como adicionar forma a documentos Word com Aspose.Words para Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
@@ -242,61 +139,9 @@ Aprenda a criar um documento Word em branco e inserir formas agrupadas usando As
 
 ### [Criar documento Word Java – Adicionar forma com efeito de sombra](./create-word-document-java-add-shape-with-shadow-effect/)
 
-### [Criar forma retangular em Java com Aspose.Words – Guia completo](./create-rectangle-shape-in-java-with-aspose-words-full-guide/)
-Aprenda passo a passo como criar e personalizar formas retangulares em documentos Word usando Aspose.Words para Java.
+### [Adicionar forma retangular e agrupar formas em Java](./add-rectangle-shape-and-group-shapes-in-java/)
 
-### [Como inserir forma de grupo em Java – Guia completo](./how-to-insert-group-shape-in-java-complete-guide/)
-Aprenda a inserir e manipular formas de grupo em documentos Word usando Aspose.Words para Java, com exemplos passo a passo.
-
-### [Criar documento Word em branco com retângulos agrupados – Guia C#](./create-blank-word-document-with-grouped-rectangles-c-guide/)
-Aprenda a criar um documento Word em branco e adicionar retângulos agrupados usando Aspose.Words para C#.
-
-### [Criar documento Word em branco com forma agrupada – Guia Java](./create-blank-word-document-with-grouped-shape-java-guide/)
-Aprenda a criar um documento Word em branco e adicionar forma agrupada usando Aspose.Words para Java.
-
-### [Criar documento Word em branco com formas agrupadas – Guia Java](./create-blank-word-document-with-grouped-shapes-in-java/)
-Aprenda a criar um documento Word em branco e inserir formas agrupadas usando Aspose.Words para Java.
-
-### [Criar documento Word em branco e agrupar formas em Java](./how-to-create-blank-word-document-and-group-shapes-in-java/)
-
-### [Criar documento Word Java – Adicionar forma com efeito de sombra](./create-word-document-java-add-shape-with-shadow-effect/)
-
-### [Criar forma retangular em Java com Aspose.Words – Guia completo](./create-rectangle-shape-in-java-with-aspose-words-full-guide/)
-Aprenda passo a passo como criar e personalizar formas retangulares em documentos Word usando Aspose.Words para Java.
-
-### [Como inserir forma de grupo em Java – Guia completo](./how-to-insert-group-shape-in-java-complete-guide/)
-Aprenda a inserir e manipular formas de grupo em documentos Word usando Aspose.Words para Java, com exemplos passo a passo.
-
-### [Criar documento Word em branco com retângulos agrupados – Guia C#](./create-blank-word-document-with-grouped-rectangles-c-guide/)
-Aprenda a criar um documento Word em branco e adicionar retângulos agrupados usando Aspose.Words para C#.
-
-### [Criar documento Word em branco com forma agrupada – Guia Java](./create-blank-word-document-with-grouped-shape-java-guide/)
-Aprenda a criar um documento Word em branco e adicionar forma agrupada usando Aspose.Words para Java.
-
-### [Criar documento Word em branco com formas agrupadas – Guia Java](./create-blank-word-document-with-grouped-shapes-in-java/)
-Aprenda a criar um documento Word em branco e inserir formas agrupadas usando Aspose.Words para Java.
-
-### [Criar documento Word em branco e agrupar formas em Java](./how-to-create-blank-word-document-and-group-shapes-in-java/)
-
-### [Criar documento Word Java – Adicionar forma com efeito de sombra](./create-word-document-java-add-shape-with-shadow-effect/)
-
-### [Criar forma retangular em Java com Aspose.Words – Guia completo](./create-rectangle-shape-in-java-with-aspose-words-full-guide/)
-Aprenda passo a passo como criar e personalizar formas retangulares em documentos Word usando Aspose.Words para Java.
-
-### [Como inserir forma de grupo em Java – Guia completo](./how-to-insert-group-shape-in-java-complete-guide/)
-Aprenda a inserir e manipular formas de grupo em documentos Word usando Aspose.Words para Java, com exemplos passo a passo.
-
-### [Criar documento Word em branco com retângulos agrupados – Guia C#](./create-blank-word-document-with-grouped-rectangles-c-guide/)
-Aprenda a criar um documento Word em branco e adicionar retângulos agrupados usando Aspose.Words para C#.
-
-### [Criar documento Word em branco com forma agrupada – Guia Java](./create-blank-word-document-with-grouped-shape-java-guide/)
-Aprenda a criar um documento Word em branco e adicionar forma agrupada usando Aspose.Words para Java.
-
-### [Criar documento Word em branco com formas agrupadas – Guia Java](./create-blank-word-document-with-grouped-shapes-in-java/)
-Aprenda a criar um documento Word em branco e inserir formas agrupadas usando Aspose.Words para Java.
-
-### [Como agrupar formas no Word e definir suas dimensões programaticamente](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
-Aprenda a agrupar formas no Word e definir suas dimensões programaticamente usando Aspose.Words para Java.
+### [Como adicionar forma a documentos Word com Aspose.Words para Java](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
 ## Recursos adicionais
 
@@ -339,3 +184,13 @@ Aprenda a usar formas personalizadas do Word em C# para inserir uma forma retang
 - [Fórum Aspose.Words](https://forum.aspose.com/c/words/8)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

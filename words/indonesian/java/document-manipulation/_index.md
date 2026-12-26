@@ -7,7 +7,15 @@
 "weight": 21
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Manipulasi Dokumen
+
+
 
 Apakah Anda ingin menguasai seni manipulasi dokumen di Java? Tidak perlu mencari lebih jauh! Dalam artikel ini, kami akan memandu Anda menjelajahi dunia tutorial Aspose.Words untuk Java, membekali Anda dengan pengetahuan dan keterampilan yang dibutuhkan untuk unggul dalam pemrosesan dokumen.
 
@@ -143,3 +151,14 @@ Pelajari cara menambahkan kontrol ActiveX di C#—menyisipkan kontrol ActiveX, m
 
 ### [Menyisipkan tombol perintah ke dalam dokumen menggunakan kontrol ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 Masukkan tombol perintah ke dalam dokumen dengan ActiveX. Pelajari cara menambahkan tombol interaktif, mengatur teks tombol, dan menambahkan kontrol ActiveX dalam beberapa langkah.
+
+### [Buat dokumen Word kosong dan tambahkan tombol ActiveX di Java](./create-blank-word-document-and-add-activex-button-in-java/)
+Pelajari cara membuat dokumen Word kosong dan menambahkan tombol ActiveX menggunakan Aspose.Words untuk Java.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

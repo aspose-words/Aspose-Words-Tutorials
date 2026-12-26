@@ -7,7 +7,14 @@
 "weight": 24
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Sử dụng các thành phần tài liệu
+
 
 Nếu bạn là một nhà phát triển Java đang tìm cách khai thác sức mạnh của Aspose.Words for Java trong các tác vụ xử lý tài liệu của mình, bạn đã đến đúng nơi rồi. Trong bài viết này, chúng tôi sẽ hướng dẫn bạn cách sử dụng các thành phần tài liệu hiệu quả bằng hướng dẫn Aspose.Words for Java.
 
@@ -36,6 +43,9 @@ Tóm lại, việc thành thạo thao tác phần tử tài liệu bằng Aspose
 Hãy nhớ rằng, thực hành sẽ tạo nên sự hoàn hảo và với Aspose.Words cho Java, bạn sẽ có thể tạo, chỉnh sửa và cải thiện tài liệu như một chuyên gia chỉ trong thời gian ngắn. Chúc bạn viết mã vui vẻ!
 
 ## Hướng dẫn sử dụng Document Elements
+### [How to create pie chart in Word using Java](./how-to-create-pie-chart-in-word-using-java/)
+
+
 ### [Tạo tài liệu Word trống với nút lệnh – hướng dẫn từng bước](./create-blank-word-document-with-a-command-button-step-by-ste/)
 Hướng dẫn chi tiết cách tạo tài liệu Word trống và thêm nút lệnh để người dùng có thể tạo tài liệu mới.
 ### [Cách thêm SDT trong C# – hướng dẫn đầy đủ cho các placeholder Word](./how-to-add-sdt-in-c-complete-guide-for-word-placeholders/)
@@ -45,6 +55,7 @@ Hướng dẫn từng bước tạo biểu đồ dạng tròn trong tài liệu 
 ### [Cách chèn biểu đồ tròn vào tài liệu Word bằng Java](./how-to-insert-a-pie-chart-into-a-word-document-using-java/)
 Hướng dẫn chi tiết cách chèn biểu đồ tròn vào tài liệu Word bằng Aspose.Words for Java.
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
+
 
 ### [Cách làm nổ miếng bánh pie trong Java – Hướng dẫn biểu đồ Aspose.Words](./how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
 Hướng dẫn từng bước để làm nổ miếng bánh pie trong biểu đồ Aspose.Words cho Java.
@@ -134,4 +145,12 @@ Hướng dẫn cách đặt văn bản placeholder trong điều khiển nội d
 ### [Cách tạo nút macro trong tài liệu Word bằng Aspose.Words cho Java](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
 Hướng dẫn chi tiết cách tạo nút macro trong tài liệu Word bằng Aspose.Words for Java.
 ### [Cách tạo thẻ tài liệu có cấu trúc trong Java bằng Aspose.Words](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
-Hướng dẫn chi tiết cách tạo Structured Document Tag trong tài liệu Word bằng Java.
+### [Cách chèn thẻ tài liệu có cấu trúc trong Java](./how-to-insert-structured-document-tag-in-java/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

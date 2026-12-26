@@ -7,7 +7,15 @@
 "weight": 21
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Manipulation de documents
+
+
 
 Vous souhaitez maîtriser l'art de la manipulation de documents en Java ? Ne cherchez plus ! Dans cet article, nous vous guiderons à travers les tutoriels Aspose.Words pour Java, vous fournissant les connaissances et les compétences nécessaires pour exceller dans le traitement de documents.
 
@@ -136,6 +144,9 @@ Apprenez à modifier un document Word via le code Java et à y insérer un bouto
 ### [Créer un document Word vierge et ajouter un bouton ActiveX en C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 Apprenez à créer un document Word vierge et à y ajouter un bouton ActiveX en C# avec Aspose.Words.
 
+### [Créer un document Word vierge et ajouter un bouton ActiveX en Java](./create-blank-word-document-and-add-activex-button-in-java/)
+Apprenez à créer un document Word vierge et y insérer un bouton ActiveX en Java avec Aspose.Words.
+
 ### [Comment créer un diagramme circulaire, l’insérer et personnaliser son orientation](./how-to-create-a-pie-chart-insert-it-and-customize-orientatio/)
 Créez un diagramme circulaire, insérez‑le dans votre document et personnalisez son orientation avec Aspose.Words pour Java.
 
@@ -144,3 +155,11 @@ Apprenez à ajouter des contrôles ActiveX en C# — insérer un contrôle Activ
 
 ### [Insérer un bouton de commande dans un document à l'aide de contrôles ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 Insérez un bouton de commande dans un document avec ActiveX. Apprenez comment ajouter un bouton interactif, définir le texte du bouton et ajouter un contrôle ActiveX en quelques étapes.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

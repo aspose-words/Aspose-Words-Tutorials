@@ -7,7 +7,15 @@
 "weight": 21
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # معالجة المستندات
+
+
 
 هل تتطلع إلى إتقان فن معالجة المستندات بلغة جافا؟ لا تبحث أكثر! في هذه المقالة، سنرشدك عبر عالم دروس Aspose.Words لجافا، ونزودك بالمعرفة والمهارات اللازمة للتميز في معالجة المستندات.
 
@@ -84,6 +92,8 @@ Aspose.Words for Java هي واجهة برمجة تطبيقات قوية ومت�
 
 ### [إنشاء مستند Word فارغ وإضافة زر ActiveX في C#](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
 
+### [إنشاء مستند Word فارغ وإضافة زر ActiveX في Java](./create-blank-word-document-and-add-activex-button-in-java/)
+
 ### [إنشاء مستند Word فارغ باستخدام Aspose.Words لـ Java](./how-to-create-blank-word-document-with-aspose-words-for-java/)
 تعلم كيفية إنشاء مستند Word فارغ من الصفر باستخدام Aspose.Words لجافا وإعداد الخصائص الأساسية.
 ### [حماية المستندات في Aspose.Words لـ Java](./protecting-documents/)
@@ -138,3 +148,13 @@ Aspose.Words for Java هي واجهة برمجة تطبيقات قوية ومت�
 
 ### [إدراج زر أمر في مستند باستخدام عناصر تحكم ActiveX](./insert-command-button-into-a-document-using-activex-controls/)
 إدراج زر أمر في مستند باستخدام ActiveX. تعلّم كيفية إضافة زر تفاعلي، تعيين نص الزر، وإضافة عنصر تحكم ActiveX في بضع خطوات.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

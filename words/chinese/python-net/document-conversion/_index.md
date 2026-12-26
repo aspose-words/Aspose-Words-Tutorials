@@ -7,7 +7,14 @@
 "weight": 13
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # 文档转换
+
 
 文档转换是文档管理和Word文档处理的关键环节。Aspose.Words for Python提供了全面的文档转换教程，使开发人员能够在各种格式之间无缝转换文档。
 
@@ -26,9 +33,12 @@
 ## Python 文档转换教程
 ### [How to convert docx to txt using Aspose.Words for Python](./how-to-convert-docx-to-txt-using-aspose-words-for-python/)
 
+
 ### [How to save Word as PDF with shape tagging in Python](./how-to-save-word-as-pdf-with-shape-tagging-in-python/)
 
+
 ### [How to convert docx to markdown with Aspose.Words (Python)](./how-to-convert-docx-to-markdown-with-aspose-words-python/)
+
 
 ### [Python 文档转换 - 完整指南](./python-document-conversion/)
 使用 Aspose.Words for Python 学习 Python 文档转换。轻松转换、操作和自定义文档。立即提升工作效率！
@@ -1600,3 +1610,14 @@ Learn how to use Aspose.Words for Python to create an accessible PDF
 
 ### [如何使用 Python 将 docx 转换为具有可访问性的 PDF](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 在保持可访问性的前提下将 docx 转换为 pdf。学习如何在 Python 中将 Word 文档导出为符合 PDF/UA 标准的 pdf。
+
+### [使用 Python 和 Aspose.Words 将 docx 转换为 markdown](./convert-docx-to-markdown-with-python-and-aspose-words/)
+使用 Aspose.Words for Python 将 docx 转换为 markdown。本指南展示了如何将 Word 保存为 markdown 并将公式导出为 LaTeX，仅需三步。
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

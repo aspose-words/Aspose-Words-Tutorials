@@ -1,9 +1,15 @@
 ---
 "description": "حسّن تطبيقات جافا لديك مع دروس Aspose.Words التعليمية للصور والأشكال. تعلم كيفية دمج العناصر المرئية بسلاسة في المستندات للحصول على مخرجات احترافية."
-"title": "دروس Aspose.Words في جافا: الصور والأشكال | إتقان مستنداتك"
+"title": "دروس Aspose.Words في جافا&#58; الصور والأشكال | إتقان مستنداتك"
 "url": "/ar/java/images-shapes/"
 "weight": 6
 ---
+
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
 
 # دروس الصور والأشكال لـ Aspose.Words Java
 
@@ -21,6 +27,9 @@
 - استكشف أمثلة عملية لدمج الصور والأشكال في تخطيطات المستندات المعقدة.
 
 ## البرامج التعليمية المتاحة
+
+### [Create rectangle shape and group shapes in Word with Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
 
 ### [حفظ الصفحات والصور المخصصة في Java باستخدام استدعاءات Aspose.Words](./aspose-words-java-callback-custom-savings/)
 برنامج تعليمي لبرمجة Aspose.Words في Java
@@ -160,7 +169,10 @@
 ### [كيفية إضافة شكل إلى مستندات Word باستخدام Aspose.Words للجافا](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
 ### [كيفية تجميع الأشكال في Word وتعيين أبعادها برمجيًا](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
-دليل برمجي لتجميع الأشكال وتحديد أبعادها في مستندات Word باستخدام Aspose.Words
+
+### [إدراج صورة في ملف docx وإخفاء الشكل في Word باستخدام Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
+دليل خطوة بخطوة لإدراج صورة في مستند docx وإخفاء الشكل باستخدام Aspose.Words لجافا
 
 ## موارد إضافية
 
@@ -202,3 +214,13 @@
 - [منتدى Aspose.Words](https://forum.aspose.com/c/words/8)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

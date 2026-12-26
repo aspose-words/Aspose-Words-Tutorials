@@ -7,7 +7,14 @@
 "weight": 24
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # दस्तावेज़ तत्वों का उपयोग करना
+
 
 यदि आप एक जावा डेवलपर हैं और अपने दस्तावेज़ प्रसंस्करण कार्यों में Aspose.Words for Java की शक्ति का उपयोग करना चाहते हैं, तो आप सही जगह पर आए हैं। इस लेख में, हम आपको Aspose.Words for Java ट्यूटोरियल का उपयोग करके दस्तावेज़ तत्वों का प्रभावी ढंग से उपयोग करने के बारे में मार्गदर्शन करेंगे।
 
@@ -38,9 +45,12 @@ Aspose.Words for Java के साथ, आप तुरंत गतिशी�
 ## दस्तावेज़ तत्वों का उपयोग ट्यूटोरियल
 ### [How to add a pie chart to a Word document using Java](./how-to-add-a-pie-chart-to-a-word-document-using-java/)
 
+### [Java का उपयोग करके Word में पाई चार्ट बनाना](./how-to-create-pie-chart-in-word-using-java/)
+
 ### [कमांड बटन के साथ खाली Word दस्तावेज़ बनाना – चरण‑दर‑चरण मार्गदर्शिका](./create-blank-word-document-with-a-command-button-step-by-ste/)
 कमांड बटन का उपयोग करके खाली Word दस्तावेज़ बनाने की प्रक्रिया सीखें।
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
+
 
 ### [Java के लिए Aspose.Words में टिप्पणियों का उपयोग करना](./using-comments/)
 Java के लिए Aspose.Words में टिप्पणियों का उपयोग करना सीखें। अपने दस्तावेज़ों में टिप्पणियाँ जोड़ने और उन्हें अनुकूलित करने के लिए चरण-दर-स्टेप ट्यूटोरियल।
@@ -114,14 +124,14 @@ Java का उपयोग करके Word दस्तावेज़ मे
 ### [C# में एक खाली Word दस्तावेज़ बनाना और रडार चार्ट जोड़ना](./how-to-create-a-blank-word-document-and-add-a-radar-chart-in/)
 C# में एक खाली Word दस्तावेज़ बनाना और उसमें रडार चार्ट जोड़ना सीखें।
 ### [Java के लिए Aspose.Words में पाई चार्ट डालना](./how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-Java के साथ Aspose.Words का उपयोग करके Word दस्तावेज़ में पाई चार्ट जोड़ना सीखें। चरण-दर-चरण ट्यूटोरियल।
+Java के साथ Aspose.Words का उपयोग करके Word दस्तावेज़ में पाई चार्ट जोड़ना सीखें। चरण-दर-स्टेप ट्यूटोरियल।
 ### [Word दस्तावेज़ में बटन जोड़ने का तरीका – चरण‑दर‑चरण गाइड](./how-to-add-button-to-word-document-step-by-step-guide/)
-Word दस्तावेज़ में बटन कैसे डालें और उसकी कार्यक्षमता सेट करें, इस चरण‑दर‑चरण ट्यूटोरियल में सीखें।
+Word दस्तावेज़ में बटन कैसे डालें और उसकी कार्यक्षमता सेट करें, इस चरण‑दर‑स्टेप ट्यूटोरियल में सीखें।
 
 ### [Word में पाई चार्ट कैसे डालें – डेटा लेबल प्रतिशत जोड़ें](./how-to-insert-pie-chart-in-word-add-data-label-percent/)
-Word दस्तावेज़ में पाई chart डालें और डेटा लेबल में प्रतिशत दिखाएँ। चरण‑दर‑चरण ट्यूटोरियल।
+Word दस्तावेज़ में पाई chart डालें और डेटा लेबल में प्रतिशत दिखाएँ। चरण‑दर‑स्टेप ट्यूटोरियल।
 ### [Java के लिए Aspose.Words में पाई स्लाइस को एक्सप्लोड करना](./how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-Java में Aspose.Words चार्ट का उपयोग करके पाई स्लाइस को एक्सप्लोड करने की चरण‑दर‑चरण ट्यूटोरियल।
+Java में Aspose.Words चार्ट का उपयोग करके पाई स्लाइस को एक्सप्लोड करने की चरण‑दर‑स्टेप ट्यूटोरियल।
 ### [Java के साथ Word दस्तावेज़ में बटन की स्थिति सेट करना](./how-to-set-button-position-in-a-word-document-with-java/)
 ### [Java और Aspose.Words का उपयोग करके Word में चार्ट बनाना](./how-to-create-chart-in-word-with-java-and-aspose-words/)
 ### [Java के लिए Aspose.Words में पाई चार्ट डालना – पूर्ण गाइड](./insert-pie-chart-word-in-java-complete-guide/)
@@ -132,3 +142,13 @@ Java में Aspose.Words चार्ट का उपयोग करके 
 Aspose.Words for Java का उपयोग करके Word दस्तावेज़ में मैक्रो बटन कैसे जोड़ें।
 
 ### [Java में Aspose.Words का उपयोग करके संरचित दस्तावेज़ टैग बनाना](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
+
+### [Java में संरचित दस्तावेज़ टैग कैसे डालें](./how-to-insert-structured-document-tag-in-java/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

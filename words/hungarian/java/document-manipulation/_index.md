@@ -7,7 +7,15 @@
 "weight": 21
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Dokumentummanipuláció
+
+
 
 Szeretnéd elsajátítani a dokumentumkezelés művészetét Java nyelven? Ne keress tovább! Ebben a cikkben végigvezetünk az Aspose.Words Java oktatóanyagok világán, felvértezve a dokumentumfeldolgozásban való kiemelkedő teljesítményhez szükséges ismeretekkel és készségekkel.
 
@@ -105,6 +113,8 @@ Optimalizálja a dokumentumkezelést az Aspose.Words for Java segítségével. T
 ### [Webbővítmények használata az Aspose.Words Java-ban](./using-web-extensions/)
 Dokumentumok fejlesztése webbővítményekkel az Aspose.Words for Java programban. Tanulja meg, hogyan integrálja zökkenőmentesen a webes tartalmakat. 
 ### [Docx ActiveX gomb létrehozása Java-ban – teljes programozási útmutató](./create-docx-activex-button-in-java-complete-programming-guid/)
+### [Üres Word dokumentum létrehozása és ActiveX gomb hozzáadása Java-ban](./create-blank-word-document-and-add-activex-button-in-java/)
+Ismerje meg, hogyan hozhat létre üres Word dokumentumot és adhat hozzá ActiveX gombot Java-ban.
 ### [Word dokumentum létrehozása Java-ban az Aspose.Words segítségével](./how-to-create-a-word-document-in-java-with-aspose-words/)
 ### [Tartalomvezérlő hozzáadása Word dokumentumba az Aspose.Words segítségével](./add-content-control-in-word-document-with-aspose-words/)
 Tanulja meg, hogyan adhat hozzá tartalomvezérlőket Word dokumentumokhoz az Aspose.Words Java használatával.
@@ -129,7 +139,7 @@ Tanulja meg, hogyan hozhat létre üres Word dokumentumot az Aspose.Words for Ja
 ### [Üres Word dokumentum létrehozása egyszerű szöveges tartalomvezérlővel C#-ban](./how-to-create-blank-word-document-with-a-plain-text-content/)
 Ismerje meg, hogyan hozhat létre üres Word dokumentumot egyszerű szöveges tartalomvezérlővel C#-ban az Aspose.Words segítségével.
 
-### [Üres Word dokumentum létrehozása és ActiveX gomb hozzáadása C#-ban](./create-a-blank-word-document-and-add-an-activex-button-in-c/)
+### [Üres Word dokumentum létrehozása és ActiveX gomb hozzáadása C#-ban](./create-a-blank-word-document-and-add-activex-button-in-c/)
 Ismerje meg, hogyan hozhat létre üres Word dokumentumot, és adhat hozzá ActiveX gombot C#-ban az Aspose.Words segítségével.
 
 ### [Hogyan szúrjunk be egyszerű szöveges tartalomvezérlőt egy Word dokumentumba C#-ban](./how-to-insert-plain-text-content-control-in-a-word-document/)
@@ -142,3 +152,13 @@ Tanulja meg, hogyan adjon hozzá ActiveX vezérlőket C#-ban — ActiveX vezérl
 
 ### [Parancsgomb beszúrása egy dokumentumba ActiveX vezérlők használatával](./insert-command-button-into-a-document-using-activex-controls/)
 Parancsgomb beszúrása egy dokumentumba ActiveX-szel. Tanulja meg, hogyan adjon hozzá interaktív gombot, állítsa be a gomb szövegét, és néhány lépésben helyezzen el ActiveX vezérlőt.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

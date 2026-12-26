@@ -1,9 +1,15 @@
 ---
 "description": "Optimieren Sie Ihre Java-Anwendungen mit Aspose.Words-Tutorials zu Bildern und Formen. Lernen Sie, visuelle Elemente nahtlos in Dokumente zu integrieren und so professionelle Ergebnisse zu erzielen."
-"title": "Aspose.Words Java: Tutorials zu Bildern und Formen | Meistern Sie Ihre Dokumente"
+"title": "Aspose.Words Java&#58; Tutorials zu Bildern und Formen | Meistern Sie Ihre Dokumente"
 "url": "/de/java/images-shapes/"
 "weight": 6
 ---
+
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
 
 # Bilder- und Formen-Tutorials für Aspose.Words Java
 
@@ -27,6 +33,7 @@ In der Dokumentenverarbeitung ist die Integration von Bildern und Formen entsche
 ### [Wie man ein Shape in Word mit Aspose.Words ausblendet](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
+
 
 ### [Benutzerdefiniertes Speichern von Seiten und Bildern in Java mit Aspose.Words-Rückrufen](./aspose-words-java-callback-custom-savings/)
 Ein Code-Tutorial für Aspose.Words Java
@@ -78,6 +85,8 @@ Ein Codebeispiel, das zeigt, wie man in Aspose.Words für C# ein leeres Word-Dok
 ### [Rechteckform in Java einfügen – Formen gruppieren und positionieren](./insert-rectangle-shape-in-java-group-and-position-shapes/)
 Ein Codebeispiel, das zeigt, wie man in Aspose.Words für Java ein Rechteck einfügt, mehrere Formen gruppiert und deren Position festlegt.
 
+### [Rechteckform erstellen und Formen in Word mit Java gruppieren](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
 ### [Ein leeres Word-Dokument erstellen und eine Rechteckform hinzufügen](./create-a-blank-word-document-and-add-a-rectangle-shape/)
 
 ### [Bild in Word einfügen – Aspose.Words Schritt-für-Schritt-Anleitung](./insert-image-into-word-aspose-words-step-by-step-guide/)
@@ -127,6 +136,10 @@ Erfahren Sie, wie Sie mit Aspose.Words für C# ein leeres Dokument erstellen und
 
 ### [Wie man ein Bild in docx einfügt und das Bild in Word mit Java ausblendet](./how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
 Erfahren Sie, wie Sie mit Aspose.Words für Java ein Bild in ein DOCX einfügen und es anschließend ausblenden.
+
+### [Bild in DOCX einfügen und Shape in Word mit Java ausblenden](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+Erfahren Sie, wie Sie mit Aspose.Words für Java ein Bild in ein DOCX einfügen und ein Shape ausblenden.
+
 ### [Formen in Word mit Java gruppieren – vollständige Anleitung](./how-to-group-shapes-in-word-with-java-complete-guide/)
 Erfahren Sie, wie Sie mit Aspose.Words für Java mehrere Formen zu einer Gruppe zusammenfassen und deren Eigenschaften gemeinsam verwalten.
 ### [Schatten zu Form in Java hinzufügen – Vollständiger Programmierleitfaden](./add-shadow-to-shape-in-java-complete-programming-guide/)
@@ -142,7 +155,7 @@ Erfahren Sie, wie Sie mit Aspose.Words für Java ein Kuchendiagramm einfügen un
 
 ### [Wie man ein Donut‑Diagramm erstellt und ein Kreisdiagramm einfügt](./how-to-create-a-doughnut-chart-and-insert-a-pie-chart/)
 
-Erfahren Sie, wie Sie mit Aspose.Words für Java ein Donut‑Diagramm erstellen und ein Kreis‑ bzw. Tortendiagramm einfügen.
+Erfahren Sie, wie Sie mit Aspose.Words für Java ein Donut‑Diagramm erstellen und ein Kreis‑ bzw. Tortdiagramm einfügen.
 
 ### [Leeres Word-Dokument mit gruppierten Formen in Java erstellen](./create-blank-word-document-with-grouped-forms-in-java/)
 Ein Beispiel, das zeigt, wie man ein leeres Word-Dokument erstellt und darin gruppierte Formen in Java hinzufügt.
@@ -211,6 +224,15 @@ Form mit DocumentBuilder in C# einfügen, um gruppierte Formen in einer DOCX‑D
 
 ### [Wie man mit benutzerdefinierten Formen in Word in C# arbeitet](./how-to-work-with-custom-shapes-word-in-c/)
 Erfahren Sie, wie Sie benutzerdefinierte Word‑Formen in C# verwenden, um ein Rechteck einzufügen, mehrere Formen zu gruppieren und Word‑Formen in einem Word‑Dokument auszublenden.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
 
 ### [Wie man ein leeres Word-Dokument erstellt und mehrere Formen gruppiert](./how-to-create-blank-word-document-and-group-multiple-shapes/)
 

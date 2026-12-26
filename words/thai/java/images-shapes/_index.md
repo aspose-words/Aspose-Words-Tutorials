@@ -1,9 +1,15 @@
 ---
 "description": "ปรับปรุงแอปพลิเคชัน Java ของคุณด้วยบทช่วยสอน Aspose.Words เกี่ยวกับรูปภาพและรูปทรง เรียนรู้การผสานรวมองค์ประกอบภาพลงในเอกสารอย่างราบรื่นเพื่อผลลัพธ์ระดับมืออาชีพ"
-"title": "Aspose.Words Java: บทช่วยสอนเกี่ยวกับรูปภาพและรูปทรง | เชี่ยวชาญเอกสารของคุณ"
+"title": "Aspose.Words Java&#58; บทช่วยสอนเกี่ยวกับรูปภาพและรูปทรง | เชี่ยวชาญเอกสารของคุณ"
 "url": "/th/java/images-shapes/"
 "weight": 6
 ---
+
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
 
 # บทช่วยสอนเกี่ยวกับรูปภาพและรูปทรงสำหรับ Aspose.Words Java
 
@@ -29,6 +35,7 @@
 เรียนรู้การจัดกลุ่มรูปร่างและกำหนดขนาดโดยอัตโนมัติใน Word
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
+
 
 ### [การบันทึกหน้าและรูปภาพที่กำหนดเองใน Java ด้วย Aspose.Words Callbacks](./aspose-words-java-callback-custom-savings/)
 บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.Words Java
@@ -170,6 +177,15 @@
 
 ### [ซ่อนรูปร่างใน Word ด้วย Aspose.Words](./how-to-hide-shape-in-word-using-aspose-words/)
 
+### [วิธีแทรกรูปทรงโดยใช้ DocumentBuilder ใน C#](./how-to-insert-shape-using-documentbuilder-in-c/)
+
+### [สร้างรูปสี่เหลี่ยมผืนผ้าและจัดกลุ่มรูปร่างใน Word ด้วย Java](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+เรียนรู้วิธีสร้างรูปสี่เหลี่ยมและจัดกลุ่มรูปร่างในเอกสาร Word ด้วย Aspose.Words สำหรับ Java
+
+### [แทรกรูปภาพลงใน docx และซ่อนรูปร่างใน Word ด้วย Java](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
+เรียนรู้วิธีแทรกรูปภาพในไฟล์ docx และซ่อนรูปร่างใน Word ด้วย Java
+
 ## แหล่งข้อมูลเพิ่มเติม
 
 ### [สร้างเอกสาร Word ว่างพร้อมรูปร่างวงรีที่ซ่อนอยู่](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
@@ -212,3 +228,13 @@
 - [ฟอรั่ม Aspose.Words](https://forum.aspose.com/c/words/8)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

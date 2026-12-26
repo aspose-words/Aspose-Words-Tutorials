@@ -7,7 +7,14 @@
 "weight": 24
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Verwenden von Dokumentelementen
+
 
 Wenn Sie Java-Entwickler sind und die Leistungsfähigkeit von Aspose.Words für Java für Ihre Dokumentverarbeitung nutzen möchten, sind Sie hier genau richtig. In diesem Artikel zeigen wir Ihnen die effektive Nutzung von Dokumentelementen mithilfe von Aspose.Words für Java-Tutorials.
 
@@ -74,6 +81,8 @@ Lernen Sie mit diesem Schritt-für-Schritt-Tutorial, Markdown in Aspose.Words f�
 Erfahren Sie, wie Sie mit Aspose.Words für Java ein Kreisdiagramm in ein Word-Dokument einfügen und formatieren.
 ### [Kreisdiagramm zu einem Word-Dokument mit Java hinzufügen](./how-to-add-a-pie-chart-to-a-word-document-using-java/)
 Erfahren Sie, wie Sie mit Aspose.Words für Java ein Kreisdiagramm zu einem Word-Dokument hinzufügen.
+### [Kreisdiagramm in Word mit Java erstellen](./how-to-create-pie-chart-in-word-using-java/)
+Erfahren Sie, wie Sie mit Aspose.Words für Java ein Kreisdiagramm in ein Word-Dokument einfügen und formatieren.
 ### [Verwenden von Knoten in Aspose.Words für Java](./using-nodes/)
 Lernen Sie mit diesem Schritt-für-Schritt-Tutorial, Knoten in Aspose.Words für Java zu manipulieren. Entfesseln Sie die Leistung der Dokumentverarbeitung.
 ### [Erstellen eines Kreisdiagramms in Word mit Java – Schritt-für-Schritt-Anleitung](./create-pie-chart-in-word-with-java-step-by-step-guide/)
@@ -122,7 +131,7 @@ Erfahren Sie, wie Sie mit Aspose.Words für C# ein leeres Word-Dokument erstelle
 Erfahren Sie, wie Sie mit Aspose.Words für Java DOCX-Dateien erstellen, die ActiveX-Steuerelemente enthalten.
 ### [Ein leeres Word-Dokument erstellen und eine ActiveX-Schaltfläche hinzufügen (Java)](./create-a-blank-word-document-and-add-an-activex-button-java/)
 Erfahren Sie, wie Sie mit Aspose.Words für Java ein leeres Word-Dokument erzeugen und eine ActiveX-Schaltfläche einfügen.
-### [Schaltfläche zu Word-Dokument hinzufügen – Schritt-für-Schritt-Anleitung](./how-to-add-button-to-word-document-step-by-step-guide/)
+### [Schaltfläche zu Word-Dokument hinzufügen – Schritt‑für‑Schritt‑Anleitung](./how-to-add-button-to-word-document-step-by-step-guide/)
 Erfahren Sie, wie Sie in Aspose.Words für Java eine Schaltfläche in ein Word-Dokument einfügen und konfigurieren.
 ### [Kreisdiagramm in Word einfügen – Prozentuale Datenbeschriftungen hinzufügen](./how-to-insert-pie-chart-in-word-add-data-label-percent/)
 Erfahren Sie, wie Sie ein Kreisdiagramm in Word einfügen und Prozentwerte als Datenbeschriftungen anzeigen lassen.
@@ -138,4 +147,17 @@ Erfahren Sie, wie Sie mit Aspose.Words für Java eine Makro‑Schaltfläche in e
 ### [Platzhaltertext in einem Word-Inhaltssteuerelement mit C# festlegen](./set-placeholder-text-in-a-word-content-control-with-c/)
 
 ### [Wie man ein strukturiertes Dokument-Tag in Java mit Aspose.Words erstellt](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
-Erfahren Sie, wie Sie in Aspose.Words für Java strukturierte Dokument-Tags erstellen und verwenden.
+Erfahren Sie, wie Sie Inhaltssteuerelemente (SDT) in C# hinzufügen und Word-Platzhalter effektiv nutzen.
+
+### [Wie man ein strukturiertes Dokument-Tag in Java einfügt](./how-to-insert-structured-document-tag-in-java/)
+Erfahren Sie, wie Sie mit Aspose.Words für Java strukturierte Dokument‑Tags programmgesteuert einfügen und nutzen.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

@@ -1,9 +1,15 @@
 ---
 "description": "Aspose.Words의 이미지 및 도형 튜토리얼로 Java 애플리케이션을 더욱 풍성하게 만들어 보세요. 시각적 요소를 문서에 완벽하게 통합하여 전문가 수준의 결과물을 만들어내는 방법을 배워보세요."
-"title": "Aspose.Words Java: 이미지 및 도형 튜토리얼 | 문서 마스터하기"
+"title": "Aspose.Words Java&#58; 이미지 및 도형 튜토리얼 | 문서 마스터하기"
 "url": "/ko/java/images-shapes/"
 "weight": 6
 ---
+
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose.Words Java를 위한 이미지 및 모양 튜토리얼
 
@@ -27,6 +33,7 @@ Aspose.Words for Java를 사용하여 이미지 및 도형 작업에 대한 포�
 ### [Aspose.Words를 사용해 Word에서 도형 숨기기](./how-to-hide-shape-in-word-using-aspose-words/)
 
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
+
 
 ### [Aspose.Words 콜백을 사용한 Java에서 사용자 정의 페이지 및 이미지 저장](./aspose-words-java-callback-custom-savings/)
 Aspose.Words Java에 대한 코드 튜얼리얼
@@ -77,6 +84,8 @@ C#을 사용해 그룹화된 사각형이 포함된 빈 Word 문서를 생성하
 ### [Java에서 사각형 도형 삽입 – 도형 그룹화 및 위치 지정](./insert-rectangle-shape-in-java-group-and-position-shapes/)
 Java를 사용해 사각형 도형을 삽입하고, 그룹화 및 위치를 지정하는 방법을 단계별로 안내합니다.
 
+### [Java를 사용하여 Word에서 사각형 도형을 만들고 도형을 그룹화하기](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+
 ### [Word에 이미지 삽입 – Aspose.Words 단계별 가이드](./insert-image-into-word-aspose-words-step-by-step-guide/)
 Aspose.Words for Java를 사용하여 Word 문서에 이미지를 삽입하는 방법을 단계별로 안내합니다.
 
@@ -84,8 +93,11 @@ Aspose.Words for Java를 사용하여 Word 문서에 이미지를 삽입하는 �
 
 Aspose.Words for Java를 사용해 이미지 삽입 후 숨기는 방법을 단계별로 안내합니다.
 
+### [Java로 docx에 이미지 삽입 및 Word에서 도형 숨기기](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
 ### [C#를 사용해 Word에 사각형 도형 삽입 – 완전 가이드](./insert-rectangle-shape-in-word-using-c-complete-guide/)
 C#를 활용해 Word 문서에 사각형 도형을 삽입하고 속성을 설정하는 방법을 단계별로 안내합니다.
+
 ### [Java에서 그림자와 함께 빈 Word 문서 만들기 – 전체 가이드](./create-blank-word-with-shadow-in-java-full-guide/)
 Java를 사용해 그림자 효과가 적용된 빈 Word 문서를 만드는 전체 단계별 가이드를 제공합니다.
 ### [Word에서 도형 그룹화 – 완전 프로그래밍 가이드](./group-shapes-in-word-complete-programming-guide/)
@@ -188,6 +200,7 @@ C#에서 DocumentBuilder를 사용하여 도형을 삽입하고 DOCX 파일에 �
 ### [C#에서 Word의 사용자 정의 도형을 사용하는 방법](./how-to-work-with-custom-shapes-word-in-c/)
 C#에서 사용자 정의 도형을 사용하여 사각형 도형을 삽입하고, 여러 도형을 그룹화하며, Word 문서에서 도형을 숨기는 방법을 배워보세요.
 
+
 ## 추가 자료
 
 - [Java 문서용 Aspose.Words](https://reference.aspose.com/words/java/)
@@ -196,3 +209,13 @@ C#에서 사용자 정의 도형을 사용하여 사각형 도형을 삽입하�
 - [Aspose.Words 포럼](https://forum.aspose.com/c/words/8)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

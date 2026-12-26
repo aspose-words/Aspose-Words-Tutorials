@@ -7,7 +7,14 @@
 "weight": 17
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Dokumentumbiztonság
+
 
 A dokumentumok biztonsága kiemelkedő fontosságú a szövegszerkesztésben és a dokumentumfeldolgozásban. Az Aspose.Words for Java átfogó dokumentumbiztonsági oktatóanyagokat kínál, amelyek a dokumentumvédelem különböző aspektusait fedik le. A fejlesztők megtanulják, hogyan valósítsanak meg robusztus biztonsági intézkedéseket az érzékeny információk védelme és a jogosulatlan hozzáférés megakadályozása érdekében.
 
@@ -40,6 +47,8 @@ Ismerje meg, hogyan adhat hozzá digitális aláírást Word dokumentumokhoz az 
 Ismerje meg, hogyan teheti biztonságossá dokumentumait és hogyan takarhatja ki bizalmas adatait az Aspose.Words for Java segítségével. Lépésről lépésre útmutató forráskóddal.
 ### [Word dokumentum aláírása Java-ban az Aspose.Words segítségével – Teljes útmutató](./sign-word-document-in-java-with-aspose-words-complete-guide/)
 Lépésről lépésre bemutatja, hogyan írhat alá Word dokumentumokat Java-ban az Aspose.Words használatával, beleértve a digitális aláírás beállítását.
+### [Hogyan írjon alá Word dokumentumot tanúsítvánnyal Java-ban](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+Tanulja meg, hogyan írhat alá Word dokumentumot tanúsítvánnyal Java-ban az Aspose.Words használatával.
 ### [Hogyan írjon alá DOCX fájlokat C#‑ban – Teljes lépésről‑lépésre útmutató](./how-to-sign-docx-files-in-c-complete-step-by-step-guide/)
 Aláírás DOCX fájlok C#‑ban, részletes lépésről‑lépésre útmutató kóddal és szakértői tippekkel.
 ### [Hogyan írjon alá Word dokumentumot C#-ban X509 tanúsítvánnyal](./how-to-sign-word-document-in-c-using-an-x509-certificate/)
@@ -52,3 +61,13 @@ Ismerje meg, hogyan használhatja a PFX fájlokat digitális aláírásokhoz Jav
 Tanulja meg, hogyan aláírhat docx dokumentumokat Java segítségével, részletes lépésről‑lépésre útmutatóval és forráskóddal.
 ### [Hogyan adjon digitális aláírást egy Word dokumentumhoz](./how-to-add-a-digital-signature-to-a-word-document/)
 Ismerje meg, hogyan adhat digitális aláírást Word dokumentumokhoz az Aspose.Words for Java segítségével.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

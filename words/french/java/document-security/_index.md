@@ -7,7 +7,14 @@
 "weight": 17
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Sécurité des documents
+
 
 La sécurité des documents est primordiale dans le traitement de texte et le traitement de documents. Aspose.Words pour Java propose des tutoriels complets sur la sécurité des documents, couvrant divers aspects de la protection des documents. Les développeurs apprendront à mettre en œuvre des mesures de sécurité robustes pour protéger les informations sensibles et empêcher tout accès non autorisé.
 
@@ -36,6 +43,8 @@ Apprenez à implémenter des signatures numériques sécurisées dans vos docume
 Apprenez à signer des fichiers docx à l'aide d'un certificat PFX grâce à un guide détaillé pas à pas avec Aspose.Words pour Java.
 ### [Comment signer numériquement un document Word avec Java](./how-to-digitally-sign-word-document-using-java/)
 Apprenez à signer numériquement des documents Word en Java avec Aspose.Words. Guide étape par étape avec code source.
+### [Comment signer un document Word avec un certificat en Java](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+Apprenez à signer un document Word en Java à l'aide d'un certificat, avec un guide étape par étape et du code source.
 ### [Comment ajouter une signature numérique à un document Word](./how-to-add-a-digital-signature-to-a-word-document/)
 Apprenez à insérer une signature numérique dans un document Word avec Aspose.Words pour Java, incluant le code source et les meilleures pratiques.
 ### [Rédaction de documents et protection des données](./document-redaction-data-protection/)
@@ -52,3 +61,13 @@ Apprenez à ajouter une signature numérique à un document Word en utilisant As
 Apprenez à créer et utiliser des fichiers PFX pour les signatures numériques avec Aspose.Words pour Java. Guide complet avec exemples de code.
 ### [Comment signer un docx en Java – guide étape par étape](./how-to-sign-docx-in-java-step-by-step-guide/)
 Apprenez à signer des fichiers docx en Java avec un guide complet étape par étape.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

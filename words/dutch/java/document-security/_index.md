@@ -7,7 +7,14 @@
 "weight": 17
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Documentbeveiliging
+
 
 Het waarborgen van documentbeveiliging is van cruciaal belang bij tekstverwerking en documentverwerking. Aspose.Words voor Java biedt uitgebreide tutorials over documentbeveiliging, waarin verschillende aspecten van documentbeveiliging worden behandeld. Ontwikkelaars leren hoe ze robuuste beveiligingsmaatregelen kunnen implementeren om gevoelige informatie te beschermen en ongeautoriseerde toegang te voorkomen.
 
@@ -38,6 +45,8 @@ Leer hoe u veilige digitale handtekeningen in documenten implementeert met Aspos
 Leer hoe u DOCX-bestanden kunt ondertekenen met Aspose.Words voor C#. Volledige stap‑voor‑stap gids met voorbeeldcode.
 ### [Hoe een Word-document ondertekenen in C# met een X509-certificaat](./how-to-sign-word-document-in-c-using-an-x509-certificate/)
 Leer hoe u een Word-document ondertekent in C# met een X509-certificaat met Aspose.Words.
+### [Hoe u een Word-document ondertekent met een certificaat in Java](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+Leer hoe u een Word-document ondertekent met een certificaat in Java met Aspose.Words.
 ### [Documentredactie en gegevensbescherming](./document-redaction-data-protection/)
 Leer hoe u uw documenten kunt beveiligen en gevoelige gegevens kunt redigeren met Aspose.Words voor Java. Stapsgewijze handleiding met broncode.
 ### [Word-document ondertekenen in Java met Aspose.Words – Complete gids](./sign-word-document-in-java-with-aspose-words-complete-guide/)
@@ -52,3 +61,13 @@ Leer hoe u Word-documenten digitaal ondertekent met Aspose.Words voor Java, incl
 Leer hoe u PFX-bestanden gebruikt voor digitale handtekeningen in Java met Aspose.Words. Volledige stapsgewijze gids.
 ### [Hoe u docx in Java ondertekent – stap‑voor‑stap gids](./how-to-sign-docx-in-java-step-by-step-guide/)
 Leer hoe u docx‑bestanden in Java kunt ondertekenen met Aspose.Words, inclusief voorbeeldcode en stapsgewijze instructies.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

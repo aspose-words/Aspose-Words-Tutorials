@@ -7,7 +7,14 @@
 "weight": 24
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Belge Öğelerini Kullanma
+
 
 Belge işleme görevlerinizde Aspose.Words for Java'nın gücünden yararlanmak isteyen bir Java geliştiricisiyseniz, doğru yerdesiniz. Bu makalede, Aspose.Words for Java eğitimlerini kullanarak belge öğelerini etkili bir şekilde kullanmanız konusunda size rehberlik edeceğiz.
 
@@ -37,6 +44,7 @@ Unutmayın, pratik mükemmelleştirir ve Aspose.Words for Java ile kısa sürede
 
 ## Belge Öğelerini Kullanma Eğitimleri
 ### [How to initialize DocumentBuilder for new document using Aspose.Words](./how-to-initialize-documentbuilder-for-new-document-using-asp/)
+
 
 ### [Java için Aspose.Words'de Yorumları Kullanma](./using-comments/)
 Java için Aspose.Words'de yorumların nasıl kullanılacağını öğrenin. Belgelerinize yorum eklemek ve özelleştirmek için adım adım eğitim.
@@ -125,7 +133,24 @@ Java ve Aspose.Words kullanarak Word belgesine pasta grafik eklemeyi adım adım
 
 ### [Java kullanarak bir Word belgesine pasta grafiği ekleme](./how-to-add-a-pie-chart-to-a-word-document-using-java/)
 
+### [Java kullanarak Word belgesine pasta grafiği ekleme](./how-to-create-pie-chart-in-word-using-java/)
+Java kullanarak Word belgesine pasta grafiği eklemeyi adım adım öğrenin.
+
 ### [C# ile bir Word içerik denetiminde yer tutucu metni ayarlama](./set-placeholder-text-in-a-word-content-control-with-c/)
 
 ### [Aspose.Words for Java ile bir Word belgesine makro düğmesi oluşturma](./how-to-create-macro-button-in-a-word-document-with-aspose-wo/)
+
 ### [Java ile Aspose.Words kullanarak yapılandırılmış belge etiketi oluşturma](./how-to-create-structured-document-tag-in-java-using-aspose-w/)
+
+### [Java için Aspose.Words'de yapılandırılmış belge etiketi ekleme](./how-to-insert-structured-document-tag-in-java/)
+Java'da Aspose.Words kullanarak yapılandırılmış belge etiketi eklemeyi öğrenin.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

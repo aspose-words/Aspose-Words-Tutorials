@@ -7,7 +7,14 @@
 "weight": 17
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Seguridad de documentos
+
 
 Garantizar la seguridad de los documentos es fundamental en el procesamiento de textos y documentos. Aspose.Words para Java ofrece tutoriales completos sobre seguridad de documentos que abarcan diversos aspectos de la protección de documentos. Los desarrolladores aprenderán a implementar medidas de seguridad robustas para proteger la información confidencial y evitar el acceso no autorizado.
 
@@ -50,5 +57,17 @@ Aprenda a firmar digitalmente documentos Word con Java y Aspose.Words, paso a pa
 Aprenda a crear y usar archivos PFX para firmas digitales en Java con Aspose.Words, paso a paso y con ejemplos de código.
 ### [Cómo firmar docx en Java – guía paso a paso](./how-to-sign-docx-in-java-step-by-step-guide/)
 Aprenda a firmar archivos docx en Java usando Aspose.Words, con ejemplos de código paso a paso.
+### [Cómo firmar un documento Word con un certificado en Java](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+Aprenda a firmar documentos Word usando un certificado en Java con Aspose.Words, paso a paso y con ejemplos de código.
 ### [Cómo añadir una firma digital a un documento Word](./how-to-add-a-digital-signature-to-a-word-document/)
 Aprenda a añadir una firma digital a un documento Word usando Aspose.Words para Java.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

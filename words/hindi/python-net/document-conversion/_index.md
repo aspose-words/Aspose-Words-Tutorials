@@ -7,7 +7,14 @@
 "weight": 13
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # दस्तावेज़ रूपांतरण
+
 
 दस्तावेज़ रूपांतरण दस्तावेज़ प्रबंधन और वर्ड दस्तावेज़ प्रसंस्करण का एक महत्वपूर्ण पहलू है। Aspose.Words for Python दस्तावेज़ रूपांतरण पर व्यापक ट्यूटोरियल प्रदान करता है, जिससे डेवलपर्स विभिन्न प्रारूपों के बीच दस्तावेज़ों को सहजता से परिवर्तित कर सकते हैं।
 
@@ -149,3 +156,13 @@ Python का उपयोग करके Word समीकरणों को 
 
 ### [Python का उपयोग करके एक्सेसिबिलिटी के साथ docx को PDF में कैसे बदलें](./how-to-convert-docx-to-pdf-with-accessibility-using-python/)
 डॉक्‍स को पीडीएफ में परिवर्तित करें जबकि पहुँचनीयता को बनाए रखें। पाइथन में पीडीएफ/यूए अनुपालन के साथ वर्ड दस्तावेज़ को पीडीएफ के रूप में निर्यात करना सीखें।
+
+### [Convert docx to markdown with Python and Aspose.Words](./convert-docx-to-markdown-with-python-and-aspose-words/)
+Aspose.Words for Python का उपयोग करके docx को markdown में बदलें। यह गाइड दिखाता है कि कैसे Word को markdown के रूप में सहेजा जाए और समीकरणों को LaTeX में केवल तीन चरणों में निर्यात किया जाए।
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

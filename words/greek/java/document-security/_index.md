@@ -7,7 +7,14 @@
 "weight": 17
 ---
 
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
+
 # Ασφάλεια Εγγράφων
+
 
 Η διασφάλιση της ασφάλειας των εγγράφων είναι ύψιστης σημασίας στην επεξεργασία κειμένου και εγγράφων. Το Aspose.Words για Java προσφέρει ολοκληρωμένα μαθήματα ασφάλειας εγγράφων, που καλύπτουν διάφορες πτυχές της προστασίας των εγγράφων. Οι προγραμματιστές θα μάθουν πώς να εφαρμόζουν ισχυρά μέτρα ασφαλείας για την προστασία ευαίσθητων πληροφοριών και την αποτροπή μη εξουσιοδοτημένης πρόσβασης.
 
@@ -51,4 +58,16 @@
 ### [Πώς να υπογράψετε αρχεία docx σε Java – βήμα‑βήμα οδηγός](./how-to-sign-docx-in-java-step-by-step-guide/)
 Μάθετε πώς να προσθέσετε ψηφιακές υπογραφές σε αρχεία docx με Aspose.Words για Java, βήμα‑βήμα με παραδείγματα κώδικα.
 ### [Πώς να προσθέσετε ψηφιακή υπογραφή σε έγγραφο Word](./how-to-add-a-digital-signature-to-a-word-document/)
-Μάθετε πώς να προσθέσετε ψηφιακή υπογραφή σε έγγραφο Word χρησιμοποιώντας το Aspose.Words για Java.
+Μάθετε πώς να προσθέσετε ψηφιακή υπογραφή σε έγγραφα Word χρησιμοποιώντας το Aspose.Words για Java.
+### [Πώς να υπογράψετε ένα έγγραφο Word με πιστοποιητικό σε Java](./how-to-sign-a-word-document-with-a-certificate-in-java/)
+Μάθετε πώς να υπογράψετε έγγραφο Word σε Java χρησιμοποιώντας πιστοποιητικό, βήμα‑βήμα με παραδείγματα κώδικα.
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}

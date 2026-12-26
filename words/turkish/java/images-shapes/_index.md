@@ -1,9 +1,15 @@
 ---
 "description": "Java uygulamalarınızı Aspose.Words'ün resim ve şekillerle ilgili eğitimleriyle geliştirin. Profesyonel düzeyde çıktılar için görsel öğeleri belgelere sorunsuz bir şekilde entegre etmeyi öğrenin."
-"title": "Aspose.Words Java: Resimler ve Şekiller Eğitimleri | Belgelerinizi Ustalaştırın"
+"title": "Aspose.Words Java&#58; Resimler ve Şekiller Eğitimleri | Belgelerinizi Ustalaştırın"
 "url": "/tr/java/images-shapes/"
 "weight": 6
 ---
+
+{{< blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/pf/main-container >}}
+
+{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose.Words Java için Görüntüler ve Şekiller Eğitimleri
 
@@ -24,15 +30,20 @@ Belge işleme alanında, görsel olarak çekici ve bilgilendirici içerik oluşt
 
 ### [How to group shapes in Word and set their dimensions programmatically](./how-to-group-shapes-in-word-and-set-their-dimensions-program/)
 
+
 ### [How to use Aspose to insert image and hide it in a Word document](./how-to-use-aspose-to-insert-image-and-hide-it-in-a-word-docu/)
 
+
 ### [How to create blank Word document and group multiple shapes](./how-to-create-blank-word-document-and-group-multiple-shapes/)
+
 
 ### [How to hide shape in a Word document using Java](./how-to-hide-shape-in-a-word-document-using-java/)
 
 ### [Aspose.Words kullanarak Word'de şekli gizleme](./how-to-hide-shape-in-word-using-aspose-words/)
 
+
 ### [How to group shapes in Word with C# and DocumentBuilder](./how-to-group-shapes-in-word-with-c-and-documentbuilder/)
+
 
 ### [Aspose.Words Geri Aramaları ile Java'da Özel Sayfa ve Resim Kaydetme](./aspose-words-java-callback-custom-savings/)
 Aspose.Words Java için bir kod eğitimi
@@ -173,6 +184,11 @@ Java kullanarak programlı bir şekilde Word belgesine şekil eklemeyi öğrenin
 
 ### [Aspose.Words for Java ile Word belgelerine şekil ekleme](./how-to-add-shape-to-word-documents-with-aspose-words-for-jav/)
 
+### [Java ile Word'de Dikdörtgen Şekil Oluşturma ve Şekilleri Gruplama](./create-rectangle-shape-and-group-shapes-in-word-with-java/)
+Java ile Word belgelerinde dikdörtgen şekil oluşturup, şekilleri gruplayarak yönetmeyi öğrenin.
+
+### [Java ile docx dosyasına resim ekleyin ve Word'de şekli gizleyin](./insert-image-into-docx-and-hide-shape-in-word-with-java/)
+
 ## Ek Kaynaklar
 
 ### [Gizli elips şekliyle boş bir Word belgesi oluşturma](./create-a-blank-word-document-with-a-hidden-ellipse-shape/)
@@ -214,3 +230,13 @@ C#'ta Word'te özel şekilleri kullanarak dikdörtgen şekli eklemeyi, birden fa
 - [Aspose.Words Forum](https://forum.aspose.com/c/words/8)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+
+{{< /blocks/products/pf/main-container >}}
+
+{{< /blocks/products/pf/main-wrap-class >}}
+
+
+{{< blocks/products/products-backtop-button >}}
