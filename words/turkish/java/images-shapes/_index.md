@@ -1,6 +1,6 @@
 ---
 "description": "Java uygulamalarınızı Aspose.Words'ün resim ve şekillerle ilgili eğitimleriyle geliştirin. Profesyonel düzeyde çıktılar için görsel öğeleri belgelere sorunsuz bir şekilde entegre etmeyi öğrenin."
-"title": "Aspose.Words Java&#58; Resimler ve Şekiller Eğitimleri | Belgelerinizi Ustalaştırın"
+"title": "Aspose.Words Java: Resimler ve Şekiller Eğitimleri | Belgelerinizi Ustalaştırın"
 "url": "/tr/java/images-shapes/"
 "weight": 6
 ---

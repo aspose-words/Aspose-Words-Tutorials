@@ -1,6 +1,6 @@
 ---
 "description": "Aspose.Words의 이미지 및 도형 튜토리얼로 Java 애플리케이션을 더욱 풍성하게 만들어 보세요. 시각적 요소를 문서에 완벽하게 통합하여 전문가 수준의 결과물을 만들어내는 방법을 배워보세요."
-"title": "Aspose.Words Java&#58; 이미지 및 도형 튜토리얼 | 문서 마스터하기"
+"title": "Aspose.Words Java: 이미지 및 도형 튜토리얼 | 문서 마스터하기"
 "url": "/ko/java/images-shapes/"
 "weight": 6
 ---

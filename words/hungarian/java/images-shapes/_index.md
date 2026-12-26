@@ -1,6 +1,6 @@
 ---
 "description": "Fejleszd Java-alkalmazásaidat az Aspose.Words képekkel és alakzatokkal foglalkozó oktatóanyagaival. Tanuld meg, hogyan integrálhatsz zökkenőmentesen vizuális elemeket a dokumentumokba professzionális minőségű kimenet érdekében."
-"title": "Aspose.Words Java&#58; Képek és alakzatok oktatóanyagai | Sajátítsd el a dokumentációdat"
+"title": "Aspose.Words Java: Képek és alakzatok oktatóanyagai | Sajátítsd el a dokumentációdat"
 "url": "/hu/java/images-shapes/"
 "weight": 6
 ---

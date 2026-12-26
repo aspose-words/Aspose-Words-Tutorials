@@ -1,6 +1,6 @@
 ---
 "description": "Cải thiện ứng dụng Java của bạn với hướng dẫn về hình ảnh và hình khối của Aspose.Words. Học cách tích hợp liền mạch các thành phần trực quan vào tài liệu để có đầu ra chuyên nghiệp."
-"title": "Aspose.Words Java&#58; Hướng dẫn về hình ảnh và hình dạng | Làm chủ tài liệu của bạn"
+"title": "Aspose.Words Java: Hướng dẫn về hình ảnh và hình dạng | Làm chủ tài liệu của bạn"
 "url": "/vi/java/images-shapes/"
 "weight": 6
 ---

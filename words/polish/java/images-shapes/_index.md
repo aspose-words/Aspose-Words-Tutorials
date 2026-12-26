@@ -1,6 +1,6 @@
 ---
 "description": "Ulepsz swoje aplikacje Java dzięki samouczkom Aspose.Words dotyczącym obrazów i kształtów. Naucz się bezproblemowo integrować elementy wizualne z dokumentami, aby uzyskać wyniki klasy profesjonalnej."
-"title": "Aspose.Words Java&#58; samouczki dotyczące obrazów i kształtów | Opanuj swoje dokumenty"
+"title": "Aspose.Words Java: samouczki dotyczące obrazów i kształtów | Opanuj swoje dokumenty"
 "url": "/pl/java/images-shapes/"
 "weight": 6
 ---
