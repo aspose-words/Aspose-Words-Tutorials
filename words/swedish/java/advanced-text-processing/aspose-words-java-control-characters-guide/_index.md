@@ -271,21 +271,20 @@ Lägg till Maven‑ eller Gradle‑beroendet, skaffa en licens och initiera den 
 **Q: Kan kontrolltecken hantera flerkolumnslayouter?**  
 Ja—använd `ControlChar.COLUMN_BREAK` för att effektivt hantera text över flera kolumner.
 
-## Vanliga frågor
 **Q: Hur infogar jag ett icke‑brytande mellanslag i Java utan Aspose?**  
-A: Använd Unicode‑escape `"\u00A0"` eller `Character.toString('\u00A0')` i dina strängliteral.
+Använd Unicode‑escape `"\u00A0"` eller `Character.toString('\u00A0')` i dina strängliteral.
 
 **Q: Finns det någon prestandapåverkan när man infogar många kontrolltecken?**  
-A: Påverkan är minimal, men batch‑infogning och att undvika upprepade dokument‑sparningar förbättrar prestandan.
+Påverkan är minimal, men batch‑infogning och att undvika upprepade dokument‑sparningar förbättrar prestandan.
 
 **Q: Kan jag använda samma kod på .NET med Aspose.Words?**  
-A: Ja—Aspose.Words tillhandahåller motsvarande API:er för .NET; ersätt Java‑klasserna med deras .NET‑motsvarigheter.
+Ja—Aspose.Words tillhandahåller motsvarande API:er för .NET; ersätt Java‑klasserna med deras .NET‑motsvarigheter.
 
 **Q: Vilken version av Aspose.Words krävs för exemplen?**  
-A: Koden fungerar med version 25.3 och senare.
+Koden fungerar med version 25.3 och senare.
 
 **Q: Var kan jag hitta fler exempel på användning av kontrolltecken?**  
-A: Besök Aspose.Words‑dokumentationen och den officiella API‑referensen för ytterligare kodsnuttar.
+Besök Aspose.Words‑dokumentationen och den officiella API‑referensen för ytterligare kodsnuttar.
 
 ---
 

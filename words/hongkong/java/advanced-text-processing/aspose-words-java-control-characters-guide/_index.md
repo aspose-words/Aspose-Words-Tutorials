@@ -274,8 +274,6 @@ A: 加入 Maven 或 Gradle 相依性，取得授權，並依「授權取得」�
 **Q: 控制字元能處理多欄版面嗎？**  
 A: 能——使用 `ControlChar.COLUMN_BREAK` 即可有效管理多欄文字。
 
-## 常見問題
-
 **Q: 如何在不使用 Aspose 的情況下於 Java 插入不換行空格？**  
 A: 使用 Unicode 跳脫 `"\u00A0"` 或 `Character.toString('\u00A0')` 於字串中。
 

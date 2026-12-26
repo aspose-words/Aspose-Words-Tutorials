@@ -277,21 +277,20 @@ Maven veya Gradle bağımlılığını ekleyin, bir lisans edinin ve “Lisans e
 **S: Kontrol karakterleri çok sütunlu düzenleri yönetebilir mi?**  
 Evet—metni birden fazla sütun arasında etkili bir şekilde yönetmek için `ControlChar.COLUMN_BREAK` kullanın.
 
-## Sıkça Sorulan Sorular
 **S: Aspose kullanmadan Java'da boşluk olmayan boşluk nasıl eklenir?**  
-C: Dize sabitlerinizde Unicode kaçışını `"\u00A0"` veya `Character.toString('\u00A0')` kullanın.
+Dize sabitlerinizde Unicode kaçışını `"\u00A0"` veya `Character.toString('\u00A0')` kullanın.
 
 **S: Çok sayıda kontrol karakteri eklerken performans etkisi var mı?**  
-C: Etki çok azdır, ancak toplu ekleme ve belge kaydetmelerini tekrarlamaktan kaçınmak performansı artırır.
+Etki çok azdır, ancak toplu ekleme ve belge kaydetmelerini tekrarlamaktan kaçınmak performansı artırır.
 
 **S: Aynı kodu .NET'te Aspose.Words ile kullanabilir miyim?**  
-C: Evet—Aspose.Words .NET için eşdeğer API'ler sunar; Java sınıflarını .NET karşılıklarıyla değiştirin.
+Evet—Aspose.Words .NET için eşdeğer API'ler sunar; Java sınıflarını .NET karşılıklarıyla değiştirin.
 
 **S: Örnekler için hangi Aspose.Words sürümü gereklidir?**  
-C: Kod, sürüm 25.3 ve sonrasıyla çalışır.
+Kod, sürüm 25.3 ve sonrasıyla çalışır.
 
 **S: Kontrol karakteri kullanımına dair daha fazla örnek nerede bulunabilir?**  
-C: Ek kod parçacıkları için Aspose.Words belgelerine ve resmi API referansına göz atın.
+Ek kod parçacıkları için Aspose.Words belgelerine ve resmi API referansına göz atın.
 
 ---
 

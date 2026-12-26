@@ -268,8 +268,6 @@ A: Maven 또는 Gradle 의존성을 추가하고, 라이선스를 획득한 뒤,
 **Q: 제어 문자는 다중 열 레이아웃을 처리할 수 있나요?**  
 A: 예—`ControlChar.COLUMN_BREAK`를 사용하면 텍스트를 여러 열에 효과적으로 배치할 수 있습니다.
 
-## 자주 묻는 질문
-
 **Q: Aspose 없이 Java에서 비공백을 삽입하려면 어떻게 하나요?**  
 A: 문자열 리터럴에서 Unicode 이스케이프 `"\u00A0"` 또는 `Character.toString('\u00A0')`를 사용합니다.
 

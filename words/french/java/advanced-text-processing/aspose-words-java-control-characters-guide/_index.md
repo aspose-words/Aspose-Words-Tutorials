@@ -273,21 +273,20 @@ Ajoutez la dépendance Maven ou Gradle, obtenez une licence et initialisez‑la 
 **Q : Les caractères de contrôle peuvent‑ils gérer les mises en page multi‑colonnes ?**  
 Oui — utilisez `ControlChar.COLUMN_BREAK` pour gérer efficacement le texte sur plusieurs colonnes.
 
-## Questions fréquemment posées
-**Q : Comment insérer un espace insécable en Java sans Aspose ?**  
-R : Utilisez l’échappement Unicode `"\u00A0"` ou `Character.toString('\u00A0')` dans vos littéraux de chaîne.
+**Q: Comment insérer un espace insécable en Java sans Aspose ?**  
+Utilisez l’échappement Unicode `"\u00A0"` ou `Character.toString('\u00A0')` dans vos littéraux de chaîne.
 
-**Q : Y a‑t‑il un impact sur les performances lors de l’insertion de nombreux caractères de contrôle ?**  
-R : L’impact est minime, mais l’insertion par lots et l’évitement de sauvegardes répétées du document améliorent les performances.
+**Q: Y a‑t‑il un impact sur les performances lors de l’insertion de nombreux caractères de contrôle ?**  
+L’impact est minime, mais l’insertion par lots et l’évitement de sauvegardes répétées du document améliorent les performances.
 
-**Q : Puis‑je utiliser le même code sur .NET avec Aspose.Words ?**  
-R : Oui — Aspose.Words fournit des API équivalentes pour .NET ; remplacez les classes Java par leurs homologues .NET.
+**Q: Puis‑je utiliser le même code sur .NET avec Aspose.Words ?**  
+Oui — Aspose.Words fournit des API équivalentes pour .NET ; remplacez les classes Java par leurs homologues .NET.
 
-**Q : Quelle version d’Aspose.Words est requise pour les exemples ?**  
-R : Le code fonctionne avec la version 25.3 et ultérieure.
+**Q: Quelle version d’Aspose.Words est requise pour les exemples ?**  
+Le code fonctionne avec la version 25.3 et ultérieure.
 
-**Q : Où puis‑je trouver plus d’exemples d’utilisation des caractères de contrôle ?**  
-R : Consultez la documentation d’Aspose.Words et la référence officielle de l’API pour des extraits supplémentaires.
+**Q: Où puis‑je trouver plus d’exemples d’utilisation des caractères de contrôle ?**  
+Consultez la documentation d’Aspose.Words et la référence officielle de l’API pour des extraits supplémentaires.
 
 ---
 

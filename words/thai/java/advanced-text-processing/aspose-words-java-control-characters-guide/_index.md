@@ -273,7 +273,6 @@ A: เพิ่ม dependency ของ Maven หรือ Gradle, รับล�
 **Q: อักขระควบคุมสามารถจัดการเลย์เอาต์หลายคอลัมน์ได้หรือไม่?**  
 A: ได้ — ใช้ `ControlChar.COLUMN_BREAK` เพื่อจัดการข้อความในหลายคอลัมน์อย่างมีประสิทธิภาพ  
 
-## Frequently asked questions
 **Q: ฉันจะแทรก non breaking space ใน Java โดยไม่ใช้ Aspose อย่างไร?**  
 A: ใช้ Unicode escape `"\u00A0"` หรือ `Character.toString('\u00A0')` ในสตริงของคุณ  
 

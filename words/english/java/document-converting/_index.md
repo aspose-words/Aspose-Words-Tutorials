@@ -155,12 +155,6 @@ Learn how to convert Markdown files to DOCX using Aspose.Words for Java with a c
 ### [How to convert docx to markdown using Aspose.Words for Java](./how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
 Learn how to convert DOCX files to Markdown format with Aspose.Words for Java in a few simple steps.
 
-## Frequently Asked Questions
-### [Convert DOCX to PDF in Java – Simple Low‑Code Guide](convert-docx-to-pdf-in-java-simple-low-code-guide/)
-A quick low‑code guide to convert DOCX files to PDF in Java using Aspose.Words, with minimal setup and code.
-### [Save Word as Markdown – Complete Java Guide (2026)](save-word-as-markdown-complete-java-guide-2026/)
-Learn how to convert Word documents to Markdown format using Aspose.Words for Java with detailed code examples and best practices.
-
 ## Frequently asked questions
 
 **Q:** *Can I convert password‑protected Word files to PDF?*  
@@ -177,6 +171,11 @@ Learn how to convert Word documents to Markdown format using Aspose.Words for Ja
 
 **Q:** *Is there a limit on the size of documents I can convert?*  
 **A:** No hard limit, but very large files may require more memory; consider streaming or processing in chunks for massive workloads.
+
+### [Convert DOCX to PDF in Java – Simple Low‑Code Guide](convert-docx-to-pdf-in-java-simple-low-code-guide/)
+A quick low‑code guide to convert DOCX files to PDF in Java using Aspose.Words, with minimal setup and code.
+### [Save Word as Markdown – Complete Java Guide (2026)](save-word-as-markdown-complete-java-guide-2026/)
+Learn how to convert Word documents to Markdown format using Aspose.Words for Java with detailed code examples and best practices.
 
 ---
 

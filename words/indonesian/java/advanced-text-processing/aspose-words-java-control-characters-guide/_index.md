@@ -272,22 +272,20 @@ Tambahkan dependensi Maven atau Gradle, dapatkan lisensi, dan inisialisasi seper
 **Q: Bisakah karakter kontrol menangani tata letak multi‑kolom?**  
 Ya—gunakan `ControlChar.COLUMN_BREAK` untuk mengelola teks di beberapa kolom secara efektif.
 
-## Pertanyaan yang Sering Diajukan
-
 **Q: Bagaimana cara menyisipkan non breaking space di Java tanpa Aspose?**  
-A: Gunakan escape Unicode `"\u00A0"` atau `Character.toString('\u00A0')` dalam literal string Anda.
+Gunakan escape Unicode `"\u00A0"` atau `Character.toString('\u00A0')` dalam literal string Anda.
 
 **Q: Apakah ada dampak kinerja saat menyisipkan banyak karakter kontrol?**  
-A: Dampaknya minimal, tetapi penyisipan batch dan menghindari penyimpanan dokumen berulang meningkatkan kinerja.
+Dampaknya minimal, tetapi penyisipan batch dan menghindari penyimpanan dokumen berulang meningkatkan kinerja.
 
 **Q: Bisakah saya menggunakan kode yang sama di .NET dengan Aspose.Words?**  
-A: Ya—Aspose.Words menyediakan API setara untuk .NET; ganti kelas Java dengan padanan .NET mereka.
+Ya—Aspose.Words menyediakan API setara untuk .NET; ganti kelas Java dengan padanan .NET mereka.
 
 **Q: Versi Aspose.Words apa yang diperlukan untuk contoh ini?**  
-A: Kode berfungsi dengan versi 25.3 dan yang lebih baru.
+Kode berfungsi dengan versi 25.3 dan yang lebih baru.
 
 **Q: Di mana saya dapat menemukan lebih banyak contoh penggunaan karakter kontrol?**  
-A: Kunjungi dokumentasi Aspose.Words dan referensi API resmi untuk potongan kode tambahan.
+Kunjungi dokumentasi Aspose.Words dan referensi API resmi untuk potongan kode tambahan.
 
 ---
 

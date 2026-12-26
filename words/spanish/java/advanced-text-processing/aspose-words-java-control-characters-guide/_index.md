@@ -272,8 +272,6 @@ A: Agrega la dependencia Maven o Gradle, obtén una licencia e inicialízala com
 **Q: ¿Pueden los caracteres de control manejar diseños de múltiples columnas?**  
 A: Sí—usa `ControlChar.COLUMN_BREAK` para gestionar el texto a través de varias columnas de manera eficaz.
 
-## Preguntas frecuentes
-
 **Q: ¿Cómo inserto un espacio de no separación en Java sin Aspose?**  
 A: Usa la secuencia Unicode `"\u00A0"` o `Character.toString('\u00A0')` en tus literales de cadena.
 

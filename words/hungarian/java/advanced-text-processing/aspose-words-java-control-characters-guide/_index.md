@@ -279,22 +279,20 @@ Adja hozzá a Maven vagy Gradle függőséget, szerezzen be licencet, és inicia
 **Q: Kezelhetők a többoszlopos elrendezések vezérlőkarakterekkel?**  
 Igen—használja a `ControlChar.COLUMN_BREAK`‑t a szöveg több oszlopban való hatékony kezeléséhez.
 
-## Gyakran ismételt kérdések
-
 **Q: Hogyan szúrjak be nem‑törő szóközt Java‑ban Aspose nélkül?**  
-A: Használja a Unicode escape‑et `"\u00A0"` vagy a `Character.toString('\u00A0')` kifejezést a karakterliterálokban.
+Használja a Unicode escape‑et `"\u00A0"` vagy a `Character.toString('\u00A0')` kifejezést a karakterliterálokban.
 
 **Q: Van teljesítménybeli hatása a sok vezérlőkarakter beszúrásának?**  
-A: A hatás minimális, de a kötegelt beszúrás és a dokumentumok többszöri mentésének elkerülése javítja a teljesítményt.
+A hatás minimális, de a kötegelt beszúrás és a dokumentumok többszöri mentésének elkerülése javítja a teljesítményt.
 
 **Q: Használhatom ugyanazt a kódot .NET‑en az Aspose.Words‑szal?**  
-A: Igen—az Aspose.Words ekvivalens API‑kat biztosít .NET‑hez; cserélje ki a Java osztályokat a .NET megfelelőikre.
+Igen—az Aspose.Words ekvivalens API‑kat biztosít .NET‑hez; cserélje ki a Java osztályokat a .NET megfelelőikre.
 
 **Q: Mely Aspose.Words verzió szükséges a példákhoz?**  
-A: A kód a 25.3‑as és újabb verziókkal működik.
+A kód a 25.3‑as és újabb verziókkal működik.
 
 **Q: Hol találok további példákat a vezérlőkarakterek használatára?**  
-A: Látogassa meg az Aspose.Words dokumentációt és a hivatalos API‑referenciát további kódrészletekért.
+Látogassa meg az Aspose.Words dokumentációt és a hivatalos API‑referenciát további kódrészletekért.
 
 ---
 

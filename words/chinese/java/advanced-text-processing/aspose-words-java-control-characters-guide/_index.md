@@ -274,8 +274,6 @@ A: 添加 Maven 或 Gradle 依赖，获取许可证，并按照“许可证获�
 **Q: 控制字符能处理多列布局吗？**  
 A: 可以——使用 `ControlChar.COLUMN_BREAK` 可有效管理多列文本布局。
 
-## 常见问答
-
 **Q: 如何在不使用 Aspose 的情况下在 Java 中插入非换行空格？**  
 A: 使用 Unicode 转义 `"\u00A0"` 或 `Character.toString('\u00A0')` 放入字符串字面量中。
 

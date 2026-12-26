@@ -273,21 +273,20 @@ Adicione a dependência Maven ou Gradle, obtenha uma licença e inicialize-a con
 **Q: Os caracteres de controle podem lidar com layouts de múltiplas colunas?**  
 Sim—use `ControlChar.COLUMN_BREAK` para gerenciar texto em várias colunas de forma eficaz.
 
-## Perguntas frequentes
 **Q: Como inserir um espaço não separável em Java sem Aspose?**  
-A: Use a sequência Unicode `"\u00A0"` ou `Character.toString('\u00A0')` em seus literais de string.
+Use a sequência Unicode `"\u00A0"` ou `Character.toString('\u00A0')` em seus literais de string.
 
 **Q: Há impacto de desempenho ao inserir muitos caracteres de controle?**  
-A: O impacto é mínimo, mas inserir em lote e evitar salvamentos repetidos do documento melhora o desempenho.
+O impacto é mínimo, mas inserir em lote e evitar salvamentos repetidos do documento melhora o desempenho.
 
 **Q: Posso usar o mesmo código no .NET com Aspose.Words?**  
-A: Sim—Aspose.Words fornece APIs equivalentes para .NET; substitua as classes Java por suas contrapartes .NET.
+Sim—Aspose.Words fornece APIs equivalentes para .NET; substitua as classes Java por suas contrapartes .NET.
 
 **Q: Qual versão do Aspose.Words é necessária para os exemplos?**  
-A: O código funciona com a versão 25.3 ou posterior.
+O código funciona com a versão 25.3 ou posterior.
 
 **Q: Onde posso encontrar mais exemplos de uso de caracteres de controle?**  
-A: Visite a documentação do Aspose.Words e a referência oficial da API para trechos adicionais.
+Visite a documentação do Aspose.Words e a referência oficial da API para trechos adicionais.
 
 **Última atualização:** 2026-12-22  
 **Testado com:** Aspose.Words 25.3 for Java  

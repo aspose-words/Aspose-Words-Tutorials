@@ -278,22 +278,20 @@ Add the Maven or Gradle dependency, obtain a license, and initialize it as shown
 **Q: Can control characters handle multi‑column layouts?**  
 Yes—use `ControlChar.COLUMN_BREAK` to manage text across multiple columns effectively.
 
-## Najczęściej zadawane pytania
-
 **Q: How do I insert a non breaking space in Java without Aspose?**  
-A: Use the Unicode escape `"\u00A0"` or `Character.toString('\u00A0')` in your string literals.
+Use the Unicode escape `"\u00A0"` or `Character.toString('\u00A0')` in your string literals.
 
 **Q: Is there a performance impact when inserting many control characters?**  
-A: The impact is minimal, but batching insertions and avoiding repeated document saves improves performance.
+The impact is minimal, but batching insertions and avoiding repeated document saves improves performance.
 
 **Q: Can I use the same code on .NET with Aspose.Words?**  
-A: Yes—Aspose.Words provides equivalent APIs for .NET; replace Java classes with their .NET counterparts.
+Yes—Aspose.Words provides equivalent APIs for .NET; replace Java classes with their .NET counterparts.
 
 **Q: What version of Aspose.Words is required for the examples?**  
-A: The code works with version 25.3 and later.
+The code works with version 25.3 and later.
 
 **Q: Where can I find more examples of control character usage?**  
-A: Visit the Aspose.Words documentation and the official API reference for additional snippets.
+Visit the Aspose.Words documentation and the official API reference for additional snippets.
 
 ---
 

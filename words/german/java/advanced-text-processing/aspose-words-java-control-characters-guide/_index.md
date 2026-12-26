@@ -279,22 +279,20 @@ Fügen Sie die Maven‑ oder Gradle‑Abhängigkeit hinzu, erhalten Sie eine Liz
 **F: Können Steuerzeichen mehrspaltige Layouts handhaben?**  
 Ja – verwenden Sie `ControlChar.COLUMN_BREAK`, um Text über mehrere Spalten hinweg effektiv zu verwalten.
 
-## Häufig gestellte Fragen
-
 **F: Wie füge ich ein geschütztes Leerzeichen in Java ohne Aspose ein?**  
-A: Verwenden Sie das Unicode‑Escape `"\u00A0"` oder `Character.toString('\u00A0')` in Ihren String‑Literalen.
+Verwenden Sie das Unicode‑Escape `"\u00A0"` oder `Character.toString('\u00A0')` in Ihren String‑Literalen.
 
 **F: Gibt es einen Performance‑Einfluss beim Einfügen vieler Steuerzeichen?**  
-A: Der Einfluss ist minimal, aber das Stapel‑Einfügen und das Vermeiden wiederholter Dokument‑Saves verbessert die Leistung.
+Der Einfluss ist minimal, aber das Stapel‑Einfügen und das Vermeiden wiederholter Dokument‑Saves verbessert die Leistung.
 
 **F: Kann ich denselben Code in .NET mit Aspose.Words verwenden?**  
-A: Ja – Aspose.Words bietet äquivalente APIs für .NET; ersetzen Sie die Java‑Klassen durch die entsprechenden .NET‑Gegenstücke.
+Ja – Aspose.Words bietet äquivalente APIs für .NET; ersetzen Sie die Java‑Klassen durch die entsprechenden .NET‑Gegenstücke.
 
 **F: Welche Version von Aspose.Words wird für die Beispiele benötigt?**  
-A: Der Code funktioniert mit Version 25.3 und später.
+Der Code funktioniert mit Version 25.3 und später.
 
 **F: Wo finde ich weitere Beispiele zur Verwendung von Steuerzeichen?**  
-A: Besuchen Sie die Aspose.Words‑Dokumentation und das offizielle API‑Referenzhandbuch für zusätzliche Snippets.
+Besuchen Sie die Aspose.Words‑Dokumentation und das offizielle API‑Referenzhandbuch für zusätzliche Snippets.
 
 ---
 
