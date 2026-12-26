@@ -37,6 +37,7 @@ doc.save("Output.docx");
 ```java
 // Insert an image into a Word document using Aspose.Words for Java
 import com.aspose.words.*;
+```
 
 ### [How to insert ellipse and rectangle shapes inside a group shape with Aspose.Words]({{< relref "./how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/" >}})
 
