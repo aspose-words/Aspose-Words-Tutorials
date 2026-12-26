@@ -257,14 +257,17 @@ Si el archivo está más allá de la ayuda, verás algo como:
 
 ## Preguntas frecuentes
 
-**P: ¿Esto funciona con archivos `.doc` (binarios)?**  
-**R: Sí. La misma clase `LoadOptions` se aplica a los formatos Word más antiguos. Simplemente cambia la extensión del archivo en el constructor `Document`.**
+**¿Esto funciona con archivos `.doc` (binarios)?**
 
-**P: ¿Puedo recuperar un documento que solo se subió parcialmente?**  
-**R: A menudo, sí. El motor de recuperación puede reconstruir partes faltantes, pero el resultado puede carecer de algún contenido (p. ej., imágenes faltantes). Prueba primero con una copia.**
+**Sí. La misma clase `LoadOptions` se aplica a los formatos Word más antiguos. Simplemente cambia la extensión del archivo en el constructor `Document`.**
 
-**P: ¿Es `PRECISION` más lento que `RECOVERY`?**  
-**R: Normalmente 2‑3× más lento en archivos grandes, pero la diferencia suele medirse en segundos, no en minutos. Realiza pruebas de rendimiento si la velocidad es crítica.**
+**¿Puedo recuperar un documento que solo se subió parcialmente?**
+
+**A menudo, sí. El motor de recuperación puede reconstruir partes faltantes, pero el resultado puede carecer de algún contenido (p. ej., imágenes faltantes). Prueba primero con una copia.**
+
+**¿Es `PRECISION` más lento que `RECOVERY`?**
+
+**Normalmente 2‑3× más lento en archivos grandes, pero la diferencia suele medirse en segundos, no en minutos. Realiza pruebas de rendimiento si la velocidad es crítica.**
 
 ---
 

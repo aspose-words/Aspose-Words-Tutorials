@@ -165,17 +165,21 @@ Ces variantes démontrent la flexibilité de **comment styliser le diagramme cir
 
 ## Questions fréquentes
 
-**Q : Cette fonctionnalité fonctionne-t-elle avec .NET Core ?**  
-**R : Oui. Aspose.Words pour .NET est compatible avec .NET Core, .NET 5, .NET 6 et les versions ultérieures. Il suffit de référencer le même package NuGet.**
+**Cette fonctionnalité fonctionne-t-elle avec .NET Core ?**
 
-**Q : Et si j'ai besoin d'un graphique en anneau au lieu d'un diagramme circulaire ?**  
-**R : Remplacez `ChartType.Pie` par `ChartType.Doughnut`. Les mêmes API de style (`Explosion`, `ForeColor`) s'appliquent.**
+**Oui. Aspose.Words pour .NET est compatible avec .NET Core, .NET 5, .NET 6 et les versions ultérieures. Il suffit de référencer le même package NuGet.**
 
-**Q : Puis-je insérer le graphique dans un document existant ?**  
-**R : Ouvrez le fichier existant avec `new Document("Existing.docx")`, créez un `DocumentBuilder` pour ce document, et appelez `InsertChart` à la position du curseur souhaitée.**
+**Et si j'ai besoin d'un graphique en anneau au lieu d'un diagramme circulaire ?**
 
-**Q : Comment gérer de grands ensembles de données ?**  
-**R : Les diagrammes circulaires conviennent mieux à un nombre limité de catégories (généralement < 10). Pour de nombreuses catégories, envisagez plutôt un graphique à barres ou à colonnes.**
+**Remplacez `ChartType.Pie` par `ChartType.Doughnut`. Les mêmes API de style (`Explosion`, `ForeColor`) s'appliquent.**
+
+**Puis-je insérer le graphique dans un document existant ?**
+
+**Ouvrez le fichier existant avec `new Document("Existing.docx")`, créez un `DocumentBuilder` pour ce document, et appelez `InsertChart` à la position du curseur souhaitée.**
+
+**Comment gérer de grands ensembles de données ?**
+
+**Les diagrammes circulaires conviennent mieux à un nombre limité de catégories (généralement < 10). Pour de nombreuses catégories, envisagez plutôt un graphique à barres ou à colonnes.**
 
 ## Récapitulatif du code source complet
 

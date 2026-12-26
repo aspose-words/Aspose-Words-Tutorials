@@ -110,16 +110,22 @@ Du har nu bemästrat konsten att spåra revisioner av inline-noder med hjälp av
 - Experimentera med olika dokumenttyper för att se hur revisionsspårning fungerar.
 - Utforska integrationsmöjligheter med andra system som CMS eller dokumenthanteringsverktyg.
 ## FAQ-sektion
-**1. Hur hanterar jag dokument utan spårade ändringar med den här metoden?**
-   - Se till att "Spåra ändringar" är aktiverat i Word innan du bearbetar dokumentet med Aspose.Words.
-**2. Kan jag automatisera godkännandet/avvisningen av revisioner programmatiskt?**
-   - Ja, Aspose.Words låter dig acceptera eller avvisa ändringar med hjälp av dess API-metoder.
-**3. Vad ska jag göra om en revisionstyp inte upptäcks som förväntat?**
-   - Kontrollera att din dokumentstruktur matchar vad som förväntas i din kod och justera påståendena därefter.
-**4. Är den här metoden kompatibel med andra Python-bibliotek för ordbehandling?**
-   - Även om Aspose.Words erbjuder omfattande funktioner kan integration kräva ytterligare hantering när den används tillsammans med andra bibliotek.
-**5. Hur kan jag optimera prestandan när jag arbetar med stora dokument?**
-   - Överväg att optimera minnesanvändningen genom att dela upp dokumentoperationer eller använda Asposes inbyggda inställningar.
+
+**1. Hur hanterar jag dokument utan spårade ändringar med den här metoden?**  
+Se till att "Spåra ändringar" är aktiverat i Word innan du bearbetar dokumentet med Aspose.Words.
+
+**2. Kan jag automatisera godkännandet/avvisningen av revisioner programmatiskt?**  
+Ja, Aspose.Words låter dig acceptera eller avvisa ändringar med hjälp av dess API-metoder.
+
+**3. Vad ska jag göra om en revisionstyp inte upptäcks som förväntat?**  
+Kontrollera att din dokumentstruktur matchar vad som förväntas i din kod och justera påståendena därefter.
+
+**4. Är den här metoden kompatibel med andra Python-bibliotek för ordbehandling?**  
+Även om Aspose.Words erbjuder omfattande funktioner kan integration kräva ytterligare hantering när den används tillsammans med andra bibliotek.
+
+**5. Hur kan jag optimera prestandan när jag arbetar med stora dokument?**  
+Överväg att optimera minnesanvändningen genom att dela upp dokumentoperationer eller använda Asposes inbyggda inställningar.
+
 ## Resurser
 - [Aspose.Words för Python-dokumentation](https://reference.aspose.com/words/python-net/)
 - [Ladda ner Aspose.Words för Python](https://releases.aspose.com/words/python/)

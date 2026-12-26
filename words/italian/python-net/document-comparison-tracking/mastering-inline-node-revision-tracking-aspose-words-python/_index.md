@@ -110,16 +110,22 @@ Ora hai imparato a tracciare le revisioni dei nodi inline utilizzando Aspose.Wor
 - Sperimenta diversi tipi di documenti per vedere come si comporta il monitoraggio delle revisioni.
 - Esplora le possibilità di integrazione con altri sistemi come CMS o strumenti di gestione dei documenti.
 ## Sezione FAQ
-**1. Come posso gestire i documenti senza modifiche tracciate utilizzando questo metodo?**
-   - Prima di elaborare il documento con Aspose.Words, assicurati che la funzione "Revisioni" sia abilitata in Word.
-**2. Posso automatizzare l'accettazione/rifiuto delle revisioni a livello di programmazione?**
-   - Sì, Aspose.Words consente di accettare o rifiutare le modifiche utilizzando i suoi metodi API.
-**3. Cosa devo fare se un tipo di revisione non viene rilevato come previsto?**
-   - Verifica che la struttura del tuo documento corrisponda a quanto previsto nel tuo codice e modifica di conseguenza le asserzioni.
-**4. Questo metodo è compatibile con altre librerie Python per l'elaborazione di testi?**
-   - Sebbene Aspose.Words offra funzionalità estese, l'integrazione potrebbe richiedere una gestione aggiuntiva se utilizzata insieme ad altre librerie.
-**5. Come posso ottimizzare le prestazioni quando lavoro con documenti di grandi dimensioni?**
-   - Si consiglia di ottimizzare l'utilizzo della memoria suddividendo le operazioni sui documenti o utilizzando le impostazioni integrate di Aspose.
+
+**1. Come posso gestire i documenti senza modifiche tracciate utilizzando questo metodo?**  
+Prima di elaborare il documento con Aspose.Words, assicurati che la funzione "Revisioni" sia abilitata in Word.
+
+**2. Posso automatizzare l'accettazione/rifiuto delle revisioni a livello di programmazione?**  
+Sì, Aspose.Words consente di accettare o rifiutare le modifiche utilizzando i suoi metodi API.
+
+**3. Cosa devo fare se un tipo di revisione non viene rilevato come previsto?**  
+Verifica che la struttura del tuo documento corrisponda a quanto previsto nel tuo codice e modifica di conseguenza le asserzioni.
+
+**4. Questo metodo è compatibile con altre librerie Python per l'elaborazione di testi?**  
+Sebbene Aspose.Words offra funzionalità estese, l'integrazione potrebbe richiedere una gestione aggiuntiva se utilizzata insieme ad altre librerie.
+
+**5. Come posso ottimizzare le prestazioni quando lavoro con documenti di grandi dimensioni?**  
+Si consiglia di ottimizzare l'utilizzo della memoria suddividendo le operazioni sui documenti o utilizzando le impostazioni integrate di Aspose.
+
 ## Risorse
 - [Documentazione di Aspose.Words per Python](https://reference.aspose.com/words/python-net/)
 - [Scarica Aspose.Words per Python](https://releases.aspose.com/words/python/)

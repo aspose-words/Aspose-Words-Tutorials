@@ -181,17 +181,21 @@ Futtasd a programot, és minden oldalról **magas felbontású PNG exportot** ka
 
 ## Gyakran Ismételt Kérdések
 
-**K: Működik ez régebbi `.doc` fájlokkal?**  
-**V: Teljesen. Az Aspose.Words absztrahálja a formátumot, így ugyanaz a kód kezeli a `.doc`, `.docx`, `.rtf` és még a `.odt` fájlokat is.**
+**Működik ez régebbi `.doc` fájlokkal?**
 
-**K: Exportálhatok JPEG‑be PNG helyett?**  
-**V: Igen – csak cseréld le a `SaveFormat.Png`-t `SaveFormat.Jpeg`-re, és szükség esetén állítsd be a `JpegOptions`-t.**
+**Teljesen. Az Aspose.Words absztrahálja a formátumot, így ugyanaz a kód kezeli a `.doc`, `.docx`, `.rtf` és még a `.odt` fájlokat is.**
 
-**K: Mi van, ha egy nagy poszterhez 600 dpi-re van szükség?**  
-**V: Állítsd be `ImageHorizontalResolution = 600` és `ImageVerticalResolution = 600`. Figyelj a memóriahasználatra; a nagy DPI értékek gyorsan növelik a pixelméreteket.**
+**Exportálhatok JPEG‑be PNG helyett?**
 
-**K: Van mód sok Word fájlt kötegelt feldolgozni?**  
-**V: Csomagold be a fenti logikát egy `foreach (var file in Directory.GetFiles(folder, "*.docx"))` ciklusba. Ne felejtsd el felszabadítani minden `Document` példányt, vagy hatékonyság kedvéért használd újra ugyanazt az `ImageSaveOptions` objektumot.**
+**Igen – csak cseréld le a `SaveFormat.Png`-t `SaveFormat.Jpeg`-re, és szükség esetén állítsd be a `JpegOptions`-t.**
+
+**Mi van, ha egy nagy poszterhez 600 dpi-re van szükség?**
+
+**Állítsd be `ImageHorizontalResolution = 600` és `ImageVerticalResolution = 600`. Figyelj a memóriahasználatra; a nagy DPI értékek gyorsan növelik a pixelméreteket.**
+
+**Van mód sok Word fájlt kötegelt feldolgozni?**
+
+**Csomagold be a fenti logikát egy `foreach (var file in Directory.GetFiles(folder, "*.docx"))` ciklusba. Ne felejtsd el felszabadítani minden `Document` példányt, vagy hatékonyság kedvéért használd újra ugyanazt az `ImageSaveOptions` objektumot.**
 
 ## Összegzés
 

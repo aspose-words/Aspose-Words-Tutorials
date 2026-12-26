@@ -110,16 +110,22 @@ Opanowałeś już sztukę śledzenia inline node revisions przy użyciu Aspose.W
 - Eksperymentuj z różnymi typami dokumentów, aby zobaczyć, jak zachowuje się śledzenie wersji.
 - Poznaj możliwości integracji z innymi systemami, np. CMS lub narzędziami do zarządzania dokumentacją.
 ## Sekcja FAQ
-**1. Jak obsługiwać dokumenty bez śledzenia zmian, korzystając z tej metody?**
-   - Przed przetworzeniem dokumentu za pomocą Aspose.Words upewnij się, że opcja „Śledzenie zmian” w programie Word jest włączona.
-**2. Czy mogę zautomatyzować akceptację/odrzucanie poprawek programowo?**
-   - Tak, Aspose.Words pozwala na akceptowanie lub odrzucanie zmian za pomocą metod API.
-**3. Co powinienem zrobić, jeśli typ rewizji nie został wykryty zgodnie z oczekiwaniami?**
-   - Sprawdź, czy struktura Twojego dokumentu odpowiada oczekiwaniom w kodzie i odpowiednio dostosuj asercje.
-**4. Czy ta metoda jest zgodna z innymi bibliotekami Pythona do przetwarzania tekstu?**
-   - Chociaż Aspose.Words oferuje rozbudowane możliwości, integracja może wymagać dodatkowej obsługi w przypadku korzystania z innych bibliotek.
-**5. Jak mogę zoptymalizować wydajność pracy z dużymi dokumentami?**
-   - Rozważ optymalizację wykorzystania pamięci poprzez rozdzielenie operacji na dokumencie lub użycie wbudowanych ustawień Aspose.
+
+**1. Jak obsługiwać dokumenty bez śledzenia zmian, korzystając z tej metody?**  
+Przed przetworzeniem dokumentu za pomocą Aspose.Words upewnij się, że opcja „Śledzenie zmian” w programie Word jest włączona.
+
+**2. Czy mogę zautomatyzować akceptację/odrzucanie poprawek programowo?**  
+Tak, Aspose.Words pozwala na akceptowanie lub odrzucanie zmian za pomocą metod API.
+
+**3. Co powinienem zrobić, jeśli typ rewizji nie został wykryty zgodnie z oczekiwaniami?**  
+Sprawdź, czy struktura Twojego dokumentu odpowiada oczekiwaniom w kodzie i odpowiednio dostosuj asercje.
+
+**4. Czy ta metoda jest zgodna z innymi bibliotekami Pythona do przetwarzania tekstu?**  
+Chociaż Aspose.Words oferuje rozbudowane możliwości, integracja może wymagać dodatkowej obsługi w przypadku korzystania z innych bibliotek.
+
+**5. Jak mogę zoptymalizować wydajność pracy z dużymi dokumentami?**  
+Rozważ optymalizację wykorzystania pamięci poprzez rozdzielenie operacji na dokumencie lub użycie wbudowanych ustawień Aspose.
+
 ## Zasoby
 - [Aspose.Words dla dokumentacji Pythona](https://reference.aspose.com/words/python-net/)
 - [Pobierz Aspose.Words dla Pythona](https://releases.aspose.com/words/python/)

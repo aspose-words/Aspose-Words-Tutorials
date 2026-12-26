@@ -110,16 +110,22 @@ Anda kini telah menguasai seni melacak revisi node sebaris menggunakan Aspose.Wo
 - Bereksperimenlah dengan berbagai jenis dokumen untuk melihat bagaimana pelacakan revisi bekerja.
 - Jelajahi kemungkinan integrasi dengan sistem lain seperti CMS atau alat manajemen dokumen.
 ## Bagian FAQ
-**1. Bagaimana cara menangani dokumen tanpa perubahan terlacak menggunakan metode ini?**
-   - Pastikan dokumen Anda memiliki "Lacak Perubahan" yang diaktifkan di Word sebelum memprosesnya dengan Aspose.Words.
-**2. Dapatkah saya mengotomatiskan penerimaan/penolakan revisi secara terprogram?**
-   - Ya, Aspose.Words memungkinkan Anda menerima atau menolak perubahan menggunakan metode API-nya.
-**3. Apa yang harus saya lakukan jika jenis revisi tidak terdeteksi seperti yang diharapkan?**
-   - Verifikasi bahwa struktur dokumen Anda sesuai dengan apa yang diharapkan dalam kode Anda dan sesuaikan pernyataan sebagaimana mestinya.
-**4. Apakah metode ini kompatibel dengan pustaka Python lain untuk pengolah kata?**
-   - Meskipun Aspose.Words menawarkan kemampuan yang luas, integrasi mungkin memerlukan penanganan tambahan saat digunakan bersama pustaka lain.
-**5. Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan dokumen besar?**
-   - Pertimbangkan untuk mengoptimalkan penggunaan memori dengan membagi operasi dokumen atau menggunakan pengaturan bawaan Aspose.
+
+**1. Bagaimana cara menangani dokumen tanpa perubahan terlacak menggunakan metode ini?**  
+Pastikan dokumen Anda memiliki "Lacak Perubahan" yang diaktifkan di Word sebelum memprosesnya dengan Aspose.Words.
+
+**2. Dapatkah saya mengotomatiskan penerimaan/penolakan revisi secara terprogram?**  
+Ya, Aspose.Words memungkinkan Anda menerima atau menolak perubahan menggunakan metode API-nya.
+
+**3. Apa yang harus saya lakukan jika jenis revisi tidak terdeteksi seperti yang diharapkan?**  
+Verifikasi bahwa struktur dokumen Anda sesuai dengan apa yang diharapkan dalam kode Anda dan sesuaikan pernyataan sebagaimana mestinya.
+
+**4. Apakah metode ini kompatibel dengan pustaka Python lain untuk pengolah kata?**  
+Meskipun Aspose.Words menawarkan kemampuan yang luas, integrasi mungkin memerlukan penanganan tambahan saat digunakan bersama pustaka lain.
+
+**5. Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan dokumen besar?**  
+Pertimbangkan untuk mengoptimalkan penggunaan memori dengan membagi operasi dokumen atau menggunakan pengaturan bawaan Aspose.
+
 ## Sumber daya
 - [Aspose.Words untuk Dokumentasi Python](https://reference.aspose.com/words/python-net/)
 - [Unduh Aspose.Words untuk Python](https://releases.aspose.com/words/python/)

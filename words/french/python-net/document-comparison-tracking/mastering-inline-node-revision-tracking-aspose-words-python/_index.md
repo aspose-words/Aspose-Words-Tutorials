@@ -110,16 +110,22 @@ Vous maîtrisez désormais le suivi des révisions de nœuds en ligne avec Aspos
 - Expérimentez avec différents types de documents pour voir comment se comporte le suivi des révisions.
 - Explorez les possibilités d’intégration avec d’autres systèmes tels que des CMS ou des outils de gestion de documents.
 ## Section FAQ
-**1. Comment gérer les documents sans suivi des modifications à l’aide de cette méthode ?**
-   - Assurez-vous que l'option « Suivi des modifications » est activée sur votre document dans Word avant de le traiter avec Aspose.Words.
-**2. Puis-je automatiser l'acceptation/le rejet des révisions par programmation ?**
-   - Oui, Aspose.Words vous permet d'accepter ou de rejeter les modifications à l'aide de ses méthodes API.
-**3. Que dois-je faire si un type de révision n’est pas détecté comme prévu ?**
-   - Vérifiez que la structure de votre document correspond à ce qui est attendu dans votre code et ajustez les assertions en conséquence.
-**4. Cette méthode est-elle compatible avec d’autres bibliothèques Python pour le traitement de texte ?**
-   - Bien qu'Aspose.Words offre des fonctionnalités étendues, l'intégration peut nécessiter une gestion supplémentaire lorsqu'elle est utilisée avec d'autres bibliothèques.
-**5. Comment puis-je optimiser les performances lorsque je travaille avec des documents volumineux ?**
-   - Envisagez d’optimiser l’utilisation de la mémoire en divisant les opérations de document ou en utilisant les paramètres intégrés d’Aspose.
+
+**1. Comment gérer les documents sans suivi des modifications à l’aide de cette méthode ?**  
+Assurez-vous que l'option « Suivi des modifications » est activée sur votre document dans Word avant de le traiter avec Aspose.Words.
+
+**2. Puis-je automatiser l'acceptation/le rejet des révisions par programmation ?**  
+Oui, Aspose.Words vous permet d'accepter ou de rejeter les modifications à l'aide de ses méthodes API.
+
+**3. Que dois-je faire si un type de révision n’est pas détecté comme prévu ?**  
+Vérifiez que la structure de votre document correspond à ce qui est attendu dans votre code et ajustez les assertions en conséquence.
+
+**4. Cette méthode est-elle compatible avec d’autres bibliothèques Python pour le traitement de texte ?**  
+Bien qu'Aspose.Words offre des fonctionnalités étendues, l'intégration peut nécessiter une gestion supplémentaire lorsqu'elle est utilisée avec d'autres bibliothèques.
+
+**5. Comment puis-je optimiser les performances lorsque je travaille avec des documents volumineux ?**  
+Envisagez d’optimiser l’utilisation de la mémoire en divisant les opérations de document ou en utilisant les paramètres intégrés d’Aspose.
+
 ## Ressources
 - [Documentation Aspose.Words pour Python](https://reference.aspose.com/words/python-net/)
 - [Télécharger Aspose.Words pour Python](https://releases.aspose.com/words/python/)

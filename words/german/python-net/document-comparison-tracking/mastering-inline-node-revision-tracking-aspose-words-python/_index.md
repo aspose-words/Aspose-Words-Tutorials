@@ -110,16 +110,22 @@ Sie beherrschen nun die Kunst, Inline-Knotenrevisionen mit Aspose.Words in Pytho
 - Experimentieren Sie mit verschiedenen Dokumenttypen, um zu sehen, wie sich die Revisionsverfolgung verhält.
 - Erkunden Sie Integrationsmöglichkeiten mit anderen Systemen wie CMS oder Dokumentenverwaltungstools.
 ## FAQ-Bereich
-**1. Wie gehe ich mit dieser Methode mit Dokumenten ohne nachverfolgte Änderungen um?**
-   - Stellen Sie sicher, dass in Ihrem Dokument die Funktion „Änderungen nachverfolgen“ in Word aktiviert ist, bevor Sie es mit Aspose.Words verarbeiten.
-**2. Kann ich die Annahme/Ablehnung von Revisionen programmgesteuert automatisieren?**
-   - Ja, Aspose.Words ermöglicht Ihnen, Änderungen mithilfe seiner API-Methoden zu akzeptieren oder abzulehnen.
-**3. Was soll ich tun, wenn ein Revisionstyp nicht wie erwartet erkannt wird?**
-   - Überprüfen Sie, ob Ihre Dokumentstruktur mit den Erwartungen in Ihrem Code übereinstimmt, und passen Sie die Aussagen entsprechend an.
-**4. Ist diese Methode mit anderen Python-Bibliotheken für die Textverarbeitung kompatibel?**
-   - Obwohl Aspose.Words umfangreiche Funktionen bietet, kann die Integration bei Verwendung zusammen mit anderen Bibliotheken zusätzliche Handhabung erfordern.
-**5. Wie kann ich die Leistung beim Arbeiten mit großen Dokumenten optimieren?**
-   - Erwägen Sie die Optimierung der Speichernutzung durch Aufteilen von Dokumentvorgängen oder Verwenden der integrierten Einstellungen von Aspose.
+
+**1. Wie gehe ich mit dieser Methode mit Dokumenten ohne nachverfolgte Änderungen um?**  
+Stellen Sie sicher, dass in Ihrem Dokument die Funktion „Änderungen nachverfolgen“ in Word aktiviert ist, bevor Sie es mit Aspose.Words verarbeiten.
+
+**2. Kann ich die Annahme/Ablehnung von Revisionen programmgesteuert automatisieren?**  
+Ja, Aspose.Words ermöglicht Ihnen, Änderungen mithilfe seiner API-Methoden zu akzeptieren oder abzulehnen.
+
+**3. Was soll ich tun, wenn ein Revisionstyp nicht wie erwartet erkannt wird?**  
+Überprüfen Sie, ob Ihre Dokumentstruktur mit den Erwartungen in Ihrem Code übereinstimmt, und passen Sie die Aussagen entsprechend an.
+
+**4. Ist diese Methode mit anderen Python-Bibliotheken für die Textverarbeitung kompatibel?**  
+Obwohl Aspose.Words umfangreiche Funktionen bietet, kann die Integration bei Verwendung zusammen mit anderen Bibliotheken zusätzliche Handhabung erfordern.
+
+**5. Wie kann ich die Leistung beim Arbeiten mit großen Dokumenten optimieren?**  
+Erwägen Sie die Optimierung der Speichernutzung durch Aufteilen von Dokumentvorgängen oder Verwenden der integrierten Einstellungen von Aspose.
+
 ## Ressourcen
 - [Aspose.Words für Python-Dokumentation](https://reference.aspose.com/words/python-net/)
 - [Laden Sie Aspose.Words für Python herunter](https://releases.aspose.com/words/python/)

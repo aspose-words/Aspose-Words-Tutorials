@@ -110,16 +110,22 @@ Je beheerst nu de kunst van het bijhouden van inline node-revisies met Aspose.Wo
 - Experimenteer met verschillende documenttypen om te zien hoe revisietracking werkt.
 - Ontdek de integratiemogelijkheden met andere systemen, zoals CMS of hulpmiddelen voor documentbeheer.
 ## FAQ-sectie
-**1. Hoe verwerk ik documenten zonder bijgehouden wijzigingen met deze methode?**
-   - Zorg ervoor dat 'Wijzigingen bijhouden' is ingeschakeld in Word voordat u het document verwerkt met Aspose.Words.
-**2. Kan ik het accepteren/afwijzen van revisies programmatisch automatiseren?**
-   - Ja, Aspose.Words biedt u de mogelijkheid om wijzigingen te accepteren of te weigeren via de API-methoden.
-**3. Wat moet ik doen als een revisietype niet wordt gedetecteerd zoals verwacht?**
-   - Controleer of de structuur van uw document overeenkomt met wat er in uw code wordt verwacht en pas beweringen dienovereenkomstig aan.
-**4. Is deze methode compatibel met andere Python-bibliotheken voor tekstverwerking?**
-   - Hoewel Aspose.Words uitgebreide mogelijkheden biedt, kan de integratie extra handelingen vereisen bij gebruik samen met andere bibliotheken.
-**5. Hoe kan ik de prestaties optimaliseren bij het werken met grote documenten?**
-   - Overweeg het geheugengebruik te optimaliseren door documentbewerkingen te splitsen of de ingebouwde instellingen van Aspose te gebruiken.
+
+**1. Hoe verwerk ik documenten zonder bijgehouden wijzigingen met deze methode?**  
+Zorg ervoor dat 'Wijzigingen bijhouden' is ingeschakeld in Word voordat u het document verwerkt met Aspose.Words.
+
+**2. Kan ik het accepteren/afwijzen van revisies programmatisch automatiseren?**  
+Ja, Aspose.Words biedt u de mogelijkheid om wijzigingen te accepteren of te weigeren via de API-methoden.
+
+**3. Wat moet ik doen als een revisietype niet wordt gedetecteerd zoals verwacht?**  
+Controleer of de structuur van uw document overeenkomt met wat er in uw code wordt verwacht en pas beweringen dienovereenkomstig aan.
+
+**4. Is deze methode compatibel met andere Python-bibliotheken voor tekstverwerking?**  
+Hoewel Aspose.Words uitgebreide mogelijkheden biedt, kan de integratie extra handelingen vereisen bij gebruik samen met andere bibliotheken.
+
+**5. Hoe kan ik de prestaties optimaliseren bij het werken met grote documenten?**  
+Overweeg het geheugengebruik te optimaliseren door documentbewerkingen te splitsen of de ingebouwde instellingen van Aspose te gebruiken.
+
 ## Bronnen
 - [Aspose.Words voor Python-documentatie](https://reference.aspose.com/words/python-net/)
 - [Download Aspose.Words voor Python](https://releases.aspose.com/words/python/)

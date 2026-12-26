@@ -187,25 +187,30 @@ Bạn đã có một giải pháp hoàn chỉnh, sẵn sàng cho sản xuất đ
 
 ## Câu hỏi thường gặp
 
-**Q: Does this work on Linux servers?**  
-**H: Điều này có hoạt động trên máy chủ Linux không?**  
-**Đ: Hoàn toàn có. Aspose.Words cho Java không phụ thuộc nền tảng và chạy trên bất kỳ hệ điều hành nào có JVM tương thích.**
+**Does this work on Linux servers?**
 
-**Q: How can I convert multiple files in one run?**  
-**H: Làm sao tôi có thể chuyển đổi nhiều tệp trong một lần chạy?**  
-**Đ: Tạo một vòng lặp đọc tên tệp từ thư mục hoặc tệp cấu hình, sau đó gọi logic chuyển đổi cho mỗi mục.**
+**Điều này có hoạt động trên máy chủ Linux không?**  
+Hoàn toàn có. Aspose.Words cho Java không phụ thuộc nền tảng và chạy trên bất kỳ hệ điều hành nào có JVM tương thích.**
 
-**Q: What if the Word document contains macros?**  
-**H: Nếu tài liệu Word chứa macro thì sao?**  
-**Đ: Macro sẽ bị bỏ qua trong quá trình chuyển đổi; chỉ nội dung hiển thị được chuyển thành PDF.**
+**How can I convert multiple files in one run?**
 
-**Q: Can I add a password to the generated PDF?**  
-**H: Tôi có thể thêm mật khẩu cho PDF được tạo không?**  
-**Đ: Có. Cấu hình `PdfSaveOptions.setEncryptionDetails()` với mật khẩu người dùng và chủ sở hữu.**
+**Làm sao tôi có thể chuyển đổi nhiều tệp trong một lần chạy?**  
+Tạo một vòng lặp đọc tên tệp từ thư mục hoặc tệp cấu hình, sau đó gọi logic chuyển đổi cho mỗi mục.**
 
-**Q: Is there a way to embed custom metadata into the PDF?**  
-**H: Có cách nào để nhúng siêu dữ liệu tùy chỉnh vào PDF không?**  
-**Đ: Sử dụng `PdfSaveOptions.setCustomProperties()` để thêm các cặp khóa‑giá trị xuất hiện trong siêu dữ liệu của PDF.**
+**What if the Word document contains macros?**
+
+**Nếu tài liệu Word chứa macro thì sao?**  
+Macro sẽ bị bỏ qua trong quá trình chuyển đổi; chỉ nội dung hiển thị được chuyển thành PDF.**
+
+**Can I add a password to the generated PDF?**
+
+**Tôi có thể thêm mật khẩu cho PDF được tạo không?**  
+Có. Cấu hình `PdfSaveOptions.setEncryptionDetails()` với mật khẩu người dùng và chủ sở hữu.**
+
+**Is there a way to embed custom metadata into the PDF?**
+
+**Có cách nào để nhúng siêu dữ liệu tùy chỉnh vào PDF không?**  
+Sử dụng `PdfSaveOptions.setCustomProperties()` để thêm các cặp khóa‑giá trị xuất hiện trong siêu dữ liệu của PDF.**
 
 ## Resources
 - [Aspose.Words Documentation](https://reference.aspose.com/words/java)

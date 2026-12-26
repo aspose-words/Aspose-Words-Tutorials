@@ -110,16 +110,22 @@ Artık Python'da Aspose.Words kullanarak satır içi düğüm revizyonlarını i
 - Revizyon izlemenin nasıl davrandığını görmek için farklı belge türleriyle denemeler yapın.
 - CMS veya belge yönetim araçları gibi diğer sistemlerle entegrasyon olanaklarını keşfedin.
 ## SSS Bölümü
-**1. Bu yöntemi kullanarak değişiklikleri izlemeyen belgeleri nasıl işlerim?**
-   - Belgenizi Aspose.Words ile işlemeden önce Word'de "Değişiklikleri İzle" özelliğinin etkinleştirildiğinden emin olun.
-**2. Revizyonların kabul/reddini programatik olarak otomatikleştirebilir miyim?**
-   - Evet, Aspose.Words API yöntemlerini kullanarak değişiklikleri kabul etmenize veya reddetmenize olanak tanır.
-**3. Bir revizyon türü beklendiği gibi algılanmazsa ne yapmalıyım?**
-   - Belge yapınızın kodunuzda beklenenle eşleştiğini doğrulayın ve doğrulamaları buna göre ayarlayın.
-**4. Bu yöntem kelime işleme için diğer Python kütüphaneleriyle uyumlu mudur?**
-   - Aspose.Words kapsamlı yetenekler sunsa da, diğer kütüphanelerle birlikte kullanıldığında entegrasyon için ek işlem gerekebilir.
-**5. Büyük belgelerle çalışırken performansı nasıl optimize edebilirim?**
-   - Belge işlemlerini bölerek veya Aspose'un yerleşik ayarlarını kullanarak bellek kullanımını optimize etmeyi düşünün.
+
+**1. Bu yöntemi kullanarak değişiklikleri izlemeyen belgeleri nasıl işlerim?**  
+Belgenizi Aspose.Words ile işlemeden önce Word'de "Değişiklikleri İzle" özelliğinin etkinleştirildiğinden emin olun.
+
+**2. Revizyonların kabul/reddini programatik olarak otomatikleştirebilir miyim?**  
+Evet, Aspose.Words API yöntemlerini kullanarak değişiklikleri kabul etmenize veya reddetmenize olanak tanır.
+
+**3. Bir revizyon türü beklendiği gibi algılanmazsa ne yapmalıyım?**  
+Belge yapınızın kodunuzda beklenenle eşleştiğini doğrulayın ve doğrulamaları buna göre ayarlayın.
+
+**4. Bu yöntem kelime işleme için diğer Python kütüphaneleriyle uyumlu mudur?**  
+Aspose.Words kapsamlı yetenekler sunsa da, diğer kütüphanelerle birlikte kullanıldığında entegrasyon için ek işlem gerekebilir.
+
+**5. Büyük belgelerle çalışırken performansı nasıl optimize edebilirim?**  
+Belge işlemlerini bölerek veya Aspose'un yerleşik ayarlarını kullanarak bellek kullanımını optimize etmeyi düşünün.
+
 ## Kaynaklar
 - [Aspose.Words for Python Belgeleri](https://reference.aspose.com/words/python-net/)
 - [Python için Aspose.Words'ü indirin](https://releases.aspose.com/words/python/)

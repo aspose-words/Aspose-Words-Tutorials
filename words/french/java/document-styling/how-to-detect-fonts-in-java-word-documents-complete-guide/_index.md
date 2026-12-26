@@ -202,14 +202,17 @@ Vous avez maintenant un appel unique que vous pouvez intégrer aux tests unitair
 
 ## Questions fréquentes
 
-**Q : Cela fonctionne‑t‑il avec les fichiers .doc (binaires) ?**  
-**R : Absolument. Le même constructeur `Document` gère à la fois les `.doc` et les `.docx`. Le mécanisme d’avertissement est indépendant du format.**
+**Cela fonctionne‑t‑il avec les fichiers .doc (binaires) ?**
 
-**Q : Puis‑je supprimer les avertissements pour les polices que je sais que je remplacerai plus tard ?**  
-**R : Oui—appelez `FontSettings.getDefaultInstance().setWarnings(WarningSource.FONT_SUBSTITUTION, false)` après avoir enregistré ce dont vous avez besoin.**
+**Absolument. Le même constructeur `Document` gère à la fois les `.doc` et les `.docx`. Le mécanisme d’avertissement est indépendant du format.**
 
-**Q : Et si je dois remplacer automatiquement une police manquante ?**  
-**R : Utilisez `FontSettings.getSubstitutionSettings().getTableSubstitution().addSubstitutes("MissingFont", "Arial")` avant de charger le document.**
+**Puis‑je supprimer les avertissements pour les polices que je sais que je remplacerai plus tard ?**
+
+**Oui—appelez `FontSettings.getDefaultInstance().setWarnings(WarningSource.FONT_SUBSTITUTION, false)` après avoir enregistré ce dont vous avez besoin.**
+
+**Et si je dois remplacer automatiquement une police manquante ?**
+
+**Utilisez `FontSettings.getSubstitutionSettings().getTableSubstitution().addSubstitutes("MissingFont", "Arial")` avant de charger le document.**
 
 ---
 

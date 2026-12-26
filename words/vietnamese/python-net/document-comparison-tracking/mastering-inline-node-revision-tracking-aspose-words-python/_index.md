@@ -110,16 +110,22 @@ Bây giờ bạn đã thành thạo nghệ thuật theo dõi các bản sửa đ
 - Thử nghiệm với nhiều loại tài liệu khác nhau để xem chức năng theo dõi sửa đổi hoạt động như thế nào.
 - Khám phá khả năng tích hợp với các hệ thống khác như CMS hoặc công cụ quản lý tài liệu.
 ## Phần Câu hỏi thường gặp
-**1. Tôi phải xử lý tài liệu không theo dõi thay đổi bằng phương pháp này như thế nào?**
-   - Đảm bảo tài liệu của bạn đã bật tính năng "Theo dõi thay đổi" trong Word trước khi xử lý bằng Aspose.Words.
-**2. Tôi có thể tự động chấp nhận/từ chối sửa đổi theo chương trình không?**
-   - Có, Aspose.Words cho phép bạn chấp nhận hoặc từ chối các thay đổi bằng phương thức API của nó.
-**3. Tôi phải làm gì nếu loại bản sửa đổi không được phát hiện như mong đợi?**
-   - Xác minh rằng cấu trúc tài liệu của bạn khớp với những gì mong đợi trong mã và điều chỉnh các khẳng định cho phù hợp.
-**4. Phương pháp này có tương thích với các thư viện Python khác để xử lý văn bản không?**
-   - Mặc dù Aspose.Words cung cấp nhiều khả năng mở rộng, việc tích hợp có thể yêu cầu xử lý bổ sung khi sử dụng cùng với các thư viện khác.
-**5. Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các tài liệu lớn?**
-   - Hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ bằng cách chia nhỏ các hoạt động tài liệu hoặc sử dụng các cài đặt tích hợp của Aspose.
+
+**1. Tôi phải xử lý tài liệu không theo dõi thay đổi bằng phương pháp này như thế nào?**  
+Đảm bảo tài liệu của bạn đã bật tính năng "Theo dõi thay đổi" trong Word trước khi xử lý bằng Aspose.Words.
+
+**2. Tôi có thể tự động chấp nhận/từ chối sửa đổi theo chương trình không?**  
+Có, Aspose.Words cho phép bạn chấp nhận hoặc từ chối các thay đổi bằng phương thức API của nó.
+
+**3. Tôi phải làm gì nếu loại bản sửa đổi không được phát hiện như mong đợi?**  
+Xác minh rằng cấu trúc tài liệu của bạn khớp với những gì mong đợi trong mã và điều chỉnh các khẳng định cho phù hợp.
+
+**4. Phương pháp này có tương thích với các thư viện Python khác để xử lý văn bản không?**  
+Mặc dù Aspose.Words cung cấp nhiều khả năng mở rộng, việc tích hợp có thể yêu cầu xử lý bổ sung khi sử dụng cùng với các thư viện khác.
+
+**5. Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các tài liệu lớn?**  
+Hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ bằng cách chia nhỏ các hoạt động tài liệu hoặc sử dụng các cài đặt tích hợp của Aspose.
+
 ## Tài nguyên
 - [Aspose.Words cho Tài liệu Python](https://reference.aspose.com/words/python-net/)
 - [Tải xuống Aspose.Words cho Python](https://releases.aspose.com/words/python/)
