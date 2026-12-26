@@ -124,7 +124,7 @@ Prêt à aller plus loin ? Essayez d'implémenter cette solution dans votre pro
 R : Exécutez un script simple en suivant les étapes ci-dessus. Si les informations de version s'affichent, l'installation a réussi.
 
 **Q2 : Que dois-je faire si mon environnement Python ne reconnaît pas `aspose.words` après l'installation ?**
-: Assurez-vous que votre environnement virtuel est activé et essayez de le réinstaller avec `pip install aspose-words`.
+Assurez-vous que votre environnement virtuel est activé et essayez de le réinstaller avec `pip install aspose-words`.
 
 **Q3 : Puis-je utiliser Aspose.Words à des fins commerciales ?**
 R : Oui, vous pouvez acheter une licence pour une utilisation commerciale. Consultez le [page d'achat](https://purchase.aspose.com/buy) pour plus de détails.
