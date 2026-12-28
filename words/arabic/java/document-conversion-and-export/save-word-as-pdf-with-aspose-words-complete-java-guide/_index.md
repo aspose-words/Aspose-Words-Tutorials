@@ -46,10 +46,8 @@ schemas:
       need to restructure the source DOCX or use `PdfSaveOptions.setExportDocumentStructure(true)`
       to retain proper flow.
     question: What if my document contains floating tables?
-  - answer: 'Not directly via an option. You’d need to manipulate the document model—remove
-      the shape’s `WrapType` or convert it to an inline picture before saving. ##
-      Aspose Word to PDF – Edge Cases & Tips - **Large Documents**: For files >100
-      MB, enable `pdfOptions.setMemoryOptimization(true)` to reduce heap u'
+  - answer: Not directly via an option. You’d need to manipulate the document model—remove
+      the shape’s `WrapType` or convert it to an inline picture before saving.
     question: Can I disable the inline conversion for a single shape?
   type: FAQPage
 tags:

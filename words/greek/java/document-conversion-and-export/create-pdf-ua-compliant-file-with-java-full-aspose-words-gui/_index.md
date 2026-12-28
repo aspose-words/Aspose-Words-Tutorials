@@ -59,10 +59,9 @@ schemas:
       before conversion: ```java for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE,
       true)) { shape.setAlternativeText("Descriptive alt text"); } ```'
     question: My PDF fails validation on images without alt text. How can I fix that?
-  - answer: 'Wrap the logic inside a loop that iterates over `File[] files = new File("inputFolder").listFiles((d,
+  - answer: Wrap the logic inside a loop that iterates over `File[] files = new File("inputFolder").listFiles((d,
       n) -> n.endsWith(".docx"));`. The same `PdfSaveOptions` object can be reused
-      for each iteration. --- ## Edge Cases & Best‑Practice Tips 1. **Large Documents**
-      – For files > 100 MB, consider increasi'
+      for each iteration.
     question: Can I batch‑process a folder of Word files?
   type: FAQPage
 tags:

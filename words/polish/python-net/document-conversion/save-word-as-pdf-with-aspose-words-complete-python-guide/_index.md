@@ -45,10 +45,8 @@ schemas:
   - answer: Yes. Loop over `os.listdir()` and call `convert_word_to_pdf` for each
       file. Remember to handle naming collisions.
     question: Can I batch‑process a folder of Word files?
-  - answer: 'Use `pdf_opts.font_embedding_mode = aw.saving.FontEmbeddingMode.EMBED_ALL`
-      to ensure your PDF contains the exact fonts from the source document. ## Conclusion
-      We’ve covered everything you need to **save Word as PDF** with Aspose.Words
-      in Python—from installing the library, loading a DOCX, configurin'
+  - answer: Use `pdf_opts.font_embedding_mode = aw.saving.FontEmbeddingMode.EMBED_ALL`
+      to ensure your PDF contains the exact fonts from the source document.
     question: What if I need to embed a custom font?
   type: FAQPage
 tags:

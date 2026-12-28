@@ -61,10 +61,9 @@ schemas:
       You can attach VBA code to modify properties at runtime, but the static appearance
       is limited to the default style.
     question: Can I change the button’s font or color?
-  - answer: 'Move the `DocumentBuilder` cursor into the cell before calling `insertForms2OleControl`.
+  - answer: Move the `DocumentBuilder` cursor into the cell before calling `insertForms2OleControl`.
       The control will inherit the cell’s layout, and you can still use `setLeft`/`setTop`
-      for fine‑tuning. ## Conclusion You now know how to **set button position** in
-      a Word document using Java, how to **how to inse'
+      for fine‑tuning.
     question: What if I need to place the button inside a table cell?
   type: FAQPage
 tags:

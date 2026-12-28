@@ -32,10 +32,8 @@ schemas:
   - answer: Wrap the three‑step logic inside a loop that iterates over a directory
       of `.md` files. Re‑using the same `LoadOptions` instance improves performance.
     question: What if I need to convert many files in a batch?
-  - answer: 'Absolutely. After loading the Markdown, call `doc.save("output.pdf")`
-      and Aspose.Words will render a PDF instead of DOCX. ## Conclusion You now know
-      how to **save Markdown as DOCX** using Java, and you’ve also seen how to **convert
-      markdown to docx** and **convert markdown file to Word** while prese'
+  - answer: Absolutely. After loading the Markdown, call `doc.save("output.pdf")`
+      and Aspose.Words will render a PDF instead of DOCX.
     question: Can I convert to other formats, like PDF?
   type: FAQPage
 tags:

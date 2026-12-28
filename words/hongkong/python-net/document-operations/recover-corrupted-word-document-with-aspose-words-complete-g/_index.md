@@ -48,10 +48,8 @@ schemas:
   - answer: Usually yes for text and basic formatting. Complex objects (charts, SmartArt)
       might be stripped or simplified.
     question: Is the recovered document identical to the original?
-  - answer: 'Absolutely. Aspose.Words for Python via .NET runs on .NET Core, which
-      is cross‑platform. Just install the package and you’re good to go. --- ## Next
-      Steps & Related Topics Now that you know **how to open corrupted docx** files
-      safely, consider these follow‑up ideas: - **Extract text for indexing** –'
+  - answer: Absolutely. Aspose.Words for Python via .NET runs on .NET Core, which
+      is cross‑platform. Just install the package and you’re good to go.
     question: Can I use this approach on Linux?
   type: FAQPage
 tags:

@@ -31,10 +31,10 @@ schemas:
   - answer: Absolutely. Wrap the code in a `foreach (var file in Directory.GetFiles(folder,
       "*.docx"))` loop and reuse the same `PdfSaveOptions` instance.
     question: Can I batch‑process a folder of Word files?
-  - answer: 'Word’s UI can produce accessible PDFs, but it often requires manual checking
+  - answer: Word’s UI can produce accessible PDFs, but it often requires manual checking
       of the “Create PDF/A‑2a compliant” box. Using Aspose.Words gives you programmatic
       control, version‑agnostic behavior, and the ability to run on a server without
-      Office installed. --- ## Tips & Best Practices - **Maintain se'
+      Office installed.
     question: How does this differ from the built‑in “Save As PDF” in Microsoft Word?
   type: FAQPage
 tags:

@@ -32,10 +32,9 @@ schemas:
   - answer: Yes. The PDF renderer respects most shape styling, including shadows,
       gradients, and even transparency.
     question: Does the shadow effect survive the PDF conversion?
-  - answer: 'After loading, iterate over `doc.get_child_nodes(aw.NodeType.SHAPE, True)`
+  - answer: After loading, iterate over `doc.get_child_nodes(aw.NodeType.SHAPE, True)`
       and check `shape.is_image`. You can then export each image individually using
-      `shape.image_data.save(...)`. --- ## Conclusion We’ve just shown how to **recover
-      corrupted docx** files, **export Word to Markdown**, and **conver'
+      `shape.image_data.save(...)`.
     question: How do I handle images that were originally embedded in the corrupted
       file?
   type: FAQPage

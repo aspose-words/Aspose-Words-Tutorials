@@ -39,10 +39,8 @@ schemas:
   - answer: Absolutely. Wrap the loading and saving logic inside a `foreach` loop
       over a directory of `.docx` files.
     question: Can I convert multiple Word files in a batch?
-  - answer: 'Set `pdfSaveOptions.Compliance = PdfCompliance.PdfUa1A` (or the appropriate
-      enum) to combine both standards. --- ## Full Working Example Below is a complete,
-      self‑contained console app that demonstrates the entire workflow—from loading
-      a Word file to producing a PDF/UA‑compliant output. ```csharp us'
+  - answer: Set `pdfSaveOptions.Compliance = PdfCompliance.PdfUa1A` (or the appropriate
+      enum) to combine both standards.
     question: What if I need PDF/A in addition to PDF/UA?
   type: FAQPage
 tags:

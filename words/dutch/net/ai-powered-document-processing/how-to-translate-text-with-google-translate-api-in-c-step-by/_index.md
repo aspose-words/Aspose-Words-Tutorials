@@ -52,10 +52,8 @@ schemas:
   - answer: The API returns an error. Validate language codes against the list returned
       by `client.ListSupportedLanguages()` before making a request.
     question: What if a language isn’t supported?
-  - answer: 'Google bills per character translated. Estimate costs using the pricing
-      page and consider caching frequent translations. --- ## Conclusion You now know
-      **how to translate text** in C# using the official Google Translate API. The
-      tutorial covered a **Google translate example**, demonstrated **transla'
+  - answer: Google bills per character translated. Estimate costs using the pricing
+      page and consider caching frequent translations.
     question: Does the API charge per character?
   type: FAQPage
 tags:

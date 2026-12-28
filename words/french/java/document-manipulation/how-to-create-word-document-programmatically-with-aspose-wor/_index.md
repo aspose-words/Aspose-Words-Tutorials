@@ -34,10 +34,8 @@ schemas:
   - answer: Absolutely. Aspose.Words supports .NET Standard 2.0+, so the same code
       runs on .NET 6, .NET 7, and .NET Framework.
     question: Does this work on .NET Core?
-  - answer: 'After the document is saved and reopened, iterate `doc.GetChildNodes(NodeType.StructuredDocumentTag,
-      true)` and read each tag’s `Text` property. ## Conclusion In this guide we **create
-      word document programmatically**, inserted a **content control** using Aspose.Words,
-      and demonstrated the proper wa'
+  - answer: After the document is saved and reopened, iterate `doc.GetChildNodes(NodeType.StructuredDocumentTag,
+      true)` and read each tag’s `Text` property.
     question: How do I extract the user‑filled value later?
   type: FAQPage
 tags:

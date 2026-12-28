@@ -15,31 +15,39 @@ og_title: Apply shadow to shape in Java – Complete Guide
 schemas:
 - author: Aspose
   dateModified: '2026-05-23'
-  description: Apply shadow to shape in Java using Aspose.Words for Java. Learn how to load a Word document, set shadow blur, angle, and change shadow color efficiently.
+  description: Apply shadow to shape in Java using Aspose.Words for Java. Learn how
+    to load a Word document, set shadow blur, angle, and change shadow color efficiently.
   headline: Apply shadow to shape in Java – Complete Programming Guide
   type: TechArticle
-- description: Apply shadow to shape in Java using Aspose.Words for Java. Learn how to load a Word document, set shadow blur, angle, and change shadow color efficiently.
+- description: Apply shadow to shape in Java using Aspose.Words for Java. Learn how
+    to load a Word document, set shadow blur, angle, and change shadow color efficiently.
   name: Apply shadow to shape in Java – Complete Programming Guide
   steps:
   - name: 1. Load Word document
-    text: First, we need to bring the `.docx` file into memory. This is the foundation for every subsequent operation.
+    text: First, we need to bring the `.docx` file into memory. This is the foundation
+      for every subsequent operation.
   - name: 2. Retrieve the first shape in the document
-    text: Most tutorials skim over node traversal, but grabbing the right shape is essential when you want to **add shadow to shape**.
+    text: Most tutorials skim over node traversal, but grabbing the right shape is
+      essential when you want to **add shadow to shape**.
   - name: 3. Configure the shape’s shadow effect
-    text: Now the fun part—tweaking the shadow. We’ll touch on **set shadow blur**, **set shadow angle**, and **change shadow color** all in one tidy block.
+    text: Now the fun part—tweaking the shadow. We’ll touch on **set shadow blur**,
+      **set shadow angle**, and **change shadow color** all in one tidy block.
   - name: 4. Save the modified document
     text: Once the shadow is set, persist the changes.
   - name: Expected Output
-    text: '- The `output.docx` file will look identical to `input.docx` except the first shape now sports a soft blue shadow cast at a 45° angle. - Open the file in Microsoft Word or LibreOffice to verify the visual effect.'
+    text: '- The `output.docx` file will look identical to `input.docx` except the
+      first shape now sports a soft blue shadow cast at a 45° angle. - Open the file
+      in Microsoft Word or LibreOffice to verify the visual effect.'
   type: HowTo
 - questions:
-  - answer: Yes—Aspose.Words handles `.doc` transparently. Just change the file extension in the `Document` constructor.
+  - answer: Yes—Aspose.Words handles `.doc` transparently. Just change the file extension
+      in the `Document` constructor.
     question: Does this work with older `.doc` files?
-  - answer: The Word format doesn’t support animated shadows; you’d need to export to a format like PowerPoint or HTML + CSS for that.
+  - answer: The Word format doesn’t support animated shadows; you’d need to export
+      to a format like PowerPoint or HTML + CSS for that.
     question: Can I animate the shadow?
-  - answer: 'Pass `true` for the `deep` flag (as we did) and the API will locate shapes anywhere in the document tree, including headers/footers. --- ## Conclusion
-      We’ve just **added shadow to shape** objects in a Word document using Java,
-      covering everything from **load word document** to **set shadow blur**, *'
+  - answer: Pass `true` for the `deep` flag (as we did) and the API will locate shapes
+      anywhere in the document tree, including headers/footers.
     question: What if the shape is inside a header or footer?
   type: FAQPage
 tags:

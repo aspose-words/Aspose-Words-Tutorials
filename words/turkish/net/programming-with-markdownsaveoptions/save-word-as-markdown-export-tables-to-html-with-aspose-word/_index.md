@@ -62,10 +62,9 @@ schemas:
   - answer: Absolutely. Aspose.Words for .NET is cross‑platform, so the same code
       runs on Windows, Linux, and macOS as long as you target .NET 6 or newer.
     question: Does this work on .NET Core / .NET 6+?
-  - answer: 'Set `ExportAsHtml = MarkdownExportAsHtml.None`. Aspose.Words will then
+  - answer: Set `ExportAsHtml = MarkdownExportAsHtml.None`. Aspose.Words will then
       generate markdown tables using the pipe (`|`) syntax. Keep in mind that complex
-      tables (merged cells, nested tables) may lose formatting. --- ## Conclusion
-      We’ve just covered the complete workflow to **save word as markdown** whi'
+      tables (merged cells, nested tables) may lose formatting.
     question: What if I need the tables to be plain markdown instead of HTML?
   type: FAQPage
 tags:

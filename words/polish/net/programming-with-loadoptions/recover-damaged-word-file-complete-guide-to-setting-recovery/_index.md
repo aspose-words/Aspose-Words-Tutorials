@@ -28,10 +28,8 @@ schemas:
   - answer: No. The mode is a **read‑time** setting; altering `loadOptions.RecoveryMode`
       later won’t affect an already‑instantiated `Document`.
     question: Can I change the recovery mode after the document is loaded?
-  - answer: 'Use `RecoveryMode.Fast` combined with a post‑load filter that removes
-      nodes of type `NodeType.Shape`. ## Wrap‑Up We’ve just covered how to **recover
-      damaged word file** by explicitly **set recovery mode**, demonstrated **how
-      to load docx** safely, and showed you a practical way to **choose recovery '
+  - answer: Use `RecoveryMode.Fast` combined with a post‑load filter that removes
+      nodes of type `NodeType.Shape`.
     question: What if I need to recover only text and ignore images?
   type: FAQPage
 tags:

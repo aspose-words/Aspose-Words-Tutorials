@@ -53,10 +53,8 @@ schemas:
       floating, but be aware that some PDF viewers may not render them exactly as
       Word does.
     question: What if I need the PDF to retain the original floating‑shape positions?
-  - answer: 'The LaTeX conversion is part of the standard Aspose.Words feature set;
-      no extra license is required beyond the base library. --- ## Next Steps & Related
-      Topics - **Batch conversion:** Combine `os.listdir()` with the script to **convert
-      docx to pdf** en masse. - **Advanced styling:** Explore `ShapeSt'
+  - answer: The LaTeX conversion is part of the standard Aspose.Words feature set;
+      no extra license is required beyond the base library.
     question: Are there licensing concerns for the LaTeX export?
   type: FAQPage
 tags:

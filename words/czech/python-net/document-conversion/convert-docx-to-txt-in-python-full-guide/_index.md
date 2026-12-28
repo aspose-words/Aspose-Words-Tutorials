@@ -33,10 +33,8 @@ schemas:
   - answer: Images are ignored during a plain‑text conversion. If you need image extraction,
       use `aw.Drawing.Image` APIs separately.
     question: What if my DOCX contains images?
-  - answer: 'Aspose.Words supports `SaveFormat.MARKDOWN`. Replace `TxtSaveOptions`
-      with `MarkdownSaveOptions` and adjust the file extension accordingly. ## Conclusion
-      You now know how to **convert docx to txt** in Python, extract text from docx,
-      save word as plain text, and **export word equations to LaTeX** usi'
+  - answer: Aspose.Words supports `SaveFormat.MARKDOWN`. Replace `TxtSaveOptions`
+      with `MarkdownSaveOptions` and adjust the file extension accordingly.
     question: Can I convert directly to `.md` (Markdown) instead of `.txt`?
   type: FAQPage
 tags:

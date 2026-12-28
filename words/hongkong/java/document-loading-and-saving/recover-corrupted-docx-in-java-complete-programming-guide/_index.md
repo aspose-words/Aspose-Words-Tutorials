@@ -44,10 +44,8 @@ schemas:
   - answer: Often, yes. The recovery engine can rebuild missing parts, but the result
       may lack some content (e.g., missing images). Test with a copy first.
     question: Can I recover a document that was only partially uploaded?
-  - answer: 'Typically 2‑3× slower on large files, but the difference is usually measured
-      in seconds, not minutes. Benchmark if performance is critical. --- ## What to
-      Explore Next Now that you know **how to recover corrupted docx** files and **set
-      recovery mode** appropriately, you might want to: - **Batch‑proc'
+  - answer: Typically 2‑3× slower on large files, but the difference is usually measured
+      in seconds, not minutes. Benchmark if performance is critical.
     question: Is `PRECISION` slower than `RECOVERY`?
   type: FAQPage
 tags:

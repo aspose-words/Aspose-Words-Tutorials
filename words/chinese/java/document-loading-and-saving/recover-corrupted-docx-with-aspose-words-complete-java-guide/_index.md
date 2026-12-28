@@ -60,10 +60,9 @@ schemas:
   - answer: Not directly. You must supply the password via `LoadOptions.setPassword("pwd")`
       before loading. Recovery then proceeds as normal.
     question: Can I recover a password‑protected file?
-  - answer: 'Wrap the logic in a loop, reuse a single `LoadOptions` instance, and
-      log each file’s warning count. Parallel streams work fine as long as you don’t
-      share the same `Document` instance. ## Conclusion You now know **how to recover
-      corrupted docx** using Aspose.Words for Java, how to inspect warnings th'
+  - answer: Wrap the logic in a loop, reuse a single `LoadOptions` instance, and log
+      each file’s warning count. Parallel streams work fine as long as you don’t share
+      the same `Document` instance.
     question: What if I need to process many files in a batch?
   type: FAQPage
 tags:

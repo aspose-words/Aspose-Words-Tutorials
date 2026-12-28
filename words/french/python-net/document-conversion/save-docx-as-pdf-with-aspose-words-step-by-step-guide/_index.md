@@ -51,10 +51,8 @@ schemas:
       before calling `save`. This ensures the PDF looks identical on systems without
       the original fonts installed.
     question: Can I embed custom fonts?
-  - answer: 'Use `options.save_mode = aw.saving.PdfSaveMode.PDF_A_2B`. Aspose.Words
-      provides PDF/A‑1b, PDF/A‑2b, and PDF/A‑3b compliance options. --- ## Conclusion
-      You now have a solid, production‑ready method to **save docx as pdf** using
-      Aspose.Words for Python. The core operation—loading a Word file and calli'
+  - answer: Use `options.save_mode = aw.saving.PdfSaveMode.PDF_A_2B`. Aspose.Words
+      provides PDF/A‑1b, PDF/A‑2b, and PDF/A‑3b compliance options.
     question: How do I ensure the PDF complies with PDF/A‑2b?
   type: FAQPage
 tags:

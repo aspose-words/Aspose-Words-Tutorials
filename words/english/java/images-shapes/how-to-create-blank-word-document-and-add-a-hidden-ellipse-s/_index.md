@@ -35,10 +35,9 @@ schemas:
   - answer: No. Hidden objects are excluded from the print layout, so the printed
       page stays blank.
     question: Will the hidden shape appear when printing?
-  - answer: 'The `Hidden` property is part of the OOXML spec, so any Word processor
+  - answer: The `Hidden` property is part of the OOXML spec, so any Word processor
       that fully implements OOXML (Word, LibreOffice, Google Docs) will respect the
-      hidden flag. --- ## Conclusion You now know how to **create blank Word document**,
-      **how to create ellipse**, **hide shape in Word**, and **create hidd'
+      hidden flag.
     question: Is this approach compatible with Office Open XML (OOXML) only?
   type: FAQPage
 tags:

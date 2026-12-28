@@ -56,10 +56,8 @@ schemas:
   - answer: Use `options.MaxSummaryLength = 300` to cap the output at 300 characters.
       The engine will truncate gracefully.
     question: How can I limit the summary length?
-  - answer: 'Enable `options.PreserveNumberedLists = true`. The summarizer will retain
-      numbering where it makes sense. ## Conclusion You now have a complete, production‑ready
-      method to **summarize word file** content using Aspose.Words.AI. The guide covered
-      installing dependencies, loading a document, invoking t'
+  - answer: Enable `options.PreserveNumberedLists = true`. The summarizer will retain
+      numbering where it makes sense.
     question: Is there a way to keep the original paragraph numbers?
   type: FAQPage
 tags:

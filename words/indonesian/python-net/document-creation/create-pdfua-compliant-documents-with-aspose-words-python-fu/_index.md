@@ -50,10 +50,9 @@ schemas:
       Aspose lets you combine them by setting `pdf_opts.compliance = PdfCompliance.PDF_A_2U`
       if you need both standards.
     question: What about PDF/A vs. PDF/UA?
-  - answer: 'When using PDF/UA‑1 compliance, Aspose adds appropriate `<Figure>` tags
+  - answer: When using PDF/UA‑1 compliance, Aspose adds appropriate `<Figure>` tags
       around images that have alternative text set in the source Word file. If alt
-      text is missing, you should add it manually in Word before conversion. --- ##
-      Conclusion You now have a solid, production‑ready method to **create pdfu'
+      text is missing, you should add it manually in Word before conversion.
     question: Will images be tagged automatically?
   type: FAQPage
 tags:

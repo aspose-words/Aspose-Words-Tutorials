@@ -31,10 +31,8 @@ schemas:
   - answer: Call `builder.insert_shape` for each shape, then configure each shape’s
       `shadow_format` independently. No shared state.
     question: What if I need multiple shapes with different shadows?
-  - answer: 'Minimal for typical documents. If you’re generating thousands of shapes,
-      consider batch processing or limiting blur radius to keep rendering fast. ##
-      Conclusion We’ve just demonstrated how to **create Word document python** code
-      that inserts a rectangle and **adds shadow to shape** using Aspose.Word'
+  - answer: Minimal for typical documents. If you’re generating thousands of shapes,
+      consider batch processing or limiting blur radius to keep rendering fast.
     question: Is there a performance impact when adding many shadows?
   type: FAQPage
 tags:

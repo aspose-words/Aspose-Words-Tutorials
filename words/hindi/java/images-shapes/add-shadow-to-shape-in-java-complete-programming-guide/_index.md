@@ -49,10 +49,8 @@ schemas:
   - answer: The Word format doesn’t support animated shadows; you’d need to export
       to a format like PowerPoint or HTML + CSS for that.
     question: Can I animate the shadow?
-  - answer: 'Pass `true` for the `deep` flag (as we did) and the API will locate shapes
-      anywhere in the document tree, including headers/footers. --- ## Conclusion
-      We’ve just **added shadow to shape** objects in a Word document using Java,
-      covering everything from **load word document** to **set shadow blur**, *'
+  - answer: Pass `true` for the `deep` flag (as we did) and the API will locate shapes
+      anywhere in the document tree, including headers/footers.
     question: What if the shape is inside a header or footer?
   type: FAQPage
 tags:

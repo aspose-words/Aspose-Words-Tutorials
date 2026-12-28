@@ -48,10 +48,9 @@ schemas:
   - answer: Absolutely. Set `txt_options.office_math_export_mode = aw.saving.OfficeMathExportMode.MATHML`
       to get MathML markup.
     question: Can I export math as MathML instead of LaTeX?
-  - answer: 'Plain‑text format does not retain styling. For a lightweight markup that
+  - answer: Plain‑text format does not retain styling. For a lightweight markup that
       keeps basic styling, consider exporting to **HTML** (`aw.saving.HtmlSaveOptions`)
-      or **Markdown** (`aw.saving.MarkdownSaveOptions`). --- ## Conclusion You now
-      know how to **save docx as txt** while **converting equations to LaT'
+      or **Markdown** (`aw.saving.MarkdownSaveOptions`).
     question: What if I need to preserve styling (bold, italics) in the text file?
   type: FAQPage
 tags:

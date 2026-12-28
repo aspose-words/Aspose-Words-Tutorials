@@ -29,10 +29,8 @@ schemas:
   - answer: After conversion, filter lines that contain `$` or `$$` using a simple
       Python script or a regular expression.
     question: What if I only want the LaTeX equations without the surrounding text?
-  - answer: 'Absolutely. Aspose.Words for Python is platform‑agnostic as long as the
-      runtime meets the version requirement. ## Next steps * **Convert to other plain‑text
-      formats** – try `aw.saving.MarkdownSaveOptions` for native Markdown output.
-      * **Batch process multiple DOCX files** – wrap the script in a `for'
+  - answer: Absolutely. Aspose.Words for Python is platform‑agnostic as long as the
+      runtime meets the version requirement.
     question: Does this work on macOS and Linux?
   type: FAQPage
 tags:

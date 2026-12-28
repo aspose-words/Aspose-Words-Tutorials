@@ -24,10 +24,8 @@ schemas:
   - answer: Wrap the `recover_docx` call in a simple `for` loop over `os.listdir(folder)`
       and you’ll have a batch processor in minutes.
     question: What if I need to recover multiple files in a folder?
-  - answer: 'No. Aspose.Words works on a copy in memory. The original stays untouched
-      unless you explicitly call `doc.save` over it. --- ## Next Steps and Related
-      Topics Now that you know **how to recover docx**, you might want to explore:
-      - **How to enable recovery** for other formats like PDF or EPUB using Asp'
+  - answer: No. Aspose.Words works on a copy in memory. The original stays untouched
+      unless you explicitly call `doc.save` over it.
     question: Does recovery affect the original file?
   type: FAQPage
 tags:

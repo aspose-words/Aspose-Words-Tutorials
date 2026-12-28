@@ -52,10 +52,8 @@ schemas:
   - answer: Absolutely. `aw.Document` automatically detects the format, so you can
       pass a `.doc` path without changes.
     question: Can I convert a DOC file (not DOCX)?
-  - answer: 'Set `pdf_opts.export_floating_shapes_as_inline_tag = False`. The shapes
-      will retain their original positioning, which may affect pagination. --- ##
-      Conclusion You now have a complete, production‑ready script that **save word
-      as pdf** using Aspose.Words for Python. By loading the document, configurin'
+  - answer: Set `pdf_opts.export_floating_shapes_as_inline_tag = False`. The shapes
+      will retain their original positioning, which may affect pagination.
     question: What if I need to keep floating shapes as they are?
   type: FAQPage
 tags:

@@ -47,10 +47,8 @@ schemas:
   - answer: Yes—Aspose supports `.doc`, `.docx`, `.rtf`, and many other formats. The
       same `aw.Document` constructor handles them.
     question: Can I convert a `.doc` (old Word format) as well?
-  - answer: 'Replace `PdfSaveOptions` with `PngSaveOptions` or `HtmlSaveOptions` and
+  - answer: Replace `PdfSaveOptions` with `PngSaveOptions` or `HtmlSaveOptions` and
       call `document.save()` accordingly. The API is consistent across output types.
-      ## Conclusion You now have a solid, production‑ready way to **convert docx to
-      pdf** using Python. Whether you simply need to **save word document as '
     question: What about converting to other formats like PNG or HTML?
   type: FAQPage
 tags:

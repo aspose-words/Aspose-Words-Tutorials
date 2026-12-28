@@ -33,10 +33,9 @@ schemas:
   - answer: Yes. Aspose.Words is cross‑platform; just ensure you have the appropriate
       runtime (Python 3) installed.
     question: Does this work on Linux/macOS?
-  - answer: 'Aspose.Words attempts to preserve layout, but very complex tables may
+  - answer: Aspose.Words attempts to preserve layout, but very complex tables may
       fall back to plain text. In such cases, consider exporting to HTML first, then
-      converting to Markdown with a tool like `pandoc`. ## Conclusion You now have
-      a complete, production‑ready recipe to **save docx as markdown**, **conver'
+      converting to Markdown with a tool like `pandoc`.
     question: What about tables with merged cells?
   type: FAQPage
 tags:

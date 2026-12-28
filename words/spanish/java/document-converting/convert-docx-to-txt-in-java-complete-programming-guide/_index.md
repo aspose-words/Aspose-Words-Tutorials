@@ -44,10 +44,9 @@ schemas:
   - answer: Yes. Aspose.Words is platform‑agnostic; just ensure the Java runtime is
       installed and the library JAR is on the classpath.
     question: Does this work on macOS/Linux?
-  - answer: 'If you later need to **save word document as plain text file** *and*
-      a PDF, you can call `doc.save("output.pdf")` with a `PdfSaveOptions` instance.
-      The same `Document` object can be reused for multiple formats. ## Conclusion
-      We’ve walked through the entire pipeline to **convert docx to txt** in Java'
+  - answer: If you later need to **save word document as plain text file** *and* a
+      PDF, you can call `doc.save("output.pdf")` with a `PdfSaveOptions` instance.
+      The same `Document` object can be reused for multiple formats.
     question: What about PDF output?
   type: FAQPage
 tags:

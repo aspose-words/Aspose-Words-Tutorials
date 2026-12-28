@@ -32,8 +32,7 @@ schemas:
     question: Is recovery mode slower?
   - answer: '`RecoveryMode.Auto` (default) tries to recover only when an error occurs.
       `RecoveryMode.None` disables any recovery attempts. `RecoveryMode.Recover` forces
-      the attempt every time. ## Full Working Example Below is a self‑contained console
-      app you can copy‑paste into a new .NET project. It demonstrate'
+      the attempt every time.'
     question: What other recovery options exist?
   type: FAQPage
 tags:

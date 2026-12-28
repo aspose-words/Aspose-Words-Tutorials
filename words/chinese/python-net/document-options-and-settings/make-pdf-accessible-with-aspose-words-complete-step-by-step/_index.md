@@ -45,10 +45,8 @@ schemas:
       Accessibility) guarantees that the document is readable by assistive technologies.
       You can enable both, but they serve different compliance goals.
     question: How is PDF/UA different from PDF/A?
-  - answer: 'Absolutely. Use `pdf_save_options.custom_tags` to inject additional structure
-      elements if the automatic tagging isn’t sufficient. --- ## Next Steps Now that
-      you know **how to enable PDF/UA** and **how to save PDF/UA**, consider exploring:
-      - Adding **metadata** (title, author, language) to improve ac'
+  - answer: Absolutely. Use `pdf_save_options.custom_tags` to inject additional structure
+      elements if the automatic tagging isn’t sufficient.
     question: Can I add custom tags after conversion?
   type: FAQPage
 tags:

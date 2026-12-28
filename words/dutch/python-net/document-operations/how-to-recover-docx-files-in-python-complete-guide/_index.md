@@ -57,10 +57,9 @@ schemas:
       does not strip them, but if the macro part is corrupted you may need to open
       the file in Word and re‑save it.
     question: What if the document contains macros?
-  - answer: 'Recovery is heuristic. Simple XML truncation or missing parts are often
+  - answer: Recovery is heuristic. Simple XML truncation or missing parts are often
       fixed, but if the core document.xml is completely gone, only metadata (styles,
-      settings) can be restored. --- ## Next Steps & Related Topics Now that you’ve
-      mastered **how to recover docx**, consider exploring these follow‑up tu'
+      settings) can be restored.
     question: Is there a limit to how much content can be salvaged?
   type: FAQPage
 tags:

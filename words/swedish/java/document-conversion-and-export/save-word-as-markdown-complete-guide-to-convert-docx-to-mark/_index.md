@@ -49,10 +49,8 @@ schemas:
       If you need custom naming, you can implement `IImageSavingCallback` and rename
       files on the fly.
     question: How do I keep original image filenames?
-  - answer: 'Yes. The library is platform‑agnostic; just ensure you have the correct
-      Java runtime and the Maven dependency. --- ## Tips & Tricks from the Trenches
-      - **Pro tip:** Set `saveOptions.setExportImagesAsBase64(true)` if you want a
-      single‑file markdown that embeds images directly. Great for GitHub README'
+  - answer: Yes. The library is platform‑agnostic; just ensure you have the correct
+      Java runtime and the Maven dependency.
     question: Does this work on macOS/Linux?
   type: FAQPage
 tags:

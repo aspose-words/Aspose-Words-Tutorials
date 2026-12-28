@@ -37,10 +37,8 @@ schemas:
       `DocumentBuilder` for that document, and call `InsertChart` at the desired cursor
       position.
     question: Can I insert the chart into an existing document?
-  - answer: 'Pie charts are best for a limited number of categories (typically < 10).
-      For many categories, consider a bar or column chart instead. ## Full source
-      code recap Below is the complete program in one block for easy copy‑paste: ```csharp
-      using System; using System.Drawing; using Aspose.Words; using Aspo'
+  - answer: Pie charts are best for a limited number of categories (typically < 10).
+      For many categories, consider a bar or column chart instead.
     question: How do I handle large datasets?
   type: FAQPage
 tags:

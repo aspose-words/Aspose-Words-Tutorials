@@ -34,10 +34,9 @@ schemas:
   - answer: Absolutely. `aw.Document` detects the format automatically, so you can
       pass a `.doc` path directly to `Document()`.
     question: Can I convert a `.doc` file without first saving it as `.docx`?
-  - answer: 'Use Aspose PDF (`aspose-pdf`) to concatenate the generated PDFs, or let
+  - answer: Use Aspose PDF (`aspose-pdf`) to concatenate the generated PDFs, or let
       Aspose Words create a single PDF by loading multiple documents into one `Document`
-      and then saving. ## Conclusion You now have a complete, production‑ready method
-      to **save Word as PDF** using Aspose Words for Python. The tutori'
+      and then saving.
     question: What if I need to merge several PDFs after conversion?
   type: FAQPage
 tags:

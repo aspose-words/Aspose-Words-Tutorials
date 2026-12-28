@@ -44,10 +44,9 @@ schemas:
   - answer: The `PdfSaveOptions` class automatically preserves hyperlinks. No extra
       code needed.
     question: What about PDFs that need to retain hyperlinks?
-  - answer: 'The global flag applies to *all* floating shapes. For selective conversion,
+  - answer: The global flag applies to *all* floating shapes. For selective conversion,
       you’d need to iterate over `Shape` nodes and adjust their `WrapType` before
-      saving. --- ## Conclusion You now have a solid, production‑ready recipe to **save
-      Word as PDF** while **convert shapes to inline**, achieving a clea'
+      saving.
     question: Can I convert only specific shapes to inline?
   type: FAQPage
 tags:

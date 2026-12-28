@@ -32,10 +32,9 @@ schemas:
   - answer: Iterate over `doc.get_child_nodes(aw.NodeType.SHAPE, True)` and set `shape.title`
       or `shape.alternative_text` before saving.
     question: What if I need to add custom alt text to each shape?
-  - answer: 'The inline tagging respects the original layout; however, if you enable
+  - answer: The inline tagging respects the original layout; however, if you enable
       PDF/A compliance, some visual tweaks (like color profiles) might be applied
-      automatically. ## Wrapping Up We’ve just covered how to **save Word as PDF**
-      while ensuring that floating shapes are tagged correctly for accessibility.'
+      automatically.
     question: Is there a way to keep the original layout exactly the same?
   type: FAQPage
 tags:

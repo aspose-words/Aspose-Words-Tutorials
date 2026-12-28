@@ -48,10 +48,9 @@ schemas:
       doc.GetChildNodes(NodeType.Shape, true)) { if (s.ShapeType == ShapeType.Rectangle)
       s.Hidden = true; } ```
     question: What if I need to hide multiple shapes at once?
-  - answer: 'When converting to PDF, hidden shapes are omitted by default, matching
+  - answer: When converting to PDF, hidden shapes are omitted by default, matching
       Word’s rendering behavior. If you need them in the PDF, you must unhide them
-      before conversion. ## Tips and pitfalls * **Pro tip:** Set `shape.WrapType =
-      WrapType.None` before hiding if you later plan to unhide the shape without '
+      before conversion.
     question: Is the hidden attribute preserved when converting to PDF?
   type: FAQPage
 tags:

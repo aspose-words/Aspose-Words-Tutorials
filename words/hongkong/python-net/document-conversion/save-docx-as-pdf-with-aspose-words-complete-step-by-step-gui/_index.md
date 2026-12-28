@@ -46,8 +46,7 @@ schemas:
     question: Can I convert multiple DOCX files in a batch?
   - answer: '`docx2pdf` relies on Microsoft Word installed on Windows, while Aspose.Words
       is platform‑agnostic and gives you fine‑grained control over rendering options—crucial
-      for **how to export shapes** correctly. ## Extending the Solution Now that you’ve
-      mastered the basics of **save docx as pdf**, consider '
+      for **how to export shapes** correctly.'
     question: How does this differ from the free `docx2pdf` library?
   type: FAQPage
 tags:

@@ -71,10 +71,8 @@ schemas:
       source DOCX stores a name) and ensure the filename is unique by appending a
       counter when needed.
     question: What if I need to keep the original image filenames?
-  - answer: 'Absolutely. Wrap the `Document` loading and saving logic in a loop, passing
-      a different source path each iteration. The callback remains the same. ## Recap
-      We’ve covered everything you need to **convert docx to markdown** while **extracting
-      images from docx**, **saving images to folder**, and **sett'
+  - answer: Absolutely. Wrap the `Document` loading and saving logic in a loop, passing
+      a different source path each iteration. The callback remains the same.
     question: Can I convert multiple DOCX files in a batch?
   type: FAQPage
 tags:

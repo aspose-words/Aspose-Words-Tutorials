@@ -38,10 +38,8 @@ schemas:
       -> n.endsWith(".docx"));` loop and reuse the same `MarkdownSaveOptions` instance
       for each file.
     question: Can I convert a whole folder of DOCX files in one run?
-  - answer: 'The library follows CommonMark 0.29, which is compatible with most static‑site
-      generators. ## Conclusion You now have a fully functional **convert docx to
-      markdown** solution using Aspose.Words for Java. By configuring `MarkdownSaveOptions`
-      you can **export word document as markdown**, **save docume'
+  - answer: The library follows CommonMark 0.29, which is compatible with most static‑site
+      generators.
     question: What Markdown version does Aspose.Words target?
   type: FAQPage
 tags:

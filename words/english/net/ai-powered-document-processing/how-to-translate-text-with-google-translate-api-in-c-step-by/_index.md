@@ -20,10 +20,12 @@ og_title: How to translate text with Google Translate API in C# – quick tutori
 schemas:
 - author: Aspose
   dateModified: '2026-11-15'
-  description: Learn how to translate text with Google Translate API in C#. This tutorial shows a Google Translate example, handling multiple languages and best practices.
+  description: Learn how to translate text with Google Translate API in C#. This tutorial
+    shows a Google Translate example, handling multiple languages and best practices.
   headline: How to translate text with Google Translate API in C# – step‑by‑step guide
   type: TechArticle
-- description: Learn how to translate text with Google Translate API in C#. This tutorial shows a Google Translate example, handling multiple languages and best practices.
+- description: Learn how to translate text with Google Translate API in C#. This tutorial
+    shows a Google Translate example, handling multiple languages and best practices.
   name: How to translate text with Google Translate API in C# – step‑by‑step guide
   steps:
   - name: Prerequisites
@@ -48,10 +50,8 @@ schemas:
   - answer: The API returns an error. Validate language codes against the list returned
       by `client.ListSupportedLanguages()` before making a request.
     question: What if a language isn’t supported?
-  - answer: 'Google bills per character. Estimate costs using the pricing
-      page and consider caching frequent translations. --- ## Conclusion You now know
-      **how to translate text** in C# using the official Google Translate API. The
-      tutorial covered a **Google translate example**, demonstrated **transla'
+  - answer: Google bills per character. Estimate costs using the pricing page and
+      consider caching frequent translations.
     question: Does the API charge per character?
   type: FAQPage
 tags:
