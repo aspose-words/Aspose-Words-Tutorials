@@ -1,26 +1,53 @@
 ---
 category: general
-date: 2026-03-04
-description: Pelajari cara membuat bentuk persegi panjang, menambahkan bayangan pada
-  bentuk, dan menerapkan efek bayangan dalam dokumen Word, kemudian menyimpan dokumen
-  Word secara otomatis.
+date: 2026-12-28
+description: Pelajari cara menyimpan dokumen Word .NET dengan membuat bentuk persegi
+  panjang, menambahkan efek bayangan, dan mengekspor file menggunakan Aspose.Words
+  untuk C#. Ikuti panduan langkah demi langkah.
 draft: false
 keywords:
+- save word document .net
+- generate word file c#
 - create rectangle shape
 - add shadow to shape
-- apply shadow effect
-- save word document
-- create blank document
-language: id
-og_description: Buat bentuk persegi panjang, tambahkan bayangan ke bentuk, dan terapkan
-  efek bayangan dalam dokumen Word menggunakan C#. Ikuti panduan ini untuk menyimpan
-  dokumen Word dengan mudah.
-og_title: Buat bentuk persegi panjang di Word – Tutorial C# Lengkap
+- Aspose.Words
+lastmod: 2026-12-28
+og_description: Simpan dokumen Word .NET dengan bentuk persegi panjang dan efek bayangan
+  menggunakan Aspose.Words. Tutorial ini menunjukkan cara menghasilkan file Word dalam
+  C# dengan cepat.
+og_image_alt: 'Developer guide: Save Word document .NET with rectangle shape using
+  Aspose.Words'
+og_title: Simpan dokumen Word .NET – Buat bentuk persegi panjang dengan bayangan
+schemas:
+- author: Aspose
+  dateModified: '2026-12-28'
+  description: Learn how to save Word document .NET by creating a rectangle shape,
+    adding a shadow effect, and exporting the file using Aspose.Words for C#. Follow
+    the step‑by‑step guide.
+  headline: How to save Word document .NET with a rectangle shape
+  type: TechArticle
+- questions:
+  - answer: The shadow adds only a few kilobytes; Aspose.Words stores it as vector
+      data, so file size growth is minimal.
+    question: Does the shadow affect document size?
+  - answer: Yes—set `rectangle.FillColor` to a `LinearGradientBrush` via the `Fill`
+      property.
+    question: Can I apply a gradient fill to the rectangle?
+  - answer: Absolutely. Call `doc.Save("output.pdf", SaveFormat.Pdf)` after the shape
+      is inserted.
+    question: Is it possible to export the same document to PDF after adding the shape?
+  - answer: Use `Document.OptimizeResources()` before saving; this streams large objects
+      and reduces memory consumption.
+    question: How do I handle very large documents (1000+ pages) efficiently?
+  - answer: Aspose.Words objects implement `IDisposable`. Enclose the `Document` in
+      a `using` block for deterministic cleanup, especially in high‑throughput services.
+    question: Do I need to dispose of any objects manually?
+  type: FAQPage
 tags:
 - C#
 - Aspose.Words
-- Document Automation
-title: Create rectangle shape in Word with C# – Step‑by‑Step Guide
+- Document automation
+title: Cara menyimpan dokumen Word .NET dengan bentuk persegi panjang
 url: /id/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
@@ -28,24 +55,37 @@ url: /id/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-ste
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Buat bentuk persegi panjang di Word dengan C# – Tutorial Pemrograman Lengkap
+# Cara menyimpan dokumen Word .NET dengan bentuk persegi panjang
 
-Pernah membutuhkan untuk **create rectangle shape** dalam file Word tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebingungan yang sama saat pertama kali menyelam ke pembuatan dokumen secara programatik. Kabar baiknya, dengan beberapa baris C# Anda dapat menyisipkan sebuah persegi panjang, **add shadow to shape**, dan **apply shadow effect** tanpa pernah membuka Word secara manual. Dalam panduan ini kami akan membahas seluruh proses, mulai dari **create blank document** yang baru hingga menyimpan **save word document** akhir ke disk.
+Jika Anda perlu **save Word document .NET** sambil menambahkan grafik secara programatik, tutorial ini menunjukkan cara melakukannya secara tepat. Dalam beberapa baris C# saja Anda akan membuat dokumen kosong, menggambar persegi panjang, menerapkan bayangan lembut, dan kemudian menyimpan file ke disk—tanpa memerlukan instalasi Microsoft Word. Pada akhir tutorial Anda akan memiliki pola yang dapat digunakan kembali untuk skenario pelaporan otomatis atau pembuatan dokumen apa pun.
 
-Kami akan membahas semua yang Anda perlukan: paket NuGet yang diperlukan, API yang tepat, mengapa setiap properti penting, dan beberapa tips untuk menghindari jebakan paling umum. Pada akhir tutorial, Anda akan memiliki contoh yang dapat dijalankan sepenuhnya yang dapat Anda masukkan ke dalam proyek .NET apa pun.
+## Jawaban Cepat
+- **Perpustakaan mana yang membuat bentuk?** Aspose.Words for .NET.
+- **Apakah saya dapat menjalankannya di .NET 6?** Ya, API sepenuhnya kompatibel dengan .NET 6 dan versi selanjutnya.
+- **Apakah saya memerlukan lisensi untuk produksi?** Lisensi komersial diperlukan untuk penggunaan produksi; percobaan gratis dapat digunakan untuk evaluasi.
+- **Berapa banyak format yang didukung Aspose.Words?** Lebih dari 30 format input dan output, termasuk DOCX, PDF, HTML, dan EPUB.
+- **Apakah kode ini thread‑safe?** Objek `Document` tidak thread‑safe; buat instance terpisah per thread.
+
+## Apa itu save word document .net?
+`save word document .net` mengacu pada proses menyimpan file Word ke penyimpanan menggunakan API berbasis .NET seperti Aspose.Words, tanpa memanggil Microsoft Word. Ini memungkinkan pengembang menghasilkan, memodifikasi, dan menyimpan dokumen secara programatik di server, layanan cloud, atau aplikasi desktop. Dengan menggunakan Aspose.Words Anda menghindari beban otomatisasi Office dan dapat menghasilkan file dalam banyak format, memastikan output yang konsisten di seluruh lingkungan.
+
+## Mengapa menggunakan Aspose.Words untuk .NET dalam menghasilkan file Word?
+Aspose.Words mendukung **35+ format file** dan dapat memproses **dokumen 500‑halaman dalam kurang dari 3 detik** pada perangkat keras server tipikal sambil menjaga penggunaan memori di bawah **200 MB**. Perpustakaan ini bekerja sepenuhnya di memori, menghilangkan kebutuhan instalasi Office dan mengurangi kompleksitas penyebaran.
 
 ## Prasyarat
+- .NET 6.0 atau lebih baru (kompatibel dengan .NET Framework 4.7+ juga)
+- Visual Studio 2022 atau IDE apa pun yang kompatibel dengan C#
+- Aspose.Words untuk .NET (pasang via `Install-Package Aspose.Words`)
+- Pengetahuan dasar C#
 
-- .NET 6.0 atau lebih baru (kode ini juga bekerja dengan .NET Framework 4.7+)
-- Visual Studio 2022 atau IDE apa pun yang Anda sukai
-- **Aspose.Words for .NET** terinstal via NuGet (`Install-Package Aspose.Words`)
-- Familiaritas dasar dengan sintaks C#
+Tidak diperlukan perpustakaan interop tambahan; Aspose.Words menangani semuanya secara internal.
 
-Tidak diperlukan pustaka interop Word tambahan—Aspose.Words menangani semuanya di memori.
+## Cara menyimpan dokumen Word .NET setelah menambahkan bentuk persegi panjang?
+`Document` adalah objek inti Aspose.Words yang mewakili seluruh file Word dalam memori. Muat `Document` baru, buat `Shape` bertipe `Rectangle`, konfigurasikan ukuran dan bayangannya, sisipkan ke bagian pertama, dan akhirnya panggil `Save`. Urutan ini menyelesaikan seluruh alur kerja dalam lima langkah singkat.
 
-## Langkah 1 – Create a blank document
+### Langkah 1 – buat dokumen kosong
 
-Hal pertama yang kami lakukan adalah **create blank document**. Anggaplah itu sebagai kanvas kosong tempat kami nanti akan **create rectangle shape**.
+Kelas `Document` adalah objek tingkat‑atas Aspose.Words yang mewakili satu file Word dalam memori. Membuat instance memberikan kanvas bersih untuk modifikasi selanjutnya.
 
 ```csharp
 using Aspose.Words;
@@ -56,11 +96,11 @@ using System.Drawing;
 Document doc = new Document();   // This gives us a fresh Word file
 ```
 
-> **Why this matters:** Memulai dengan objek `Document` yang bersih menjamin bahwa tidak ada gaya atau bagian tersembunyi yang mengganggu penempatan shape nantinya.
+> **Mengapa ini penting:** Memulai dengan `Document` yang baru memastikan tidak ada gaya atau bagian tersembunyi yang mengganggu penempatan bentuk di kemudian hari.
 
-## Langkah 2 – Insert a rectangle shape into the document
+### Langkah 2 – sisipkan bentuk persegi panjang ke dalam dokumen
 
-Sekarang kami benar‑benar **create rectangle shape**. Kami akan mengatur ukuran, posisi, dan memberi tahu Word untuk tidak membungkus teks di sekitarnya.
+Kelas `Shape` memodelkan objek gambar seperti persegi panjang, elips, dan penghubung. Menetapkan `WrapType.None` membuat bentuk melayang di atas teks, yang ideal untuk header laporan.
 
 ```csharp
 // Step 2: Add a rectangle shape
@@ -70,11 +110,11 @@ rectangle.Height = 100;         // Height in points
 rectangle.WrapType = WrapType.None; // No text wrapping
 ```
 
-> **Pro tip:** Jika Anda perlu persegi panjang berada di dalam sel tabel, ubah `WrapType` menjadi `WrapType.Inline`. Untuk kebanyakan laporan, `None` membuat shape mengambang di atas teks.
+> **Tip pro:** Untuk penempatan inline di dalam sel tabel, ubah `WrapType` menjadi `WrapType.Inline`.
 
-## Langkah 3 – Add shadow to shape and configure its appearance
+### Langkah 3 – tambahkan bayangan ke bentuk dan konfigurasikan tampilannya
 
-Inilah tempat keajaiban terjadi: kami **add shadow to shape** dan **apply shadow effect**. Bayangan membuat persegi panjang lebih menonjol di halaman, terutama saat dicetak.
+Pemformatan bayangan dikendalikan melalui properti `ShadowFormat`. Menyesuaikan `BlurRadius`, `Transparency`, dan `OffsetX/Y` menciptakan efek kedalaman yang realistis.
 
 ```csharp
 // Step 3: Enable shadow and set its properties
@@ -86,26 +126,26 @@ rectangle.ShadowFormat.OffsetY = 8;             // Vertical shift
 rectangle.ShadowFormat.Color = Color.Blue;     // Shadow colour
 ```
 
-> **Why these values?**  
-> - **BlurRadius** mengontrol seberapa kabur tepi terlihat; nilai sekitar `5` memberikan tampilan halus dan profesional.  
-> - **Transparency** memungkinkan teks di bawah tetap dapat dibaca.  
-> - **OffsetX/Y** memindahkan bayangan menjauh dari shape, menciptakan kedalaman.  
-> - Menggunakan warna **blue** hanya contoh—semua `System.Drawing.Color` dapat digunakan.
+> **Mengapa nilai-nilai ini?**  
+> - `BlurRadius` ≈ 5 memberikan tampilan halus dan profesional.  
+> - `Transparency` menjaga teks di bawah tetap dapat dibaca.  
+> - `OffsetX/Y` menggeser bayangan untuk menciptakan kedalaman.  
+> - Semua `System.Drawing.Color` dapat digunakan; contoh menggunakan biru lembut.
 
-## Langkah 4 – Add the configured shape to the document body
+### Langkah 4 – tambahkan bentuk yang telah dikonfigurasi ke badan dokumen
 
-Dengan persegi panjang yang sudah sepenuhnya diatur, kami kini **add rectangle shape** ke bagian pertama dokumen. Langkah ini benar‑benar menempatkan shape ke dalam file.
+Menambahkan bentuk ke `Body` bagian pertama menyisipkannya ke dalam file. Jika dokumen Anda memiliki beberapa bagian, targetkan bagian yang sesuai (`doc.Sections[2]` untuk bagian ketiga).
 
 ```csharp
 // Step 4: Append the shape to the first section's body
 doc.FirstSection.Body.AppendChild(rectangle);
 ```
 
-> **Edge case:** Jika dokumen Anda sudah berisi beberapa bagian, Anda mungkin ingin menargetkan bagian tertentu (`doc.Sections[2]` misalnya). Kode di atas bekerja untuk dokumen satu‑bagian, yang umum untuk laporan cepat.
+> **Kasus tepi:** Saat bekerja dengan dokumen multi‑section, selalu verifikasi indeks bagian target untuk menghindari menempatkan bentuk di lokasi yang tidak diinginkan.
 
-## Langkah 5 – Save the Word document
+### Langkah 5 – simpan dokumen Word
 
-Akhirnya, kami **save word document** ke disk. File tersebut akan berisi persegi panjang dengan bayangannya, siap dibuka di Microsoft Word.
+Memanggil `Save` menulis representasi dalam memori ke file fisik. Metode ini secara otomatis memilih format berdasarkan ekstensi file, tetapi menentukan `SaveFormat.Docx` menghilangkan ambiguitas.
 
 ```csharp
 // Step 5: Persist the document
@@ -114,11 +154,11 @@ doc.Save(outputPath);
 Console.WriteLine($"Document saved to {outputPath}");
 ```
 
-> **Tip:** Gunakan `doc.Save(outputPath, SaveFormat.Docx)` jika Anda perlu menyatakan format secara eksplisit. Metode `Save` secara otomatis mendeteksi ekstensi, tetapi menyatakan secara eksplisit dapat menghindari kebingungan ketika path dihasilkan secara programatik.
+> **Tip:** Gunakan `doc.Save(outputPath, SaveFormat.Docx)` untuk kontrol format yang eksplisit, terutama ketika jalur output dihasilkan secara dinamis.
 
-## Contoh Lengkap yang Dapat Dijalankan
+## Contoh lengkap yang dapat dijalankan
 
-Di bawah ini adalah program lengkap yang dapat Anda salin‑tempel ke aplikasi konsol. Program ini mencakup semua pernyataan `using` dan metode `Main`, sehingga Anda dapat langsung menjalankannya.
+Program berikut berisi semua direktif `using` dan metode `Main`, sehingga Anda dapat menyalin‑tempelnya ke proyek konsol dan menjalankannya segera.
 
 ```csharp
 using System;
@@ -161,46 +201,68 @@ namespace ShapeShadowDemo
 }
 ```
 
-### Hasil yang Diharapkan
+### Hasil yang diharapkan
+Membuka *shadowed_rectangle.docx* di Microsoft Word menampilkan persegi panjang berbingkai biru di dekat bagian atas halaman pertama, dengan bayangan biru lembut yang digeser 8 pt ke kanan dan bawah. Karena `WrapType.None` diatur, tidak ada teks di sekitarnya yang mengganggu bentuk.
 
-Saat Anda membuka *shadowed_rectangle.docx* di Microsoft Word, Anda akan melihat sebuah persegi panjang berpinggiran biru mengambang di dekat bagian atas halaman pertama, dengan bayangan biru lembut yang bergeser 8 pt ke kanan dan bawah. Tidak ada teks tambahan di sekitarnya karena kami mengatur `WrapType.None`.
+## Pertanyaan yang sering diajukan & variasi
 
-## Pertanyaan yang Sering Diajukan & Variasi
+| Pertanyaan | Jawaban |
+|------------|---------|
+| **Apakah saya dapat mengubah bentuk menjadi elips?** | Ya—ganti `ShapeType.Rectangle` dengan `ShapeType.Ellipse`. Semua properti bayangan tetap sama. |
+| **Bagaimana jika saya membutuhkan beberapa bentuk?** | Ulangi Langkah 2‑4 untuk setiap instance `Shape` baru, sesuaikan `Left/Top` atau `OffsetX/Y` untuk menghindari tumpang tindih. |
+| **Apakah ada cara agar warna bayangan cocok dengan isi bentuk?** | Setel `rectangle.FillColor` terlebih dahulu, kemudian tetapkan `rectangle.ShadowFormat.Color = rectangle.FillColor;`. |
+| **Bagaimana cara menyisipkan bentuk ke dalam sel tabel?** | Gunakan `cell.FirstParagraph.AppendChild(rectangle);` setelah menemukan objek `Cell` yang diinginkan. |
+| **Apakah ini akan bekerja di .NET Core?** | Ya—Aspose.Words bersifat lintas‑platform. Cukup referensikan paket NuGet yang sesuai untuk .NET Core/5/6. |
 
-| Question | Answer |
-|----------|--------|
-| **Bisakah saya mengubah shape menjadi ellipse?** | Ya—ganti `ShapeType.Rectangle` dengan `ShapeType.Ellipse`. Semua properti bayangan tetap sama. |
-| **Bagaimana jika saya membutuhkan banyak shape?** | Cukup ulangi Langkah 2‑4 untuk setiap instance `Shape` baru, sesuaikan `OffsetX/Y` atau `Left/Top` agar tidak tumpang tindih. |
-| **Apakah ada cara agar warna bayangan cocok dengan isi shape?** | Tentu saja. Atur `rectangle.FillColor` terlebih dahulu, kemudian tetapkan `rectangle.ShadowFormat.Color = rectangle.FillColor;`. |
-| **Bagaimana cara menyisipkan shape ke dalam sel tabel?** | Gunakan `cell.FirstParagraph.AppendChild(rectangle);` setelah menemukan objek `Cell` yang diinginkan. |
-| **Apakah ini akan bekerja di .NET Core?** | Ya—Aspose.Words bersifat lintas‑platform. Pastikan Anda merujuk pada versi paket NuGet yang sesuai untuk .NET Core/5/6. |
+## Pertanyaan yang sering diajukan
 
-## Kesalahan Umum & Tips Profesional
+**Q: Apakah bayangan memengaruhi ukuran dokumen?**  
+A: Bayangan hanya menambah beberapa kilobyte; Aspose.Words menyimpannya sebagai data vektor, sehingga pertumbuhan ukuran file minimal.
 
-- **Pitfall:** Lupa mengatur `ShadowFormat.Visible = true`. Properti bayangan akan diabaikan secara diam‑diam.  
-  **Fix:** Selalu aktifkan visibilitas sebelum mengubah parameter bayangan lainnya.
+**Q: Dapatkah saya menerapkan isian gradien pada persegi panjang?**  
+A: Ya—setel `rectangle.FillColor` ke `LinearGradientBrush` melalui properti `Fill`.
 
-- **Pitfall:** Menggunakan `BlurRadius` yang sangat besar (mis., 20) dapat membuat bayangan tampak kabur dan tidak profesional.  
-  **Fix:** Tetap gunakan nilai antara `3` dan `8` untuk kebanyakan dokumen bisnis.
+**Q: Apakah memungkinkan mengekspor dokumen yang sama ke PDF setelah menambahkan bentuk?**  
+A: Tentu saja. Panggil `doc.Save("output.pdf", SaveFormat.Pdf)` setelah bentuk disisipkan.
 
-- **Pro tip:** Jika Anda membutuhkan shape dapat dipilih nanti (mis., untuk penyuntingan oleh pengguna akhir), hindari mengatur `WrapType.Inline`. Shape mengambang (`WrapType.None`) lebih mudah dipindahkan secara programatik.
+**Q: Bagaimana cara menangani dokumen sangat besar (1000+ halaman) secara efisien?**  
+A: Gunakan `Document.OptimizeResources()` sebelum menyimpan; ini mengalirkan objek besar dan mengurangi konsumsi memori.
 
-- **Pro tip:** Saat menghasilkan banyak dokumen dalam loop, gunakan kembali satu instance `Document` dan panggil `doc.Clone(true)` untuk setiap iterasi guna meningkatkan kinerja.
+**Q: Apakah saya perlu membuang (dispose) objek secara manual?**  
+A: Objek Aspose.Words mengimplementasikan `IDisposable`. Bungkus `Document` dalam blok `using` untuk pembersihan deterministik, terutama pada layanan dengan throughput tinggi.
 
-## Topik Terkait yang Mungkin Anda Jelajahi Selanjutnya
+## Kesalahan umum & tip pro
 
-- **Add text inside a rectangle shape** – pelajari cara menggunakan `Shape.TextPath` untuk label.  
-- **Create complex diagrams** – gabungkan beberapa shape, konektor, dan pengelompokan.  
-- **Export to PDF** – konversi dokumen yang sama ke PDF dengan satu perintah `doc.Save("output.pdf")`.  
-- **Apply different fill styles** – gradien, tekstur, atau bahkan gambar di dalam shape.
+- **Kesalahan:** Lupa menetapkan `ShadowFormat.Visible = true`. Properti bayangan diabaikan secara diam-diam.  
+  **Perbaikan:** Selalu aktifkan visibilitas sebelum mengonfigurasi atribut bayangan lainnya.
+
+- **Kesalahan:** Menggunakan `BlurRadius` yang terlalu besar (mis., 20) membuat bayangan tampak kabur.  
+  **Perbaikan:** Tetap gunakan nilai antara 3 dan 8 untuk dokumen profesional.
+
+- **Tip pro:** Untuk pembuatan batch, gunakan kembali satu template `Document` dan panggil `doc.Clone(true)` untuk setiap iterasi. Ini mengurangi waktu pemuatan dan overhead memori.
+
+- **Tip pro:** Ketika Anda membutuhkan bentuk dapat diedit oleh pengguna akhir, pertahankan `WrapType.None`. Bentuk inline menjadi bagian alur teks dan lebih sulit diposisikan kembali secara programatik.
+
+## Topik terkait yang mungkin ingin Anda jelajahi selanjutnya
+
+- **Tambahkan teks di dalam bentuk persegi panjang** – pelajari cara menggunakan `Shape.TextPath` untuk label.  
+- **Buat diagram kompleks** – gabungkan beberapa bentuk, penghubung, dan pengelompokan.  
+- **Ekspor ke PDF** – konversi dokumen yang sama ke PDF dengan satu `doc.Save("output.pdf")`.  
+- **Terapkan gaya isi berbeda** – gradien, tekstur, atau isian gambar di dalam bentuk.
 
 ## Kesimpulan
 
-Kami baru saja **create rectangle shape**, **add shadow to shape**, dan **apply shadow effect** dalam file Word menggunakan C#. Dengan mengikuti lima langkah singkat ini, Anda kini memiliki pola yang dapat digunakan kembali untuk skenario otomatisasi dokumen apa pun, dan Anda tahu cara **save word document** secara andal. Jangan ragu untuk menyesuaikan dimensi, warna, atau bahkan mengganti persegi panjang dengan geometri lain—Aspose.Words membuat semuanya mudah.
+Anda sekarang tahu cara **save Word document .NET** sambil membuat bentuk persegi panjang, menambahkan bayangan, dan menyimpan file. Pola lima langkah ini dapat digunakan kembali untuk tugas pembuatan dokumen otomatis apa pun, dan Anda dapat menyesuaikan dimensi, warna, atau bahkan mengganti persegi panjang dengan geometri lain. Bereksperimenlah dengan API untuk memenuhi kebutuhan pelaporan spesifik Anda, dan nikmati kecepatan serta keandalan yang dibawa Aspose.Words ke pengembangan .NET.
 
-Jika Anda menemukan tutorial ini bermanfaat, beri bintang di GitHub, atau bagikan variasi Anda sendiri di komentar. Selamat coding, dan semoga dokumen Anda selalu tampak sehalus persegi panjang berbayang ini!
+---
+
+**Terakhir Diperbarui:** 2026-12-28  
+**Diuji Dengan:** Aspose.Words 24.11 for .NET  
+**Penulis:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

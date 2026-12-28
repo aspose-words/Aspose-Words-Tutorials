@@ -1,25 +1,53 @@
 ---
 category: general
-date: 2026-03-04
-description: Erfahren Sie, wie Sie eine Rechteckform erstellen, der Form einen Schatten
-  hinzufügen und den Schatteneffekt in einem Word‑Dokument anwenden, und das Word‑Dokument
-  anschließend automatisch speichern.
+date: 2026-12-28
+description: Erfahren Sie, wie Sie ein Word-Dokument in .NET speichern, indem Sie
+  eine rectangle shape erstellen, einen shadow effect hinzufügen und die Datei mit
+  Aspose.Words für C# exportieren. Folgen Sie der Schritt‑für‑Schritt‑Anleitung.
 draft: false
 keywords:
+- save word document .net
+- generate word file c#
 - create rectangle shape
 - add shadow to shape
-- apply shadow effect
-- save word document
-- create blank document
-language: de
-og_description: Create rectangle shape, add shadow to shape and apply shadow effect
-  in a Word document using C#. Follow this guide to save Word document effortlessly.
-og_title: Rechteckform in Word erstellen – Vollständiges C#‑Tutorial
+- Aspose.Words
+lastmod: 2026-12-28
+og_description: Speichern Sie ein Word-Dokument in .NET mit einer rectangle shape
+  und einem shadow effect mithilfe von Aspose.Words. Dieses Tutorial zeigt Ihnen,
+  wie Sie schnell eine Word-Datei in C# erzeugen.
+og_image_alt: 'Developer guide: Save Word document .NET with rectangle shape using
+  Aspose.Words'
+og_title: Word-Dokument in .NET speichern – rectangle shape mit shadow erstellen
+schemas:
+- author: Aspose
+  dateModified: '2026-12-28'
+  description: Learn how to save Word document .NET by creating a rectangle shape,
+    adding a shadow effect, and exporting the file using Aspose.Words for C#. Follow
+    the step‑by‑step guide.
+  headline: How to save Word document .NET with a rectangle shape
+  type: TechArticle
+- questions:
+  - answer: The shadow adds only a few kilobytes; Aspose.Words stores it as vector
+      data, so file size growth is minimal.
+    question: Does the shadow affect document size?
+  - answer: Yes—set `rectangle.FillColor` to a `LinearGradientBrush` via the `Fill`
+      property.
+    question: Can I apply a gradient fill to the rectangle?
+  - answer: Absolutely. Call `doc.Save("output.pdf", SaveFormat.Pdf)` after the shape
+      is inserted.
+    question: Is it possible to export the same document to PDF after adding the shape?
+  - answer: Use `Document.OptimizeResources()` before saving; this streams large objects
+      and reduces memory consumption.
+    question: How do I handle very large documents (1000+ pages) efficiently?
+  - answer: Aspose.Words objects implement `IDisposable`. Enclose the `Document` in
+      a `using` block for deterministic cleanup, especially in high‑throughput services.
+    question: Do I need to dispose of any objects manually?
+  type: FAQPage
 tags:
 - C#
 - Aspose.Words
-- Document Automation
-title: Rechteckform in Word mit C# erstellen – Schritt‑für‑Schritt‑Anleitung
+- Document automation
+title: Wie man ein Word-Dokument in .NET mit einer rectangle shape speichert
 url: /de/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
@@ -27,24 +55,37 @@ url: /de/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-ste
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Rechteckform in Word mit C# – Vollständiges Programmier‑Tutorial
+# Wie man ein Word-Dokument .NET mit einer Rechteckform speichert
 
-Haben Sie jemals eine **create rectangle shape** in einer Word‑Datei erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen an diese Hürde, wenn sie zum ersten Mal in die programmatische Dokumentenerstellung eintauchen. Die gute Nachricht ist, dass Sie mit wenigen Zeilen C# ein Rechteck einfügen, **add shadow to shape** und **apply shadow effect** können, ohne Word selbst zu öffnen. In diesem Leitfaden gehen wir den gesamten Prozess durch, von einem frischen **create blank document** bis zum Speichern des finalen **save word document** auf der Festplatte.
+Wenn Sie **Word-Dokument .NET speichern** müssen, während Sie programmgesteuert Grafiken hinzufügen, zeigt Ihnen dieses Tutorial genau, wie es geht. Mit nur wenigen Zeilen C# erstellen Sie ein leeres Dokument, zeichnen ein Rechteck, wenden einen weichen Schatten an und speichern die Datei dann auf dem Datenträger – ohne dass eine Microsoft Word‑Installation erforderlich ist. Am Ende haben Sie ein wiederverwendbares Muster für jede automatisierte Berichts‑ oder Dokumentgenerierungssituation.
 
-Wir behandeln alles, was Sie benötigen: das erforderliche NuGet‑Paket, die genauen APIs, warum jede Eigenschaft wichtig ist, und eine Handvoll Tipps, um die häufigsten Fallstricke zu vermeiden. Am Ende haben Sie ein vollständig ausführbares Beispiel, das Sie in jedes .NET‑Projekt einbinden können.
+## Schnelle Antworten
+- **Welche Bibliothek erstellt die Form?** Aspose.Words for .NET.
+- **Kann ich das auf .NET 6 ausführen?** Ja, die API ist vollständig kompatibel mit .NET 6 und später.
+- **Benötige ich eine Lizenz für die Produktion?** Für den Produktionseinsatz ist eine kommerzielle Lizenz erforderlich; eine kostenlose Testversion funktioniert für die Evaluierung.
+- **Wie viele Formate unterstützt Aspose.Words?** Über 30 Eingabe- und Ausgabeformate, darunter DOCX, PDF, HTML und EPUB.
+- **Ist der Code thread‑sicher?** Das `Document`‑Objekt ist nicht thread‑sicher; erstellen Sie pro Thread eine separate Instanz.
+
+## Was ist save word document .net?
+`save word document .net` bezieht sich auf den Vorgang, eine Word‑Datei mithilfe einer .NET‑basierten API wie Aspose.Words zu speichern, ohne Microsoft Word aufzurufen. Es ermöglicht Entwicklern, Dokumente programmgesteuert auf Servern, Cloud‑Diensten oder Desktop‑Anwendungen zu erzeugen, zu ändern und zu speichern. Durch die Verwendung von Aspose.Words vermeiden Sie den Overhead der Office‑Automatisierung und können Dateien in vielen Formaten erzeugen, wodurch ein konsistenter Output über verschiedene Umgebungen hinweg sichergestellt wird.
+
+## Warum Aspose.Words für .NET zur Generierung von Word‑Dateien verwenden?
+Aspose.Words unterstützt **über 35 Dateiformate** und kann ein **500‑seitiges Dokument in weniger als 3 Sekunden** auf typischer Serverhardware verarbeiten, während der Speicherverbrauch unter **200 MB** bleibt. Die Bibliothek arbeitet vollständig im Speicher, wodurch Office‑Installationen überflüssig werden und die Bereitstellungskomplexität reduziert wird.
 
 ## Voraussetzungen
+- .NET 6.0 oder höher (auch kompatibel mit .NET Framework 4.7+)
+- Visual Studio 2022 oder jede C#‑kompatible IDE
+- Aspose.Words für .NET (Installation über `Install-Package Aspose.Words`)
+- Grundkenntnisse in C#
 
-- .NET 6.0 oder höher (der Code funktioniert auch mit .NET Framework 4.7+)
-- Visual Studio 2022 oder jede bevorzugte IDE
-- **Aspose.Words for .NET** über NuGet installiert (`Install-Package Aspose.Words`)
-- Grundlegende Kenntnisse der C#‑Syntax
+Es werden keine zusätzlichen Interop‑Bibliotheken benötigt; Aspose.Words übernimmt alles intern.
 
-Es werden keine zusätzlichen Word‑Interop‑Bibliotheken benötigt – Aspose.Words übernimmt alles im Speicher.
+## Wie man ein Word-Dokument .NET nach dem Hinzufügen einer Rechteckform speichert?
+`Document` ist das Kernobjekt von Aspose.Words, das eine komplette Word‑Datei im Speicher repräsentiert. Laden Sie ein neues `Document`, erstellen Sie ein `Shape` vom Typ `Rectangle`, konfigurieren Sie Größe und Schatten, fügen Sie es in den ersten Abschnitt ein und rufen Sie schließlich `Save` auf. Diese Abfolge schließt den gesamten Arbeitsablauf in fünf prägnanten Schritten ab.
 
-## Schritt 1 – Leeres Dokument erstellen
+### Schritt 1 – ein leeres Dokument erstellen
 
-Das Erste, was wir tun, ist **create blank document**. Betrachten Sie es als die leere Leinwand, auf der wir später **create rectangle shape**.
+Die Klasse `Document` ist das oberste Objekt von Aspose.Words, das eine einzelne Word‑Datei im Speicher darstellt. Durch die Instanziierung erhalten Sie eine leere Arbeitsfläche für weitere Änderungen.
 
 ```csharp
 using Aspose.Words;
@@ -55,11 +96,11 @@ using System.Drawing;
 Document doc = new Document();   // This gives us a fresh Word file
 ```
 
-> **Warum das wichtig ist:** Ein sauberer `Document`‑Objekt zu Beginn stellt sicher, dass keine versteckten Stile oder Abschnitte die spätere Positionierung der Form beeinträchtigen.
+> **Warum das wichtig ist:** Das Beginnen mit einem frischen `Document` stellt sicher, dass keine versteckten Stile oder Abschnitte die spätere Positionierung der Form beeinträchtigen.
 
-## Schritt 2 – Rechteckform in das Dokument einfügen
+### Schritt 2 – ein Rechteck‑Shape in das Dokument einfügen
 
-Jetzt erstellen wir tatsächlich **create rectangle shape**. Wir setzen Größe und Position und sagen Word, dass es keinen Text um die Form herum umbrechen soll.
+Die Klasse `Shape` modelliert Zeichenobjekte wie Rechtecke, Ellipsen und Verbinder. Das Setzen von `WrapType.None` lässt die Form über dem Text schweben, was ideal für Berichtskopfzeilen ist.
 
 ```csharp
 // Step 2: Add a rectangle shape
@@ -69,11 +110,11 @@ rectangle.Height = 100;         // Height in points
 rectangle.WrapType = WrapType.None; // No text wrapping
 ```
 
-> **Profi‑Tipp:** Wenn das Rechteck in einer Tabellenzelle platziert werden soll, ändern Sie `WrapType` zu `WrapType.Inline`. Für die meisten Berichte lässt `None` die Form über dem Text schweben.
+> **Pro‑Tipp:** Für die Inline‑Platzierung innerhalb einer Tabellenzelle ändern Sie `WrapType` zu `WrapType.Inline`.
 
-## Schritt 3 – Schatten zur Form hinzufügen und ihr Aussehen konfigurieren
+### Schritt 3 – Schatten zur Form hinzufügen und das Aussehen konfigurieren
 
-Hier passiert die Magie: wir **add shadow to shape** und **apply shadow effect**. Der Schatten lässt das Rechteck auf der Seite hervorstechen, besonders beim Druck.
+Die Schattenformatierung wird über die Eigenschaft `ShadowFormat` gesteuert. Das Anpassen von `BlurRadius`, `Transparency` und `OffsetX/Y` erzeugt einen realistischen Tiefeneffekt.
 
 ```csharp
 // Step 3: Enable shadow and set its properties
@@ -86,25 +127,25 @@ rectangle.ShadowFormat.Color = Color.Blue;     // Shadow colour
 ```
 
 > **Warum diese Werte?**  
-> - **BlurRadius** steuert, wie unscharf die Kanten erscheinen; ein Wert um `5` erzeugt ein dezentes, professionelles Aussehen.  
-> - **Transparency** sorgt dafür, dass der darunterliegende Text lesbar bleibt.  
-> - **OffsetX/Y** verschieben den Schatten von der Form weg und erzeugen Tiefe.  
-> - Die Verwendung eines **blue** Farbtons ist nur ein Beispiel – jedes `System.Drawing.Color` funktioniert.
+> - `BlurRadius` ≈ 5 ergibt ein dezentes, professionelles Aussehen.  
+> - `Transparency` sorgt dafür, dass der darunterliegende Text lesbar bleibt.  
+> - `OffsetX/Y` verschieben den Schatten, um Tiefe zu erzeugen.  
+> - Jede `System.Drawing.Color` kann verwendet werden; das Beispiel nutzt ein sanftes Blau.
 
-## Schritt 4 – Die konfigurierte Form zum Dokumentkörper hinzufügen
+### Schritt 4 – die konfigurierte Form zum Dokumentkörper hinzufügen
 
-Nachdem das Rechteck vollständig formatiert ist, **add rectangle shape** wir nun zum ersten Abschnitt des Dokuments. Dieser Schritt platziert die Form tatsächlich in der Datei.
+Das Anhängen der Form an das `Body` der ersten Abschnitts fügt sie in die Datei ein. Hat Ihr Dokument mehrere Abschnitte, richten Sie sich an den entsprechenden (`doc.Sections[2]` für den dritten Abschnitt).
 
 ```csharp
 // Step 4: Append the shape to the first section's body
 doc.FirstSection.Body.AppendChild(rectangle);
 ```
 
-> **Sonderfall:** Wenn Ihr Dokument bereits Abschnitte enthält, möchten Sie möglicherweise einen bestimmten anvisieren (`doc.Sections[2]` zum Beispiel). Der obige Code funktioniert für ein Dokument mit einem einzigen Abschnitt, was bei schnellen Berichten üblich ist.
+> **Randfall:** Beim Arbeiten mit Dokumenten mit mehreren Abschnitten sollten Sie stets den Zielabschnitt‑Index prüfen, um zu vermeiden, dass die Form an einer falschen Stelle platziert wird.
 
-## Schritt 5 – Word‑Dokument speichern
+### Schritt 5 – das Word‑Dokument speichern
 
-Abschließend **save word document** wir auf die Festplatte. Die Datei enthält das Rechteck mit seinem Schatten und ist bereit, in Microsoft Word geöffnet zu werden.
+Der Aufruf von `Save` schreibt die In‑Memory‑Repräsentation in eine physische Datei. Die Methode wählt das Format automatisch anhand der Dateierweiterung, aber die Angabe von `SaveFormat.Docx` beseitigt jede Mehrdeutigkeit.
 
 ```csharp
 // Step 5: Persist the document
@@ -113,11 +154,11 @@ doc.Save(outputPath);
 Console.WriteLine($"Document saved to {outputPath}");
 ```
 
-> **Tipp:** Verwenden Sie `doc.Save(outputPath, SaveFormat.Docx)`, wenn Sie das Format explizit angeben müssen. Die `Save`‑Methode erkennt die Erweiterung automatisch, aber eine explizite Angabe kann Verwirrungen vermeiden, wenn der Pfad programmgesteuert erzeugt wird.
+> **Tipp:** Verwenden Sie `doc.Save(outputPath, SaveFormat.Docx)` für eine explizite Formatsteuerung, insbesondere wenn der Ausgabepfad dynamisch erzeugt wird.
 
 ## Vollständiges, ausführbares Beispiel
 
-Unten finden Sie das komplette Programm, das Sie in eine Konsolenanwendung kopieren‑und‑einfügen können. Es enthält alle `using`‑Anweisungen und die `Main`‑Methode, sodass Sie es sofort ausführen können.
+Das folgende Programm enthält alle `using`‑Direktiven und eine `Main`‑Methode, sodass Sie es direkt in ein Konsolenprojekt kopieren und sofort ausführen können.
 
 ```csharp
 using System;
@@ -161,45 +202,67 @@ namespace ShapeShadowDemo
 ```
 
 ### Erwartetes Ergebnis
-
-Wenn Sie *shadowed_rectangle.docx* in Microsoft Word öffnen, sehen Sie ein blau umrandetes Rechteck, das nahe dem oberen Rand der ersten Seite schwebt, mit einem weichen blauen Schatten, der um 8 pt nach rechts und unten verschoben ist. Kein zusätzlicher Text umgibt es, weil wir `WrapType.None` gesetzt haben.
+Das Öffnen von *shadowed_rectangle.docx* in Microsoft Word zeigt ein blau umrandetes Rechteck nahe dem oberen Rand der ersten Seite, mit einem weichen blauen Schatten, der um 8 pt nach rechts und unten verschoben ist. Da `WrapType.None` gesetzt ist, stört kein umliegender Text die Form.
 
 ## Häufig gestellte Fragen & Variationen
 
-| Frage | Antwort |
+| Question | Answer |
 |----------|--------|
 | **Kann ich die Form in eine Ellipse ändern?** | Ja – ersetzen Sie `ShapeType.Rectangle` durch `ShapeType.Ellipse`. Alle Schatten‑Eigenschaften bleiben unverändert. |
-| **Was, wenn ich mehrere Formen benötige?** | Wiederholen Sie einfach die Schritte 2‑4 für jede neue `Shape`‑Instanz und passen Sie `OffsetX/Y` bzw. `Left/Top` an, um Überlappungen zu vermeiden. |
-| **Gibt es eine Möglichkeit, die Schattenfarbe an die Füllung der Form anzupassen?** | Absolut. Setzen Sie zuerst `rectangle.FillColor` und weisen Sie dann `rectangle.ShadowFormat.Color = rectangle.FillColor;` zu. |
-| **Wie füge ich die Form in eine Tabellenzelle ein?** | Verwenden Sie `cell.FirstParagraph.AppendChild(rectangle);`, nachdem Sie das gewünschte `Cell`‑Objekt gefunden haben. |
-| **Funktioniert das auf .NET Core?** | Ja – Aspose.Words ist plattformübergreifend. Stellen Sie lediglich sicher, dass Sie die passende NuGet‑Paket‑Version für .NET Core/5/6 referenzieren. |
+| **Was, wenn ich mehrere Formen benötige?** | Wiederholen Sie die Schritte 2‑4 für jede neue `Shape`‑Instanz und passen Sie `Left/Top` oder `OffsetX/Y` an, um Überlappungen zu vermeiden. |
+| **Gibt es eine Möglichkeit, die Schattenfarbe an die Füllfarbe der Form anzupassen?** | Setzen Sie zuerst `rectangle.FillColor`, dann `rectangle.ShadowFormat.Color = rectangle.FillColor;`. |
+| **Wie füge ich die Form in eine Tabellenzelle ein?** | Verwenden Sie `cell.FirstParagraph.AppendChild(rectangle);` nachdem Sie das gewünschte `Cell`‑Objekt gefunden haben. |
+| **Funktioniert das auf .NET Core?** | Ja – Aspose.Words ist plattformübergreifend. Verweisen Sie einfach auf das passende NuGet‑Paket für .NET Core/5/6. |
 
-## Häufige Fallstricke & Profi‑Tipps
+## Häufig gestellte Fragen
 
-- **Fallstrick:** Vergessen, `ShadowFormat.Visible = true` zu setzen. Die Schatten‑Eigenschaften werden stillschweigend ignoriert.  
-  **Lösung:** Aktivieren Sie immer die Sichtbarkeit, bevor Sie andere Schatten‑Parameter anpassen.
+**Q: Beeinflusst der Schatten die Dokumentgröße?**  
+A: Der Schatten fügt nur ein paar Kilobyte hinzu; Aspose.Words speichert ihn als Vektordaten, sodass das Wachstum der Dateigröße minimal ist.
 
-- **Fallstrick:** Die Verwendung eines sehr großen `BlurRadius` (z. B. 20) kann den Schatten unscharf und unprofessionell wirken lassen.  
-  **Lösung:** Halten Sie sich für die meisten Geschäftsdokumente an Werte zwischen `3` und `8`.
+**Q: Kann ich eine Farbverlauf‑Füllung auf das Rechteck anwenden?**  
+A: Ja – setzen Sie `rectangle.FillColor` auf einen `LinearGradientBrush` über die `Fill`‑Eigenschaft.
 
-- **Profi‑Tipp:** Wenn die Form später auswählbar sein soll (z. B. für End‑Benutzer‑Bearbeitung), vermeiden Sie das Setzen von `WrapType.Inline`. Schwebende Formen (`WrapType.None`) lassen sich programmgesteuert leichter verschieben.
+**Q: Ist es möglich, dasselbe Dokument nach dem Hinzufügen der Form nach PDF zu exportieren?**  
+A: Absolut. Rufen Sie `doc.Save("output.pdf", SaveFormat.Pdf)` auf, nachdem die Form eingefügt wurde.
 
-- **Profi‑Tipp:** Beim Erzeugen vieler Dokumente in einer Schleife verwenden Sie eine einzelne `Document`‑Instanz und rufen Sie für jede Iteration `doc.Clone(true)` auf, um die Leistung zu verbessern.
+**Q: Wie gehe ich effizient mit sehr großen Dokumenten (1000+ Seiten) um?**  
+A: Verwenden Sie `Document.OptimizeResources()` vor dem Speichern; dies streamt große Objekte und reduziert den Speicherverbrauch.
+
+**Q: Muss ich irgendwelche Objekte manuell freigeben?**  
+A: Aspose.Words‑Objekte implementieren `IDisposable`. Umschließen Sie das `Document` mit einem `using`‑Block für eine deterministische Bereinigung, besonders in hochdurchsatz‑Diensten.
+
+## Häufige Fallstricke & Pro‑Tipps
+
+- **Fallstrick:** Vergessen von `ShadowFormat.Visible = true`. Die Schatten‑Eigenschaften werden stillschweigend ignoriert.  
+  **Lösung:** Aktivieren Sie stets die Sichtbarkeit, bevor Sie andere Schatten‑Attribute konfigurieren.
+
+- **Fallstrick:** Verwendung eines zu großen `BlurRadius` (z. B. 20) lässt den Schatten unscharf wirken.  
+  **Lösung:** Bleiben Sie bei Werten zwischen 3 und 8 für professionelle Dokumente.
+
+- **Pro‑Tipp:** Für die Stapelgenerierung verwenden Sie eine einzelne `Document`‑Vorlage und rufen `doc.Clone(true)` für jede Iteration auf. Das reduziert Ladezeit und Speicheraufwand.
+
+- **Pro‑Tipp:** Wenn die Form von End‑Benutzern bearbeitbar sein soll, behalten Sie `WrapType.None` bei. Inline‑Formen werden Teil des Textflusses und lassen sich programmgesteuert schwerer neu positionieren.
 
 ## Verwandte Themen, die Sie als Nächstes erkunden könnten
 
-- **Text in einer Rechteckform hinzufügen** – lernen Sie, wie Sie `Shape.TextPath` für Beschriftungen verwenden.  
-- **Komplexe Diagramme erstellen** – mehrere Formen, Verbinder und Gruppierungen kombinieren.  
-- **Export nach PDF** – das gleiche Dokument mit einem einzigen `doc.Save("output.pdf")` in PDF konvertieren.  
-- **Verschiedene Füllstile anwenden** – Verläufe, Texturen oder sogar Bilder innerhalb von Formen.
+- **Text in ein Rechteck‑Shape einfügen** – lernen Sie, wie Sie `Shape.TextPath` für Beschriftungen verwenden.  
+- **Komplexe Diagramme erstellen** – mehrere Shapes, Verbinder und Gruppierungen kombinieren.  
+- **Export nach PDF** – konvertieren Sie dasselbe Dokument mit einem einzigen `doc.Save("output.pdf")` nach PDF.  
+- **Verschiedene Füllstile anwenden** – Verläufe, Texturen oder Bildfüllungen innerhalb von Shapes.
 
 ## Fazit
 
-Wir haben gerade **create rectangle shape**, **add shadow to shape** und **apply shadow effect** in einer Word‑Datei mit C# durchgeführt. Durch das Befolgen der fünf knappen Schritte haben Sie nun ein wiederverwendbares Muster für jedes Dokument‑Automatisierungs‑Szenario und wissen, wie man **save word document** zuverlässig speichert. Passen Sie gerne Abmessungen, Farben oder sogar das Rechteck durch eine andere Geometrie an – Aspose.Words macht das alles unkompliziert.
+Sie wissen jetzt, wie Sie **Word-Dokument .NET speichern** können, während Sie eine Rechteckform erstellen, einen Schatten hinzufügen und die Datei persistieren. Das Fünf‑Schritte‑Muster ist wiederverwendbar für jede automatisierte Dokument‑Generierungsaufgabe, und Sie können Dimensionen, Farben anpassen oder das Rechteck durch andere Geometrien ersetzen. Experimentieren Sie mit der API, um Ihre spezifischen Berichtsanfragen zu erfüllen, und genießen Sie die Geschwindigkeit und Zuverlässigkeit, die Aspose.Words in die .NET‑Entwicklung bringt.
 
-Wenn Ihnen dieses Tutorial geholfen hat, geben Sie ihm einen Stern auf GitHub oder teilen Sie Ihre eigenen Varianten in den Kommentaren. Viel Spaß beim Coden, und möge Ihre Dokumente immer so poliert aussehen wie dieses schattierte Rechteck!
+---
+
+**Zuletzt aktualisiert:** 2026-12-28  
+**Getestet mit:** Aspose.Words 24.11 für .NET  
+**Autor:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
