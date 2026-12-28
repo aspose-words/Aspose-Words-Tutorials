@@ -207,8 +207,3 @@ Evet, `summarize` yöntem, çoklu belge özetlemesi için bir dizi belge nesnesi
 
 **S5: Özet uzunluğunu daha da özelleştirmek mümkün mü?**  
 Evet, ayarlayın `summary_length` parametre içinde `SummarizeOptions` Çıkış uzunluğu üzerinde daha hassas kontrol için.
-
-## Anahtar Kelime Önerileri
-- "AI Özetleme Python"
-- "Aspose.Kelime çevirisi"
-- "OpenAI belge işleme"

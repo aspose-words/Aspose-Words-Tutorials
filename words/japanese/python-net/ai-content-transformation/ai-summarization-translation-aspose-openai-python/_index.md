@@ -207,8 +207,3 @@ Aspose.Words for Python を使って AI による要約と翻訳を実装する�
 
 **Q5: 概要の長さをさらにカスタマイズすることは可能ですか?**  
 はい、調整してください `summary_length` パラメータ `SummarizeOptions` 出力の長さをより正確に制御します。
-
-## キーワードの推奨事項
-- 「AI要約Python」
-- 「Aspose.Words 翻訳」
-- 「OpenAIドキュメント処理」

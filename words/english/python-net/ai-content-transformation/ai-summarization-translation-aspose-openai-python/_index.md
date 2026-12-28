@@ -212,8 +212,3 @@ Implement try-except blocks around your code to catch and manage exceptions effe
 
 **Q5: Is it possible to customize summary length further?**  
 Yes, adjust the `summary_length` parameter in `SummarizeOptions` for more precise control over output length.
-
-## Keyword Recommendations
-- "AI Summarization Python"
-- "Aspose.Words translation"
-- "OpenAI document processing"

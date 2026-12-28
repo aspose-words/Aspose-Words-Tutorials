@@ -207,8 +207,3 @@ Implementera try-except-block runt din kod för att effektivt fånga och hantera
 
 **F5: Är det möjligt att anpassa sammanfattningens längd ytterligare?**  
 Ja, justera `summary_length` parameter i `SummarizeOptions` för mer exakt kontroll över utgångslängden.
-
-## Nyckelordsrekommendationer
-- "AI-sammanfattning i Python"
-- "Aspose.Words översättning"
-- "OpenAI-dokumentbehandling"

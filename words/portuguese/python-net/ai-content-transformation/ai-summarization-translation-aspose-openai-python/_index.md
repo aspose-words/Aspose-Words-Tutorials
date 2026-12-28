@@ -207,8 +207,3 @@ Implemente blocos try-except em seu código para capturar e gerenciar exceções
 
 **É possível personalizar ainda mais o tamanho do resumo?**  
 Sim, ajuste o `summary_length` parâmetro em `SummarizeOptions` para um controle mais preciso sobre o comprimento da saída.
-
-## Recomendações de palavras-chave
-- "Sumarização de IA em Python"
-- "Tradução Aspose.Words"
-- "Processamento de documentos OpenAI"

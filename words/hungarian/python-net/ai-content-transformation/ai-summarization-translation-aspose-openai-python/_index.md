@@ -207,8 +207,3 @@ Implementálj try-except blokkokat a kódod köré a kivételek hatékony elkap�
 
 **5. kérdés: Lehetséges-e tovább testreszabni az összefoglaló hosszát?**  
 Igen, állítsa be a `summary_length` paraméter `SummarizeOptions` a kimeneti hossz pontosabb szabályozása érdekében.
-
-## Kulcsszóajánlások
-- "Mesterséges intelligencia összefoglaló Pythonban"
-- "Aspose.Words fordítás"
-- "OpenAI dokumentumfeldolgozás"

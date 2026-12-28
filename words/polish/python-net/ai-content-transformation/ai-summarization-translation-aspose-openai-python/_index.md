@@ -207,8 +207,3 @@ Zaimplementuj w kodzie bloki try-except, aby skutecznie wychwytywać i zarządza
 
 **P5: Czy istnieje możliwość dalszego dostosowania długości podsumowania?**  
 Tak, dostosuj `summary_length` parametr w `SummarizeOptions` dla dokładniejszej kontroli długości wyjściowej.
-
-## Rekomendacje słów kluczowych
-- „Podsumowanie AI Python”
-- „Tłumaczenie Aspose.Words”
-- „Przetwarzanie dokumentów OpenAI”

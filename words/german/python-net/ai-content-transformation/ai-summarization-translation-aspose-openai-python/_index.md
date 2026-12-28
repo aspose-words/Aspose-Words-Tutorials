@@ -207,8 +207,3 @@ Implementieren Sie Try-Except-Blöcke um Ihren Code, um Ausnahmen effektiv abzuf
 
 **F5: Ist es möglich, die Länge der Zusammenfassung weiter anzupassen?**  
 Ja, passen Sie die `summary_length` Parameter in `SummarizeOptions` für eine präzisere Kontrolle der Ausgabelänge.
-
-## Keyword-Empfehlungen
-- "KI-Zusammenfassung Python"
-- "Aspose.Words Übersetzung"
-- „OpenAI-Dokumentenverarbeitung“

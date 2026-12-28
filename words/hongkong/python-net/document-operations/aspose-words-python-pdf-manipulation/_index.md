@@ -244,10 +244,3 @@ Aspose.Words for Python 提供了用於進階 PDF 操作的強大工具，使其
 
 **如何解決轉換錯誤？**  
 檢查錯誤訊息並確保 PDF 未損壞或不受支援。
-
-## 關鍵字推薦
-- 《進階 PDF 操作》
-- “Aspose.Words for Python”
-- “PDF 轉換為 DOCX”
-- 《用 Python 進行文件管理》
-- “處理加密的 PDF”

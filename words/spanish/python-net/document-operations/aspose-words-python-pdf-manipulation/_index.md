@@ -244,10 +244,3 @@ El rendimiento depende de los recursos del sistema; los documentos grandes puede
 
 **¿Cómo puedo solucionar errores de conversión?**  
 Verifique los mensajes de error y asegúrese de que los archivos PDF no estén dañados o no sean compatibles.
-
-## Recomendaciones de palabras clave
-- Manipulación avanzada de PDF
-- "Aspose.Words para Python"
-- Conversión de PDF a DOCX
-- Gestión de documentos con Python
-- Manejo de archivos PDF cifrados

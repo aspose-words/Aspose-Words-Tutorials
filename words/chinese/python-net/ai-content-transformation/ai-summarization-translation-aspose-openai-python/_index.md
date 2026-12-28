@@ -207,8 +207,3 @@ Aspose.Words for Python 允许您以编程方式处理 Word 文档。开始使�
 
 **是否可以进一步自定义摘要长度？**  
 是的，调整 `summary_length` 参数输入 `SummarizeOptions` 以便更精确地控制输出长度。
-
-## 关键词推荐
-- 《AI摘要Python》
-- “Aspose.Words 翻译”
-- “OpenAI文档处理”

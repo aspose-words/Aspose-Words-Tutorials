@@ -244,10 +244,3 @@ De prestaties zijn afhankelijk van de systeembronnen. Grote documenten vereisen 
 
 **Hoe los ik conversiefouten op?**  
 Controleer de foutmeldingen en zorg ervoor dat PDF's niet beschadigd of niet-ondersteund zijn.
-
-## Aanbevelingen voor trefwoorden
-- "Geavanceerde PDF-manipulatie"
-- "Aspose.Words voor Python"
-- "PDF-conversie naar DOCX"
-- "Documentbeheer met Python"
-- "Omgaan met gecodeerde PDF's"

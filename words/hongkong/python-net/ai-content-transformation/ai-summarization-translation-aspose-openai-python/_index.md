@@ -207,8 +207,3 @@ Aspose.Words for Python 可讓您以程式設計方式處理 Word 文件。開�
 
 **是否可以進一步自訂摘要長度？**  
 是的，調整 `summary_length` 參數輸入 `SummarizeOptions` 以便更精確地控制輸出長度。
-
-## 關鍵字推薦
-- 《AI摘要Python》
-- “Aspose.Words 翻譯”
-- “OpenAI文檔處理”

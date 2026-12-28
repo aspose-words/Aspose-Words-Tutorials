@@ -244,10 +244,3 @@ Die Leistung hängt von den Systemressourcen ab; große Dokumente benötigen mö
 
 **Wie behebe ich Konvertierungsfehler?**  
 Überprüfen Sie die Fehlermeldungen und stellen Sie sicher, dass die PDF-Dateien nicht beschädigt oder nicht unterstützt werden.
-
-## Keyword-Empfehlungen
-- „Erweiterte PDF-Manipulation“
-- „Aspose.Words für Python“
-- „PDF-Konvertierung in DOCX“
-- "Dokumentenmanagement mit Python"
-- „Umgang mit verschlüsselten PDFs“

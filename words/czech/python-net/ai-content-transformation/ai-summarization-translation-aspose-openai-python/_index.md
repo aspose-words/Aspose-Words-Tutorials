@@ -207,8 +207,3 @@ Jste připraveni tyto znalosti uvést do praxe? Zkuste toto řešení implemento
 
 **Q5: Je možné dále přizpůsobit délku souhrnu?**
 - **A:** Ano, upravte `summary_length` parametr v `SummarizeOptions` pro přesnější kontrolu nad délkou výstupu.
-
-## Doporučení klíčových slov
-- "Shrnutí umělé inteligence v Pythonu"
-- „Překlad Aspose.Words“
-- „Zpracování dokumentů v OpenAI“

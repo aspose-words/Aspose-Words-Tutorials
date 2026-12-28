@@ -207,8 +207,3 @@ Implementeer try-except-blokken in uw code om uitzonderingen effectief te detect
 
 **Is het mogelijk om de lengte van de samenvatting verder aan te passen?**  
 Ja, pas de `summary_length` parameter in `SummarizeOptions` voor nauwkeurigere controle over de uitvoerlengte.
-
-## Aanbevelingen voor trefwoorden
-- "AI-samenvatting Python"
-- "Aspose.Woorden vertaling"
-- "OpenAI-documentverwerking"

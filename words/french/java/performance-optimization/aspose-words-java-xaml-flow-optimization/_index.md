@@ -202,8 +202,3 @@ class XamlReplaceBackslashWithYenSign {
 
 ## Conclusion
 Optimiser le flux XAML avec Aspose.Words pour Java peut considérablement améliorer votre flux de traitement de documents. En maîtrisant la gestion des images, les rappels de progression et les remplacements de caractères, vous serez bien équipé pour relever les différents défis de la conversion de documents. Pour approfondir vos connaissances, n'hésitez pas à explorer les autres fonctionnalités d'Aspose.Words, telles que les polices personnalisées ou les options de formatage avancées.
-
-## Recommandations de mots clés
-- « Optimisation du flux XAML avec Aspose.Words »
-- « Aspose.Words pour la gestion des images Java »
-- « Rappels de progression Java lors de l'enregistrement de documents »

@@ -17,8 +17,6 @@ weight: 1
 
 문서를 수동으로 형식 변환하면서 시간도 낭비하고 데이터 손실 위험도 감수하고 계신가요? 개발자에게 문서 변환을 효율화하는 것은 게임 체인저가 될 수 있습니다. **Aspose.Words for Java**를 사용하면 **rtf to docx 변환**이 손쉽게 이루어집니다. 이 튜토리얼에서는 복잡한 문서 변환을 효율적으로 처리하도록 설계된 강력한 라이브러리를 사용해 Rich Text Format(RTF) 파일을 Microsoft Word의 DOCX 형식으로 변환하는 방법을 단계별로 안내합니다.
 
-**키워드:** Aspose.Words Java, RTF to DOCX conversion, document conversion in Java
-
 ### 빠른 답변
 - **Java에서 rtf to docx 변환을 위한 주요 라이브러리는 무엇인가요?** Aspose.Words for Java.  
 - **프로덕션 사용에 라이선스가 필요합니까?** 예 – *aspose words license java* 섹션을 참고하세요.  

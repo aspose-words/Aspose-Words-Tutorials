@@ -207,8 +207,3 @@ Implemente bloques try-except alrededor de su código para capturar y administra
 
 **¿Es posible personalizar aún más la longitud del resumen?**  
 Sí, ajusta el `summary_length` parámetro en `SummarizeOptions` para un control más preciso sobre la longitud de salida.
-
-## Recomendaciones de palabras clave
-- Resumen de IA en Python
-- Traducción de Aspose.Words
-- Procesamiento de documentos con OpenAI

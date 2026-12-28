@@ -207,8 +207,3 @@ Terapkan blok try-except di sekitar kode Anda untuk menangkap dan mengelola peng
 
 **Q5: Apakah mungkin untuk menyesuaikan panjang ringkasan lebih lanjut?**  
 Ya, sesuaikan `summary_length` parameter dalam `SummarizeOptions` untuk pengendalian yang lebih tepat terhadap panjang keluaran.
-
-## Rekomendasi Kata Kunci
-- “Ringkasan AI Python”
-- "Terjemahan Aspose.Words"
-- "Pemrosesan dokumen OpenAI"

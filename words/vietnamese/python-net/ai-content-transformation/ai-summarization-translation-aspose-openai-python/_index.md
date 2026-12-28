@@ -207,8 +207,3 @@ Triển khai các khối try-except xung quanh mã của bạn để phát hiệ
 
 **Câu hỏi 5: Có thể tùy chỉnh thêm độ dài của bản tóm tắt không?**  
 Vâng, điều chỉnh `summary_length` tham số trong `SummarizeOptions` để kiểm soát chính xác hơn độ dài đầu ra.
-
-## Khuyến nghị từ khóa
-- "Tóm tắt AI Python"
-- "Bản dịch Aspose.Words"
-- "Xử lý tài liệu OpenAI"

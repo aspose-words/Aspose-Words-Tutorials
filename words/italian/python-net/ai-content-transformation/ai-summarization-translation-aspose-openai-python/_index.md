@@ -207,8 +207,3 @@ Implementa blocchi try-except nel tuo codice per catturare e gestire efficacemen
 
 **D5: È possibile personalizzare ulteriormente la lunghezza del riepilogo?**  
 Sì, regola il `summary_length` parametro in `SummarizeOptions` per un controllo più preciso sulla lunghezza dell'output.
-
-## Consigli per le parole chiave
-- "Riepilogo AI Python"
-- "Traduzione di Aspose.Words"
-- "Elaborazione dei documenti OpenAI"

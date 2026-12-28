@@ -244,10 +244,3 @@ Kinerja bergantung pada sumber daya sistem; dokumen besar mungkin memerlukan leb
 
 **Bagaimana cara memecahkan masalah kesalahan konversi?**  
 Periksa pesan kesalahan dan pastikan PDF tidak rusak atau tidak didukung.
-
-## Rekomendasi Kata Kunci
-- "Manipulasi PDF Tingkat Lanjut"
-- "Aspose.Words untuk Python"
-- "Konversi PDF ke DOCX"
-- "Manajemen Dokumen dengan Python"
-- "Menangani PDF Terenkripsi"
