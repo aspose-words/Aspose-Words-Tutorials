@@ -38,7 +38,7 @@ using Aspose.Words.Saving;
 在深入代码之前，请确保你的项目已正确设置。以下是一份快速检查清单：
 
 1. 创建新项目：打开 Visual Studio 并创建一个新的控制台应用程序项目。
-2. 添加 Aspose.Words 引用：下载 Aspose.Words 库并将其添加到您的项目中。您可以通过 NuGet 包管理器搜索以下内容来执行此操作： `Aspose。Words`.
+2. 添加 Aspose.Words 引用：下载 Aspose.Words 库并将其添加到您的项目中。您可以通过 NuGet 包管理器搜索以下内容来执行此操作： `Aspose.Words`.
 
 ```csharp
 Install-Package Aspose.Words

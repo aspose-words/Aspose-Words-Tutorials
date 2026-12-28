@@ -48,7 +48,7 @@ using Aspose.Words.Saving;
 ## Aspose.Wordsの追加
 
 1. NuGetパッケージの管理: ソリューションエクスプローラーでプロジェクトを右クリックし、 `Manage NuGet Packages`。
-2. Aspose.Wordsを検索: NuGetパッケージマネージャーで、 `Aspose。Words`.
+2. Aspose.Wordsを検索: NuGetパッケージマネージャーで、 `Aspose.Words`.
 3. Aspose.Wordsをインストール: クリック `Install` Aspose.Words ライブラリをプロジェクトに追加します。
 
 ## ステップ2: Word文書を読み込む

@@ -63,7 +63,7 @@ builder.InsertHyperlink("Aspose Website", "https://www.aspose.com", 假);
 builder.InsertHyperlink("Contact Support", "mailto:support@aspose.com", false);
 ```
 
-现在，点击“联系支持”将打开默认电子邮件客户端，其中包含一封新的电子邮件，地址为 `support@aspose。com`.
+现在，点击“联系支持”将打开默认电子邮件客户端，其中包含一封新的电子邮件，地址为 `support@aspose.com`.
 
 ## 步骤5：自定义超链接外观
 

@@ -63,7 +63,7 @@ builder.InsertHyperlink("Aspose Website", "https://www.aspose.com", 偽);
 builder.InsertHyperlink("Contact Support", "mailto:support@aspose.com", false);
 ```
 
-「サポートに問い合わせる」をクリックすると、デフォルトのメールクライアントが開き、新しいメールが送信されます。 `support@aspose。com`.
+「サポートに問い合わせる」をクリックすると、デフォルトのメールクライアントが開き、新しいメールが送信されます。 `support@aspose.com`.
 
 ## ステップ5: ハイパーリンクの外観をカスタマイズする
 

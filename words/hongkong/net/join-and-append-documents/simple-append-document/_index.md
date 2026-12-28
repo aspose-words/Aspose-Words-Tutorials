@@ -38,7 +38,7 @@ using Aspose.Words.Saving;
 在深入研究程式碼之前，請確保您的專案已正確設定。以下是一份快速清單：
 
 1. 建立新專案：開啟 Visual Studio 並建立一個新的控制台應用程式專案。
-2. 新增 Aspose.Words 參考：下載並將 Aspose.Words 庫新增至您的專案。您可以透過 NuGet 套件管理器搜尋 `Aspose。Words`.
+2. 新增 Aspose.Words 參考：下載並將 Aspose.Words 庫新增至您的專案。您可以透過 NuGet 套件管理器搜尋 `Aspose.Words`.
 
 ```csharp
 Install-Package Aspose.Words

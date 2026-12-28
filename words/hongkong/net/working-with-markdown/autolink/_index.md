@@ -63,7 +63,7 @@ builder.InsertHyperlink("Aspose Website", "https://www.aspose.com", 假);
 builder.InsertHyperlink("Contact Support", "mailto:support@aspose.com", false);
 ```
 
-現在，點擊「聯絡支援」將開啟預設電子郵件用戶端，其中包含一封新的電子郵件，地址為 `support@aspose。com`.
+現在，點擊「聯絡支援」將開啟預設電子郵件用戶端，其中包含一封新的電子郵件，地址為 `support@aspose.com`.
 
 ## 步驟5：自訂超連結外觀
 

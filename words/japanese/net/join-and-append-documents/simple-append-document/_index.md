@@ -38,7 +38,7 @@ using Aspose.Words.Saving;
 コードの説明に入る前に、プロジェクトが正しく設定されていることを確認してください。簡単なチェックリストを以下に示します。
 
 1. 新しいプロジェクトを作成する: Visual Studio を開き、新しいコンソール アプリ プロジェクトを作成します。
-2. Aspose.Wordsリファレンスの追加：Aspose.Wordsライブラリをダウンロードしてプロジェクトに追加します。NuGetパッケージマネージャーで以下のファイルを検索して追加できます。 `Aspose。Words`.
+2. Aspose.Wordsリファレンスの追加：Aspose.Wordsライブラリをダウンロードしてプロジェクトに追加します。NuGetパッケージマネージャーで以下のファイルを検索して追加できます。 `Aspose.Words`.
 
 ```csharp
 Install-Package Aspose.Words
