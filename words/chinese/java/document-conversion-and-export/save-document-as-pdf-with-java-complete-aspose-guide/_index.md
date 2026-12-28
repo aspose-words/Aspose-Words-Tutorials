@@ -199,5 +199,3 @@ A: Apache POI 能读取 DOCX，但缺乏强大的 PDF 渲染能力。对于生�
 接下来，你可以探索 **aspose convert docx pdf** 的功能，例如 PDF/A 合规、数字签名，或并行转换多个文档。该库功能丰富——尝试其其他选项，看看哪种最适合你的工作流。
 
 遇到棘手的转换场景或无法解决的 bug？留下评论，让我们一起排查。祝编码愉快，尽情享受新生成的 PDF！  
-
-![保存文档为 PDF 工作流图](https://example.com/images/save-document-as-pdf.png "保存文档为 PDF 工作流")

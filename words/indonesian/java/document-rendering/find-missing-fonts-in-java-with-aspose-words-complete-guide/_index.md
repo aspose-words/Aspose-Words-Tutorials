@@ -71,8 +71,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Itu saja. Tidak ada pustaka tambahan, tidak ada konfigurasi rumit, hanya Java biasa dan Aspose.
 
-![Diagram menemukan font yang hilang](https://example.com/find-missing-fonts.png "Diagram menemukan font yang hilang")
-
 *Gambar di atas menggambarkan alur: load → diagnostics → warnings → output.*
 
 ## Langkah 1: Siapkan LoadOptions dan Tentukan Format Dokumen

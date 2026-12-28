@@ -43,8 +43,6 @@ url: /zh/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-c
 
 ---
 
-![展示如何在 Java 中使用 Aspose.Words 处理字体的示意图](https://example.com/handle-fonts-diagram.png "如何处理字体示意图")
-
 *图片 alt 文本：如何处理字体示意图*
 
 ---

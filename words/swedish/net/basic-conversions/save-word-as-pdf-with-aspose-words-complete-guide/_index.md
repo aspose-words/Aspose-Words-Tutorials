@@ -228,8 +228,6 @@ Om inga varningar visas, har din **spara word som pdf**‑operation använt exak
 
 ## Visuell sammanfattning
 
-![Save Word as PDF workflow diagram](https://example.com/diagram.png "Save Word as PDF workflow")
-
 *Bildens alt‑text:* **save word as pdf** arbetsflöde som visar inläsning, varningssamling och PDF‑utdata.
 
 ## Vanliga frågor & svar

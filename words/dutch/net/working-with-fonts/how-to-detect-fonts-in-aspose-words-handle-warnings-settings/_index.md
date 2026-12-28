@@ -37,8 +37,6 @@ In deze tutorial lopen we stap voor stap door **hoe je lettertypen** kunt detect
 
 Als je dit allemaal hebt, geweldig – laten we beginnen.
 
-![screenshot van lettertypen detecteren](https://example.com/detect-fonts.png "voorbeelduitvoer van lettertypen detecteren")
-
 ## Lettertypen detecteren met Aspose.Words
 
 De eerste stap is Aspose.Words laten weten dat je geïnteresseerd bent in lettertype‑substitutie‑gebeurtenissen. Dit doe je door een aangepaste waarschuwing‑callback te leveren via **Aspose lettertype‑instellingen**. De callback ontvangt een `WarningInfo`‑object voor elke vervanging, waardoor je **lettertypen** tijdens runtime **detecteren** kunt.

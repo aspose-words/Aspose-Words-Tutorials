@@ -41,8 +41,6 @@ Dans ce guide, nous parcourrons un exemple Java complet, prêt à l’exécution
 
 ---
 
-![Diagramme du tutoriel de substitution de police Aspose](https://example.com/images/font-substitution-diagram.png "Diagramme du tutoriel de substitution de police Aspose")
-
 ## Étape 1 – Définir un callback d’avertissement pour capturer les substitutions  
 
 La première chose qu’Aspose.Words fait lorsqu’il ne trouve pas la police demandée est de déclencher un événement `WarningInfo`. En implémentant `IWarningCallback`, vous pouvez enregistrer, afficher ou même interrompre le chargement si vous le souhaitez.

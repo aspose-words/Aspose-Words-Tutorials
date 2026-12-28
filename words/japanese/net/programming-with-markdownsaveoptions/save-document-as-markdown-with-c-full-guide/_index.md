@@ -235,5 +235,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 * Hugo や Jekyll などの静的サイトジェネレータ用にフロントマターのメタデータを追加する。
 
 コーディングを楽しんで、Markdown が常に整然としていることを願っています！
-
-![ソースドキュメントから Markdown へのフローとリソースフォルダーを示す図 – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown フローダイアグラム")

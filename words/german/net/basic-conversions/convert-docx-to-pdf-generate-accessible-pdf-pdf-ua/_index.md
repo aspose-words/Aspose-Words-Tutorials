@@ -38,8 +38,6 @@ In diesem Tutorial sehen Sie, wie Sie **DOCX in PDF konvertieren** **und** eine 
 
 Keine externen Werkzeuge, keine umständliche Nachbearbeitung. Am Ende haben Sie ein einsatzbereites Snippet, das Sie in jede C#‑Konsolen‑App, Web‑Service oder Azure‑Function einbinden können.
 
-![Illustration zur Konvertierung von DOCX zu PDF](https://example.com/convert-docx-to-pdf.png "DOCX zu PDF konvertieren")
-
 ## Voraussetzungen
 
 | Anforderung | Warum es wichtig ist |

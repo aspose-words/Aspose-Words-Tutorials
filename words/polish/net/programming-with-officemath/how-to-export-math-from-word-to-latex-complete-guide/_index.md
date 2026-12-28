@@ -245,8 +245,6 @@ Jeśli interesują Cię pokrewne tematy, rozważ zagłębienie się w:
 
 Wypróbuj, dostosuj opcje i pozwól kodowi wykonać ciężką pracę. Powodzenia w kodowaniu i niech Twoje równania zawsze renderują się perfekcyjnie w LaTeX! 
 
-![Diagram ilustrujący przepływ od dokumentu Word → Aspose.Words → eksport LaTeX → plik tekstowy](https://example.com/diagram-export-math.png "Jak wyeksportować równania z Worda do LaTeX")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkryć alternatywne podejścia w własnych projektach.

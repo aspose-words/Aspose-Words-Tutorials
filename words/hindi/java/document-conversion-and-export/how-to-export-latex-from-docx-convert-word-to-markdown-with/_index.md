@@ -211,5 +211,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 अगली चुनौती के लिए तैयार हैं? इस पाइपलाइन को CI/CD जॉब के साथ जोड़ें जो Git रिपॉज़िटरी में नई `.docx` फ़ाइलों को देखता है, उन्हें तुरंत बदलता है, और परिणामस्वरूप Markdown को static‑site जेनरेटर पर प्रकाशित करता है। आप विभिन्न वातावरणों (Docker, Azure Functions, आदि) में **save document as markdown** करने के तरीके भी खोजेंगे।
 
 यदि आपको कोई समस्या आती है—जैसे गायब समीकरण या अप्रत्याशित इमेज़ आकार—तो टिप्स सेक्शन को फिर से देखें या नीचे टिप्पणी छोड़ें। शुभ रूपांतरण!
-
-![Diagram showing the conversion flow from DOCX to Markdown with LaTeX export – how to export latex](https://example.com/convert-flow.png "Diagram illustrating how to export latex while converting DOCX to Markdown")

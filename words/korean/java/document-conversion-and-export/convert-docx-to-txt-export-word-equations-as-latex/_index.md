@@ -215,8 +215,6 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 
 ## 시각적 개요
 
-![docx를 txt로 변환 예시](https://example.com/images/convert-docx-to-txt.png "docx를 txt로 변환 예시")
-
 [docx를 txt로 변환 예시](https://example.com/images/convert-docx-to-txt.png "docx를 txt로 변환 예시")
 
 *Alt text:* “docx를 txt로 변환 예시: LaTeX 수식이 포함된 Word 파일을 평문 텍스트로 저장하는 모습”

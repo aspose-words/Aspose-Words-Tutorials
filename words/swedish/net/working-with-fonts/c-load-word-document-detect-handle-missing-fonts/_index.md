@@ -43,8 +43,6 @@ I den här handledningen går vi igenom en komplett, färdig‑körbar lösning 
 
 Klar? Låt oss dyka ner.
 
-![c# load word document saknade teckensnitt upptäckt](https://example.com/placeholder.png "c# load word document – upptäck saknade teckensnitt")
-
 ## Steg 1: Ställ in LoadOptions för varningar om teckensnittssubstitution
 
 När du **c# load word document** använder Aspose.Words sin interna teckensnittsmotor. Som standard ersätter den tyst saknade teckensnitt, vilket kan dölja problem. För att få motorn att tala måste vi skapa en `LoadOptions`‑instans och fästa ett `FontSettings`‑objekt.

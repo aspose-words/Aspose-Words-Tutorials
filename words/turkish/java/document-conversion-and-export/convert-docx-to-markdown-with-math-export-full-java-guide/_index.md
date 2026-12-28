@@ -120,8 +120,6 @@ implementation 'com.aspose:aspose-words:23.10'
 
 Artık temel hazır, adım adım dönüşüm sürecine göz atalım.
 
-![DOCX'i Markdown'a Dönüştürme örneği](https://example.com/convert-docx-to-markdown.png "docx'i markdown'a dönüştür")
-
 *Görsel alt metni: “convert docx to markdown örneği, öncesi ve sonrası gösteriliyor”*
 
 ## DOCX dosyasını güvenli bir şekilde nasıl yüklerim?

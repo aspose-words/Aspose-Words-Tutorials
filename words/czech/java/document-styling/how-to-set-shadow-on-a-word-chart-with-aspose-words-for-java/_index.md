@@ -176,8 +176,6 @@ Otevřete `output.docx` v Microsoft Wordu:
 * Tenké šedé ohraničení obklopuje graf.
 * Pokud jste přidali krok rozdělení, výseky jsou mírně odděleny.
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="Word chart with shadow and gray border"}
-
 ## Časté otázky a řešení okrajových případů
 
 ### Co když dokument obsahuje více grafů?

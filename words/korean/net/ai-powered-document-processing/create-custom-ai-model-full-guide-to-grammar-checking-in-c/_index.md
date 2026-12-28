@@ -71,8 +71,6 @@ url: /ko/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to
 
 추가 NuGet 패키지는 AI 클라이언트와 DOCX 파서 외에 필요하지 않습니다; 튜토리얼에서는 필요한 `using` 지시문을 정확히 보여줍니다.
 
-![맞춤형 AI 모델을 만들고, DOCX 파일을 로드하고, 문법 검사를 실행하고 결과를 보는 과정을 보여주는 다이어그램](https://example.com/ai-grammar-workflow.png "맞춤형 AI 모델 워크플로우 다이어그램")
-
 *Alt text: 맞춤형 AI 모델을 만들고 워드 문서에서 문법 검사를 실행하는 과정을 보여주는 다이어그램.*
 
 ## 단계 1: 맞춤형 AI 모델 만들기 – 엔드포인트 및 인증 설정

@@ -132,8 +132,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 Megnyithatod a Markdown fájlt bármelyik nézőben (VS Code, GitHub vagy egy statikus weboldalkészítő), és az eredeti képek pontosan ott fognak megjelenni, ahol a Word dokumentumban voltak.
 
-![Folder structure showing Resources folder with extracted images – save docx as markdown](https://example.com/placeholder.png "Folder structure for extracted images – save docx as markdown")
-
 *Kép alt szöveg: “Folder structure for extracted images – save docx as markdown” – megfelel a kép alt követelménynek a fő kulcsszóhoz.*
 
 ## Teljes működő példa (másolás‑beillesztés kész)

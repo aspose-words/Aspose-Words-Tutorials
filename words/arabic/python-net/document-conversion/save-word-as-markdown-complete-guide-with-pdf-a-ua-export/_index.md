@@ -45,8 +45,6 @@ url: /ar/python/document-conversion/save-word-as-markdown-complete-guide-with-pd
 
 إذا كان لديك هذه المتطلبات، لنبدأ.
 
-![مخطط سير التحويل – حفظ Word كـ markdown، ثم التحويل إلى PDF/A‑UA](https://example.com/images/convert-pipeline.png "مخطط حفظ Word كـ markdown")
-
 ## حفظ Word كـ Markdown – خطوة بخطوة
 
 ### تحميل DOCX بوضع الاسترداد

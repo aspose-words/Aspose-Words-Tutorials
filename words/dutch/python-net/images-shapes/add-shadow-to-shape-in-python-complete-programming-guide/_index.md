@@ -159,8 +159,6 @@ Je kunt deze waarden zelfs animeren als je een reeks dia's genereert — loop ge
 
 Open `shadow_demo.pdf` in een PDF‑viewer. Je zou een nette rechthoek moeten zien met een zachte, half‑transparante zwarte schaduw die diagonaal naar rechtsonder is verschoven. Als de schaduw te hard lijkt, verlaag dan de `opacity` of verhoog de `blur`. Een lichtere uitstraling nodig? Probeer `aw.Color.gray` in plaats van zwart.
 
-![Voorbeeld van schaduw toevoegen aan vorm](https://example.com/shadow_demo.png "Voorbeeld van schaduw toevoegen aan vorm")
-
 *Afbeeldings‑alt‑tekst: “Voorbeeld van schaduw toevoegen aan vorm – rechthoek met slagschaduw gemaakt met Aspose.Words for Python.”*
 
 ---

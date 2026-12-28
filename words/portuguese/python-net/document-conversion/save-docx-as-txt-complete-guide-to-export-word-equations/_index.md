@@ -72,8 +72,6 @@ Antes de mergulharmos, certifique‑se de que você tem:
 
 ---
 
-![Diagrama ilustrando o fluxo de salvar docx como txt com exportação de equações LaTeX](https://example.com/images/save-docx-as-txt-workflow.png "fluxo de salvar docx como txt")
-
 *Texto alternativo da imagem: fluxo de salvar docx como txt mostrando etapas de conversão*
 
 ## Etapa 1: Carregar o Documento Word – Preparando para salvar docx como txt

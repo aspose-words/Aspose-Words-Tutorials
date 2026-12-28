@@ -201,8 +201,6 @@ doc = aw.Document(doc_path, load_opts)
 
 فيما يلي مخطط تدفق بسيط يوضح عملية الاستعادة.
 
-![recover corrupted docx workflow diagram](https://example.com/images/recover-corrupted-docx.png "Diagram showing steps to recover corrupted docx")
-
 *Alt text:* **recover corrupted docx** مخطط سير عمل يوضح خيارات التحميل، وضع الاسترداد، وخطوات التحقق.
 
 ---

@@ -237,5 +237,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 * Hugo나 Jekyll 같은 정적 사이트 생성기를 위한 프론트‑머터 메타데이터 추가
 
 즐거운 코딩 되시고, 여러분의 Markdown이 언제나 깔끔하게 유지되길 바랍니다! 
-
-![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")

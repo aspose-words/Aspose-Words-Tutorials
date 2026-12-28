@@ -38,8 +38,6 @@ V tomto průvodci se naučíte:
 
 Požadavky jsou minimální: aktuální .NET runtime (≥ .NET 6), NuGet balíček Aspose.Words a Word dokument obsahující alespoň jednu rovnici. Pokud už ovládáte C# a máte po ruce Visual Studio nebo VS Code, můžete rovnou začít.
 
-![Uložit docx jako txt s LaTeX rovnicemi](https://example.com/image.png "Uložit docx jako txt s LaTeX rovnicemi")
-
 ## Co budete potřebovat
 
 | Položka | Důvod |

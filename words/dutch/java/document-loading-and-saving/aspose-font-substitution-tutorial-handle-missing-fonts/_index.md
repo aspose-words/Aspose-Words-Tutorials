@@ -41,8 +41,6 @@ In deze gids lopen we stap voor stap door een compleet, kant‑klaar Java‑voor
 
 ---
 
-![Aspose lettertypevervanging tutorial diagram](https://example.com/images/font-substitution-diagram.png "Aspose lettertypevervanging tutorial diagram")
-
 ## Stap 1 – Definieer een Waarschuwings‑callback om Vervangingen Vast te Leggen  
 
 Het eerste wat Aspose.Words doet wanneer het een gevraagd lettertype niet kan vinden, is een `WarningInfo`‑event afvuren. Door `IWarningCallback` te implementeren kun je loggen, weergeven of zelfs het laden afbreken als je dat wilt.

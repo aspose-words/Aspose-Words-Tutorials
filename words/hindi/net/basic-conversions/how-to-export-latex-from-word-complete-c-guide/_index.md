@@ -171,8 +171,6 @@ foreach (string filePath in Directory.GetFiles(sourceFolder, "*.docx"))
 
 ## Visual Overview
 
-![how to export latex diagram](https://example.com/images/export-latex.png "how to export latex")
-
 *डायग्राम दिखाता है प्रवाह: Word → Aspose.Words → TxtSaveOptions (LaTeX) → .txt आउटपुट।*
 
 ## Frequently Asked Questions

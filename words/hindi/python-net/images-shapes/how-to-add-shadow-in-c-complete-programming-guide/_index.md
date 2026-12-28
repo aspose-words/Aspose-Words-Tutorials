@@ -42,8 +42,6 @@ C# में शैडो जोड़ना एक आम आवश्यकत
 
 बस इतना ही—कोई अतिरिक्त लाइब्रेरी नहीं, कोई जादू नहीं। चलिए शुरू करते हैं।
 
-![Example of a shape with a soft black shadow – how to add shadow](https://example.com/placeholder-shadow.png "how to add shadow example")
-
 ## Step 1: Set Up the Project and Import Namespaces
 
 पहले, एक नया कंसोल ऐप (या कोई भी C# प्रोजेक्ट) बनाएं और Aspose.Words NuGet पैकेज जोड़ें:

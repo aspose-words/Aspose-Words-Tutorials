@@ -43,8 +43,6 @@ url: /ar/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 
 لا توجد مكتبات أخرى مطلوبة.
 
-![مثال إنشاء PDF من Word](https://example.com/images/create-pdf-from-word.png "إنشاء PDF من Word باستخدام Aspose.Words")
-
 ## الخطوة 1 – تحميل مستند Word المصدر
 
 قبل أن تتمكن من **تحويل docx إلى pdf**، تحتاج إلى جلب ملف Word إلى الذاكرة. تمثل الفئة `Document` الملف `.docx` بالكامل وتمنحك وصولًا كاملاً إلى محتواه، أنماطه، وتخطيطه.

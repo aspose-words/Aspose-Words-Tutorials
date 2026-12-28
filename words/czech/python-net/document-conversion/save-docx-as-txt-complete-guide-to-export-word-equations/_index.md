@@ -73,8 +73,6 @@ A to je vše—žádné další knihovny, žádné těžkopádné závislosti.
 
 ---
 
-![Diagram illustrating the save docx as txt workflow with LaTeX equation export](https://example.com/images/save-docx-as-txt-workflow.png "uložení docx jako txt workflow")
-
 *Alt text obrázku: workflow ukládání docx jako txt ukazující kroky konverze*
 
 ## Krok 1: Načtení Word dokumentu – Příprava na uložení docx jako txt

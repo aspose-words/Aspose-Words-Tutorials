@@ -181,8 +181,6 @@ class Program
 
 将文件保存为 `Program.cs`，运行 `dotnet run -- input.docx output.txt`，即可得到一个 **将 Word 转换为 TXT** 的实用工具，同时 **从 Word 中提取 LaTeX**。
 
-![如何从 Word 导出 LaTeX 的示意图](https://example.com/placeholder.png "如何从 Word 导出 LaTeX")
-
 *图片 alt 文本包含主要关键词，以提升 SEO 效果。*
 
 ## 常见问题

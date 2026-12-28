@@ -210,8 +210,6 @@ Daha ileri gitmeye hazır mısınız? Tabloları dönüştürmeyi, dipnotları k
 
 ---
 
-![Convert docx to markdown flowchart](https://example.com/convert-docx-to-markdown.png "Diagram showing the convert docx to markdown process")
-
 *Görsel alt metni:* *docx'i markdown'a dönüştür akış diyagramı, yükleme, seçenek ayarı ve kaydetme adımlarını gösterir.*
 
 ---

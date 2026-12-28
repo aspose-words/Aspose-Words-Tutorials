@@ -43,8 +43,6 @@ Itu saja. Tidak ada paket NuGet tambahan selain `Aspose.Words` yang diperlukan.
 
 ## Diagram Ikhtisar
 
-![Alur konversi PDF dari Word dengan deteksi font](https://example.com/flow-diagram.png "Proses membuat PDF dari Word")
-
 *Alt text: Diagram yang menggambarkan langkah-langkah untuk membuat PDF dari Word sambil mendeteksi font yang hilang.*
 
 ---

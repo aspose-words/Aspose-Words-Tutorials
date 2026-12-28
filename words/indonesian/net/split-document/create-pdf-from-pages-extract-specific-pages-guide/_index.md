@@ -46,8 +46,6 @@ Dalam tutorial ini kami akan menelusuri contoh lengkap yang dapat dijalankan yan
 
 > **Pro tip:** Jika Anda menggunakan perpustakaan komersial, pastikan lisensinya sudah diatur sebelum memanggil API apa pun; jika tidak, Anda akan mendapatkan watermark pada output.
 
-![Diagram yang menunjukkan dokumen sumber, pemilihan rentang halaman, dan PDF hasil – membuat pdf dari halaman](https://example.com/images/create-pdf-from-pages-diagram.png "diagram membuat pdf dari halaman")
-
 ## Membuat PDF dari Halaman – Ekstraksi Langkah‑per‑Langkah
 
 Berikut adalah program lengkapnya. Anda dapat menyalin‑tempelnya ke dalam aplikasi konsol, tekan **F5**, dan Anda akan melihat file `extracted.pdf` baru di folder output.

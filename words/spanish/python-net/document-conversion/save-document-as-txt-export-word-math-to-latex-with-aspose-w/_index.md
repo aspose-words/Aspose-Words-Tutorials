@@ -187,6 +187,4 @@ Desde aquí puedes **convertir word a txt** en masa, integrar el script en pipel
 
 ¿Tienes más preguntas sobre *cómo exportar matemáticas* desde otros formatos, o necesitas ayuda para ajustar el script a tu flujo de trabajo específico? ¡Deja un comentario y feliz codificación!
 
-![Guardando un documento Word como archivo TXT con exportación de matemáticas LaTeX](https://example.com/images/save-doc-txt-latex.png "Imagen que muestra el archivo output.txt con ecuaciones LaTeX después de la conversión – guardar documento como txt")
-
 ---

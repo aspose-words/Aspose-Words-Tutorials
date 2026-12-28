@@ -203,8 +203,6 @@ Detta skriver ut varningar som “Failed to load image part X – skipped,” vi
 
 Nedan är ett enkelt flödesdiagram som visualiserar återställningsprocessen.  
 
-![återställ korrupt docx arbetsflödesdiagram](https://example.com/images/recover-corrupted-docx.png "Diagram som visar stegen för att återställa korrupt docx")
-
 *Alt text:* **recover corrupted docx** arbetsflödesdiagram som illustrerar load options, recovery mode, och validation steps.
 
 ---

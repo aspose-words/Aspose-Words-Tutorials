@@ -229,5 +229,3 @@ Aspose.Words はほとんどの書式（見出し、太字、リスト、テー�
 次のステップに進みませんか？ ループで DOCX ファイルをバッチ変換してみるか、`ExportImagesAsBase64` フラグを試して画像を Markdown に直接埋め込んでみてください – どちらも数行のコードで実現できます。  
 
 このガイドが役立ったと思ったら、ぜひ共有したり、スニペットを保管しているリポジトリにスターを付けたり、独自の調整点をコメントで残してください。ハッピーコーディング！
-
-![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")

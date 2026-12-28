@@ -227,8 +227,6 @@ Pokud vás zajímají související témata, zvažte prozkoumání:
 
 Vyzkoušejte to, upravte možnosti a nechte kód udělat těžkou práci. Šťastné kódování a ať se vaše rovnice vždy dokonale vykreslí v LaTeXu! 
 
-![Diagram znázorňující tok od Word dokumentu → Aspose.Words → export LaTeX → soubor prostého textu](https://example.com/diagram-export-math.png "Jak exportovat matematiku z Wordu do LaTeXu")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy v vašich projektech.

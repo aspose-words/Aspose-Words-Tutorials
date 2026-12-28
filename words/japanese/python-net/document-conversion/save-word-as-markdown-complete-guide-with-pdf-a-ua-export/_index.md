@@ -44,8 +44,6 @@ Word を **markdown に保存** したいけど、LaTeX の数式や高解像度
 
 上記が揃ったら、さっそく始めましょう。
 
-![変換パイプラインの図 – Word を markdown に保存し、次に PDF/A‑UA に変換](https://example.com/images/convert-pipeline.png "save word as markdown pipeline")
-
 ## Save Word as Markdown – Step‑by‑Step
 
 ### Load DOCX with Recovery Mode

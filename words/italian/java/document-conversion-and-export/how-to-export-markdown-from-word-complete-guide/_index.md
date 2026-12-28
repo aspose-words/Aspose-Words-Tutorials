@@ -231,5 +231,3 @@ Passi successivi? Prova a far passare il Markdown generato a un generatore di si
 Buona programmazione, e che la tua documentazione rimanga sempre pulita e ricca di immagini!  
 
 ---  
-
-![Diagram illustrating how to export markdown from Word – the flow from DOCX to Markdown with images in a sub‑folder](https://example.com/placeholder.png "how to export markdown diagram")

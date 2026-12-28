@@ -159,8 +159,6 @@ Du kan till och med animera dessa värden om du genererar en serie bilder – lo
 
 Öppna `shadow_demo.pdf` i någon PDF‑visare. Du bör se en ren rektangel med en mjuk, halvtransparent svart skugga som är förskjuten diagonalt ner‑höger. Om skuggan känns för hård, sänk `opacity` eller öka `blur`. Vill du ha en ljusare känsla? Prova `aw.Color.gray` istället för svart.
 
-![Add shadow to shape example](https://example.com/shadow_demo.png "Add shadow to shape example")
-
 *Bildtext: “Exempel på skugga på form – rektangel med drop‑shadow skapad med Aspose.Words för Python.”*
 
 ---

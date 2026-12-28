@@ -66,8 +66,6 @@ Dans ce tutoriel, nous parcourrons un exemple complet, prêt à l'exécution qui
 
 Voilà, rien d'autre—pas de services supplémentaires, pas de fichiers de configuration obscurs. Si vous avez ces trois éléments, vous êtes prêt à suivre.
 
-![how to load fonts example diagram](https://example.com/how-to-load-fonts-diagram.png)
-
 *Texte alternatif de l'image : diagramme d'exemple de chargement de polices*
 
 ## Étape 1 : créer des options de chargement et activer les paramètres de police personnalisés  

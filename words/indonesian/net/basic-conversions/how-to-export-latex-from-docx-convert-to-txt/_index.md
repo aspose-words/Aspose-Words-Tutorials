@@ -30,8 +30,6 @@ Dalam tutorial ini kami akan membahas contoh C# lengkap yang siap dijalankan dan
 
 > **Tips pro:** Pendekatan yang sama bekerja dengan .NET 6+ dan .NET Framework 4.7+. Pastikan Anda telah merujuk paket NuGet Aspose.Words terbaru.
 
-![Contoh cara mengekspor LaTeX dari DOCX](https://example.com/images/export-latex-docx.png "Cara mengekspor LaTeX dari DOCX")
-
 ## Apa yang Akan Anda Pelajari
 
 - Muat file *.docx* secara programatis.  

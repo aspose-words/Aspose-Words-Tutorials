@@ -199,5 +199,3 @@ foreach (var file in docxFiles)
 欢迎随意尝试：更改不同的 `EmptyParagraphExportMode` 值，关闭 Base64 图像嵌入，或将该过程接入 Azure Function 实现按需转换。可能性无限，而核心模式保持不变。
 
 如果对 **export word document markdown** 有疑问，或需要帮助为静态站点生成器微调输出，请在下方留言，祝编码愉快！  
-
-![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")

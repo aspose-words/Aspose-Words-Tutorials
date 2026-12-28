@@ -201,6 +201,4 @@ Nyní máte jasný, kompletní návod, jak **uložit dokument jako PDF** pomocí
 
 Jste připraveni na další výzvu? Zkuste přidat vodoznak, šifrovat PDF nebo spojit více PDF dohromady – vše je možné s Aspose.Words a jeho sesterskou knihovnou Aspose.Pdf. Šťastné programování!
 
-![Příklad uložení dokumentu jako PDF](https://example.com/images/save-document-as-pdf.png "Ilustrace souboru Word ukládaného jako PDF")
-
 ---

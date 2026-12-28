@@ -42,8 +42,6 @@ En este tutorial te guiaremos paso a paso con una solución completa, lista para
 
 ¿Listo? Vamos a sumergirnos.
 
-![detección de fuentes faltantes en c# load word document](https://example.com/placeholder.png "c# load word document – detectar fuentes faltantes")
-
 ## Paso 1: Configurar LoadOptions para advertencias de sustitución de fuentes
 
 Cuando **c# load word document**, Aspose.Words utiliza su motor interno de configuración de fuentes. Por defecto sustituye silenciosamente las fuentes que faltan, lo que puede ocultar problemas. Para que el motor hable, creamos una instancia de `LoadOptions` y le adjuntamos un objeto `FontSettings`.

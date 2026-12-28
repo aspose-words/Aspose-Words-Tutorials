@@ -186,8 +186,6 @@ Führen Sie das Programm (`java MathToLatexMarkdown`) aus und Sie sehen die Kons
 
 ## Erwarteter Ausgabeschnappschuss
 
-![Word als Markdown Ausgabe mit LaTeX‑Gleichungen](https://example.com/images/markdown-latex-output.png "Word als Markdown Ausgabe mit LaTeX‑Gleichungen")
-
 *Das Bild zeigt einen Ausschnitt des erzeugten Markdown, bei dem die Gleichung `\int_{a}^{b} f(x)\,dx` in `$$` eingeschlossen ist.*
 
 ## Fazit

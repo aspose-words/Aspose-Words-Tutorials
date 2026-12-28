@@ -148,8 +148,6 @@ foreach (var file in wordFiles)
 
 ## Visuelle Übersicht
 
-![Beispiel-Diagramm für Word in PDF konvertieren](https://example.com/images/convert-word-to-pdf-diagram.png "Diagramm, das den Ablauf von DOCX zu PDF mit Aspose.Words zeigt")
-
 *Alt-Text: “Beispiel-Diagramm für Word in PDF konvertieren, das die Lade‑Prozess‑Speicher‑Pipeline veranschaulicht.”*
 
 ---

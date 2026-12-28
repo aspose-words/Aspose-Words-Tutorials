@@ -136,8 +136,6 @@ print(f"Document saved to {output_path}")
 
 Wenn Sie *ShadowShape.docx* öffnen, sehen Sie eine leere Seite, die ein Rechteck mit einem weichen, halbtransparenten Schatten enthält, der in beide Richtungen um 5 pt versetzt ist.
 
-![Result of create blank word document with a shape featuring a shadow effect](https://example.com/placeholder-image.png){: .center-image alt="Ergebnis der Erstellung eines leeren Word‑Dokuments mit einer Form, die einen Schatteneffekt aufweist"}
-
 *Das obige Bild zeigt das Endergebnis: eine Rechteck‑Form mit einem sichtbaren, angewendeten Schatten.*
 
 ## Vollständiges ausführbares Beispiel

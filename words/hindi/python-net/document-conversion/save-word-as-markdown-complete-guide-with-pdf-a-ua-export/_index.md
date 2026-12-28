@@ -46,8 +46,6 @@ url: /hi/python/document-conversion/save-word-as-markdown-complete-guide-with-pd
 
 अगर आपके पास ये सब है, तो चलिए शुरू करते हैं।
 
-![Word को markdown के रूप में सहेजने की पाइपलाइन – फिर PDF/A‑UA में बदलें](https://example.com/images/convert-pipeline.png "Word को markdown पाइपलाइन")
-
 ## Word को markdown के रूप में सहेजें – चरण‑दर‑चरण
 
 ### Load DOCX with Recovery Mode

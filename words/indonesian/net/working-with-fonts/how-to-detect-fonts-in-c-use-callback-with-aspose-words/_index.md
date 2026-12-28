@@ -41,8 +41,6 @@ Pada akhir tutorial, Anda akan dapat secara otomatis **mendeteksi font** dalam f
 
 ---
 
-![Cara mendeteksi font dalam dokumen Word menggunakan callback peringatan Aspose.Words](https://example.com/images/detect-fonts.png "cara mendeteksi font dalam dokumen Word")
-
 ## Apa yang Anda Butuhkan
 
 * **.NET 6.0** atau lebih baru (contoh ini juga dapat dikompilasi dengan .NET Framework 4.6+).  

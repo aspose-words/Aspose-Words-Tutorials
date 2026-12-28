@@ -304,8 +304,6 @@ Ha kíváncsi a következő lépésekre, érdemes megtekinteni:
 
 Boldog kódolást, és élvezze a Word fájlok PDF‑vé alakításának egyszerűségét néhány Python sorral!
 
-![save docx as pdf illustration](https://example.com/images/save-docx-as-pdf.png "Ábrázolás a docx pdf‑ként mentés folyamatáról")
-
 ---
 
 ## Mit érdemes még megtanulni?

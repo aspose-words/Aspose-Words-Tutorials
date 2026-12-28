@@ -46,8 +46,6 @@ url: /el/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mo
 
 Αυτό είναι όλο. Αν έχετε ήδη αυτά τα στοιχεία, ας βουτήξουμε.
 
-![Διάγραμμα της ροής ανάκτησης για ένα αρχείο DOCX](https://example.com/recovery-diagram.png){: .img-responsive alt="Εικονογράφηση πώς να ανακτήσετε docx"}
-
 ## Πώς να Ανακτήσετε DOCX – Επισκόπηση Βήμα‑Βήμα
 
 Παρακάτω είναι ο υψηλού επιπέδου χάρτης δρόμου πριν βάλουμε τα χέρια μας στην πράξη:

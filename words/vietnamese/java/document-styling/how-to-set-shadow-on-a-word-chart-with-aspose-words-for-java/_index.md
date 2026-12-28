@@ -176,8 +176,6 @@ Mở `output.docx` trong Microsoft Word:
 * Một viền xám mỏng bao quanh biểu đồ.
 * Nếu bạn đã thêm bước tách, các miếng sẽ được tách ra một chút.
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="Biểu đồ Word có bóng và viền màu xám"}
-
 ## Các câu hỏi thường gặp và xử lý các trường hợp đặc biệt
 
 ### Nếu tài liệu chứa nhiều biểu đồ thì sao?

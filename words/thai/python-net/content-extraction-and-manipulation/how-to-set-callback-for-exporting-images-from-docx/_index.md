@@ -61,8 +61,6 @@ url: /th/python/content-extraction-and-manipulation/how-to-set-callback-for-expo
 
 ---
 
-![How to set callback diagram](https://example.com/images/how-to-set-callback.png "how to set callback")
-
 ## ข้อกำหนดเบื้องต้น
 
 - Python 3.8+ (ตัวอย่างใช้ f‑strings ดังนั้น 3.6+ ก็พอ)  

@@ -42,8 +42,6 @@ Er zijn geen fancy build‑tools of externe services nodig — alleen een re
 
 Dat is alles. Als je die onderdelen al hebt, duiken we erin.
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="Illustratie Hoe docx te herstellen"}
-
 ## Hoe docx te herstellen – Stapsgewijze overzicht
 
 Hieronder de high‑level routekaart voordat we de handen uit de mouwen steken:

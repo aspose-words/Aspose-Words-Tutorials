@@ -233,5 +233,3 @@ Bây giờ bạn đã có một giải pháp mạnh mẽ, đầu‑cuối cho vi
 Bạn đã sẵn sàng cho bước tiếp theo? Hãy thử chuyển đổi một loạt tệp DOCX trong vòng lặp, hoặc thử nghiệm với cờ `ExportImagesAsBase64` để nhúng hình ảnh trực tiếp vào Markdown – cả hai chỉ cách vài dòng mã.  
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, đánh dấu sao repository nơi bạn lưu các đoạn mã, hoặc để lại bình luận với những chỉnh sửa của bạn. Chúc lập trình vui vẻ!
-
-![Sơ đồ quy trình cho việc lưu docx thành markdown process](https://example.com/placeholder.png "luồng công việc lưu docx thành markdown")

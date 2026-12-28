@@ -76,8 +76,6 @@ Je hebt drie dingen nodig voordat je begint: .NET 6.0 (of later), het Aspose.W
 - Een voorbeeld `input.docx` met gewone tekst **en** minstens één Office Math‑vergelijking
 - Je favoriete IDE (Visual Studio, Rider, VS Code, enz.)
 
-![Voorbeeld van docx naar markdown converteren](https://example.com/convert-docx-to-markdown.png "Voorbeeld van docx naar markdown converteren")
-
 *Afbeeldingsalt‑tekst: "Voorbeeld van docx naar markdown converteren met code en uitvoerbestand"*  
 
 ## Stap 1: Laad het DOCX‑bestand

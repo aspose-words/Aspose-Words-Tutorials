@@ -46,8 +46,6 @@ In diesem Tutorial gehen wir Schritt für Schritt durch ein vollständiges, ausf
 
 > **Pro Tipp:** Wenn Sie eine kommerzielle Bibliothek nutzen, stellen Sie sicher, dass die Lizenz gesetzt ist, bevor Sie irgendeine API aufrufen; andernfalls erhalten Sie ein Wasserzeichen im Ergebnis.
 
-![Diagram showing source document, page range selection, and resulting PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## PDF aus Seiten erstellen – Schritt‑für‑Schritt‑Extraktion
 
 Unten finden Sie das vollständige Programm. Sie können es in eine Konsolen‑App kopieren, **F5** drücken und Sie sehen ein brandneues `extracted.pdf` im Ausgabeverzeichnis.

@@ -268,5 +268,3 @@ Ready for the next step? Try converting a batch of DOCX files in a loop, or expe
 If you found this guide helpful, feel free to share it, star the repository where you keep your snippets, or drop a comment with your own tweaks. Happy coding!
 
 ---
-
-![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")

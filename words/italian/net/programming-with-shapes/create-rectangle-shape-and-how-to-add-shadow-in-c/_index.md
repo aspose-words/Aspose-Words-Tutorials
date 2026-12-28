@@ -111,8 +111,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 Quando apri *ShadowRectangle.docx* in Microsoft Word, dovresti vedere un rettangolo di 200 × 100 punti con un'ombra grigio scuro, leggermente sfocata, al 30 % di trasparenza e spostata di tre punti verso destra e verso il basso. L'effetto è sottile ma aggiunge profondità a layout altrimenti piatti.
 
-![crea forma rettangolare con ombra in Aspose.Words](https://example.com/placeholder-image.png "crea forma rettangolare con ombra in Aspose.Words")
-
 *Testo alternativo immagine:* **crea forma rettangolare con ombra in Aspose.Words** – l'immagine mostra il documento finale con il rettangolo ombreggiato.
 
 ## Variazioni comuni e casi limite

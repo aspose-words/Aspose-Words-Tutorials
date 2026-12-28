@@ -39,8 +39,6 @@ url: /ja/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-c
 
 追加のフレームワークは不要です。プレーンな Java と Aspose.Words JAR だけで動作します。
 
-![JavaでAspose.Wordsを使用してフォントを扱う方法を示す図](https://example.com/handle-fonts-diagram.png "フォントの扱い方図")
-
 *画像代替テキスト: JavaでAspose.Wordsを使用してフォントを扱う方法を示す図*
 
 ---

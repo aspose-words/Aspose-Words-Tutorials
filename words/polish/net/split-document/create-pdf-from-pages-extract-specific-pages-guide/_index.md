@@ -46,8 +46,6 @@ W tym tutorialu przejdziemy krok po kroku przez kompletny, działający przykła
 
 > **Pro tip:** Jeśli używasz komercyjnej biblioteki, upewnij się, że licencja jest ustawiona przed wywołaniem jakiegokolwiek API; w przeciwnym razie na wyjściu pojawi się znak wodny.
 
-![Diagram przedstawiający dokument źródłowy, wybór zakresu stron oraz wynikowy PDF – tworzenie pdf z wybranych stron](https://example.com/images/create-pdf-from-pages-diagram.png "diagram tworzenia pdf z wybranych stron")
-
 ## Tworzenie PDF z wybranych stron – Krok po kroku
 
 Poniżej znajduje się pełny program. Skopiuj go do aplikacji konsolowej, naciśnij **F5**, a w folderze wyjściowym pojawi się nowy plik `extracted.pdf`.

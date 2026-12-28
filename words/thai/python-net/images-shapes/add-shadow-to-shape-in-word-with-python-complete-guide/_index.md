@@ -195,8 +195,6 @@ if __name__ == "__main__":
 
 เปิด `output.docx` แล้วคุณควรเห็นรูปร่างเดิมที่มีเงาสีเทานุ่ม ๆ เลื่อนเล็กน้อยไปทางขวาและลงด้านล่าง เอฟเฟกต์นี้เหมือนกับที่คุณทำ **apply shadow effect word** ด้วยตนเองผ่าน UI.
 
-![Shadowed shape example](https://example.com/shadowed_shape.png "รูปร่าง Word กับเงานุ่ม"){: .center-image width="600" alt="ภาพหน้าจอแสดงรูปร่างที่มีเงาในเอกสาร Word"}
-
 ## การใช้ Shadow Effect Word – ตัวเลือกขั้นสูง
 
 หากคุณต้องการการควบคุมเพิ่มเติม Aspose.Words ให้คุณปรับแต่งคุณสมบัติเพิ่มเติมได้:

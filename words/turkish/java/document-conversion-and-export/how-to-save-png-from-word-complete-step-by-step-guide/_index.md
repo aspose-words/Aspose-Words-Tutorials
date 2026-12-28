@@ -145,8 +145,6 @@ Eğer tek sayfa‑başına‑görüntü ayarını kullandıysanız, Aspose dosya
 
 Bu dosyalardan herhangi birini açtığınızda, orijinal Word biçimlendirmesine uyan net, kayıpsız PNG'ler göreceksiniz—tablolar hizalı kalır, yazı tipleri doğru renderlanır ve görüntüler orijinal çözünürlüklerini korur.
 
-![png kaydetme örnek çıktısı](https://example.com/assets/png-output.png "png kaydetme örnek çıktısı")
-
 *Alt metin: png kaydetme örnek çıktısı*
 
 ## Tam Çalışan Örnek

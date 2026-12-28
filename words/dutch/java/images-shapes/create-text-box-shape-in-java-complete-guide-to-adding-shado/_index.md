@@ -84,8 +84,6 @@ In deze tutorial lopen we het volledige proces door—van het maken van de vorm 
 
 > **Pro tip:** Als je Aspose.Words nog niet hebt geïnstalleerd, haal dan de nieuwste JAR op van de officiële Maven-repository—deze tutorial richt zich op versie 23.12, die alle shadow‑gerelateerde API's ondersteunt die we gaan gebruiken.
 
-![Java-code die tekstvakvorm met schaduw maakt](https://example.com/images/shadow-textbox-java.png "Java-code die tekstvakvorm met schaduw maakt")
-
 ## Stap 1: Stel je project in en importeer afhankelijkheden
 
 Before we can **create text box shape**, we need a Java project that references Aspose.Words. If you’re using Maven, add the following to your `pom.xml`:

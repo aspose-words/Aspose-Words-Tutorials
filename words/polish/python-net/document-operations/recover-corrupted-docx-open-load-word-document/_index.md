@@ -121,8 +121,6 @@ Ten fragment kodu pomaga zdecydować, czy odzyskany plik spełnia minimalny pró
 
 ## Wizualne podsumowanie
 
-![Przykład odzyskiwania uszkodzonego docx](https://example.com/images/recover-corrupted-docx.png "Odzyskiwanie uszkodzonego docx")
-
 *Powyższy diagram ilustruje przepływ: instalacja → konfiguracja → ładowanie → weryfikacja/zapis.*
 
 ## Częste pułapki i jak ich unikać

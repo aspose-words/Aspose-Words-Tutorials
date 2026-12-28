@@ -197,8 +197,6 @@ if __name__ == "__main__":
 
 Abra `output.docx` e você deverá ver a forma original agora exibindo uma suave sombra cinza, deslocada ligeiramente para a direita e para baixo. O efeito reflete o que você obtém ao aplicar manualmente **aplicar efeito de sombra word** através da interface.
 
-![Exemplo de forma sombreada](https://example.com/shadowed_shape.png "Forma Word com sombra suave"){: .center-image width="600" alt="Captura de tela mostrando uma forma com sombra em um documento Word"}
-
 ## Aplicando Efeito de Sombra Word – Opções Avançadas
 
 Se precisar de mais controle, Aspose.Words permite ajustar propriedades adicionais:

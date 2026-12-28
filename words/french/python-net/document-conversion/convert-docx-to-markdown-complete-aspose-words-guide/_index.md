@@ -209,8 +209,6 @@ Prêt à aller plus loin ? Essayez de convertir des tableaux, de préserver le
 
 ---
 
-![Diagramme de conversion docx en markdown](https://example.com/convert-docx-to-markdown.png "Diagramme montrant le processus de conversion docx en markdown")
-
 *Texte alternatif de l’image :* *diagramme de conversion docx en markdown illustrant les étapes de chargement, de configuration des options et d’enregistrement.*
 
 ---

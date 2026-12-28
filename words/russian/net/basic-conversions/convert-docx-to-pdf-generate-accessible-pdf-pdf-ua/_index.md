@@ -40,8 +40,6 @@ url: /ru/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-u
 
 ---
 
-![иллюстрация конвертации docx в pdf](https://example.com/convert-docx-to-pdf.png "конвертация docx в pdf")
-
 ## Требования
 
 | Требование | Почему это важно |

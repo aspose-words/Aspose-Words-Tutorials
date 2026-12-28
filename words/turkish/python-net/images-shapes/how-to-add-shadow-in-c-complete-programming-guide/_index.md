@@ -43,8 +43,6 @@ Eğer bir düz dikdörtgene bakıp “burası biraz derinlik kazanmalı” diye 
 
 Hepsi bu—ekstra kütüphane, sihir yok. Hadi başlayalım.
 
-![Yumuşak siyah bir gölgeye sahip bir şeklin örneği – gölge ekleme](https://example.com/placeholder-shadow.png "gölge ekleme örneği")
-
 ## Adım 1: Projeyi Kurun ve Ad Alanlarını İçe Aktarın
 
 İlk olarak yeni bir konsol uygulaması (veya herhangi bir C# projesi) oluşturun ve Aspose.Words NuGet paketini ekleyin:

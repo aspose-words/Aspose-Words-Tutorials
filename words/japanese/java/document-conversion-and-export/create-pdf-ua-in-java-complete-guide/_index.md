@@ -144,8 +144,6 @@ public class PdfUaGenerator {
 
 プログラムを実行すると、ターゲットフォルダに `ua‑compliant.pdf` が作成されます。Acrobat Reader で開き、*File → Properties → Description* に表示される **PDF/UA‑1** フラグを確認してください。
 
-![Acrobat Reader で開いた準拠 PDF を示す PDF UA 作成例](https://example.com/images/create-pdf-ua.png "pdf ua 作成例")
-
 [Acrobat Reader で開いた準拠 PDF を示す PDF UA 作成例](https://example.com/images/create-pdf-ua.png "pdf ua 作成例")
 
 ## よくある質問

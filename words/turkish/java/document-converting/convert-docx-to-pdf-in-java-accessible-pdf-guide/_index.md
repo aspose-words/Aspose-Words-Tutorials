@@ -213,5 +213,3 @@ Bundan sonra şunları yapabilirsiniz:
 Unutmayın, PDF’leri erişilebilir hâle getirmek tek seferlik bir görev değil; her dışa aktarma sürecine yerleştirmeniz gereken bir alışkanlık. Birkaç PDF’i kırın, kodunuzun daha kapsayıcı hâle geldiğini görün.
 
 *Kodlamanın tadını çıkarın ve PDF’lerinizi herkes için dostça tutun!*
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

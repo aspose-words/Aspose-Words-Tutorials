@@ -241,5 +241,3 @@ Pokażemy **jak dodać cień do kształtu** w dokumencie Word przy użyciu Aspos
 Gotowy na kolejny wyzwanie? Spróbuj zastosować różne kolory do poszczególnych kształtów lub połącz cienie z odbiciami, aby uzyskać bogatszy efekt wizualny. Możesz także zbadać klasę `ShapeStyle` w Aspose.Words, aby dostosować grubość linii, wzory wypełnienia lub obrót 3‑D.  
 
 Jeśli ten przewodnik okazał się pomocny, podziel się nim z zespołem, dodaj gwiazdkę do repozytorium Aspose.Words lub zostaw komentarz z własnymi eksperymentami. Szczęśliwego kodowania!  
-
-![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")

@@ -109,8 +109,6 @@ public class AddLeaderLinesDemo {
 
 Pemanggilan `saveAsPng` bersifat opsional tetapi berguna untuk memverifikasi hasil visual. Setelah menjalankan program, Anda akan melihat gambar yang mirip dengan yang di bawah ini.
 
-![Menambahkan leader lines ke pie chart](https://example.com/assets/pie-leader-lines.png "Menambahkan leader lines ke pie chart – irisan yang meledak dengan warna biru dan leader lines")
-
 *Gambar: Sebuah pie chart di mana irisan pertama meledak, berwarna biru, dan terhubung ke labelnya dengan leader line.*
 
 ## Menyesuaikan leader lines (lanjutan)

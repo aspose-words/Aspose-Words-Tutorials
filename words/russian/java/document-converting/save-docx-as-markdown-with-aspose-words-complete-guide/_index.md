@@ -200,5 +200,3 @@ A: Да, при условии, что вы создаёте отдельный 
 - Если нужно выполнить обратное преобразование — **convert word document markdown** обратно в `.docx` — ознакомьтесь с `LoadOptions` Aspose для markdown и перегрузкой `Document.save`, записывающей в `docx`.
 
 Счастливого кодинга, и пусть ваша документация всегда будет синхронной!  
-
-![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")

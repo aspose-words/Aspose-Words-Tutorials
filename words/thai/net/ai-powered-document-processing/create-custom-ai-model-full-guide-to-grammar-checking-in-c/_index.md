@@ -71,8 +71,6 @@ url: /th/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to
 
 ไม่มีการติดตั้งแพ็กเกจ NuGet เพิ่มนอกจาก AI client และ DOCX parser; บทเรียนนี้แสดงอย่างชัดเจนว่า `using` directives ใดที่คุณต้องใช้.
 
-![Diagram illustrating how to create custom AI model, load a DOCX file, run grammar check and view results](https://example.com/ai-grammar-workflow.png "Create custom AI model workflow diagram")
-
 *ข้อความแทนภาพ: แผนภาพแสดงวิธีสร้างโมเดล AI กำหนดเองและรันการตรวจสอบไวยากรณ์บนเอกสาร Word.*
 
 ## ขั้นตอนที่ 1: สร้างโมเดล AI กำหนดเอง – ตั้งค่า Endpoint และการยืนยันตัวตน

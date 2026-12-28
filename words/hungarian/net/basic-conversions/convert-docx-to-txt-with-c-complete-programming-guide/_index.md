@@ -230,8 +230,6 @@ Nyugodtan kísérletezz – változtasd a kódolást, kapcsolgass a `PreserveTab
 
 ---
 
-![Diagram, amely a DOCX bemenet és a TXT kimenet közötti folyamatot mutatja LaTeX egyenletekkel – convert docx to txt folyamat](https://example.com/convert-docx-to-txt-diagram.png "convert docx to txt munkafolyamat")
-
 *Image alt text:* **convert docx to txt workflow diagram** – bemutatja a DOCX betöltését, a `TxtSaveOptions` konfigurálását, és a LaTeX egyenletekkel ellátott sima szövegként való mentést.
 
 ## Mit érdemes legközelebb megtanulni?

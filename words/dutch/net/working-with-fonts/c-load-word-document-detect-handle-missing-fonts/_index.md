@@ -43,8 +43,6 @@ In deze tutorial lopen we je stap voor stap door een complete, kant‑klaar oplo
 
 Klaar? Laten we beginnen.
 
-![c# load word document ontbrekende lettertypen detectie](https://example.com/placeholder.png "c# load word document – detecteer ontbrekende lettertypen")
-
 ## Stap 1: LoadOptions instellen voor waarschuwingen bij lettertype‑substitutie
 
 Wanneer je **c# load word document**, gebruikt Aspose.Words zijn interne lettertype‑instellingen engine. Standaard vervangt het stilzwijgend ontbrekende lettertypen, wat problemen kan verbergen. Om de engine te laten spreken, maken we een `LoadOptions`‑instantie aan en koppelen we een `FontSettings`‑object.

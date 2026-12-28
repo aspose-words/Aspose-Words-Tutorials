@@ -160,8 +160,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## Gambaran Visual  
 
-![contoh menghasilkan pdf yang dapat diakses](https://example.com/images/accessible-pdf.png "contoh menghasilkan pdf yang dapat diakses")
-
 *Tangkapan layar menunjukkan panel Tags di Acrobat setelah konversi berhasil.*
 
 ## Kesimpulan  

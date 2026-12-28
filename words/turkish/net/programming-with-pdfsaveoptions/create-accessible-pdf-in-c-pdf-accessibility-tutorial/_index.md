@@ -47,8 +47,6 @@ PDF erişilebilirliği konusunda önceden deneyim gerekmez; sadece çalışan bi
 
 Eğer bunlardan biri eksikse, şimdi durup kurulumunu yapın—aksi takdirde daha sonra derleme hataları alırsınız.
 
-![Erişilebilir PDF örneği oluşturma](https://example.com/images/create-accessible-pdf.png "Erişilebilir PDF örneği oluşturma")
-
 > *Pro tip:* Aspose.PDF'in ücretsiz deneme sürümü tam işlevselliği içerir, böylece lisans satın almadan önce tüm iş akışını test edebilirsiniz.
 
 ## Adım 1 – NuGet üzerinden Aspose.PDF'i Kurun

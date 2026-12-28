@@ -79,8 +79,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *ทำไมเรื่องนี้สำคัญ:* ธง `pdf_a1a_compliance` ทำให้สร้าง PDF ที่มีแท็ก แท็กกำหนดลำดับการอ่านตามตรรกะ, แมปหัวเรื่องไปยังระดับโครงร่าง, และเชื่อมโยงข้อความแทนภาพกับรูปภาพ — เป็นข้อกำหนดหลักสำหรับการเข้าถึง word to pdf.
 
-![export docx to pdf with accessibility](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="ส่งออก docx เป็น pdf พร้อมการเข้าถึง"}
-
 ## บันทึกเอกสารเป็น PDF ที่เข้าถึงได้
 
 เมื่อกำหนดตัวเลือกแล้ว คุณสามารถบันทึกเอกสารได้ ไฟล์ที่ได้จะเป็นเอกสารที่สอดคล้องกับ PDF/A‑1a ซึ่งตรงตามข้อกำหนดของ PDF/A และ PDF/UA ทั้งสอง.

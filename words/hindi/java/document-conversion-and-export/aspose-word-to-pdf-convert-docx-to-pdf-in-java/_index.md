@@ -246,7 +246,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 ## दृश्य परिणाम
 
 Below is a screenshot of the generated PDF (floating shape rendered as inline text).  
-![aspose शब्द से pdf आउटपुट उदाहरण](https://example.com/images/aspose-word-to-pdf-output.png)
 
 *The image’s alt text contains the primary keyword, satisfying SEO requirements.*
 

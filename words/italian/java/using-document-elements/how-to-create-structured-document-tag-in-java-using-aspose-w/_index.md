@@ -150,8 +150,6 @@ Apri `output.docx` in Microsoft Word. Dovresti vedere:
 * Il testo *Content inside the tag.* visualizzato all'interno del controllo.  
 * Il controllo evidenziato quando attivi **Developer → Design Mode**.
 
-![Documento Word che mostra il Structured Document Tag inserito](https://example.com/images/sdt-screenshot.png){alt="Diagramma che mostra un tag di documento strutturato plain‑text in un file Word"}
-
 Se il controllo non è presente, ricontrolla di aver chiamato `insertStructuredDocumentTag` **prima** di scrivere qualsiasi contenuto. Il cursore del builder deve trovarsi all'interno del tag quando aggiungi il testo.
 
 ## Esempio completo, eseguibile

@@ -68,8 +68,6 @@ Hiç **boş bir word belgesi** oluşturup içine bir şekli gizlemeniz gerekti m
 
 Aspose.Words dışındaki hiçbir ek kütüphane gerekmez ve kod, `Hidden` özelliğinin tanıtıldığı 24.10 veya daha yeni sürümlerle çalışır. Hadi başlayalım.
 
-![Boş bir Word belgesi içinde gizli bir elipsin diyagramı](https://example.com/hidden-ellipse.png "Boş bir Word belgesine eklenen gizli elips şekli")
-
 ## Boş Bir Word Belgesi Oluşturma ve Gizli Elips Şekli Ekleme
 
 İlk adım, yepyeni bir belge oluşturmak. `Document`i boş bir tuval, `DocumentBuilder`ı ise fırçanız olarak düşünün.

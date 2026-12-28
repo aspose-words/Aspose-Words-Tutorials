@@ -197,8 +197,6 @@ Spusťte program (`java MathToLatexMarkdown`) a uvidíte zprávu v konzoli potvr
 
 ## Očekávaný výstup – náhled
 
-![výstup uložení Wordu jako markdown s LaTeX rovnicemi](https://example.com/images/markdown-latex-output.png "výstup uložení Wordu jako markdown s LaTeX rovnicemi")
-
 *Obrázek ukazuje úryvek vygenerovaného Markdownu, kde je rovnice `\int_{a}^{b} f(x)\,dx` obalena v `$$`.*
 
 ---

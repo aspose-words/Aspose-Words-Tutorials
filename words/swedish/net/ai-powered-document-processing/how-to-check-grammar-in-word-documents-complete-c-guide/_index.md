@@ -33,8 +33,6 @@ I den här handledningen går vi igenom ett praktiskt exempel som laddar en `.do
 
 > **Pro tip:** Om du bara behöver flagga problem och inte bryr dig om den visuella “track changes”-vyn, kan du hoppa över revisionssteget och bara läsa `GrammarSuggestion`‑samlingen. Men de flesta av oss älskar den Word‑liknande återkopplingsloopen – så vi kommer att gå igenom den.
 
-![Hur man kontrollerar grammatik i ett Word-dokument med spårade ändringar](https://example.com/grammar-check-diagram.png "Diagram som visar arbetsflödet för grammatikkontroll – hur man kontrollerar grammatik i ett Word-dokument")
-
 ---
 
 ## Vad du behöver

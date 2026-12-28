@@ -192,8 +192,6 @@ Open `GroupedShapes.docx` in Microsoft Word:
 - Selecting either shape highlights both, confirming they belong to the same group.  
 - The group can be dragged, resized, or formatted as a single object.
 
-![Diagram of grouped rectangle and ellipse inside a Word document](https://example.com/grouped-shapes.png){: .center-image alt="Diagram of grouped rectangle and ellipse inside a Word document"}
-
 *The screenshot illustrates the final grouped shapes.*
 
 ---

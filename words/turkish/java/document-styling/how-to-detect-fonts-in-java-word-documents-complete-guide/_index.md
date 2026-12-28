@@ -132,8 +132,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 Bu, **uyarıları nasıl okuyacağınız** kısmının uygulamadır—her satır orijinal yazı tipi adını ve kullanılan yedek yazı tipini gösterir.
 
-![Yazı tiplerini algılamak çıktısı ekran görüntüsü](https://example.com/images/font-warning-output.png "Java’da yazı tiplerini algılamayı gösteren konsol çıktısı")
-
 *Görüntü alt metni:* *Java Word belgelerinde yazı tiplerini nasıl algılayacağınızı gösteren konsol çıktısı.*
 
 ---

@@ -137,8 +137,6 @@ Amikor megnyitja a `CommandButtonDemo.docx` fájlt a Microsoft Wordben, egy **Su
 
 ### Várt kimenet képernyőképe
 
-![Word-dokumentum, amely a beszúrt gombot mutatja a beállított gombmérettel](https://example.com/images/set-button-size.png "Word-fájl képernyőképe, ahol a gomb méretét az Aspose.Words for Java használatával állították be")
-
 *Alt szöveg:* gomb méretének beállítása Word-dokumentumban Java használatával
 
 ## 5. lépés (Opcionális): További vezérlők hozzáadása vagy a gomb stílusának módosítása

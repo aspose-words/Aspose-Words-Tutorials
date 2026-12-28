@@ -45,8 +45,6 @@ Nous couvrirons tout, de la petite importation nécessaire, au fragment de code 
 
 ---
 
-![exemple de récupération de document Word](https://example.com/images/recover-word-document.png "exemple de récupération de document Word")
-
 ---
 
 ## Étape 1 : Préparer votre projet et importer les classes

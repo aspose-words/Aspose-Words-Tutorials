@@ -119,8 +119,6 @@ print(f"Document contains {paragraph_count} paragraphs after recovery.")
 
 ## ビジュアルサマリー
 
-![Recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "Recover corrupted docx")
-
 *上の図はフローを示しています: インストール → 設定 → ロード → 検証/保存。*
 
 ## よくある落とし穴と回避策

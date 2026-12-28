@@ -146,8 +146,6 @@ Als je de instelling één‑pagina‑per‑afbeelding hebt gebruikt, voegt Aspo
 
 Wanneer je een van deze bestanden opent, zie je scherpe, lossless PNG‑s die overeenkomen met de oorspronkelijke Word‑opmaak—tabellen blijven uitgelijnd, lettertypen renderen correct, en afbeeldingen behouden hun oorspronkelijke resolutie.
 
-![voorbeeldoutput png opslaan](https://example.com/assets/png-output.png "voorbeeldoutput png opslaan")
-
 *Alt‑tekst: voorbeeldoutput png opslaan*
 
 ## Volledig werkend voorbeeld

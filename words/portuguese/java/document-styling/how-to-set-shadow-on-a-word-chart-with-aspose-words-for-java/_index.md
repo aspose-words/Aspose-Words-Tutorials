@@ -177,8 +177,6 @@ Abra `output.docx` no Microsoft Word:
 * Uma fina borda cinza circunda o gráfico.
 * Se você adicionou a etapa de explosão, as fatias ficam ligeiramente separadas.
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="Gráfico do Word com sombra e borda cinza"}
-
 ## Perguntas comuns e tratamento de casos extremos
 
 ### E se o documento contiver vários gráficos?

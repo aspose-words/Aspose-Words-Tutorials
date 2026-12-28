@@ -225,8 +225,6 @@ class Program
 
 **Kết quả mong đợi:** Sau khi chạy chương trình, `Recovered.docx` mở trong Microsoft Word mà không có hộp thoại lỗi gốc. Bất kỳ phần nào quá hỏng sẽ bị bỏ qua, nhưng phần thân chính, tiêu đề và hầu hết hình ảnh vẫn còn nguyên.
 
-![recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "recover corrupted docx – visual before/after comparison")
-
 ## Kết luận
 
 Chúng ta đã bao quát mọi thứ bạn cần để **recover corrupted docx** các tệp bằng Aspose.Words, từ cấu hình `LoadOptions` đến an toàn **save recovered document**. Những điểm chính rút ra là:

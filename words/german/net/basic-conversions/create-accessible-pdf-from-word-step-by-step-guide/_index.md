@@ -159,8 +159,6 @@ namespace AccessiblePdfDemo
 
 **Das Ausführen des Programms** gibt einige Statuszeilen aus und hinterlässt `output.pdf`. Öffnen Sie es in einem PDF‑Reader, der Barrierefreiheits‑Checks unterstützt, und Sie werden sehen, dass das Dokument korrekt getaggt ist.
 
-![Erstelle barrierefreies PDF‑Beispiel](https://example.com/images/accessible-pdf.png "Screenshot, der ein getaggtes PDF zeigt, das mit Aspose.Words erstellt wurde – create accessible pdf")
-
 ## Sonderfälle & häufige Fragen  
 
 ### Was, wenn mein DOCX keinen Alternativtext für Bilder hat?  

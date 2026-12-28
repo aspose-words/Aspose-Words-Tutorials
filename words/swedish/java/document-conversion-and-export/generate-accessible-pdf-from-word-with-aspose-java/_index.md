@@ -160,8 +160,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## Visuell översikt  
 
-![generate accessible pdf example](https://example.com/images/accessible-pdf.png "generate accessible pdf example")
-
 *Skärmdumpen visar Tags‑panelen i Acrobat efter en lyckad konvertering.*
 
 ## Sammanfattning  

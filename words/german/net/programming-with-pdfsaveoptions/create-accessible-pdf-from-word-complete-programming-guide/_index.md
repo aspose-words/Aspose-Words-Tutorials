@@ -294,8 +294,6 @@ Was kommt als Nächstes? Versuchen Sie, benutzerdefinierte Metadaten hinzuzufüg
 
 Fragen oder ein Problem? Hinterlassen Sie einen Kommentar unten, und wir helfen Ihnen weiter. Viel Spaß beim Coden und denken Sie daran: PDFs sollten für alle nutzbar sein! 
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 ## Was sollten Sie als Nächstes lernen?
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

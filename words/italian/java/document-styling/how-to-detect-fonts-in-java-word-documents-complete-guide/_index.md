@@ -130,8 +130,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 Questo è il **come leggere gli avvisi** in azione—ogni riga indica il nome del font originale e il fallback utilizzato.
 
-![Screenshot dell'output di rilevamento dei font](https://example.com/images/font-warning-output.png "Output della console che mostra come rilevare i font in Java")
-
 *Testo alternativo dell'immagine:* *Output della console che mostra come rilevare i font nei documenti Word Java.*
 
 ---

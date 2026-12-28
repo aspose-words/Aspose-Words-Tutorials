@@ -67,8 +67,6 @@ In diesem Tutorial gehen wir die genauen Schritte durch, um **Word in PDF zu kon
 
 > **Voraussetzung:** Grundkenntnisse in Python und eine aktive Aspose.Words‑Lizenz (oder ein kostenloser Test). Keine weiteren Drittanbieter‑Bibliotheken werden benötigt.
 
-![Beispiel für ein barrierefreies PDF](https://example.com/images/create-accessible-pdf.png "Screenshot, der eine erzeugte barrierefreie PDF‑Datei zeigt")
-
 ## Schritt 1: Aspose.Words für Python installieren
 
 Bevor Sie **word in pdf konvertieren** können, benötigen Sie die Bibliothek, die die schwere Arbeit übernimmt. Öffnen Sie ein Terminal und führen Sie aus:

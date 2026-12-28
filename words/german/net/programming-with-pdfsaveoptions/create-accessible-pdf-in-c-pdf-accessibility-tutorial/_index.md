@@ -47,8 +47,6 @@ Vorkenntnisse in PDF‑Barrierefreiheit sind nicht erforderlich; Sie benötigen 
 
 Falls einer dieser Punkte fehlt, halten Sie jetzt an und richten Sie ihn ein – andernfalls erhalten Sie später Kompilierungsfehler.
 
-![Beispiel für barrierefreies PDF erstellen](https://example.com/images/create-accessible-pdf.png "Beispiel für barrierefreies PDF erstellen")
-
 > *Profi‑Tipp:* Die kostenlose Testversion von Aspose.PDF enthält die volle Funktionalität, sodass Sie den gesamten Workflow testen können, bevor Sie eine Lizenz erwerben.
 
 ## Schritt 1 – Aspose.PDF über NuGet installieren

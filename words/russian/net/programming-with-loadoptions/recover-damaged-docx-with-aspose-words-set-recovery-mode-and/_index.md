@@ -212,5 +212,3 @@ Recovered file saved to: C:\Docs\output_recovered.docx
 Счастливого кодинга, и пусть ваши документы всегда будут готовы!  
 
 ---
-
-![восстановление повреждённого docx с помощью Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "пример восстановления повреждённого docx")

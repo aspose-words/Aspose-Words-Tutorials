@@ -230,8 +230,6 @@ Si aucune alerte n'apparaît, votre opération d'**enregistrement de Word en PDF
 
 ## Résumé visuel
 
-![Save Word as PDF workflow diagram](https://example.com/diagram.png "Save Word as PDF workflow")
-
 *Texte alternatif de l'image :* **enregistrement de Word en PDF** workflow montrant le chargement, la collecte d'avertissements et la sortie PDF.
 
 ## Questions fréquentes & réponses

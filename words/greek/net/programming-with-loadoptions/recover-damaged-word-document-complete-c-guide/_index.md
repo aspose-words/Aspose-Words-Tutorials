@@ -38,8 +38,6 @@ url: /el/net/programming-with-loadoptions/recover-damaged-word-document-complete
 
 Αυτό είναι όλο—χωρίς επιπλέον πακέτα, χωρίς περίπλοκες παρακάμψεις. Αν έχετε ήδη ένα .NET project, απλώς προσθέστε το πακέτο NuGet Aspose.Words και είστε έτοιμοι.
 
-![Εικονογράφηση ανάκτησης κατεστραμμένου εγγράφου word](https://example.com/images/recover-damaged-word-document.png "Εικονογράφηση ανάκτησης κατεστραμμένου εγγράφου word")
-
 ## Recover Damaged Word Document – Step‑by‑Step
 
 Παρακάτω χωρίζουμε τη διαδικασία σε σαφή, μικρά βήματα. Κάθε βήμα περιλαμβάνει ένα απόσπασμα κώδικα, εξήγηση του **γιατί** είναι σημαντικό, και μια γρήγορη συμβουλή για αποφυγή κοινών παγίδων.

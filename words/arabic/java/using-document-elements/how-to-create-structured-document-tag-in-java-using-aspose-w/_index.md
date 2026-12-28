@@ -146,8 +146,6 @@ System.out.println("Document saved to: " + outputPath);
 * النص *Content inside the tag.* معروض داخل العنصر.
 * تمييز العنصر عندما تقوم بتمكين **Developer → Design Mode**.
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="مخطط يوضح علامة مستند منسقة بنص عادي في ملف Word"}
-
 إذا كان العنصر مفقودًا، تحقق مرة أخرى من أنك استدعيت `insertStructuredDocumentTag` **قبل** كتابة أي محتوى. يجب أن يكون مؤشر الـ builder داخل العلامة عندما تضيف النص.
 
 ## مثال كامل قابل للتنفيذ

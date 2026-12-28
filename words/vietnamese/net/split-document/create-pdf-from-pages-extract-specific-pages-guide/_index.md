@@ -46,8 +46,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh
 
 > **Mẹo:** Nếu bạn đang sử dụng một thư viện thương mại, hãy chắc chắn rằng giấy phép đã được thiết lập trước khi gọi bất kỳ API nào; nếu không bạn sẽ nhận được dấu watermark trên tệp đầu ra.
 
-![Sơ đồ hiển thị tài liệu nguồn, lựa chọn phạm vi trang, và PDF kết quả – tạo pdf từ các trang](https://example.com/images/create-pdf-from-pages-diagram.png "sơ đồ tạo pdf từ các trang")
-
 ## Tạo PDF từ Các Trang – Trích Xuất Từng Bước
 
 Dưới đây là toàn bộ chương trình. Bạn có thể sao chép‑dán nó vào một ứng dụng console, nhấn **F5**, và bạn sẽ thấy một tệp `extracted.pdf` mới trong thư mục đầu ra.

@@ -50,8 +50,6 @@ dotnet add package Aspose.Words
 
 이 한 줄 명령은 최신 안정 버전(2026년 3월 기준, 버전 23.12)을 가져옵니다.  
 
-![PDF 생성 예시](https://example.com/placeholder-image.png "PDF 생성 예시")
-
 *Alt text: “PDF 생성 예시”*  
 
 *(이미지는 단순히 자리표시자이며, 게시할 경우 직접 캡처한 스크린샷으로 교체하세요.)*

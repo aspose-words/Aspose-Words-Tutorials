@@ -46,8 +46,6 @@ Dalam tutorial ini kami akan menelusuri contoh lengkap yang dapat dijalankan, ya
 
 Itu saja—tanpa paket tambahan, tanpa flag baris perintah yang rumit. Mari kita mulai.
 
-![Diagram yang menunjukkan alur dari file DOCX ke output Markdown dan TXT – alur kerja mengonversi docx ke markdown](https://example.com/convert-docx-workflow.png "alur kerja mengonversi docx ke markdown")
-
 ## Langkah 1: Instal Aspose.Words untuk Python
 
 Pertama-tama, Anda memerlukan pustaka Aspose.Words. Buka terminal Anda dan jalankan:

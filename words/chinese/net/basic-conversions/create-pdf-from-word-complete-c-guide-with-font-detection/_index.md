@@ -39,8 +39,6 @@ url: /zh/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-font-d
 
 ## 概览图
 
-![创建 PDF 从 Word 转换流程（带字体检测）](https://example.com/flow-diagram.png "创建 PDF 从 Word 过程")
-
 *Alt text: 该图展示了在检测缺失字体的同时，从 Word 创建 PDF 的步骤。*
 
 ---

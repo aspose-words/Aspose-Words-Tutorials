@@ -230,5 +230,3 @@ Sonraki adımlar? Oluşturulan markdown'u Hugo veya MkDocs gibi bir static‑sit
 İyi dönüştürmeler, ve herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin! 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

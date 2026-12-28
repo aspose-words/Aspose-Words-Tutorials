@@ -228,5 +228,3 @@ A: 使用 `LoadOptions` 並提供密碼，例如 `new LoadOptions { Password = "
 祝轉換順利，若有任何問題歡迎留言討論！ 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

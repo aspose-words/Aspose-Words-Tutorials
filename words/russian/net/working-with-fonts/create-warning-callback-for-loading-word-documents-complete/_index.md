@@ -258,5 +258,3 @@ namespace FontWarningDemo
 Есть вопросы о специфических случаях — например, обработка OpenType‑фич или зашифрованных DOCX? Оставляйте комментарий ниже, и happy coding!  
 
 ---
-
-![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")

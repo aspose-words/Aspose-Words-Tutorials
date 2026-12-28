@@ -130,8 +130,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 Dat is het **hoe je waarschuwingen leest**‑gedeelte in actie—elke regel vertelt je de originele lettertype‑naam en de fallback die is gebruikt.
 
-![Hoe lettertypen te detecteren output screenshot](https://example.com/images/font-warning-output.png "Console‑output die laat zien hoe lettertypen te detecteren in Java")
-
 *Afbeeldings‑alt‑tekst:* *Console‑output die laat zien hoe lettertypen te detecteren in Java Word‑documenten.*
 
 ---

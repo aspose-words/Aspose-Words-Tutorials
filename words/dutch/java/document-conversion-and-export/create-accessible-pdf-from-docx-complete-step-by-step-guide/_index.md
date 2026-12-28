@@ -81,8 +81,6 @@ Laten we nu de code induiken.
 
 ## Maak Toegankelijke PDF met Aspose.Words – Overzicht
 
-![Diagram dat laat zien hoe je een toegankelijke PDF maakt van een DOCX‑bestand](https://example.com/images/create-accessible-pdf-diagram.png "Workflow voor het maken van een toegankelijke PDF")
-
 De afbeelding hierboven schetst de vier‑stappen‑workflow die we gaan implementeren. Merk op hoe het **compliance‑niveau** zich bevindt tussen het laden van het document en het opslaan — dit is het hart van **how to set compliance** op de juiste manier.
 
 ## Stap 1: Laad het DOCX‑bestand

@@ -53,8 +53,6 @@ Pokud vám vyhovuje základní C# a máte kopii Aspose.Words, jste připraveni. 
 
 > **Tip:** Aspose.Words funguje s .NET 6, .NET 7 a .NET Framework 4.6+. Vyberte runtime, který odpovídá vašemu projektu.
 
-![draw rectangle word example](https://example.com/placeholder-image.png "draw rectangle word – grouped shapes in a Word file")
-
 ## draw rectangle word – Nastavení dokumentu
 
 Než budeme moci **draw rectangle word**, potřebujeme čisté plátno. Třída `Document` je to plátno; `DocumentBuilder` je náš štětec.

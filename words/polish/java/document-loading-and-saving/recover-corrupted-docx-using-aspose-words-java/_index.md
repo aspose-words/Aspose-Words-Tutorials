@@ -62,8 +62,6 @@ W tym tutorialu przeprowadzimy kompletny, gotowy do uruchomienia przykład, któ
 
 Jeśli już masz te elementy, świetnie — zanurzmy się.
 
-![przykładowy wynik odzyskiwania uszkodzonego docx](https://example.com/images/recover-corrupted-docx.png "Zrzut ekranu pomyślnie odzyskanego docx wyświetlonego w Microsoft Word")
-
 ## odzyskaj uszkodzony docx – tryb pełnego odzyskiwania
 
 Pierwszą rzeczą, którą warto wypróbować, jest **tryb pełnego odzyskiwania**. Powoduje on, że Aspose.Words jest wyrozumiały: pomija nieczytelne fragmenty, odbudowuje wewnętrzne drzewo dokumentu i zwraca obiekt `Document`, z którym nadal możesz pracować.

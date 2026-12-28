@@ -254,5 +254,3 @@ Aspose.Words अधिकांश फ़ॉर्मेटिंग (हेड�
 यदि आपको यह गाइड उपयोगी लगा, तो इसे शेयर करें, अपने स्निपेट्स वाले रेपो को स्टार दें, या अपने खुद के ट्यून के साथ कमेंट छोड़ें। Happy coding!
 
 ---
-
-![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")

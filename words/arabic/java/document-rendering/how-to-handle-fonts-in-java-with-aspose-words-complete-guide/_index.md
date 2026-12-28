@@ -41,8 +41,6 @@ url: /ar/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-c
 
 لا تحتاج إلى أطر إضافية—فقط Java عادية وملف JAR الخاص بـ Aspose.Words.
 
-![مخطط يوضح كيفية التعامل مع الخطوط في جافا باستخدام Aspose.Words](https://example.com/handle-fonts-diagram.png "مخطط كيفية التعامل مع الخطوط")
-
 *نص بديل للصورة: مخطط كيفية التعامل مع الخطوط*
 
 ## الخطوة 1 – إعداد رد نداء التحذير (جوهر **كيفية التعامل مع الخطوط**)

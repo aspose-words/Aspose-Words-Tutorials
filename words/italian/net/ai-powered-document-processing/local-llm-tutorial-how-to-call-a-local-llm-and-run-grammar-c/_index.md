@@ -63,8 +63,6 @@ Passeremo in rassegna ogni riga di codice, spiegheremo perché ogni elemento è 
 
 > **Cosa otterrai:** un programma completo e eseguibile, una spiegazione chiara di ogni passaggio e consigli per scalare la soluzione a documenti più grandi o a diversi provider LLM.
 
-![diagramma tutorial LLM locale](https://example.com/local-llm-tutorial-diagram.png "Diagramma che illustra il flusso del tutorial LLM locale")
-
 ## Prerequisiti
 
 Prima di iniziare, assicurati di avere:

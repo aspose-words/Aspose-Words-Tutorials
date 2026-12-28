@@ -121,8 +121,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Crear forma rectangular con sombra](https://example.com/images/rectangle-shadow.png){: .align-center alt="ejemplo de crear forma rectangular con sombra"}
-
 *La imagen anterior muestra el resultado final en PDF: un rectángulo azul claro con una sombra gris externa suave, exactamente como la configuramos.*
 
 ## Preguntas frecuentes y variaciones

@@ -64,8 +64,6 @@ Dalam tutorial ini kami akan menelusuri contoh lengkap yang siap dijalankan yang
 
 Itu saja—tidak ada layanan tambahan, tidak ada file konfigurasi yang rumit. Jika Anda memiliki ketiga hal tersebut, Anda siap mengikuti tutorial ini.
 
-![how to load fonts example diagram](https://example.com/how-to-load-fonts-diagram.png)
-
 *Teks alt gambar: diagram contoh cara memuat font*
 
 ## Langkah 1: Buat Load Options dan Aktifkan Pengaturan Font Khusus  

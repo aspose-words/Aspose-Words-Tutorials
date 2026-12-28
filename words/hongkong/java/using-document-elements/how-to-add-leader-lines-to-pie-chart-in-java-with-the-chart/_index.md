@@ -106,8 +106,6 @@ public class AddLeaderLinesDemo {
 
 `saveAsPng` 呼叫為可選項目，但有助於驗證視覺結果。執行程式後，你應該會看到如下圖所示的圖片。
 
-![為圓餅圖加入指示線](https://example.com/assets/pie-leader-lines.png "為圓餅圖加入指示線 – 突出藍色切片並帶有指示線")
-
 *圖說：第一個切片被突出、著藍色，並以指示線連接其標籤的圓餅圖。*
 
 ## 客製化指示線（進階）

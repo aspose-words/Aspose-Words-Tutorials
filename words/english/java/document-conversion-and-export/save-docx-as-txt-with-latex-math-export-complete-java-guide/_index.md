@@ -179,8 +179,6 @@ public class DocxToTxtConverter {
 
 > **Result:** `Math.txt` lives in the same folder and contains both the original text and LaTeX‑formatted equations.
 
-![Resulting txt file after saving docx as txt with LaTeX math](https://example.com/images/math-txt-output.png "Resulting txt file after saving docx as txt with LaTeX math")
-
 *Image alt text:* **Resulting txt file after saving docx as txt with LaTeX math**
 
 ---

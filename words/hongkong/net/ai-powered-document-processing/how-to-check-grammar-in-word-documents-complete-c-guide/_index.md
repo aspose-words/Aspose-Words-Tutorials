@@ -29,8 +29,6 @@ url: /zh-hant/net/ai-powered-document-processing/how-to-check-grammar-in-word-do
 
 > **專業提示：** 如果你只需要標記問題而不在乎視覺上的「追蹤變更」檢視，可以跳過修訂步驟，直接讀取 `GrammarSuggestion` 集合。但大多數人都喜歡 Word 式的回饋迴路——所以我們會涵蓋它。
 
-![如何在 Word 文件中使用追蹤變更檢查文法](https://example.com/grammar-check-diagram.png "顯示文法檢查工作流程的圖示 – 如何在 Word 文件中檢查文法")
-
 ---
 
 ## 需要的環境

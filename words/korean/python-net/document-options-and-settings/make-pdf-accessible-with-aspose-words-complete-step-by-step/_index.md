@@ -229,8 +229,6 @@ A: 물론 가능합니다. 자동 태깅이 충분하지 않을 경우 `pdf_save
 
 이러한 주제들은 방금 만든 기반 위에 구축되어, 진정으로 포괄적인 디지털 문서를 제공하는 데 도움이 됩니다.
 
-![PDF 접근성 예시](https://example.com/images/make-pdf-accessible.png "Aspose.Words를 사용한 PDF 접근성 만들기")
-
 *이미지는 스크립트 실행 후 Adobe Acrobat의 구조 트리 패널을 보여줍니다.*
 
 ---

@@ -232,5 +232,3 @@ Artık C# içinde **docx dosyasını markdown olarak kaydet**, **convert word to
 Bir sonraki adıma hazır mısınız? Bir döngü içinde bir grup DOCX dosyasını dönüştürmeyi deneyin veya `ExportImagesAsBase64` bayrağıyla resimleri doğrudan Markdown içine gömmeyi deneyin – ikisi de sadece birkaç satır uzakta.  
 
 Bu kılavuzu faydalı bulduysanız, paylaşmaktan, kod parçacıklarınızı tuttuğunuz depoya yıldız vermekten veya kendi değişikliklerinizi yorum olarak bırakmaktan çekinmeyin. Mutlu kodlamalar!
-
-![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")

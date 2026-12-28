@@ -212,5 +212,3 @@ Nächste Schritte? Ändern Sie das Ausgabeformat zu PDF, erkunden Sie benutzerde
 Viel Spaß beim Coden, und mögen Ihre Dokumente stets bereit sein!  
 
 ---
-
-![Beschädigtes docx mit Aspose LoadOptions wiederherstellen](https://example.com/images/recover-damaged-docx.png "Beispiel für recover damaged docx")

@@ -230,8 +230,6 @@ if __name__ == "__main__":
 
 ---
 
-![Make PDF accessible example](https://example.com/images/make-pdf-accessible.png "Make PDF accessible using Aspose.Words")
-
 *图片展示了运行脚本后在 Adobe Acrobat 中的结构树面板。*
 
 ---

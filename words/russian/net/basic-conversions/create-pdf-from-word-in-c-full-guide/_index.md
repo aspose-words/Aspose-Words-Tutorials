@@ -43,8 +43,6 @@ url: /ru/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 
 Библиотеки больше не требуются.
 
-![Пример создания PDF из Word](https://example.com/images/create-pdf-from-word.png "Создание PDF из Word с помощью Aspose.Words")
-
 ## Шаг 1 – Загрузка исходного документа Word
 
 Прежде чем **конвертировать docx в pdf**, нужно загрузить файл Word в память. Класс `Document` представляет весь `.docx` и предоставляет полный доступ к его содержимому, стилям и разметке.

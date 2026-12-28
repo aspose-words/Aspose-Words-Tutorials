@@ -71,8 +71,6 @@ Innan vi dyker ner, se till att du har:
 
 Det är allt. Inga extra bibliotek, ingen komplex konfiguration, bara ren Java och Aspose.
 
-![Diagram för att hitta saknade teckensnitt](https://example.com/find-missing-fonts.png "Diagram för att hitta saknade teckensnitt")
-
 *Bilden ovan illustrerar flödet: load → diagnostics → warnings → output.*
 
 ## Steg 1: Förbered LoadOptions och specificera dokumentformatet

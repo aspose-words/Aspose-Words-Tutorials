@@ -137,8 +137,6 @@ When you open `CommandButtonDemo.docx` in Microsoft Word, you’ll see a **Submi
 
 ### Ожидаемый скриншот результата
 
-![установить размер кнопки в документе Word с помощью Java](https://example.com/images/set-button-size.png "Скриншот файла Word, где размер кнопки установлен с помощью Aspose.Words for Java")
-
 *Alt text:* установить размер кнопки в документе Word с помощью Java
 
 ## Шаг 5 (Опционально): Добавить больше элементов управления или стилизовать кнопку

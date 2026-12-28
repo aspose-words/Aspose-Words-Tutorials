@@ -46,8 +46,6 @@ Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui montre 
 
 > **Astuce :** Si vous utilisez une bibliothèque commerciale, assurez‑vous que la licence est définie avant d’appeler une API ; sinon vous obtiendrez un filigrane sur le résultat.
 
-![Diagramme montrant le document source, la sélection de la plage de pages et le PDF résultant – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## Créer un PDF à partir de pages – Extraction étape par étape
 
 Voici le programme complet. Vous pouvez le copier‑coller dans une application console, appuyer sur **F5**, et vous verrez un tout nouveau `extracted.pdf` dans le dossier de sortie.

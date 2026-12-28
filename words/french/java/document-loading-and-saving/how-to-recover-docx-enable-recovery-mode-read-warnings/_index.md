@@ -43,8 +43,6 @@ Pas besoin d'outils de construction sophistiqués ni de services externes — ju
 
 C’est tout. Si vous avez déjà ces éléments, plongeons‑y.
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="Illustration de la récupération de docx"}
-
 ## Comment récupérer un DOCX – Vue d'ensemble étape par étape
 
 Voici la feuille de route de haut niveau avant de nous salir les mains :

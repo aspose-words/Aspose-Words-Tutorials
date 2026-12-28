@@ -43,8 +43,6 @@ Bu öğreticide, Aspose.Words for .NET ile **eksik yazı tiplerini algılayan** 
 
 Hazır mısınız? Hadi başlayalım.
 
-![c# load word document eksik yazı tipleri tespiti](https://example.com/placeholder.png "c# load word document – eksik yazı tiplerini tespit et")
-
 ## Adım 1: Yazı Tipi Değiştirme Uyarıları için LoadOptions Ayarlama
 
 **c# load word document** yaptığınızda, Aspose.Words dahili yazı tipi ayarları motorunu kullanır. Varsayılan olarak eksik yazı tiplerini sessizce değiştirir, bu da sorunları gizleyebilir. Motorun sesini duyurmak için bir `LoadOptions` örneği oluşturur ve bir `FontSettings` nesnesi ekleriz.

@@ -209,8 +209,6 @@ Siap melangkah lebih jauh? Coba konversi tabel, mempertahankan catatan kaki, ata
 
 ---
 
-![Convert docx to markdown flowchart](https://example.com/convert-docx-to-markdown.png "Diagram showing the convert docx to markdown process")
-
 *Image alt text:* *convert docx to markdown flowchart illustrating loading, option setting, and saving steps.*
 
 ---

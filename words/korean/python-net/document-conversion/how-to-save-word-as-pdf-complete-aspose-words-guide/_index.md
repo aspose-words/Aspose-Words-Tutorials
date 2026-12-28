@@ -232,8 +232,6 @@ for filename in os.listdir(source_folder):
 
 ## Visual Overview
 
-![Aspose.Words를 사용하여 Word를 PDF로 저장하는 과정 – 로드 → 구성 → 저장을 보여주는 다이어그램](https://example.com/diagram-save-word-pdf.png "Aspose.Words와 함께 Word를 PDF로 저장하는 방법")
-
 *Alt text:* **Aspose.Words를 사용하여 Word를 PDF로 저장하는 과정을 보여주는 다이어그램으로, 로드, 구성, 저장 단계를 설명합니다.**
 
 ---

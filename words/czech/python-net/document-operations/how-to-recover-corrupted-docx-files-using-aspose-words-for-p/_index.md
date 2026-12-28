@@ -127,8 +127,6 @@ Po dokončení skriptu budete mít:
 * `output.md` – čistý soubor Markdown s zachovanými prázdnými odstavci a LaTeX rovnicemi.  
 * `output.pdf` – přístupné PDF, které splňuje PDF/UA a obsahuje správně označené plovoucí objekty.
 
-![Náhled obnoveného dokumentu ukazující zachované prázdné odstavce a LaTeX rovnice](https://example.com/recovered-doc-preview.png "Náhled obnoveného dokumentu")
-
 ## Kompletní skript, který můžete zkopírovat‑vložit
 
 Níže je kompletní, spustitelný program. Uložte jej jako `recover_docx.py` a spusťte `python recover_docx.py`.

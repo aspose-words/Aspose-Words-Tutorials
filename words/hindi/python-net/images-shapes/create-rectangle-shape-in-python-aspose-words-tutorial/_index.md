@@ -211,8 +211,6 @@ print(f"Document saved to {output_path}")
 
 ### Image Preview *(optional)*
 
-![Create rectangle shape with shadow in Python](https://example.com/rectangle-shadow.png "Create rectangle shape with shadow in Python")
-
 *स्क्रीनशॉट में अंतिम PDF आउटपुट दिखाया गया है जिसमें हल्का‑नीला आयत और सूक्ष्म बाहरी छाया है।*
 
 ---

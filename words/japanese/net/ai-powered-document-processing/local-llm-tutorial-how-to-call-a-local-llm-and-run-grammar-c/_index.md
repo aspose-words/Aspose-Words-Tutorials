@@ -59,8 +59,6 @@ url: /ja/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-loc
 
 > **得られるもの:** 完全に実行可能なプログラム、各ステップの明確な説明、そして大規模なドキュメントや別の LLM プロバイダー向けにソリューションをスケールするためのヒント。
 
-![ローカルLLMチュートリアル図](https://example.com/local-llm-tutorial-diagram.png "ローカルLLMチュートリアルのフローを示す図")
-
 ## 前提条件
 
 - .NET 6.0 SDK 以降（Microsoft のサイトからダウンロード可能）

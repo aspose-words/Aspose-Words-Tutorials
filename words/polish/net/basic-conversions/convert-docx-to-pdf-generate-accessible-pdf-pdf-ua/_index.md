@@ -40,8 +40,6 @@ Bez zewnętrznych narzędzi, bez bałaganu w post‑processingiem. Po zakończen
 
 ---
 
-![ilustracja konwersji docx do pdf](https://example.com/convert-docx-to-pdf.png "konwersja docx do pdf")
-
 ## Prerequisites
 
 | Wymaganie | Dlaczego jest ważne |

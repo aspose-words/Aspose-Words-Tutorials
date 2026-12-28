@@ -294,8 +294,6 @@ Acabamos de **crear PDF accesibles** a partir de documentos Word usando Aspose.W
 
 ¿Tienes preguntas o encuentras algún obstáculo? Deja un comentario abajo y solucionemos el problema juntos. ¡Feliz codificación y mantén esos PDF amigables para todos! 
 
-![Ejemplo de PDF accesible](https://example.com/images/create-accessible-pdf.png "Ejemplo de PDF accesible")
-
 ## ¿Qué deberías aprender a continuación?
 
 - [Crear PDF accesible desde Word – Guía completa](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

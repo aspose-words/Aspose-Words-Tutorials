@@ -131,8 +131,6 @@ Chiamare `doc.save` con l'istanza `PdfSaveOptions` esegue l'effettiva operazione
 
 Dopo aver eseguito lo script, dovresti trovare `out.pdf` nella directory specificata. Aprire il PDF in qualsiasi visualizzatore (Adobe Reader, Chrome, ecc.) mostrerà lo stesso contenuto presente in `shapes.docx`, con le forme fluttuanti ora renderizzate inline.
 
-![Anteprima PDF dopo save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Screenshot che mostra il risultato di save word as pdf usando Aspose.Words"}
-
 ## Gestione dei casi limite comuni
 
 ### Documenti di grandi dimensioni o memoria limitata

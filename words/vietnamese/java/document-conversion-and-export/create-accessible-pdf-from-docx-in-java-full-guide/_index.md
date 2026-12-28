@@ -253,7 +253,6 @@ Bây giờ bạn đã biết **cách lưu word as pdf** từ DOCX bằng Java, v
 
 Tiếp theo, bạn có thể khám phá **save word as pdf** với phông chữ tùy chỉnh, hoặc tìm hiểu **export docx to pdf** trong khi giữ nguyên siêu liên kết. Dù sao, mẫu vẫn giống nhau: tải, cấu hình, lưu. Chúc lập trình vui vẻ, và hy vọng PDF của bạn luôn có khả năng truy cập!
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "tạo ví dụ pdf có khả năng truy cập")
 [create accessible pdf example](https://example.com/accessible-pdf.png "tạo ví dụ pdf có khả năng truy cập")
 
 ## Câu hỏi thường gặp

@@ -57,7 +57,6 @@ Pokud jste obeznámeni se základní syntaxí Javy, můžete začít.
 ---
 
 ## Diagram pracovního postupu
-![Diagram ukazující workflow build grammar checker java – načítání Word dokumentu, předání textu vlastnímu poskytovateli modelu a hlášení gramatických chyb](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

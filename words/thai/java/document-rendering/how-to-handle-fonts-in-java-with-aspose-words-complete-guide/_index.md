@@ -41,8 +41,6 @@ url: /th/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-c
 
 ไม่จำเป็นต้องใช้เฟรมเวิร์กเพิ่มเติม—เพียงแค่ Java ธรรมดาและ Aspose.Words JAR.
 
-![แผนภาพแสดงวิธีจัดการฟอนต์ใน Java ด้วย Aspose.Words](https://example.com/handle-fonts-diagram.png "แผนภาพวิธีจัดการฟอนต์")
-
 *ข้อความแทนภาพ: แผนภาพวิธีจัดการฟอนต์*
 
 ## ขั้นตอนที่ 1 – ตั้งค่า Warning Callback (หัวใจของ **วิธีจัดการฟอนต์**)

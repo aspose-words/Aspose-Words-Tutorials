@@ -39,8 +39,6 @@ url: /zh-hant/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-
 
 ---
 
-![將 docx 轉換為 pdf 示意圖](https://example.com/convert-docx-to-pdf.png "將 docx 轉換為 pdf")
-
 ## 先決條件
 
 | 需求 | 為何重要 |

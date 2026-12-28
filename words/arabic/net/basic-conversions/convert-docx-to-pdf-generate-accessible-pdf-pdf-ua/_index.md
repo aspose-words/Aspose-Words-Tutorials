@@ -37,8 +37,6 @@ url: /ar/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-u
 
 بدون أدوات خارجية، بدون معالجة ما بعد التحويل الفوضوية. في النهاية ستحصل على مقتطف جاهز للاستخدام يمكنك إدراجه في أي تطبيق C# Console، أو خدمة ويب، أو Azure Function.
 
-![convert docx to pdf illustration](https://example.com/convert-docx-to-pdf.png "convert docx to pdf")
-
 ## المتطلبات المسبقة
 
 | المتطلب | لماذا يهم |

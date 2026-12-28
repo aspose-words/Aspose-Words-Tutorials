@@ -210,8 +210,6 @@ Para recapitular en una sola línea: carga el `.docx`, configura `MarkdownSaveOp
 
 ---
 
-![Diagrama de flujo de conversión de docx a markdown](https://example.com/convert-docx-to-markdown.png "Diagrama que muestra el proceso de conversión de docx a markdown")
-
 *Texto alternativo de la imagen:* *diagrama de flujo de conversión de docx a markdown que ilustra los pasos de carga, configuración de opciones y guardado.*
 
 ---

@@ -201,5 +201,3 @@ A: Apache POI는 DOCX를 읽을 수 있지만 강력한 PDF 렌더링 기능은 
 다음 단계로는 **aspose convert docx pdf** 기능 중 PDF/A 준수, 디지털 서명, 다중 문서 병렬 변환 등을 탐색해 보세요. 라이브러리는 매우 풍부하니 워크플로에 맞는 옵션을 실험해 보시기 바랍니다.
 
 변환 시 어려운 상황이나 해결되지 않는 버그가 있나요? 댓글로 알려 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되시고, 새로 만든 PDF를 마음껏 활용하세요!  
-
-![문서를 PDF로 저장하는 워크플로 다이어그램](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")

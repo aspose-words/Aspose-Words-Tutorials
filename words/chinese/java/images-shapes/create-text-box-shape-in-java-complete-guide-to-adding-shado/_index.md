@@ -79,8 +79,6 @@ url: /zh/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-addi
 
 ---
 
-![Java code creating text box shape with shadow](https://example.com/images/shadow-textbox-java.png "Java code creating text box shape with shadow")
-
 *(图片替代文字：“Java code creating text box shape with shadow” – 包含主要关键词)*
 
 ## 第 1 步：设置项目并导入依赖

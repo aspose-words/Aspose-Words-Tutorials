@@ -220,5 +220,3 @@ Nebojte se experimentovat: vyzkoušejte různé hodnoty `EmptyParagraphExportMod
 Máte otázky ohledně **exportu Word dokumentu do markdown** nebo potřebujete pomoc s úpravou výstupu pro generátor statických stránek? Zanechte komentář níže a šťastné programování!  
 
 ---
-
-![ilustrace exportu docx do markdown](https://example.com/placeholder.png "příklad exportu docx do markdown")

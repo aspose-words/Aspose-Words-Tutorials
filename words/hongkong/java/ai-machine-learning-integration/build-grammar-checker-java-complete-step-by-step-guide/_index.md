@@ -53,7 +53,6 @@ url: /zh-hant/java/ai-machine-learning-integration/build-grammar-checker-java-co
 ---
 
 ## 工作流程圖
-![顯示建構 grammar checker java 工作流程的圖示 – 載入 Word 文件、傳遞文字至自訂模型提供者，並回報文法問題](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

@@ -229,5 +229,3 @@ Sonraki adımlar? Oluşturulan Markdown'ı Jekyll veya Hugo gibi bir statik site
 Kodlamaktan keyif alın ve belgelerinizin her zaman temiz ve görsel açısından zengin olmasını dileriz!
 
 ---  
-
-![Word'ten markdown dışa aktarımını gösteren diyagram – DOCX'ten Markdown'a akış ve alt‑klasördeki görseller](https://example.com/placeholder.png "markdown dışa aktarma diyagramı")

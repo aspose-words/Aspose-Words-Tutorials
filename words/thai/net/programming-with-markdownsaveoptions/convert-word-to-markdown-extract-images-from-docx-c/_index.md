@@ -37,8 +37,6 @@ url: /th/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extra
 
 **Prerequisites** – คุณต้องมี .NET 6+ (หรือ .NET Framework 4.7.2+) และไลเซนส์ Aspose.Words (เวอร์ชันทดลองฟรีใช้ได้สำหรับการสาธิตนี้) ความเข้าใจพื้นฐานของ C# และการทำงานกับไฟล์ I/O จะช่วยให้ขั้นตอนราบรื่นขึ้น แต่คู่มือเต็มรูปแบบและไม่ต้องพึ่งแหล่งอื่น
 
-![Convert Word to Markdown folder layout](https://example.com/convert-word-to-markdown.png "Convert Word to Markdown folder layout")
-
 *โครงสร้างโฟลเดอร์หลังการแปลง – ไฟล์ markdown อยู่ข้างๆ โฟลเดอร์ `assets` ที่เก็บรูปภาพที่แยกออกทั้งหมด*
 
 ---

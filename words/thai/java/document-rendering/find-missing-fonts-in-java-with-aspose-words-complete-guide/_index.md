@@ -66,8 +66,6 @@ url: /th/java/document-rendering/find-missing-fonts-in-java-with-aspose-words-co
 
 เพียงเท่านี้ ไม่ต้องใช้ไลบรารีเพิ่มเติม ไม่ต้องตั้งค่าซับซ้อน เพียงแค่ Java ธรรมดาและ Aspose
 
-![ค้นหาแบบอักษรที่หายไป แผนภาพ](https://example.com/find-missing-fonts.png "ค้นหาแบบอักษรที่หายไป แผนภาพ")
-
 *ภาพด้านบนแสดงกระบวนการ: โหลด → การวินิจฉัย → คำเตือน → ผลลัพธ์*
 
 ## ขั้นตอนที่ 1: เตรียม LoadOptions และระบุรูปแบบเอกสาร

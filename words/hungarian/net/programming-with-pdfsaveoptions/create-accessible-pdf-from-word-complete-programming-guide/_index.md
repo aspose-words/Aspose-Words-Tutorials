@@ -294,8 +294,6 @@ Mi a következő? Próbálj ki egyedi metaadatokat, kísérletezz különböző 
 
 Van kérdésed vagy elakadtál? Írj egy megjegyzést alább, és együtt megoldjuk. Boldog kódolást, és tartsd a PDF‑eket barátságosnak mindenki számára! 
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 ## Mit érdemes még tanulni?
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

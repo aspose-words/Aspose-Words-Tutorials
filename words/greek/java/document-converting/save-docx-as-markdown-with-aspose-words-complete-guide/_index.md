@@ -198,5 +198,3 @@ A: Ναι, εφόσον δημιουργείτε ξεχωριστό αντικε
 - Αν χρειάζεται να πάτε την αντίστροφη κατεύθυνση—**μετατρέψετε markdown εγγράφου word** πίσω σε `.docx`—ελέγξτε το `LoadOptions` του Aspose για markdown και την υπερφόρτωση `Document.save` που γράφει σε `docx`.
 
 Καλό κώδικα, και εύχομαι η τεκμηρίωσή σας να παραμένει πάντα συγχρονισμένη!  
-
-![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")

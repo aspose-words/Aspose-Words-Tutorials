@@ -32,8 +32,6 @@ I den här handledningen går vi igenom de exakta stegen för att **convert docx
 
 ---
 
-![save document as txt workflow](https://example.com/placeholder-image.png "Diagram illustrating the save document as txt process")
-
 *Alt text: diagram för save document as txt‑arbetsflöde som visar laddning, alternativkonfiguration och sparsteg.*
 
 ## Vad du behöver

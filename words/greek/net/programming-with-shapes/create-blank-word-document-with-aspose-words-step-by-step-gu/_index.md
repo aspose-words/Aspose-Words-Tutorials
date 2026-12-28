@@ -194,8 +194,6 @@ rectangleShape.FillColor = Color.LightBlue;
 
 ## Οπτικό Αποτέλεσμα
 
-![Σχήμα ορθογωνίου με γκρι σκιά σε έγγραφο Word – παράδειγμα προσθήκης σκιάς word](https://example.com/placeholder-image.png "add shadow word example")
-
 *Το κείμενο alt της εικόνας περιλαμβάνει τη δευτερεύουσα λέξη-κλειδί **add shadow word** για να ικανοποιήσει το SEO.*
 
 ---

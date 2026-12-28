@@ -221,5 +221,3 @@ Probieren Sie gern verschiedene `EmptyParagraphExportMode`‑Werte aus, schalten
 Haben Sie Fragen zu **export word document markdown** oder benötigen Hilfe beim Anpassen der Ausgabe für einen statischen Site‑Generator? Hinterlassen Sie einen Kommentar unten, und happy coding!  
 
 ---
-
-![Export docx nach markdown Illustration](https://example.com/placeholder.png "Export docx nach markdown Beispiel")

@@ -40,8 +40,6 @@ Word belgesinden **erişilebilir PDF** oluşturmanız gerektiğinde, uyumluluk d
 
 > **Önkoşullar:** .NET 6+ (veya .NET Framework 4.7.2+), Visual Studio 2022 veya herhangi bir C# IDE ve bir Aspose.Words lisansı (ücretsiz deneme sürümü test için çalışır).
 
-![Erişilebilir PDF Oluşturma Örneği](https://example.com/create-accessible-pdf.png "Başarıyla oluşturulmuş erişilebilir PDF'i gösteren ekran görüntüsü")
-
 ## Adım 1: Aspose.Words for .NET'i Kurun
 
 Koda dalmadan önce, kütüphaneye ihtiyacımız var.

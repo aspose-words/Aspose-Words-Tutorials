@@ -115,8 +115,6 @@ System.out.println("Recovered file saved as Recovered.docx");
 
 ## दृश्य अवलोकन (छवि)
 
-![set recovery mode प्रवाह दिखाने वाला आरेख – भ्रष्ट फ़ाइल से पुनर्प्राप्त दस्तावेज़ तक](https://example.com/images/recovery-flow.png "set recovery mode प्रवाह आरेख")
-
 *Alt टेक्स्ट में स्पष्ट रूप से मुख्य कीवर्ड शामिल है, जो सर्च इंजन और स्क्रीन रीडर्स दोनों की मदद करता है।*
 
 ## सामान्य प्रश्न और किनारी मामलों

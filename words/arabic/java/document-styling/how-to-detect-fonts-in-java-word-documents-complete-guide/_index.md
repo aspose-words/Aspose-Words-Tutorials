@@ -130,8 +130,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 هذا هو **كيفية قراءة التحذيرات** عمليًا—كل سطر يُظهر اسم الخط الأصلي والخط الاحتياطي الذي استُبدل به.
 
-![How to detect fonts output screenshot](https://example.com/images/font-warning-output.png "Console output showing how to detect fonts in Java")
-
 *نص بديل للصورة:* *إخراج وحدة التحكم يُظهر كيفية اكتشاف الخطوط في مستندات Word بلغة Java.*
 
 ---

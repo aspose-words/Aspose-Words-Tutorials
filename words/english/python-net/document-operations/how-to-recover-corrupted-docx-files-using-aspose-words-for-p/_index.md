@@ -127,8 +127,6 @@ When the script finishes, you will have:
 * `output.md` – a clean Markdown file with preserved empty paragraphs and LaTeX equations.  
 * `output.pdf` – an accessible PDF that complies with PDF/UA and contains properly tagged floating shapes.
 
-![Recovered document preview showing preserved empty paragraphs and LaTeX equations](https://example.com/recovered-doc-preview.png "Recovered document preview")
-
 ## Full script you can copy‑paste
 
 Below is the complete, runnable program. Save it as `recover_docx.py` and execute `python recover_docx.py`.

@@ -133,8 +133,6 @@ Most már rendelkezik egy **recover broken word document** fájllal, amely megny
 
 ## Visual Overview (Image)
 
-![Diagram showing set recovery mode flow – from corrupted file to recovered document](https://example.com/images/recovery-flow.png "set recovery mode folyamat diagram")
-
 *Az alt szöveg kifejezetten tartalmazza a fő kulcsszót, segítve ezzel a keresőmotorokat és a képernyőolvasókat.*
 
 ---

@@ -37,8 +37,6 @@ url: /hi/net/programming-with-loadoptions/recover-damaged-word-document-complete
 
 बस इतना ही—कोई अतिरिक्त पैकेज नहीं, कोई अजीब हैक्स नहीं। यदि आपके पास पहले से ही एक .NET प्रोजेक्ट है, तो बस Aspose.Words NuGet पैकेज जोड़ें और आप तैयार हैं।
 
-![Recover damaged word document illustration](https://example.com/images/recover-damaged-word-document.png "Recover damaged word document illustration")
-
 ## क्षतिग्रस्त Word दस्तावेज़ को पुनर्प्राप्त करें – चरण‑दर‑चरण
 
 नीचे हम प्रक्रिया को स्पष्ट, छोटे‑छोटे चरणों में विभाजित करते हैं। प्रत्येक चरण में एक कोड स्निपेट, यह समझाने वाला विवरण कि यह **क्यों** महत्वपूर्ण है, और सामान्य गलतियों से बचने के लिए एक त्वरित टिप शामिल है।

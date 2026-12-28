@@ -198,8 +198,6 @@ if __name__ == "__main__":
 
 Otevřete `output.docx` a měli byste vidět původní tvar nyní s jemným šedým stínem, mírně posunutým doprava a dolů. Efekt napodobuje to, co získáte při ručním **apply shadow effect word** přes UI.
 
-![Příklad tvaru se stínem](https://example.com/shadowed_shape.png "Tvar ve Wordu s jemným stínem"){: .center-image width="600" alt="Snímek obrazovky ukazující tvar se stínem ve Word dokumentu"}
-
 ## Aplikace stínového efektu ve Wordu – Pokročilé možnosti
 
 Pokud potřebujete větší kontrolu, Aspose.Words vám umožní doladit další vlastnosti:

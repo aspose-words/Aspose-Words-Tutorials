@@ -41,8 +41,6 @@ Po zakończeniu będziesz mógł automatycznie **wykrywać czcionki** w każdym 
 
 ---
 
-![Jak wykrywać czcionki w dokumencie Word przy użyciu callbacka ostrzeżeń Aspose.Words](https://example.com/images/detect-fonts.png "jak wykrywać czcionki w dokumencie Word")
-
 ## Co będzie potrzebne
 
 * **.NET 6.0** lub nowszy (przykład kompiluje się także z .NET Framework 4.6+).  

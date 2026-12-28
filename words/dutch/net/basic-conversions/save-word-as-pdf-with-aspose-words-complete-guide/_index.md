@@ -229,8 +229,6 @@ Als er geen waarschuwingen verschijnen, heeft je **Word opslaan als PDF**‑oper
 
 ## Visuele samenvatting
 
-![Save Word as PDF workflow diagram](https://example.com/diagram.png "Save Word as PDF workflow")
-
 *Afbeeldings‑alt‑tekst:* **Word opslaan als PDF** workflow die laden, waarschuwingverzameling en PDF‑output toont.
 
 ## Veelgestelde vragen & antwoorden

@@ -132,8 +132,6 @@ Teraz masz **recover broken word document**, które można otworzyć w Microsoft
 
 ## Visual Overview (Image)
 
-![Diagram przedstawiający przepływ set recovery mode – od uszkodzonego pliku do odzyskanego dokumentu](https://example.com/images/recovery-flow.png "diagram przepływu set recovery mode")
-
 *Tekst alternatywny zawiera główne słowo kluczowe, pomagając zarówno wyszukiwarkom, jak i czytnikom ekranu.*
 
 ---

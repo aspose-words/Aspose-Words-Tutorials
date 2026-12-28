@@ -148,8 +148,6 @@ Otevřete `output.docx` v Microsoft Word. Měli byste vidět:
 * Text *Content inside the tag.* zobrazený uvnitř ovládacího prvku.
 * Ovládací prvek zvýrazněný, když zapnete **Developer → Design Mode**.
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="Diagram ukazující plain‑text strukturovaný dokumentový tag v souboru Word"}
-
 Pokud ovládací prvek chybí, zkontrolujte, že jste zavolali `insertStructuredDocumentTag` **před** zápisem jakéhokoli obsahu. Kurzoru builderu musí být uvnitř tagu, když přidáváte text.
 
 ## Kompletní, spustitelný příklad

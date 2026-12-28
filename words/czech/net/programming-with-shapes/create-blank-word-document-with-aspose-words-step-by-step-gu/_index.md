@@ -194,8 +194,6 @@ Můžete přidat tvar přímo do `Run` nebo do `Story`. Pro přesnější umíst
 
 ## Vizuální výsledek
 
-![Obdélníkový tvar se šedým stínem ve Word dokumentu – příklad add shadow word](https://example.com/placeholder-image.png "příklad add shadow word")
-
 *Alt text obrázku obsahuje sekundární klíčové slovo **add shadow word** pro SEO.*
 
 ---

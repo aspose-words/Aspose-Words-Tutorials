@@ -199,5 +199,3 @@ Next steps? Try swapping the output format to PDF, explore custom error logging,
 Happy coding, and may your documents stay ever‑ready!  
 
 ---
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

@@ -162,8 +162,6 @@ Na koniec zapisujemy skoroszyt do pliku, aby móc wyświetlić wykresy w Excelu 
 
 **Porada:** Zawsze wywołuj `builder.flush()` (jeśli jest dostępne) po wstawianiu wykresów przy pracy z dużymi skoroszytami. To zwalnia wewnętrzne bufory i zapobiega wyciekom pamięci.
 
-![Kod Java tworzący wykres pierścieniowy i wstawiający wykres kołowy](https://example.com/images/doughnut-pie-java.png "przykład tworzenia wykresu pierścieniowego w Javie")
-
 *Obraz ilustruje ostateczny układ skoroszytu z oboma wykresami obok siebie.*
 
 ---

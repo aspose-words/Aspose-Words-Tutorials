@@ -120,8 +120,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Rechteck mit Schatten erstellen](https://example.com/images/rectangle-shadow.png){: .align-center alt="Beispiel für ein Rechteck mit Schatten"}
-
 *Das obige Bild zeigt die endgültige PDF‑Ausgabe – ein hellblaues Rechteck mit einem weichen grauen äußeren Schatten, genau wie konfiguriert.*
 
 ## Häufige Fragen & Varianten

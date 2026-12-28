@@ -36,8 +36,6 @@ In this guide you’ll learn how to:
 
 Prerequisites are minimal: a recent .NET runtime (≥ .NET 6), the Aspose.Words NuGet package, and a Word document that contains at least one equation. If you’re already comfortable with C# and have Visual Studio or VS Code handy, you’re good to go.
 
-![Save docx as txt with LaTeX equations](https://example.com/image.png "Save docx as txt with LaTeX equations")
-
 ## What you’ll need
 
 | Item | Reason |

@@ -39,8 +39,6 @@ V tomto průvodci projdeme kompletním, připraveným příkladem v Javě, kter�
 
 ---
 
-![Diagram tutoriálu substituce fontů Aspose](https://example.com/images/font-substitution-diagram.png "Diagram tutoriálu substituce fontů Aspose")
-
 ## Krok 1 – Definujte Warning Callback pro zachycení substitucí  
 
 První věc, kterou Aspose.Words udělá, když nenajde požadovaný font, je vyvolání události `WarningInfo`. Implementací `IWarningCallback` můžete logovat, zobrazovat nebo dokonce přerušit načítání, pokud chcete.

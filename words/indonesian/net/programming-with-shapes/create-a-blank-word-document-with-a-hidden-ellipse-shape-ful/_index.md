@@ -70,8 +70,6 @@ Pernahkah Anda perlu membuat **dokumen word kosong** lalu menyembunyikan sebuah 
 
 Tidak diperlukan pustaka eksternal selain Aspose.Words, dan kode ini bekerja dengan versi 24.10 atau yang lebih baru (properti `Hidden` diperkenalkan pada rilis tersebut). Mari kita mulai.
 
-![Diagram elips tersembunyi di dalam dokumen Word kosong](https://example.com/hidden-ellipse.png "Bentuk elips tersembunyi yang disisipkan ke dalam dokumen Word kosong")
-
 ## Buat Dokumen Word Kosong dan Sisipkan Bentuk Elips Tersembunyi
 
 Langkah pertama adalah membuat dokumen baru yang benar‑benar kosong. Anggap `Document` sebagai kanvas kosong; `DocumentBuilder` adalah kuas Anda.

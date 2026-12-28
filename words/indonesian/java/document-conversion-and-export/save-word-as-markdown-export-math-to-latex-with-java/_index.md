@@ -198,8 +198,6 @@ Jalankan program (`java MathToLatexMarkdown`) dan Anda akan melihat pesan konsol
 
 ## Snapshot Output yang Diharapkan
 
-![output save word as markdown dengan persamaan LaTeX](https://example.com/images/markdown-latex-output.png "output save word as markdown dengan persamaan LaTeX")
-
 *Gambar ini menunjukkan potongan Markdown yang dihasilkan dimana persamaan `\int_{a}^{b} f(x)\,dx` dibungkus dalam `$$`.*
 
 ---

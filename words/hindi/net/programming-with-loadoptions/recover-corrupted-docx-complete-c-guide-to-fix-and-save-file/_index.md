@@ -227,8 +227,6 @@ class Program
 
 **Expected result:** प्रोग्राम चलाने के बाद, `Recovered.docx` Microsoft Word में मूल त्रुटि डायलॉग के बिना खुलता है। जो भाग बहुत अधिक क्षतिग्रस्त थे, वे बस छोड़ दिए जाते हैं, लेकिन मुख्य बॉडी, हेडिंग्स, और अधिकांश इमेजेज़ अपरिवर्तित रहती हैं।
 
-![recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "recover corrupted docx – visual before/after comparison")
-
 ## निष्कर्ष
 
 हमने Aspose.Words का उपयोग करके **recover corrupted docx** फ़ाइलों को पुनर्प्राप्त करने के लिए आवश्यक सभी चीज़ें कवर कर ली हैं, `LoadOptions` को कॉन्फ़िगर करने से लेकर सुरक्षित रूप से **save recovered document** करने तक। मुख्य बिंदु हैं:

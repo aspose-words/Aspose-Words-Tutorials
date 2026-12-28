@@ -124,8 +124,6 @@ document.save("YOUR_DIRECTORY/output.pdf", pdf_options)
 * `output.md` – 一个干净的 Markdown 文件，保留了空段落和 LaTeX 公式。  
 * `output.pdf` – 一个符合 PDF/UA 标准的可访问 PDF，包含正确标记的浮动形状。
 
-![已恢复文档预览，显示保留的空段落和 LaTeX 公式](https://example.com/recovered-doc-preview.png "已恢复文档预览")
-
 ## 完整脚本，复制粘贴使用
 
 下面是完整的可运行程序。将其保存为 `recover_docx.py` 并执行 `python recover_docx.py`。

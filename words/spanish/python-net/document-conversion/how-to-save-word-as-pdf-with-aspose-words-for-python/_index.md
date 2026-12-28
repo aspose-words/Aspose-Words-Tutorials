@@ -132,8 +132,6 @@ Llamar a `doc.save` con la instancia de `PdfSaveOptions` realiza la operación r
 
 Después de ejecutar el script, debería encontrar `out.pdf` en el directorio especificado. Abrir el PDF en cualquier visor (Adobe Reader, Chrome, etc.) mostrará el mismo contenido que estaba en `shapes.docx`, con las formas flotantes ahora renderizadas en línea.
 
-![Vista previa del PDF después de guardar word como pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Captura de pantalla que muestra el resultado de guardar word como pdf usando Aspose.Words"}
-
 ## Manejo de casos límite comunes
 
 ### Documentos grandes o memoria limitada

@@ -60,8 +60,6 @@ V tomto tutoriálu projdeme kompletním, připraveným řešením, které odpov�
 
 > **Tip:** Pokud již používáte Aspose.Words ve větším pipeline, můžete tento callback přidat bez úpravy zbytku kódu.
 
-![Jak nastavit callback diagram](https://example.com/images/how-to-set-callback.png "jak nastavit callback")
-
 ## Požadavky
 
 - Python 3.8+ (příklad používá f‑stringy, takže 3.6+ stačí).  

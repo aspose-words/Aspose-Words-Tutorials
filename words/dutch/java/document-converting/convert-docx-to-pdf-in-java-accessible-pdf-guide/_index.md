@@ -213,5 +213,3 @@ Vanaf hier kun je:
 Onthoud dat het toegankelijk maken van PDF’s geen eenmalige taak is; het is een gewoonte die je in elke export‑pipeline moet opnemen. Probeer het, breek een paar PDF’s, en zie hoe je code inclusiever wordt.
 
 *Happy coding, en houd die PDF’s vriendelijk voor iedereen!* 
-
-![convert docx naar pdf met Aspose.Words Java voorbeeld](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf voorbeeld")

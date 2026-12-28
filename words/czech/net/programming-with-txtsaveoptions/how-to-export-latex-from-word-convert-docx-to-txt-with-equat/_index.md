@@ -210,5 +210,3 @@ Nyní víte **jak exportovat latex** z Word souboru pomocí **convert docx to tx
 Jste připraveni na další výzvu? Vyzkoušejte **save docx as txt** pro vícejazyčné dokumenty, nebo prozkoumejte převod těch LaTeX úryvků do PDF pomocí nástroje jako `pdflatex`. Možnosti jsou neomezené, když spojíte Aspose.Words se solidním LaTeX workflow.
 
 ---
-
-![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")

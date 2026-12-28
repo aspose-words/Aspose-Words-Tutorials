@@ -191,8 +191,6 @@ Ini mencetak peringatan seperti “Failed to load image part X – skipped,” m
 
 Berikut adalah diagram alur sederhana yang memvisualisasikan proses pemulihan.  
 
-![diagram alur pemulihan docx yang rusak](https://example.com/images/recover-corrupted-docx.png "Diagram yang menunjukkan langkah‑langkah untuk memulihkan docx yang rusak")
-
 *Alt text:* diagram alur **recover corrupted docx** yang menggambarkan load options, recovery mode, dan langkah‑langkah validasi.
 
 ## Skrip Lengkap – Pemulihan Sekali‑Klik

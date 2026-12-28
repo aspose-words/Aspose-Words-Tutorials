@@ -181,8 +181,6 @@ foreach (string filePath in Directory.GetFiles(sourceFolder, "*.docx"))
 
 ## 可视化概览
 
-![导出 LaTeX 流程图](https://example.com/images/export-latex.png "导出 LaTeX")
-
 *该图展示了流程：Word → Aspose.Words → TxtSaveOptions (LaTeX) → .txt 输出。*
 
 ## 总结

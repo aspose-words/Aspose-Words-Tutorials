@@ -254,5 +254,3 @@ Próximos passos? Experimente substituir o `FontWarningHandler` por um logger qu
 Tem perguntas sobre um caso extremo específico — como lidar com recursos OpenType ou arquivos DOCX criptografados? Deixe um comentário abaixo, e feliz codificação!  
 
 ---
-
-![Criar callback de aviso diagrama](https://example.com/images/create-warning-callback.png "Criar callback de aviso diagrama")

@@ -46,8 +46,6 @@ Apa yang akan Anda dapatkan pada akhir tutorial adalah file `.md` bersih yang me
 
 Jika semua sudah siap, mari mulai.
 
-![Diagram alur konversi – simpan word sebagai markdown, lalu konversi ke PDF/A‑UA](https://example.com/images/convert-pipeline.png "pipeline simpan word sebagai markdown")
-
 ## Simpan Word sebagai Markdown – Langkah‑per‑Langkah
 
 ### Muat DOCX dengan Mode Pemulihan

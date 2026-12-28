@@ -43,8 +43,6 @@ V tomto tutoriálu vás provede konverzí dokumentu Word do PDF pomocí Aspose.W
 
 Žádné další knihovny nejsou potřeba.
 
-![Create PDF from Word example](https://example.com/images/create-pdf-from-word.png "Create PDF from Word using Aspose.Words")
-
 ## Krok 1 – Načtení zdrojového dokumentu Word
 
 Než budete moci **převést docx na pdf**, musíte načíst soubor Word do paměti. Třída `Document` představuje celý `.docx` a poskytuje plný přístup k jeho obsahu, stylům a rozvržení.

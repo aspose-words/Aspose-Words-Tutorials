@@ -233,8 +233,6 @@ Dieses Snippet zeigt, wie einfach es ist, **Word mit Gleichungen** massenhaft zu
 
 ## Visueller Überblick
 
-![Convert docx to markdown flow diagram](https://example.com/convert-docx-to-md.png "DOCX in Markdown konvertieren")
-
 *Alt‑Text:* *Diagramm, das den Prozess der Konvertierung einer DOCX‑Datei in Markdown unter Export von Word‑Gleichungen nach LaTeX illustriert.*
 
 Das Bild (Platzhalter) zeigt die dreistufige Pipeline: Laden → Konfigurieren → Speichern. Es ist eine praktische Referenz, wenn Sie den Workflow Kollegen erklären.

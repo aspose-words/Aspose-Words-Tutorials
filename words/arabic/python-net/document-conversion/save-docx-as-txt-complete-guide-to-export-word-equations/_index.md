@@ -72,8 +72,6 @@ url: /ar/python/document-conversion/save-docx-as-txt-complete-guide-to-export-wo
 
 ---
 
-![مخطط يوضح سير عمل حفظ docx كـ txt مع تصدير معادلات LaTeX](https://example.com/images/save-docx-as-txt-workflow.png "سير عمل حفظ docx كـ txt")
-
 *نص بديل للصورة: سير عمل حفظ docx كـ txt يظهر خطوات التحويل*
 
 ## الخطوة 1: تحميل مستند Word – التحضير لحفظ docx كـ txt

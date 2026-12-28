@@ -211,8 +211,6 @@ Setiap ekstensi ini dibangun di atas konsep inti yang sama: **tambahkan bayangan
 
 ### Pratinjau Gambar *(opsional)*
 
-![Create rectangle shape with shadow in Python](https://example.com/rectangle-shadow.png "Create rectangle shape with shadow in Python")
-
 *Cuplikan layar menunjukkan output PDF akhir dengan persegi panjang biru muda dan bayangan luar yang halus.*
 
 ---

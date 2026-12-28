@@ -233,5 +233,3 @@ class MyMarkdownResourceCallback : IResourceSavingCallback
 هل أنت مستعد للخطوة التالية؟ جرّب تحويل مجموعة من ملفات DOCX في حلقة، أو جرب علامة `ExportImagesAsBase64` لتضمين الصور مباشرةً في الـ Markdown – كلاهما على بعد بضع أسطر فقط.  
 
 إذا وجدت هذا الدليل مفيدًا، لا تتردد في مشاركته، وضع نجمة على المستودع حيث تحتفظ بمقتطفاتك، أو اترك تعليقًا بتعديلاتك الخاصة. ترميز سعيد!
-
-![مخطط تدفق يوضح عملية حفظ docx كـ markdown](https://example.com/placeholder.png "مخطط عمل حفظ docx كـ markdown")

@@ -158,8 +158,6 @@ namespace AccessiblePdfDemo
 
 **Executar o programa** imprime algumas linhas de status e deixa você com `output.pdf`. Abra‑o em qualquer leitor de PDF que suporte verificações de acessibilidade, e você verá que o documento está corretamente marcado.
 
-![Exemplo de PDF acessível](https://example.com/images/accessible-pdf.png "Captura de tela mostrando um PDF marcado criado com Aspose.Words – criar PDF acessível")
-
 ## Casos Limites e Perguntas Frequentes  
 
 ### E se meu DOCX não tiver texto alternativo para imagens?  

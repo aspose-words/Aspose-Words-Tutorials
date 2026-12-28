@@ -66,8 +66,6 @@ url: /el/python/document-operations/recover-corrupted-word-document-with-aspose-
 
 Αυτό είναι όλο—χωρίς επιπλέον εξαρτήσεις, χωρίς περίπλοκα εργαλεία. Έτοιμοι; Ας ξεκινήσουμε.
 
-![Ανάκτηση κατεστραμμένου εγγράφου Word](https://example.com/images/recover-corrupted-word-document.png)
-
 ## Ανάκτηση Κατεστραμμένου Εγγράφου Word – Οδηγός Βήμα‑Βήμα
 
 ### 1. Ρύθμιση Aspose.Words for Python

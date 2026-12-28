@@ -292,8 +292,6 @@ namespace AccessiblePdfDemo
 
 有問題或卡關嗎？在下方留言，我們一起排除疑難。祝開發順利，讓 PDF 對所有人都更友善！
 
-![建立可存取 PDF 範例](https://example.com/images/create-accessible-pdf.png "建立可存取 PDF 範例")
-
 ## 接下來該學什麼？
 
 - [從 Word 建立可存取的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

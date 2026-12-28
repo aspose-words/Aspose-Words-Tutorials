@@ -34,8 +34,6 @@ Ebben a tutorialban végigvezetünk a pontos lépéseken, hogy **convert docx to
 
 ---
 
-![save document as txt munkafolyamat](https://example.com/placeholder-image.png "Diagram, amely bemutatja a save document as txt folyamatot")
-
 *Alt text: save document as txt munkafolyamat diagram, amely bemutatja a betöltést, a beállítási konfigurációt és a mentési lépéseket.*
 
 ## Amire szükséged lesz

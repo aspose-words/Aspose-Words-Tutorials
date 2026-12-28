@@ -292,8 +292,6 @@ PDF/UA‑2 를 지원하는 리더(예: Adobe Acrobat Pro) 로 생성 파일을 
 
 질문이 있거나 문제가 발생하면 아래에 댓글을 남겨 주세요. 함께 해결해 나갑시다. 즐거운 코딩 되시고, 모두를 위한 친절한 PDF 만들기 잊지 마세요! 
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 ## 다음에 배울 내용은?
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

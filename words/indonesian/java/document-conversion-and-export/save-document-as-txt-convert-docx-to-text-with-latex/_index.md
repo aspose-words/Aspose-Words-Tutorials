@@ -34,8 +34,6 @@ Dalam tutorial ini kita akan melangkah melalui langkah‑langkah tepat untuk **m
 
 ---
 
-![alur kerja menyimpan dokumen sebagai txt](https://example.com/placeholder-image.png "Diagram yang menggambarkan proses menyimpan dokumen sebagai txt")
-
 *Alt text: diagram alur kerja menyimpan dokumen sebagai txt yang menunjukkan langkah pemuatan, konfigurasi opsi, dan penyimpanan.*
 
 ## Apa yang Anda Butuhkan

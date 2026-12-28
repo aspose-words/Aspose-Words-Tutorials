@@ -226,8 +226,6 @@ class Program
 
 **Hasil yang diharapkan:** Setelah menjalankan program, `Recovered.docx` terbuka di Microsoft Word tanpa dialog kesalahan asli. Bagian yang terlalu rusak hanya dihilangkan, tetapi isi utama, judul, dan sebagian besar gambar tetap utuh.
 
-![recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "recover corrupted docx – visual before/after comparison")
-
 ## Kesimpulan
 
 Kami telah membahas semua yang Anda perlukan untuk **recover corrupted docx** file menggunakan Aspose.Words, mulai dari mengkonfigurasi `LoadOptions` hingga dengan aman **save recovered document**. Poin pentingnya adalah:

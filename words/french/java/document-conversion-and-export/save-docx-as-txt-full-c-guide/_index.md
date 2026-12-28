@@ -42,8 +42,6 @@ Dans ce guide, nous parcourrons une solution propre, de bout en bout, qui non se
 
 Si vous avez tout cela, plongeons‑y.
 
-![Diagramme du flux de conversion DOCX → TXT](https://example.com/convert-flow.png "Diagramme montrant la conversion de DOCX en TXT")
-
 ## Enregistrer docx en txt – Vue d'ensemble rapide
 
 À haut niveau, le processus se compose de quatre étapes :

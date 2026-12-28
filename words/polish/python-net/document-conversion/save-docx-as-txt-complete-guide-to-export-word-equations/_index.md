@@ -72,8 +72,6 @@ To wszystko — bez dodatkowych bibliotek, bez ciężkich zależności.
 
 ---
 
-![Diagram przedstawiający przepływ zapisu docx jako txt z eksportem równań LaTeX](https://example.com/images/save-docx-as-txt-workflow.png "przepływ zapisu docx jako txt")
-
 *Tekst alternatywny obrazu: przepływ zapisu docx jako txt pokazujący kroki konwersji*
 
 ## Step 1: Load the Word Document – Preparing to save docx as txt

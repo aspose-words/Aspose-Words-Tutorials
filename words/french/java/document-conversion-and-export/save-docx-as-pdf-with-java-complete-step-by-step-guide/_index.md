@@ -198,6 +198,4 @@ Prochaines étapes ? Essayez de remplacer `PdfSaveOptions` par `ImageSaveOptio
 
 Bon codage, et n'hésitez pas à laisser un commentaire si vous rencontrez des problèmes ! 
 
-![aperçu de la sortie save docx as pdf](https://example.com/images/save-docx-as-pdf.png "save docx as pdf")
-
 ---

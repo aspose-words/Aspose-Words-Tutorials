@@ -111,8 +111,6 @@ System.out.println("Recovered file saved as Recovered.docx");
 
 ## ビジュアル概要（画像）
 
-![set recovery mode フロー図 – 壊れたファイルから復元された文書へ](https://example.com/images/recovery-flow.png "set recovery mode フローダイアグラム")
-
 *alt テキストには主要キーワードが明示的に含まれており、検索エンジンとスクリーンリーダーの両方に役立ちます。*
 
 ## よくある質問とエッジケース

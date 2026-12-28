@@ -45,8 +45,6 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 Er zijn geen extra frameworks nodig—alleen plain Java en de Aspose.Words JAR.
 
-![Diagram showing how to handle fonts in Java with Aspose.Words](https://example.com/handle-fonts-diagram.png "how to handle fonts diagram")
-
 *Afbeeldings‑alt‑tekst: diagram hoe lettertypen te behandelen*
 
 ---

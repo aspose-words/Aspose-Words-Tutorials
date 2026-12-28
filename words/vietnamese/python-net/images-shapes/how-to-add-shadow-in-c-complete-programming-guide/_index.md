@@ -43,8 +43,6 @@ Nếu bạn từng nhìn vào một hình chữ nhật phẳng và nghĩ “nó 
 
 Đó là tất cả—không cần thư viện phụ, không có phép màu. Hãy bắt đầu.
 
-![Ví dụ về một hình dạng với bóng đen mềm – cách thêm bóng đổ](https://example.com/placeholder-shadow.png "ví dụ cách thêm bóng đổ")
-
 ## Bước 1: Thiết Lập Dự Án và Nhập Namespace
 
 Đầu tiên, tạo một ứng dụng console mới (hoặc bất kỳ dự án C# nào) và thêm gói NuGet Aspose.Words:

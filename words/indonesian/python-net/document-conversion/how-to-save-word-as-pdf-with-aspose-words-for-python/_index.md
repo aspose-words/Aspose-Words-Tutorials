@@ -133,8 +133,6 @@ Memanggil `doc.save` dengan instance `PdfSaveOptions` melakukan operasi **save w
 
 Setelah menjalankan skrip, Anda akan menemukan `out.pdf` di direktori yang ditentukan. Membuka PDF di penampil apa pun (Adobe Reader, Chrome, dll.) akan menampilkan konten yang sama dengan yang ada di `shapes.docx`, dengan bentuk mengambang kini dirender secara inline.
 
-![Pratinjau PDF setelah menyimpan word sebagai pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Tangkapan layar yang menunjukkan hasil menyimpan word sebagai pdf menggunakan Aspose.Words"}
-
 ## Menangani kasus tepi umum
 
 ### Dokumen besar atau memori terbatas

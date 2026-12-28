@@ -212,5 +212,3 @@ Sie wissen jetzt **wie man LaTeX aus einer Word‑Datei exportiert**, indem Sie 
 Bereit für die nächste Herausforderung? Probieren Sie **docx als txt speichern** für mehrsprachige Dokumente oder wandeln Sie die LaTeX‑Snippets mit einem Tool wie `pdflatex` in PDFs um. Der Himmel ist die Grenze, wenn Sie Aspose.Words mit einem soliden LaTeX‑Workflow kombinieren.
 
 ---
-
-![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")

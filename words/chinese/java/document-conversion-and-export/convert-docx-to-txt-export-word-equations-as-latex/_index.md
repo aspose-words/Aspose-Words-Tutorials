@@ -213,8 +213,6 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 
 ## 可视化概览
 
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
 [convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
 
 *Alt text:* “convert docx to txt 示例，展示将 Word 文件保存为带 LaTeX 方程的纯文本”

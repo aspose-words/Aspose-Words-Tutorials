@@ -216,8 +216,6 @@ for filename in os.listdir(source_dir):
 
 ## ビジュアル概要
 
-![docx を markdown に変換するフローダイアグラム](https://example.com/convert-docx-to-md.png "docx を markdown に変換")
-
 *Alt text:* *DOCX ファイルを Markdown に変換し、Word の数式を LaTeX にエクスポートするプロセスを示す図です。*
 
 この画像（プレースホルダー）は、ロード → 設定 → 保存 の 3 ステップパイプラインを示しています。チームメンバーにワークフローを説明する際の便利なリファレンスです。

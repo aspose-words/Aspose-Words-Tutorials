@@ -109,8 +109,6 @@ public class AddLeaderLinesDemo {
 
 `saveAsPng` çağrısı isteğe bağlıdır ancak görsel sonucu doğrulamak için faydalıdır. Programı çalıştırdıktan sonra aşağıdaki gibi bir görüntü görmelisiniz.
 
-![Pasta grafiğine lider çizgileri ekleme](https://example.com/assets/pie-leader-lines.png "Pasta grafiğine lider çizgileri ekleme – patlatılmış dilim mavi renk ve lider çizgileri ile")
-
 *Şekil: İlk dilimin patlatıldığı, mavi renklendirildiği ve bir lider çizgisiyle etiketine bağlandığı bir pasta grafiği.*
 
 ## Lider çizgileri özelleştirme (ileri düzey)

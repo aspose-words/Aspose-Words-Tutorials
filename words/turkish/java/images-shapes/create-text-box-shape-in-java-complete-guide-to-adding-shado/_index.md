@@ -83,8 +83,6 @@ Bu öğreticide, şekli oluşturmaktan gölgesini yapılandırmaya kadar tüm s�
 
 ---
 
-![Java code creating text box shape with shadow](https://example.com/images/shadow-textbox-java.png "Java code creating text box shape with shadow")
-
 *(Görsel alt metni: “Gölge ile metin kutusu şekli oluşturan Java kodu” – anahtar kelime içerir)*
 
 ## Adım 1: Projenizi Kurun ve Bağımlılıkları İçe Aktarın

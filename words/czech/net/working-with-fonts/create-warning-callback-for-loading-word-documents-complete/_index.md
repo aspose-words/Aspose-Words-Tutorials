@@ -254,5 +254,3 @@ Další kroky? Zkuste vyměnit `FontWarningHandler` za logger zapisující do da
 Máte otázky k určitému okrajovému případu — například jak zacházet s OpenType funkcemi nebo jak pracovat s šifrovanými DOCX soubory? Zanechte komentář níže a šťastné programování!  
 
 ---
-
-![Diagram vytvoření varovného callbacku](https://example.com/images/create-warning-callback.png "Diagram vytvoření varovného callbacku")

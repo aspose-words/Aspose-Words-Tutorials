@@ -58,8 +58,6 @@ url: /zh-hant/java/document-loading-and-saving/recover-corrupted-docx-using-aspo
 
 如果你已經具備上述條件，太好了——讓我們開始吧。
 
-![復原損毀的 docx 範例輸出](https://example.com/images/recover-corrupted-docx.png "成功復原的 docx 在 Microsoft Word 中的螢幕截圖")
-
 ## 復原損毀的 docx – 完整復原模式
 
 你首先想嘗試的是**完整復原模式**。此模式會指示 Aspose.Words 寬容處理：跳過無法讀取的部分，重建內部文件樹，並回傳一個仍可使用的 `Document` 物件。

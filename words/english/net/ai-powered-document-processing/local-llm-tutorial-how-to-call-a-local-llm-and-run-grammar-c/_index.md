@@ -61,8 +61,6 @@ We’ll walk through every line of code, explain why each piece matters, and eve
 
 > **What you’ll get:** a complete, runnable program, a clear explanation of each step, and tips for scaling the solution to larger documents or different LLM providers.
 
-![local llm tutorial diagram](https://example.com/local-llm-tutorial-diagram.png "Diagram illustrating the flow of the local llm tutorial")
-
 ## Prerequisites
 
 Before we dive in, make sure you have:

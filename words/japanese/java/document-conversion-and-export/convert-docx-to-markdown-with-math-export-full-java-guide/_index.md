@@ -122,8 +122,6 @@ implementation 'com.aspose:aspose-words:23.10'
 
 これで準備が整ったので、変換プロセスをステップバイステップで見ていきましょう。
 
-![convert docx to markdown の例（前後比較）](https://example.com/convert-docx-to-markdown.png "convert docx to markdown")
-
 *画像の代替テキスト: “convert docx to markdown の例（前後比較）”*
 
 ## DOCX ファイルを安全に読み込むには？

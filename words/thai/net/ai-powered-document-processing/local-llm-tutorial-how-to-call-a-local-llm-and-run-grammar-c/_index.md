@@ -61,8 +61,6 @@ url: /th/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-loc
 
 > **สิ่งที่คุณจะได้:** โปรแกรมที่สมบูรณ์และรันได้, คำอธิบายขั้นตอนอย่างละเอียด, และเคล็ดลับการขยายโซลูชันเพื่อจัดการเอกสารขนาดใหญ่หรือผู้ให้บริการ LLM รายอื่น
 
-![local llm tutorial diagram](https://example.com/local-llm-tutorial-diagram.png "Diagram illustrating the flow of the local llm tutorial")
-
 ## Prerequisites
 
 ก่อนที่เราจะเริ่ม, โปรดตรวจสอบว่าคุณมี:

@@ -33,8 +33,6 @@ Bu öğreticide, bir `.docx` dosyasını yükleyen, dilbilgisi kontrolü yapan v
 
 > **Pro tip:** Yalnızca sorunları işaretlemeniz yeterli ve görsel “track changes” görünümüne ihtiyacınız yoksa, revizyon adımını atlayabilir ve sadece `GrammarSuggestion` koleksiyonunu okuyabilirsiniz. Ancak çoğumuz Word‑benzeri geri bildirim döngüsünü seviyor—bu yüzden bunu ele alacağız.
 
-![Word belgesinde izlenen değişikliklerle nasıl dilbilgisi kontrol edilir](https://example.com/grammar-check-diagram.png "Dilbilgisi kontrol iş akışını gösteren diyagram – Word belgesinde nasıl dilbilgisi kontrol edilir")
-
 ---
 
 ## İhtiyacınız Olanlar

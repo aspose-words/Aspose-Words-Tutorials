@@ -257,5 +257,3 @@ Nächste Schritte? Ersetzen Sie den `FontWarningHandler` durch einen Logger, der
 Haben Sie Fragen zu einem speziellen Sonderfall – etwa dem Umgang mit OpenType‑Features oder verschlüsselten DOCX‑Dateien? Hinterlassen Sie einen Kommentar unten, und happy coding!  
 
 ---
-
-![Warnungs‑Callback erstellen Diagramm](https://example.com/images/create-warning-callback.png "Warnungs‑Callback erstellen Diagramm")

@@ -161,8 +161,6 @@ Schrijf tenslotte de werkmap naar een bestand zodat je de diagrammen kunt bekijk
 
 **Pro tip:** Roep altijd `builder.flush()` (indien beschikbaar) aan na het invoegen van diagrammen bij het werken met grote werkmappen. Dit geeft interne buffers vrij en voorkomt geheugenlekken.
 
-![Java‑code die een doughnut chart maakt en een pie chart invoegt](https://example.com/images/doughnut-pie-java.png "voorbeeld van doughnut chart maken in Java")
-
 *De afbeelding toont de uiteindelijke werkmapindeling met beide diagrammen naast elkaar.*
 
 ---

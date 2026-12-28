@@ -47,8 +47,6 @@ Ek bir framework gerekmez—sadece saf Java ve Aspose.Words JAR’ı yeterli.
 
 ---
 
-![Diagram showing how to handle fonts in Java with Aspose.Words](https://example.com/handle-fonts-diagram.png "yazı tiplerini nasıl yöneteceğiniz diyagramı")
-
 *Görsel alt metni: yazı tiplerini nasıl yöneteceğiniz diyagramı*
 
 ---

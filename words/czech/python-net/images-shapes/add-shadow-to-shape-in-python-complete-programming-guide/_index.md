@@ -158,8 +158,6 @@ Můžete dokonce animovat tyto hodnoty, pokud generujete sérii snímků —�
 
 Otevřete `shadow_demo.pdf` v libovolném PDF prohlížeči. Měli byste vidět čistý obdélník s měkkým, poloprůhledným černým stínem posunutým diagonálně dolů‑vpravo. Pokud stín vypadá příliš drsný, snižte `opacity` nebo zvyšte `blur`. Potřebujete lehčí vzhled? Vyzkoušejte `aw.Color.gray` místo černé.
 
-![Příklad přidání stínu k tvaru](https://example.com/shadow_demo.png "Příklad přidání stínu k tvaru")
-
 *Text obrázku: “Příklad přidání stínu k tvaru — obdélník s vrženým stínem vytvořený pomocí Aspose.Words for Python.”*
 
 ---

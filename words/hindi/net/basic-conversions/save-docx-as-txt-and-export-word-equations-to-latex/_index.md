@@ -37,8 +37,6 @@ url: /hi/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-lat
 
 आवश्यकताएँ न्यूनतम हैं: एक हालिया .NET रनटाइम (≥ .NET 6), Aspose.Words NuGet पैकेज, और कम से कम एक समीकरण वाला Word दस्तावेज़। यदि आप C# में सहज हैं और Visual Studio या VS Code आपके पास है, तो आप तैयार हैं।
 
-![Save docx as txt with LaTeX equations](https://example.com/image.png "Save docx as txt with LaTeX equations")
-
 ## आपको क्या चाहिए
 
 | आइटम | कारण |

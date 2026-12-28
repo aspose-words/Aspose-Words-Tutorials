@@ -33,8 +33,6 @@ url: /ja/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warni
 
 上記が揃っていれば、さっそく始めましょう。
 
-![フォント検出のスクリーンショット](https://example.com/detect-fonts.png "フォント検出の例出力")
-
 ## Aspose.Words でフォントを検出する手順
 
 最初のステップは、フォント置換イベントに関心があることを Aspose.Words に伝えることです。これは **Aspose のフォント設定** を通じてカスタム警告コールバックを提供することで実現します。コールバックは置換ごとに `WarningInfo` オブジェクトを受け取り、実行時に **フォントを検出** できます。

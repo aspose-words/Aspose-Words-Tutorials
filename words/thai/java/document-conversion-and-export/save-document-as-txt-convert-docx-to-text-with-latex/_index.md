@@ -30,8 +30,6 @@ url: /th/java/document-conversion-and-export/save-document-as-txt-convert-docx-t
 
 > **Quick preview:** เราจะโหลดไฟล์ `.docx`, บอก Aspose ให้ export Office Math เป็น LaTeX, และเขียนผลลัพธ์ลงไฟล์ `.txt`—ทั้งหมดในสามบรรทัดโค้ดสั้น ๆ  
 
-![บันทึกเอกสารเป็น txt workflow](https://example.com/placeholder-image.png "แผนภาพแสดงกระบวนการบันทึกเอกสารเป็น txt")
-
 *Alt text: แผนภาพ workflow การบันทึกเอกสารเป็น txt แสดงขั้นตอนการโหลด, การกำหนดค่า option, และการบันทึก.*
 
 ## สิ่งที่คุณต้องการ

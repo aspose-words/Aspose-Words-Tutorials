@@ -33,8 +33,6 @@ En este tutorial recorreremos los pasos exactos para **convertir docx a txt** us
 
 ---
 
-![diagrama del flujo de guardar documento como txt](https://example.com/placeholder-image.png "Diagrama que ilustra el proceso de guardar documento como txt")
-
 *Texto alternativo: diagrama del flujo de guardar documento como txt que muestra los pasos de carga, configuración de opciones y guardado.*
 
 ## Lo que necesitarás

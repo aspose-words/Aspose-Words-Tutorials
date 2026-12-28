@@ -211,8 +211,6 @@ Todas estas extensiones se basan en los mismos conceptos centrales: **añadir so
 
 ### Vista previa de la imagen *(opcional)*
 
-![Create rectangle shape with shadow in Python](https://example.com/rectangle-shadow.png "Create rectangle shape with shadow in Python")
-
 *La captura muestra la salida final en PDF con un rectángulo azul claro y una sombra exterior sutil.*
 
 ---

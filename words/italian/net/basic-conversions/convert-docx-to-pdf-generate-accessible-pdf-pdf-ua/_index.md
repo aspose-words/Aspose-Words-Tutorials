@@ -38,8 +38,6 @@ In questo tutorial vedrai come **convertire DOCX in PDF** **e** generare un file
 
 Nessuno strumento esterno, nessuna post‑elaborazione ingombrante. Alla fine avrai uno snippet pronto all'uso che potrai inserire in qualsiasi app console C#, servizio web o Azure Function.
 
-![illustrazione converti docx in pdf](https://example.com/convert-docx-to-pdf.png "converti docx in pdf")
-
 ## Prerequisiti
 
 | Requisito | Perché è importante |

@@ -40,8 +40,6 @@ Ebben az útmutatóban pontosan megmutatjuk, **hogyan konvertáljunk docx‑et**
 
 **Előfeltételek** – szükséged van .NET 6+ (vagy .NET Framework 4.7.2+) környezetre és egy Aspose.Words licencre (az ingyenes próba működik ebben a demóban). A C# és a fájl‑I/O alapvető ismerete segíti a folyamatot, de az útmutató önálló.
 
-![Convert Word to Markdown folder layout](https://example.com/convert-word-to-markdown.png "Convert Word to Markdown folder layout")
-
 *A mappaszerkezet a konvertálás után – a markdown fájl egy `assets` mappa mellett helyezkedik el, amely minden kinyert képet tartalmaz.*
 
 ---

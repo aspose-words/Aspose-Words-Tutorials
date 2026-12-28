@@ -35,8 +35,6 @@ W tym samouczku pokażemy, **jak wykrywać czcionki** przy użyciu Aspose.Words,
 
 Jeśli już masz te elementy, świetnie — przejdźmy do rzeczy.
 
-![zrzut ekranu wykrywania czcionek](https://example.com/detect-fonts.png "przykładowy wynik wykrywania czcionek")
-
 ## Jak wykrywać czcionki przy użyciu Aspose.Words
 
 Pierwszym krokiem jest poinformowanie Aspose.Words, że zależy Ci na zdarzeniach związanych z zamianą czcionek. Robi się to, dostarczając własny callback ostrzeżeń poprzez **ustawienia czcionek Aspose**. Callback otrzymuje obiekt `WarningInfo` dla każdej zamiany, co pozwala **wykrywać czcionki** w czasie wykonywania.

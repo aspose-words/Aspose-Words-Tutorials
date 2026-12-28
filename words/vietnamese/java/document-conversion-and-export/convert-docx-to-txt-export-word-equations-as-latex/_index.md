@@ -217,8 +217,6 @@ Các điều chỉnh này cho phép bạn **save word as txt** chính xác như 
 
 ## Tổng quan trực quan
 
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
 [convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
 
 *Alt text:* “ví dụ chuyển docx sang txt hiển thị tệp Word được lưu dưới dạng văn bản thuần với các phương trình LaTeX”

@@ -161,8 +161,6 @@ Tot slot schrijven we het document naar schijf. Het openen van het bestand in Mi
 
 Wanneer je `output.docx` opent, zie je een rechthoek met de afbeelding erin. Door op de vorm te klikken, worden zowel de rechthoek als de afbeelding geselecteerd omdat ze **gegroepeerd** zijn.
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *Afbeeldings‑alt‑tekst:* *group shapes in word example* – een Word‑document dat een gegroepeerde rechthoek en afbeelding toont.
 
 ---

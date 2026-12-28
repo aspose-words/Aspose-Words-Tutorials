@@ -140,8 +140,6 @@ foreach (var file in wordFiles)
 
 ## Görsel Genel Bakış
 
-![convert word to pdf örnek diyagramı, yükleme‑işlem‑kaydet hattını gösterir](https://example.com/images/convert-word-to-pdf-diagram.png "Diagram showing the flow from DOCX to PDF using Aspose.Words")
-
 *Alt metin: “convert word to pdf örnek diy, yükleme‑işlem‑kaydet hattını gösterir.”*
 
 ## Yaygın Tuzaklar ve Nasıl Önlenir

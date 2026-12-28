@@ -211,5 +211,3 @@ Bạn giờ đã có một giải pháp toàn diện, đầu‑từ‑đầu‑�
 Sẵn sàng cho thử thách tiếp theo? Hãy thử đưa tệp `.txt` đã tạo vào một static‑site generator, hoặc truyền thẳng vào trình biên dịch LaTeX để tự động tạo báo cáo. Các khả năng là vô hạn, và mã bạn vừa học có thể mở rộng tốt.
 
 Nếu bạn gặp khó khăn hoặc có ý tưởng cải tiến, hãy để lại bình luận bên dưới. Happy coding! 
-
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")

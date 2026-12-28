@@ -132,8 +132,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 Bạn có thể mở tệp Markdown trong bất kỳ trình xem nào (VS Code, GitHub, hoặc một công cụ tạo site tĩnh) và sẽ thấy các hình ảnh gốc được hiển thị chính tại vị trí chúng xuất hiện trong tài liệu Word.
 
-![Cấu trúc thư mục hiển thị thư mục Resources với các hình ảnh đã trích xuất – lưu docx thành markdown](https://example.com/placeholder.png "Cấu trúc thư mục cho các hình ảnh đã trích xuất – lưu docx thành markdown")
-
 *Văn bản thay thế hình ảnh: “Cấu trúc thư mục cho các hình ảnh đã trích xuất – lưu docx thành markdown” – đáp ứng yêu cầu alt cho từ khóa chính.*
 
 ## Ví dụ hoàn chỉnh (Sẵn sàng sao chép‑dán)

@@ -53,8 +53,6 @@ Zaten bir Java projeniz varsa, sadece Maven koordinatını ekleyin:
 
 Bundan öteye bir kurulum gerekmez—sadece basit bir `public static void main` metodu yeterli.
 
-![create rectangle shape example](https://example.com/rectangle-shadow.png "create rectangle shape with shadow in Word")
-
 *Görsel alt metni: gölgeyle birlikte bir cyan dikdörtgen gösteren örnek.*
 
 ## Adım 1 – Yeni Bir Word Belgesi Oluşturma

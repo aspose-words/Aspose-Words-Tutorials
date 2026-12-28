@@ -123,8 +123,6 @@ Font substitution: Font 'Calibri' not found. Substituted with 'Arial'.
 Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Roman'.
 ```
 
-![A betűtípusok észlelésének kimeneti képernyőképe](https://example.com/images/font-warning-output.png "Konzol kimenet, amely bemutatja a betűtípusok észlelését Java-ban")
-
 *Kép alternatív szövege:* *Konzol kimenet, amely bemutatja a betűtípusok észlelését Java Word dokumentumokban.*
 
 ## Bónusz – A hiányzó betűtípusok programozott ellenőrzése

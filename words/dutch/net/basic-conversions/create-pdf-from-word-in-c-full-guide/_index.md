@@ -43,8 +43,6 @@ In deze tutorial lopen we je stap voor stap door het converteren van een Word‑
 
 Er zijn geen andere bibliotheken vereist.
 
-![Voorbeeld van PDF maken vanuit Word](https://example.com/images/create-pdf-from-word.png "PDF maken vanuit Word met Aspose.Words")
-
 ## Stap 1 – Laad het bron‑Word‑document
 
 Voordat je **docx naar pdf kunt converteren**, moet je het Word‑bestand in het geheugen laden. De `Document`‑klasse vertegenwoordigt de volledige `.docx` en geeft je volledige toegang tot de inhoud, stijlen en lay-out.

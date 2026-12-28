@@ -33,8 +33,6 @@ W tym tutorialu przeprowadzimy praktyczny przykład, który wczytuje plik `.docx
 
 > **Pro tip:** Jeśli potrzebujesz jedynie oznaczyć problemy i nie zależy Ci na wizualnym widoku „śledzenia zmian”, możesz pominąć krok wstawiania poprawek i po prostu odczytać kolekcję `GrammarSuggestion`. Jednak większość z nas lubi tę pętlę sprzężenia zwrotnego podobną do Worda — więc pokażemy, jak to zrobić.
 
-![Jak sprawdzić gramatykę w dokumencie Word z zaznaczonymi zmianami](https://example.com/grammar-check-diagram.png "Diagram przedstawiający przepływ sprawdzania gramatyki – jak sprawdzić gramatykę w dokumencie Word")
-
 ---
 
 ## Czego będziesz potrzebować

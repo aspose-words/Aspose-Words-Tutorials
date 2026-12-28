@@ -181,6 +181,4 @@ Prossimi passi? Prova a sostituire `PdfSaveOptions` con `ImageSaveOptions` per g
 
 Buon coding, e sentiti libero di lasciare un commento se incontri qualche problema! 
 
-![anteprima dell'output save docx as pdf](https://example.com/images/save-docx-as-pdf.png "save docx as pdf")
-
 ---

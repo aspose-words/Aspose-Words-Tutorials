@@ -173,8 +173,6 @@ Vous avez maintenant **enregistré DOCX en TXT** pour chaque fichier, chaque tex
 
 ## Vue d’ensemble visuelle
 
-![diagramme d'exportation latex](https://example.com/images/export-latex.png "how to export latex")
-
 *Le diagramme montre le flux : Word → Aspose.Words → TxtSaveOptions (LaTeX) → sortie .txt.*
 
 ## Questions fréquentes

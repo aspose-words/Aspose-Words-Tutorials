@@ -245,8 +245,6 @@ Hoàn toàn có. Chỉ cần thêm `Password = "yourPassword"` vào `LoadOptions
 
 ## Tổng quan Trực quan
 
-![Sơ đồ hiển thị luồng cấu hình tùy chọn tải tài liệu](https://example.com/images/load-options-flow.png "Sơ đồ hiển thị luồng cấu hình tùy chọn tải tài liệu")
-
 *Hình ảnh minh họa luồng: callback → LoadOptions → constructor Document → xử lý cảnh báo.*
 
 ## Kết luận

@@ -239,5 +239,3 @@ We’ve shown **how to add shadow to shape** in a Word document using Aspose.Wor
 Ready for the next challenge? Try applying different colors to individual shapes, or combine shadows with reflections for a richer visual effect. You could also explore Aspose.Words’ `ShapeStyle` class to tweak line thickness, fill patterns, or 3‑D rotation.  
 
 If you found this guide helpful, share it with teammates, star the Aspose.Words repo, or leave a comment with your own experiments. Happy coding!  
-
-![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")

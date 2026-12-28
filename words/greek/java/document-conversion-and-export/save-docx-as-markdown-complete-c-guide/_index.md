@@ -230,5 +230,3 @@ class Program
 Καλή μετατροπή, και αφήστε ένα σχόλιο αν συναντήσετε δυσκολίες! 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

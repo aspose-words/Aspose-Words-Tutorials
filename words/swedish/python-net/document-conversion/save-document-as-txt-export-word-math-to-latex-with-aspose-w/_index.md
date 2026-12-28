@@ -188,6 +188,4 @@ Härifrån kan du **convert word to txt** i bulk, integrera skriptet i CI‑pipe
 
 Har du fler frågor om *how to export math* från andra format, eller behöver hjälp med att finjustera skriptet för ditt specifika arbetsflöde? Lämna en kommentar, och lycka till med kodandet! 
 
-![Spara ett Word‑dokument som en TXT‑fil med LaTeX‑matematikexport](https://example.com/images/save-doc-txt-latex.png "Bild som visar output.txt‑filen med LaTeX‑ekvationer efter konvertering – save document as txt")
-
 ---

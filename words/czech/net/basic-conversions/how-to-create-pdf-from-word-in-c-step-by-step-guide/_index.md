@@ -50,8 +50,6 @@ dotnet add package Aspose.Words
 
 That one‑liner pulls in the latest stable version (as of March 2026, version 23.12).  
 
-![Jak vytvořit PDF příklad](https://example.com/placeholder-image.png "jak vytvořit pdf příklad")
-
 *Alt text: “jak vytvořit pdf příklad”*  
 
 *(Obrázek je jen zástupný – nahraďte jej vlastním screenshotem, pokud publikujete.)*

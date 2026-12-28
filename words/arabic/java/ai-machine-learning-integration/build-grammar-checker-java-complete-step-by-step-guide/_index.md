@@ -56,7 +56,6 @@ url: /ar/java/ai-machine-learning-integration/build-grammar-checker-java-complet
 ---
 
 ## مخطط سير العمل
-![مخطط يوضح سير عمل بناء مدقق قواعد اللغة Java – تحميل مستند Word، تمرير النص إلى موفر نموذج مخصص، وتقرير مشاكل القواعد](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

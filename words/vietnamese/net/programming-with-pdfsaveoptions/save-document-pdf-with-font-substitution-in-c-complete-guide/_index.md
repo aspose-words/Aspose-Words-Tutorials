@@ -50,8 +50,6 @@ Chúng tôi sẽ bắt đầu bằng việc tải một tài liệu Word, sau đ
 
 Không cần công cụ bên ngoài, chỉ vài dòng mã và thư viện Aspose.Words.
 
-![Diagram illustrating the save document pdf process with font substitution](https://example.com/save-pdf-diagram.png "Save Document PDF Flow")
-
 ## Yêu cầu trước
 
 * .NET 6.0 trở lên (mã cũng hoạt động trên .NET Framework 4.7+).  

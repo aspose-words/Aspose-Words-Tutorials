@@ -218,5 +218,3 @@ foreach (var file in docxFiles)
 **export word document markdown** に関する質問や、静的サイトジェネレータ向けの出力調整が必要な場合は、下のコメント欄にどうぞ。Happy coding!  
 
 ---
-
-![docx を markdown にエクスポートするイラスト](https://example.com/placeholder.png "docx を markdown にエクスポートする例")

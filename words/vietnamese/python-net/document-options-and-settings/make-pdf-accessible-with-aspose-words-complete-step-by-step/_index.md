@@ -231,8 +231,6 @@ Mỗi chủ đề này xây dựng trên nền tảng bạn vừa tạo, giúp b
 
 ---
 
-![Make PDF accessible example](https://example.com/images/make-pdf-accessible.png "Make PDF accessible using Aspose.Words")
-
 *Hình ảnh hiển thị bảng Structure Tree trong Adobe Acrobat sau khi chạy script.*
 
 ---

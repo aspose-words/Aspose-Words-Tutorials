@@ -294,8 +294,6 @@ Sırada ne var? Özel meta veriler eklemeyi deneyin, farklı dillerle oynayın y
 
 Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum bırakın, birlikte çözümleyelim. İyi kodlamalar ve PDF'lerinizi herkes için dostça tutun! 
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

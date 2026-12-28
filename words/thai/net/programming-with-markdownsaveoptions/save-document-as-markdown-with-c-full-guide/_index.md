@@ -237,5 +237,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 * เพิ่ม metadata front‑matter สำหรับ static site generator อย่าง Hugo หรือ Jekyll
 
 ขอให้เขียนโค้ดอย่างสนุกสนานและ Markdown ของคุณคงเป็นระเบียบเสมอ!
-
-![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")

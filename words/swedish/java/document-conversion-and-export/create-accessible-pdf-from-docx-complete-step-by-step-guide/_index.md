@@ -80,8 +80,6 @@ Nu dyker vi ner i koden.
 
 ## Skapa Tillgänglig PDF med Aspose.Words – Översikt
 
-![Diagram som visar hur man skapar tillgänglig PDF från en DOCX‑fil](https://example.com/images/create-accessible-pdf-diagram.png "Arbetsflöde för att skapa tillgänglig PDF")
-
 Bilden ovan visar det fyra‑stegs arbetsflöde vi kommer att implementera. Lägg märke till hur **compliance level** ligger mellan inläsning av dokumentet och sparandet—detta är kärnan i **how to set compliance** korrekt.
 
 ## Steg 1: Läs in DOCX‑filen

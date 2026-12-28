@@ -223,8 +223,6 @@ System.IO.File.WriteAllText(
 
 尝试一下，调整选项，让代码帮你完成繁重的工作。祝编码愉快，愿你的公式在 LaTeX 中始终完美呈现！
 
-![展示从 Word 文档 → Aspose.Words → LaTeX 导出 → 纯文本文件 流程的图示](https://example.com/diagram-export-math.png "如何将 Word 中的数学公式导出为 LaTeX")
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于其中展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。

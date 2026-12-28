@@ -186,5 +186,3 @@ Vi har gått igenom **hur man sparar PDF** från en DOCX‑fil med Aspose.Words,
 Redo för nästa utmaning? Prova att exportera till andra format (t.ex. HTML, EPUB) med `document.Save("output.html")`, eller experimentera med PDF/A‑kompatibilitet för långsiktig arkivering. Samma principer—ladda, konfigurera alternativ, spara—gäller överallt.
 
 Lycka till med kodandet, och må dina PDF‑filer alltid se exakt ut som du tänkt! 
-
-![Diagram som visar hur en DOCX‑fil laddas, alternativ tillämpas och en PDF skapas – hur man sparar pdf](https://example.com/images/how-to-save-pdf-diagram.png "hur man sparar pdf-diagram")

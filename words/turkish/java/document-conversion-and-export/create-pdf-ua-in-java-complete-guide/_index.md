@@ -146,8 +146,6 @@ public class PdfUaGenerator {
 
 Programı çalıştırmak, hedef klasörde `ua‑compliant.pdf` dosyasını oluşturur. Acrobat Reader'da açın ve *File → Properties → Description* altında **PDF/UA‑1** bayrağını doğrulayın.
 
-![Acrobat Reader'da açılmış uyumlu bir PDF gösteren PDF UA oluşturma örneği](https://example.com/images/create-pdf-ua.png "pdf ua örneği oluştur")
-
 [Acrobat Reader'da açılmış uyumlu bir PDF gösteren PDF UA oluşturma örneği](https://example.com/images/create-pdf-ua.png "pdf ua örneği oluştur")
 
 ## Sıkça Sorulan Sorular

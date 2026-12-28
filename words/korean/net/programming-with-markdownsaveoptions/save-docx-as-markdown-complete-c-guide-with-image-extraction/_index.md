@@ -252,5 +252,3 @@ Aspose.Words는 대부분의 서식(헤딩, 굵게, 리스트, 표)을 보존합
 이 가이드가 도움이 되었다면 공유해 주세요, 스니펫을 보관하고 있는 레포지토리에 ⭐를 눌러 주시거나, 여러분만의 팁을 댓글로 남겨 주세요. Happy coding!
 
 ---
-
-![docx를 markdown으로 저장 프로세스를 보여주는 워크플로 다이어그램](https://example.com/placeholder.png "docx를 markdown으로 저장 워크플로")

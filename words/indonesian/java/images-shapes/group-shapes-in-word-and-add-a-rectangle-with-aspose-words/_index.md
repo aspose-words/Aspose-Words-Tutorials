@@ -161,8 +161,6 @@ Akhirnya, kami menulis dokumen ke disk. Membuka file tersebut di Microsoft Word 
 
 Saat Anda membuka `output.docx`, Anda akan melihat sebuah persegi panjang dengan gambar di dalamnya. Mengklik bentuk tersebut akan memilih baik persegi panjang maupun gambar karena mereka **dikelompokkan**.
 
-![contoh mengelompokkan bentuk di word](https://example.com/images/group-shapes-word.png "contoh mengelompokkan bentuk di word")
-
 *Teks alt gambar:* *contoh mengelompokkan bentuk di word* – sebuah dokumen Word yang menampilkan persegi panjang dan gambar yang dikelompokkan.
 
 ---

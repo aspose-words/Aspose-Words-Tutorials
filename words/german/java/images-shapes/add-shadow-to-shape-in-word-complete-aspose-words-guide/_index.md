@@ -241,5 +241,3 @@ Wir haben gezeigt, **wie man Schatten zu einer Form** in einem Word‑Dokument m
 Bereit für die nächste Herausforderung? Versuchen Sie, verschiedene Farben einzelnen Formen zuzuweisen oder kombinieren Sie Schatten mit Spiegelungen für einen reichhaltigeren visuellen Effekt. Sie können auch die `ShapeStyle`‑Klasse von Aspose.Words erkunden, um Linienstärken, Füllmuster oder 3‑D‑Drehungen zu verändern.  
 
 Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn mit Kolleg*innen, geben Sie dem Aspose.Words‑Repo einen Stern oder hinterlassen Sie einen Kommentar mit Ihren eigenen Experimenten. Viel Spaß beim Coden!  
-
-![Word‑Form mit blauem Schatten – Beispiel für Schatten zu einer Form hinzufügen](https://example.com/images/shape-shadow.png "Beispiel für Schatten zu einer Form hinzufügen")

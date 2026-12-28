@@ -247,6 +247,4 @@ Sie haben nun eine solide, produktionsreife Lösung für **wie man docx** als Nu
 
 Bereit für den nächsten Schritt? Versuchen Sie, diese Routine mit einem Datei‑Watcher‑Dienst zu verketten, um eingehende Word‑Berichte automatisch in durchsuchbare `.txt`‑Archive zu verwandeln, oder speisen Sie das MathML in einen Web‑Renderer für Live‑Vorschauen von Gleichungen ein. Der Himmel ist die Grenze, sobald Sie die Grundlagen von **Dokument als txt speichern** mit Aspose.Words beherrschen.
 
-![Wie man docx als txt speichert Diagramm](https://example.com/placeholder.png "Diagramm, das den Ablauf des Speicherns von docx als txt mit Aspose.Words veranschaulicht")
-
 *Bild‑Alt‑Text:* **Diagramm, das zeigt, wie man docx als txt mit Aspose.Words speichert und dabei jeden Schritt vom Laden des Dokuments bis zum Exportieren von Mathematik als MathML hervorhebt.**

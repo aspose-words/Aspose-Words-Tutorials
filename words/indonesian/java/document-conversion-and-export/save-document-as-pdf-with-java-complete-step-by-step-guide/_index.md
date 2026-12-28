@@ -184,5 +184,3 @@ Tentu saja. Aspose.Words for Java bersifat platform‑agnostic; pastikan JDK dan
 Anda kini memiliki resep lengkap, ujung‑ke‑ujung untuk **save document as PDF** menggunakan Java. Dengan memuat file Word, mengonfigurasi `PdfSaveOptions` untuk floating shapes, dan memanggil `doc.save`, Anda dapat dengan andal **convert word to pdf** dan **convert docx to pdf** dalam proyek Java apa pun. Pola yang sama menjawab *how to convert word pdf* dengan kontrol detail atas tata letak, keamanan, dan kinerja.
 
 Siap untuk tantangan berikutnya? Cobalah menambahkan watermark, mengenkripsi PDF, atau menggabungkan beberapa PDF—semua itu memungkinkan dengan Aspose.Words dan perpustakaan saudaranya, Aspose.Pdf. Selamat coding!
-
-![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")

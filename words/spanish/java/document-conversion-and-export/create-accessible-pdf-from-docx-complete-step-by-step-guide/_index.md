@@ -80,8 +80,6 @@ Ahora vamos al código.
 
 ## Crear PDF accesible con Aspose.Words – Visión general
 
-![Diagram showing how to create accessible PDF from a DOCX file](https://example.com/images/create-accessible-pdf-diagram.png "Create accessible PDF workflow")
-
 La imagen anterior muestra el flujo de trabajo de cuatro pasos que implementaremos. Observa cómo el **compliance level** se sitúa entre la carga del documento y su guardado: este es el corazón de **how to set compliance** correctamente.
 
 ## Paso 1: Cargar el archivo DOCX

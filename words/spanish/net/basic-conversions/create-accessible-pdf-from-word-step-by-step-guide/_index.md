@@ -159,8 +159,6 @@ namespace AccessiblePdfDemo
 
 **Ejecutar el programa** muestra algunas líneas de estado y te deja con `output.pdf`. Ábrelo en cualquier lector PDF que admita verificaciones de accesibilidad, y verás que el documento está correctamente etiquetado.
 
-![Crear PDF accesible ejemplo](https://example.com/images/accessible-pdf.png "Captura de pantalla que muestra un PDF etiquetado creado con Aspose.Words – crear pdf accesible")
-
 ## Casos extremos y preguntas frecuentes  
 
 ### ¿Qué pasa si mi DOCX no tiene texto alternativo para las imágenes?  

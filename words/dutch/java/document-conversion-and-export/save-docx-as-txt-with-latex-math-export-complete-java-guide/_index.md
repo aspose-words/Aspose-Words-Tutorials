@@ -181,8 +181,6 @@ public class DocxToTxtConverter {
 
 > **Resultaat:** `Math.txt` bevindt zich in dezelfde map en bevat zowel de oorspronkelijke tekst als LaTeX‑geformatteerde vergelijkingen.
 
-![Resulterend txt‑bestand na het opslaan van docx als txt met LaTeX‑wiskunde](https://example.com/images/math-txt-output.png "Resulterend txt‑bestand na het opslaan van docx als txt met LaTeX‑wiskunde")
-
 *Afbeeldings‑alt‑tekst:* **Resulterend txt‑bestand na het opslaan van docx als txt met LaTeX‑wiskunde**
 
 ---

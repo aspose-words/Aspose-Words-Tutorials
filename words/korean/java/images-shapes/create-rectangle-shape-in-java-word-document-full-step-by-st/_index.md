@@ -217,8 +217,6 @@ Aspose.Words는 도형당 하나의 그림자만 지원합니다. 여러 그림�
 
 ## 이미지 일러스트레이션
 
-![Java Word 문서에서 사각형 도형 만들기](https://example.com/images/rectangle-shadow.png)
-
 *Alt text:* **create rectangle shape** 일러스트레이션으로, Word 문서에 시안 색 사각형과 회색 드롭 섀도우가 표시됩니다.
 
 ---

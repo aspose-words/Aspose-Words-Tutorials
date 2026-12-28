@@ -43,8 +43,6 @@ W tym samouczku przeprowadzimy Cię przez rzeczywisty przykład, który pokazuje
 
 Nie są potrzebne dodatkowe frameworki — wystarczy czysta Java i JAR Aspose.Words.
 
-![Diagram przedstawiający, jak obsługiwać czcionki w Javie przy użyciu Aspose.Words](https://example.com/handle-fonts-diagram.png "diagram jak obsługiwać czcionki")
-
 *Tekst alternatywny obrazu: diagram jak obsługiwać czcionki*
 
 ## Krok 1 – Konfiguracja callbacku ostrzeżeń (rdzeń **jak obsługiwać czcionki**)

@@ -58,8 +58,6 @@ url: /hi/java/ai-machine-learning-integration/build-grammar-checker-java-complet
 
 ## वर्कफ़्लो का डायग्राम
 
-![डायग्राम दिखाता है build grammar checker java वर्कफ़्लो – Word दस्तावेज़ लोड करना, टेक्स्ट को कस्टम मॉडल प्रोवाइडर को पास करना, और ग्रैमर इश्यू रिपोर्ट करना](https://example.com/diagram-build-grammar-checker-java.png)
-
 ---
 
 ## चरण 1 – Word दस्तावेज़ जावा लोड करें

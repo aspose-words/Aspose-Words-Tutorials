@@ -245,8 +245,6 @@ Tentu saja. Cukup tambahkan `Password = "yourPassword"` ke `LoadOptions` sebelum
 
 ## Gambaran Visual
 
-![Diagram yang menunjukkan alur konfigurasi opsi pemuatan dokumen](https://example.com/images/load-options-flow.png "Diagram yang menunjukkan alur konfigurasi opsi pemuatan dokumen")
-
 *Gambar ini menggambarkan alur: callback → LoadOptions → konstruktor Document → penanganan peringatan.*
 
 ## Kesimpulan

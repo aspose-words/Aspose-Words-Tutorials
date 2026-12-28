@@ -146,8 +146,6 @@ public class PdfUaGenerator {
 
 A program futtatása létrehozza a `ua‑compliant.pdf` fájlt a célmappában. Nyissa meg az Acrobat Readerben, és ellenőrizze a **PDF/UA‑1** jelzőt a *File → Properties → Description* alatt.
 
-![PDF UA példája, amely egy megfelelőségi PDF-et mutat megnyitva az Acrobat Readerben](https://example.com/images/create-pdf-ua.png "pdf ua példa")
-
 [PDF UA példája, amely egy megfelelőségi PDF-et mutat megnyitva az Acrobat Readerben](https://example.com/images/create-pdf-ua.png "pdf ua példa")
 
 ## Gyakran feltett kérdések

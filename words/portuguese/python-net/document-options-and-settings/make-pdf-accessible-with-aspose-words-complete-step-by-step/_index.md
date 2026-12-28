@@ -231,8 +231,6 @@ Cada um desses tópicos se baseia na fundação que você acabou de criar, ajuda
 
 ---
 
-![Make PDF accessible example](https://example.com/images/make-pdf-accessible.png "Make PDF accessible using Aspose.Words")
-
 *Imagem mostra o painel de estrutura de tags no Adobe Acrobat após a execução do script.*
 
 ---

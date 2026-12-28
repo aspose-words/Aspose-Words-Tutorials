@@ -227,5 +227,3 @@ Document largeDoc = new Document(inputPath, loadOptions);
 試著實作、調整可選設定，您很快就能在大規模環境下將 Word 文件轉換為無障礙 PDF，無需手動介入。若遇到問題，請參考上方 FAQ 或 Aspose.Words 官方文件；此函式庫維護良好且提供豐富範例。
 
 祝開發順利，願您的 PDF 永遠保持可存取！ 🚀
-
-![將 Word 儲存為 PDF 範例](https://example.com/images/save-word-as-pdf.png "螢幕截圖顯示 DOCX 轉換為無障礙 PDF")

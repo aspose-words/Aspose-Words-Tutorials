@@ -33,8 +33,6 @@ In deze tutorial lopen we de exacte stappen door om **docx naar txt te converter
 
 ---
 
-![workflow document opslaan als txt](https://example.com/placeholder-image.png "Diagram dat het proces van document opslaan als txt illustreert")
-
 *Alt‑tekst: workflow diagram voor document opslaan als txt dat laden, optieconfiguratie en opslaan toont.*
 
 ## Wat je nodig hebt

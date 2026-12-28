@@ -197,8 +197,6 @@ if __name__ == "__main__":
 
 Buka `output.docx` dan Anda akan melihat bentuk asli kini memiliki bayangan abu‑abu lembut, sedikit bergeser ke kanan dan ke bawah. Efek ini meniru apa yang Anda dapatkan ketika secara manual menerapkan **apply shadow effect word** melalui UI.
 
-![Shadowed shape example](https://example.com/shadowed_shape.png "Word shape with a soft shadow"){: .center-image width="600" alt="Tangkapan layar yang menunjukkan sebuah bentuk dengan bayangan dalam dokumen Word"}
-
 ## Menerapkan Shadow Effect Word – Opsi Lanjutan
 
 Jika Anda memerlukan kontrol lebih, Aspose.Words memungkinkan Anda menyesuaikan properti tambahan:

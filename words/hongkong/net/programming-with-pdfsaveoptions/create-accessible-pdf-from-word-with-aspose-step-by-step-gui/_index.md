@@ -38,8 +38,6 @@ url: /zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-wor
 
 > **先備條件：** .NET 6+（或 .NET Framework 4.7.2+）、Visual Studio 2022 或任何 C# IDE，以及 Aspose.Words 授權（免費試用版可用於測試）。
 
-![建立可存取 PDF 範例](https://example.com/create-accessible-pdf.png "顯示成功產生可存取 PDF 的螢幕截圖")
-
 ## 步驟 1：安裝 Aspose.Words for .NET
 
 在開始寫程式碼之前，我們先取得函式庫本身。

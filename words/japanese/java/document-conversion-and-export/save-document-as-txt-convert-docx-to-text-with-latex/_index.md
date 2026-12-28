@@ -30,8 +30,6 @@ Ever needed to **save document as txt** but weren’t sure how to keep the math 
 
 > **Quick preview:** `.docx` を読み込み、Aspose に Office Math を LaTeX としてエクスポートさせ、結果を `.txt` ファイルに書き出します—すべて3行の簡潔なコードで実現します。
 
-![save document as txt ワークフロー](https://example.com/placeholder-image.png "save document as txt プロセスを示す図")
-
 *Alt text: 読み込み、オプション設定、保存手順を示す save document as txt ワークフロー図*
 
 ## 必要なもの

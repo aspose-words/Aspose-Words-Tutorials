@@ -212,5 +212,3 @@ Artık **convert docx to txt**, **how to save txt** ve **convert word to latex**
 Bir sonraki zorluk için hazır mısınız? Oluşturulan `.txt` dosyasını bir statik site üreticisine beslemeyi deneyin ya da otomatik rapor oluşturma için doğrudan bir LaTeX derleyicisine yönlendirin. Olanaklar sonsuzdur ve yeni öğrendiğiniz kod güzel bir şekilde ölçeklenir.
 
 Bir sorunla karşılaşırsanız veya ek geliştirme fikirleriniz varsa, aşağıya bir yorum bırakın. Kodlamanın tadını çıkarın! 
-
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")

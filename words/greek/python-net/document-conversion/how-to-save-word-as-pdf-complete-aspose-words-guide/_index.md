@@ -232,8 +232,6 @@ for filename in os.listdir(source_folder):
 
 ## Οπτική Επισκόπηση
 
-![Διάγραμμα που δείχνει πώς να αποθηκεύσετε Word ως PDF χρησιμοποιώντας το Aspose.Words – φόρτωση → ρύθμιση → αποθήκευση](https://example.com/diagram-save-word-pdf.png "Πώς να αποθηκεύσετε Word ως PDF με το Aspose.Words")
-
 *Alt text:* **Διάγραμμα που δείχνει πώς να αποθηκεύσετε Word ως PDF χρησιμοποιώντας το Aspose.Words, απεικονίζοντας τα βήματα φόρτωσης, ρύθμισης και αποθήκευσης.**
 
 ---

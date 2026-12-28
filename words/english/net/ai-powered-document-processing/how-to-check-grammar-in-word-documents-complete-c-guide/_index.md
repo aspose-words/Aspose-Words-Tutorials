@@ -32,8 +32,6 @@ In this tutorial we’ll walk through a hands‑on example that loads a `.docx`,
 
 > **Pro tip:** If you only need to flag issues and don’t care about the visual “track changes” view, you can skip the revision step and just read the `GrammarSuggestion` collection. But most of us love that Word‑like feedback loop—so we’ll cover it.
 
-![How to check grammar in a Word document with tracked changes](https://example.com/grammar-check-diagram.png "Diagram showing grammar check workflow – how to check grammar in a Word document")
-
 ---
 
 ## What You’ll Need

@@ -41,8 +41,6 @@ url: /ar/java/document-loading-and-saving/recover-word-document-complete-guide-t
 
 ---
 
-![recover word document example](https://example.com/images/recover-word-document.png "recover word document example")
-
 ---
 
 ## الخطوة 1: إعداد مشروعك واستيراد الفئات

@@ -42,8 +42,6 @@ url: /zh/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 
 如果你已经准备好这些，让我们开始吧。
 
-![Diagram of DOCX → TXT conversion flow](https://example.com/convert-flow.png "Diagram showing conversion from DOCX to TXT")
-
 ## 将 docx 保存为 txt – 快速概览
 
 从宏观上看，该过程包括四个步骤：

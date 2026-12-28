@@ -130,8 +130,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 يمكنك فتح ملف الـ Markdown في أي عارض (VS Code، GitHub، أو مولّد موقع ثابت) وسترى الصور الأصلية تُعرض تمامًا حيث ظهرت في مستند Word.
 
-![هيكل المجلد يُظهر مجلد Resources مع الصور المستخرجة – حفظ docx كـ markdown](https://example.com/placeholder.png "هيكل المجلد للصور المستخرجة – حفظ docx كـ markdown")
-
 *نص بديل للصورة: “هيكل المجلد للصور المستخرجة – حفظ docx كـ markdown” – يحقق متطلبات النص البديل للصورة للكلمة المفتاحية الأساسية.*
 
 ## مثال كامل يعمل (جاهز للنسخ واللصق)

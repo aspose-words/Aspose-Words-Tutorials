@@ -64,8 +64,6 @@ I den här handledningen går vi igenom en komplett, färdig‑att‑köra lösn
 
 ---
 
-![Diagram för hur man ställer in återanrop](https://example.com/images/how-to-set-callback.png "hur man ställer in återanrop")
-
 ## Förutsättningar
 
 - Python 3.8+ (exemplet använder f‑strings, så 3.6+ räcker).  

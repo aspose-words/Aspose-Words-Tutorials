@@ -33,8 +33,6 @@ Dans ce tutoriel, nous allons parcourir un exemple pratique qui charge un `.docx
 
 > **Astuce :** Si vous avez seulement besoin de signaler les problèmes et que la vue visuelle du “suivi des modifications” ne vous intéresse pas, vous pouvez ignorer l’étape de révision et simplement lire la collection `GrammarSuggestion`. Mais la plupart d’entre nous apprécient ce retour à la Word—nous le couvrirons donc.
 
-![Comment vérifier la grammaire dans un document Word avec suivi des modifications](https://example.com/grammar-check-diagram.png "Diagramme montrant le flux de vérification grammaticale – comment vérifier la grammaire dans un document Word")
-
 ---
 
 ## Ce dont vous aurez besoin

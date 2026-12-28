@@ -198,5 +198,3 @@ Aspose.Words を使って **docx を markdown として保存** する方法を�
 - 逆方向が必要な場合 – **word document markdown を .docx に変換** – は Aspose の markdown 用 `LoadOptions` と `Document.save` の `docx` オーバーロードを確認してください。
 
 Happy coding, and may your documentation always stay in sync!  
-
-![docx を markdown として保存する例](https://example.com/images/save-docx-as-markdown.png "Word ファイルが markdown に変換される様子")

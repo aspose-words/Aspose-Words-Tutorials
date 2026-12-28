@@ -46,8 +46,6 @@ Ebben a tutorialban egy teljes, futtatható példán keresztül mutatjuk be, hog
 
 > **Pro tipp:** Ha kereskedelmi könyvtárat használsz, győződj meg róla, hogy a licenc be van állítva, mielőtt bármilyen API‑t meghívnál; ellenkező esetben vízjel jelenik meg a kimeneten.
 
-![Diagram showing source document, page range selection, and resulting PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## PDF létrehozása oldalakról – Lépésről‑lépésre kinyerés
 
 Az alábbiakban a teljes program látható. Másold be egy konzolalkalmazásba, nyomd meg a **F5**‑öt, és egy vadonatúj `extracted.pdf` fájlt fogsz látni a kimeneti mappában.

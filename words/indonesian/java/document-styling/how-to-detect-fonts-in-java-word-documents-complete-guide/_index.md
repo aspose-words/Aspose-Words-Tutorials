@@ -130,8 +130,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 Itulah bagian **cara membaca peringatan** dalam aksi—setiap baris memberi tahu Anda nama font asli dan fallback yang digunakan.
 
-![Tangkapan layar output deteksi font](https://example.com/images/font-warning-output.png "Output konsol yang menunjukkan cara mendeteksi font di Java")
-
 * *Teks alt gambar:* *Output konsol yang menunjukkan cara mendeteksi font dalam dokumen Word Java.* *
 
 ---

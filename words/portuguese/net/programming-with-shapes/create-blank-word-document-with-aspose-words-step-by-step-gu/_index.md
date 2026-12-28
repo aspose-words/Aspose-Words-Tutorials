@@ -194,8 +194,6 @@ Você pode adicionar a forma diretamente a um `Run` ou a um `Story`. Para posici
 
 ## Resultado visual
 
-![Forma retangular com sombra cinza em um documento Word – add shadow word example](https://example.com/placeholder-image.png "add shadow word example")
-
 *O texto alternativo da imagem inclui a palavra‑chave secundária **add shadow word** para atender ao SEO.*
 
 ---

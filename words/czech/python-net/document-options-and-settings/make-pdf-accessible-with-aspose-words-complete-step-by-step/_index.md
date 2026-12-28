@@ -231,8 +231,6 @@ Každé z těchto témat staví na základu, který jste právě vytvořili, a p
 
 ---
 
-![Příklad vytvoření přístupného PDF](https://example.com/images/make-pdf-accessible.png "Vytvoření přístupného PDF pomocí Aspose.Words")
-
 *Obrázek ukazuje panel Structure Tree v Adobe Acrobat po spuštění skriptu.*
 
 ---

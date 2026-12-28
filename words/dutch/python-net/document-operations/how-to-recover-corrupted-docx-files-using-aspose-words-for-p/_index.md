@@ -126,8 +126,6 @@ Wanneer het script klaar is, heb je:
 * `output.md` – een schoon Markdown‑bestand met behouden lege alinea's en LaTeX‑formules.  
 * `output.pdf` – een toegankelijke PDF die voldoet aan PDF/UA en correct getagde zwevende vormen bevat.
 
-![Voorbeeld van hersteld document met behouden lege alinea's en LaTeX‑formules](https://example.com/recovered-doc-preview.png "Voorbeeld van hersteld document met behouden lege alinea's en LaTeX‑formules")
-
 ## Volledig script dat je kunt kopiëren‑plakken
 
 Hieronder staat het volledige, uitvoerbare programma. Sla het op als `recover_docx.py` en voer `python recover_docx.py` uit.

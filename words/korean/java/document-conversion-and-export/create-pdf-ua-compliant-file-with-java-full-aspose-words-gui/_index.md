@@ -250,8 +250,6 @@ public class PdfUaDemo {
 }
 ```
 
-![pdf/ua 준수 파일 예제 생성](https://example.com/images/pdfua-demo.png "pdf/ua 준수 파일 예제 생성")
-
 *위 스크린샷은 전체 프로그램이 실행 준비가 된 IDE 화면을 보여줍니다.*
 
 ### Expected Output

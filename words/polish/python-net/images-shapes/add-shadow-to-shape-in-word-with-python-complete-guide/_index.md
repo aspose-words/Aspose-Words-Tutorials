@@ -199,8 +199,6 @@ if __name__ == "__main__":
 
 Otwórz `output.docx`, a zobaczysz oryginalny kształt z delikatnym szarym cieniem, lekko przesuniętym w prawo i w dół. Efekt odzwierciedla to, co uzyskuje się ręcznie, stosując **efekt cienia w Wordzie** przez interfejs użytkownika.
 
-![Przykład kształtu z cieniem](https://example.com/shadowed_shape.png "Kształt w Wordzie z miękkim cieniem"){: .center-image width="600" alt="Zrzut ekranu pokazujący kształt z cieniem w dokumencie Word"}
-
 ## Zastosowanie efektu cienia w Wordzie – Opcje zaawansowane
 
 Jeśli potrzebujesz większej kontroli, Aspose.Words pozwala dostosować dodatkowe właściwości:

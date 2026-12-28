@@ -231,8 +231,6 @@ A: もちろんです。自動タグ付けが不十分な場合は、`pdf_save_o
 
 ---
 
-![PDF をアクセシブルにする例](https://example.com/images/make-pdf-accessible.png "Aspose.Words を使用した PDF のアクセシビリティ化")
-
 *スクリプト実行後の Adobe Acrobat の構造ツリーパネルを示しています。*
 
 ---

@@ -175,8 +175,6 @@ Microsoft Word에서 `output.docx` 를 엽니다:
 * 차트를 둘러싼 얇은 회색 테두리.
 * explode 단계를 추가했다면, 조각들이 약간 분리됩니다.
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="그림자와 회색 테두리가 있는 Word 차트"}
-
 ## 일반적인 질문 및 예외 상황 처리
 
 ### 문서에 차트가 여러 개 포함된 경우는?

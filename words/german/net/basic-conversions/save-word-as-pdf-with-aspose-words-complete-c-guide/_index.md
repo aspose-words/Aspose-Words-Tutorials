@@ -230,5 +230,3 @@ Wir haben alles behandelt, was Sie benötigen, um **Word als PDF zu speichern** 
 Probieren Sie es aus, experimentieren Sie mit den optionalen Einstellungen, und schon bald konvertieren Sie Word‑Dokumente in barrierefreie PDFs im großen Stil – ohne manuelle Zwischenschritte. Bei Problemen schauen Sie in die FAQ oben oder in die Aspose.Words‑Dokumentation; die Bibliothek wird aktiv gepflegt und bietet zahlreiche Beispiele.
 
 Viel Spaß beim Coden, und mögen Ihre PDFs stets barrierefrei sein! 🚀
-
-![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")

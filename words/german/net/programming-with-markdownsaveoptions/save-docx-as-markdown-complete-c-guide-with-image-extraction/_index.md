@@ -254,5 +254,3 @@ Bereit für den nächsten Schritt? Versuchen Sie, eine Stapelverarbeitung von DO
 Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn gerne, geben Sie dem Repository, in dem Sie Ihre Snippets aufbewahren, einen Stern, oder hinterlassen Sie einen Kommentar mit Ihren eigenen Anpassungen. Viel Spaß beim Coden!
 
 ---
-
-![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")

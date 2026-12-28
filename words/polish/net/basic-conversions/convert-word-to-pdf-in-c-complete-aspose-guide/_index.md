@@ -147,8 +147,6 @@ foreach (var file in wordFiles)
 
 ## Przegląd wizualny
 
-![diagram przykładu konwersji word do pdf](https://example.com/images/convert-word-to-pdf-diagram.png "Diagram przedstawiający przepływ od DOCX do PDF przy użyciu Aspose.W text: “diagram przykładu konwersji word do pdf ilustrujący proces ładowania‑przetwarzania‑zapisu.”*
-
 ---
 
 ## Typowe problemy i jak ich unikać

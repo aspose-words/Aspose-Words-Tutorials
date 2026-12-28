@@ -138,8 +138,6 @@ Quando apri `CommandButtonDemo.docx` in Microsoft Word, vedrai un pulsante **Sub
 
 ### Screenshot dell'Uscita Prevista
 
-![Documento Word che mostra il pulsante inserito con la dimensione impostata](https://example.com/images/set-button-size.png "Screenshot di un file Word dove la dimensione del pulsante è stata impostata usando Aspose.Words per Java")
-
 *Testo alternativo:* impostare la dimensione del pulsante in un documento Word usando Java
 
 ## Passo 5 (Opzionale): Aggiungi Altri Controlli o Stile al Pulsante

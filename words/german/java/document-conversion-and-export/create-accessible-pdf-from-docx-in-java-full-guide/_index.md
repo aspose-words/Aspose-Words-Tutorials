@@ -251,7 +251,6 @@ Sie wissen jetzt, **wie man Word als PDF** aus DOCX mit Java speichert, und Sie 
 
 Als Nächstes möchten Sie vielleicht **save word as pdf** mit benutzerdefinierten Schriftarten erkunden oder in **export docx to pdf** eintauchen, während Hyperlinks erhalten bleiben. In jedem Fall bleibt das Muster gleich: laden, konfigurieren, speichern. Viel Spaß beim Programmieren, und mögen Ihre PDFs stets barrierefrei sein!
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 [create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 
 ## Häufig gestellte Fragen

@@ -181,8 +181,6 @@ public class DocxToTxtConverter {
 
 > **Hasil:** `Math.txt` berada di folder yang sama dan berisi teks asli serta persamaan berformat LaTeX.
 
-![Resulting txt file after saving docx as txt with LaTeX math](https://example.com/images/math-txt-output.png "Resulting txt file after saving docx as txt with LaTeX math")
-
 *Teks alt gambar:* **File txt hasil setelah menyimpan docx sebagai txt dengan matematika LaTeX**
 
 ---

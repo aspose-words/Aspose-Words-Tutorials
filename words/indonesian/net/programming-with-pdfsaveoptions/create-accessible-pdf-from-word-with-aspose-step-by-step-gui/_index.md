@@ -40,8 +40,6 @@ Kabar baiknya, Aspose.Words membuat ini sangat mudah. Dalam tutorial ini kami ak
 
 > **Prasyarat:** .NET 6+ (atau .NET Framework 4.7.2+), Visual Studio 2022 atau IDE C# apa pun, dan lisensi Aspose.Words (versi percobaan gratis dapat digunakan untuk pengujian).
 
-![Contoh PDF aksesibel](https://example.com/create-accessible-pdf.png "Tangkapan layar yang menunjukkan PDF aksesibel yang berhasil dibuat")
-
 ## Langkah 1: Instal Aspose.Words untuk .NET
 
 Sebelum kita masuk ke kode, kita memerlukan perpustakaan itu sendiri.

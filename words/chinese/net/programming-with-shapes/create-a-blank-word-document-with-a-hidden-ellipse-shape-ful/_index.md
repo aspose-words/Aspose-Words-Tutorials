@@ -65,8 +65,6 @@ url: /zh/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-
 
 除 Aspose.Words 外无需其他外部库，代码适用于 24.10 或更高版本（`Hidden` 属性在该版本中引入）。让我们开始吧。
 
-![隐藏椭圆形在空白 Word 文档中的示意图](https://example.com/hidden-ellipse.png "已插入空白 Word 文档的隐藏椭圆形")
-
 ## 创建空白 Word 文档并插入隐藏椭圆形
 
 第一步是创建一个全新的文档。把 `Document` 看作空白画布；`DocumentBuilder` 则是你的画笔。

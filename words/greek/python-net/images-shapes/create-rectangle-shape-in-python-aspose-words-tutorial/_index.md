@@ -209,8 +209,6 @@ print(f"Document saved to {output_path}")
 
 ### Image Preview *(optional)*
 
-![Δημιουργία σχήματος ορθογωνίου με σκιά σε Python](https://example.com/rectangle-shadow.png "Δημιουργία σχήματος ορθογωνίου με σκιά σε Python")
-
 *Το στιγμιότυπο δείχνει το τελικό PDF με ένα ανοιχτό‑μπλε ορθογώνιο και μια ήπια εξωτερική σκιά.*
 
 ## Conclusion

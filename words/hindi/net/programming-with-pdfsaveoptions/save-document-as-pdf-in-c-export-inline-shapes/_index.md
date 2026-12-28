@@ -203,8 +203,6 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 ## दृश्य सारांश  
 
-![Save document as PDF फ़्लोचार्ट जिसमें लोड → कॉन्फ़िगर → सेव चरण दिखाए गए हैं](https://example.com/flowchart.png "Save document as PDF फ़्लोचार्ट")
-
 *Alt text:* **Save document as PDF फ़्लोचार्ट** – DOCX लोड करने, इनलाइन एक्सपोर्ट कॉन्फ़िगर करने, और PDF के रूप में सेव करने की तीन‑चरणीय प्रक्रिया को दर्शाता है।
 
 ## निष्कर्ष  

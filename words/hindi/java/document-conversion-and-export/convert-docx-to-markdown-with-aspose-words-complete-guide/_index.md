@@ -78,8 +78,6 @@ url: /hi/java/document-conversion-and-export/convert-docx-to-markdown-with-aspos
 - एक नमूना `input.docx` जिसमें सामान्य टेक्स्ट **और** कम से कम एक Office Math समीकरण हो
 - आपका पसंदीदा IDE (Visual Studio, Rider, VS Code, आदि)
 
-![Convert docx to markdown example](https://example.com/convert-docx-to-markdown.png "Convert docx to markdown example")
-
 *Image alt text: "कोड और आउटपुट फ़ाइल दिखाते हुए docx को markdown में बदलने का उदाहरण"*  
 
 ## चरण 1: DOCX फ़ाइल लोड करें

@@ -62,8 +62,6 @@ In this tutorial we’ll walk through a complete, ready‑to‑run solution that
 
 ---
 
-![How to set callback diagram](https://example.com/images/how-to-set-callback.png "how to set callback")
-
 ## Prerequisites
 
 - Python 3.8+ (the example uses f‑strings, so 3.6+ is fine).  

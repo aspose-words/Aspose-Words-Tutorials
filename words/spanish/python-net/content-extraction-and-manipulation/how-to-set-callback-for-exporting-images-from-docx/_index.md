@@ -64,8 +64,6 @@ En este tutorial recorreremos una solución completa, lista para ejecutar, que r
 
 ---
 
-![Diagrama de cómo establecer devolución de llamada](https://example.com/images/how-to-set-callback.png "cómo establecer devolución de llamada")
-
 ## Requisitos previos
 
 - Python 3.8+ (el ejemplo usa f‑strings, así que 3.6+ es suficiente).  

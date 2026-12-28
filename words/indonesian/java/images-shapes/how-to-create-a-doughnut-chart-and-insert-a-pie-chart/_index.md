@@ -161,8 +161,6 @@ Akhirnya, tulis workbook ke file sehingga Anda dapat melihat diagram di Excel at
 
 **Pro tip:** Selalu panggil `builder.flush()` (jika tersedia) setelah menyisipkan diagram saat bekerja dengan workbook besar. Ini melepaskan buffer internal dan mencegah kebocoran memori.
 
-![Kode Java yang membuat diagram donat dan menyisipkan diagram pai](https://example.com/images/doughnut-pie-java.png "contoh membuat diagram donat dalam Java")
-
 *Gambar ini menggambarkan tata letak workbook akhir dengan kedua diagram berdampingan.*
 
 ---

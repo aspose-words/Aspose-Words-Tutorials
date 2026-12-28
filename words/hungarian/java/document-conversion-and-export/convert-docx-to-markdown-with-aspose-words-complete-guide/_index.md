@@ -79,8 +79,6 @@ Három dologra lesz szükséged, mielőtt elkezdenéd: .NET 6.0 (vagy újabb),
 - Egy minta `input.docx` szabályos szöveggel **és** legalább egy Office Math egyenlettel
 - A kedvenc IDE-d (Visual Studio, Rider, VS Code, stb.)
 
-![DOCX konvertálása markdownra példa](https://example.com/convert-docx-to-markdown.png "DOCX konvertálása markdownra példa")
-
 *Kép alt szöveg: "DOCX konvertálása markdownra példa, amely kódot és kimeneti fájlt mutat"*  
 
 ## 1. lépés: A DOCX fájl betöltése

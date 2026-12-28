@@ -199,8 +199,6 @@ public class MathToLatexMarkdown {
 
 ## अपेक्षित आउटपुट स्नैपशॉट
 
-![save word as markdown output with LaTeX equations](https://example.com/images/markdown-latex-output.png "save word as markdown output with LaTeX equations")
-
 *छवि उत्पन्न किए गए Markdown का एक स्निपेट दिखाती है जहाँ समीकरण `\int_{a}^{b} f(x)\,dx` को `$$` में लपेटा गया है।*
 
 ---

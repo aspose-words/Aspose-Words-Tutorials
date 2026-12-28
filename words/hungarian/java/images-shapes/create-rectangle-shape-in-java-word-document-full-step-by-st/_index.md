@@ -220,8 +220,6 @@ Egyszerűen cseréld le a `java.awt.Color.GRAY`-t bármely általad preferált `
 
 ## Kép illusztráció
 
-![create rectangle shape in Java Word document](https://example.com/images/rectangle-shadow.png)
-
 *Alt text:* **create rectangle shape** illusztráció, amely egy cián téglalapot mutat szürke vetett árnyékkal egy Word dokumentumban.
 
 ---

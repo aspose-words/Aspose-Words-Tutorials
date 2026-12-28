@@ -240,5 +240,3 @@ Vi har visat **hur man lägger till skugga på form** i ett Word‑dokument med 
 Redo för nästa utmaning? Prova att applicera olika färger på enskilda former, eller kombinera skuggor med reflektioner för en rikare visuell effekt. Du kan också utforska Aspose.Words `ShapeStyle`‑klass för att justera linjetjocklek, fyllningsmönster eller 3‑D‑rotation.  
 
 Om du fann den här guiden hjälpsam, dela den med kollegor, ge ett stjärnmärke till Aspose.Words‑repoet, eller lämna en kommentar med dina egna experiment. Lycka till med kodandet!  
-
-![Word‑form med blå skugga – exempel på att lägga till skugga på form](https://example.com/images/shape-shadow.png "exempel på att lägga till skugga på form")

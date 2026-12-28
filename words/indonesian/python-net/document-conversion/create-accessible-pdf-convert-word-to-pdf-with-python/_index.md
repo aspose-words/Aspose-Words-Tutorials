@@ -67,8 +67,6 @@ Dalam tutorial ini kami akan menelusuri langkah‑langkah tepat untuk **mengonve
 
 > **Prasyarat:** Pemahaman dasar tentang Python dan lisensi Aspose.Words yang aktif (atau percobaan gratis). Tidak diperlukan pustaka pihak ketiga lainnya.
 
-![Contoh PDF yang dapat diakses](https://example.com/images/create-accessible-pdf.png "Tangkapan layar yang menunjukkan file PDF yang dihasilkan dan dapat diakses")
-
 ## Langkah 1: Instal Aspose.Words untuk Python
 
 Sebelum Anda dapat **mengonversi word ke pdf**, Anda memerlukan pustaka yang melakukan pekerjaan berat. Buka terminal dan jalankan:

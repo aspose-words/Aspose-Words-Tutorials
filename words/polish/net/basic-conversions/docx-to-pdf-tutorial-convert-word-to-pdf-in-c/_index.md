@@ -133,8 +133,6 @@ namespace DocxToPdfDemo
 
 Powinieneś zobaczyć wierną reprezentację PDF oryginalnego DOCX, zachowującą formatowanie tekstu, obrazy i tabele. To potwierdza, że pomyślnie **converted word to pdf**.
 
-![Zrzut ekranu PDF wygenerowanego z pliku DOCX – docx to pdf tutorial](https://example.com/images/docx-to-pdf-output.png "wynik samouczka docx do pdf")
-
 *Tekst alternatywny obrazu:* **docx to pdf tutorial – podgląd wyjścia PDF**
 
 ## Krok 3 – Obsługa typowych przypadków brzegowych

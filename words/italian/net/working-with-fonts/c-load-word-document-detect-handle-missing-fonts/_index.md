@@ -42,8 +42,6 @@ In questo tutorial ti guideremo attraverso una soluzione completa, pronta‑da�
 
 Pronto? Immergiamoci.
 
-![c# load word document missing fonts detection](https://example.com/placeholder.png "c# load word document – rileva font mancanti")
-
 ## Passo 1: Configura LoadOptions per le Avvertenze di Sostituzione dei Font
 
 Quando **c# load word document**, Aspose.Words utilizza il suo motore interno di impostazioni dei font. Per impostazione predefinita sostituisce silenziosamente i font mancanti, il che può nascondere problemi. Per far parlare il motore, creiamo un'istanza di `LoadOptions` e colleghiamo un oggetto `FontSettings`.

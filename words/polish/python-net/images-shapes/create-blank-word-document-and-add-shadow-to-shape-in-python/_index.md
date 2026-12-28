@@ -133,8 +133,6 @@ print(f"Document saved to {output_path}")
 
 Po otwarciu *ShadowShape.docx* zobaczysz pustą stronę zawierającą prostokąt z miękkim, półprzezroczystym cieniem przesuniętym o 5 pt w obu kierunkach.
 
-![Wynik tworzenia pustego dokumentu Word z kształtem posiadającym efekt cienia](https://example.com/placeholder-image.png){: .center-image alt="Wynik tworzenia pustego dokumentu Word z kształtem posiadającym efekt cienia"}
-
 *Powyższy obrazek przedstawia końcowy rezultat: prostokątny kształt z widocznym zastosowanym cieniem.*
 
 ## Pełny, gotowy do uruchomienia przykład

@@ -176,8 +176,6 @@ Buka `output.docx` di Microsoft Word:
 * Border abu-abu tipis mengelilingi diagram.
 * Jika Anda menambahkan langkah ledakan, irisan-irisan terpisah sedikit.
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="Word chart with shadow and gray border"}
-
 ## Pertanyaan umum dan penanganan kasus tepi
 
 ### Bagaimana jika dokumen berisi banyak diagram?

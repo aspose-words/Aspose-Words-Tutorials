@@ -198,8 +198,6 @@ Programı çalıştırın (`java MathToLatexMarkdown`) ve başarı mesajını ko
 
 ## Beklenen Çıktı Görüntüsü
 
-![LaTeX denklemleriyle markdown çıktısı](https://example.com/images/markdown-latex-output.png "LaTeX denklemleriyle markdown çıktısı")
-
 *Görüntü, `\int_{a}^{b} f(x)\,dx` denkleminin `$$` içinde sarıldığı oluşturulan Markdown parçacığını gösterir.*
 
 ---

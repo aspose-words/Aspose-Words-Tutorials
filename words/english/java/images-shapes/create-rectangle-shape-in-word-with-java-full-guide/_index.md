@@ -52,8 +52,6 @@ If you already have a Java project, just add the Maven coordinate:
 
 No fancy setup beyond that—just a plain `public static void main` method will do.
 
-![create rectangle shape example](https://example.com/rectangle-shadow.png "create rectangle shape with shadow in Word")
-
 *Image alt text: create rectangle shape example showing a cyan rectangle with a gray shadow.*
 
 ## Step 1 – Create a New Word Document

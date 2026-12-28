@@ -39,8 +39,6 @@ Ebben az útmutatóban végigvezetjük a **how to open corrupted docx** fájlok 
 
 Ennyire egyszerű – nincs szükség extra csomagokra, nincs rejtett hack. Ha már van egy .NET projektje, csak adja hozzá az Aspose.Words NuGet csomagot, és már indulhat.
 
-![Sérült Word dokumentum helyreállításának illusztrációja](https://example.com/images/recover-damaged-word-document.png "Sérült Word dokumentum helyreállításának illusztrációja")
-
 ## Sérült Word dokumentum helyreállítása – Lépésről‑lépésre
 
 Az alábbiakban a folyamatot világos, könnyen emészthető lépésekre bontjuk. Minden lépés tartalmaz egy kódrészletet, egy magyarázatot arra, hogy **miért** fontos, és egy gyors tippet a gyakori buktatók elkerüléséhez.

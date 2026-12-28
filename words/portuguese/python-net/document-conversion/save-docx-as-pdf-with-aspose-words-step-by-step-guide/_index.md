@@ -304,8 +304,6 @@ Se estiver curioso sobre os próximos passos, considere explorar:
 
 Feliz codificação, e aproveite a simplicidade de transformar arquivos Word em PDFs com apenas algumas linhas de Python! 
 
-![ilustração de salvar docx como pdf](https://example.com/images/save-docx-as-pdf.png "Ilustração mostrando o processo de salvar docx como pdf")
-
 ---
 
 ## O que você deve aprender a seguir?

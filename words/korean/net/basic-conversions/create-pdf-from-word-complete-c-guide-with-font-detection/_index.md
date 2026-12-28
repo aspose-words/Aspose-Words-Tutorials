@@ -43,8 +43,6 @@ url: /ko/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-font-d
 
 ## Overview Diagram
 
-![Word에서 PDF 만들기 변환 흐름 및 폰트 감지](https://example.com/flow-diagram.png "Word에서 PDF 만들기 프로세스")
-
 *Alt text: Word에서 PDF를 만들면서 누락된 폰트를 감지하는 단계들을 보여주는 다이어그램.*
 
 ---

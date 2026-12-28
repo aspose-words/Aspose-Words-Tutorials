@@ -198,5 +198,3 @@ Känn dig fri att experimentera—byt `LATEX` mot `Unicode`, aktivera base‑64�
 - Om du behöver gå åt andra hållet—**konvertera word‑dokument markdown** tillbaka till `.docx`—kolla Asposes `LoadOptions` för markdown och `Document.save`‑överladdning som skriver till `docx`.
 
 Lycklig kodning, och må din dokumentation alltid vara i synk!  
-
-![Spara docx som markdown exempel](https://example.com/images/save-docx-as-markdown.png "Illustration av en Word‑fil som omvandlas till markdown")

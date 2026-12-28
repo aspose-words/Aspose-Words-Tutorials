@@ -43,8 +43,6 @@ Vi täcker allt från den lilla import du behöver, genom det trestegs‑kodexem
 
 ---
 
-![recover word document example](https://example.com/images/recover-word-document.png "recover word document example")
-
 ---
 
 ## Steg 1: Förbered ditt projekt och importera klasser

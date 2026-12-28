@@ -47,8 +47,6 @@ url: /ru/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-c
 
 ---
 
-![Диаграмма, показывающая как работать со шрифтами в Java с Aspose.Words](https://example.com/handle-fonts-diagram.png "диаграмма как работать со шрифтами")
-
 *Текст alt: диаграмма как работать со шрифтами*
 
 ---

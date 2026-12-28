@@ -194,8 +194,6 @@ Puoi aggiungere la forma direttamente a un `Run` o a una `Story`. Per un posizio
 
 ## Risultato visivo
 
-![Forma rettangolare con ombra grigia in un documento Word – esempio add shadow word](https://example.com/placeholder-image.png "esempio add shadow word")
-
 *Il testo alternativo dell’immagine include la keyword secondaria **add shadow word** per soddisfare la SEO.*
 
 ---

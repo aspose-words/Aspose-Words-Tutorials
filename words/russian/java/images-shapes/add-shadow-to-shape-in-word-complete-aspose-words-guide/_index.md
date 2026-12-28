@@ -240,5 +240,3 @@ System.Console.WriteLine($"Blur: {s.BlurRadius}, OffsetX: {s.OffsetX}, OffsetY: 
 Готовы к следующему вызову? Попробуйте применять разные цвета к отдельным фигурам или комбинировать тени с отражениями для более богатого визуального эффекта. Вы также можете изучить класс `ShapeStyle` в Aspose.Words, чтобы настроить толщину линии, узоры заливки или 3‑D‑поворачивание.  
 
 Если это руководство оказалось полезным, поделитесь им с коллегами, поставьте звёздочку репозиторию Aspose.Words или оставьте комментарий со своими экспериментами. Приятного кодинга!  
-
-![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")

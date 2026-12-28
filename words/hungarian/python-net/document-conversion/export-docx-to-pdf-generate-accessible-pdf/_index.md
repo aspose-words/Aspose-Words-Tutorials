@@ -82,8 +82,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Why this matters:* A `pdf_a1a_compliance` jelző elindítja a címkézett PDF létrehozását. A címkék meghatározzák a logikus olvasási sorrendet, a címsorokat a vázlat szintjeihez rendelik, és a képekhez alternatív szöveget társítanak – ezek a word‑ról‑pdf‑re hozzáférhetőség alapkövei.
 
-![docx exportálása pdf-be hozzáférhetőséggel](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="docx exportálása pdf-be hozzáférhetőséggel"}
-
 ## Save the document as an accessible PDF
 
 Miután a beállítások konfigurálva lettek, elmentheted a dokumentumot. A kapott fájl egy PDF/A‑1a‑kompatibilis dokumentum lesz, amely egyaránt megfelel a PDF/A és a PDF/UA specifikációknak.

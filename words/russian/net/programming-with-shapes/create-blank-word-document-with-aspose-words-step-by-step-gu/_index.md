@@ -194,8 +194,6 @@ rectangleShape.FillColor = Color.LightBlue;
 
 ## Визуальный результат
 
-![Прямоугольная форма со серой тенью в документе Word – пример add shadow word](https://example.com/placeholder-image.png "пример add shadow word")
-
 *Текст alt‑изображения включает вторичное ключевое слово **add shadow word** для SEO.*
 
 ---

@@ -30,8 +30,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ C# hoàn ch�
 
 > **Mẹo chuyên nghiệp:** Cách tiếp cận này hoạt động với .NET 6+ và .NET Framework 4.7+. Chỉ cần đảm bảo bạn đã tham chiếu gói NuGet Aspose.Words mới nhất.
 
-![Ví dụ xuất LaTeX từ DOCX](https://example.com/images/export-latex-docx.png "Ví dụ xuất LaTeX từ DOCX")
-
 ## Những gì bạn sẽ học
 
 - Tải một tệp *.docx* bằng chương trình.  

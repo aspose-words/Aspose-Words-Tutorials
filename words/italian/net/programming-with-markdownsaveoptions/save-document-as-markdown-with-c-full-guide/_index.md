@@ -238,5 +238,3 @@ Se sei pronto per il passo successivo, prova a sperimentare con:
 * Aggiungere metadati front‑matter per generatori di siti statici come Hugo o Jekyll.
 
 Buon coding, e che il tuo Markdown rimanga sempre ordinato! 
-
-![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")

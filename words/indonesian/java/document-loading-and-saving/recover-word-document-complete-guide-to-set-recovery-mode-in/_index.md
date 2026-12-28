@@ -39,8 +39,6 @@ Kami akan membahas semuanya mulai dari impor kecil yang Anda perlukan, melalui p
 - Iterasi objek `WarningInfo` untuk mencatat atau menampilkan masalah.
 - Pahami kapan harus memilih `RECOVER_WITH_WARNINGS` vs `RECOVER_WITHOUT_WARNINGS`.
 
-![recover word document example](https://example.com/images/recover-word-document.png "recover word document example")
-
 ---
 
 ## Langkah 1: Siapkan Proyek Anda dan Impor Kelas

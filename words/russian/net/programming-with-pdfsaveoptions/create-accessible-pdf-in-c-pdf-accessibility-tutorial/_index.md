@@ -48,8 +48,6 @@ url: /ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-acce
 
 Если чего‑то не хватает, сделайте паузу и установите недостающее — иначе позже вы столкнётесь с ошибками компиляции.
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 > *Pro tip:* Бесплатная пробная версия Aspose.PDF включает полный функционал, поэтому вы можете протестировать весь процесс перед покупкой лицензии.
 
 ## Шаг 1 – Установить Aspose.PDF через NuGet

@@ -126,8 +126,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 これが **警告の読み取り方法** の実例です—各行が元のフォント名と使用されたフォールバックを示しています。
 
-![フォント検出出力スクリーンショット](https://example.com/images/font-warning-output.png "Javaでフォントを検出する方法を示すコンソール出力")
-
 *Image alt text:* *Java Word ドキュメントでフォントを検出する方法を示すコンソール出力.*
 
 ---

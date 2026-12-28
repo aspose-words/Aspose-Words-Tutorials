@@ -80,8 +80,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Почему это важно:* Флаг `pdf_a1a_compliance` инициирует создание PDF с тегами. Теги определяют логический порядок чтения, сопоставляют заголовки с уровнями структуры и связывают альтернативный текст с изображениями — основные требования для word to pdf accessibility.
 
-![export docx to pdf with accessibility](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="экспорт docx в pdf с доступностью"}
-
 ## Сохранить документ как доступный PDF
 
 После настройки параметров вы можете сохранить документ. Полученный файл будет соответствовать PDF/A‑1a и удовлетворять требованиям как PDF/A, так и PDF/UA.

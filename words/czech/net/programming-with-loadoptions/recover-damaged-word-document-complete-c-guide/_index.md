@@ -37,8 +37,6 @@ V tomto tutoriálu si projdeme **jak otevřít poškozené docx** soubory pomoc�
 
 To je vše – žádné další balíčky, žádné nejasné hacky. Pokud už máte .NET projekt, stačí přidat NuGet balíček Aspose.Words a můžete začít.
 
-![Obnovení poškozeného dokumentu Word – ilustrace](https://example.com/images/recover-damaged-word-document.png "Obnovení poškozeného dokumentu Word – ilustrace")
-
 ## Obnovení poškozeného dokumentu Word – krok za krokem
 
 Níže rozdělujeme proces do jasných, po‑dílkách kroků. Každý krok obsahuje úryvek kódu, vysvětlení **proč** je důležitý, a rychlou tip na vyhnutí se běžným úskalím.

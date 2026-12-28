@@ -286,8 +286,6 @@ Wenn Sie neugierig auf die nächsten Schritte sind, prüfen Sie:
 
 Viel Spaß beim Programmieren und genießen Sie die Einfachheit, Word‑Dateien mit nur wenigen Zeilen Python in PDFs zu verwandeln! 
 
-![save docx as pdf illustration](https://example.com/images/save-docx-as-pdf.png "Illustration showing the save docx as pdf process")
-
 ---
 
 ## Was sollten Sie als Nächstes lernen?

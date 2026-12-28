@@ -251,7 +251,6 @@ Du vet nu **hur man sparar Word som PDF**‑filer från DOCX med Java, och du ha
 
 Nästa steg kan vara att utforska **save word as pdf** med anpassade typsnitt, eller dyka ner i **export docx to pdf** medan du bevarar hyperlänkar. Oavsett så förblir mönstret detsamma: ladda, konfigurera, spara. Lycka till med kodningen, och må dina PDF‑er alltid vara tillgängliga! 
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 [create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 
 ## Vanligt förekommande frågor

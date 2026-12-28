@@ -173,8 +173,6 @@ foreach (string filePath in Directory.GetFiles(sourceFolder, "*.docx"))
 
 ## Οπτική Επισκόπηση
 
-![διάγραμμα εξαγωγής latex](https://example.com/images/export-latex.png "διάγραμμα εξαγωγής latex")
-
 *Το διάγραμμα δείχνει τη ροή: Word → Aspose.Words → TxtSaveOptions (LaTeX) → έξοδος .txt.*
 
 ## Συχνές Ερωτήσεις

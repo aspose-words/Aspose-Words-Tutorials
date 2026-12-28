@@ -41,8 +41,6 @@ url: /hi/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspos
 
 ---
 
-![How to detect fonts in a Word document using Aspose.Words warning callback](https://example.com/images/detect-fonts.png "how to detect fonts in a Word document")
-
 ## आपको क्या चाहिए
 
 * **.NET 6.0** या बाद का संस्करण (उदाहरण .NET Framework 4.6+ के साथ भी कम्पाइल होता है)।  

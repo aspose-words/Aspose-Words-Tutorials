@@ -304,8 +304,6 @@ Als je nieuwsgierig bent naar de volgende stappen, overweeg dan:
 
 Veel programmeerplezier, en geniet van de eenvoud om Word‑bestanden met slechts een paar regels Python om te zetten naar PDF! 
 
-![save docx as pdf illustration](https://example.com/images/save-docx-as-pdf.png "Illustration showing the save docx as pdf process")
-
 ---
 
 ## Wat moet je hierna leren?

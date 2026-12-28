@@ -39,8 +39,6 @@ url: /ja/java/document-loading-and-saving/recover-word-document-complete-guide-t
 
 ---
 
-![Word文書の復元例](https://example.com/images/recover-word-document.png "Word文書の復元例")
-
 ---
 
 ## Step 1: Prepare Your Project and Import Classes

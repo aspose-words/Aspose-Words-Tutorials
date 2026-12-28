@@ -82,8 +82,6 @@ In diesem Tutorial führen wir Sie durch den gesamten Prozess – vom Erstellen 
 
 > **Pro‑Tipp:** Wenn Sie Aspose.Words noch nicht installiert haben, holen Sie sich das neueste JAR aus dem offiziellen Maven‑Repository – dieses Tutorial richtet sich an Version 23.12, die alle shadow‑bezogenen APIs unterstützt, die wir verwenden werden.
 
-![Java‑Code, der Textfeldform mit Schatten erstellt](https://example.com/images/shadow-textbox-java.png "Java‑Code, der Textfeldform mit Schatten erstellt")
-
 ## Schritt 1: Projekt einrichten und Abhängigkeiten importieren
 
 Bevor wir **create text box shape** erstellen können, benötigen wir ein Java‑Projekt, das Aspose.Words referenziert. Wenn Sie Maven verwenden, fügen Sie Folgendes zu Ihrer `pom.xml` hinzu:

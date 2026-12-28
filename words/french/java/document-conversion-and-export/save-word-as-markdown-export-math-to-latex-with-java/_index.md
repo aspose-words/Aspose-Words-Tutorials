@@ -190,8 +190,6 @@ Exécutez le programme (`java MathToLatexMarkdown`) et vous verrez le message co
 
 ## Capture d'écran du résultat attendu
 
-![sortie de save word as markdown avec des équations LaTeX](https://example.com/images/markdown-latex-output.png "sortie de save word as markdown avec des équations LaTeX")
-
 *L'image montre un extrait du Markdown généré où l'équation `\int_{a}^{b} f(x)\,dx` est entourée de `$$`.*
 
 ## Conclusion

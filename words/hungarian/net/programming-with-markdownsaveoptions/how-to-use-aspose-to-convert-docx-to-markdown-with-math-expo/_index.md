@@ -46,8 +46,6 @@ Szükséged van .NET 6‑ra (vagy újabbra) és alapvető C# ismeretekre. A in
 
 ## Hogyan használjuk az Aspose-t a DOCX Markdownra konvertálásához
 
-![Diagram a DOCX → Aspose.Words → Markdown LaTeX egyenletekkel folyamatáról](https://example.com/diagram.png "hogyan használjuk az aspose diagram")
-
 A magas szintű kép egyszerű: **load**, **configure**, **save**. Vágjuk szét.
 
 ### 1. Aspose.Words for .NET telepítése

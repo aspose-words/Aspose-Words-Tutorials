@@ -44,8 +44,6 @@ url: /th/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 
 > **เคล็ดลับ:** หากคุณใช้ไลบรารีเชิงพาณิชย์ ตรวจสอบให้แน่ใจว่าได้ตั้งค่าไลเซนส์ก่อนเรียกใช้ API ใด ๆ; ไม่เช่นนั้นคุณจะได้รับลายน้ำในผลลัพธ์
 
-![แผนภาพแสดงเอกสารต้นฉบับ, การเลือกช่วงหน้า, และ PDF ที่ได้ – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## สร้าง PDF จากหน้า – การแยกขั้นตอนโดยละเอียด
 
 ด้านล่างเป็นโปรแกรมเต็ม คุณสามารถคัดลอก‑วางลงในแอปคอนโซล, กด **F5**, แล้วคุณจะเห็นไฟล์ `extracted.pdf` ใหม่ในโฟลเดอร์ผลลัพธ์

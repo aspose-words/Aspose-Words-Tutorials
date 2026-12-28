@@ -40,8 +40,6 @@ Ao final, você será capaz de **detectar fontes** automaticamente em qualquer a
 
 ---
 
-![How to detect fonts in a Word document using Aspose.Words warning callback](https://example.com/images/detect-fonts.png "how to detect fonts in a Word document")
-
 ## O que você precisará
 
 * **.NET 6.0** ou superior (o exemplo também compila com .NET Framework 4.6+).  

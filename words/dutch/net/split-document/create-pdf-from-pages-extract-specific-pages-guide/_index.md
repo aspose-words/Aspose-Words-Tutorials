@@ -46,8 +46,6 @@ In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat laat zien
 
 > **Pro tip:** Als je een commerciële bibliotheek gebruikt, zorg er dan voor dat de licentie is ingesteld voordat je een API aanroept; anders krijg je een watermerk op de output.
 
-![Diagram toont brondocument, selectie van paginabereik en resulterende PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## PDF maken van pagina's – Stapsgewijze extractie
 
 Hieronder staat het volledige programma. Je kunt het kopiëren en plakken in een console‑app, **F5** indrukken, en je ziet een gloednieuwe `extracted.pdf` in de output‑map.

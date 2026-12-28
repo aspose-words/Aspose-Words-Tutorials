@@ -42,8 +42,6 @@ url: /zh/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 
 > **专业提示：** 如果您使用的是商业库，请确保在调用任何 API 之前已设置许可证；否则输出文件会出现水印。
 
-![Diagram showing source document, page range selection, and resulting PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## 从页面创建 PDF – 步骤式提取
 
 下面是完整程序。你可以将其复制粘贴到控制台应用中，按 **F5**，即可在输出文件夹看到全新的 `extracted.pdf`。

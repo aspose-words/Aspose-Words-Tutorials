@@ -219,5 +219,3 @@ foreach (var file in docxFiles)
 對 **export word document markdown** 有任何疑問，或需要協助調整輸出以配合靜態網站產生器？歡迎在下方留言，祝編程愉快！  
 
 ---
-
-![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")

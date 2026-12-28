@@ -53,8 +53,6 @@ Temel C#'a hâkimseniz ve bir Aspose.Words kopyanız varsa hazırsınız. Çekir
 
 > **Pro tip:** Aspose.Words .NET 6, .NET 7 ve .NET Framework 4.6+ ile çalışır. Projenize uygun çalışma zamanını seçin.
 
-![draw rectangle word örneği](https://example.com/placeholder-image.png "draw rectangle word – Word dosyasında gruplanmış şekiller")
-
 ## draw rectangle word – Belgeyi Kurma
 
 draw rectangle word** yapabilmeden önce temiz bir tuvale ihtiyacımız var. `Document` sınıfı bu tuval; `DocumentBuilder` ise fırçamız.

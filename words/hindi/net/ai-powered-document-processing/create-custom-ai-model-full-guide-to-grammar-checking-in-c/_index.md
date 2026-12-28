@@ -75,8 +75,6 @@ AI क्लाइंट और DOCX पार्सर के अलावा �
 
 ---
 
-![Diagram illustrating how to create custom AI model, load a DOCX file, run grammar check and view results](https://example.com/ai-grammar-workflow.png "Create custom AI model workflow diagram")
-
 *Alt text: Diagram showing how to create custom AI model and run grammar check on a Word document.*
 
 ---

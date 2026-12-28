@@ -42,8 +42,6 @@ Trong tutorial này, chúng tôi sẽ hướng dẫn bạn qua một giải phá
 
 Sẵn sàng? Hãy bắt đầu.
 
-![c# load word document – phát hiện phông chữ thiếu](https://example.com/placeholder.png "c# load word document – phát hiện phông chữ thiếu")
-
 ## Bước 1: Thiết lập LoadOptions cho Cảnh báo Thay thế Phông chữ
 
 Khi bạn **c# load word document**, Aspose.Words sử dụng cơ chế cài đặt phông chữ nội bộ. Mặc định, nó sẽ thay thế im lặng các phông chữ thiếu, khiến vấn đề bị ẩn. Để cơ chế này lên tiếng, chúng ta tạo một thể hiện `LoadOptions` và gắn một đối tượng `FontSettings`.

@@ -42,8 +42,6 @@ No fancy build tools or external services are required—just a recent version o
 
 That’s it. If you already have those pieces, let’s dive in.
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="How to recover docx illustration"}
-
 ## How to Recover DOCX – Step‑by‑Step Overview
 
 Below is the high‑level roadmap before we get our hands dirty:

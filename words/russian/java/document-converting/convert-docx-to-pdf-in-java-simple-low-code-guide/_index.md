@@ -40,8 +40,6 @@ url: /ru/java/document-converting/convert-docx-to-pdf-in-java-simple-low-code-gu
 
 ---
 
-![Диаграмма рабочего процесса, иллюстрирующая процесс конвертации docx в pdf](https://example.com/convert-docx-to-pdf-workflow.png "конвертация docx в pdf workflow")
-
 *Диаграмма выше визуализирует одношаговую конвертацию из файла DOCX в PDF‑вывод.*
 
 ## Step 1 – Set Up Aspose.Words Low‑Code Library

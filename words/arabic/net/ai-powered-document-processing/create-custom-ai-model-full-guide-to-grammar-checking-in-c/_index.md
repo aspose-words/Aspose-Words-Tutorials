@@ -75,8 +75,6 @@ url: /ar/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to
 
 ---
 
-![مخطط يوضح كيفية إنشاء نموذج AI مخصص، تحميل ملف DOCX، تشغيل فحص القواعد وعرض النتائج](https://example.com/ai-grammar-workflow.png "مخطط سير عمل إنشاء نموذج AI مخصص")
-
 *نص بديل: مخطط يوضح كيفية إنشاء نموذج AI مخصص وتشغيل فحص القواعد على مستند Word.*
 
 ---

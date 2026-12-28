@@ -69,8 +69,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế t�
 
 Đó là tất cả. Không cần thư viện phụ, không cấu hình phức tạp, chỉ cần Java thuần và Aspose.
 
-![Sơ đồ tìm phông chữ thiếu](https://example.com/find-missing-fonts.png "Sơ đồ tìm phông chữ thiếu")
-
 *Hình ảnh trên minh họa quy trình: tải → chẩn đoán → cảnh báo → đầu ra.*
 
 ## Bước 1: Chuẩn bị LoadOptions và chỉ định Định dạng Tài liệu

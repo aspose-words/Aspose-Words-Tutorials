@@ -71,8 +71,6 @@ Vous avez déjà eu besoin de créer un **document Word vierge** puis de masquer
 
 Aucune bibliothèque externe en plus d'Aspose.Words n'est requise, et le code fonctionne avec la version 24.10 ou supérieure (la propriété `Hidden` a été introduite dans cette version). Commençons.
 
-![Diagramme d'une ellipse masquée dans un document Word vierge](https://example.com/hidden-ellipse.png "Forme d'ellipse masquée insérée dans un document Word vierge")
-
 ## Créer un document Word vierge et insérer une forme d'ellipse masquée
 
 La première étape consiste à créer un tout nouveau document. Considérez `Document` comme une toile vide ; `DocumentBuilder` est votre pinceau.

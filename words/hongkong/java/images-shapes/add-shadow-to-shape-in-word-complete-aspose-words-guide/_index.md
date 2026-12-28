@@ -237,5 +237,3 @@ System.Console.WriteLine($"Blur: {s.BlurRadius}, OffsetX: {s.OffsetX}, OffsetY: 
 準備好接受下一個挑戰了嗎？試著為不同形狀套用不同顏色，或將陰影與反射結合，打造更豐富的視覺效果。你也可以探索 Aspose.Words 的 `ShapeStyle` 類別，調整線條粗細、填充圖樣或 3‑D 旋轉。  
 
 如果本指南對你有幫助，請與同事分享、在 Aspose.Words 倉庫加星，或留下你的實驗心得。祝開發順利！  
-
-![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")

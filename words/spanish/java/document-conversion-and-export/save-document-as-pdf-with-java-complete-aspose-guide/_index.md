@@ -202,5 +202,3 @@ Acabamos de mostrarte cómo **guardar documento como pdf** usando Aspose.Words p
 A continuación, podrías explorar características de **aspose convert docx pdf** como cumplimiento PDF/A, firmas digitales o la conversión de varios documentos en paralelo. La biblioteca es extensa—experimenta con sus otras opciones para ver qué se adapta mejor a tu flujo de trabajo.
 
 ¿Tienes un escenario de conversión complicado o un error que no puedes eliminar? Deja un comentario y solucionemos el problema juntos. ¡Feliz codificación y disfruta de tus PDFs recién creados!  
-
-![save document as pdf workflow diagram](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")

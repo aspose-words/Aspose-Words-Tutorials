@@ -191,8 +191,6 @@ rectangleShape.FillColor = Color.LightBlue;
 
 ## ビジュアル結果
 
-![Word 文書内の灰色の影付き長方形 – add shadow word の例](https://example.com/placeholder-image.png "add shadow word の例")
-
 *画像の alt テキストには二次キーワード **add shadow word** が含まれ、SEO 対策になっています。*
 
 ---

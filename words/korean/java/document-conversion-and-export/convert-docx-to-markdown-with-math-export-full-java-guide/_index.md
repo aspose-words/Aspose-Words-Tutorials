@@ -117,8 +117,6 @@ implementation 'com.aspose:aspose-words:23.10'
 
 Now that the groundwork is set, let’s walk through the conversion process step by step.
 
-![DOCX를 Markdown으로 변환 예시](https://example.com/convert-docx-to-markdown.png "DOCX를 Markdown으로 변환")
-
 *Image alt text: “convert docx to markdown example showing before and after”*
 
 ## DOCX 파일을 안전하게 로드하려면 어떻게 하나요?

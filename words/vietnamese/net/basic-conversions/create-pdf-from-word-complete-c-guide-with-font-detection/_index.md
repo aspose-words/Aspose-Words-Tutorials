@@ -43,8 +43,6 @@ Chỉ vậy thôi. Không cần bất kỳ gói NuGet bổ sung nào ngoài `Asp
 
 ## Sơ đồ tổng quan
 
-![Luồng chuyển đổi tạo PDF từ Word với phát hiện phông chữ thiếu](https://example.com/flow-diagram.png "Quá trình tạo PDF từ Word")
-
 *Alt text: Sơ đồ minh họa các bước tạo PDF từ Word trong khi phát hiện phông chữ thiếu.*
 
 ---

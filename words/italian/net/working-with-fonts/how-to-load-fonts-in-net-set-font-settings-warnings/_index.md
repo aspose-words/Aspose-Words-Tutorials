@@ -65,8 +65,6 @@ In questo tutorial percorreremo un esempio completo, pronto‑da‑eseguire, che
 
 Tutto qui—nessun servizio aggiuntivo, nessun file di configurazione oscuro. Se hai questi tre elementi, sei pronto a seguire.
 
-![how to load fonts example diagram](https://example.com/how-to-load-fonts-diagram.png)
-
 *Testo alternativo immagine: diagramma di esempio su come caricare i font*
 
 ## Passo 1: Creare le Opzioni di Caricamento e Abilitare le Impostazioni dei Font Personalizzati  

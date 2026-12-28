@@ -41,8 +41,6 @@ Dalam panduan ini kami akan menelusuri contoh Java lengkap yang siap dijalankan,
 
 ---
 
-![Diagram tutorial substitusi font Aspose](https://example.com/images/font-substitution-diagram.png "Diagram tutorial substitusi font Aspose")
-
 ## Langkah 1 – Definisikan Callback Peringatan untuk Menangkap Substitusi  
 
 Hal pertama yang dilakukan Aspose.Words ketika tidak dapat menemukan font yang diminta adalah memicu peristiwa `WarningInfo`. Dengan mengimplementasikan `IWarningCallback` Anda dapat mencatat, menampilkan, atau bahkan menghentikan proses muat jika diinginkan.

@@ -198,5 +198,3 @@ Voel je vrij om te experimenteren—verwissel `LATEX` voor `Unicode`, schakel ba
 - Als je de andere kant op moet—**word document markdown converteren** terug naar `.docx`—bekijk dan Aspose’s `LoadOptions` voor markdown en de `Document.save`‑overload die naar `docx` schrijft.
 
 Veel programmeerplezier, en moge je documentatie altijd synchroon blijven!
-
-![Voorbeeld van docx opslaan als markdown](https://example.com/images/save-docx-as-markdown.png "Illustratie van een Word‑bestand dat wordt omgezet naar markdown")

@@ -192,8 +192,6 @@ rectangleShape.FillColor = Color.LightBlue;
 
 ## 시각적 결과
 
-![Rectangle shape with gray shadow in a Word document – add shadow word example](https://example.com/placeholder-image.png "add shadow word example")
-
 *이미지 대체 텍스트에는 보조 키워드 **add shadow word**가 포함되어 SEO를 만족합니다.*
 
 ---

@@ -62,8 +62,6 @@ Ever needed to create a **blank word document** and then hide a shape inside it?
 
 No external libraries beyond Aspose.Words are required, and the code works with version 24.10 or newer (the `Hidden` property was introduced in that release). Let’s get started.
 
-![Diagram egy rejtett ellipszissel egy üres Word-dokumentumban](https://example.com/hidden-ellipse.png "Rejtett ellipszis alakzat beillesztve egy üres Word-dokumentumba")
-
 ## Üres Word-dokumentum létrehozása és rejtett ellipszis alakzat beszúrása
 
 The first step is to spin up a brand‑new document. Think of `Document` as an empty canvas; `DocumentBuilder` is your brush.

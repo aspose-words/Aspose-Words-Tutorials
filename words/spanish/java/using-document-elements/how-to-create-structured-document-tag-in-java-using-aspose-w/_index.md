@@ -151,8 +151,6 @@ Abre `output.docx` en Microsoft Word. Deberías ver:
 * El texto *Content inside the tag.* mostrado dentro del control.
 * El control resaltado cuando habilitas **Developer → Design Mode**.
 
-![Documento Word que muestra la etiqueta de documento estructurado insertada](https://example.com/images/sdt-screenshot.png){alt="Diagrama que muestra una etiqueta de documento estructurado de texto sin formato en un archivo Word"}
-
 Si el control falta, verifica que hayas llamado a `insertStructuredDocumentTag` **antes** de escribir cualquier contenido. El cursor del builder debe estar dentro de la etiqueta cuando añades texto.
 
 ## Ejemplo completo y ejecutable

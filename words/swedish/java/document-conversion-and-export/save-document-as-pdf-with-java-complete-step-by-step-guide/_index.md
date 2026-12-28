@@ -203,6 +203,4 @@ Redo för nästa utmaning? Prova att lägga till ett vattenmärke, kryptera PDF�
 
 ---
 
-![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
-
 ---

@@ -33,8 +33,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực hành t�
 
 > **Mẹo chuyên nghiệp:** Nếu bạn chỉ cần đánh dấu vấn đề và không quan tâm tới giao diện “track changes” trực quan, bạn có thể bỏ qua bước revision và chỉ đọc collection `GrammarSuggestion`. Nhưng hầu hết chúng ta thích vòng phản hồi giống Word—vì vậy chúng tôi sẽ đề cập đến nó.
 
-![Cách kiểm tra ngữ pháp trong tài liệu Word với các thay đổi được theo dõi](https://example.com/grammar-check-diagram.png "Sơ đồ mô tả quy trình kiểm tra ngữ pháp – cách kiểm tra ngữ pháp trong tài liệu Word")
-
 ---
 
 ## Những Gì Bạn Cần

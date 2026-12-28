@@ -41,8 +41,6 @@ Tidak diperlukan pustaka eksternal—hanya kelas BCL yang sudah termasuk dalam .
 
 ---
 
-![Diagram yang menunjukkan alur dari file PNG ke data‑URI Base64 – convert png to base64](https://example.com/convert-png-to-base64-diagram.png "contoh convert png ke base64")
-
 ## Convert PNG to Base64 – Langkah‑per‑Langkah
 
 Berikut kami membagi proses menjadi lima langkah logis. Setiap judul mencerminkan bagian dari puzzle, memudahkan Anda (dan asisten AI) menemukan bagian yang tepat.

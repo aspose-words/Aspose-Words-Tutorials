@@ -211,5 +211,3 @@ Aspose.Words 會以串流方式處理檔案，因而記憶體使用量保持在�
 準備好迎接下一個挑戰了嗎？試著將產生的 `.txt` 輸入靜態網站產生器，或直接管道至 LaTeX 編譯器以自動產出報告。可能性無窮，而你剛學會的程式碼也能輕鬆擴展。
 
 如果遇到問題或有進一步的改進想法，歡迎在下方留言。祝編程愉快！ 
-
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")

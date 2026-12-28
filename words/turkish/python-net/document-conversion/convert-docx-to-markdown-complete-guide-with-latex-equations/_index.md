@@ -233,8 +233,6 @@ This snippet demonstrates how easy it is to **convert word with equations** en m
 
 ## Görsel Genel Bakış
 
-![DOCX'i Markdown'a Dönüştürme akış diyagramı](https://example.com/convert-docx-to-md.png "docx'i markdown'a dönüştür")
-
 *Alt metin:* *Bir DOCX dosyasını Markdown'a dönüştürme sürecini, Word denklemlerini LaTeX'e dışa aktarırken gösteren diyagram.*
 
 The image (placeholder) shows the three‑step pipeline: Load → Configure → Save. It’s a handy reference when you explain the workflow to teammates.

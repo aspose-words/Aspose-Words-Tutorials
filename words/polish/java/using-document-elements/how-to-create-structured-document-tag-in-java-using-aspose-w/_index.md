@@ -149,8 +149,6 @@ Otwórz `output.docx` w programie Microsoft Word. Powinieneś zobaczyć:
 * Tekst *Content inside the tag.* wyświetlony wewnątrz kontrolki.
 * Kontrolkę podświetloną po włączeniu **Developer → Design Mode**.
 
-![Dokument Word pokazujący wstawiony znacznik strukturalny dokumentu](https://example.com/images/sdt-screenshot.png){alt="Diagram przedstawiający kontrolkę treści w formie zwykłego tekstu w pliku Word"}
-
 Jeśli kontrolka jest nieobecna, sprawdź ponownie, czy wywołałeś `insertStructuredDocumentTag` **przed** zapisaniem jakiejkolwiek treści. Kursor buildera musi znajdować się wewnątrz znacznika, gdy dodajesz tekst.
 
 ## Pełny, uruchamialny przykład

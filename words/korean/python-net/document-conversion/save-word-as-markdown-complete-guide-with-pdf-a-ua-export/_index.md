@@ -44,8 +44,6 @@ Word를 마크다운으로 **저장**해야 할 때, LaTeX 수식과 고해상�
 
 위 조건을 갖추셨다면, 바로 시작해봅시다.
 
-![변환 파이프라인 다이어그램 – Word를 마크다운으로 저장한 뒤 PDF/A‑UA로 변환](https://example.com/images/convert-pipeline.png "Word를 마크다운으로 저장 파이프라인")
-
 ## Word를 마크다운으로 저장 – 단계별 가이드
 
 ### 복구 모드로 DOCX 로드

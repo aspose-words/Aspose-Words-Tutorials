@@ -227,5 +227,3 @@ Document largeDoc = new Document(inputPath, loadOptions);
 动手尝试，实验可选设置，随后你就能在大规模场景下将 Word 文档转换为可访问的 PDF——无需手动操作。如遇问题，请参考上面的 FAQ 或查阅 Aspose.Words 文档；该库维护良好且提供丰富示例。
 
 祝编码愉快，愿你的 PDF 永远可访问！ 🚀
-
-![将 Word 保存为 PDF 示例](https://example.com/images/save-word-as-pdf.png "显示 DOCX 转换为可访问 PDF 的截图")

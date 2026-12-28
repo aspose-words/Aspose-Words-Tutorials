@@ -40,8 +40,6 @@ Trong tutorial này, chúng ta sẽ đi qua mọi thứ bạn cần để chuy�
 
 ---
 
-![Sơ đồ quy trình minh họa quá trình chuyển docx sang pdf](https://example.com/convert-docx-to-pdf-workflow.png "quy trình chuyển docx sang pdf")
-
 *Sơ đồ trên minh họa quá trình chuyển đổi một bước từ tệp DOCX sang đầu ra PDF.*
 
 ## Bước 1 – Thiết lập Thư viện Aspose.Words Low‑Code

@@ -39,8 +39,6 @@ Dans ce tutoriel, vous verrez exactement **comment convertir un docx** en markdo
 
 **Prérequis** – vous avez besoin de .NET 6+ (ou .NET Framework 4.7.2+) et d'une licence Aspose.Words (l'essai gratuit suffit pour cette démonstration). Une compréhension de base du C# et des entrées‑sorties de fichiers facilitera les choses, mais le guide est autonome.
 
-![Disposition du dossier Convertir Word en Markdown](https://example.com/convert-word-to-markdown.png "Disposition du dossier Convertir Word en Markdown")
-
 *La disposition du dossier après conversion – le fichier markdown se trouve à côté d'un dossier `assets` qui contient chaque image extraite.*
 
 ---

@@ -229,5 +229,3 @@ Kolejne kroki? Spróbuj wprowadzić wygenerowany Markdown do generatora stron st
 Miłego kodowania i niech Twoja dokumentacja zawsze pozostaje czysta i bogata w obrazy!  
 
 ---  
-
-![Diagram ilustrujący, jak wyeksportować markdown z Word – przepływ od DOCX do Markdown z obrazami w podfolderze](https://example.com/placeholder.png "diagram eksportu markdown")

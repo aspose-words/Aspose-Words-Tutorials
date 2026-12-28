@@ -254,5 +254,3 @@ Prêt pour l’étape suivante ? Essayez de convertir un lot de fichiers DOCX 
 Si ce guide vous a été utile, n’hésitez pas à le partager, à étoiler le dépôt où vous conservez vos extraits, ou à laisser un commentaire avec vos propres ajustements. Bon codage !
 
 ---
-
-![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")

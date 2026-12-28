@@ -44,8 +44,6 @@ Prima di immergerci, assicurati di avere:
 
 Non sono necessari framework aggiuntivi—solo Java puro e il JAR di Aspose.Words.
 
-![Diagramma che mostra come gestire i font in Java con Aspose.Words](https://example.com/handle-fonts-diagram.png "diagramma di come gestire i font")
-
 *Testo alternativo immagine: diagramma di come gestire i font*
 
 ---

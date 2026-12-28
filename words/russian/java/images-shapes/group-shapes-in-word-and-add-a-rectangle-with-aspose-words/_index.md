@@ -160,8 +160,6 @@ public class GroupShapesExample {
 
 При открытии `output.docx` вы увидите прямоугольник с изображением внутри. При щелчке по фигуре выделяются одновременно прямоугольник и изображение, потому что они **сгруппированы**.
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *Текст альтернативы изображения:* *пример группировки фигур в Word* — документ Word, показывающий сгруппированный прямоугольник и изображение.
 
 ---

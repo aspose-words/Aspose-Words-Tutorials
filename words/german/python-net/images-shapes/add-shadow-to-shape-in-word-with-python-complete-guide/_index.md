@@ -199,8 +199,6 @@ if __name__ == "__main__":
 
 Öffnen Sie `output.docx` und Sie sollten das ursprüngliche Shape nun mit einem sanften grauen Schatten sehen, leicht nach rechts und unten versetzt. Der Effekt entspricht dem, was Sie erhalten, wenn Sie **apply shadow effect word** manuell über die Benutzeroberfläche anwenden.
 
-![Shadowed shape example](https://example.com/shadowed_shape.png "Word shape with a soft shadow"){: .center-image width="600" alt="Screenshot, der ein Shape mit einem Schatten in einem Word‑Dokument zeigt"}
-
 ## Schatten‑Effekt in Word anwenden – Erweiterte Optionen
 
 Falls Sie mehr Kontrolle benötigen, lässt Aspose.Words zusätzliche Eigenschaften zu:

@@ -225,8 +225,6 @@ class Program
 
 **Oczekiwany rezultat:** Po uruchomieniu programu `Recovered.docx` otwiera się w Microsoft Word bez pierwotnego okna dialogowego błędu. Wszystkie części, które były zbyt uszkodzone, są po prostu pomijane, ale główna treść, nagłówki i większość obrazów pozostaje nienaruszona.
 
-![przykład odzyskiwania uszkodzonego docx](https://example.com/images/recover-corrupted-docx.png "odzyskiwanie uszkodzonego docx – wizualne porównanie przed/po")
-
 ## Podsumowanie
 
 Omówiliśmy wszystko, co potrzebne, aby **recover corrupted docx** przy użyciu Aspose.Words, od konfiguracji `LoadOptions` po bezpieczne **save recovered document**. Najważniejsze wnioski to:

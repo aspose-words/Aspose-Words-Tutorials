@@ -39,8 +39,6 @@ Dalam tutorial ini Anda akan melihat cara **convert DOCX to PDF** **dan** mengha
 
 Tanpa alat eksternal, tanpa pemrosesan pasca yang berantakan. Pada akhir tutorial Anda akan memiliki potongan kode siap pakai yang dapat Anda sisipkan ke dalam aplikasi konsol C#, layanan web, atau Azure Function mana pun.
 
-![convert docx to pdf illustration](https://example.com/convert-docx-to-pdf.png "convert docx to pdf")
-
 ## Prasyarat
 
 | Persyaratan | Mengapa penting |

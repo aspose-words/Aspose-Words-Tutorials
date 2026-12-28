@@ -199,5 +199,3 @@ public class ConvertDocxToPdfAccessible {
 請記住，讓 PDF 可存取不是一次性的任務；它是一個你將在每個匯出流程中養成的習慣。試試看，挑戰幾個 PDF，觀察你的程式碼變得更具包容性。  
 
 *祝程式開發愉快，讓 PDF 對所有人都友善！* 
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

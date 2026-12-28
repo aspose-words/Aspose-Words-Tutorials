@@ -36,8 +36,6 @@ docx を **txt に保存** したいけど、Word の数式はそのまま残し
 
 前提条件は最小限です：.NET ランタイム（≥ .NET 6）、Aspose.Words NuGet パッケージ、そして少なくとも 1 つの数式を含む Word 文書。C# に慣れていて Visual Studio か VS Code が使える環境があればすぐに始められます。
 
-![Save docx as txt with LaTeX equations](https://example.com/image.png "Save docx as txt with LaTeX equations")
-
 ## What you’ll need
 
 | Item | Reason |

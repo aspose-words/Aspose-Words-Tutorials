@@ -132,8 +132,6 @@ print(f"PDF saved to {output_path}")
 
 بعد تشغيل السكريبت، يجب أن تجد `out.pdf` في الدليل المحدد. فتح الـ PDF في أي عارض (Adobe Reader، Chrome، إلخ) سيعرض نفس المحتوى الموجود في `shapes.docx`، مع عرض الأشكال العائمة الآن داخل السطر.
 
-![معاينة PDF بعد حفظ Word كـ PDF](https://example.com/images/pdf-preview.png){: .center-image alt="لقطة شاشة تُظهر نتيجة حفظ Word كـ PDF باستخدام Aspose.Words"}
-
 ## التعامل مع حالات الحافة الشائعة
 
 ### مستندات كبيرة أو ذاكرة محدودة

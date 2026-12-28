@@ -183,8 +183,6 @@ class Program
 
 Mentsd a fájlt `Program.cs`‑ként, futtasd a `dotnet run -- input.docx output.txt` paranccsal, és megkapod a **Word‑ot TXT‑be konvertáló** segédprogramot, amely **kivonja a LaTeX‑et Word‑ből** is.
 
-![Hogyan exportáljunk LaTeX-et Word-ből diagram](https://example.com/placeholder.png "Hogyan exportáljunk LaTeX-et Word-ből")
-
 *Az alt szöveg tartalmazza a fő kulcsszót a SEO‑hoz.*
 
 ## Gyakran Ismételt Kérdések

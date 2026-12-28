@@ -212,5 +212,3 @@ Recovered file saved to: C:\Docs\output_recovered.docx
 Καλή προγραμματιστική δουλειά, και να είναι πάντα έτοιμα τα έγγραφά σας!  
 
 ---
-
-![Ανάκτηση κατεστραμμένου docx χρησιμοποιώντας Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "παράδειγμα ανάκτησης κατεστραμμένου docx")

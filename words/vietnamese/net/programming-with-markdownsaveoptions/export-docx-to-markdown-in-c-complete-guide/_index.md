@@ -219,5 +219,3 @@ Hãy thoải mái thử nghiệm: thay đổi các giá trị `EmptyParagraphExp
 Có câu hỏi về **export word document markdown** hoặc cần trợ giúp tinh chỉnh đầu ra cho trình tạo site tĩnh? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!  
 
 ---
-
-![minh họa xuất docx sang markdown](https://example.com/placeholder.png "ví dụ xuất docx sang markdown")

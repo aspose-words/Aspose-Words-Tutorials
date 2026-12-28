@@ -179,8 +179,6 @@ Buka `output.md` di penampil Markdown apa pun; Anda akan melihat referensi gamba
 
 Baris itu membuktikan bahwa kami berhasil **extract images from docx** dan **generate unique image name** untuk masing‑masing.
 
-![Diagram showing convert word to markdown process](https://example.com/convert-word-to-markdown-diagram.png "convert word to markdown process")
-
 *Diagram di atas memvisualisasikan alur: memuat DOCX → mencegat sumber daya → mengganti nama → menyimpan Markdown.*
 
 ## Langkah 4: Menangani Kasus Tepi Umum

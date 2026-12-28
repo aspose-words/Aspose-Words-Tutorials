@@ -71,8 +71,6 @@ Avant de plonger, assurez‑vous d'avoir :
 
 C’est tout. Pas de bibliothèques supplémentaires, pas de configuration complexe, juste du Java pur et Aspose.
 
-![Diagramme de recherche de polices manquantes](https://example.com/find-missing-fonts.png "Diagramme de recherche de polices manquantes")
-
 *L'image ci‑dessus illustre le flux : chargement → diagnostics → avertissements → sortie.*
 
 ## Étape 1 : Préparer LoadOptions et spécifier le format du document

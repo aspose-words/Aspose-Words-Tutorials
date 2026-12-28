@@ -182,5 +182,3 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 ตอนนี้คุณมีสูตรที่ชัดเจนจากต้นจนจบเพื่อ **save document as PDF** ด้วย Java. ด้วยการโหลดไฟล์ Word, ตั้งค่า `PdfSaveOptions` สำหรับรูปแบบลอย, และเรียก `doc.save`, คุณสามารถ **convert word to pdf** และ **convert docx to pdf** อย่างเชื่อถือได้ในโครงการ Java ใด ๆ. แพทเทิร์นเดียวกันตอบ *how to convert word pdf* ด้วยการควบคุมละเอียดเหนือการจัดวาง, ความปลอดภัย, และประสิทธิภาพ.
 
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองเพิ่มลายน้ำ, เข้ารหัส PDF, หรือเชื่อมหลาย PDF เข้าด้วยกัน—ทั้งหมดทำได้ด้วย Aspose.Words และไลบรารีพี่น้อง Aspose.Pdf. Happy coding!
-
-![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")

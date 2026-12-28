@@ -254,5 +254,3 @@ Kami baru saja **membuat callback peringatan** yang secara andal **mendeteksi fo
 Langkah selanjutnya? Coba ganti `FontWarningHandler` dengan logger yang menulis ke basis data, atau bereksperimen dengan **aturan substitusi font** untuk memetakan font yang hilang tertentu ke alternatif yang disetujui merek. Anda juga dapat menjelajahi **pemuat font dinamis** dari penyimpanan cloud jika aplikasi Anda berjalan di lingkungan terkontainer.
 
 Ada pertanyaan tentang kasus tepi tertentu—seperti menangani fitur OpenType atau berurusan dengan file DOCX terenkripsi? Tinggalkan komentar di bawah, dan selamat coding!  
-
-![Diagram buat callback peringatan](https://example.com/images/create-warning-callback.png "Diagram buat callback peringatan")

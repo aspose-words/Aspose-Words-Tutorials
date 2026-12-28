@@ -209,8 +209,6 @@ Mỗi mở rộng này dựa trên các khái niệm cốt lõi: **thêm bóng c
 
 ### Xem trước hình ảnh *(tùy chọn)*
 
-![Create rectangle shape with shadow in Python](https://example.com/rectangle-shadow.png "Create rectangle shape with shadow in Python")
-
 *Ảnh chụp màn hình cho thấy kết quả PDF cuối cùng với một hình chữ nhật màu xanh nhạt và một bóng ngoài nhẹ nhàng.*
 
 ---

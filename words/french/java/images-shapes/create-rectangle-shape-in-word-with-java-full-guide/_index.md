@@ -53,8 +53,6 @@ Si vous avez déjà un projet Java, ajoutez simplement la coordonnée Maven :
 
 Pas de configuration compliquée au-delà de cela—une simple méthode `public static void main` suffit.
 
-![exemple de forme rectangulaire](https://example.com/rectangle-shadow.png "exemple de forme rectangulaire avec ombre dans Word")
-
 *Texte alternatif de l'image : exemple de forme rectangulaire montrant un rectangle cyan avec une ombre grise.*
 
 ## Étape 1 – Créer un nouveau document Word

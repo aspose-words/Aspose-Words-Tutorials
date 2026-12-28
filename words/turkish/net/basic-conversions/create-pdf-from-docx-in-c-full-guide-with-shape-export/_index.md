@@ -41,8 +41,6 @@ Hiç .NET projesinde **DOCX'den PDF oluşturma** ihtiyacı duydunuz ama nereden 
 
 Ek bir üçüncü‑taraf aracı gerekmez; Aspose.Words içsel olarak ağır işi halleder.
 
-![Create PDF from DOCX example showing exported shapes](https://example.com/images/create-pdf-from-docx.png "Create PDF from DOCX example showing exported shapes")
-
 ## DOCX'den PDF Oluşturma – Adım 1: Kaynak Belgeyi Yükleme
 
 İlk yaptığımız şey Word dosyasını bir `Aspose.Words.Document` nesnesine yüklemektir. Bunu, dosyayı bellekte açıp üzerinde işlem yapabilmek olarak düşünebilirsiniz.

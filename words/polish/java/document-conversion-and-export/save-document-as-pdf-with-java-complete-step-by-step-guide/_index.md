@@ -203,6 +203,4 @@ Gotowy na kolejny wyzwanie? Spróbuj dodać znak wodny, zaszyfrować PDF lub po�
 
 ---
 
-![Zapisz dokument jako PDF – przykład](https://example.com/images/save-document-as-pdf.png "Ilustracja zapisywania pliku Word jako PDF")
-
 ---

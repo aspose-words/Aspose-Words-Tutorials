@@ -187,8 +187,6 @@ doc = aw.Document(doc_path, load_opts)
 
 下面是一张简单的流程图，展示恢复过程。  
 
-![recover corrupted docx workflow diagram](https://example.com/images/recover-corrupted-docx.png "Diagram showing steps to recover corrupted docx")
-
 *Alt text:* **recover corrupted docx** 工作流图，说明 load options、recovery mode 和验证步骤。
 
 ## 完整脚本 – 一键恢复

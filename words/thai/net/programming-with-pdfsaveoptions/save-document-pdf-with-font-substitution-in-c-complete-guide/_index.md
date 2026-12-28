@@ -48,8 +48,6 @@ url: /th/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substit
 
 ไม่มีเครื่องมือภายนอก เพียงไม่กี่บรรทัดของโค้ดและไลบรารี Aspose.Words
 
-![แผนภาพแสดงกระบวนการบันทึกเอกสาร PDF ด้วยการแทนที่ฟอนต์](https://example.com/save-pdf-diagram.png "กระบวนการบันทึกเอกสาร PDF")
-
 ## ข้อกำหนดเบื้องต้น
 
 * .NET 6.0 หรือใหม่กว่า (โค้ดนี้ยังทำงานบน .NET Framework 4.7+)  

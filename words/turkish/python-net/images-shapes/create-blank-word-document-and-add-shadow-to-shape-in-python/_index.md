@@ -132,8 +132,6 @@ print(f"Document saved to {output_path}")
 
 *ShadowShape.docx* dosyasını açtığınızda, her iki yönde 5 pt offsetli yumuşak, yarı şeffaf bir gölgeye sahip bir dikdörtgenin bulunduğu boş bir sayfa göreceksiniz.
 
-![Result of create blank word document with a shape featuring a shadow effect](https://example.com/placeholder-image.png){: .center-image alt="Gölge efekti içeren bir şekille boş Word belgesi oluşturmanın sonucu"}
-
 *Yukarıdaki görsel, son çıktıyı gösterir: uygulanabilir bir gölgeye sahip bir dikdörtgen şekli.*
 
 ## Tam çalıştırılabilir örnek

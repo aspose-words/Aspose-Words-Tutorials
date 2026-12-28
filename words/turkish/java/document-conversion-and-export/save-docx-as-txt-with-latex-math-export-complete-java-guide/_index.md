@@ -181,8 +181,6 @@ public class DocxToTxtConverter {
 
 > **Sonuç:** `Math.txt` aynı klasörde bulunur ve hem orijinal metni hem de LaTeX‑formatlı denklemleri içerir.
 
-![LaTeX matematikle docx'i txt olarak kaydettikten sonra ortaya çıkan txt dosyası](https://example.com/images/math-txt-output.png "LaTeX matematikle docx'i txt olarak kaydettikten sonra ortaya çıkan txt dosyası")
-
 *Görsel alt metni:* **LaTeX matematikle docx'i txt olarak kaydettikten sonra ortaya çıkan txt dosyası**
 
 ---

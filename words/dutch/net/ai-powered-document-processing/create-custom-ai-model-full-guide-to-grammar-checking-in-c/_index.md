@@ -75,8 +75,6 @@ Er zijn geen extra NuGet‑pakketten nodig naast de AI‑client en DOCX‑parser
 
 ---
 
-![Diagram die laat zien hoe je een aangepast AI‑model maakt, een DOCX‑bestand laadt, grammaticacontrole uitvoert en resultaten bekijkt](https://example.com/ai-grammar-workflow.png "Diagram van workflow voor het maken van een aangepast AI‑model")
-
 *Alt‑tekst: Diagram dat laat zien hoe je een aangepast AI‑model maakt en grammaticacontrole uitvoert op een Word‑document.*
 
 ---

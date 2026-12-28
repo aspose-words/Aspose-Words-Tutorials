@@ -57,7 +57,6 @@ Si vous êtes à l’aise avec la syntaxe Java de base, vous êtes prêt à comm
 ---
 
 ## Diagramme du flux de travail
-![Diagramme montrant le flux de travail du build grammar checker java – chargement d’un document Word, passage du texte à un fournisseur de modèle personnalisé et signalement des problèmes de grammaire](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

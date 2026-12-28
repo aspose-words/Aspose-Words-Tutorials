@@ -158,8 +158,6 @@ Nakonec zapište dokument na disk. Soubor bude obsahovat skrytou skupinu, kterou
 
 Spuštěním programu se vytvoří `GroupedShapes.docx` ve výstupní složce. Otevřením souboru nevidíte žádné viditelné tvary, protože skupina je skrytá, ale XML stále odkazuje na obdélník a elipsu.
 
-![Příklad vlastních tvarů ve Wordu](https://example.com/images/custom-shapes-word.png "Příklad vlastních tvarů ve Wordu")
-
 *Snímek obrazovky ilustruje skrytou skupinu (viditelnou pouze při povoleném skrytém textu).*
 
 ## Běžné varianty a okrajové případy

@@ -228,5 +228,3 @@ Document largeDoc = new Document(inputPath, loadOptions);
 इसे आज़माएँ, वैकल्पिक सेटिंग्स के साथ प्रयोग करें, और जल्द ही आप बड़े पैमाने पर Word दस्तावेज़ों को एक्सेसिबल PDFs में बदलते देखेंगे—कोई मैन्युअल कदम नहीं। यदि कोई समस्या आती है, तो ऊपर दिए गए FAQ को देखें या Aspose.Words दस्तावेज़ीकरण देखें; लाइब्रेरी अच्छी तरह से रखरखाव की गई है और कई नमूने प्रदान करती है।
 
 कोडिंग का आनंद लें, और आपके PDFs हमेशा एक्सेसिबल रहें! 🚀
-
-![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")

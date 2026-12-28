@@ -191,8 +191,6 @@ namespace WordShapeGroupingDemo
 - 选中任意形状时，两者都会被高亮，证明它们属于同一组。  
 - 该组可以像单个对象一样拖动、缩放或设置格式。
 
-![Word 文档中分组的矩形和椭圆示意图](https://example.com/grouped-shapes.png){: .center-image alt="Word 文档中分组的矩形和椭圆示意图"}
-
 *该截图展示了最终的分组形状。*
 
 ---

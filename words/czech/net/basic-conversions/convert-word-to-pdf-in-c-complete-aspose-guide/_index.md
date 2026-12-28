@@ -145,8 +145,6 @@ foreach (var file in wordFiles)
 
 ## Vizualizovaný přehled
 
-![diagram příkladu převodu word do pdf](https://example.com/images/convert-word-to-pdf-diagram.png "Diagram ukazující tok od DOCX k PDF pomocí Aspose.Words")
-
 *Alt text: “diagram příkladu převodu word do pdf ilustrující pipeline načtení‑zpracování‑uložení.”*
 
 ---

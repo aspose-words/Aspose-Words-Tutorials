@@ -121,8 +121,6 @@ Este trecho ajuda a decidir se o arquivo recuperado atende a um limite mínimo d
 
 ## Resumo Visual
 
-![Exemplo de recuperação de docx corrompido](https://example.com/images/recover-corrupted-docx.png "Recuperar docx corrompido")
-
 *O diagrama acima ilustra o fluxo: instalar → configurar → carregar → verificar/salvar.*
 
 ## Armadilhas Comuns & Como Evitá‑las

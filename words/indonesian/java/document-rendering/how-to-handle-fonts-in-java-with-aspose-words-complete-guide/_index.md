@@ -47,8 +47,6 @@ Tidak diperlukan kerangka kerja tambahan—hanya Java biasa dan JAR Aspose.Words
 
 ---
 
-![Diagram yang menunjukkan cara menangani font di Java dengan Aspose.Words](https://example.com/handle-fonts-diagram.png "diagram cara menangani font")
-
 *Teks alt gambar: diagram cara menangani font*
 
 ---

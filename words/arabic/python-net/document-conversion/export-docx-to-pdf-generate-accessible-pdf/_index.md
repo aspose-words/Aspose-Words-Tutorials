@@ -80,8 +80,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *لماذا هذا مهم:* علم `pdf_a1a_compliance` يطلق إنشاء PDF مع وسم. تحدد الوسوم ترتيب القراءة المنطقي، وتربط العناوين بمستويات المخطط، وتربط النص البديل بالصور—وهي المتطلبات الأساسية لإمكانية الوصول من Word إلى PDF.
 
-![تصدير docx إلى pdf مع إمكانية الوصول](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="تصدير docx إلى pdf مع إمكانية الوصول"}
-
 ## حفظ المستند كملف PDF يمكن الوصول إليه
 
 بعد تكوين الخيارات، يمكنك حفظ المستند. سيكون الملف الناتج مستندًا متوافقًا مع PDF/A‑1a يلبي كل من مواصفات PDF/A و PDF/UA.

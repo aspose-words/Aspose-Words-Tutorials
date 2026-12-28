@@ -40,8 +40,6 @@ Nie są wymagane żadne zewnętrzne biblioteki — wystarczą klasy BCL dostarcz
 
 ---
 
-![Diagram pokazujący przepływ od pliku PNG do danych Base64 data‑URI – konwertuj png na base64](https://example.com/convert-png-to-base64-diagram.png "przykład konwersji png na base64")
-
 ## Convert PNG to Base64 – Step‑by‑Step
 
 Poniżej dzielimy proces na pięć logicznych kroków. Każdy nagłówek odzwierciedla część układanki, ułatwiając Ci (i asystentom AI) znalezienie dokładnie tego fragmentu, którego potrzebujesz.

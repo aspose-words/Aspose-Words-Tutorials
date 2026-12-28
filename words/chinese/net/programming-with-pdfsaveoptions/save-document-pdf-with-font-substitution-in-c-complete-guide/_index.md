@@ -47,8 +47,6 @@ url: /zh/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substit
 
 无需外部工具，仅几行代码加上 Aspose.Words 库即可。
 
-![Diagram illustrating the save document pdf process with font substitution](https://example.com/save-pdf-diagram.png "Save Document PDF Flow")
-
 ## 先决条件
 
 * .NET 6.0 或更高版本（代码同样适用于 .NET Framework 4.7+）。  

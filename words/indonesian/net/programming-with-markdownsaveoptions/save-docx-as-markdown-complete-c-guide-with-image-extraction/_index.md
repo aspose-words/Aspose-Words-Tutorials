@@ -234,5 +234,3 @@ Anda kini memiliki solusi kuat end‑to‑end untuk **save docx as markdown**, *
 Siap untuk langkah selanjutnya? Coba konversi batch file DOCX dalam loop, atau bereksperimen dengan flag `ExportImagesAsBase64` untuk menyematkan gambar langsung ke dalam Markdown – keduanya hanya beberapa baris saja.  
 
 Jika Anda menemukan panduan ini berguna, silakan bagikan, beri bintang pada repositori tempat Anda menyimpan potongan kode, atau tinggalkan komentar dengan penyesuaian Anda sendiri. Selamat coding!
-
-![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")

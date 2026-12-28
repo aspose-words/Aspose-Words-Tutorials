@@ -163,8 +163,6 @@ Zum Schluss schreiben wir die Arbeitsmappe in eine Datei, damit Sie die Diagramm
 
 ---
 
-![Java code creating a doughnut chart and inserting a pie chart](https://example.com/images/doughnut-pie-java.png "Beispiel für das Erstellen eines Donut‑Diagramms in Java")
-
 *Das Bild illustriert das endgültige Layout der Arbeitsmappe mit beiden Diagrammen nebeneinander.*
 
 ---

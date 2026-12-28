@@ -246,7 +246,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 ## Visuellt resultat
 
 Nedan är en skärmdump av den genererade PDF‑en (flytande form renderad som inline‑text).  
-![aspose word to pdf output example](https://example.com/images/aspose-word-to-pdf-output.png)
 
 *Bildens alt‑text innehåller huvudnyckelordet, vilket uppfyller SEO‑kraven.*
 

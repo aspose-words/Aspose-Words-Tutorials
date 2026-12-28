@@ -211,8 +211,6 @@ Chcete jít dál? Zkuste převádět tabulky, zachovávat poznámky pod čarou n
 
 ---
 
-![Convert docx to markdown flowchart](https://example.com/convert-docx-to-markdown.png "Diagram showing the convert docx to markdown process")
-
 *Alt text obrázku:* *diagram převodu docx na markdown ilustrující kroky načtení, nastavení možností a uložení.*
 
 ---

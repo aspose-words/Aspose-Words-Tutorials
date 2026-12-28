@@ -40,8 +40,6 @@ I den här handledningen går vi igenom allt du behöver för att omvandla ett W
 
 ---
 
-![Arbetsflödesdiagram som illustrerar konvertering av docx till pdf](https://example.com/convert-docx-to-pdf-workflow.png "arbetsflöde för konvertera docx till pdf")
-
 *Diagrammet ovan visualiserar den enkla steg‑för‑steg konverteringen från en DOCX‑fil till en PDF‑utdata.*
 
 ## Steg 1 – Installera Aspose.Words Low‑Code‑biblioteket

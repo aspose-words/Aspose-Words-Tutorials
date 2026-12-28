@@ -116,8 +116,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![创建矩形形状并添加阴影](https://example.com/images/rectangle-shadow.png){: .align-center alt="创建带阴影的矩形示例"}
-
 *上图展示了最终的 PDF 输出——一个淡蓝色矩形带有柔和的灰色外阴影，正如我们配置的那样。*
 
 ## 常见问题与变体

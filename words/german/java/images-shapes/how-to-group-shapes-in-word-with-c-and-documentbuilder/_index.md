@@ -194,8 +194,6 @@ Open `GroupedShapes.docx` in Microsoft Word:
 - Wenn Sie eine der Formen auswählen, werden beide hervorgehoben, was bestätigt, dass sie zur selben Gruppe gehören.  
 - Die Gruppe kann gezogen, in der Größe geändert oder als ein einzelnes Objekt formatiert werden.
 
-![Diagram of grouped rectangle and ellipse inside a Word document](https://example.com/grouped-shapes.png){: .center-image alt="Diagramm einer gruppierten Rechtecks- und Ellipsenform in einem Word‑Dokument"}
-
 *Der Screenshot veranschaulicht die endgültig gruppierten Formen.*
 
 ---

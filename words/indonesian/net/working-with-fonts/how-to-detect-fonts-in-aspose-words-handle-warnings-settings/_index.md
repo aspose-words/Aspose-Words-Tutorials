@@ -35,8 +35,6 @@ Dalam tutorial ini kami akan menunjukkan **cara mendeteksi font** menggunakan As
 
 Jika Anda sudah memiliki semua itu, bagus—mari kita mulai.
 
-![tangkapan layar cara mendeteksi font](https://example.com/detect-fonts.png "contoh output cara mendeteksi font")
-
 ## Cara Mendeteksi Font dengan Aspose.Words
 
 Langkah pertama adalah memberi tahu Aspose.Words bahwa Anda peduli dengan peristiwa substitusi font. Hal ini dilakukan dengan menyediakan callback peringatan khusus melalui **pengaturan font Aspose**. Callback menerima objek `WarningInfo` untuk setiap substitusi, memungkinkan Anda **mendeteksi font** pada waktu berjalan.

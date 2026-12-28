@@ -49,8 +49,6 @@ Voordat we beginnen, zorg ervoor dat je het volgende hebt:
 
 Als een van deze ontbreekt, pauzeer dan nu en stel ze in—anders krijg je later compilatiefouten.
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 > *Pro tip:* De gratis proefversie van Aspose.PDF bevat volledige functionaliteit, zodat je de volledige workflow kunt testen voordat je een licentie aanschaft.
 
 ## Stap 1 – Installeer Aspose.PDF via NuGet

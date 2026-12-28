@@ -254,5 +254,3 @@ Bước tiếp theo? Hãy thử thay thế `FontWarningHandler` bằng một log
 Có câu hỏi về trường hợp đặc biệt nào—như xử lý tính năng OpenType hoặc làm việc với tệp DOCX được mã hoá? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!  
 
 ---
-
-![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")

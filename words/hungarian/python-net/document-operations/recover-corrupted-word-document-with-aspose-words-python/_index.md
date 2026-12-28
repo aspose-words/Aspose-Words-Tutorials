@@ -66,8 +66,6 @@ Mielőtt belemerülnénk, győződj meg róla, hogy a következők rendelkezése
 
 Ennyi – nincs extra függőség, nincs rejtett eszköz. Készen állsz? Kezdjünk bele.
 
-![recover corrupted word document](https://example.com/images/recover-corrupted-word-document.png)
-
 ## Sérült Word-dokument helyreállítása – Lépésről‑lépésre útmutató
 
 ### 1. Aspose.Words for Python beállítása

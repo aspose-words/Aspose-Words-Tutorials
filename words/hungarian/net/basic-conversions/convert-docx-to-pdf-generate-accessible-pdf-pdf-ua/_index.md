@@ -41,8 +41,6 @@ Nincsenek külső eszközök, nincs bonyolult utófeldolgozás. A végére egy k
 
 ---
 
-![convert docx to pdf illustration](https://example.com/convert-docx-to-pdf.png "convert docx to pdf")
-
 ## Előfeltételek
 
 | Követelmény | Miért fontos |

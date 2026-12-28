@@ -61,8 +61,6 @@ Dans ce tutoriel, nous parcourrons une solution complète, prête à l’emploi,
 
 > **Conseil pro :** Si vous utilisez déjà Aspose.Words dans un pipeline plus large, vous pouvez insérer ce rappel sans toucher au reste de votre code.
 
-![Diagramme de mise en place du rappel](https://example.com/images/how-to-set-callback.png "comment définir un rappel")
-
 ## Prérequis
 
 - Python 3.8+ (l’exemple utilise des f‑strings, donc 3.6+ suffit).  

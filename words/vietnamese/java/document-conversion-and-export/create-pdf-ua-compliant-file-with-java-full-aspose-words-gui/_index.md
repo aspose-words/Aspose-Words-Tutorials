@@ -250,8 +250,6 @@ public class PdfUaDemo {
 }
 ```
 
-![ví dụ tạo tệp pdf/ua tuân thủ](https://example.com/images/pdfua-demo.png "ví dụ tạo tệp pdf/ua tuân thủ")
-
 *Ảnh chụp màn hình trên cho thấy giao diện IDE của chương trình đầy đủ đã sẵn sàng chạy.*
 
 ### Kết Quả Dự Kiến

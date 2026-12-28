@@ -70,8 +70,6 @@ url: /zh-hant/net/basic-conversions/convert-docx-to-pdf-c-complete-step-by-step-
 
 就是這樣——不需要 Office 安裝，不需要 COM interop，只要純粹的 C#。
 
-![使用 Aspose.Words 轉換 DOCX 為 PDF C# 的流程圖](https://example.com/convert-docx-to-pdf-csharp.png "convert docx to pdf c# 工作流程")
-
 *(alt text: convert docx to pdf c# 工作流程圖)*
 
 ## 步驟 1：透過 NuGet 安裝 Aspose.Words

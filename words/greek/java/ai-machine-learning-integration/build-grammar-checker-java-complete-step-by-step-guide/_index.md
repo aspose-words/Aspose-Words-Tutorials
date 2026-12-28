@@ -57,7 +57,6 @@ url: /el/java/ai-machine-learning-integration/build-grammar-checker-java-complet
 ---
 
 ## Διάγραμμα της Ροής Εργασίας
-![Διάγραμμα που δείχνει τη ροή εργασίας του build grammar checker java – φόρτωση εγγράφου Word, μεταβίβαση κειμένου σε προσαρμοσμένο πάροχο μοντέλου και αναφορά προβλημάτων γραμματικής](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

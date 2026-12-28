@@ -46,8 +46,6 @@ W tym samouczku przeprowadzimy Cię przez kompletny, działający przykład, kt�
 
 To wszystko — bez dodatkowych pakietów, bez skomplikowanych flag wiersza poleceń. Zanurzmy się.
 
-![Diagram przedstawiający przepływ od pliku DOCX do wyjść Markdown i TXT – workflow konwersji docx do markdown](https://example.com/convert-docx-workflow.png "convert docx to markdown workflow")
-
 ## Krok 1: Zainstaluj Aspose.Words for Python
 
 Na początek potrzebujesz biblioteki Aspose.Words. Otwórz terminal i uruchom:

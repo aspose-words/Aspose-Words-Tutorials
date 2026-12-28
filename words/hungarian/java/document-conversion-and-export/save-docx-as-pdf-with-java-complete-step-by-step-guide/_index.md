@@ -199,6 +199,4 @@ Következő lépés? Próbáld ki a `PdfSaveOptions` helyett az `ImageSaveOption
 
 Boldog kódolást, és nyugodtan írj kommentet, ha elakadsz! 
 
-![save docx as pdf output preview](https://example.com/images/save-docx-as-pdf.png "docx mentése pdf‑ként előnézet")
-
 ---

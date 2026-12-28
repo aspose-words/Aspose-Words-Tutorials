@@ -230,5 +230,3 @@ Mi a következő lépés? Próbáld ki a generált markdownt egy statikus webold
 Sikeres konvertálást, és nyugodtan hagyj megjegyzést, ha elakadsz! 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

@@ -198,5 +198,3 @@ Feel free to experiment—swap `LATEX` for `Unicode`, enable base‑64 image emb
 - If you need to go the other way—**convert word document markdown** back to `.docx`—check Aspose’s `LoadOptions` for markdown and the `Document.save` overload that writes to `docx`.
 
 Happy coding, and may your documentation always stay in sync!  
-
-![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")

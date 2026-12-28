@@ -168,8 +168,6 @@ for (File docx : folder.listFiles((d, name) -> name.endsWith(".docx"))) {
 
 ## Visual Summary
 
-![markdown を保存する例](https://example.com/markdown-save-diagram.png)
-
 *Alt text:* **markdown を保存する方法** フローダイアグラムは Word → Aspose.Words → Markdown に LaTeX 方程式と高解像度画像を示しています。
 
 ---

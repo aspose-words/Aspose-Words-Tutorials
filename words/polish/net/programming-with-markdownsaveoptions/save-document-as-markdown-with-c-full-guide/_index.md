@@ -238,5 +238,3 @@ Jeśli jesteś gotowy na kolejny krok, wypróbuj:
 * Dodawanie metadanych front‑matter dla generatorów stron statycznych, takich jak Hugo czy Jekyll.
 
 Miłego kodowania i niech Twój Markdown zawsze pozostaje schludny! 
-
-![Diagram przedstawiający przepływ od dokumentu źródłowego do Markdown z folderem zasobów – Zapisz dokument jako Markdown](https://example.com/placeholder-diagram.png "Diagram przepływu Zapisz dokument jako Markdown")

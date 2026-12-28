@@ -41,8 +41,6 @@ Bu rehberde, font‑değiştirme uyarılarını yakalayan, her parçanın neden 
 
 ---
 
-![Aspose font substitution tutorial diagram](https://example.com/images/font-substitution-diagram.png "Aspose font substitution tutorial diagram")
-
 ## Adım 1 – Değiştirmeleri Yakalamak İçin Bir Uyarı Geri Çağrısı Tanımlayın  
 
 Aspose.Words, istenen bir font bulunamadığında ilk yaptığı şey bir `WarningInfo` olayı tetiklemektir. `IWarningCallback` uygulayarak bu olayı kaydedebilir, ekrana yazdırabilir ya da isterseniz yüklemeyi iptal edebilirsiniz.

@@ -60,8 +60,6 @@ url: /zh/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warni
 
 就是这样——无需额外服务，也不需要晦涩的配置文件。如果你拥有上述三项，即可开始跟随教程。
 
-![加载字体示例图](https://example.com/how-to-load-fonts-diagram.png)
-
 *图片说明：加载字体示例图*
 
 ## 第一步：创建 Load Options 并启用自定义字体设置  

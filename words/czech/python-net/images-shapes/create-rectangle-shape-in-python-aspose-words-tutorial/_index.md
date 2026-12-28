@@ -211,8 +211,6 @@ Každé z těchto rozšíření staví na stejných základních konceptech: **p
 
 ### Náhled obrázku *(volitelné)*
 
-![Vytvoření obdélníkového tvaru se stínem v Pythonu](https://example.com/rectangle-shadow.png "Vytvoření obdélníkového tvaru se stínem v Pythonu")
-
 *Screenshot ukazuje finální PDF výstup se světle modrým obdélníkem a jemným vnějším stínem.*
 
 ---

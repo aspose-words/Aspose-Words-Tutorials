@@ -191,6 +191,4 @@ if __name__ == "__main__":
 
 ---
 
-![Αποθήκευση εγγράφου Word ως αρχείο TXT με εξαγωγή μαθηματικών LaTeX](https://example.com/images/save-doc-txt-latex.png "Εικόνα που δείχνει το αρχείο output.txt με εξισώσεις LaTeX μετά τη μετατροπή – αποθήκευση εγγράφου ως txt")
-
 ---

@@ -177,8 +177,6 @@ Nyisd meg az `output.docx`-et a Microsoft Wordben:
 * Egy vékony szürke keret veszi körül a diagramot.
 * Ha hozzáadtad a szétrobbanítási lépést, a szeletek kissé el vannak választva.
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="Word chart with shadow and gray border"}
-
 ## Gyakori kérdések és szél‑eset kezelése
 
 ### Mi van, ha a dokumentum több diagramot tartalmaz?

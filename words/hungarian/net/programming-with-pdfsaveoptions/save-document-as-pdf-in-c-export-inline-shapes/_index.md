@@ -207,8 +207,6 @@ A `WrapType` beállítása után futtasd ugyanazt a `doc.Save` hívást. Ez fino
 
 ## Vizuális áttekintés
 
-![Dokumentum mentése PDF folyamatábra, amely a betöltés → konfigurálás → mentés lépéseket mutatja](https://example.com/flowchart.png "Dokumentum mentése PDF folyamatábra")
-
 *Alt text:* **Save document as PDF flowchart** – bemutatja a háromlépéses folyamatot: DOCX betöltése, inline export konfigurálása és PDF-ként mentés.
 
 ## Következtetés

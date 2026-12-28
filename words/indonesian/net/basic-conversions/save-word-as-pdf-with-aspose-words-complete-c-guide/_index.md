@@ -229,5 +229,3 @@ Kami telah membahas semua yang Anda perlukan untuk **save Word as PDF** mengguna
 Cobalah, bereksperimenlah dengan pengaturan opsional, dan segera Anda akan mengonversi dokumen Word ke PDF yang dapat diakses secara massal—tanpa langkah manual. Jika Anda menemui kendala, tinjau FAQ di atas atau periksa dokumentasi Aspose.Words; perpustakaan ini dikelola dengan baik dan menyediakan banyak contoh.
 
 Selamat coding, semoga PDF Anda selalu dapat diakses! 🚀
-
-![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")

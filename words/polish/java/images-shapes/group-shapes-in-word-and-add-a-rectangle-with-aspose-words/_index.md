@@ -161,8 +161,6 @@ Na koniec zapisujemy dokument na dysku. Otwierając plik w Microsoft Word, zobac
 
 Po otwarciu `output.docx` zobaczysz prostokąt z wstawionym w nim obrazem. Kliknięcie kształtu zaznaczy zarówno prostokąt, jak i obraz, ponieważ są **zgrupowane**.
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *Tekst alternatywny obrazu:* *przykład grupowania kształtów w Wordzie* – dokument Word pokazujący zgrupowany prostokąt i obraz.
 
 ---

@@ -129,8 +129,6 @@ System.out.println("Recovered file saved as Recovered.docx");
 
 ## Visual Overview (Image)
 
-![展示 set recovery mode 流程的图示 – 从损坏文件到恢复的文档](https://example.com/images/recovery-flow.png "set recovery mode flow diagram")
-
 *alt 文本中明确包含了主要关键词，有助于搜索引擎和屏幕阅读器。*
 
 ---

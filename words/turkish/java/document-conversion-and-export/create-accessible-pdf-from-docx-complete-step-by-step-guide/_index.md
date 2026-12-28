@@ -81,8 +81,6 @@ Aspose.Words dışındaki harici kütüphanelere gerek yoktur ve kod Java 17+ 
 
 ## Aspose.Words ile Erişilebilir PDF Oluşturma – Genel Bakış
 
-![Diagram showing how to create accessible PDF from a DOCX file](https://example.com/images/create-accessible-pdf-diagram.png "Create accessible PDF workflow")
-
 Yukarıdaki görsel, uygulayacağımız dört adımlı iş akışını özetliyor. **compliance level**'ın belge yükleme ile kaydetme arasına yerleştirildiğine dikkat edin—bu, **how to set compliance**'ı doğru şekilde ayarlamanın kalbidir.
 
 ## Adım 1: DOCX Dosyasını Yükleyin

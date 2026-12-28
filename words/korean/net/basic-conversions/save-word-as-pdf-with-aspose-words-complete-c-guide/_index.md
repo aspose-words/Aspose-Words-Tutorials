@@ -228,5 +228,3 @@ Aspose.Words를 활용해 **Word를 PDF로 저장**하는 전체 과정을 살�
 한 번 직접 실행해 보고, 선택 옵션을 실험해 보세요. 그러면 수동 작업 없이도 대규모로 접근 가능한 PDF를 변환할 수 있게 됩니다. 문제가 발생하면 위 FAQ를 다시 확인하거나 Aspose.Words 공식 문서를 참고하세요. 라이브러리는 활발히 유지 관리되고 풍부한 샘플을 제공합니다.
 
 코딩을 즐기시고, 여러분의 PDF가 언제나 접근 가능하길 바랍니다! 🚀
-
-![save word as pdf example](https://example.com/images/save-word-as-pdf.png "DOCX가 접근 가능한 PDF로 변환된 스크린샷")

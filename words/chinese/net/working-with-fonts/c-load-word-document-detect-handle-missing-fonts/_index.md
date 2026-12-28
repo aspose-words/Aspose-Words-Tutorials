@@ -40,8 +40,6 @@ url: /zh/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts
 
 准备好了吗？让我们开始吧。
 
-![c# 加载 Word 文档 缺失字体检测](https://example.com/placeholder.png "c# 加载 Word 文档 – 检测缺失字体")
-
 ## 步骤 1：为字体替换警告设置 LoadOptions
 
 当您 **c# load word document** 时，Aspose.Words 会使用其内部的字体设置引擎。默认情况下，它会悄悄地用通用字体替换缺失的字体，从而隐藏问题。为了让引擎发出提示，我们创建一个 `LoadOptions` 实例并附加一个 `FontSettings` 对象。

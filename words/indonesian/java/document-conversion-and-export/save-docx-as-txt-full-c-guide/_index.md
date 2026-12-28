@@ -43,8 +43,6 @@ Dalam panduan ini kami akan membahas solusi bersih end‑to‑end yang tidak han
 
 Jika semua sudah siap, mari kita mulai.
 
-![Diagram alur konversi DOCX → TXT](https://example.com/convert-flow.png "Diagram yang menunjukkan konversi dari DOCX ke TXT")
-
 ## Simpan docx sebagai txt – Ikhtisar Cepat
 
 Secara garis besar proses terdiri dari empat langkah:

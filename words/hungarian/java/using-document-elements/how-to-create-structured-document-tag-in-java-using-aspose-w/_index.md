@@ -152,8 +152,6 @@ Nyissa meg az `output.docx`‑et a Microsoft Word‑ben. A következőket kell l
 * A *Content inside the tag.* szöveg a vezérlőn belül jelenik meg.
 * A vezérlő kiemelve lesz, ha engedélyezi a **Developer → Design Mode**‑t.
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="Diagram, amely egy egyszerű szöveges strukturált dokumentum címkét mutat egy Word‑fájlban"}
-
 Ha a vezérlő hiányzik, ellenőrizze, hogy a `insertStructuredDocumentTag`‑et **a** szöveg írása **előtt** hívták-e. A builder kurzorának a címke belsejében kell lennie, amikor szöveget ad hozzá.
 
 ## Teljes, futtatható példa

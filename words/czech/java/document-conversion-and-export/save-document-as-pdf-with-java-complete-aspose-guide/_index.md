@@ -202,5 +202,3 @@ Právě jsme vám ukázali, jak **save document as pdf** pomocí Aspose.Words pr
 Dále můžete prozkoumat funkce **aspose convert docx pdf**, jako je soulad s PDF/A, digitální podpisy nebo paralelní převod více dokumentů. Knihovna je bohatá — experimentujte s dalšími možnostmi a zjistěte, co nejlépe zapadá do vašeho workflow.
 
 Máte složitý scénář převodu nebo chybu, kterou se nedaří odstranit? Zanechte komentář a pojďme to společně vyřešit. Šťastné kódování a užívejte si nově vytvořených PDF!  
-
-![save document as pdf workflow diagram](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")

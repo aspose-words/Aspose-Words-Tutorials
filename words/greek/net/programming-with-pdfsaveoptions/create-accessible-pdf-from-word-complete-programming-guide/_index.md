@@ -294,8 +294,6 @@ namespace AccessiblePdfDemo
 
 Έχετε ερωτήσεις ή αντιμετωπίζετε κάποιο πρόβλημα; Αφήστε ένα σχόλιο παρακάτω και ας το λύσουμε μαζί. Καλό coding, και κρατήστε τα PDF φιλικά για όλους!
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 ## Τι Θα Μάθεις Στη Σειρά;
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

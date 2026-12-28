@@ -80,8 +80,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Neden önemli:* `pdf_a1a_compliance` bayrağı, etiketli bir PDF oluşturulmasını tetikler. Etiketler mantıksal okuma sırasını tanımlar, başlıkları taslak seviyelerine eşler ve resimlere alternatif metin atar—word to pdf erişilebilirliği için temel gereksinimler.
 
-![erişilebilirlikle docx'i pdf'e dışa aktar](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="erişilebilirlikle docx'i pdf'e dışa aktar"}
-
 ## Belgeyi erişilebilir bir PDF olarak kaydet
 
 Seçenekler yapılandırıldıktan sonra belgeyi kaydedebilirsiniz. Oluşan dosya, PDF/A ve PDF/UA spesifikasyonlarını karşılayan bir PDF/A‑1a‑uyumlu belge olacaktır.

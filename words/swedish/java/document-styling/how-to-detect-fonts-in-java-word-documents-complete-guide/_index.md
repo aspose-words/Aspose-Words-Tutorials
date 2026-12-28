@@ -130,8 +130,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 Det är **hur man läser varningar**‑delen i praktiken—varje rad visar dig det ursprungliga typsnittets namn och det reservtypsnitt som användes.
 
-![Skärmdump av hur man upptäcker typsnitt](https://example.com/images/font-warning-output.png "Konsolutskrift som visar hur man upptäcker typsnitt i Java")
-
 *Bildtext:* *Konsolutskrift som visar hur man upptäcker typsnitt i Java Word-dokument.*
 
 ---

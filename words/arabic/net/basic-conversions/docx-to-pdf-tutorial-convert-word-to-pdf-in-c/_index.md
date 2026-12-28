@@ -135,8 +135,6 @@ namespace DocxToPdfDemo
 
 يجب أن ترى تمثيل PDF مطابق للمستند الأصلي DOCX، مع الحفاظ على تنسيق النصوص، الصور، والجداول. هذا يؤكد أنك **قمت بتحويل word إلى pdf** بنجاح.
 
-![لقطة شاشة لملف PDF تم إنشاؤه من ملف DOCX – دليل docx إلى pdf](https://example.com/images/docx-to-pdf-output.png "نتيجة دليل docx إلى pdf")
-
 *نص بديل للصورة:* **دليل docx إلى pdf – معاينة ناتج PDF**
 
 ---

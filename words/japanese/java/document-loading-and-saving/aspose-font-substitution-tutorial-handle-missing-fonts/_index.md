@@ -37,8 +37,6 @@ url: /ja/java/document-loading-and-saving/aspose-font-substitution-tutorial-hand
 
 ---
 
-![Aspose フォント置換チュートリアル図](https://example.com/images/font-substitution-diagram.png "Aspose フォント置換チュートリアル図")
-
 ## 手順 1 – 置換を捕捉する Warning Callback を定義
 
 Aspose.Words が要求されたフォントを見つけられないとき、最初に発生するのが `WarningInfo` イベントです。`IWarningCallback` を実装すれば、ログに記録したり、表示したり、必要に応じてロード自体を中止したりできます。

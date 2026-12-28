@@ -128,8 +128,6 @@ Nu heb je een **recover broken word document** dat geopend kan worden in Microso
 
 ## Visueel overzicht (Afbeelding)
 
-![Diagram dat de set recovery mode‑stroom toont – van beschadigd bestand naar hersteld document](https://example.com/images/recovery-flow.png "set recovery mode stroomdiagram")
-
 *De alt‑tekst bevat expliciet het primaire sleutelwoord, wat zowel zoekmachines als schermlezers helpt.*
 
 ---

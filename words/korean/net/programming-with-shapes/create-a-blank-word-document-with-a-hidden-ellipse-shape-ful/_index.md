@@ -67,8 +67,6 @@ url: /ko/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-
 
 Aspose.Words 외에 추가 라이브러리는 필요하지 않으며, 코드는 버전 24.10 이상에서 동작합니다(`Hidden` 속성이 해당 릴리스에 도입됨). 시작해 봅시다.
 
-![빈 Word 문서 안에 숨겨진 타원의 다이어그램](https://example.com/hidden-ellipse.png "빈 Word 문서에 삽입된 숨겨진 타원 도형")
-
 ## 빈 Word 문서를 만들고 숨겨진 타원 도형 삽입하기
 
 첫 번째 단계는 완전히 새로운 문서를 생성하는 것입니다. `Document`는 빈 캔버스이고, `DocumentBuilder`는 그 위에 그리는 붓이라고 생각하면 됩니다.

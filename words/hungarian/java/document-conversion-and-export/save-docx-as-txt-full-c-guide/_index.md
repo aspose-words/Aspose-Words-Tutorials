@@ -44,8 +44,6 @@ Ebben az útmutatóban lépésről‑lépésre bemutatunk egy tiszta, vég‑tő
 
 Ha ezek megvannak, merüljünk el.
 
-![DOCX → TXT konverzió folyamatábrája](https://example.com/convert-flow.png "Diagram showing conversion from DOCX to TXT")
-
 ## Save docx as txt – Gyors áttekintés
 
 Magas szinten a folyamat négy lépésből áll:

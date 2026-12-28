@@ -50,8 +50,6 @@ Zaczniemy od wczytania dokumentu Word, a następnie skonfigurujemy **PdfSaveOpti
 
 Bez zewnętrznych narzędzi, tylko kilka linii kodu i biblioteka Aspose.Words.
 
-![Diagram ilustrujący proces save document pdf z podstawieniem czcionki](https://example.com/save-pdf-diagram.png "Przepływ zapisu dokumentu PDF")
-
 ## Wymagania wstępne
 
 * .NET 6.0 lub nowszy (kod działa również na .NET Framework 4.7+).  

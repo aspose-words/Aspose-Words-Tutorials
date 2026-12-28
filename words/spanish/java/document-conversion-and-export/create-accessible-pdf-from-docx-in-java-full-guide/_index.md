@@ -253,7 +253,6 @@ Ahora sabes **cómo guardar word como pdf** desde DOCX usando Java, y has visto 
 
 A continuación, quizás quieras explorar **guardar word como pdf** con fuentes personalizadas, o profundizar en **exportar docx a pdf** mientras preservas hipervínculos. De cualquier forma, el patrón sigue siendo el mismo: cargar, configurar, guardar. ¡Feliz codificación, y que tus PDFs siempre sean accesibles!
 
-![ejemplo de creación de pdf accesible](https://example.com/accessible-pdf.png "ejemplo de creación de pdf accesible")
 [ejemplo de creación de pdf accesible](https://example.com/accessible-pdf.png "ejemplo de creación de pdf accesible")
 
 ## Preguntas frecuentes

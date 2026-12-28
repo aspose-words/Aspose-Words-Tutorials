@@ -79,8 +79,6 @@ url: /th/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-addi
 
 > **Pro tip:** หากคุณยังไม่ได้ติดตั้ง Aspose.Words, ให้ดาวน์โหลด JAR ล่าสุดจาก Maven repository อย่างเป็นทางการ—บทแนะนำนี้ใช้เวอร์ชัน 23.12 ซึ่งรองรับ API ที่เกี่ยวกับเงาทั้งหมดที่เราจะใช้
 
-![โค้ด Java สร้างรูปทรง text box พร้อมเงา](https://example.com/images/shadow-textbox-java.png "โค้ด Java สร้างรูปทรง text box พร้อมเงา")
-
 *(ข้อความแทนภาพ: “Java code creating text box shape with shadow” – รวมคีย์เวิร์ดหลัก)*
 
 ## ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์ของคุณและนำเข้าขึ้นต่อ

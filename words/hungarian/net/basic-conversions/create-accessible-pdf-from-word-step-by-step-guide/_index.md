@@ -159,8 +159,6 @@ namespace AccessiblePdfDemo
 
 **A program futtatása** néhány állapotüzenetet ír ki, és `output.pdf`‑et hagy maga után. Nyissa meg bármely, hozzáférhetőségi ellenőrzést támogató PDF‑olvasóban, és láthatja, hogy a dokumentum helyesen van címkézve.
 
-![Create accessible PDF example](https://example.com/images/accessible-pdf.png "Screenshot showing a tagged PDF created with Aspose.Words – create accessible pdf")
-
 ## Szélhelyzetek és gyakori kérdések  
 
 ### Mi van, ha a DOCX‑nek nincs alternatív szövege a képekhez?  

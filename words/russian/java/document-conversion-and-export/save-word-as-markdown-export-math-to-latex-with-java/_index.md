@@ -190,8 +190,6 @@ public class MathToLatexMarkdown {
 
 ## Ожидаемый снимок вывода
 
-![сохранить word как markdown вывод с уравнениями LaTeX](https://example.com/images/markdown-latex-output.png "сохранить word как markdown вывод с уравнениями LaTeX")
-
 *На изображении показан фрагмент сгенерированного Markdown, где уравнение `\int_{a}^{b} f(x)\,dx` обёрнуто в `$$`.*
 
 ## Заключение

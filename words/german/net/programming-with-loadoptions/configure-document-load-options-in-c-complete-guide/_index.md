@@ -245,8 +245,6 @@ Absolut. Fügen Sie einfach `Password = "yourPassword"` zu `LoadOptions` hinzu, 
 
 ## Visuelle Übersicht
 
-![Diagramm, das den Ablauf von configure document load options zeigt](https://example.com/images/load-options-flow.png "Diagramm, das den Ablauf von configure document load options zeigt")
-
 *Das Bild veranschaulicht den Ablauf: callback → LoadOptions → Document‑Konstruktor → warning handling.*
 
 ## Fazit

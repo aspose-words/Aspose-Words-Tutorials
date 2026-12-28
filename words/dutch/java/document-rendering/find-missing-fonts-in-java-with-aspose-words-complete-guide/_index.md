@@ -69,8 +69,6 @@ In deze tutorial lopen we een real‑world voorbeeld door dat een DOCX laadt, wa
 
 Dat is alles. Geen extra libraries, geen complexe configuratie, alleen gewone Java en Aspose.
 
-![Diagram van ontbrekende lettertypen vinden](https://example.com/find-missing-fonts.png "Diagram van ontbrekende lettertypen vinden")
-
 *De afbeelding hierboven illustreert de stroom: laden → diagnostiek → waarschuwingen → output.*
 
 ## Stap 1: Bereid LoadOptions voor en specificeer het documentformaat

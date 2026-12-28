@@ -110,8 +110,6 @@ public class AddLeaderLinesDemo {
 
 Wywołanie `saveAsPng` jest opcjonalne, ale przydatne do weryfikacji wyniku wizualnego. Po uruchomieniu programu powinieneś zobaczyć obraz podobny do tego poniżej.
 
-![Add leader lines to pie chart](https://example.com/assets/pie-leader-lines.png "Add leader lines to pie chart – exploded slice with blue color and leader lines")
-
 *Rysunek: Wykres kołowy, w którym pierwszy wycinek jest wybuchnięty, niebieski i połączony z etykietą linią prowadzącą.*
 
 ## Dostosowywanie linii prowadzących (zaawansowane)

@@ -127,8 +127,6 @@ document.save("YOUR_DIRECTORY/output.pdf", pdf_options)
 * `output.md` – ไฟล์ Markdown ที่สะอาดพร้อมย่อหน้าว่างที่คงไว้และสมการ LaTeX  
 * `output.pdf` – PDF ที่เข้าถึงได้และสอดคล้องกับ PDF/UA พร้อมแท็กรูปทรงที่ลอยอยู่อย่างถูกต้อง
 
-![ภาพตัวอย่างเอกสารที่กู้คืนแสดงย่อหน้าว่างที่ถูกเก็บไว้และสมการ LaTeX](https://example.com/recovered-doc-preview.png "ภาพตัวอย่างเอกสารที่กู้คืน")
-
 ## Full script you can copy‑paste
 
 ด้านล่างเป็นโปรแกรมที่สมบูรณ์และสามารถรันได้ บันทึกเป็น `recover_docx.py` แล้วเรียกใช้ด้วย `python recover_docx.py`

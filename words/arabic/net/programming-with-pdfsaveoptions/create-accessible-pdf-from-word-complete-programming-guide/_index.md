@@ -293,8 +293,6 @@ namespace AccessiblePdfDemo
 
 هل لديك أسئلة أو تواجه عائقًا؟ اترك تعليقًا أدناه، ولنحل المشكلة معًا. برمجة سعيدة، واحرص على أن تكون ملفات PDF صديقة للجميع! 
 
-![مثال على إنشاء PDF قابل للوصول](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

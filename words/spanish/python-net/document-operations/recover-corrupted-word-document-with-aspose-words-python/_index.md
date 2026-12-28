@@ -65,8 +65,6 @@ Antes de sumergirnos, asegúrate de tener:
 
 Eso es todo—sin dependencias extra, sin herramientas obscuras. ¿Listo? Vamos a comenzar.
 
-![recover corrupted word document](https://example.com/images/recover-corrupted-word-document.png)
-
 ## Recuperar documento Word corrupto – Guía paso a paso
 
 ### 1. Configurar Aspose.Words for Python

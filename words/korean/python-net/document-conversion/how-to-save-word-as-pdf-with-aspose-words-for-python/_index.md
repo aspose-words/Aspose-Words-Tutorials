@@ -132,8 +132,6 @@ print(f"PDF saved to {output_path}")
 
 스크립트를 실행하면 지정한 디렉터리에 `out.pdf`가 생성됩니다. Adobe Reader, Chrome 등 어떤 뷰어에서 열어도 `shapes.docx`에 있던 내용이 동일하게 표시되며, 떠 있던 도형은 이제 인라인으로 렌더링됩니다.
 
-![PDF preview after save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Aspose.Words를 사용해 save word as pdf 결과를 보여주는 스크린샷"}
-
 ## 일반적인 엣지 케이스 처리
 
 ### 대용량 문서 또는 메모리 제한

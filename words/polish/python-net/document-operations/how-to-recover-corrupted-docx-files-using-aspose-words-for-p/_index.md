@@ -129,8 +129,6 @@ Po zakończeniu skryptu będziesz mieć:
 * `output.md` – czysty plik Markdown z zachowanymi pustymi akapitami i równaniami LaTeX.  
 * `output.pdf` – dostępny PDF, który spełnia standard PDF/UA i zawiera prawidłowo otagowane unoszące się elementy.
 
-![Podgląd odzyskanego dokumentu pokazujący zachowane puste akapity i równania LaTeX](https://example.com/recovered-doc-preview.png "Podgląd odzyskanego dokumentu")
-
 ## Pełny skrypt, który możesz skopiować‑wkleić
 
 Poniżej znajduje się kompletny, uruchamialny program. Zapisz go jako `recover_docx.py` i uruchom `python recover_docx.py`.

@@ -226,8 +226,6 @@ class Program
 
 **Résultat attendu :** Après l’exécution du programme, `Recovered.docx` s’ouvre dans Microsoft Word sans la boîte de dialogue d’erreur d’origine. Les parties trop endommagées sont simplement omises, mais le corps principal, les titres et la plupart des images restent intacts.
 
-![exemple de récupération de docx corrompu](https://example.com/images/recover-corrupted-docx.png "recover corrupted docx – comparaison visuelle avant/après")
-
 ## Conclusion
 
 Nous avons couvert tout ce dont vous avez besoin pour **recover corrupted docx** à l’aide d’Aspose.Words, de la configuration de `LoadOptions` à l’enregistrement sécurisé du **save recovered document**. Les points clés sont :

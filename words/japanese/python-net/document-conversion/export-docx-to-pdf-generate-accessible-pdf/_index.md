@@ -78,8 +78,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Why this matters:* `pdf_a1a_compliance` フラグにより、タグ付き PDF の作成がトリガーされます。タグは論理的な読み順を定義し、見出しをアウトラインレベルにマッピングし、画像に代替テキストを関連付けます—これは word to pdf accessibility の核心要件です。
 
-![アクセシビリティ対応で docx を pdf にエクスポート](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="アクセシビリティ対応で docx を pdf にエクスポート"}
-
 ## 文書をアクセシブルな PDF として保存
 
 オプションを設定したら、文書を保存できます。生成されるファイルは PDF/A‑1a に準拠した文書となり、PDF/A と PDF/UA の両方の仕様を満たします。

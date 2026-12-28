@@ -224,8 +224,6 @@ Na het aanpassen van de `WrapType`, voer je dezelfde `doc.Save`‑aanroep uit. D
 
 ## Visueel overzicht
 
-![Flowchart Document opslaan als PDF die laad → configureer → opslaan stappen toont](https://example.com/flowchart.png "Flowchart Document opslaan als PDF")
-
 *Alt‑tekst:* **Flowchart Document opslaan als PDF** – illustreert het drie‑stappen‑proces van het laden van een DOCX, het configureren van inline export, en het opslaan als PDF.
 
 ---

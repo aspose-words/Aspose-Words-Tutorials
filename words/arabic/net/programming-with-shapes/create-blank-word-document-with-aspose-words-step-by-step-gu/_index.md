@@ -192,8 +192,6 @@ rectangleShape.FillColor = Color.LightBlue;
 
 ## النتيجة البصرية
 
-![شكل مستطيل بظل رمادي في مستند Word – مثال add shadow word](https://example.com/placeholder-image.png "مثال add shadow word")
-
 *يتضمن نص بديل الصورة الكلمة الثانوية **add shadow word** لتلبية متطلبات SEO.*
 
 ---

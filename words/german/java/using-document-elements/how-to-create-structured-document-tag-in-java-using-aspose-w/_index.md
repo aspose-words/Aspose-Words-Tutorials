@@ -148,8 +148,6 @@ System.out.println("Document saved to: " + outputPath);
 * Den Text *Content inside the tag.* innerhalb des Steuerelements angezeigt.
 * Das Steuerelement wird hervorgehoben, wenn Sie **Developer → Design Mode** aktivieren.
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="Diagramm, das ein plain‑text structured document tag in einer Word‑Datei zeigt"}
-
 Falls das Steuerelement fehlt, überprüfen Sie, ob Sie `insertStructuredDocumentTag` **vor** dem Schreiben von Inhalt aufgerufen haben. Der Cursor des Builders muss sich innerhalb des Tags befinden, wenn Sie Text hinzufügen.
 
 ## Vollständiges, ausführbares Beispiel

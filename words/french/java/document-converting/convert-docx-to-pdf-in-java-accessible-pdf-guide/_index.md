@@ -213,5 +213,3 @@ Vous venez d'apprendre comment **convertir DOCX en PDF** en Java **et** **géné
 Rappelez‑vous, rendre les PDF accessibles n’est pas une tâche ponctuelle ; c’est une habitude que vous intégrerez à chaque pipeline d’exportation. Essayez, cassez quelques PDF, et voyez votre code devenir plus inclusif.
 
 *Bonne programmation, et gardez ces PDF conviviaux pour tout le monde * 
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

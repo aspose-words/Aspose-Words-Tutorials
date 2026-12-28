@@ -235,7 +235,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 
 ## Résultat visuel
 Voici une capture d'écran du PDF généré (forme flottante rendue comme texte en ligne).  
-![exemple de sortie aspose word to pdf](https://example.com/images/aspose-word-to-pdf-output.png)
 
 *Le texte alternatif de l'image contient le mot‑clé principal, répondant aux exigences SEO.*
 

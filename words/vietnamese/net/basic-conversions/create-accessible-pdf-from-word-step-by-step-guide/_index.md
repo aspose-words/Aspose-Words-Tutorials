@@ -158,8 +158,6 @@ namespace AccessiblePdfDemo
 
 **Chạy chương trình** sẽ in ra một vài dòng trạng thái và tạo ra `output.pdf`. Mở nó trong bất kỳ trình đọc PDF nào hỗ trợ kiểm tra khả năng truy cập, và bạn sẽ thấy tài liệu đã được gắn thẻ đúng cách.
 
-![Create accessible PDF example](https://example.com/images/accessible-pdf.png "Screenshot showing a tagged PDF created with Aspose.Words – create accessible pdf")
-
 ## Trường Hợp Đặc Biệt & Câu Hỏi Thường Gặp  
 
 ### Nếu DOCX của tôi không có văn bản thay thế cho hình ảnh thì sao?  

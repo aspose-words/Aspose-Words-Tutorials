@@ -199,8 +199,6 @@ Evet. Aspose.Words çapraz platformdur; aynı kod .NET Core, .NET 5+ ve .NET
 
 ## Görsel Sonuç
 
-![Word belgesinde gri gölgeli dikdörtgen şekil – add shadow word örneği](https://example.com/placeholder-image.png "add shadow word örneği")
-
 *Görsel alt metni, SEO'yu karşılamak için ikincil anahtar kelime **add shadow word** içerir.*
 
 ---

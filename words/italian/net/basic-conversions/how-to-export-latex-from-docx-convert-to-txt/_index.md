@@ -30,8 +30,6 @@ In questo tutorial vedremo un esempio C# completo, pronto‑all'uso, che fa esat
 
 > **Consiglio:** Lo stesso approccio funziona con .NET 6+ e .NET Framework 4.7+. Assicurati solo di aver referenziato l'ultima versione del pacchetto NuGet Aspose.Words.
 
-![How to export LaTeX from DOCX example](https://example.com/images/export-latex-docx.png "How to export LaTeX from DOCX")
-
 ## Cosa imparerai
 
 - Caricare programmaticamente un file *.docx*.  

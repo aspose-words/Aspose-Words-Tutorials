@@ -294,8 +294,6 @@ Vad blir nästa? Prova att lägga till anpassad metadata, experimentera med olik
 
 Har du frågor eller stöter på problem? Lämna en kommentar nedan, så felsöker vi tillsammans. Lycka till med kodandet, och håll PDF:erna vänliga för alla! 
 
-![Skapa tillgänglig PDF‑exempel](https://example.com/images/create-accessible-pdf.png "Skapa tillgänglig PDF‑exempel")
-
 ## Vad bör du lära dig härnäst?
 
 - [Skapa tillgänglig PDF från Word – Komplett guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

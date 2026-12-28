@@ -80,8 +80,6 @@ url: /ar/java/document-conversion-and-export/create-accessible-pdf-from-docx-com
 
 ## إنشاء PDF يمكن الوصول إليه باستخدام Aspose.Words – نظرة عامة
 
-![مخطط يوضح كيفية إنشاء PDF يمكن الوصول إليه من ملف DOCX](https://example.com/images/create-accessible-pdf-diagram.png "سير عمل إنشاء PDF يمكن الوصول إليه")
-
 الصورة أعلاه توضح سير العمل المكوّن من أربع خطوات سننفذه. لاحظ كيف أن **compliance level** يقع بين تحميل المستند وحفظه — هذا هو جوهر **how to set compliance** بشكل صحيح.
 
 ## الخطوة 1: تحميل ملف DOCX

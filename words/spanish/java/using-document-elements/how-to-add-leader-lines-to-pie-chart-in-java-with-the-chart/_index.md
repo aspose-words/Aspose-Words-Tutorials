@@ -110,8 +110,6 @@ public class AddLeaderLinesDemo {
 
 La llamada `saveAsPng` es opcional pero útil para verificar el resultado visual. Después de ejecutar el programa, deberías ver una imagen similar a la que se muestra a continuación.
 
-![Agregar líneas guía al gráfico circular](https://example.com/assets/pie-leader-lines.png "Agregar líneas guía al gráfico circular – porción explotada con color azul y líneas guía")
-
 *Figura: Un gráfico circular donde la primera porción está explotada, coloreada en azul y conectada a su etiqueta mediante una línea guía.*
 
 ## Personalizando líneas guía (avanzado)

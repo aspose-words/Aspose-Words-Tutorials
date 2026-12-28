@@ -227,8 +227,6 @@ Nếu bạn muốn khám phá các chủ đề liên quan, hãy xem:
 
 Hãy thử, điều chỉnh các tùy chọn, và để mã thực hiện công việc nặng. Chúc lập trình vui vẻ, và hy vọng các công thức của bạn luôn hiển thị hoàn hảo trong LaTeX!
 
-![Sơ đồ minh họa luồng từ tài liệu Word → Aspose.Words → xuất LaTeX → tệp văn bản thuần](https://example.com/diagram-export-math.png "Cách xuất công thức toán từ Word sang LaTeX")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh cùng với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

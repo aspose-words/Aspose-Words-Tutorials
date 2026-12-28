@@ -203,8 +203,6 @@ Ez figyelmeztetéseket ír ki, például „Failed to load image part X – skip
 
 Alább egy egyszerű folyamatábra, amely a helyreállítási folyamatot szemlélteti.  
 
-![sérült docx helyreállítási munkafolyamat diagramja](https://example.com/images/recover-corrupted-docx.png "Diagram a sérült docx helyreállítási lépéseiről")
-
 *Alt szöveg:* **sérült docx** helyreállítási munkafolyamat diagram, amely bemutatja a betöltési opciókat, a helyreállítási módot és az ellenőrzési lépéseket.
 
 ---

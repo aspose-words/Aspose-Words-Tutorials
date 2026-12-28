@@ -62,8 +62,6 @@ url: /ru/python/content-extraction-and-manipulation/how-to-set-callback-for-expo
 
 ---
 
-![How to set callback diagram](https://example.com/images/how-to-set-callback.png "how to set callback")
-
 ## Требования
 
 - Python 3.8+ (пример использует f‑строки, поэтому подойдёт 3.6+).  

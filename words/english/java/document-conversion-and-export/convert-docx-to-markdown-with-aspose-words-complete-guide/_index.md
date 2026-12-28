@@ -74,8 +74,6 @@ You’ll need three things before you start: .NET 6.0 (or later), the Aspose.W
 - A sample `input.docx` with regular text **and** at least one Office Math equation
 - Your preferred IDE (Visual Studio, Rider, VS Code, etc.)
 
-![Convert docx to markdown example](https://example.com/convert-docx-to-markdown.png "Convert docx to markdown example")
-
 *Image alt text: "Convert docx to markdown example showing code and output file"*  
 
 ## Step 1: Load the DOCX file

@@ -256,5 +256,3 @@ Prossimi passi? Prova a sostituire `FontWarningHandler` con un logger che scrive
 Hai domande su un caso limite particolare—come gestire le funzionalità OpenType o i file DOCX criptati? Lascia un commento qui sotto, e buona programmazione!  
 
 ---
-
-![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")

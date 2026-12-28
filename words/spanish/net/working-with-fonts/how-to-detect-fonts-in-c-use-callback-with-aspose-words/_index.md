@@ -41,8 +41,6 @@ Al final, podrás **detectar fuentes** automáticamente en cualquier archivo DOC
 
 ---
 
-![Cómo detectar fuentes en un documento Word usando el callback de advertencia de Aspose.Words](https://example.com/images/detect-fonts.png "cómo detectar fuentes en un documento Word")
-
 ## Lo que necesitarás
 
 * **.NET 6.0** o posterior (el ejemplo también compila con .NET Framework 4.6+).  

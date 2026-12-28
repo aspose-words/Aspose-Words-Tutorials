@@ -47,8 +47,6 @@ Keine zusätzlichen Frameworks sind nötig – nur reines Java und das Aspose.Wo
 
 ---
 
-![Diagramm, das zeigt, wie man Schriftarten in Java mit Aspose.Words handhabt](https://example.com/handle-fonts-diagram.png "Diagramm, wie man Schriftarten handhabt")
-
 *Bild‑Alt‑Text: Diagramm, wie man Schriftarten handhabt*
 
 ---

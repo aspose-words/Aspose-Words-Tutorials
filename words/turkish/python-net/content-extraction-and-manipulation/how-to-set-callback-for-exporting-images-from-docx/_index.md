@@ -64,8 +64,6 @@ Bu öğreticide, “callback'i nasıl ayarlayacağınız” sorusuna yanıt vere
 
 ---
 
-![Geri çağrıyı ayarlama diyagramı](https://example.com/images/how-to-set-callback.png "geri çağrıyı ayarla")
-
 ## Ön Koşullar
 
 - Python 3.8+ (örnek f‑string kullandığı için 3.6+ yeterlidir).  

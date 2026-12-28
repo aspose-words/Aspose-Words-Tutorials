@@ -38,8 +38,6 @@ url: /ja/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-u
 
 ---
 
-![DOCX を PDF に変換するイラスト](https://example.com/convert-docx-to-pdf.png "DOCX を PDF に変換")
-
 ## 前提条件
 
 | 要件 | 重要な理由 |

@@ -31,8 +31,6 @@ url: /zh/java/document-conversion-and-export/save-document-as-txt-convert-docx-t
 
 ---
 
-![save document as txt workflow](https://example.com/placeholder-image.png "Diagram illustrating the save document as txt process")
-
 *Alt text: 展示加载、选项配置和保存步骤的保存文档为 txt 工作流图。*
 
 ## 你需要的准备

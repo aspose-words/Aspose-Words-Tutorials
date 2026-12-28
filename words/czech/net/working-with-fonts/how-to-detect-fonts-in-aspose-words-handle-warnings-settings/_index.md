@@ -35,8 +35,6 @@ V tomto tutoriálu si projdeme **jak detekovat písma** pomocí Aspose.Words, uk
 
 Pokud už máte vše připravené, skvělé – pojďme na to.
 
-![snímek obrazovky detekce písem](https://example.com/detect-fonts.png "příklad výstupu detekce písem")
-
 ## Jak detekovat písma pomocí Aspose.Words
 
 Prvním krokem je říci Aspose.Words, že vás zajímají události substituce písem. To se provede poskytnutím vlastního callbacku pro varování přes **Aspose nastavení písem**. Callback dostane objekt `WarningInfo` pro každou substituci, což vám umožní **detekovat písma** za běhu.

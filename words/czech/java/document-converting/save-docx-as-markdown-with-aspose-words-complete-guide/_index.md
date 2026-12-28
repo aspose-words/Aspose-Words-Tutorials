@@ -199,5 +199,3 @@ Neváhejte experimentovat — vyměňte `LATEX` za `Unicode`, povolte vklád
 - Pokud potřebujete jít opačným směrem — **převést markdown dokument Wordu** zpět do `.docx` — prozkoumejte `LoadOptions` pro markdown a přetížení `Document.save`, které zapisuje do `docx`.
 
 Šťastné kódování a ať je vaše dokumentace vždy synchronizovaná!  
-
-![Příklad uložení docx jako markdown](https://example.com/images/save-docx-as-markdown.png "Ilustrace převodu souboru Word do markdownu")

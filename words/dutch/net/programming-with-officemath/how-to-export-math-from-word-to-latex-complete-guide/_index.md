@@ -245,8 +245,6 @@ Als je nieuwsgierig bent naar gerelateerde onderwerpen, overweeg dan:
 
 Probeer het, pas de opties aan, en laat de code het zware werk doen. Veel programmeerplezier, en moge je vergelijkingen altijd perfect renderen in LaTeX! 
 
-![Diagram die de stroom van Word document → Aspose.Words → LaTeX export → platte‑tekstbestand illustreert](https://example.com/diagram-export-math.png "Hoe wiskunde exporteren vanuit Word naar LaTeX")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

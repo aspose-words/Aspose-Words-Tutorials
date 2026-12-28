@@ -211,5 +211,3 @@ Chúng tôi đã trình bày **cách xuất latex** từ một tài liệu Word 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp pipeline này với một công việc CI/CD giám sát repository Git để phát hiện các tệp `.docx` mới, chuyển đổi chúng ngay lập tức, và xuất bản Markdown kết quả lên một trình tạo site tĩnh. Bạn cũng sẽ khám phá cách **lưu tài liệu dưới dạng markdown** trong các môi trường khác nhau (Docker, Azure Functions, v.v.).
 
 Nếu bạn gặp bất kỳ vấn đề nào—như công thức bị thiếu hoặc kích thước hình ảnh không như mong đợi—hãy quay lại phần mẹo hoặc để lại bình luận bên dưới. Chúc bạn chuyển đổi vui vẻ!
-
-![Sơ đồ mô tả luồng chuyển đổi từ DOCX sang Markdown với xuất LaTeX – cách xuất latex](https://example.com/convert-flow.png "Sơ đồ minh họa cách xuất latex khi chuyển DOCX sang Markdown")

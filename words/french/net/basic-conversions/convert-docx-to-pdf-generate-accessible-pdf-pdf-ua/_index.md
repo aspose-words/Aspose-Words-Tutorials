@@ -40,8 +40,6 @@ Pas d'outils externes, pas de post‑traitement compliqué. À la fin, vous disp
 
 ---
 
-![convert docx to pdf illustration](https://example.com/convert-docx-to-pdf.png "convert docx to pdf")
-
 ## Prérequis
 
 | Requirement | Why it matters |

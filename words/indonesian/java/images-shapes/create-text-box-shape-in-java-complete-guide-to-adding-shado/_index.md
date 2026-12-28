@@ -82,8 +82,6 @@ Dalam tutorial ini kami akan membahas seluruh proses—dari membuat bentuk hingg
 
 ---
 
-![Kode Java yang membuat bentuk kotak teks dengan bayangan](https://example.com/images/shadow-textbox-java.png "Kode Java yang membuat bentuk kotak teks dengan bayangan")
-
 *(Teks alt gambar: “Kode Java yang membuat bentuk kotak teks dengan bayangan” – includes primary keyword)*
 
 ## Langkah 1: Siapkan Proyek Anda dan Impor Dependensi

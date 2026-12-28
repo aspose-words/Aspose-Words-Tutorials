@@ -133,8 +133,6 @@ Agora você tem um **recover broken word document** que pode ser aberto no Micro
 
 ## Visão Geral Visual (Imagem)
 
-![Diagrama mostrando o fluxo de set recovery mode – do arquivo corrompido ao documento recuperado](https://example.com/images/recovery-flow.png "diagrama do fluxo de set recovery mode")
-
 *O texto alternativo contém explicitamente a palavra‑chave principal, ajudando tanto os mecanismos de busca quanto os leitores de tela.*
 
 ---

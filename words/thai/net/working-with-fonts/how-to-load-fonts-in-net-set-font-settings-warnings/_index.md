@@ -62,8 +62,6 @@ url: /th/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warni
 
 เท่านี้—ไม่มีบริการเสริม, ไม่มีไฟล์ config ที่ซับซ้อน. หากคุณมีสามอย่างนี้แล้ว คุณพร้อมตามขั้นตอนต่อไป
 
-![how to load fonts example diagram](https://example.com/how-to-load-fonts-diagram.png)
-
 *Image alt text: how to load fonts example diagram*
 
 ## ขั้นตอนที่ 1: สร้าง Load Options และเปิดใช้การตั้งค่าฟอนต์แบบกำหนดเอง  

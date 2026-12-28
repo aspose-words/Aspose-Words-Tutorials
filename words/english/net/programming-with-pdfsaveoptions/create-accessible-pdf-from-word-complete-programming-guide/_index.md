@@ -294,8 +294,6 @@ What’s next? Try adding custom metadata, experimenting with different language
 
 Got questions or run into a snag? Drop a comment below, and let’s troubleshoot together. Happy coding, and keep those PDFs friendly for everyone! 
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 ## What Should You Learn Next?
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

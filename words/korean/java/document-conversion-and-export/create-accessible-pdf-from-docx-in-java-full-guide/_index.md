@@ -233,7 +233,6 @@ doc.save("output.pdf", SaveFormat.PDF);
 
 다음으로는 사용자 정의 폰트를 사용한 **save word as pdf**를 탐색하거나, 하이퍼링크를 유지하면서 **export docx to pdf**에 도전해 볼 수 있습니다. 어느 쪽이든 패턴은 동일합니다: 로드 → 구성 → 저장. 즐거운 코딩 되시고, 여러분의 PDF가 언제나 접근 가능하길 바랍니다!
 
-![접근 가능한 PDF 예시](https://example.com/accessible-pdf.png "접근 가능한 PDF 예시")
 [접근 가능한 PDF 예시](https://example.com/accessible-pdf.png "접근 가능한 PDF 예시")
 
 ## 자주 묻는 질문

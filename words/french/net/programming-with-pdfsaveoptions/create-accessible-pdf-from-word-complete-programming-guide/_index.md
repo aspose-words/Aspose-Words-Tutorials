@@ -294,8 +294,6 @@ Et ensuite ? Essayez d’ajouter des métadonnées personnalisées, d’expér
 
 Des questions ou un problème ? Laissez un commentaire ci‑dessous, et résolvons‑le ensemble. Bon codage, et gardez ces PDF conviviaux pour tout le monde ! 
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 - [Créer un PDF accessible à partir de Word – Guide complet](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

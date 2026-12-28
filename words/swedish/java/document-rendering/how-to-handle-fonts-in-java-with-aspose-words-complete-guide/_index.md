@@ -43,8 +43,6 @@ I den här handledningen går vi igenom ett verkligt exempel som visar **hur man
 
 Inga ytterligare ramverk behövs—bara ren Java och Aspose.Words‑JAR‑filen.
 
-![Diagram som visar hur man hanterar teckensnitt i Java med Aspose.Words](https://example.com/handle-fonts-diagram.png "diagram hur man hanterar teckensnitt")
-
 *Bildtext: diagram hur man hanterar teckensnitt*
 
 ## Steg 1 – Ställ in en varnings‑callback (kärnan i **hur man hanterar teckensnitt**)

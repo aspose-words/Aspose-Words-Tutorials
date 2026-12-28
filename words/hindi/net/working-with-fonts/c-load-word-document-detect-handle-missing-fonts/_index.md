@@ -43,8 +43,6 @@ url: /hi/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts
 
 Ready? चलिए शुरू करते हैं।
 
-![c# load word document फ़ॉन्ट की कमी का पता लगाना](https://example.com/placeholder.png "c# load word document – फ़ॉन्ट की कमी का पता लगाएँ")
-
 ## Step 1: फ़ॉन्ट सब्स्टिट्यूशन चेतावनियों के लिए LoadOptions सेट अप करें
 
 जब आप **c# load word document** करते हैं, तो Aspose.Words अपने आंतरिक फ़ॉन्ट‑सेटिंग्स इंजन का उपयोग करता है। डिफ़ॉल्ट रूप से यह चुपचाप अनुपलब्ध फ़ॉन्ट को सामान्य फ़ॉन्ट से बदल देता है, जिससे समस्याएँ छिप सकती हैं। इंजन को आवाज़ देने के लिए, हम एक `LoadOptions` इंस्टेंस बनाते हैं और उसमें एक `FontSettings` ऑब्जेक्ट अटैच करते हैं।

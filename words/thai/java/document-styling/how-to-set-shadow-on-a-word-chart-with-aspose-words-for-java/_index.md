@@ -175,8 +175,6 @@ Aspose.Words มีเมธอด `setShadow(boolean)` ในคลาส `Char
 * ขอบสีเทาแถบบางล้อมรอบแผนภูมิ
 * หากคุณเพิ่มขั้นตอนการแยกชิ้นส่วน ชิ้นส่วนจะแยกออกเล็กน้อย
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="แผนภูมิ Word พร้อมเงาและขอบสีเทา"}
-
 ## คำถามทั่วไปและการจัดการกรณีขอบ
 
 ### ถ้าเอกสารมีหลายแผนภูมิล่ะ?

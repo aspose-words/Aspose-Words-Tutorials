@@ -188,6 +188,4 @@ if __name__ == "__main__":
 
 ---
 
-![Word 文書を TXT ファイルに保存し、LaTeX 数式をエクスポートする様子](https://example.com/images/save-doc-txt-latex.png "変換後の output.txt に LaTeX 数式が含まれている画像 – ドキュメントを txt として保存")
-
 ---

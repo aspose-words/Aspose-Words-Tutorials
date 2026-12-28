@@ -244,5 +244,3 @@ Volgende stappen? Probeer de `FontWarningHandler` te vervangen door een logger d
 Heb je vragen over een specifiek randgeval—zoals het omgaan met OpenType‑features of versleutelde DOCX‑bestanden? Laat een reactie achter hieronder, en happy coding!  
 
 ---
-
-![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")

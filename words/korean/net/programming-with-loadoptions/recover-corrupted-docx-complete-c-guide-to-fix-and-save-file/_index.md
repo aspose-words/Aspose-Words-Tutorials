@@ -225,8 +225,6 @@ class Program
 
 **예상 결과:** 프로그램을 실행하면 `Recovered.docx`가 Microsoft Word에서 원본 오류 대화상자 없이 열립니다. 너무 손상된 부분은 제외되지만 본문, 제목, 대부분의 이미지는 그대로 유지됩니다.
 
-![손상된 docx 복구 예시](https://example.com/images/recover-corrupted-docx.png "recover corrupted docx – visual before/after comparison")
-
 ## Conclusion
 
 우리는 Aspose.Words를 사용해 `LoadOptions` 설정부터 안전하게 **save recovered document**까지 **recover corrupted docx** 파일을 복구하는 모든 과정을 다루었습니다. 핵심 포인트는 다음과 같습니다:

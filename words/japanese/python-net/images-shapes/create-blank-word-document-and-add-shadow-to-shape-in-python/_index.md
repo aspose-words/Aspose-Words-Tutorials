@@ -130,8 +130,6 @@ print(f"Document saved to {output_path}")
 
 *ShadowShape.docx* を開くと、5 pt のオフセットで半透明の柔らかい影が付いた長方形が表示された空白ページが見えるはずです。
 
-![Result of create blank word document with a shape featuring a shadow effect](https://example.com/placeholder-image.png){: .center-image alt="影効果を持つ図形付きの空白Word文書の結果"}
-
 *上の画像は最終出力を示しています：影が適用された長方形図形です。*
 
 ## 完全に実行可能なサンプル

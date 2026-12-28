@@ -198,5 +198,3 @@ A: 네, 각 스레드마다 별도의 `Document` 인스턴스를 생성하면 �
 - 반대로 **convert word document markdown**을 `.docx`로 되돌려야 한다면, Aspose의 markdown용 `LoadOptions`와 `Document.save`의 `docx` 쓰기 오버로드를 확인하세요.
 
 코딩을 즐기시고, 문서가 언제나 동기화되길 바랍니다!  
-
-![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")

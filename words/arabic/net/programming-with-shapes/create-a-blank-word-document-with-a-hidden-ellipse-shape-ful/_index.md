@@ -67,8 +67,6 @@ url: /ar/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-
 
 لا توجد مكتبات خارجية مطلوبة بخلاف Aspose.Words، والكود يعمل مع الإصدار 24.10 أو أحدث (تم تقديم خاصية `Hidden` في ذلك الإصدار). لنبدأ.
 
-![مخطط لإهليلج مخفي داخل مستند Word فارغ](https://example.com/hidden-ellipse.png "شكل إهليلج مخفي تم إدراجه في مستند Word فارغ")
-
 ## إنشاء مستند Word فارغ وإدراج شكل إهليلجي مخفي
 
 الخطوة الأولى هي إنشاء مستند جديد تماماً. فكر في `Document` كقماش فارغ؛ `DocumentBuilder` هو فرشاتك.

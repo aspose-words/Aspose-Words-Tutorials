@@ -176,8 +176,6 @@ mvn compile exec:java -Dexec.mainClass="com.example.markdown.WordToMarkdownConve
 
 该行证明我们已成功**extract images from docx**并为每个图片**generate unique image name**。
 
-![展示 convert word to markdown 过程的示意图](https://example.com/convert-word-to-markdown-diagram.png "convert word to markdown 过程")
-
 *上图可视化了流程：加载 DOCX → 拦截资源 → 重命名 → 保存 Markdown。*
 
 ## 步骤 4：处理常见边缘情况

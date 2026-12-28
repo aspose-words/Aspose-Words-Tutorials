@@ -32,8 +32,6 @@ Bu öğreticide Aspose.Words for .NET kullanarak **convert docx to txt** işlemi
 
 > **Quick preview:** bir `.docx` yükleyeceğiz, Aspose'a Office Math'i LaTeX olarak dışa aktarmasını söyleyeceğiz ve sonucu bir `.txt` dosyasına yazacağız—hepsi üç kısa kod satırında.
 
-![belgeyi txt olarak kaydet iş akışı](https://example.com/placeholder-image.png "Belgeyi txt olarak kaydetme sürecini gösteren diyagram")
-
 *Alt metin: belgeyi txt olarak kaydet iş akışı diyagramı, yükleme, seçenek yapılandırması ve kaydetme adımlarını gösterir.*
 
 ## Gerekenler

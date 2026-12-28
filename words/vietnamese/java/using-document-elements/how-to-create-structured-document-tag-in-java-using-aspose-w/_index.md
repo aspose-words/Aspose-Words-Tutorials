@@ -149,8 +149,6 @@ Mở `output.docx` trong Microsoft Word. Bạn sẽ thấy:
 * Văn bản *Content inside the tag.* hiển thị bên trong control.
 * Control được làm nổi bật khi bạn bật **Developer → Design Mode**.
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="Sơ đồ hiển thị một plain‑text structured document tag trong tệp Word"}
-
 Nếu control không xuất hiện, hãy kiểm tra lại rằng bạn đã gọi `insertStructuredDocumentTag` **trước** khi ghi bất kỳ nội dung nào. Con trỏ của builder phải nằm trong tag khi bạn thêm văn bản.
 
 ## Full, runnable example

@@ -34,8 +34,6 @@ url: /ru/java/document-conversion-and-export/save-document-as-txt-convert-docx-t
 
 ---
 
-![рабочий процесс сохранения документа как txt](https://example.com/placeholder-image.png "Диаграмма, иллюстрирующая процесс сохранения документа как txt")
-
 *Alt text: диаграмма рабочего процесса сохранения документа как txt, показывающая загрузку, настройку параметров и шаги сохранения.*
 
 ## Что понадобится

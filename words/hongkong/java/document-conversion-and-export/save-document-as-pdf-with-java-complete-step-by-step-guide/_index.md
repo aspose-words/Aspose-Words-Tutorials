@@ -201,6 +201,4 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 
 ---
 
-![將文件另存為 PDF 範例](https://example.com/images/save-document-as-pdf.png "示意圖：將 Word 檔案另存為 PDF")
-
 ---

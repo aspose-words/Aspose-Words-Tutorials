@@ -211,8 +211,6 @@ Klaar om verder te gaan? Probeer tabellen te converteren, voetnoten te behouden,
 
 ---
 
-![Convert docx to markdown flowchart](https://example.com/convert-docx-to-markdown.png "Diagram showing the convert docx to markdown process")
-
 *Afbeeldings‑alt‑tekst:* *convert docx to markdown flowchart die het laden, instellen van opties en opslaan illustreert.*
 
 ---

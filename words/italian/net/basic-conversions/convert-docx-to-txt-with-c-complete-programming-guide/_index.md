@@ -230,8 +230,6 @@ Sentiti libero di sperimentare—cambia la codifica, attiva/disattiva `PreserveT
 
 ---
 
-![Diagramma che mostra il flusso dall'input DOCX all'output TXT con equazioni LaTeX – processo di conversione docx in txt](https://example.com/convert-docx-to-txt-diagram.png "flusso di lavoro di conversione docx in txt")
-
 *Testo alternativo dell'immagine:* **diagramma del flusso di conversione docx in txt** – illustra il caricamento di un DOCX, la configurazione di `TxtSaveOptions` e il salvataggio come testo semplice con equazioni LaTeX.
 
 ## Cosa dovresti imparare dopo?

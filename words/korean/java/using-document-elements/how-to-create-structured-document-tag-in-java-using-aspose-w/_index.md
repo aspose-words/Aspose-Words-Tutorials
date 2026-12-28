@@ -148,8 +148,6 @@ Microsoft Word에서 `output.docx` 를 엽니다. 다음과 같이 표시되어�
 * 태그 안에 *Content inside the tag.* 라는 텍스트가 표시됩니다.
 * **Developer → Design Mode** 를 활성화하면 컨트롤이 강조 표시됩니다.
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="Diagram showing a plain‑text structured document tag in a Word file"}
-
 컨트롤이 보이지 않으면 `insertStructuredDocumentTag` 를 **텍스트를 쓰기 전에** 호출했는지 다시 확인하세요. Builder 커서는 텍스트를 추가할 때 태그 내부에 있어야 합니다.
 
 ## 전체 실행 가능한 예제

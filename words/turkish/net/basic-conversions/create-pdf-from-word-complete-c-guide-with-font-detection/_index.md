@@ -43,8 +43,6 @@ Hepsi bu. `Aspose.Words` dışındaki ekstra NuGet paketlerine gerek yok.
 
 ## Genel Bakış Diyagramı
 
-![Word'den PDF oluşturma akış diyagramı, font tespiti ile](https://example.com/flow-diagram.png "Word'den PDF oluşturma süreci")
-
 *Alt metin: Word'den PDF oluşturma adımlarını gösteren ve eksik fontları tespit eden diyagram.*
 
 ---

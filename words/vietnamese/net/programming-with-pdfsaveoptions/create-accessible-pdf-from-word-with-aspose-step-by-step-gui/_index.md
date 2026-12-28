@@ -39,8 +39,6 @@ Tin tốt là Aspose.Words làm cho việc này trở nên cực kỳ dễ dàng
 
 > **Điều kiện tiên quyết:** .NET 6+ (hoặc .NET Framework 4.7.2+), Visual Studio 2022 hoặc bất kỳ IDE C# nào, và giấy phép Aspose.Words (bản dùng thử miễn phí vẫn hoạt động để thử nghiệm).
 
-![Ví dụ tạo PDF có thể truy cập](https://example.com/create-accessible-pdf.png "Ảnh chụp màn hình hiển thị PDF có thể truy cập được thành công")
-
 ## Bước 1: Cài đặt Aspose.Words cho .NET
 
 Trước khi chúng ta bắt đầu viết mã, cần có thư viện này.

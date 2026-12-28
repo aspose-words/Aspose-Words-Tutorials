@@ -44,8 +44,6 @@ url: /hi/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 
 > **Pro tip:** यदि आप एक व्यावसायिक लाइब्रेरी का उपयोग कर रहे हैं, तो किसी भी API को कॉल करने से पहले लाइसेंस सेट कर लें; अन्यथा आउटपुट पर वॉटरमार्क मिलेगा।
 
-![Diagram showing source document, page range selection, and resulting PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## पृष्ठों से PDF बनाएं – चरण‑दर‑चरण निष्कर्षण
 
 नीचे पूरा प्रोग्राम दिया गया है। आप इसे कॉपी‑पेस्ट करके एक कंसोल ऐप में चला सकते हैं, **F5** दबाएँ, और आउटपुट फ़ोल्डर में एक नई `extracted.pdf` देखेंगे।

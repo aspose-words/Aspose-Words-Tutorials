@@ -63,8 +63,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp hoàn chỉ
 
 ---
 
-![Sơ đồ cách đặt callback](https://example.com/images/how-to-set-callback.png "cách đặt callback")
-
 ## Yêu Cầu Trước
 
 - Python 3.8+ (ví dụ sử dụng f‑strings, vì vậy 3.6+ cũng ổn).  

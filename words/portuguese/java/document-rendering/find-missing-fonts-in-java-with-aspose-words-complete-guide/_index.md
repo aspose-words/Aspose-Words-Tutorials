@@ -71,8 +71,6 @@ Antes de mergulharmos, certifique‑se de que tem:
 
 Isso é tudo. Nenhuma biblioteca extra, nenhuma configuração complexa, apenas Java puro e Aspose.
 
-![Diagrama de fontes ausentes](https://example.com/find-missing-fonts.png "Diagrama de fontes ausentes")
-
 *A imagem acima ilustra o fluxo: carregar → diagnóstico → avisos → saída.*
 
 ## Etapa 1: Preparar LoadOptions e especificar o formato do documento

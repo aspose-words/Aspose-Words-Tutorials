@@ -231,8 +231,6 @@ This snippet demonstrates how easy it is to **convert word with equations** en m
 
 ## Visual Overview
 
-![轉換 docx 為 markdown 流程圖](https://example.com/convert-docx-to-md.png "轉換 docx 為 markdown")
-
 *Alt text:* *說明將 DOCX 檔案轉換為 Markdown 並將 Word 方程式匯出為 LaTeX 的流程圖。*
 
 The image (placeholder) shows the three‑step pipeline: Load → Configure → Save. It’s a handy reference when you explain the workflow to teammates.

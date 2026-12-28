@@ -52,8 +52,6 @@ dotnet add package Aspose.Words
 
 Baris satu itu akan mengunduh versi stabil terbaru (per Maret 2026, versi 23.12).  
 
-![Contoh cara membuat PDF](https://example.com/placeholder-image.png "contoh cara membuat pdf")
-
 *Teks alternatif: “contoh cara membuat pdf”*  
 
 *(Gambar ini hanya placeholder – ganti dengan screenshot Anda sendiri jika Anda mempublikasikannya.)*

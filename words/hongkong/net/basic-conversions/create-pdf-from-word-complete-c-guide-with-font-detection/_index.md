@@ -39,8 +39,6 @@ url: /zh-hant/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-f
 
 ## 概觀圖
 
-![從 Word 建立 PDF 轉換流程（含字型偵測）](https://example.com/flow-diagram.png "從 Word 建立 PDF 流程")
-
 *Alt text: 圖示說明在偵測缺少字型的同時，從 Word 建立 PDF 的步驟。*
 
 ---

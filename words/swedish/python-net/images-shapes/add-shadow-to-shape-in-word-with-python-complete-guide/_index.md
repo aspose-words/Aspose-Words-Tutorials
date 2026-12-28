@@ -198,8 +198,6 @@ if __name__ == "__main__":
 
 Öppna `output.docx` så bör du se den ursprungliga formen nu med en mjuk grå skugga, förskjuten lite åt höger och ner. Effekten speglar vad du får när du manuellt **apply shadow effect word** via UI.
 
-![Exempel på form med skugga](https://example.com/shadowed_shape.png "Word‑form med en mjuk skugga"){: .center-image width="600" alt="Skärmbild som visar en form med en skugga i ett Word‑dokument"}
-
 ## Tillämpa skuggeffekt i Word – Avancerade alternativ
 
 Om du behöver mer kontroll låter Aspose.Words dig finjustera ytterligare egenskaper:

@@ -208,8 +208,6 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 
 ---
 
-![docx を markdown に変換するフローチャート](https://example.com/convert-docx-to-markdown.png "docx を markdown に変換するプロセスを示す図")
-
 *画像の代替テキスト:* *ロード、オプション設定、保存手順を示す docx を markdown に変換するフローチャート。*
 
 ---

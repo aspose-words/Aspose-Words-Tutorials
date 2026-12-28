@@ -43,8 +43,6 @@ Pokud jste někdy zírali na plochý obdélník a pomysleli si „tady by se hod
 
 To je vše—žádné další knihovny, žádná magie. Pojďme na to.
 
-![Příklad tvaru s měkkým černým stínem – jak přidat stín](https://example.com/placeholder-shadow.png "příklad jak přidat stín")
-
 ## Krok 1: Nastavení projektu a import jmenných prostorů
 
 Nejprve vytvořte novou konzolovou aplikaci (nebo jakýkoli projekt C#) a přidejte NuGet balíček Aspose.Words:

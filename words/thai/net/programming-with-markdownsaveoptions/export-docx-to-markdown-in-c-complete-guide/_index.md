@@ -219,5 +219,3 @@ foreach (var file in docxFiles)
 มีคำถามเกี่ยวกับ **export word document markdown** หรืออยากให้ช่วยปรับผลลัพธ์สำหรับ static site generator? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!  
 
 ---
-
-![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")

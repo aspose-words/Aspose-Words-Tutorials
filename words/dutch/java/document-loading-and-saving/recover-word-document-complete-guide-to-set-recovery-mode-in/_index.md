@@ -42,8 +42,6 @@ We behandelen alles, van de kleine import die je nodig hebt, via de drie‑stapp
 
 ---
 
-![recover word document example](https://example.com/images/recover-word-document.png "recover word document example")
-
 ---
 
 ## Stap 1: Bereid je project voor en importeer klassen

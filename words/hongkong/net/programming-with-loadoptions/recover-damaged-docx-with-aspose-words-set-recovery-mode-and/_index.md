@@ -207,5 +207,3 @@ A: 使用 `RecoveryMode.RecoverAll`。它會盡可能保留資料，之後你可
 祝開發順利，文件永遠保持可用！  
 
 ---
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

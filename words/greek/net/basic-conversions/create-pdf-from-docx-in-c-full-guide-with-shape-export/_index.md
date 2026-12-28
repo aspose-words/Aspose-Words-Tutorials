@@ -43,8 +43,6 @@ url: /el/net/basic-conversions/create-pdf-from-docx-in-c-full-guide-with-shape-e
 
 Δεν απαιτούνται επιπλέον εργαλεία τρίτων· η Aspose.Words αναλαμβάνει όλη τη βαριά δουλειά εσωτερικά.
 
-![Δημιουργία PDF από DOCX παράδειγμα που δείχνει εξαγόμενα σχήματα](https://example.com/images/create-pdf-from-docx.png "Δημιουργία PDF από DOCX παράδειγμα που δείχνει εξαγόμενα σχήματα")
-
 ## Create PDF from DOCX – Step 1: Load the Source Document
 
 Το πρώτο που κάνουμε είναι να φορτώσουμε το αρχείο Word σε ένα αντικείμενο `Aspose.Words.Document`. Σκεφτείτε το ως άνοιγμα του αρχείου στη μνήμη ώστε να το επεξεργαστούμε.

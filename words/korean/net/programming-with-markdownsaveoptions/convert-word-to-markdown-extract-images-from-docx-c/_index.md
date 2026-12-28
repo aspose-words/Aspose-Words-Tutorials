@@ -37,8 +37,6 @@ Word를 **Markdown으로 변환**하려고 했는데 이미지가 사라지는 �
 
 **전제 조건** – .NET 6+ (또는 .NET Framework 4.7.2+)와 Aspose.Words 라이선스가 필요합니다(무료 체험판으로도 데모 가능). C# 및 파일 I/O에 대한 기본 지식이 있으면 더 수월하지만, 이 가이드는 독립적으로 구성되어 있습니다.
 
-![Word를 Markdown으로 변환한 폴더 레이아웃](https://example.com/convert-word-to-markdown.png "Word를 Markdown으로 변환한 폴더 레이아웃")
-
 *변환 후 폴더 레이아웃 – Markdown 파일은 모든 추출된 이미지를 담은 `assets` 폴더 옆에 위치합니다.*
 
 ---

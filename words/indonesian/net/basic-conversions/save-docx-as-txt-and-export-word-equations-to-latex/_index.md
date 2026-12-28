@@ -37,8 +37,6 @@ Dalam panduan ini Anda akan belajar cara:
 
 Prasyaratnya minimal: runtime .NET terbaru (≥ .NET 6), paket NuGet Aspose.Words, dan dokumen Word yang berisi setidaknya satu persamaan. Jika Anda sudah nyaman dengan C# dan memiliki Visual Studio atau VS Code, Anda siap melanjutkan.
 
-![Save docx as txt with LaTeX equations](https://example.com/image.png "Save docx as txt with LaTeX equations")
-
 ## Apa yang Anda perlukan
 
 | Item | Alasan |

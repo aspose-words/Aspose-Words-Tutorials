@@ -70,8 +70,6 @@ Ti è mai capitato di dover creare un **documento Word vuoto** e poi nascondere 
 
 Non sono necessarie librerie esterne oltre a Aspose.Words, e il codice funziona con la versione 24.10 o successive (la proprietà `Hidden` è stata introdotta in quella release). Iniziamo.
 
-![Diagramma di un'ellisse nascosta all'interno di un documento Word vuoto](https://example.com/hidden-ellipse.png "Forma ellittica nascosta inserita in un documento Word vuoto")
-
 ## Crea un documento Word vuoto e inserisci una forma ellittica nascosta
 
 Il primo passo è creare un documento completamente nuovo. Pensa a `Document` come a una tela vuota; `DocumentBuilder` è il tuo pennello.

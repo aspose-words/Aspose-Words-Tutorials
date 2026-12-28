@@ -53,8 +53,6 @@ Se você está confortável com C# básico e tem uma cópia do Aspose.Words, est
 
 > **Dica profissional:** Aspose.Words funciona com .NET 6, .NET 7 e .NET Framework 4.6+. Escolha o runtime que corresponde ao seu projeto.
 
-![exemplo de draw rectangle word](https://example.com/placeholder-image.png "draw rectangle word – formas agrupadas em um arquivo Word")
-
 ## draw rectangle word – Configurando o Documento
 
 Antes de podermos **draw rectangle word** precisamos de uma tela limpa. A classe `Document` é essa tela; o `DocumentBuilder` é nosso pincel.

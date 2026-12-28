@@ -123,8 +123,6 @@ print(f"Document contains {paragraph_count} paragraphs after recovery.")
 
 ## विज़ुअल सारांश
 
-![Recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "Recover corrupted docx")
-
 *ऊपर का डायग्राम फ्लो को दर्शाता है: install → configure → load → verify/save.*
 
 ## सामान्य गड़बड़ियाँ और उनका समाधान

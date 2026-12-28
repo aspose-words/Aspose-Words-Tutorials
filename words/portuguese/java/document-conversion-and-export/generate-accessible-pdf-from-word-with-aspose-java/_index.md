@@ -162,8 +162,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## Visão geral visual  
 
-![generate accessible pdf example](https://example.com/images/accessible-pdf.png "generate accessible pdf example")
-
 *A captura de tela mostra o painel de Tags no Acrobat após uma conversão bem‑sucedida.*
 
 ## Conclusão  

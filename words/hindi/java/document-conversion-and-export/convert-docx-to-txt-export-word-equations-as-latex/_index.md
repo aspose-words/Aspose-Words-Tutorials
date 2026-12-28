@@ -208,7 +208,6 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 - **वर्ज़न चेक:** `OfficeMathExportMode.Latex` Aspose.Words 22.5 में पेश किया गया था। यदि आपको `NotSupportedException` मिले तो अपग्रेड करें।
 
 ## दृश्य अवलोकन
-![docx को txt में बदलने का उदाहरण](https://example.com/images/convert-docx-to-txt.png "docx को txt में बदलने का उदाहरण")
 
 [docx को txt में बदलने का उदाहरण](https://example.com/images/convert-docx-to-txt.png "docx को txt में बदलने का उदाहरण")
 

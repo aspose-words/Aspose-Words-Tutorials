@@ -231,5 +231,3 @@ Nächste Schritte? Füttern Sie das erzeugte Markdown in einen Static‑Site‑G
 Viel Spaß beim Coden, und möge Ihre Dokumentation stets sauber und bildreich bleiben!  
 
 ---  
-
-![Diagram illustrating how to export markdown from Word – the flow from DOCX to Markdown with images in a sub‑folder](https://example.com/placeholder.png "how to export markdown diagram")

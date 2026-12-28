@@ -203,8 +203,6 @@ This prints warnings such as “Failed to load image part X – skipped,” help
 
 Below is a simple flow diagram that visualizes the recovery process.  
 
-![भ्रष्ट DOCX पुनर्प्राप्ति कार्यप्रवाह आरेख](https://example.com/images/recover-corrupted-docx.png "भ्रष्ट DOCX को पुनर्प्राप्त करने के चरण दिखाने वाला आरेख")
-
 *Alt text:* **recover corrupted docx** workflow diagram illustrating load options, recovery mode, and validation steps.
 
 ---

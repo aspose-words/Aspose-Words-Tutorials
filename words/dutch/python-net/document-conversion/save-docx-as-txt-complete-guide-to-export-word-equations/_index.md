@@ -72,8 +72,6 @@ Dat is alles—geen extra bibliotheken, geen zware afhankelijkheden.
 
 ---
 
-![Diagram dat de workflow voor het opslaan van docx als txt met LaTeX‑formule‑export illustreert](https://example.com/images/save-docx-as-txt-workflow.png "workflow voor het opslaan van docx als txt")
-
 *Afbeelding alt‑tekst: workflow voor het opslaan van docx als txt die conversiestappen toont*
 
 ## Stap 1: Laad het Word‑document – Voorbereiden om docx op te slaan als txt

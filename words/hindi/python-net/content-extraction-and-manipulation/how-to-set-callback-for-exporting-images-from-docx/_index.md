@@ -63,8 +63,6 @@ url: /hi/python/content-extraction-and-manipulation/how-to-set-callback-for-expo
 
 ---
 
-![कॉलबैक सेट करने का आरेख](https://example.com/images/how-to-set-callback.png "कॉलबैक सेट करना")
-
 ## पूर्वापेक्षाएँ
 
 - Python 3.8+ (उदाहरण f‑strings का उपयोग करता है, इसलिए 3.6+ पर्याप्त है)।  

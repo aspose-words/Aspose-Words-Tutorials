@@ -43,8 +43,6 @@ To wszystko. Nie są wymagane dodatkowe pakiety NuGet poza `Aspose.Words`.
 
 ## Diagram przeglądowy
 
-![Diagram ilustrujący kroki tworzenia PDF z Word przy wykrywaniu brakujących czcionek](https://example.com/flow-diagram.png "Proces tworzenia PDF z Word")
-
 *Tekst alternatywny: Diagram ilustrujący kroki tworzenia PDF z Word przy wykrywaniu brakujących czcionek.*
 
 ---

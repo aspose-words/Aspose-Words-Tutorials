@@ -60,8 +60,6 @@ url: /ko/java/document-loading-and-saving/recover-corrupted-docx-using-aspose-wo
 
 이미 준비가 되었다면, 바로 시작해 보겠습니다.
 
-![recover corrupted docx example output](https://example.com/images/recover-corrupted-docx.png "Screenshot of a successfully recovered docx displayed in Microsoft Word")
-
 ## recover corrupted docx – 전체 복구 모드
 
 먼저 시도해 볼 것은 **full recovery mode**입니다. 이 모드는 Aspose.Words에게 관대하게 동작하도록 지시합니다: 읽을 수 없는 부분을 건너뛰고 내부 문서 트리를 재구성하며, 여전히 작업할 수 있는 `Document` 객체를 반환합니다.

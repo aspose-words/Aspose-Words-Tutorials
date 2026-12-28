@@ -117,8 +117,6 @@ Nyní máte **recover broken word document**, které lze otevřít v Microsoft W
 
 ## Vizualizace (Obrázek)
 
-![Diagram ukazující tok set recovery mode – od poškozeného souboru po obnovený dokument](https://example.com/images/recovery-flow.png "set recovery mode flow diagram")
-
 *Alt text explicitně obsahuje primární klíčové slovo, pomáhá jak vyhledávačům, tak čtečkám obrazovek.*
 
 ## Časté otázky a okrajové případy

@@ -176,8 +176,6 @@ mvn compile exec:java -Dexec.mainClass="com.example.markdown.WordToMarkdownConve
 
 この行は、**extract images from docx** と **generate unique image name** がそれぞれ正常に実行されたことを示しています。
 
-![Diagram showing convert word to markdown process](https://example.com/convert-word-to-markdown-diagram.png "convert word to markdown process")
-
 *上図はフローを可視化しています: DOCX のロード → リソースのインターセプト → リネーム → Markdown の保存。*
 
 ## 手順 4: 一般的なエッジケースの処理

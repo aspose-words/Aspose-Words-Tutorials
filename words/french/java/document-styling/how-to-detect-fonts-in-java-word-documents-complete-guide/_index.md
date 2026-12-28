@@ -128,8 +128,6 @@ Font substitution: Font 'Calibri' not found. Substituted with 'Arial'.
 Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Roman'.
 ```
 
-![Capture d’écran de la sortie de détection des polices](https://example.com/images/font-warning-output.png "Sortie de la console montrant comment détecter les polices en Java")
-
 *Texte alternatif de l’image :* *Sortie de la console montrant comment détecter les polices dans les documents Word Java.*
 
 ---

@@ -237,5 +237,3 @@ Se você está pronto para o próximo passo, experimente:
 * Adicionar metadados de front‑matter para geradores de sites estáticos como Hugo ou Jekyll.
 
 Bom código, e que seu Markdown permaneça sempre organizado!
-
-![Diagrama mostrando o fluxo do documento de origem para Markdown com pasta de recursos – Salvar Documento como Markdown](https://example.com/placeholder-diagram.png "Diagrama do fluxo Salvar Documento como Markdown")

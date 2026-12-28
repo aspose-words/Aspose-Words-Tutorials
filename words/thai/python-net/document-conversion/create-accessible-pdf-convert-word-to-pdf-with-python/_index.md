@@ -65,8 +65,6 @@ url: /th/python/document-conversion/create-accessible-pdf-convert-word-to-pdf-wi
 
 > **ข้อกำหนดเบื้องต้น:** ความเข้าใจพื้นฐานของ Python และใบอนุญาต Aspose.Words ที่ใช้งานได้ (หรือทดลองฟรี) ไม่จำเป็นต้องใช้ไลบรารีของบุคคลที่สามอื่นใด
 
-![ตัวอย่างการสร้าง PDF ที่เข้าถึงได้](https://example.com/images/create-accessible-pdf.png "ภาพหน้าจอแสดงไฟล์ PDF ที่เข้าถึงได้ที่สร้างขึ้น")
-
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.Words for Python
 
 ก่อนที่คุณจะ **แปลง word เป็น pdf** คุณต้องมีไลบรารีที่ทำหน้าที่หนักนี้ เปิดเทอร์มินัลและรัน:

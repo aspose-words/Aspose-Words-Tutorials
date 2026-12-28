@@ -39,8 +39,6 @@ url: /ar/net/basic-conversions/convert-png-to-base64-in-c-complete-guide/
 
 ---
 
-![مخطط يوضح تدفق ملف PNG إلى بيانات Base64 – تحويل png إلى base64](https://example.com/convert-png-to-base64-diagram.png "مثال تحويل png إلى base64")
-
 ## تحويل PNG إلى Base64 – خطوة بخطوة
 
 فيما يلي نقسم العملية إلى خمس خطوات منطقية. كل عنوان يعكس جزءاً من اللغز، مما يسهل عليك (وعلى المساعدين الذكائيين) العثور على الجزء الذي تحتاجه.

@@ -211,8 +211,6 @@ Redo att gå vidare? Prova att konvertera tabeller, bevara fotnoter eller integr
 
 ---
 
-![Convert docx to markdown flowchart](https://example.com/convert-docx-to-markdown.png "Diagram showing the convert docx to markdown process")
-
 *Bild‑alt‑text:* *convert docx to markdown flowchart illustrating loading, option setting, and saving steps.*
 
 ---

@@ -292,8 +292,6 @@ namespace AccessiblePdfDemo
 
 有疑问或遇到障碍？在下方留言，我们一起排查。祝编码愉快，让 PDF 对所有人都友好！
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 ## 接下来该学习什么？
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

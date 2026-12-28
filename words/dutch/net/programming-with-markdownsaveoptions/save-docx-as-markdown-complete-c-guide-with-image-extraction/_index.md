@@ -254,5 +254,3 @@ Klaar voor de volgende stap? Probeer een batch van DOCX‑bestanden in een lus t
 Als je deze gids nuttig vond, deel hem dan, geef een ster aan de repository waar je je snippets bewaart, of laat een reactie achter met je eigen tweaks. Happy coding!
 
 ---
-
-![Workflow-diagram die het proces van docx opslaan als markdown toont](https://example.com/placeholder.png "workflow van docx opslaan als markdown")

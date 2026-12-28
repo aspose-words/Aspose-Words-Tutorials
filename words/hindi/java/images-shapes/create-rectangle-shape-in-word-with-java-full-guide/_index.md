@@ -53,8 +53,6 @@ url: /hi/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 
 इससे आगे कोई जटिल सेटअप नहीं—सिर्फ एक साधारण `public static void main` मेथड चलाएगा।
 
-![create rectangle shape example](https://example.com/rectangle-shadow.png "Word में शैडो के साथ आयताकार आकार बनाएं")
-
 *Image alt text: शैडो के साथ आयताकार आकार का उदाहरण, जिसमें सियान आयत और ग्रे शैडो दिखाया गया है।*
 
 ## Step 1 – Create a New Word Document

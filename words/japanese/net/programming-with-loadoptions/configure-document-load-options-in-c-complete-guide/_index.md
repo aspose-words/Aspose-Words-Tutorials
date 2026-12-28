@@ -243,8 +243,6 @@ Document loaded and saved to C:\Your\Path\output.pdf
 
 ## ビジュアル概要
 
-![ドキュメントロードオプションの構成フローを示す図](https://example.com/images/load-options-flow.png "ドキュメントロードオプションの構成フローを示す図")
-
 *画像はフローを示しています: callback → LoadOptions → Document constructor → warning handling.*
 
 ## 結論

@@ -153,8 +153,6 @@ namespace AccessiblePdfDemo
 
 **プログラムを実行**すると数行のステータスが表示され、`output.pdf` が生成されます。アクセシビリティチェックに対応した任意の PDF リーダーで開けば、ドキュメントが正しくタグ付けされていることが確認できます。
 
-![アクセシブルな PDF の作成例](https://example.com/images/accessible-pdf.png "Aspose.Words で作成されたタグ付き PDF のスクリーンショット – create accessible pdf")
-
 ## エッジケースとよくある質問  
 
 ### DOCX に画像の代替テキストがない場合は？

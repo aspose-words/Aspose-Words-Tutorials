@@ -233,5 +233,3 @@ Ora disponi di una soluzione robusta, end‑to‑end, per **salvare docx come ma
 Pronto per il passo successivo? Prova a convertire un batch di file DOCX in un ciclo, o sperimenta con il flag `ExportImagesAsBase64` per incorporare le immagini direttamente nel Markdown – entrambi sono a poche righe di distanza.  
 
 Se hai trovato utile questa guida, sentiti libero di condividerla, aggiungere una stella al repository dove conservi i tuoi snippet, o lasciare un commento con le tue modifiche. Buon coding!
-
-![Diagramma di flusso che mostra il processo di salvataggio di docx come markdown](https://example.com/placeholder.png "flusso di salvataggio di docx come markdown")

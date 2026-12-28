@@ -108,8 +108,6 @@ public class AddLeaderLinesDemo {
 
 A `saveAsPng` hívás opcionális, de hasznos a vizuális eredmény ellenőrzéséhez. A program futtatása után egy az alábbihoz hasonló képet kell látnod.
 
-![Vezető vonalak hozzáadása a kördiagramhoz](https://example.com/assets/pie-leader-lines.png "Vezető vonalak hozzáadása a kördiagramhoz – kirobbanó szelet kék színnel és vezető vonalakkal")
-
 *Ábra: Egy kördiagram, ahol az első szelet kirobban, kék színű, és egy vezető vonallal van összekötve a címkéjével.*
 
 ## A vezető vonalak testreszabása (haladó)

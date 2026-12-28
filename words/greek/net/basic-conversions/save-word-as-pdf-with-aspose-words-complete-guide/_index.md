@@ -231,8 +231,6 @@ class FullDemo
 
 ## Οπτική Σύνοψη
 
-![Save Word as PDF workflow diagram](https://example.com/diagram.png "Save Word as PDF workflow")
-
 *Κείμενο εναλλακτικής εικόνας:* **save word as pdf** ροή εργασίας που δείχνει τη φόρτωση, τη συλλογή προειδοποιήσεων και την έξοδο PDF.
 
 ## Συχνές Ερωτήσεις & Απαντήσεις

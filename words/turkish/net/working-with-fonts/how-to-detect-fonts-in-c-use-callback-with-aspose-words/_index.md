@@ -41,8 +41,6 @@ Programlı olarak bir Word belgesinde **yazı tiplerini nasıl algılayacağın�
 
 Sonunda, herhangi bir DOCX, DOC veya RTF dosyasında **yazı tiplerini otomatik olarak algılayabilecek** ve eksik yazı tipi bilgisine göre hareket edebileceksiniz—ister günlük kaydı, ister kullanıcı uyarısı, ister yedek bir yazı tipi ikamesi.
 
-![Aspose.Words uyarı geri çağrısı kullanarak bir Word belgesinde yazı tiplerini nasıl algılayabilirsiniz](https://example.com/images/detect-fonts.png "bir Word belgesinde yazı tiplerini nasıl algılayabilirsiniz")
-
 ## Gereksinimler
 
 * **.NET 6.0** veya daha yeni (örnek .NET Framework 4.6+ ile de derlenir).  

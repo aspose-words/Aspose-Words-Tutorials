@@ -187,6 +187,4 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 
 Готовы к следующему вызову? Попробуйте добавить водяной знак, зашифровать PDF или объединить несколько PDF‑файлов — всё это возможно с Aspose.Words и её сестринской библиотекой Aspose.Pdf. Счастливого кодинга!
 
-![Пример сохранения документа как PDF](https://example.com/images/save-document-as-pdf.png "Иллюстрация сохранения Word‑файла как PDF")
-
 ---

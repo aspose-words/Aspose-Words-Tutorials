@@ -120,8 +120,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Create rectangle shape with shadow](https://example.com/images/rectangle-shadow.png){: .align-center alt="przykład prostokąta z cieniowaniem"}
-
 *Powyższy obrazek przedstawia końcowy wynik w PDF — jasnoniebieski prostokąt z delikatnym szarym cieniem zewnętrznym, dokładnie tak skonfigurowany, jak opisano.*
 
 ## Common Questions & Variations

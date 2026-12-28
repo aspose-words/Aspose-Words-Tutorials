@@ -243,8 +243,6 @@ Document loaded and saved to C:\Your\Path\output.pdf
 
 ## 시각적 개요
 
-![문서 로드 옵션 구성 흐름을 보여주는 다이어그램](https://example.com/images/load-options-flow.png "문서 로드 옵션 구성 흐름을 보여주는 다이어그램")
-
 *이미지는 흐름을 보여줍니다: 콜백 → LoadOptions → Document 생성자 → 경고 처리.*
 
 ## 결론

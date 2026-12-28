@@ -200,5 +200,3 @@ Jangan ragu bereksperimen—ganti `LATEX` dengan `Unicode`, aktifkan embed gamba
 - Jika Anda perlu melakukan sebaliknya—**mengonversi word document markdown** kembali ke `.docx`—periksa `LoadOptions` Aspose untuk markdown dan overload `Document.save` yang menulis ke `docx`.
 
 Selamat coding, semoga dokumentasi Anda selalu sinkron!  
-
-![Contoh menyimpan docx sebagai markdown](https://example.com/images/save-docx-as-markdown.png "Ilustrasi file Word yang diubah menjadi markdown")

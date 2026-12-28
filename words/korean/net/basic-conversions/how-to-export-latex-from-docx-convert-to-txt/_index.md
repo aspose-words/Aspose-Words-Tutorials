@@ -29,8 +29,6 @@ Word *.docx* 파일을 직접 열지 않고 **LaTeX를 내보내는 방법**�
 
 > **Pro tip:** 동일한 접근 방식은 .NET 6+ 및 .NET Framework 4.7+에서도 작동합니다. 최신 Aspose.Words NuGet 패키지를 참조했는지 확인하세요.
 
-![DOCX에서 LaTeX 내보내기 예시](https://example.com/images/export-latex-docx.png "DOCX에서 LaTeX 내보내기 예시")
-
 ## 배울 내용
 
 - *.docx* 파일을 프로그래밍 방식으로 로드합니다.  

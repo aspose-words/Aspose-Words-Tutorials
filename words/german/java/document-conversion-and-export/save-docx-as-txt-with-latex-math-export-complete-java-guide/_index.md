@@ -181,8 +181,6 @@ public class DocxToTxtConverter {
 
 > **Ergebnis:** `Math.txt` befindet sich im selben Ordner und enthält sowohl den Originaltext als auch LaTeX‑formatierte Gleichungen.
 
-![Ergebnis‑TXT‑Datei nach dem Speichern von DOCX als TXT mit LaTeX‑Mathematik](https://example.com/images/math-txt-output.png "Ergebnis‑TXT‑Datei nach dem Speichern von DOCX als TXT mit LaTeX‑Mathematik")
-
 *Bild‑Alt‑Text:* **Ergebnis‑TXT‑Datei nach dem Speichern von DOCX als TXT mit LaTeX‑Mathematik**
 
 ---

@@ -34,8 +34,6 @@ In diesem Tutorial führen wir Sie Schritt für Schritt durch die genauen Schrit
 
 ---
 
-![Arbeitsablauf Dokument als TXT speichern](https://example.com/placeholder-image.png "Diagramm, das den Prozess zum Speichern eines Dokuments als TXT veranschaulicht")
-
 *Alt text: Arbeitsablauf Dokument als TXT speichern Diagramm, das das Laden, die Optionskonfiguration und die Speicher‑Schritte zeigt.*
 
 ## Was Sie benötigen

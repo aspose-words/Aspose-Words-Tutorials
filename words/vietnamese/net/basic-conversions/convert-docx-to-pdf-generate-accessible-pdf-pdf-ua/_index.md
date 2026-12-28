@@ -40,8 +40,6 @@ Không cần công cụ bên ngoài, không cần xử lý hậu kỳ lộn xộ
 
 ---
 
-![hình minh họa chuyển docx sang pdf](https://example.com/convert-docx-to-pdf.png "chuyển docx sang pdf")
-
 ## Prerequisites
 
 | Yêu cầu | Lý do quan trọng |

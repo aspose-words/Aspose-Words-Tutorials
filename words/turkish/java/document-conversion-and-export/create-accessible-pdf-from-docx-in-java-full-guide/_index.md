@@ -235,7 +235,6 @@ Artık Java kullanarak DOCX'ten **word'ü pdf olarak kaydetme** dosyalarını na
 
 Sonraki adımda, özel yazı tipleriyle **save word as pdf** keşfetmek ya da **export docx to pdf** yaparken köprüleri korumak isteyebilirsiniz. Her iki durumda da desen aynı kalır: yükle, yapılandır, kaydet. Kodlamaktan keyif alın ve PDF'leriniz her zaman erişilebilir olsun! 
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 [create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 
 ## Sıkça sorulan sorular

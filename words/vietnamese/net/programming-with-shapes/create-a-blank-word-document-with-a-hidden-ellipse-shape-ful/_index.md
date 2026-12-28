@@ -67,8 +67,6 @@ Bạn đã bao giờ cần tạo một **tài liệu word trống** rồi ẩn m
 
 Không cần thư viện bên ngoài nào ngoài Aspose.Words, và mã hoạt động với phiên bản 24.10 trở lên (thuộc tính `Hidden` được giới thiệu trong bản phát hành đó). Hãy bắt đầu.
 
-![Sơ đồ một elip ẩn bên trong tài liệu Word trống](https://example.com/hidden-ellipse.png "Hình elip ẩn được chèn vào tài liệu Word trống")
-
 ## Tạo một Tài liệu Word Trống và Chèn Hình Elip Ẩn
 
 Bước đầu tiên là khởi tạo một tài liệu mới hoàn toàn. Hãy nghĩ `Document` như một bức tranh trống; `DocumentBuilder` là chiếc cọ của bạn.

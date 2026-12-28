@@ -43,8 +43,6 @@ Dat is alles. Geen extra NuGet‑pakketten naast `Aspose.Words` zijn vereist.
 
 ## Overzicht Diagram
 
-![Diagram die de stappen toont om PDF te maken vanuit Word terwijl ontbrekende lettertypen worden gedetecteerd](https://example.com/flow-diagram.png "Create PDF from Word process")
-
 *Alt‑tekst: Diagram dat de stappen toont om PDF te maken vanuit Word terwijl ontbrekende lettertypen worden gedetecteerd.*
 
 ---

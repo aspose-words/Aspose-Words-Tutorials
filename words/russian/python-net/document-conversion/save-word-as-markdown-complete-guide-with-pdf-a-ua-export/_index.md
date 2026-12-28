@@ -46,8 +46,6 @@ url: /ru/python/document-conversion/save-word-as-markdown-complete-guide-with-pd
 
 Если всё готово, приступаем.
 
-![Diagram of the conversion pipeline – save word as markdown, then convert to PDF/A‑UA](https://example.com/images/convert-pipeline.png "save word as markdown pipeline")
-
 ## Save Word as Markdown – Step‑by‑Step
 
 ### Load DOCX with Recovery Mode

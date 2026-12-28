@@ -223,8 +223,6 @@ Teraz, gdy wiesz **jak włączyć PDF/UA** i **jak zapisać PDF/UA**, rozważ da
 
 Każdy z tych tematów buduje na fundamentach, które właśnie stworzyłeś, pomagając dostarczać naprawdę inkluzywne dokumenty cyfrowe.
 
-![Przykład tworzenia dostępnego PDF](https://example.com/images/make-pdf-accessible.png "Tworzenie dostępnego PDF przy użyciu Aspose.Words")
-
 *Obraz pokazuje panel drzewa struktury w Adobe Acrobat po uruchomieniu skryptu.*
 
 ### Podsumowanie

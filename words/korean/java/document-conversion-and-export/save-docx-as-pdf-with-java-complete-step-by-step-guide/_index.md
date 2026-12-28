@@ -207,6 +207,4 @@ Next steps? Try swapping `PdfSaveOptions` for `ImageSaveOptions` to generate PNG
 
 코딩 즐겁게 하시고, 문제가 발생하면 언제든 댓글을 남겨 주세요! 
 
-![docx를 pdf로 저장한 출력 미리보기](https://example.com/images/save-docx-as-pdf.png "docx를 pdf로 저장")
-
 ---

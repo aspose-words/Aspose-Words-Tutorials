@@ -109,8 +109,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 Microsoft Word에서 *ShadowRectangle.docx*를 열면 200 × 100 포인트 크기의 사각형에 어두운 회색, 약간 흐릿하고 30 % 투명한 그림자가 오른쪽과 아래쪽으로 각각 3 포인트씩 오프셋된 모습을 확인할 수 있습니다. 효과는 미묘하지만 평평한 레이아웃에 깊이를 더합니다.
 
-![Aspose.Words에서 그림자가 있는 사각형 모양 만들기](https://example.com/placeholder-image.png "Aspose.Words에서 그림자가 있는 사각형 모양 만들기")
-
 *이미지 대체 텍스트:* **Aspose.Words에서 그림자가 있는 사각형 모양 만들기** – 그림은 음영 처리된 사각형이 포함된 최종 문서를 보여줍니다.
 
 ## 일반적인 변형 및 엣지 케이스

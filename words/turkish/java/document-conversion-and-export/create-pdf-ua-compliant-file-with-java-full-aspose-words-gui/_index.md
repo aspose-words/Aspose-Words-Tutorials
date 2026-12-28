@@ -238,8 +238,6 @@ public class PdfUaDemo {
 }
 ```
 
-![pdf/ua uyumlu dosya oluşturma örneği](https://example.com/images/pdfua-demo.png "pdf/ua uyumlu dosya oluşturma örneği")
-
 *Yukarıdaki ekran görüntüsü, tam programın IDE görünümünü gösterir, çalıştırmaya hazır.*
 
 ### Beklenen Çıktı

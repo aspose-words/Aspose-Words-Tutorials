@@ -42,8 +42,6 @@ Küçük bir import satırından üç adımlı kod parçacığına, büyük dosy
 
 ---
 
-![recover word document example](https://example.com/images/recover-word-document.png "recover word document example")
-
 ---
 
 ## Adım 1: Projenizi Hazırlayın ve Sınıfları İçe Aktarın

@@ -41,8 +41,6 @@ In diesem Leitfaden gehen wir Schritt für Schritt durch ein vollständiges, sof
 
 ---
 
-![Aspose Font Substitution Tutorial Diagramm](https://example.com/images/font-substitution-diagram.png "Aspose Font Substitution Tutorial Diagramm")
-
 ## Schritt 1 – Definieren Sie einen Warning‑Callback, um Substitutionen zu erfassen  
 
 Das Erste, was Aspose.Words tut, wenn es eine angeforderte Schrift nicht finden kann, ist ein `WarningInfo`‑Ereignis auszulösen. Durch die Implementierung von `IWarningCallback` können Sie das Ereignis protokollieren, anzeigen oder sogar das Laden abbrechen, wenn Sie das wünschen.

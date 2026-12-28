@@ -129,8 +129,6 @@ Jetzt haben Sie ein **recover broken word document**, das in Microsoft Word, Goo
 
 ## Visuelle Übersicht (Bild)
 
-![Diagramm, das den set recovery mode‑Ablauf zeigt – von beschädigter Datei zu wiederhergestelltem Dokument](https://example.com/images/recovery-flow.png "set recovery mode Ablaufdiagramm")
-
 *Der Alt-Text enthält explizit das Haupt-Keyword und hilft sowohl Suchmaschinen als auch Bildschirmlesern.*
 
 ---

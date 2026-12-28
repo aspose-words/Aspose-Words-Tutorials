@@ -211,8 +211,6 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 
 ---
 
-![Convert docx to markdown flowchart](https://example.com/convert-docx-to-markdown.png "Diagram showing the convert docx to markdown process")
-
 *Текст альтернативного изображения:* *схема преобразования docx в markdown, иллюстрирующая шаги загрузки, настройки параметров и сохранения.*
 
 ---

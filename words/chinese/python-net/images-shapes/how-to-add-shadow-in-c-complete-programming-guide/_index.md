@@ -40,8 +40,6 @@ url: /zh/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 
 就这些——无需额外库，也不需要魔法。让我们开始吧。
 
-![带有柔和黑色阴影的形状示例 – 如何添加阴影](https://example.com/placeholder-shadow.png "如何添加阴影示例")
-
 ## 第 1 步：设置项目并导入命名空间
 
 首先，创建一个新的控制台应用（或任意 C# 项目），并添加 Aspose.Words NuGet 包：

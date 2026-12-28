@@ -211,5 +211,3 @@ A `dotnet run` (vagy a lefordított exe) futtatása pontosan a korábban leírt 
 Készen állsz a következő kihívásra? Próbáld meg kombinálni ezt a folyamatot egy CI/CD feladattal, amely figyeli a Git tárolót új `.docx` fájlokért, helyben konvertálja őket, és a kapott Markdown‑t egy statikus weboldalkészítőnek publikálja. Emellett megtudod, hogyan **save document as markdown** különböző környezetekben (Docker, Azure Functions, stb.).
 
 Ha bármilyen akadályba ütközöl—például hiányzó egyenletek vagy váratlan képméretek—tekintsd vissza a tippek szekcióra vagy hagyj megjegyzést alul. Boldog konvertálást!
-
-![Diagram a DOCX‑ről Markdown‑ra konverzió folyamatáról LaTeX exportálással – how to export latex](https://example.com/convert-flow.png "Diagram, amely bemutatja, hogyan exportáljunk latex‑et a DOCX‑ről Markdown‑ra konvertálás közben")

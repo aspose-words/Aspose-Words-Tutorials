@@ -70,8 +70,6 @@ Bu öğreticide, bir DOCX dosyasını yükleyen, uyarı toplamasını etkinleşt
 
 Hepsi bu. Ek kütüphane yok, karmaşık yapılandırma yok, sadece saf Java ve Aspose.
 
-![Eksik yazı tiplerini bulma diyagramı](https://example.com/find-missing-fonts.png "Eksik yazı tiplerini bulma diyagramı")
-
 *Yukarıdaki görsel akışı gösterir: yükle → tanılama → uyarılar → çıktı.*
 
 ## Adım 1: LoadOptions Hazırlama ve Belge Biçimini Belirtme

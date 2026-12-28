@@ -235,8 +235,6 @@ Open `GroupedShapes.docx` in Microsoft Word:
 - Herhangi bir şekli seçmek, ikisini de vurgular ve aynı gruba ait olduklarını onaylar.  
 - Grup, tek bir nesne gibi sürüklenebilir, yeniden boyutlandırılabilir veya biçimlendirilebilir.
 
-![Word belgesi içinde gruplandırılmış dikdörtgen ve elips diyagramı](https://example.com/grouped-shapes.png){: .center-image alt="Word belgesi içinde gruplandırılmış dikdörtgen ve elips diyagramı"}
-
 *Ekran görüntüsü, son gruplandırılmış şekilleri gösterir.*
 
 ---

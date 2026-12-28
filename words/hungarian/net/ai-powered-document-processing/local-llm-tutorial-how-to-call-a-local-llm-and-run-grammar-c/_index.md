@@ -64,8 +64,6 @@ Valaha is elgondolkodtál, hogyan **futtathatsz nyelvtani ellenőrzést** egy Wo
 
 > **Mit kapsz:** egy teljes, futtatható programot, egyértelmű magyarázatot minden lépéshez, és tippeket a megoldás nagyobb dokumentumokra vagy különböző LLM szolgáltatókra való skálázásához.
 
-![helyi llm bemutató diagram](https://example.com/local-llm-tutorial-diagram.png "Diagram a helyi llm bemutató folyamatáról")
-
 ## Előfeltételek
 
 - .NET 6.0 SDK vagy újabb (letöltheted a Microsoft oldaláról)

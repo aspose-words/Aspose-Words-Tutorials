@@ -34,8 +34,6 @@ url: /zh/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-lat
 
 前置条件很少：最近的 .NET 运行时（≥ .NET 6）、Aspose.Words NuGet 包，以及至少包含一个方程的 Word 文档。如果你已经熟悉 C# 并且有 Visual Studio 或 VS Code，马上就可以开始。
 
-![Save docx as txt with LaTeX equations](https://example.com/image.png "Save docx as txt with LaTeX equations")
-
 ## 你需要的东西
 
 | 项目 | 原因 |

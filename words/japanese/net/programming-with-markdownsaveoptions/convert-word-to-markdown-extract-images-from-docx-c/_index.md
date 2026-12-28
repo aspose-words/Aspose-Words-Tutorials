@@ -35,8 +35,6 @@ In this tutorial you’ll see exactly **docx を変換する方法** to markdown
 
 **Prerequisites** – 必要条件は .NET 6+（または .NET Framework 4.7.2+）と Aspose.Words のライセンス（無料トライアルでこのデモは動作します）です。C# とファイル I/O の基本的な理解があるとスムーズですが、ガイドは自己完結型です。
 
-![Convert Word to Markdown folder layout](https://example.com/convert-word-to-markdown.png "Convert Word to Markdown folder layout")
-
 *変換後のフォルダー構成 – Markdown ファイルは、抽出されたすべての画像を格納する `assets` フォルダーの隣に配置されます。*
 
 ---

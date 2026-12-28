@@ -217,8 +217,6 @@ Dessa justeringar låter dig **save word as txt** exakt som du förväntar dig.
 
 ## Visuell översikt
 
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
 [convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
 
 *Alt text:* “convert docx to txt example visar en Word‑fil som sparas som vanlig text med LaTeX‑ekvationer”

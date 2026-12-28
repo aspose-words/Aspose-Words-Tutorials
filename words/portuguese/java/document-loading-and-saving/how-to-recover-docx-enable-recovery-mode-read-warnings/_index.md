@@ -42,8 +42,6 @@ Nenhuma ferramenta de build sofisticada ou serviços externos são necessários 
 
 É só isso. Se você já tem esses itens, vamos mergulhar.
 
-![Diagrama do fluxo de recuperação para um arquivo DOCX](https://example.com/recovery-diagram.png){: .img-responsive alt="Ilustração de como recuperar docx"}
-
 ## Visão geral passo a passo de como recuperar DOCX
 
 A seguir está o roteiro de alto nível antes de colocarmos a mão na massa:

@@ -74,8 +74,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 Đó là tất cả — không cần cài đặt Office, không cần COM interop, chỉ cần C# thuần.
 
-![Diagram showing the flow of converting DOCX to PDF C# using Aspose.Words](https://example.com/convert-docx-to-pdf-csharp.png "convert docx to pdf c# workflow")
-
 *(văn bản thay thế: convert docx to pdf c# workflow diagram)*
 
 ## Bước 1: Cài đặt Aspose.Words qua NuGet

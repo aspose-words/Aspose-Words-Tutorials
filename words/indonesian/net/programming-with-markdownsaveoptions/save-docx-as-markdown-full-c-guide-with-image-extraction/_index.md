@@ -132,8 +132,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 Anda dapat membuka Markdown di viewer mana pun (VS Code, GitHub, atau static site generator) dan akan melihat gambar asli ditampilkan persis di tempat mereka berada dalam dokumen Word.
 
-![Folder structure showing Resources folder with extracted images – save docx as markdown](https://example.com/placeholder.png "Folder structure for extracted images – save docx as markdown")
-
 *Image alt text: “Struktur folder untuk gambar yang diekstrak – save docx as markdown” – memenuhi persyaratan alt gambar untuk kata kunci utama.*
 
 ## Full Working Example (Copy‑Paste Ready)

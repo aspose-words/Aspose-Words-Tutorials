@@ -197,6 +197,4 @@ public class DocxToPdfConverter {
 
 Удачной разработки, и оставляйте комментарии, если столкнётесь с проблемами! 
 
-![предпросмотр результата сохранения docx как pdf](https://example.com/images/save-docx-as-pdf.png "save docx as pdf")
-
 ---

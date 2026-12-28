@@ -38,8 +38,6 @@ W tym samouczku przeprowadzimy Cię przez **sposób otwierania uszkodzonych plik
 
 To wszystko — bez dodatkowych pakietów, bez niejasnych hacków. Jeśli już masz projekt .NET, po prostu dodaj pakiet NuGet Aspose.Words i jesteś gotowy do działania.
 
-![Recover damaged word document illustration](https://example.com/images/recover-damaged-word-document.png "Recover damaged word document illustration")
-
 ## Odzyskiwanie uszkodzonego dokumentu Word – krok po kroku
 
 Poniżej dzielimy proces na jasne, małe kroki. Każdy krok zawiera fragment kodu, wyjaśnienie **dlaczego** jest ważny oraz szybką wskazówkę, jak uniknąć typowych pułapek.

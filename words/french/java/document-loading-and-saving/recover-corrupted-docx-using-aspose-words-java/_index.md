@@ -62,8 +62,6 @@ Dans ce tutoriel, nous parcourrons un exemple complet, prêt à l’emploi, qui 
 
 Si vous avez déjà tout cela, super—plongeons‑y.
 
-![recover corrupted docx example output](https://example.com/images/recover-corrupted-docx.png "Screenshot of a successfully recovered docx displayed in Microsoft Word")
-
 ## récupération de docx corrompu – Mode de récupération complet
 
 La première chose à essayer est le **mode de récupération complet**. Cela indique à Aspose.Words d’être indulgent : il saute les parties illisibles, reconstruit l’arbre interne du document, et renvoie un objet `Document` avec lequel vous pouvez toujours travailler.

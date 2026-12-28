@@ -45,8 +45,6 @@ I den här handledningen går vi igenom ett komplett, körbart exempel som visar
 
 > **Pro tip:** Om du använder ett kommersiellt bibliotek, se till att licensen är satt innan du anropar något API; annars får du ett vattenmärke på utdata.
 
-![Diagram som visar källdokument, val av sidintervall och resulterande PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "diagram för skapa pdf från sidor")
-
 ## Skapa PDF från sidor – Steg‑för‑steg extraktion
 
 Nedan är hela programmet. Du kan kopiera‑klistra in det i en konsolapp, trycka **F5**, och du kommer att se en helt ny `extracted.pdf` i utdata‑mappen.

@@ -44,8 +44,6 @@ url: /ko/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 
 > **프로 팁:** 상용 라이브러리를 사용하는 경우 API를 호출하기 전에 라이선스를 설정하세요. 그렇지 않으면 출력 파일에 워터마크가 삽입됩니다.
 
-![Diagram showing source document, page range selection, and resulting PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## 페이지에서 PDF 만들기 – 단계별 추출
 
 아래는 전체 프로그램 코드입니다. 콘솔 앱에 복사‑붙여넣기하고 **F5**를 눌러 실행하면 출력 폴더에 `extracted.pdf` 파일이 생성됩니다.

@@ -57,7 +57,6 @@ Als je vertrouwd bent met basis‑Java‑syntaxis, ben je klaar om te beginnen.
 ---
 
 ## Diagram van de workflow
-![Diagram dat de build grammar checker java workflow toont – het laden van een Word‑document, het doorgeven van tekst aan een aangepaste modelprovider, en het rapporteren van grammaticaproblemen](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

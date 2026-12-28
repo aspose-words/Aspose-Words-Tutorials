@@ -253,5 +253,3 @@ namespace FontWarningDemo
 特定のエッジケース（OpenType 機能の取り扱いや暗号化された DOCX ファイルの処理など）について質問がありますか？ 下のコメント欄に書き込んでください。 happy coding!  
 
 ---
-
-![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")

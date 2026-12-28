@@ -76,8 +76,6 @@ Budete potřebovat tři věci, než začnete: .NET 6.0 (nebo novější), NuGe
 - Vzorek `input.docx` s běžným textem **a** alespoň jednou rovnicí Office Math
 - Váš preferovaný IDE (Visual Studio, Rider, VS Code, atd.)
 
-![Příklad převodu docx na markdown](https://example.com/convert-docx-to-markdown.png "Příklad převodu docx na markdown")
-
 *Text alternativy obrázku: "Příklad převodu docx na markdown ukazující kód a výstupní soubor"*  
 
 ## Krok 1: Načtení souboru DOCX

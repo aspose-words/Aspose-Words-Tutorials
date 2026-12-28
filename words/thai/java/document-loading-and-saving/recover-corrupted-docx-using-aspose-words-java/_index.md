@@ -60,8 +60,6 @@ url: /th/java/document-loading-and-saving/recover-corrupted-docx-using-aspose-wo
 
 ถ้าคุณมีทั้งหมดแล้ว, เริ่มกันเลย
 
-![ตัวอย่างผลลัพธ์การกู้คืนไฟล์ docx ที่เสียหาย](https://example.com/images/recover-corrupted-docx.png "ภาพหน้าจอของไฟล์ docx ที่กู้คืนสำเร็จและแสดงใน Microsoft Word")
-
 ## กู้คืนไฟล์ docx – โหมดการกู้คืนเต็มรูปแบบ
 
 สิ่งแรกที่คุณควรลองคือ **โหมดการกู้คืนเต็มรูปแบบ** ซึ่งบอกให้ Aspose.Words ยืดหยุ่น: มันจะข้ามส่วนที่อ่านไม่ได้, สร้างต้นไม้เอกสารภายในใหม่, และคืนค่าอ็อบเจ็กต์ `Document` ที่คุณยังคงใช้งานได้

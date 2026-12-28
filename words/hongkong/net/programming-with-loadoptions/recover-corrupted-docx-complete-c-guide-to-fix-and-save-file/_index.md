@@ -223,8 +223,6 @@ class Program
 
 **預期結果：** 執行程式後，`Recovered.docx` 能在 Microsoft Word 中正常開啟，且不會出現原始的錯誤對話框。過於損壞的部份會被省略，但正文、標題與大多數圖片仍完整保留。
 
-![recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "recover corrupted docx – visual before/after comparison")
-
 ## 結論
 
 我們已完整說明如何使用 Aspose.Words **recover corrupted docx** 檔案，從設定 `LoadOptions` 到安全 **save recovered document**。重點如下：

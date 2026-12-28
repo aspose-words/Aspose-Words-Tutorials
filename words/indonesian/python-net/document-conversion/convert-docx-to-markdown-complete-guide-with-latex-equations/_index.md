@@ -219,8 +219,6 @@ Snippet ini menunjukkan betapa mudahnya **convert word with equations** secara m
 
 ## Gambaran Visual
 
-![Convert docx to markdown flow diagram](https://example.com/convert-docx-to-md.png "convert docx to markdown")
-
 *Teks alt:* *Diagram yang menggambarkan proses mengonversi file DOCX ke Markdown sambil mengekspor persamaan Word ke LaTeX.*
 
 Gambar (placeholder) menunjukkan pipeline tiga langkah: Load → Configure → Save. Ini referensi yang berguna saat Anda menjelaskan alur kerja kepada rekan tim.

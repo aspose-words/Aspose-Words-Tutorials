@@ -215,6 +215,4 @@ Got more questions about *how to export math* from other formats, or need help t
 
 **번역:** 다른 포맷에서 *수식을 내보내는 방법*에 대해 더 궁금하거나, 특정 워크플로에 맞게 스크립트를 조정하는 데 도움이 필요하면 댓글을 남겨 주세요. 즐거운 코딩 되세요!
 
-![LaTeX 수식 내보내기로 Word 문서를 TXT 파일로 저장](https://example.com/images/save-doc-txt-latex.png "변환 후 LaTeX 수식이 포함된 output.txt 파일을 보여주는 이미지 – 문서를 txt로 저장")
-
 ---

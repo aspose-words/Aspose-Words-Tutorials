@@ -247,8 +247,6 @@ Document loaded and saved to C:\Your\Path\output.pdf
 
 ## दृश्य अवलोकन
 
-![Diagram showing configure document load options flow](https://example.com/images/load-options-flow.png "Diagram showing configure document load options flow")
-
 *छवि प्रवाह को दर्शाती है: callback → LoadOptions → Document constructor → warning handling.*
 
 ## निष्कर्ष

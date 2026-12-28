@@ -76,8 +76,6 @@ Du behöver tre saker innan du börjar: .NET 6.0 (eller senare), Aspose.Words 
 - En exempel‑`input.docx` med vanlig text **och** minst en Office Math‑ekvation
 - Din föredragna IDE (Visual Studio, Rider, VS Code, etc.)
 
-![Exempel på konvertering av docx till markdown](https://example.com/convert-docx-to-markdown.png "Exempel på konvertering av docx till markdown")
-
 *Bildens alt‑text: "Exempel på konvertering av docx till markdown som visar kod och utdatafil"*  
 
 ## Steg 1: Läs in DOCX‑filen

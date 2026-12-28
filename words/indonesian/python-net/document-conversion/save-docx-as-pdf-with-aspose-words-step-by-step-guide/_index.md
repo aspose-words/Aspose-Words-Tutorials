@@ -302,8 +302,6 @@ Jika Anda penasaran tentang langkah selanjutnya, pertimbangkan untuk mengeksplor
 
 Selamat coding, dan nikmati kemudahan mengubah file Word menjadi PDF hanya dengan beberapa baris Python!
 
-![ilustrasi menyimpan docx sebagai pdf](https://example.com/images/save-docx-as-pdf.png "Ilustrasi yang menunjukkan proses menyimpan docx sebagai pdf")
-
 ---
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?

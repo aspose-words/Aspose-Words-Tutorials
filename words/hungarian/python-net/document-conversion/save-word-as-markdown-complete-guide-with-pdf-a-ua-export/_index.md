@@ -47,8 +47,6 @@ A végén egy tiszta `.md` fájlt kapsz, amely tükrözi az eredeti `.docx`‑
 
 Ha ezek megvannak, vágjunk bele.
 
-![Diagram of the conversion pipeline – save word as markdown, then convert to PDF/A‑UA](https://example.com/images/convert-pipeline.png "save word as markdown pipeline")
-
 ## Word mentése markdownként – Lépésről‑lépésre
 
 ### Load DOCX with Recovery Mode

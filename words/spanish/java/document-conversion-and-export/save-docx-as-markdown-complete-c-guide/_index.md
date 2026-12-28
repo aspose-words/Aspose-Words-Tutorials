@@ -229,5 +229,3 @@ Ahora tienes una receta sólida y lista para producción para **guardar docx com
 ¡Feliz conversión, y siéntete libre de dejar un comentario si encuentras algún problema! 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

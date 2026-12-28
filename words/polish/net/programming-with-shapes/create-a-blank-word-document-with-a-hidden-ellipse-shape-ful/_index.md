@@ -68,8 +68,6 @@ Czy kiedykolwiek potrzebowałeś stworzyć **pusty dokument Word**, a następnie
 
 Nie są wymagane żadne zewnętrzne biblioteki poza Aspose.Words, a kod działa z wersją 24.10 lub nowszą (właściwość `Hidden` została wprowadzona w tym wydaniu). Zaczynajmy.
 
-![Diagram ukrytej elipsy wewnątrz pustego dokumentu Word](https://example.com/hidden-ellipse.png "Ukryty kształt elipsy wstawiony do pustego dokumentu Word")
-
 ## Utwórz pusty dokument Word i wstaw ukryty kształt elipsy
 
 Pierwszym krokiem jest uruchomienie zupełnie nowego dokumentu. Pomyśl o `Document` jako o pustym płótnie; `DocumentBuilder` to Twój pędzel.

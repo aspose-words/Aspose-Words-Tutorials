@@ -201,8 +201,6 @@ doc = aw.Document(doc_path, load_opts)
 
 ด้านล่างเป็นแผนภาพไหลง่าย ๆ ที่แสดงกระบวนการกู้คืน  
 
-![แผนภาพการกู้ไฟล์ DOCX ที่เสียหาย](https://example.com/images/recover-corrupted-docx.png "แผนภาพแสดงขั้นตอนการกู้ไฟล์ DOCX ที่เสียหาย")
-
 *Alt text:* **แผนภาพการกู้ไฟล์ DOCX** แสดงการตั้งค่า load options, โหมด recovery, และขั้นตอนการตรวจสอบ
 
 ---

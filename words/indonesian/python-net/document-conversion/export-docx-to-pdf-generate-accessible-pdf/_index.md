@@ -82,8 +82,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Mengapa ini penting:* Flag `pdf_a1a_compliance` memicu pembuatan PDF yang ditandai. Tag menentukan urutan baca logis, memetakan heading ke tingkat outline, dan mengaitkan teks alternatif dengan gambar—persyaratan inti untuk aksesibilitas word ke pdf.
 
-![export docx to pdf with accessibility](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="mengekspor docx ke pdf dengan aksesibilitas"}
-
 ## Menyimpan dokumen sebagai PDF yang dapat diakses
 
 Dengan opsi yang telah dikonfigurasi, Anda dapat menyimpan dokumen. File yang dihasilkan akan menjadi dokumen yang mematuhi PDF/A‑1a dan memenuhi spesifikasi PDF/A serta PDF/UA.

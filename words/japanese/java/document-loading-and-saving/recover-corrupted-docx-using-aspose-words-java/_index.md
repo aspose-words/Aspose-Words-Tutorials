@@ -56,8 +56,6 @@ url: /ja/java/document-loading-and-saving/recover-corrupted-docx-using-aspose-wo
 > • Aspose.Words for Java 23.12（またはそれ以降） – 最新バージョンは多数のエッジケースバグを修正しています。  
 > • 故意に破損させた `Corrupted.docx`（正常なファイルを zip で改変してテストできます）。  
 
-![recover corrupted docx example output](https://example.com/images/recover-corrupted-docx.png "Screenshot of a successfully recovered docx displayed in Microsoft Word")
-
 ## 破損した docx の復元 – フルリカバリーモード
 
 最初に試すべきは **full recovery mode** です。これにより Aspose.Words は寛容になり、読めない部分をスキップし、内部ドキュメントツリーを再構築して、引き続き操作できる `Document` オブジェクトを返します。

@@ -42,8 +42,6 @@ Cubrirémos todo, desde la pequeña importación que necesitas, pasando por el f
 - Iterar sobre objetos `WarningInfo` para registrar o mostrar problemas.
 - Entender cuándo elegir `RECOVER_WITH_WARNINGS` vs `RECOVER_WITHOUT_WARNINGS`.
 
-![recover word document example](https://example.com/images/recover-word-document.png "recover word document example")
-
 ---
 
 ## Paso 1: Preparar tu proyecto e importar clases

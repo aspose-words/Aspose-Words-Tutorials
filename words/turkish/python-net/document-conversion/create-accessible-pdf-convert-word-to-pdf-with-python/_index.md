@@ -67,8 +67,6 @@ Bu öğreticide **Word'ten PDF'ye dönüştürme**, doğru uyumluluk seviyesini 
 
 > **Önkoşul:** Python’a temel bir hakimiyet ve aktif bir Aspose.Words lisansı (veya ücretsiz deneme). Başka üçüncü‑taraf kütüphane gerekmez.
 
-![Erişilebilir PDF örneği](https://example.com/images/create-accessible-pdf.png "Oluşturulmuş bir erişilebilir PDF dosyasını gösteren ekran görüntüsü")
-
 ## Adım 1: Aspose.Words for Python’u Kurun
 
 **Word'ten PDF'ye dönüştürme** işlemini yapabilmek için ağır işi yapan kütüphaneye ihtiyacınız var. Bir terminal açın ve şu komutu çalıştırın:

@@ -59,8 +59,6 @@ url: /zh-hant/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-
 
 > **你將獲得：** 完整、可執行的程式、每一步的清晰說明，以及將解決方案擴展至更大文件或不同 LLM 供應商的技巧。
 
-![本地 llm 教學圖示](https://example.com/local-llm-tutorial-diagram.png "說明本地 llm 教學流程的圖表")
-
 ## 前置條件
 
 - .NET 6.0 SDK 或更新版本（可從 Microsoft 官方網站下載）

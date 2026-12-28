@@ -130,8 +130,6 @@ print(f"Document saved to {output_path}")
 
 Když otevřete *ShadowShape.docx*, uvidíte prázdnou stránku obsahující obdélník s měkkým, poloprůhledným stínem posunutým o 5 pt v obou směrech.
 
-![Výsledek vytvoření prázdného dokumentu Word s tvarem obsahujícím efekt stínu](https://example.com/placeholder-image.png){: .center-image alt="Výsledek vytvoření prázdného dokumentu Word s tvarem obsahujícím efekt stínu"}
-
 *Obrázek výše ukazuje finální výstup: obdélníkový tvar s viditelným aplikovaným stínem.*
 
 ## Kompletní spustitelný příklad

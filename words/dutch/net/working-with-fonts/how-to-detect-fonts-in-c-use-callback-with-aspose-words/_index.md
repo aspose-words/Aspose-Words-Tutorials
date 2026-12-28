@@ -41,8 +41,6 @@ Aan het einde kun je automatisch **lettertypen detecteren** in elk DOCX, DOC of 
 
 ---
 
-![Hoe lettertypen detecteren in een Word‑document met Aspose.Words waarschuwing‑callback](https://example.com/images/detect-fonts.png "hoe lettertypen detecteren in een Word‑document")
-
 ## Wat je nodig hebt
 
 * **.NET 6.0** of later (het voorbeeld compileert ook met .NET Framework 4.6+).  

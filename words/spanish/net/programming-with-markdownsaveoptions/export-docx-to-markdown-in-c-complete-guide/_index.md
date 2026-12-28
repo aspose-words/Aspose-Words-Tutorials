@@ -221,5 +221,3 @@ Siéntete libre de experimentar: prueba diferentes valores de `EmptyParagraphExp
 ¿Tienes preguntas sobre **exportar documento Word a markdown** o necesitas ayuda para ajustar la salida a un generador de sitios estáticos? Deja un comentario abajo, ¡y feliz codificación!  
 
 ---
-
-![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")

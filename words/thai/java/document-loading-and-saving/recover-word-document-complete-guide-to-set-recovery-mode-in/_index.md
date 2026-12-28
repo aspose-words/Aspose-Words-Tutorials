@@ -41,8 +41,6 @@ url: /th/java/document-loading-and-saving/recover-word-document-complete-guide-t
 
 ---
 
-![recover word document example](https://example.com/images/recover-word-document.png "recover word document example")
-
 ---
 
 ## ขั้นตอนที่ 1: เตรียมโปรเจกต์และ Import คลาส

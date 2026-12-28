@@ -201,8 +201,6 @@ doc = aw.Document(doc_path, load_opts)
 
 아래는 복구 프로세스를 시각화한 간단한 흐름도입니다.  
 
-![손상된 docx 복구 워크플로우 다이어그램](https://example.com/images/recover-corrupted-docx.png "손상된 docx 복구 단계들을 보여주는 다이어그램")
-
 *Alt text:* **손상된 docx** 워크플로우 다이어그램은 로드 옵션, 복구 모드 및 검증 단계를 시각화합니다.
 
 ---

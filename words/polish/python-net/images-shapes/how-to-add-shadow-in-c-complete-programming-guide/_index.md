@@ -43,8 +43,6 @@ Jeśli kiedykolwiek patrzyłeś na płaski prostokąt i pomyślałeś „to potr
 
 To wszystko — bez dodatkowych bibliotek, bez magii. Zanurzmy się.
 
-![Przykład kształtu z miękkim czarnym cieniem – jak dodać cień](https://example.com/placeholder-shadow.png "przykład jak dodać cień")
-
 ## Krok 1: Konfiguracja projektu i import przestrzeni nazw
 
 Najpierw utwórz nową aplikację konsolową (lub dowolny projekt C#) i dodaj pakiet NuGet Aspose.Words:

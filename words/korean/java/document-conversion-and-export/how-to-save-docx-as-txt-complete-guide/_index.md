@@ -248,6 +248,4 @@ class Program
 
 ---
 
-![DOCX를 TXT로 저장하는 방법 다이어그램](https://example.com/placeholder.png "DOCX를 TXT로 저장하는 흐름을 보여주는 다이어그램")
-
 *Image alt text:* **Aspose.Words를 사용해 DOCX를 TXT로 저장하는 과정을 보여주는 다이어그램으로, 문서 로드부터 수식을 MathML로 내보내는 각 단계를 강조합니다.**

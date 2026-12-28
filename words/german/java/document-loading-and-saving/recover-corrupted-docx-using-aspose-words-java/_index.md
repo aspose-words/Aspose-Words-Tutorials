@@ -62,8 +62,6 @@ In diesem Tutorial führen wir Sie durch ein vollständiges, sofort ausführbare
 
 Wenn Sie das bereits haben, großartig – lassen Sie uns loslegen.
 
-![Beispielausgabe der Wiederherstellung von beschädigtem docx](https://example.com/images/recover-corrupted-docx.png "Screenshot eines erfolgreich wiederhergestellten docx, angezeigt in Microsoft Word")
-
 ## Beschädigtes docx wiederherstellen – Vollständiger Wiederherstellungsmodus
 
 Das Erste, was Sie versuchen sollten, ist **Vollständiger Wiederherstellungsmodus**. Dieser weist Aspose.Words an, nachsichtig zu sein: Es überspringt nicht lesbare Teile, baut den internen Dokumentenbaum neu auf und gibt ein `Document`‑Objekt zurück, mit dem Sie weiterhin arbeiten können.

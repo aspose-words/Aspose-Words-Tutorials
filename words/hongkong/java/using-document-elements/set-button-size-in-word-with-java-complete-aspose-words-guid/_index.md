@@ -133,8 +133,6 @@ public class InsertCommandButtonDemo {
 
 ### 預期輸出截圖
 
-![顯示已插入按鈕且設定按鈕大小的 Word 文件](https://example.com/images/set-button-size.png "使用 Aspose.Words for Java 設定按鈕大小的 Word 檔案截圖")
-
 *Alt text:* 使用 Java 在 Word 文件中設定按鈕大小
 
 ## 步驟 5（可選）：新增更多控制項或樣式化按鈕

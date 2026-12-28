@@ -70,8 +70,6 @@ url: /zh-hant/net/ai-powered-document-processing/create-custom-ai-model-full-gui
 
 除了 AI 客戶端與 DOCX 解析器外，無需其他 NuGet 套件；本教學會明確說明需要的 `using` 指令。
 
-![說明如何建立自訂 AI 模型、載入 DOCX 檔案、執行文法檢查並檢視結果的圖示](https://example.com/ai-grammar-workflow.png "建立自訂 AI 模型工作流程圖")
-
 *Alt text: 圖示說明如何建立自訂 AI 模型並在 Word 文件上執行文法檢查。*
 
 ## 步驟 1：建立自訂 AI 模型 – 設定端點與驗證

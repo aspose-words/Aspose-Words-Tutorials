@@ -179,8 +179,6 @@ mvn compile exec:java -Dexec.mainClass="com.example.markdown.WordToMarkdownConve
 
 Bu satır, **extract images from docx** ve her biri için **generate unique image name** işlemlerini başarıyla yaptığımızı kanıtlar.
 
-![Word'ü markdown'a dönüştürme sürecini gösteren diyagram](https://example.com/convert-word-to-markdown-diagram.png "Word'ü markdown'a dönüştürme süreci")
-
 *Yukarıdaki diyagram akışı görselleştirir: DOCX yükle → kaynakları yakala → yeniden adlandır → Markdown kaydet.*
 
 ## Adım 4: Yaygın Kenar Durumlarını Ele Alma

@@ -231,5 +231,3 @@ Set `args.KeepResourceStreamOpen = false` (as shown) so the library closes each 
 Ahora tienes una solución robusta, de extremo a extremo, para **guardar docx como markdown**, **convertir word a markdown** y **extraer imágenes de docx** en C#. Al aprovechar `IResourceSavingCallback` controlas exactamente dónde se coloca cada imagen, haciendo que la salida esté lista para generadores de sitios estáticos, pipelines de documentación o cualquier flujo de trabajo que consuma Markdown puro.
 
 ¿Listo para el siguiente paso? Intenta convertir un lote de archivos DOCX en un bucle, o experimenta con la bandera `ExportImagesAsBase64` para incrustar imágenes directamente en el Markdown – ambos están a solo unas líneas de distancia. Si encontraste útil esta guía, siéntete libre de compartirla, darle una estrella al repositorio donde guardas tus fragmentos, o dejar un comentario con tus propias mejoras. ¡Feliz codificación!
-
-![Diagrama de flujo que muestra el proceso de guardar docx como markdown](https://example.com/placeholder.png "flujo de guardar docx como markdown")

@@ -129,8 +129,6 @@ Wenn das Skript fertig ist, haben Sie:
 * `output.md` – eine saubere Markdown‑Datei mit erhaltenen leeren Absätzen und LaTeX‑Gleichungen.  
 * `output.pdf` – ein barrierefreies PDF, das PDF/UA entspricht und korrekt getaggte schwebende Formen enthält.
 
-![Vorschau des wiederhergestellten Dokuments, das erhaltene leere Absätze und LaTeX‑Gleichungen zeigt](https://example.com/recovered-doc-preview.png "Recovered document preview")
-
 ## Vollständiges Skript zum Kopieren und Einfügen
 
 Unten finden Sie das komplette, ausführbare Programm. Speichern Sie es als `recover_docx.py` und führen Sie `python recover_docx.py` aus.

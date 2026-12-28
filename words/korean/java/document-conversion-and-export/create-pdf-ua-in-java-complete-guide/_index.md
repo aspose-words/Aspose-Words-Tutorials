@@ -144,8 +144,6 @@ public class PdfUaGenerator {
 
 프로그램을 실행하면 대상 폴더에 `ua‑compliant.pdf`가 생성됩니다. Acrobat Reader에서 열어 *File → Properties → Description* 아래에 **PDF/UA‑1** 플래그가 표시되는지 확인하세요.
 
-![Adobe Acrobat Reader에서 열린 준수 PDF를 보여주는 PDF UA 생성 예시](https://example.com/images/create-pdf-ua.png "create pdf ua example")
-
 [Adobe Acrobat Reader에서 열린 준수 PDF를 보여주는 PDF UA 생성 예시](https://example.com/images/create-pdf-ua.png "create pdf ua example")
 
 ## 자주 묻는 질문

@@ -106,8 +106,6 @@ public class AddLeaderLinesDemo {
 
 `saveAsPng` 호출은 선택 사항이지만 시각적 결과를 확인하는 데 유용합니다. 프로그램을 실행하면 아래와 유사한 이미지가 표시됩니다.
 
-![Add leader lines to pie chart](https://example.com/assets/pie-leader-lines.png "Add leader lines to pie chart – exploded slice with blue color and leader lines")
-
 *그림: 첫 번째 슬라이스가 분리되고 파란색으로 색칠되며, 라벨과 리더 라인으로 연결된 파이 차트.*
 
 ## 리더 라인 사용자 정의 (고급)

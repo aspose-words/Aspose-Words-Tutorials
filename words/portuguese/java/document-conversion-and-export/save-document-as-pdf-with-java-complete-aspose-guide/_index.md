@@ -203,5 +203,3 @@ Acabamos de mostrar como **salvar documento como pdf** usando Aspose.Words para 
 A seguir, você pode explorar recursos como conformidade PDF/A, assinaturas digitais ou conversão de múltiplos documentos em paralelo. A biblioteca é rica—experimente suas outras opções para ver o que se encaixa no seu fluxo de trabalho.
 
 Tem um cenário de conversão complicado ou um bug que não consegue resolver? Deixe um comentário e vamos solucionar juntos. Boa codificação e aproveite seus PDFs recém‑criados!  
-
-![diagrama do fluxo de salvar documento como pdf](https://example.com/images/save-document-as-pdf.png "diagrama do fluxo de salvar documento como pdf")

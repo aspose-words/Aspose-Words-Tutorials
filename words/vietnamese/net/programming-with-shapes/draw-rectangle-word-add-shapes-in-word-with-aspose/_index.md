@@ -53,8 +53,6 @@ Nếu bạn đã quen với C# cơ bản và có bản sao của Aspose.Words, b
 
 > **Pro tip:** Aspose.Words hoạt động với .NET 6, .NET 7 và .NET Framework 4.6+. Chọn môi trường chạy phù hợp với dự án của bạn.
 
-![ví dụ vẽ hình chữ nhật trong Word](https://example.com/placeholder-image.png "vẽ hình chữ nhật – các hình đã nhóm trong tệp Word")
-
 ## draw rectangle word – Thiết Lập Tài Liệu
 
 Trước khi chúng ta có thể **draw rectangle word**, chúng ta cần một canvas sạch sẽ. Lớp `Document` là canvas đó; `DocumentBuilder` là cọ vẽ của chúng ta.

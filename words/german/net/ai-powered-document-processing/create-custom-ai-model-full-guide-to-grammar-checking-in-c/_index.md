@@ -74,8 +74,6 @@ In diesem Tutorial führen wir Sie durch eine schlanke, selbstgehostete Lösung,
 
 Es werden keine zusätzlichen NuGet‑Pakete über den KI‑Client und den DOCX‑Parser hinaus benötigt; das Tutorial zeigt genau, welche `using`‑Direktiven Sie benötigen.
 
-![Diagramm, das zeigt, wie man ein benutzerdefiniertes KI‑Modell erstellt, eine DOCX‑Datei lädt, die Grammatikprüfung ausführt und die Ergebnisse anzeigt](https://example.com/ai-grammar-workflow.png "Diagramm zum Workflow eines benutzerdefinierten KI‑Modells")
-
 *Alt-Text: Diagramm, das zeigt, wie man ein benutzerdefiniertes KI‑Modell erstellt und die Grammatikprüfung in einem Word‑Dokument ausführt.*
 
 ---

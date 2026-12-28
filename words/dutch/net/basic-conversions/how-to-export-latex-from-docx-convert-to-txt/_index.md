@@ -30,8 +30,6 @@ In deze tutorial lopen we stap voor stap door een compleet, kant‑klaar C#‑vo
 
 > **Pro tip:** dezelfde aanpak werkt met .NET 6+ en .NET Framework 4.7+. Zorg er alleen voor dat je het nieuwste Aspose.Words NuGet‑pakket hebt toegevoegd.
 
-![Voorbeeld van LaTeX exporteren vanuit DOCX](https://example.com/images/export-latex-docx.png "Voorbeeld van LaTeX exporteren vanuit DOCX")
-
 ## Wat je zult leren
 
 - Een *.docx* bestand programmatically laden.  

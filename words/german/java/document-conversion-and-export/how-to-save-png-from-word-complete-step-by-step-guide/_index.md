@@ -144,8 +144,6 @@ Wenn Sie die Einstellung „eine Seite pro Bild“ verwendet haben, fügt Aspose
 
 Wenn Sie eine dieser Dateien öffnen, sehen Sie scharfe, verlustfreie PNGs, die dem ursprünglichen Word‑Layout entsprechen – Tabellen bleiben ausgerichtet, Schriften werden korrekt gerendert und Bilder behalten ihre Originalauflösung bei.
 
-![Beispielausgabe zum Speichern von PNG](https://example.com/assets/png-output.png "Beispielausgabe zum Speichern von PNG")
-
 *Alt‑Text: Beispielausgabe zum Speichern von PNG*
 
 ## Voll funktionsfähiges Beispiel

@@ -45,8 +45,6 @@ Ennyi. Nem szükséges semmilyen extra NuGet csomag a `Aspose.Words`‑en kív�
 
 ## Áttekintő diagram
 
-![Create PDF from Word conversion flow with font detection](https://example.com/flow-diagram.png "Create PDF from Word process")
-
 *Alt text: Diagram, amely bemutatja a PDF‑létrehozás lépéseit Wordből, miközben hiányzó betűtípusokat észlel.*
 
 ---

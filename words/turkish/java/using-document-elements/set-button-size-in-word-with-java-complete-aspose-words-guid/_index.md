@@ -137,8 +137,6 @@ Microsoft Word'de `CommandButtonDemo.docx` dosyasını açtığınızda, sol ken
 
 ### Beklenen Çıktı Ekran Görüntüsü
 
-![Word belgesinde eklenen düğme ve ayarlanan düğme boyutu gösteriliyor](https://example.com/images/set-button-size.png "Aspose.Words for Java kullanılarak düğme boyutu ayarlanmış bir Word dosyasının ekran görüntüsü")
-
 *Alt metin:* Java kullanarak bir Word belgesinde düğme boyutunu ayarlama
 
 ## Adım 5 (İsteğe Bağlı): Daha Fazla Kontrol Ekleme veya Düğmeyi Stilize Etme

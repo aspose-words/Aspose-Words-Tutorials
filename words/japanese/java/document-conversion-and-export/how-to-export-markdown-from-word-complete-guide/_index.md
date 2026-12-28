@@ -220,5 +220,3 @@ public class Main {
 楽しいコーディングを！そして、ドキュメントが常にクリーンで画像豊富でありますように。
 
 ---  
-
-![Word から Markdown をエクスポートする流れ – DOCX から Markdown へ、画像をサブフォルダーに配置するプロセスを示す図](https://example.com/placeholder.png "markdown エクスポート図")

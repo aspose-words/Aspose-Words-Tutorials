@@ -160,8 +160,6 @@ Anda bahkan dapat menganimasikan nilai-nilai ini jika menghasilkan serangkaian s
 
 Buka `shadow_demo.pdf` di penampil PDF apa pun. Anda akan melihat persegi panjang bersih dengan bayangan hitam semi‑transparan yang lembut, teroffset secara diagonal ke kanan‑bawah. Jika bayangan terlihat terlalu keras, turunkan `opacity` atau tingkatkan `blur`. Ingin tampilan lebih ringan? Coba `aw.Color.gray` alih-alih hitam.
 
-![Contoh menambahkan bayangan ke bentuk](https://example.com/shadow_demo.png "Contoh menambahkan bayangan ke bentuk")
-
 *Teks alt gambar: “Contoh menambahkan bayangan ke bentuk – persegi panjang dengan bayangan drop yang dibuat menggunakan Aspose.Words untuk Python.”*
 
 ---

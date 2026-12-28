@@ -60,8 +60,6 @@ url: /ar/java/document-loading-and-saving/recover-corrupted-docx-using-aspose-wo
 
 إذا كان لديك كل ذلك، رائع—لنبدأ.
 
-![مثال على استعادة ملف docx تالف](https://example.com/images/recover-corrupted-docx.png "لقطة شاشة لملف docx تم استعادته بنجاح في Microsoft Word")
-
 ## استعادة ملف docx التالف – وضع الاستعادة الكامل
 
 أول شيء تريد تجربته هو **وضع الاستعادة الكامل**. هذا يخبر Aspose.Words بأن يكون متسامحًا: سيتخطى الأجزاء غير القابلة للقراءة، يعيد بناء شجرة المستند الداخلية، ويعيد كائن `Document` يمكنك الاستمرار في العمل معه.

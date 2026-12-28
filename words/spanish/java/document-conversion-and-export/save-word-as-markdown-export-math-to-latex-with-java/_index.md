@@ -197,8 +197,6 @@ Ejecuta el programa (`java MathToLatexMarkdown`) y verás el mensaje en la conso
 
 ## Captura de salida esperada
 
-![salida de guardar Word como markdown con ecuaciones LaTeX](https://example.com/images/markdown-latex-output.png "salida de guardar Word como markdown con ecuaciones LaTeX")
-
 *La imagen muestra un fragmento del Markdown generado donde la ecuación `\int_{a}^{b} f(x)\,dx` está envuelta en `$$`.*
 
 ---

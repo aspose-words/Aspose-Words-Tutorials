@@ -182,6 +182,4 @@ Volgende stappen? Probeer `PdfSaveOptions` te vervangen door `ImageSaveOptions` 
 
 Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je ergens tegenaan loopt! 
 
-![preview van docx opslaan als pdf](https://example.com/images/save-docx-as-pdf.png "docx opslaan als pdf")
-
 ---

@@ -76,8 +76,6 @@ Você precisará de três coisas antes de começar: .NET 6.0 (ou superior), o 
 - Um arquivo `input.docx` com texto normal **e** ao menos uma equação do Office Math
 - Seu IDE preferido (Visual Studio, Rider, VS Code, etc.)
 
-![Exemplo de conversão de docx para markdown](https://example.com/convert-docx-to-markdown.png "Exemplo de conversão de docx para markdown")
-
 *Texto alternativo da imagem: "Exemplo de conversão de docx para markdown mostrando código e arquivo de saída"*  
 
 ## Etapa 1: Carregar o arquivo DOCX

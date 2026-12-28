@@ -118,8 +118,6 @@ Font substitution: Font 'Calibri' not found. Substituted with 'Arial'.
 Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Roman'.
 ```
 
-![ภาพหน้าจอผลลัพธ์การตรวจจับฟอนต์](https://example.com/images/font-warning-output.png "ผลลัพธ์คอนโซลที่แสดงวิธีตรวจจับฟอนต์ใน Java")
-
 *ข้อความแทนภาพ:* *ผลลัพธ์คอนโซลที่แสดงวิธีตรวจจับฟอนต์ในเอกสาร Word ของ Java.*
 
 ## โบนัส – วิธีตรวจสอบฟอนต์ที่หายไปโดยโปรแกรม

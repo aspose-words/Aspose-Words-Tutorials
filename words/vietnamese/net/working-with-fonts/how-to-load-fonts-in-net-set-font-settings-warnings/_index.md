@@ -64,8 +64,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, 
 
 Đó là tất cả—không cần dịch vụ phụ trợ, không cần file cấu hình lạ. Nếu bạn đã có ba mục trên, bạn đã sẵn sàng để theo dõi.
 
-![sơ đồ ví dụ cách tải phông chữ](https://example.com/how-to-load-fonts-diagram.png)
-
 *Văn bản thay thế ảnh: sơ đồ ví dụ cách tải phông chữ*
 
 ## Bước 1: Tạo Load Options và Bật Cài đặt Phông chữ Tùy chỉnh  

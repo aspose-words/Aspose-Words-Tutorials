@@ -229,8 +229,6 @@ Nếu không có cảnh báo nào xuất hiện, thao tác **lưu word thành pd
 
 ## Tóm Tắt Hình Ảnh
 
-![Sơ đồ quy trình lưu Word thành PDF](https://example.com/diagram.png "Sơ đồ quy trình lưu Word thành PDF")
-
 *Văn bản thay thế ảnh:* **lưu word thành pdf** quy trình hiển thị việc tải, thu thập cảnh báo, và xuất PDF.
 
 ## Câu Hỏi Thường Gặp & Trả Lời

@@ -109,8 +109,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 जब आप *ShadowRectangle.docx* को Microsoft Word में खोलेंगे, तो आपको 200 × 100‑पॉइंट आयत दिखेगी जिसमें डार्क‑ग्रे, हल्का ब्लर किया हुआ, 30 % पारदर्शी शैडो तीन पॉइंट दाएँ और नीचे की ओर ऑफ़सेट किया हुआ होगा। प्रभाव सूक्ष्म है लेकिन समतल लेआउट में गहराई जोड़ता है।
 
-![create rectangle shape with shadow in Aspose.Words](https://example.com/placeholder-image.png "create rectangle shape with shadow in Aspose.Words")
-
 *छवि वैकल्पिक पाठ:* **Aspose.Words में शैडो के साथ आयत आकार बनाना** – चित्र अंतिम दस्तावेज़ में शेडेड आयत को दर्शाता है।
 
 ## सामान्य विविधताएँ और किनारी मामलों

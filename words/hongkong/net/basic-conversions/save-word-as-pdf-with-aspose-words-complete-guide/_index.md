@@ -226,8 +226,6 @@ class FullDemo
 
 ## 視覺摘要
 
-![save word as pdf 工作流程圖示](https://example.com/diagram.png "save word as pdf 工作流程")
-
 *圖片說明文字:* **save word as pdf** 工作流程，顯示載入、警告收集與 PDF 輸出。
 
 ## 常見問題與解答

@@ -209,5 +209,3 @@ Aspose.Words for .NET を使用して、Word 文書から **LaTeX をエクス�
 次のチャレンジはどうですか？ このパイプラインを CI/CD ジョブに組み込み、Git リポジトリで新しい `.docx` ファイルを監視し、リアルタイムで変換して静的サイトジェネレータに公開します。また、**markdown としてドキュメントを保存** する方法を Docker、Azure Functions など様々な環境で試してみてください。
 
 変換中に数式が欠落したり画像サイズが予期せぬものになった場合は、上記のヒントセクションを再確認するか、下にコメントを残してください。変換を楽しんでください！
-
-![LaTeX エクスポート付きで DOCX から Markdown への変換フローを示す図 – how to export latex](https://example.com/convert-flow.png "DOCX から Markdown に変換しながら LaTeX をエクスポートする方法を示す図")

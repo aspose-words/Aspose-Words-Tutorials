@@ -213,5 +213,3 @@ public class ConvertDocxToPdfAccessible {
 Помните, создание доступных PDF — это не одноразовая задача; это привычка, которую вы внедрите в каждый конвейер экспорта. Попробуйте, сломайте несколько PDF и наблюдайте, как ваш код становится более инклюзивным.
 
 *Счастливого кодинга, и делайте PDF‑файлы дружелюбными для всех!* 
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

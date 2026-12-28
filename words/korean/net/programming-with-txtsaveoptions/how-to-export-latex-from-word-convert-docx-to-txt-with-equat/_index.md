@@ -210,5 +210,3 @@ Aspose는 기본 `.tex` 라이터를 제공하지 않지만, 내보낸 후 `.txt
 다음 도전에 준비되셨나요? 다국어 문서에 대해 **docx를 txt로 저장**을 시도하거나, `pdflatex`와 같은 도구로 LaTeX 스니펫을 PDF로 변환해 보세요. Aspose.Words와 견고한 LaTeX 워크플로를 결합하면 가능성은 무한합니다.
 
 ---
-
-![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")

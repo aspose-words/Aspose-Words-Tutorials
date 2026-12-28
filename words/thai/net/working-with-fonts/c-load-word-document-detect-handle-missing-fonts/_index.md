@@ -42,8 +42,6 @@ url: /th/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts
 
 พร้อมหรือยัง? ไปดูกันเลย
 
-![c# load word document missing fonts detection](https://example.com/placeholder.png "c# load word document – ตรวจจับฟอนต์ที่หายไป")
-
 ## Step 1: Set Up LoadOptions for Font Substitution Warnings
 
 เมื่อคุณ **c# load word document**, Aspose.Words จะใช้เอนจินการตั้งค่าฟอนต์ภายในโดยค่าเริ่มต้นมันจะแทนที่ฟอนต์ที่หายไปโดยเงียบ ๆ ซึ่งอาจทำให้ปัญหาไม่ปรากฏ เพื่อให้เอนจินบอกเรา เราจะสร้างอินสแตนซ์ของ `LoadOptions` และเชื่อมต่อกับอ็อบเจกต์ `FontSettings`

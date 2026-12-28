@@ -57,7 +57,6 @@ Wenn Sie mit grundlegender Java‑Syntax vertraut sind, können Sie loslegen.
 ---
 
 ## Diagramm des Workflows
-![Diagramm, das den build grammar checker java‑Workflow zeigt – Laden eines Word‑Dokuments, Weitergabe des Textes an einen benutzerdefinierten Model‑Provider und Meldung von Grammatikfehlern](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

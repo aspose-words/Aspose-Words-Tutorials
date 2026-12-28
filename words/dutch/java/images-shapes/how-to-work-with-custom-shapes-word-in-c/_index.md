@@ -159,8 +159,6 @@ Schrijf tenslotte het document naar schijf. Het bestand bevat de verborgen groep
 
 Het uitvoeren van het programma maakt `GroupedShapes.docx` aan in de uitvoermap. Het openen van het bestand toont geen zichtbare vormen omdat de groep verborgen is, maar de XML verwijst nog steeds naar de rechthoek en ellips.
 
-![Voorbeeld van aangepaste vormen in Word](https://example.com/images/custom-shapes-word.png "Voorbeeld van aangepaste vormen in Word")
-
 *De screenshot illustreert de verborgen groep (alleen zichtbaar wanneer verborgen tekst is ingeschakeld).*
 
 ## Veelvoorkomende variaties en randgevallen

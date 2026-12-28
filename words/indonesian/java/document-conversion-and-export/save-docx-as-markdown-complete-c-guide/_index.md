@@ -230,5 +230,3 @@ Langkah selanjutnya? Coba masukkan markdown yang dihasilkan ke generator situs s
 Selamat mengonversi, dan jangan ragu meninggalkan komentar jika Anda menemukan kendala! 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

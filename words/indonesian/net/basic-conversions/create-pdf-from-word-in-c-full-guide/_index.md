@@ -43,8 +43,6 @@ Dalam tutorial ini kami akan memandu Anda mengonversi dokumen Word ke PDF menggu
 
 Tidak ada pustaka lain yang diperlukan.
 
-![Contoh Membuat PDF dari Word](https://example.com/images/create-pdf-from-word.png "Membuat PDF dari Word menggunakan Aspose.Words")
-
 ## Langkah 1 – Muat Dokumen Word Sumber
 
 Sebelum Anda dapat **mengonversi docx ke pdf**, Anda perlu memuat file Word ke dalam memori. Kelas `Document` mewakili seluruh `.docx` dan memberi Anda akses penuh ke kontennya, gaya, dan tata letaknya.

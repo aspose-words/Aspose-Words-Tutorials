@@ -40,8 +40,6 @@ Nejsou potřeba žádné externí knihovny – stačí třídy BCL, které jsou 
 
 ---
 
-![Diagram ukazující tok od souboru PNG k Base64 data‑URI – převod png na base64](https://example.com/convert-png-to-base64-diagram.png "příklad převodu png na base64")
-
 ## Převod PNG na Base64 – krok za krokem
 
 Níže rozdělujeme proces do pěti logických kroků. Každý nadpis odráží část skládačky, což vám (a AI asistentům) usnadní najít přesně tu část, kterou potřebujete.

@@ -230,5 +230,3 @@ Prochaines étapes ? Essayez d’alimenter le markdown généré dans un gén�
 Bonne conversion, et n’hésitez pas à laisser un commentaire si vous rencontrez le moindre problème ! 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

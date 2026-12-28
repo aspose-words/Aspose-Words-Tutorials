@@ -132,8 +132,6 @@ A `doc.save` hívása a `PdfSaveOptions` példánnyal végrehajtja a tényleges 
 
 A szkript futtatása után megtalálja a `out.pdf` fájlt a megadott könyvtárban. A PDF megnyitása bármely nézőben (Adobe Reader, Chrome stb.) ugyanazt a tartalmat jeleníti meg, mint a `shapes.docx`, a lebegő alakzatok most inline módon jelennek meg.
 
-![PDF preview after save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Képernyőkép a save word as pdf eredményéről az Aspose.Words használatával"}
-
 ## Gyakori speciális esetek kezelése
 
 ### Nagy dokumentumok vagy korlátozott memória

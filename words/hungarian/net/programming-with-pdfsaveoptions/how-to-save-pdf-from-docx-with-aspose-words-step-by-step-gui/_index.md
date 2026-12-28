@@ -186,5 +186,3 @@ class Program
 Készen áll a következő kihívásra? Próbálja meg exportálni más formátumokba (pl. HTML, EPUB) a `document.Save("output.html")`‑val, vagy kísérletezzen a PDF/A megfelelőséggel a hosszú távú archiváláshoz. Ugyanazok az elvek—betöltés, beállítások konfigurálása, mentés—alkalmazhatók minden esetben.
 
 Boldog kódolást, és legyenek a PDF‑jei mindig pontosan úgy, ahogy elképzelte! 
-
-![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")

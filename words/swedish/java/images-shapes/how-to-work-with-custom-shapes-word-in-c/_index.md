@@ -158,8 +158,6 @@ Till sist, skriv dokumentet till disk. Filen kommer att innehålla den dolda gru
 
 När programmet körs skapas `GroupedShapes.docx` i utdata‑mappen. När du öppnar filen visas inga synliga former eftersom gruppen är dold, men XML‑filen refererar fortfarande till rektangeln och ellipsen.
 
-![Exempel på anpassade former i Word](https://example.com/images/custom-shapes-word.png "Exempel på anpassade former i Word")
-
 *Skärmdumpen illustrerar den dolda gruppen (synlig endast när dold text är aktiverad).*
 
 ## Vanliga variationer och kantfall

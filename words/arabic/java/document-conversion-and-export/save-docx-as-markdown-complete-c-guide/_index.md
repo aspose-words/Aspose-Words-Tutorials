@@ -226,5 +226,3 @@ class Program
 ما الخطوات التالية؟ جرّب إدخال الـ markdown المُولد إلى مولد موقع ثابت مثل Hugo أو MkDocs، جرب ربط الأنماط المخصصة، أو عالج مجلد وثائق كامل دفعة واحدة. إذا كنت تتعامل مع ملفات PDF، يمكن لنفس Aspose.Words API تصدير إلى PDF أو HTML أو حتى نص عادي—فقط استبدل فئة `SaveOptions`.
 
 تحويل سعيد، ولا تتردد في ترك تعليق إذا واجهت أي صعوبات! 🚀
-
-![مثال حفظ docx كـ markdown](https://example.com/images/save-docx-as-markdown.png)

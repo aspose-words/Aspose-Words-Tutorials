@@ -146,8 +146,6 @@ foreach (var file in wordFiles)
 
 ## दृश्य अवलोकन
 
-![convert word to pdf उदाहरण आरेख](https://example.com/images/convert-word-to-pdf-diagram.png "Aspose.Words का उपयोग करके DOCX से PDF तक के प्रवाह को दर्शाता आरेख")
-
 *Alt text: “convert word to pdf उदाहरण आरेख जो लोड‑प्रोसेस‑सेव पाइपलाइन को दर्शाता है।”*
 
 ---

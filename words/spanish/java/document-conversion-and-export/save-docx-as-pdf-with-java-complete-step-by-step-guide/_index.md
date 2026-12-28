@@ -184,6 +184,4 @@ Hemos cubierto todo lo que necesitas para **guardar docx como pdf** usando Java 
 
 ¡Feliz codificación, y no dudes en dejar un comentario si encuentras algún problema! 
 
-![vista previa del resultado de guardar docx como pdf](https://example.com/images/save-docx-as-pdf.png "guardar docx como pdf")
-
 ---

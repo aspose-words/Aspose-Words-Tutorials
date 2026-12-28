@@ -217,8 +217,6 @@ Enum `OfficeMathExportMode` menentukan bagaimana objek Office Math diekspor.
 
 ## Gambaran Visual
 
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
 [convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
 
 *Alt text:* “contoh convert docx to txt yang menunjukkan file Word disimpan sebagai teks biasa dengan persamaan LaTeX”

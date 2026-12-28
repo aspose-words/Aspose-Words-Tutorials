@@ -180,8 +180,6 @@ public class DocxToTxtConverter {
 
 > **Výsledek:** `Math.txt` se nachází ve stejné složce a obsahuje jak původní text, tak rovnice formátované v LaTeXu.
 
-![Výsledný txt soubor po uložení docx jako txt s LaTeX matematikou](https://example.com/images/math-txt-output.png "Výsledný txt soubor po uložení docx jako txt s LaTeX matematikou")
-
 *Image alt text:* **Výsledný txt soubor po uložení docx jako txt s LaTeX matematikou**
 
 ---

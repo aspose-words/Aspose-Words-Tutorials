@@ -160,8 +160,6 @@ Finalmente, gravamos o documento no disco. Abrir o arquivo no Microsoft Word mos
 
 Ao abrir `output.docx`, você verá um retângulo com a imagem dentro dele. Clicar na forma seleciona tanto o retângulo quanto a imagem porque elas estão **agrupadas**.
 
-![exemplo de formas agrupadas no Word](https://example.com/images/group-shapes-word.png "exemplo de formas agrupadas no Word")
-
 *Texto alternativo da imagem:* *exemplo de formas agrupadas no Word* – um documento Word mostrando um retângulo e uma imagem agrupados.
 
 ---

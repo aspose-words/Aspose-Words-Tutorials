@@ -146,7 +146,6 @@ public class PdfUaGenerator {
 
 Spuštěním programu se vytvoří `ua‑compliant.pdf` v cílové složce. Otevřete jej v Acrobat Reader a ověřte vlajku **PDF/UA‑1** pod *Soubor → Vlastnosti → Popis*.
 
-![Příklad vytvoření PDF UA zobrazující souladný PDF otevřený v Acrobat Reader](https://example.com/images/create-pdf-ua.png "příklad vytvoření pdf ua")
 [Příklad vytvoření PDF UA zobrazující souladný PDF otevřený v Acrobat Reader](https://example.com/images/create-pdf-ua.png "příklad vytvoření pdf ua")
 
 ## Často kladené otázky

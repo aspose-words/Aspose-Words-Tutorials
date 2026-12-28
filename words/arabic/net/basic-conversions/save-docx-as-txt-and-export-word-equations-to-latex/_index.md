@@ -36,8 +36,6 @@ url: /ar/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-lat
 
 المتطلبات قليلة: بيئة تشغيل .NET حديثة (≥ .NET 6)، حزمة Aspose.Words عبر NuGet، ومستند Word يحتوي على معادلة واحدة على الأقل. إذا كنت مرتاحًا مع C# وتملك Visual Studio أو VS Code، فأنت جاهز للانطلاق.
 
-![Save docx as txt with LaTeX equations](https://example.com/image.png "Save docx as txt with LaTeX equations")
-
 ## ما ستحتاجه
 
 | العنصر | السبب |

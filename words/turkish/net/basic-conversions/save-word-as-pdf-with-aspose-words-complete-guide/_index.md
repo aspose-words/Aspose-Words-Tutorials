@@ -230,8 +230,6 @@ Uyarı çıkmazsa, **save word as pdf** işleminiz kaynak DOCX ile tam aynı fon
 
 ## Görsel Özet
 
-![Word'ü PDF Olarak Kaydet iş akışı diyagramı](https://example.com/diagram.png "Word'ü PDF Olarak Kaydet iş akışı")
-
 *Resim alt metni:* **save word as pdf** iş akışı, yükleme, uyarı toplama ve PDF çıktısını gösterir.
 
 ## Sık Sorulan Sorular & Cevaplar

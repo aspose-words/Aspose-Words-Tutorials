@@ -189,6 +189,4 @@ Máte další otázky ohledně *how to export math* z jiných formátů, nebo 
 
 ---
 
-![Ukládání Word dokumentu jako TXT soubor s exportem LaTeX rovnic](https://example.com/images/save-doc-txt-latex.png "Obrázek ukazující soubor output.txt s LaTeX rovnicemi po konverzi – save document as txt")
-
 ---

@@ -203,5 +203,3 @@ Most bemutattuk, hogyan **save document as pdf**-t lehet végrehajtani az Aspose
 A következő lépésben érdemes lehet felfedezni az **aspose convert docx pdf** funkciókat, mint a PDF/A megfelelőség, digitális aláírások vagy több dokumentum párhuzamos konvertálása. A könyvtár gazdag – kísérletezz a további beállításokkal, hogy megtaláld, mi illik a munkafolyamatodhoz.
 
 Van egy bonyolult konverziós eset vagy egy hiba, amit nem tudsz elhárítani? Írj kommentet, és oldjuk meg együtt. Boldog kódolást, és élvezd az újonnan elkészített PDF-eket!  
-
-![save document as pdf workflow diagram](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")

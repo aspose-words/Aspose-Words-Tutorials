@@ -61,8 +61,6 @@ Vi går igenom varje kodrad, förklarar varför varje del är viktig, och visar 
 
 > **Vad du får:** ett komplett, körbart program, en tydlig förklaring av varje steg, och tips för att skala lösningen till större dokument eller olika LLM‑leverantörer.
 
-![local llm tutorial diagram](https://example.com/local-llm-tutorial-diagram.png "Diagram som illustrerar flödet i den lokala LLM‑handledningen")
-
 ## Förutsättningar
 
 - .NET 6.0 SDK eller senare (du kan ladda ner den från Microsofts webbplats)

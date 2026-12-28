@@ -41,8 +41,6 @@ Am Ende können Sie **Schriftarten automatisch erkennen** in jeder DOCX-, DOC‑
 
 ---
 
-![Wie man Schriftarten in einem Word‑Dokument mit Aspose.Words Warn‑Callback erkennt](https://example.com/images/detect-fonts.png "wie man Schriftarten in einem Word‑Dokument erkennt")
-
 ## Was Sie benötigen
 
 * **.NET 6.0** oder höher (das Beispiel kompiliert auch mit .NET Framework 4.6+).  

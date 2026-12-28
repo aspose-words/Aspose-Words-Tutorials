@@ -46,8 +46,6 @@ url: /ru/net/programming-with-markdownsaveoptions/how-to-use-aspose-to-convert-d
 
 ## Как использовать Aspose для конвертации DOCX в Markdown
 
-![Диаграмма, показывающая поток от DOCX → Aspose.Words → Markdown с уравнениями LaTeX](https://example.com/diagram.png "диаграмма как использовать aspose")
-
 Схема на высоком уровне проста: **load**, **configure**, **save**. Разберём подробнее.
 
 ### 1. Установить Aspose.Words для .NET

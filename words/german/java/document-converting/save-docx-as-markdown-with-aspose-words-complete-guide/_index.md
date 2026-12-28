@@ -200,5 +200,3 @@ Experimentieren Sie gern – tauschen Sie `LATEX` gegen `Unicode` aus, aktiviere
 - Wenn Sie den umgekehrten Weg gehen möchten – **Word‑Dokument‑Markdown zurück zu `.docx` konvertieren** – prüfen Sie Asposes `LoadOptions` für Markdown und die `Document.save`‑Überladung, die in `docx` schreibt.
 
 Viel Spaß beim Coden, und möge Ihre Dokumentation stets synchron bleiben!  
-
-![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration einer Word‑Datei, die in Markdown umgewandelt wird")

@@ -39,8 +39,6 @@ url: /zh/net/basic-conversions/convert-png-to-base64-in-c-complete-guide/
 
 ---
 
-![展示从 PNG 文件到 Base64 data‑URI 流程的示意图 – 将 PNG 转换为 Base64](https://example.com/convert-png-to-base64-diagram.png "将 PNG 转换为 Base64 示例")
-
 ## 将 PNG 转换为 Base64 – 步骤详解
 
 下面我们将整个过程拆分为五个逻辑步骤。每个标题对应一个子任务，便于你（以及 AI 助手）快速定位所需部分。

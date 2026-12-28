@@ -39,8 +39,6 @@ url: /ar/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspos
 
 ---
 
-![كيفية اكتشاف الخطوط في مستند Word باستخدام رد نداء تحذيري من Aspose.Words](https://example.com/images/detect-fonts.png "كيفية اكتشاف الخطوط في مستند Word")
-
 ## ما ستحتاجه
 
 * **.NET 6.0** أو أحدث (يمكن أيضًا تجميع المثال مع .NET Framework 4.6+).  

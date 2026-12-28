@@ -33,8 +33,6 @@ Neste tutorial, vamos percorrer um exemplo prático que carrega um `.docx`, exec
 
 > **Dica profissional:** Se você só precisa sinalizar problemas e não se importa com a visualização “controlar alterações”, pode pular a etapa de revisão e apenas ler a coleção `GrammarSuggestion`. Mas a maioria de nós adora esse ciclo de feedback semelhante ao Word—então vamos abordá‑lo.
 
-![Como verificar gramática em um documento Word com alterações rastreadas](https://example.com/grammar-check-diagram.png "Diagrama mostrando o fluxo de verificação gramatical – como verificar gramática em um documento Word")
-
 ---
 
 ## O que você precisará

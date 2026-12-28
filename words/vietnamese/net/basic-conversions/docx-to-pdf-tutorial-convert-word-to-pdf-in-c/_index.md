@@ -137,8 +137,6 @@ namespace DocxToPdfDemo
 
 Bạn sẽ thấy một bản PDF trung thực của DOCX gốc, giữ nguyên định dạng văn bản, hình ảnh và bảng. Điều này xác nhận rằng bạn đã **converted word to pdf** thành công.
 
-![Ảnh chụp màn hình PDF được tạo từ tệp DOCX – hướng dẫn docx to pdf](https://example.com/images/docx-to-pdf-output.png "kết quả hướng dẫn docx to pdf")
-
 *Văn bản thay thế hình ảnh:* **hướng dẫn docx to pdf – Xem trước đầu ra PDF**
 
 ---

@@ -111,8 +111,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 Wanneer je *ShadowRectangle.docx* opent in Microsoft Word, zou je een rechthoek van 200 × 100 punten moeten zien met een donkergrijze, licht vervaagde, 30 % transparante schaduw die drie punten naar rechts en omlaag is verschoven. Het effect is subtiel maar voegt diepte toe aan anders vlakke lay‑outs.
 
-![rechthoekvorm met schaduw in Aspose.Words](https://example.com/placeholder-image.png "rechthoekvorm met schaduw in Aspose.Words")
-
 *Afbeeldings‑alt‑tekst:* **rechthoekvorm met schaduw in Aspose.Words** – de afbeelding toont het uiteindelijke document met de gearceerde rechthoek.
 
 ## Veelvoorkomende variaties en randgevallen

@@ -113,8 +113,6 @@ System.out.println("Recovered file saved as Recovered.docx");
 
 ## 視覺概覽（圖片）
 
-![顯示 set recovery mode 流程的圖表 – 從損毀檔案到復原文件](https://example.com/images/recovery-flow.png "set recovery mode 流程圖")
-
 *此 alt 文字明確包含主要關鍵字，有助於搜尋引擎與螢幕閱讀器。*
 
 ## 常見問題與邊緣案例

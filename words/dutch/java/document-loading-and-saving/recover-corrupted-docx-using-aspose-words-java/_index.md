@@ -60,8 +60,6 @@ In deze tutorial lopen we een compleet, kant‑klaar voorbeeld door dat laat zie
 
 Als je die al hebt, prima—laten we erin duiken.
 
-![recover corrupted docx example output](https://example.com/images/recover-corrupted-docx.png "Screenshot of a successfully recovered docx displayed in Microsoft Word")
-
 ## herstel corrupte docx – Volledige herstelmodus
 
 Het eerste wat je wilt proberen is **volledige herstelmodus**. Dit vertelt Aspose.Words om vergevingsgezind te zijn: het slaat onleesbare delen over, bouwt de interne documentboom opnieuw op, en retourneert een `Document`‑object waarmee je nog steeds kunt werken.

@@ -39,8 +39,6 @@ url: /ko/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-u
 
 ---
 
-![convert docx to pdf illustration](https://example.com/convert-docx-to-pdf.png "convert docx to pdf")
-
 ## 사전 요구 사항
 
 | Requirement | Why it matters |

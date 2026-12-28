@@ -64,8 +64,6 @@ Nous passerons en revue chaque ligne de code, expliquerons pourquoi chaque élé
 
 > **Ce que vous obtiendrez :** un programme complet et exécutable, une explication claire de chaque étape, et des conseils pour faire évoluer la solution vers des documents plus volumineux ou différents fournisseurs de LLM.
 
-![diagramme du tutoriel llm local](https://example.com/local-llm-tutorial-diagram.png "Diagramme illustrant le flux du tutoriel llm local")
-
 ## Prérequis
 
 - .NET 6.0 SDK ou version ultérieure (vous pouvez le télécharger depuis le site de Microsoft)

@@ -257,5 +257,3 @@ namespace FontWarningDemo
 किसी विशेष एज केस—जैसे OpenType फीचर्स को संभालना या एन्क्रिप्टेड DOCX फ़ाइलों से निपटना—के बारे में सवाल हों तो नीचे टिप्पणी करें, और कोडिंग का आनंद लें!  
 
 ---
-
-![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")

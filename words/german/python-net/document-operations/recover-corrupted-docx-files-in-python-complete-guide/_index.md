@@ -189,8 +189,6 @@ Dies gibt Warnungen aus wie „Failed to load image part X – skipped“, die I
 
 Unten finden Sie ein einfaches Flussdiagramm, das den Wiederherstellungsprozess visualisiert.  
 
-![Workflow-Diagramm zur Wiederherstellung beschädigter docx](https://example.com/images/recover-corrupted-docx.png "Diagramm, das die Schritte zur Wiederherstellung beschädigter docx zeigt")
-
 *Alt‑Text:* **recover corrupted docx** Workflow‑Diagramm, das Load‑Optionen, Wiederherstellungsmodus und Validierungsschritte veranschaulicht.
 
 ## Vollständiges Skript – Ein‑Klick‑Wiederherstellung

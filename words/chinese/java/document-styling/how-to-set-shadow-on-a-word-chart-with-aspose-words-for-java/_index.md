@@ -173,8 +173,6 @@ Aspose.Words 在 `Chart` 类上公开了 `setShadow(boolean)` 方法。启用阴
 * 细薄的灰色边框环绕图表。
 * 如果您添加了炸裂步骤，切片会略微分离。
 
-![带阴影和灰色边框的 Word 图表](https://example.com/placeholder-image.png){alt="带阴影和灰色边框的 Word 图表"}
-
 ## 常见问题与边缘情况处理
 
 ### 如果文档包含多个图表怎么办？

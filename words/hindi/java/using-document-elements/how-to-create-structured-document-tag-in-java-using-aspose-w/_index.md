@@ -147,8 +147,6 @@ Open `output.docx` in Microsoft Word. You should see:
 * The text *Content inside the tag.* displayed inside the control.
 * The control highlighted when you enable **Developer → Design Mode**.
 
-![डालें गए स्ट्रक्चर्ड डॉक्यूमेंट टैग को दिखाता Word दस्तावेज़](https://example.com/images/sdt-screenshot.png){alt="Word फ़ाइल में plain‑text स्ट्रक्चर्ड डॉक्यूमेंट टैग को दिखाता आरेख"}
-
 यदि कंट्रोल गायब है, तो दोबारा जांचें कि आपने `insertStructuredDocumentTag` **कोई भी कंटेंट लिखने से पहले** कॉल किया है। बिल्डर का कर्सर टैग के अंदर होना चाहिए जब आप टेक्स्ट जोड़ें।
 
 ## पूर्ण, चलाने योग्य उदाहरण

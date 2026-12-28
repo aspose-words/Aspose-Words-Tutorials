@@ -29,8 +29,6 @@ url: /ja/net/ai-powered-document-processing/how-to-check-grammar-in-word-documen
 
 > **プロのコツ:** 問題点だけをフラグ付けし、視覚的な「変更履歴」ビューが不要な場合は、リビジョンステップを省いて `GrammarSuggestion` コレクションだけを取得すれば OK です。ただし、多くの方が Word ライクなフィードバックループを好むので、こちらもカバーします。
 
-![Word ドキュメントでトラッキング変更付き文法チェックを行う方法](https://example.com/grammar-check-diagram.png "文法チェックワークフローを示す図 – Word ドキュメントで文法をチェックする方法")
-
 ---
 
 ## 必要なもの

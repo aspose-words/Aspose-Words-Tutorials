@@ -214,5 +214,3 @@ Dari sini Anda bisa:
 Ingat, membuat PDF dapat diakses bukan tugas sekali selesai; itu adalah kebiasaan yang harus Anda tanamkan dalam setiap pipeline ekspor. Cobalah, uji beberapa PDF, dan saksikan kode Anda menjadi lebih inklusif.
 
 *Selamat coding, dan jadikan PDF Anda ramah untuk semua orang!* 
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

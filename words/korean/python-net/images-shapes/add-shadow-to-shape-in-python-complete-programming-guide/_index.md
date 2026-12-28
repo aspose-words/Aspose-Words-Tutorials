@@ -158,8 +158,6 @@ license.set_license("Aspose.Words.lic")
 
 任意의 PDF 뷰어에서 `shadow_demo.pdf`를 열어 보세요. 오른쪽 아래 대각선으로 오프셋된 부드럽고 반투명한 검은색 그림자가 있는 깔끔한 사각형이 보일 것입니다. 그림자가 너무 강하면 `opacity`를 낮추거나 `blur`를 늘리세요. 더 가벼운 느낌을 원한다면 검은색 대신 `aw.Color.gray`를 사용해 보세요.
 
-![Add shadow to shape example](https://example.com/shadow_demo.png "도형에 그림자 추가 예시")
-
 *이미지 대체 텍스트: “도형에 그림자 추가 예시 – Aspose.Words for Python으로 만든 사각형에 드롭 그림자 적용.”*
 
 ---

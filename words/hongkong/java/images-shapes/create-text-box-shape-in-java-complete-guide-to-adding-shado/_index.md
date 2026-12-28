@@ -77,8 +77,6 @@ url: /zh-hant/java/images-shapes/create-text-box-shape-in-java-complete-guide-to
 
 > **專業提示：** 如果尚未安裝 Aspose.Words，請從官方 Maven 套件庫取得最新的 JAR——本教學以 23.12 版為目標，該版本支援我們將使用的所有陰影相關 API。
 
-![Java 程式碼建立文字方塊形狀並添加陰影](https://example.com/images/shadow-textbox-java.png "Java 程式碼建立文字方塊形狀並添加陰影")
-
 （圖片替代文字：「Java code creating text box shape with shadow」— 包含主要關鍵字）
 
 ## 步驟 1：設定專案並匯入相依性

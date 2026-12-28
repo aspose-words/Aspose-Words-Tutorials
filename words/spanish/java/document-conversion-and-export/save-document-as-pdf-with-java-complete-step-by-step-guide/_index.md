@@ -203,6 +203,4 @@ Ahora tienes una receta clara, de extremo a extremo, para **guardar documento co
 
 ---
 
-![Guardar documento como PDF ejemplo](https://example.com/images/save-document-as-pdf.png "Ilustración de un archivo Word guardado como PDF")
-
 ---

@@ -77,8 +77,6 @@ url: /zh/java/document-conversion-and-export/create-accessible-pdf-from-docx-com
 
 ## 使用 Aspose.Words 创建可访问 PDF – 概览
 
-![展示如何从 DOCX 文件创建可访问 PDF 的流程图](https://example.com/images/create-accessible-pdf-diagram.png "创建可访问 PDF 工作流")
-
 上图概述了我们将实现的四步工作流。请注意 **compliance level**（合规级别）位于加载文档与保存之间——这正是正确 **how to set compliance**（设置合规性）的核心。
 
 ## 步骤 1：加载 DOCX 文件

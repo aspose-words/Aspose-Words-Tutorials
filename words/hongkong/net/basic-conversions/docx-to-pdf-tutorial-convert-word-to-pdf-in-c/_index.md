@@ -135,8 +135,6 @@ namespace DocxToPdfDemo
 
 你應該會看到與原始 DOCX 完全相符的 PDF，包含文字格式、圖片與表格。這代表你已成功 **convert word to pdf**。
 
-![Screenshot of a PDF generated from a DOCX file – docx to pdf tutorial](https://example.com/images/docx-to-pdf-output.png "docx to pdf tutorial result")
-
 *圖片替代文字:* **docx to pdf 教學 – PDF 輸出預覽**
 
 ---

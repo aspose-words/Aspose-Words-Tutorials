@@ -47,8 +47,6 @@ Before we dive in, make sure you have:
 
 If any of these are missing, pause now and get them set up—otherwise you’ll hit compilation errors later.
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 > *Pro tip:* The free trial of Aspose.PDF includes full functionality, so you can test the entire workflow before purchasing a license.
 
 ## Step 1 – Install Aspose.PDF via NuGet

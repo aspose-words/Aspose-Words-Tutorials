@@ -195,8 +195,6 @@ Az alakzatot közvetlenül egy `Run`‑hoz vagy egy `Story`‑hoz is hozzáadhat
 
 ## Vizuális eredmény
 
-![Rectangle shape with gray shadow in a Word document – add shadow word example](https://example.com/placeholder-image.png "add shadow word example")
-
 *Az alt szöveg tartalmazza a másodlagos kulcsszót **add shadow word** a SEO érdekében.*
 
 ---

@@ -247,6 +247,4 @@ Ready for the next step? Try chaining this routine with a file‑watcher service
 
 ---
 
-![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
-
 *Image alt text:* **Diagram showing how to save docx as txt using Aspose.Words, highlighting each step from loading the document to exporting math as MathML.**

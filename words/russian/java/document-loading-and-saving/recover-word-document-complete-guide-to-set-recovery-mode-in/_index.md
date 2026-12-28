@@ -42,8 +42,6 @@ url: /ru/java/document-loading-and-saving/recover-word-document-complete-guide-t
 
 ---
 
-![recover word document example](https://example.com/images/recover-word-document.png "recover word document example")
-
 ---
 
 ## Шаг 1: Подготовьте проект и импортируйте классы

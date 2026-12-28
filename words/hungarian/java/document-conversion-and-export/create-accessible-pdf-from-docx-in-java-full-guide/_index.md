@@ -255,7 +255,6 @@ Most már tudod, **hogyan menthetünk word pdf fájlokat** DOCX‑ből Java hasz
 
 Ezután érdemes lehet felfedezni a **save word as pdf** testreszabott betűtípusokkal, vagy belemerülni a **export docx to pdf** folyamatba a hiperhivatkozások megőrzése mellett. Bármelyik úton is jársz, a minta ugyanaz: betöltés, konfigurálás, mentés. Boldog kódolást, és legyenek a PDF-jeid mindig hozzáférhetőek!
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 [create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 
 ## Gyakran ismételt kérdések

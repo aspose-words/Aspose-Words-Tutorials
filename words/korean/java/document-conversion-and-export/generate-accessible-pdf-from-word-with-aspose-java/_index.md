@@ -158,8 +158,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## 시각적 개요  
 
-![접근 가능한 PDF 생성 예시](https://example.com/images/accessible-pdf.png "접근 가능한 PDF 생성 예시")
-
 *스크린샷은 성공적인 변환 후 Acrobat의 Tags 패널을 보여줍니다.*
 
 ## 마무리  

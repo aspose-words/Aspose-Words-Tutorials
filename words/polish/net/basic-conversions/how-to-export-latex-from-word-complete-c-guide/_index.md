@@ -173,8 +173,6 @@ Teraz **zapisano DOCX jako TXT** dla każdego pliku, a każdy plik tekstowy zawi
 
 ## Przegląd wizualny
 
-![diagram jak wyeksportować LaTeX](https://example.com/images/export-latex.png "jak wyeksportować LaTeX")
-
 *Diagram pokazuje przepływ: Word → Aspose.Words → TxtSaveOptions (LaTeX) → wyjście .txt.*
 
 ## Najczęściej zadawane pytania

@@ -41,8 +41,6 @@ Ebben az útmutatóban végigvezetünk mindenen, amire szükséged van ahhoz, ho
 
 ---
 
-![Munkafolyamat diagram a docx pdf-re konvertálás folyamatáról](https://example.com/convert-docx-to-pdf-workflow.png "docx pdf-re konvertálás munkafolyamata")
-
 *A fenti diagram a DOCX fájlból PDF kimenetre történő egylépéses konvertálást szemlélteti.*
 
 ## 1. lépés – Aspose.Words Low‑Code könyvtár beállítása

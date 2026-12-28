@@ -121,8 +121,6 @@ Tento úryvek vám pomůže rozhodnout, zda obnovený soubor splňuje minimáln�
 
 ## Vizualizace
 
-![Obnovit poškozený docx příklad](https://example.com/images/recover-corrupted-docx.png "Obnovit poškozený docx")
-
 *Diagram výše ilustruje tok: instalace → konfigurace → načtení → ověření/uložení.*
 
 ## Časté chyby a jak se jim vyhnout

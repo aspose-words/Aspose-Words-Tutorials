@@ -188,6 +188,4 @@ if __name__ == "__main__":
 
 ---
 
-![将 Word 文档保存为带 LaTeX 数学导出的 TXT 文件](https://example.com/images/save-doc-txt-latex.png "显示转换后 output.txt 文件中包含 LaTeX 公式的图示 – save document as txt")
-
 ---

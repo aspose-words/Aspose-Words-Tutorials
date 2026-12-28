@@ -42,8 +42,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một giải pháp sạch s�
 
 Nếu bạn đã sẵn sàng, hãy bắt đầu.
 
-![Diagram of DOCX → TXT conversion flow](https://example.com/convert-flow.png "Diagram showing conversion from DOCX to TXT")
-
 ## Lưu docx thành txt – Tổng quan nhanh
 
 Ở mức cao, quy trình bao gồm bốn bước:

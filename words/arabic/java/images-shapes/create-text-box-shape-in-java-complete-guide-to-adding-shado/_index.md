@@ -81,8 +81,6 @@ url: /ar/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-addi
 
 ---
 
-![كود Java ينشئ شكل صندوق نص مع ظل](https://example.com/images/shadow-textbox-java.png "كود Java ينشئ شكل صندوق نص مع ظل")
-
 *(نص بديل الصورة: “كود Java ينشئ شكل صندوق نص مع ظل” – يتضمن الكلمة المفتاحية الأساسية)*
 
 ## الخطوة 1: إعداد المشروع واستيراد الاعتمادات

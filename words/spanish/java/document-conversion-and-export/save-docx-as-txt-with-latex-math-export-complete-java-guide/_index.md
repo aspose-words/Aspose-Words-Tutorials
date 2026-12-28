@@ -183,8 +183,6 @@ public class DocxToTxtConverter {
 
 > **Resultado:** `Math.txt` se encuentra en la misma carpeta y contiene tanto el texto original como ecuaciones formateadas en LaTeX.
 
-![Archivo txt resultante después de guardar docx como txt con matemáticas LaTeX](https://example.com/images/math-txt-output.png "Archivo txt resultante después de guardar docx como txt con matemáticas LaTeX")
-
 *Texto alternativo de la imagen:* **Archivo txt resultante después de guardar docx como txt con matemáticas LaTeX**
 
 ---

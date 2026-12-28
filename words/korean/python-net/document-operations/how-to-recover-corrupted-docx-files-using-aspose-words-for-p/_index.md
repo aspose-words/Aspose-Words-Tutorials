@@ -125,8 +125,6 @@ document.save("YOUR_DIRECTORY/output.pdf", pdf_options)
 * `output.md` – 빈 단락이 보존되고 LaTeX 방정식이 포함된 깨끗한 Markdown 파일.  
 * `output.pdf` – PDF/UA를 준수하고 떠다니는 도형이 적절히 태깅된 접근성 PDF.
 
-![복구된 문서 미리보기 (빈 단락 및 LaTeX 방정식 보존)](https://example.com/recovered-doc-preview.png "복구된 문서 미리보기")
-
 ## 복사‑붙여넣기 가능한 전체 스크립트
 
 아래는 완전하고 실행 가능한 프로그램입니다. `recover_docx.py`라는 파일명으로 저장하고 `python recover_docx.py`를 실행하십시오.

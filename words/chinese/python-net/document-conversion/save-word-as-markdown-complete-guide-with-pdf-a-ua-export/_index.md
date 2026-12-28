@@ -44,8 +44,6 @@ url: /zh/python/document-conversion/save-word-as-markdown-complete-guide-with-pd
 
 如果您已经准备好，让我们开始吧。
 
-![转换流水线示意图 – 将 Word 保存为 markdown，然后转换为 PDF/A‑UA](https://example.com/images/convert-pipeline.png "将 Word 保存为 markdown 流程")
-
 ## 将 Word 保存为 Markdown – 步骤详解
 
 ### 使用恢复模式加载 DOCX

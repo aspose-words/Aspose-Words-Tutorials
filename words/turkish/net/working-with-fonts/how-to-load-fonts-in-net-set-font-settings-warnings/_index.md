@@ -64,8 +64,6 @@ Bu öğreticide, **yazı tiplerini nasıl yükleyeceğinizi**, **yazı tipi ayar
 
 Hepsi bu—ekstra hizmetler, gizli yapılandırma dosyaları yok. Bu üç öğeye sahipseniz, hemen başlayabilirsiniz.
 
-![how to load fonts example diagram](https://example.com/how-to-load-fonts-diagram.png)
-
 *Image alt text: how to load fonts example diagram*
 
 ## Adım 1: Load Options Oluşturun ve Özel Yazı Tipi Ayarlarını Etkinleştirin  

@@ -157,8 +157,6 @@ public class GroupShapesExample {
 
 當您開啟 `output.docx` 時，會看到矩形內含圖片。點選該形狀會同時選取矩形與圖片，因為它們已 **分組**。
 
-![Word 中分組形狀範例](https://example.com/images/group-shapes-word.png "Word 中分組形狀範例")
-
 *圖片替代文字：* *Word 中分組形狀範例* – 一個顯示分組矩形與圖片的 Word 文件。
 
 ---

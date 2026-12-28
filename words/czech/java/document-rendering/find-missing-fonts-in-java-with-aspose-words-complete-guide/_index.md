@@ -69,8 +69,6 @@ V tomto tutoriálu projdeme reálným příkladem, který načte DOCX, povolí s
 
 To je vše. Žádné další knihovny, žádná složitá konfigurace, jen čistá Java a Aspose.
 
-![Diagram hledání chybějících písem](https://example.com/find-missing-fonts.png "Diagram hledání chybějících písem")
-
 *Obrázek výše ilustruje tok: načtení → diagnostika → varování → výstup.*
 
 ## Krok 1: Připravte LoadOptions a určete formát dokumentu

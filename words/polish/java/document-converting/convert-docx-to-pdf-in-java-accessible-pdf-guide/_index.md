@@ -213,5 +213,3 @@ Od teraz możesz:
 Pamiętaj, że tworzenie dostępnych PDF‑ów to nie jednorazowe zadanie; to nawyk, który wbudujesz w każdy proces eksportu. Spróbuj, popełnij kilka błędów i zobacz, jak Twój kod staje się bardziej inkluzywny.
 
 *Miłego kodowania i niech Twoje PDF‑y będą przyjazne dla wszystkich!* 
-
-![przykład konwersji docx do pdf przy użyciu Aspose.Words Java](https://example.com/images/convert-docx-to-pdf-java.png "przykład konwersji docx do pdf")

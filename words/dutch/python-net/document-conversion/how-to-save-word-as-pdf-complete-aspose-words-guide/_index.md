@@ -232,8 +232,6 @@ for filename in os.listdir(source_folder):
 
 ## Visueel overzicht
 
-![Diagram dat laat zien hoe je Word opslaat als PDF met Aspose.Words – laden → configureren → opslaan](https://example.com/diagram-save-word-pdf.png "Hoe je Word opslaat als PDF met Aspose.Words")
-
 *Alt‑tekst:* **Diagram dat laat zien hoe je Word opslaat als PDF met Aspose.Words, met de stappen laden, configureren en opslaan.**
 
 ---

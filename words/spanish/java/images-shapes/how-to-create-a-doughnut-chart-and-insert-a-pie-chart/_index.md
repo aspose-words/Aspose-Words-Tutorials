@@ -164,8 +164,6 @@ Finalmente, escribe el workbook a un archivo para que puedas ver los gráficos e
 
 ---
 
-![Código Java que crea un doughnut chart e inserta un pie chart](https://example.com/images/doughnut-pie-java.png "crear doughnut chart ejemplo en Java")
-
 *La imagen ilustra el diseño final del workbook con ambos gráficos lado a lado.*
 
 ---

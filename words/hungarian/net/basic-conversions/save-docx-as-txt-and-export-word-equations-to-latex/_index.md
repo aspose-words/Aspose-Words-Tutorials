@@ -38,8 +38,6 @@ Ebben az útmutatóban megtanulja, hogyan:
 
 Az előfeltételek minimálisak: egy friss .NET futtatókörnyezet (≥ .NET 6), az Aspose.Words NuGet csomag, és egy Word dokumentum, amely legalább egy egyenletet tartalmaz. Ha már jártas a C#‑ban, és van Visual Studio vagy VS Code a közelben, már indulhat is.
 
-![Mentse a docx-et txt-ként LaTeX egyenletekkel](https://example.com/image.png "Mentse a docx-et txt-ként LaTeX egyenletekkel")
-
 ## Amire szüksége lesz
 
 | Elem | Indok |

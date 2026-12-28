@@ -124,8 +124,6 @@ implementation 'com.aspose:aspose-words:23.10'
 
 Most, hogy az alapok megvannak, lépjünk végig a konverziós folyamaton lépésről lépésre.
 
-![DOCX konvertálása markdownra példa](https://example.com/convert-docx-to-markdown.png "convert docx to markdown")
-
 *Kép alt szöveg: “convert docx to markdown példa a korábbi és az új állapot bemutatásával”*
 
 ## Hogyan tölthetek be egy DOCX fájlt biztonságosan?

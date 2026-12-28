@@ -80,8 +80,6 @@ Pojďme se tedy ponořit do kódu.
 
 ## Vytvoření přístupného PDF pomocí Aspose.Words – Přehled
 
-![Diagram showing how to create accessible PDF from a DOCX file](https://example.com/images/create-accessible-pdf-diagram.png "Create accessible PDF workflow")
-
 Obrázek výše znázorňuje čtyřkrokový workflow, který implementujeme. Všimněte si, že **úroveň shody** leží mezi načtením dokumentu a jeho uložením — to je jádro **how to set compliance** správně.
 
 ## Krok 1: Načtení souboru DOCX

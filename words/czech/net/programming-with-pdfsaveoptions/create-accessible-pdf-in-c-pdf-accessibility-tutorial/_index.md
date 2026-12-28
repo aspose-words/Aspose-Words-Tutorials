@@ -48,8 +48,6 @@ Než se pustíme dál, ujistěte se, že máte:
 
 Pokud některý z těchto komponent chybí, zastavte se a nastavte jej — jinak později narazíte na chyby při kompilaci.
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 > *Tip:* Bezplatná zkušební verze Aspose.PDF obsahuje plnou funkčnost, takže můžete otestovat celý pracovní postup před zakoupením licence.
 
 ## Krok 1 – Instalace Aspose.PDF přes NuGet

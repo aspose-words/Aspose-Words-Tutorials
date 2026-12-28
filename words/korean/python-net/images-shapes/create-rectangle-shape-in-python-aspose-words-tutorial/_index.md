@@ -209,8 +209,6 @@ print(f"Document saved to {output_path}")
 
 ### 이미지 미리보기 *(옵션)*
 
-![Python에서 그림자와 함께 사각형 도형 만들기](https://example.com/rectangle-shadow.png "Python에서 그림자와 함께 사각형 도형 만들기")
-
 *스크린샷은 연한 파란색 사각형과 은은한 외부 그림자가 적용된 최종 PDF 출력을 보여줍니다.*
 
 ---

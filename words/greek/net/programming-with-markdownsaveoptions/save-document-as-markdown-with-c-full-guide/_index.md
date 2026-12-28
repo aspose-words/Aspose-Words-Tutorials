@@ -234,5 +234,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 * Προσθήκη μεταδεδομένων front‑matter για static site generators όπως Hugo ή Jekyll.
 
 Καλό κώδικα, και εύχομαι το Markdown σας να παραμένει πάντα τακτοποιημένο! 
-
-![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")

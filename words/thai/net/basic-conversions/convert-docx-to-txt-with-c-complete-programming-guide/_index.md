@@ -228,7 +228,6 @@ Another line of text follows the math.
 
 ---
 
-![Diagram showing the flow from DOCX input to TXT output with LaTeX equations – convert docx to txt process](https://example.com/convert-docx-to-txt-diagram.png "กระบวนการทำงานแปลง docx เป็น txt") 
 *Image alt text:* **แผนภาพกระบวนการแปลง docx เป็น txt** – แสดงการโหลด DOCX, การกำหนดค่า `TxtSaveOptions`, และการบันทึกเป็นข้อความธรรมดาพร้อมสมการ LaTeX
 
 ## คุณควรเรียนรู้อะไรต่อไป?

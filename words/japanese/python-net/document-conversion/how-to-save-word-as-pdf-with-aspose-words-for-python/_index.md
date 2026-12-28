@@ -128,8 +128,6 @@ print(f"PDF saved to {output_path}")
 
 スクリプトを実行すると、指定したディレクトリに `out.pdf` が作成されます。任意のビューア（Adobe Reader、Chrome など）で PDF を開くと、`shapes.docx` の内容が同じように表示され、フローティングシェイプはインラインでレンダリングされています。
 
-![PDF プレビュー（Word を PDF に保存した後）](https://example.com/images/pdf-preview.png){: .center-image alt="Aspose.Words を使用した Word を PDF に保存した結果のスクリーンショット"}
-
 ## 一般的なエッジケースの対処
 
 ### 大きな文書またはメモリが制限されている場合

@@ -122,8 +122,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 To jest część **jak odczytać ostrzeżenia** w praktyce — każda linia podaje nazwę oryginalnej czcionki i używaną czcionkę zapasową.
 
-![Zrzut ekranu wyjścia wykrywania czcionek](https://example.com/images/font-warning-output.png "Wyjście konsoli pokazujące wykrywanie czcionek w Javie")
-
 *Tekst alternatywny obrazu:* *Wyjście konsoli pokazujące wykrywanie czcionek w dokumentach Word w Javie.*
 
 ## Bonus – Jak programowo sprawdzić brakujące czcionki

@@ -174,8 +174,6 @@ Microsoft Word でドキュメントを開くと、チャートの周囲に柔�
 * 薄いグレーの枠線がチャートを囲みます。
 * explode 手順を追加した場合、スライスが少し分離します。
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="影とグレーの枠線がある Word チャート"}
-
 ## Common questions and edge‑case handling
 
 ### What if the document contains multiple charts?

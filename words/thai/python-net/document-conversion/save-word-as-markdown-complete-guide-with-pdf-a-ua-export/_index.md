@@ -45,8 +45,6 @@ url: /th/python/document-conversion/save-word-as-markdown-complete-guide-with-pd
 
 ถ้าคุณมีทั้งหมดนี้แล้ว, ไปกันเลย.
 
-![แผนภาพของกระบวนการแปลง – บันทึก Word เป็น markdown, จากนั้นแปลงเป็น PDF/A‑UA](https://example.com/images/convert-pipeline.png "pipeline การบันทึก Word เป็น markdown")
-
 ## บันทึก Word เป็น Markdown – ขั้นตอนทีละขั้นตอน
 
 ### โหลด DOCX ด้วยโหมด Recovery

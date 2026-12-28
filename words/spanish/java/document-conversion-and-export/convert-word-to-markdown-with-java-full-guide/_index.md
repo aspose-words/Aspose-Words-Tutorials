@@ -179,8 +179,6 @@ Abre `output.md` en cualquier visor de Markdown; notarás referencias a imágene
 
 Esa línea demuestra que hemos extraído con éxito **extract images from docx** y **generate unique image name** para cada una.
 
-![Diagrama que muestra el proceso de convertir word a markdown](https://example.com/convert-word-to-markdown-diagram.png "proceso de convertir word a markdown")
-
 *El diagrama anterior visualiza el flujo: cargar DOCX → interceptar recursos → renombrar → guardar Markdown.*
 
 ## Paso 4: Manejo de casos comunes

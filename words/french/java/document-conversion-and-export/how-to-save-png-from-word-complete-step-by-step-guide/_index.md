@@ -146,8 +146,6 @@ Si vous avez utilisé le réglage « une page par image », Aspose ajoutera 
 
 Lorsque vous ouvrirez l’un de ces fichiers, vous verrez des PNG nets et sans perte qui reproduisent fidèlement la mise en forme Word —les tableaux restent alignés, les polices sont correctement rendues, et les images conservent leur résolution d’origine.
 
-![exemple de sortie png](https://example.com/assets/png-output.png "exemple de sortie png")
-
 *Texte alternatif : exemple de sortie png*
 
 ## Exemple complet fonctionnel

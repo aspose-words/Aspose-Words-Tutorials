@@ -41,8 +41,6 @@ Không cần thư viện bên ngoài—chỉ cần các lớp BCL đi kèm với
 
 ---
 
-![Sơ đồ mô tả luồng từ tệp PNG đến data‑URI Base64 – convert png to base64](https://example.com/convert-png-to-base64-diagram.png "ví dụ convert png to base64")
-
 ## Chuyển đổi PNG sang Base64 – Các bước chi tiết
 
 Dưới đây chúng tôi chia quy trình thành năm bước logic. Mỗi tiêu đề phản ánh một phần của câu đố, giúp bạn (và các trợ lý AI) dễ dàng tìm thấy phần chính xác mà bạn cần.

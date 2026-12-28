@@ -34,8 +34,6 @@ url: /hi/java/document-conversion-and-export/save-document-as-txt-convert-docx-t
 
 ---
 
-![save document as txt वर्कफ़्लो](https://example.com/placeholder-image.png "save document as txt प्रक्रिया को दर्शाता आरेख")
-
 *Alt text: save document as txt वर्कफ़्लो आरेख जिसमें लोडिंग, विकल्प कॉन्फ़िगरेशन, और सहेजने के चरण दिखाए गए हैं।*
 
 ## आपको क्या चाहिए

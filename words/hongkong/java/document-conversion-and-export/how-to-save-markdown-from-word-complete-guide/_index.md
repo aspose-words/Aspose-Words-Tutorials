@@ -168,8 +168,6 @@ for (File docx : folder.listFiles((d, name) -> name.endsWith(".docx"))) {
 
 ## 視覺摘要
 
-![如何儲存 markdown 範例](https://example.com/markdown-save-diagram.png)
-
 *Alt text:* **如何儲存 markdown** 流程圖，展示 Word → Aspose.Words → Markdown，包含 LaTeX 方程式與高解析度圖片。
 
 ---

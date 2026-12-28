@@ -67,8 +67,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua các bước chính xác để
 
 > **Yêu cầu trước:** Kiến thức cơ bản về Python và giấy phép Aspose.Words đang hoạt động (hoặc bản dùng thử miễn phí). Không cần thư viện bên thứ ba nào khác.
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Screenshot showing a generated accessible PDF file")
-
 ## Bước 1: Cài đặt Aspose.Words cho Python
 
 Trước khi bạn có thể **chuyển word sang pdf**, bạn cần thư viện thực hiện công việc nặng. Mở terminal và chạy:

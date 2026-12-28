@@ -247,6 +247,4 @@ Jste připraveni na další krok? Zkuste propojit tuto rutinu se službou sleduj
 
 ---
 
-![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
-
 *Alt text obrázku:* **Diagram ukazující, jak uložit docx jako txt pomocí Aspose.Words, zvýrazňující každý krok od načtení dokumentu po export matematiky jako MathML.**

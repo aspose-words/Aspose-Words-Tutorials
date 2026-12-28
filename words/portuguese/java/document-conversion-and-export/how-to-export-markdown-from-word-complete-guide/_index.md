@@ -231,5 +231,3 @@ Próximos passos? Experimente alimentar o Markdown gerado em um gerador de site 
 Feliz codificação, e que sua documentação permaneça sempre limpa e rica em imagens!  
 
 ---  
-
-![Diagrama ilustrando como exportar markdown do Word – o fluxo de DOCX para Markdown com imagens em uma sub‑pasta](https://example.com/placeholder.png "diagrama de como exportar markdown")

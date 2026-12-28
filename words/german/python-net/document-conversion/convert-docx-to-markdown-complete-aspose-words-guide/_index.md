@@ -212,8 +212,6 @@ Bereit für den nächsten Schritt? Versuchen Sie, Tabellen zu konvertieren, Fuß
 
 ---
 
-![Convert docx to markdown flowchart](https://example.com/convert-docx-to-markdown.png "Diagramm, das den Convert docx to markdown Prozess zeigt")
-
 *Bild‑Alt‑Text:* *Convert docx to markdown Flussdiagramm, das Laden, Optionen‑Setzen und Speichern illustriert.*
 
 ---

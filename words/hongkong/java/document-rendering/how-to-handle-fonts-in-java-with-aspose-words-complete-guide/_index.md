@@ -39,8 +39,6 @@ url: /zh-hant/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-wo
 
 不需要額外的框架——只要純 Java 加上 Aspose.Words JAR 即可。
 
-![顯示如何在 Java 中使用 Aspose.Words 處理字型的圖示](https://example.com/handle-fonts-diagram.png "如何處理字型圖示")
-
 *圖片說明文字：如何處理字型圖示*
 
 ---

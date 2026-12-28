@@ -53,8 +53,6 @@ Om du redan har ett Java‑projekt, lägg bara till Maven‑koordinaten:
 
 Ingen avancerad konfiguration behövs—endast en enkel `public static void main`‑metod räcker.
 
-![create rectangle shape example](https://example.com/rectangle-shadow.png "create rectangle shape with shadow in Word")
-
 *Bildtext: exempel på rektangelform som visar en cyan rektangel med en grå skugga.*
 
 ## Steg 1 – Skapa ett nytt Word‑dokument

@@ -132,8 +132,6 @@ print(f"Document saved to {output_path}")
 
 Amikor megnyitod a *ShadowShape.docx* fájlt, egy üres oldalt látsz, amelyen egy téglalap van egy puha, félig átlátszó árnyékkal, amely mindkét irányban 5 pt‑vel el van tolva.
 
-![Result of create blank word document with a shape featuring a shadow effect](https://example.com/placeholder-image.png){: .center-image alt="Az üres Word dokumentum létrehozása egy alakzattal, amely árnyékhatást tartalmaz"}
-
 *A fenti kép a végső eredményt mutatja: egy téglalap alakzat látható árnyékkal.*
 
 ## Teljes futtatható példa

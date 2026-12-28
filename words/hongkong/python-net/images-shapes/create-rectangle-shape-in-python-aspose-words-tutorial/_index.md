@@ -205,8 +205,6 @@ print(f"Document saved to {output_path}")
 
 ### 圖片預覽 *(可選)*
 
-![在 Python 中建立帶陰影的矩形形狀](https://example.com/rectangle-shadow.png "在 Python 中建立帶陰影的矩形形狀")
-
 *此螢幕截圖顯示最終 PDF 輸出，包含淡藍色矩形與細緻的外部陰影。*
 
 ---

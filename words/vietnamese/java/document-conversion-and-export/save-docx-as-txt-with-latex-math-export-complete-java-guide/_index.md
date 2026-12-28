@@ -179,8 +179,6 @@ public class DocxToTxtConverter {
 
 > **Kết quả:** `Math.txt` nằm trong cùng thư mục và chứa cả văn bản gốc và các phương trình được định dạng bằng LaTeX.
 
-![Tệp txt kết quả sau khi lưu docx thành txt với toán học LaTeX](https://example.com/images/math-txt-output.png "Tệp txt kết quả sau khi lưu docx thành txt với toán học LaTeX")
-
 *Văn bản thay thế hình ảnh:* **Tệp txt kết quả sau khi lưu docx thành txt với toán học LaTeX**
 
 ---

@@ -201,6 +201,4 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 
 ---
 
-![PDF로 문서 저장 예시](https://example.com/images/save-document-as-pdf.png "Word 파일이 PDF로 저장되는 일러스트")
-
 ---

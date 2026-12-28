@@ -216,8 +216,6 @@ for filename in os.listdir(source_folder):
 
 ## ภาพรวมเชิงภาพ
 
-![แผนภาพแสดงวิธีบันทึก Word เป็น PDF ด้วย Aspose.Words – โหลด → ตั้งค่า → บันทึก](https://example.com/diagram-save-word-pdf.png "วิธีบันทึก Word เป็น PDF ด้วย Aspose.Words")
-
 *Alt text:* **แผนภาพแสดงวิธีบันทึก Word เป็น PDF ด้วย Aspose.Words, แสดงขั้นตอนการโหลด, ตั้งค่า, และบันทึก.**
 
 ## คำถามทั่วไปและข้อควรระวัง

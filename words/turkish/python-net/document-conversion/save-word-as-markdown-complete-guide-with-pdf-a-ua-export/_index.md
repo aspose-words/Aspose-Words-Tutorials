@@ -46,8 +46,6 @@ Sonunda, orijinal `.docx` dosyasını (denklemler, görüntüler ve boş paragra
 
 Eğer bunlara sahipseniz, başlayalım.
 
-![Dönüşüm boru hattının diyagramı – Word'ü markdown olarak kaydedin, ardından PDF/A‑UA'ya dönüştürün](https://example.com/images/convert-pipeline.png "Word'ü markdown olarak kaydetme boru hattı")
-
 ## Word'ü Markdown Olarak Kaydet – Adım Adım
 
 ### Kurtarma Modu ile DOCX Yükleme

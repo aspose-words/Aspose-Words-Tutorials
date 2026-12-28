@@ -41,8 +41,6 @@ url: /ko/java/document-loading-and-saving/recover-word-document-complete-guide-t
 
 ---
 
-![Word 문서 복구 예시](https://example.com/images/recover-word-document.png "Word 문서 복구 예시")
-
 ---
 
 ## Step 1: Prepare Your Project and Import Classes

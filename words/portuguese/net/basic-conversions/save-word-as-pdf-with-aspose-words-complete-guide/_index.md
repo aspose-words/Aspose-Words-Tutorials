@@ -230,8 +230,6 @@ Se não aparecerem avisos, sua operação de **salvar word como pdf** usou exata
 
 ## Resumo visual
 
-![Save Word as PDF workflow diagram](https://example.com/diagram.png "Save Word as PDF workflow")
-
 *Texto alternativo da imagem:* **salvar word como pdf** fluxo mostrando carregamento, coleta de avisos e saída PDF.
 
 ## Perguntas frequentes

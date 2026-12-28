@@ -161,8 +161,6 @@ Végül írja a dokumentumot a lemezre. A fájl tartalmazni fogja a rejtett csop
 
 A program futtatása létrehozza a `GroupedShapes.docx` fájlt a kimeneti mappában. A fájl megnyitása nem mutat látható alakzatokat, mivel a csoport rejtett, de az XML még mindig hivatkozik a téglalapra és az ellipszisre.
 
-![Custom shapes word example](https://example.com/images/custom-shapes-word.png "Custom shapes word example")
-
 *Az ábra a rejtett csoportot mutatja (csak akkor látható, ha a rejtett szöveg megjelenítése be van kapcsolva).*
 
 ## Common variations and edge cases

@@ -40,8 +40,6 @@ url: /ar/java/document-converting/convert-docx-to-pdf-in-java-simple-low-code-gu
 
 ---
 
-![مخطط سير العمل يوضح عملية تحويل docx إلى pdf](https://example.com/convert-docx-to-pdf-workflow.png "تحويل docx إلى pdf سير العمل")
-
 *المخطط أعلاه يوضح التحويل خطوة واحدة من ملف DOCX إلى مخرجات PDF.*
 
 ## الخطوة 1 – إعداد مكتبة Aspose.Words Low‑Code

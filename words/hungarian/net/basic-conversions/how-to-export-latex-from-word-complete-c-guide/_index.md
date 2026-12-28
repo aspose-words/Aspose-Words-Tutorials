@@ -173,8 +173,6 @@ Most már **elmentetted a DOCX‑et TXT‑ként** minden fájlhoz, és minden sz
 
 ## Vizuális áttekintés
 
-![how to export latex diagram](https://example.com/images/export-latex.png "how to export latex")
-
 *A diagram a folyamatot mutatja: Word → Aspose.Words → TxtSaveOptions (LaTeX) → .txt kimenet.*
 
 ## Gyakran Ismételt Kérdések

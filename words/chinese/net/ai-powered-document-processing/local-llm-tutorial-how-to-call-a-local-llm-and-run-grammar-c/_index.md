@@ -59,8 +59,6 @@ url: /zh/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-loc
 
 > **你将获得：** 完整可运行的程序、每一步的清晰解释，以及将解决方案扩展到更大文档或不同 LLM 提供商的技巧。
 
-![本地 llm 教程示意图](https://example.com/local-llm-tutorial-diagram.png "示意图：本地 llm 教程的工作流程")
-
 ## 前置条件
 
 在开始之前，请确保你已经具备：

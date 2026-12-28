@@ -37,8 +37,6 @@ Trong tutorial này, chúng ta sẽ hướng dẫn **cách mở file docx bị h
 
 Đó là tất cả—không cần gói bổ sung, không có hack phức tạp. Nếu bạn đã có một dự án .NET, chỉ cần thêm gói NuGet Aspose.Words và bạn đã sẵn sàng.
 
-![Minh hoạ khôi phục tài liệu word bị hỏng](https://example.com/images/recover-damaged-word-document.png "Minh hoạ khôi phục tài liệu word bị hỏng")
-
 ## Khôi phục tài liệu Word bị hỏng – Các bước thực hiện
 
 Dưới đây chúng tôi chia quy trình thành các bước rõ ràng, ngắn gọn. Mỗi bước bao gồm một đoạn code, giải thích **tại sao** nó quan trọng, và một mẹo nhanh để tránh những lỗi thường gặp.

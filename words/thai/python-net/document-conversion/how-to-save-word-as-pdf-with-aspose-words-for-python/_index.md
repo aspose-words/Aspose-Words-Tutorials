@@ -130,8 +130,6 @@ print(f"PDF saved to {output_path}")
 
 หลังจากรันสคริปต์ คุณควรพบไฟล์ `out.pdf` ในไดเรกทอรีที่ระบุ การเปิด PDF ด้วยโปรแกรมดูใด ๆ (Adobe Reader, Chrome ฯลฯ) จะทำให้เห็นเนื้อหาเดียวกับที่อยู่ใน `shapes.docx` โดยรูปแบบลอยจะถูกแสดงเป็นอินไลน์แล้ว
 
-![PDF preview after save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="ภาพหน้าจอแสดงผลลัพธ์การบันทึก word เป็น pdf ด้วย Aspose.Words"}
-
 ## การจัดการกรณีขอบทั่วไป
 
 ### เอกสารขนาดใหญ่หรือหน่วยความจำจำกัด

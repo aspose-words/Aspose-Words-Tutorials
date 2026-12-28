@@ -217,8 +217,6 @@ Az `OfficeMathExportMode` felsorolás határozza meg, hogyan exportálódnak az 
 
 ## Vizuális áttekintés
 
-![docx txt konvertálás példa](https://example.com/images/convert-docx-to-txt.png "docx txt konvertálás példa")
-
 [docx txt konvertálás példa](https://example.com/images/convert-docx-to-txt.png "docx txt konvertálás példa")
 
 *Alt text:* “docx txt konvertálás példa, amely egy Word fájlt mutat, amely egyszerű szövegként, LaTeX egyenletekkel van mentve”

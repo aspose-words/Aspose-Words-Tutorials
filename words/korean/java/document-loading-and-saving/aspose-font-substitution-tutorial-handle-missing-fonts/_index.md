@@ -39,8 +39,6 @@ url: /ko/java/document-loading-and-saving/aspose-font-substitution-tutorial-hand
 
 ---
 
-![Aspose 폰트 대체 튜토리얼 다이어그램](https://example.com/images/font-substitution-diagram.png "Aspose font substitution tutorial diagram")
-
 ## Step 1 – 대체를 캡처하기 위한 Warning Callback 정의  
 
 Aspose.Words가 요청된 폰트를 찾지 못하면 첫 번째로 `WarningInfo` 이벤트를 발생시킵니다. `IWarningCallback`을 구현하면 로그를 남기거나, 화면에 표시하거나, 필요에 따라 로드를 중단할 수도 있습니다.

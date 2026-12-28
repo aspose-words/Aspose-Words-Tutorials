@@ -131,8 +131,6 @@ Genom att anropa `doc.save` med `PdfSaveOptions`‑instansen utförs den faktisk
 
 Efter att ha kört skriptet bör du hitta `out.pdf` i den angivna katalogen. Att öppna PDF‑filen i någon visare (Adobe Reader, Chrome osv.) visar samma innehåll som fanns i `shapes.docx`, med flytande former nu renderade inline.
 
-![PDF‑förhandsgranskning efter save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Skärmbild som visar resultatet av save word as pdf med Aspose.Words"}
-
 ## Hantera vanliga edge‑cases
 
 ### Stora dokument eller begränsat minne

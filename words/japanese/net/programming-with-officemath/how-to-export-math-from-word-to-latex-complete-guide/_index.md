@@ -227,8 +227,6 @@ System.IO.File.WriteAllText(
 
 試してみて、オプションを調整し、コードに重い作業を任せましょう。コーディングを楽しんで、数式が常に LaTeX で完璧にレンダリングされますように！
 
-![Diagram illustrating the flow from Word document → Aspose.Words → LaTeX export → Plain‑text file](https://example.com/diagram-export-math.png "How to export math from Word to LaTeX")
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースは、完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。

@@ -57,7 +57,6 @@ Temel Java sözdizimine hâkimseniz, hemen başlayabilirsiniz.
 ---
 
 ## İş Akışının Diyagramı
-![Java dilbilgisi denetleyicisi oluşturma iş akışını gösteren diyagram – Word belgesi yükleme, metni özel bir model sağlayıcıya gönderme ve dilbilgisi sorunlarını raporlama](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

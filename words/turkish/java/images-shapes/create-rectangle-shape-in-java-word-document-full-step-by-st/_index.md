@@ -201,8 +201,6 @@ Evet—Aspose.Words standart OOXML yazar, LibreOffice bunu doğru yorumlar. Rend
 
 ## Görsel Açıklama
 
-![Java Word belgesinde dikdörtgen şekil oluşturma](https://example.com/images/rectangle-shadow.png)
-
 *Alt metin:* **create rectangle shape** illüstrasyonu, Word belgesinde gri bir gölgeye sahip cyan bir dikdörtgeni gösterir.
 
 ## Özet & Sonraki Adımlar

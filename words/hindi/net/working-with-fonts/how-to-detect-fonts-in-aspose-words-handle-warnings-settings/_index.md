@@ -35,8 +35,6 @@ url: /hi/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warni
 
 यदि आपके पास ये सब है, तो चलिए शुरू करते हैं।
 
-![how to detect fonts screenshot](https://example.com/detect-fonts.png "how to detect fonts example output")
-
 ## Aspose.Words के साथ फ़ॉन्ट्स का पता कैसे लगाएँ
 
 पहला कदम यह है कि आप Aspose.Words को फ़ॉन्ट‑सबस्टीट्यूशन इवेंट्स में रुचि रखने के बारे में बताएँ। यह **Aspose फ़ॉन्ट सेटिंग्स** के माध्यम से एक कस्टम चेतावनी कॉलबैक प्रदान करके किया जाता है। कॉलबैक प्रत्येक प्रतिस्थापन के लिए एक `WarningInfo` ऑब्जेक्ट प्राप्त करता है, जिससे आप रन‑टाइम पर **फ़ॉन्ट्स का पता लगा सकते** हैं।

@@ -63,8 +63,6 @@ W tym samouczku przeprowadzimy Cię przez **jak odzyskać uszkodzone docx** przy
 
 To wszystko — bez dodatkowych zależności, bez niejasnych narzędzi. Gotowy? Zaczynajmy.
 
-![odzyskiwanie uszkodzonego dokumentu Word](https://example.com/images/recover-corrupted-word-document.png)
-
 ## Odzyskiwanie uszkodzonego dokumentu Word – Przewodnik krok po kroku
 
 ### 1. Konfiguracja Aspose.Words for Python

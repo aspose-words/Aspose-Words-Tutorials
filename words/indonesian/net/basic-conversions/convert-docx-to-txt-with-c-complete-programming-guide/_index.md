@@ -229,8 +229,6 @@ Silakan bereksperimen—ubah encoding, alihkan `PreserveTableLayout`, atau bahka
 
 ---
 
-![Diagram yang menunjukkan alur dari input DOCX ke output TXT dengan persamaan LaTeX – proses convert docx to txt process](https://example.com/convert-docx-to-txt-diagram.png "alur kerja convert docx to txt")
-
 *Teks alt gambar:* **diagram alur kerja convert docx to txt** – menggambarkan pemuatan DOCX, konfigurasi `TxtSaveOptions`, dan penyimpanan sebagai teks biasa dengan persamaan LaTeX.
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?

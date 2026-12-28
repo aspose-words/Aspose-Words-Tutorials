@@ -71,8 +71,6 @@ Ebben a bemutatóban egy valós példán keresztül mutatjuk be, hogyan töltsü
 
 Ez minden. Nincs szükség extra könyvtárakra, bonyolult konfigurációra, csak tiszta Java és Aspose.
 
-![Find missing fonts diagram](https://example.com/find-missing-fonts.png "Find missing fonts diagram")
-
 *A fenti kép szemlélteti a folyamatot: betöltés → diagnosztika → figyelmeztetések → kimenet.*
 
 ## 1. lépés: LoadOptions előkészítése és a dokumentumformátum megadása

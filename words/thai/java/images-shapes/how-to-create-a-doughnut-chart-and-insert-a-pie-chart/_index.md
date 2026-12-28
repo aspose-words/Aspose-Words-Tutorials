@@ -159,8 +159,6 @@ Builder จะผูกแผนภูมิกับ worksheet เฉพาะ 
 
 **Pro tip:** ควรเรียก `builder.flush()` (หากมี) หลังจากแทรกแผนภูมิเมื่อทำงานกับ workbook ขนาดใหญ่ เพื่อปล่อยบัฟเฟอร์ภายในและป้องกัน memory leak
 
-![Java code creating a doughnut chart and inserting a pie chart](https://example.com/images/doughnut-pie-java.png "create doughnut chart example in Java")
-
 *ภาพแสดงเลย์เอาต์สุดท้ายของ workbook ที่มีแผนภูมิทั้งสองข้างกัน*
 
 ---

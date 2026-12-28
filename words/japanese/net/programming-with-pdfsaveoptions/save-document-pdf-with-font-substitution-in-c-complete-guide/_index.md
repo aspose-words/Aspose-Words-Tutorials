@@ -46,8 +46,6 @@ Word ファイルから **save document PDF** を作成したいが、最終的�
 
 外部ツールは不要で、数行のコードと Aspose.Words ライブラリだけで実現できます。
 
-![フォント置換を伴うドキュメント PDF 保存プロセスの図](https://example.com/save-pdf-diagram.png "ドキュメント PDF 保存フロー")
-
 ## 前提条件
 
 * .NET 6.0 以降（コードは .NET Framework 4.7+ でも動作します）。  

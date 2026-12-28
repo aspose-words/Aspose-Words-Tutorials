@@ -43,8 +43,6 @@ url: /ru/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-font-d
 
 ## Обзорная диаграмма
 
-![Создание PDF из Word процесс конвертации с обнаружением шрифтов](https://example.com/flow-diagram.png "Процесс создания PDF из Word")
-
 *Alt text: Диаграмма, иллюстрирующая шаги создания PDF из Word с обнаружением недостающих шрифтов.*
 
 ---

@@ -81,8 +81,6 @@ Jetzt tauchen wir in den Code ein.
 
 ## Erstellen eines barrierefreien PDFs mit Aspose.Words – Überblick
 
-![Diagramm, das zeigt, wie man ein barrierefreies PDF aus einer DOCX‑Datei erstellt](https://example.com/images/create-accessible-pdf-diagram.png "Workflow für barrierefreies PDF")
-
 Das obige Bild skizziert den vier‑stufigen Workflow, den wir implementieren werden. Beachten Sie, dass die **compliance level** zwischen dem Laden des Dokuments und dem Speichern liegt – das ist das Herzstück von **how to set compliance**.
 
 ## Schritt 1: Laden der DOCX‑Datei

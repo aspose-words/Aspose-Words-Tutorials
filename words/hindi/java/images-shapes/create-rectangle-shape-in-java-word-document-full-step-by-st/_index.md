@@ -216,8 +216,6 @@ Aspose.Words प्रत्येक आकार के लिए केवल
 
 ## चित्रात्मक उदाहरण
 
-![Java Word दस्तावेज़ में आयताकार आकार बनाना](https://example.com/images/rectangle-shadow.png)
-
 *Alt text:* **create rectangle shape** चित्रण जिसमें Word दस्तावेज़ में सियान आयताकार और ग्रे ड्रॉप शैडो दिखाया गया है।
 
 ---

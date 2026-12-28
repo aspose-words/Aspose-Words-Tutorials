@@ -41,8 +41,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã chuẩn bị s�
 
 Không cần công cụ bên thứ ba nào khác; Aspose.Words tự xử lý mọi công việc nặng.
 
-![Create PDF from DOCX example showing exported shapes](https://example.com/images/create-pdf-from-docx.png "Create PDF from DOCX example showing exported shapes")
-
 ## Tạo PDF từ DOCX – Bước 1: Tải tài liệu nguồn
 
 Điều đầu tiên chúng ta làm là tải tệp Word vào một đối tượng `Aspose.Words.Document`. Hãy tưởng tượng đây là việc mở tệp trong bộ nhớ để chúng ta có thể thao tác.

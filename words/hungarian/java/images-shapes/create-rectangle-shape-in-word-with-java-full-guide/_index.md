@@ -53,8 +53,6 @@ Ha már van egy Java projekted, csak add hozzá a Maven koordinátát:
 
 Semmi bonyolult beállítás nincs – egy egyszerű `public static void main` metódus is elegendő.
 
-![create rectangle shape example](https://example.com/rectangle-shadow.png "create rectangle shape with shadow in Word")
-
 *Kép alt szöveg: téglalap alakzat példa, amely egy cián színű téglalapot mutat szürke árnyékkal.*
 
 ## 1. lépés – Új Word‑dokumentum létrehozása

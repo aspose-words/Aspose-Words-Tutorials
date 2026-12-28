@@ -43,8 +43,6 @@ I den här handledningen går vi igenom hur du konverterar ett Word‑dokument t
 
 Inga andra bibliotek behövs.
 
-![Skapa PDF från Word‑exempel](https://example.com/images/create-pdf-from-word.png "Skapa PDF från Word med Aspose.Words")
-
 ## Steg 1 – Ladda käll‑Word‑dokumentet
 
 Innan du kan **konvertera docx till pdf** måste du läsa in Word‑filen i minnet. Klassen `Document` representerar hela `.docx`‑filen och ger dig full åtkomst till dess innehåll, stilar och layout.

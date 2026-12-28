@@ -203,6 +203,4 @@ Pronto per la prossima sfida? Prova ad aggiungere una filigrana, crittografare i
 
 ---
 
-![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
-
 ---

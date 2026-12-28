@@ -38,8 +38,6 @@ In diesem Leitfaden lernen Sie:
 
 Voraussetzungen sind minimal: ein aktuelles .NET‑Runtime (≥ .NET 6), das Aspose.Words‑NuGet‑Paket und ein Word‑Dokument, das mindestens eine Gleichung enthält. Wenn Sie bereits mit C# vertraut sind und Visual Studio oder VS Code zur Hand haben, können Sie sofort loslegen.
 
-![Save docx as txt with LaTeX equations](https://example.com/image.png "Save docx as txt with LaTeX equations")
-
 ## Was Sie benötigen
 
 | Element | Grund |

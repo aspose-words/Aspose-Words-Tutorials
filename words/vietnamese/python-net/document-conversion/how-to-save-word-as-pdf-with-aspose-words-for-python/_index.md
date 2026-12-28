@@ -131,8 +131,6 @@ Gọi `doc.save` với thể hiện `PdfSaveOptions` thực hiện thao tác **s
 
 Sau khi chạy script, bạn sẽ thấy `out.pdf` trong thư mục đã chỉ định. Mở PDF bằng bất kỳ trình xem nào (Adobe Reader, Chrome, v.v.) sẽ hiển thị cùng nội dung như trong `shapes.docx`, với các hình dạng nổi hiện giờ được render nội tuyến.
 
-![PDF preview after save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Ảnh chụp màn hình hiển thị kết quả lưu word thành pdf bằng Aspose.Words"}
-
 ## Xử lý các trường hợp đặc biệt phổ biến
 
 ### Tài liệu lớn hoặc bộ nhớ hạn chế

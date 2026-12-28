@@ -42,8 +42,6 @@ Copriremo tutto, dall'importazione minima necessaria, al frammento di codice in 
 - Iterare sugli oggetti `WarningInfo` per registrare o visualizzare i problemi.
 - Comprendere quando scegliere `RECOVER_WITH_WARNINGS` rispetto a `RECOVER_WITHOUT_WARNINGS`.
 
-![esempio di recupero documento Word](https://example.com/images/recover-word-document.png "esempio di recupero documento Word")
-
 ---
 
 ## Passo 1: Preparare il progetto e importare le classi

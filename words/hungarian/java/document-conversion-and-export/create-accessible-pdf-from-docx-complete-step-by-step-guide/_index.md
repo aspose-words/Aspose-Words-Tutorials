@@ -81,8 +81,6 @@ Most merüljünk el a kódban.
 
 ## Hozzon létre akadálymentes PDF-et az Aspose.Words‑sel – Áttekintés
 
-![Diagram showing how to create accessible PDF from a DOCX file](https://example.com/images/create-accessible-pdf-diagram.png "Create accessible PDF workflow")
-
 A fenti kép a négylépéses munkafolyamatot ábrázolja, amelyet megvalósítunk. Figyelje meg, hogy a **compliance level** a dokumentum betöltése és a mentése között helyezkedik el – ez a **how to set compliance** helyes beállításának a szíve.
 
 ## 1. lépés: A DOCX fájl betöltése

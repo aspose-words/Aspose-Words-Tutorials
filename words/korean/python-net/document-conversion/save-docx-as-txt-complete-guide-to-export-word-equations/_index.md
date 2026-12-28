@@ -72,8 +72,6 @@ url: /ko/python/document-conversion/save-docx-as-txt-complete-guide-to-export-wo
 
 ---
 
-![Diagram illustrating the save docx as txt workflow with LaTeX equation export](https://example.com/images/save-docx-as-txt-workflow.png "save docx as txt workflow")
-
 *Image alt text: save docx as txt 워크플로우 변환 단계 표시*
 
 ## Step 1: Load the Word Document – Preparing to save docx as txt

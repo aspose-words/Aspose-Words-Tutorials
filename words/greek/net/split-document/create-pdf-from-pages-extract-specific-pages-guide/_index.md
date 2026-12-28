@@ -46,8 +46,6 @@ url: /el/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 
 > **Pro tip:** Εάν χρησιμοποιείτε εμπορική βιβλιοθήκη, βεβαιωθείτε ότι η άδεια έχει οριστεί πριν καλέσετε οποιοδήποτε API· διαφορετικά θα εμφανιστεί υδατογράφημα στο αποτέλεσμα.
 
-![Διάγραμμα που δείχνει το έγγραφο προέλευσης, την επιλογή εύρους σελίδων και το προκύπτον PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## Δημιουργία PDF από Σελίδες – Εξαγωγή Βήμα‑Βήμα
 
 Παρακάτω είναι το πλήρες πρόγραμμα. Μπορείτε να το αντιγράψετε σε μια εφαρμογή console, να πατήσετε **F5**, και θα δείτε ένα ολοκαίνουργιο `extracted.pdf` στο φάκελο εξόδου.

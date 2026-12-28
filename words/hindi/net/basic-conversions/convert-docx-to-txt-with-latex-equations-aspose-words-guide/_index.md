@@ -213,5 +213,3 @@ Aspose.Words फ़ाइल को स्ट्रीम करता है, �
 अगली चुनौती के लिए तैयार हैं? उत्पन्न `.txt` को एक static‑site जनरेटर में फीड करें, या इसे सीधे LaTeX कंपाइलर में पाइप करें ताकि स्वचालित रिपोर्ट बन सके। संभावनाएँ अनंत हैं, और आपने जो कोड सीखा है वह आसानी से स्केल करता है।
 
 यदि आपको कोई समस्या आती है या आगे के सुधारों के विचार हैं, तो नीचे टिप्पणी करें। Happy coding! 
-
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")

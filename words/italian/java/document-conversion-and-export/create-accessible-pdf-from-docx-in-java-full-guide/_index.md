@@ -253,7 +253,6 @@ Ora sai **come salvare Word come PDF** da DOCX usando Java, e hai compreso il pe
 
 Successivamente, potresti voler esplorare **save word as pdf** con font personalizzati, o approfondire **export docx to pdf** mantenendo i collegamenti ipertestuali. In ogni caso, il modello rimane lo stesso: carica, configura, salva. Buona programmazione, e che i tuoi PDF siano sempre accessibili! 
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 [create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 
 ## Domande frequenti

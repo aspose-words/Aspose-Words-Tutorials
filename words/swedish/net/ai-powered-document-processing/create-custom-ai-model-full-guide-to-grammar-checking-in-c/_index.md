@@ -73,8 +73,6 @@ I den här handledningen går vi igenom en slank, självhostad lösning som låt
 
 Inga extra NuGet‑paket utöver AI‑klienten och DOCX‑parsern behövs; handledningen visar exakt vilka `using`‑direktiv du behöver.
 
-![Diagram som illustrerar hur man skapar anpassad AI-modell, laddar en DOCX‑fil, kör grammatikkontroll och visar resultat](https://example.com/ai-grammar-workflow.png "Diagram över arbetsflöde för att skapa anpassad AI-modell")
-
 *Alt text: Diagram som visar hur man skapar anpassad AI-modell och kör grammatikkontroll på ett Word‑dokument.*
 
 ---

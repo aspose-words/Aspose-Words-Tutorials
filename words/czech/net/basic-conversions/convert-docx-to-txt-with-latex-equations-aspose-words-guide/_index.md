@@ -211,5 +211,3 @@ Nyní máte solidní end‑to‑end řešení, které **convert docx to txt**, *
 Jste připraveni na další výzvu? Zkuste předat vygenerovaný `.txt` do statického generátoru stránek, nebo ho přímo poslat do LaTeX kompilátoru pro automatické vytváření reportů. Možnosti jsou neomezené a kód, který jste se právě naučili, se dobře škáluje.
 
 Pokud narazíte na problém nebo máte nápady na další vylepšení, zanechte komentář níže. Šťastné programování! 
-
-![převod docx na txt příklad](https://example.com/images/convert-docx-to-txt.png "převod docx na txt příklad")

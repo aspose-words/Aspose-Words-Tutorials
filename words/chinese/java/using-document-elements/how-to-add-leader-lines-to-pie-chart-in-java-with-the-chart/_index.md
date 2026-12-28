@@ -104,8 +104,6 @@ public class AddLeaderLinesDemo {
 
 `saveAsPng` 调用是可选的，但有助于验证视觉结果。运行程序后，您应看到如下图所示的图片。
 
-![为饼图添加引线](https://example.com/assets/pie-leader-lines.png "为饼图添加引线 – 炸裂切片为蓝色并带有引线")
-
 *图示：一个饼图，第一块切片被炸裂，颜色为蓝色，并通过引线连接到其标签。*
 
 ## 自定义引线（高级）

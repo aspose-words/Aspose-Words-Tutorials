@@ -217,8 +217,6 @@ Dit fragment toont hoe eenvoudig het is om **word met vergelijkingen converteren
 
 ## Visueel overzicht
 
-![Docx naar markdown stroomdiagram](https://example.com/convert-docx-to-md.png "docx naar markdown")
-
 *Alt‑tekst:* *Diagram dat het proces van het converteren van een DOCX‑bestand naar Markdown illustreert, terwijl Word‑vergelijkingen naar LaTeX worden geëxporteerd.*
 
 ## Conclusie

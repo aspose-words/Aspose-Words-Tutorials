@@ -46,8 +46,6 @@ url: /el/python/document-conversion/save-word-as-markdown-complete-guide-with-pd
 
 Αν έχετε αυτά, ας βουτήξουμε.
 
-![Διάγραμμα της αλυσίδας μετατροπής – αποθήκευση word ως markdown, έπειτα μετατροπή σε PDF/A‑UA](https://example.com/images/convert-pipeline.png "αλυσιδωτή αποθήκευσης word ως markdown")
-
 ## Αποθήκευση Word ως Markdown – Βήμα‑βήμα
 
 ### Φόρτωση DOCX με Λειτουργία Ανάκτησης

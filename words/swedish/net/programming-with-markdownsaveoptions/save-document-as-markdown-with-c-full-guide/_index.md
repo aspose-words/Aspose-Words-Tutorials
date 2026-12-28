@@ -237,5 +237,3 @@ Om du är redo för nästa steg, prova att experimentera med:
 * Att lägga till front‑matter‑metadata för statiska webbplatsgeneratorer som Hugo eller Jekyll.
 
 Lycka till med kodningen, och må din Markdown alltid vara prydlig! 
-
-![Diagram som visar flödet från källdokument till Markdown med resursmapp – Spara dokument som Markdown](https://example.com/placeholder-diagram.png "Flödesdiagram för Spara dokument som Markdown")

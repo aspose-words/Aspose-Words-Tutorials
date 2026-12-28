@@ -196,8 +196,6 @@ if __name__ == "__main__":
 
 Open `output.docx` en je zou de oorspronkelijke vorm moeten zien met een zachte grijze schaduw, iets naar rechts en omlaag verschoven. Het effect weerspiegelt wat je krijgt wanneer je handmatig **apply shadow effect word** toepast via de UI.
 
-![Shadowed shape example](https://example.com/shadowed_shape.png "Word‑vorm met een zachte schaduw"){: .center-image width="600" alt="Schermafbeelding die een vorm met een schaduw in een Word‑document toont"}
-
 ## Schaduweffect toepassen in Word – Geavanceerde opties
 
 Als je meer controle nodig hebt, laat Aspose.Words je extra eigenschappen aanpassen:

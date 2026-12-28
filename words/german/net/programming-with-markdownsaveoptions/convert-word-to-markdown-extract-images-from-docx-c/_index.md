@@ -40,8 +40,6 @@ In diesem Tutorial sehen Sie genau **wie man docx** zu Markdown **unter Extrahie
 
 **Voraussetzungen** – Sie benötigen .NET 6+ (oder .NET Framework 4.7.2+) und eine Aspose.Words‑Lizenz (die kostenlose Testversion reicht für diese Demo). Grundkenntnisse in C# und Datei‑I/O erleichtern die Arbeit, aber die Anleitung ist eigenständig.
 
-![Word zu Markdown Ordnerstruktur](https://example.com/convert-word-to-markdown.png "Word zu Markdown Ordnerstruktur")
-
 *Die Ordnerstruktur nach der Konvertierung – die Markdown‑Datei liegt neben einem `assets`‑Ordner, der jedes extrahierte Bild enthält.*
 
 ---

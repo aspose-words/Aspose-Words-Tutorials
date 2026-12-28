@@ -211,8 +211,6 @@ Sẵn sàng tiến xa hơn? Hãy thử chuyển đổi bảng, giữ footnote, h
 
 ---
 
-![Convert docx to markdown flowchart](https://example.com/convert-docx-to-markdown.png "Diagram showing the convert docx to markdown process")
-
 *Văn bản thay thế ảnh:* *lưu đồ chuyển đổi docx sang markdown mô tả các bước tải, thiết lập tùy chọn và lưu.*
 
 ---

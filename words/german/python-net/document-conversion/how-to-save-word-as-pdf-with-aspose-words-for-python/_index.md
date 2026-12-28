@@ -133,8 +133,6 @@ Der Aufruf von `doc.save` mit der Instanz von `PdfSaveOptions` führt die eigent
 
 Nach dem Ausführen des Skripts sollten Sie `out.pdf` im angegebenen Verzeichnis finden. Das Öffnen der PDF in einem beliebigen Viewer (Adobe Reader, Chrome usw.) zeigt denselben Inhalt wie in `shapes.docx`, wobei schwebende Formen nun inline gerendert werden.
 
-![PDF‑Vorschau nach save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Screenshot, der das Ergebnis von save word as pdf mit Aspose.Words zeigt"}
-
 ## Umgang mit häufigen Sonderfällen
 
 ### Große Dokumente oder begrenzter Speicher

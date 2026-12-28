@@ -230,8 +230,6 @@ Ha nincs figyelmeztetés, a **save word as pdf** művelet a forrás DOCX‑ben l
 
 ## Visual Summary
 
-![save word as pdf workflow diagram](https://example.com/diagram.png "save word as pdf workflow")
-
 *Image alt text:* **save word as pdf** workflow showing loading, warning collection, and PDF output.
 
 ## Common Questions & Answers

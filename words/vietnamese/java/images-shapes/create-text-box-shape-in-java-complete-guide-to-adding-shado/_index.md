@@ -80,8 +80,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình—từ
 
 > **Pro tip:** Nếu bạn chưa cài đặt Aspose.Words, hãy tải JAR mới nhất từ kho Maven chính thức—hướng dẫn này nhắm vào phiên bản 23.12, hỗ trợ tất cả các API liên quan đến bóng mà chúng ta sẽ sử dụng.
 
-![Mã Java tạo hình hộp văn bản với bóng](https://example.com/images/shadow-textbox-java.png "Mã Java tạo hình hộp văn bản với bóng")
-
 ## Bước 1: Thiết Lập Dự Án và Nhập Các Phụ Thuộc
 
 Trước khi chúng ta có thể **create text box shape**, chúng ta cần một dự án Java tham chiếu tới Aspose.Words. Nếu bạn đang sử dụng Maven, thêm các dòng sau vào `pom.xml` của bạn:

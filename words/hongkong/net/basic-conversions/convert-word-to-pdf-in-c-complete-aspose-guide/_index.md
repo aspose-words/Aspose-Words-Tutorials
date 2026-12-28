@@ -146,8 +146,6 @@ foreach (var file in wordFiles)
 
 ## 視覺概覽
 
-![convert word to pdf 範例圖](https://example.com/images/convert-word-to-pdf-diagram.png "顯示從 DOCX 到 PDF 使用 Aspose.Words 流程的圖示")
-
 *Alt text: 「convert word to pdf 範例圖說明載入‑處理‑儲存流程。」*
 
 ---

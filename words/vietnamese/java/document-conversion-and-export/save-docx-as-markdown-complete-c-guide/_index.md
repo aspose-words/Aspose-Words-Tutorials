@@ -211,5 +211,3 @@ Bây giờ bạn đã có một công thức vững chắc, sẵn sàng cho môi
 Bước tiếp theo? Hãy thử đưa markdown đã tạo vào một trình tạo trang tĩnh như Hugo hoặc MkDocs, thử nghiệm với việc ánh xạ kiểu tùy chỉnh, hoặc xử lý hàng loạt một thư mục tài liệu. Nếu bạn đang làm việc với PDF, cùng một API Aspose.Words cũng có thể xuất ra PDF, HTML, hoặc thậm chí văn bản thuần—chỉ cần thay đổi lớp `SaveOptions`.  
 
 Chúc bạn chuyển đổi thành công, và đừng ngại để lại bình luận nếu gặp bất kỳ khó khăn nào! 🚀
-
-![ví dụ lưu docx thành markdown](https://example.com/images/save-docx-as-markdown.png)

@@ -147,8 +147,6 @@ foreach (var file in wordFiles)
 
 ## Gambaran Visual
 
-![diagram contoh convert word to pdf yang menggambarkan alur load‑process‑save pipeline](https://example.com/images/convert-word-to-pdf-diagram.png "Diagram yang menunjukkan alur dari DOCX ke PDF menggunakan Aspose.Words")
-
 *Alt text: “diagram contoh convert word to pdf yang menggambarkan alur load‑process‑save pipeline.”*
 
 ---

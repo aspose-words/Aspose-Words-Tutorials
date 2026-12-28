@@ -119,8 +119,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Create rectangle shape with shadow](https://example.com/images/rectangle-shadow.png){: .align-center alt="create rectangle shape with shadow example"}
-
 *The image above shows the final PDF output – a light‑blue rectangle with a soft gray outer shadow, exactly as we configured.*
 
 ## Common Questions & Variations

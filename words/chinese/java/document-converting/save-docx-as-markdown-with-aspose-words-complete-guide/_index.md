@@ -197,5 +197,3 @@ A: 是的，只要为每个线程创建单独的 `Document` 实例即可。静�
 - 如果需要反向操作——**convert word document markdown** 回 `.docx`——请查看 Aspose 的针对 markdown 的 `LoadOptions`，以及将文档写入 `docx` 的 `Document.save` 重载。
 
 祝编码愉快，愿你的文档始终保持同步！
-
-![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")

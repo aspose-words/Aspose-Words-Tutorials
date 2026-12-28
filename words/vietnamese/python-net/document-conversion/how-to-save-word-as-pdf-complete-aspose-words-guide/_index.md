@@ -232,8 +232,6 @@ for filename in os.listdir(source_folder):
 
 ## Tổng Quan Trực Quan
 
-![Diagram showing how to save Word as PDF using Aspose.Words – load → configure → save](https://example.com/diagram-save-word-pdf.png "Cách lưu Word thành PDF với Aspose.Words")
-
 *Alt text:* **Sơ đồ cho thấy cách lưu Word thành PDF bằng Aspose.Words, minh họa các bước tải, cấu hình và lưu.**
 
 ---

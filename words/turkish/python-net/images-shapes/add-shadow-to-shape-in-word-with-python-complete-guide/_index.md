@@ -198,8 +198,6 @@ if __name__ == "__main__":
 
 `output.docx` dosyasını açtığınızda, orijinal şeklin artık hafif gri bir gölgeyle, biraz sağa ve aşağıya kaymış şekilde göründüğünü fark edeceksiniz. Bu etki, UI üzerinden **apply shadow effect word** (gölge efekti uygulama) yaptığınızda elde ettiğinizle aynı.
 
-![Shadowed shape example](https://example.com/shadowed_shape.png "Word shape with a soft shadow"){: .center-image width="600" alt="Screenshot showing a shape with a shadow in a Word document"}
-
 ## Applying Shadow Effect Word – Gelişmiş Seçenekler
 
 Daha fazla kontrol istiyorsanız, Aspose.Words ek özellikler sunar:

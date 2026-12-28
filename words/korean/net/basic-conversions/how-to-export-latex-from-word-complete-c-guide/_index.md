@@ -171,8 +171,6 @@ foreach (string filePath in Directory.GetFiles(sourceFolder, "*.docx"))
 
 ## Visual Overview
 
-![LaTeX 내보내기 흐름도](https://example.com/images/export-latex.png "LaTeX 내보내기")
-
 *다이어그램은 흐름을 보여줍니다: Word → Aspose.Words → TxtSaveOptions (LaTeX) → .txt 출력.*
 
 ## Frequently Asked Questions

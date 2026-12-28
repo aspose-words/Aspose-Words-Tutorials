@@ -118,8 +118,6 @@ implementation 'com.aspose:aspose-words:23.10'
 
 Τώρα που η βάση είναι έτοιμη, ας περάσουμε στη διαδικασία μετατροπής βήμα προς βήμα.
 
-![Παράδειγμα μετατροπής DOCX σε Markdown](https://example.com/convert-docx-to-markdown.png "convert docx to markdown")
-
 *Κείμενο alt εικόνας: “παράδειγμα μετατροπής docx σε markdown που δείχνει πριν και μετά”*
 
 ## Πώς να φορτώσω ένα αρχείο DOCX με ασφάλεια;

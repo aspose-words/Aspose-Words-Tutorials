@@ -131,8 +131,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 Você pode abrir o Markdown em qualquer visualizador (VS Code, GitHub ou um gerador de site estático) e deverá ver as imagens originais renderizadas exatamente onde apareciam no documento Word.
 
-![Estrutura de pastas mostrando a pasta Resources com imagens extraídas – salvar docx como markdown](https://example.com/placeholder.png "Estrutura de pastas para imagens extraídas – salvar docx como markdown")
-
 *Texto alternativo da imagem: “Estrutura de pastas para imagens extraídas – salvar docx como markdown” – satisfaz o requisito de alt da imagem para a palavra‑chave principal.*
 
 ## Exemplo completo (pronto para copiar e colar)

@@ -157,8 +157,6 @@ public class GroupShapesExample {
 
 `output.docx` を開くと、画像が内部に入った矩形が表示されます。シェイプをクリックすると、矩形と画像の両方が **グループ化** されているため同時に選択されます。
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *画像代替テキスト:* *group shapes in word example* – グループ化された矩形と画像を示す Word 文書の例。
 
 ---

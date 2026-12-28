@@ -231,8 +231,6 @@ Ognuno di questi argomenti si basa sulle fondamenta che hai appena creato, aiuta
 
 ---
 
-![Esempio di PDF accessibile](https://example.com/images/make-pdf-accessible.png "Rendi PDF accessibile usando Aspose.Words")
-
 *L'immagine mostra il pannello Structure Tree in Adobe Acrobat dopo l'esecuzione dello script.*
 
 ---

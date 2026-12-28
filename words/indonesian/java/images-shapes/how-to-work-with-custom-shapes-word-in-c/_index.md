@@ -160,8 +160,6 @@ Akhirnya, tulis dokumen ke disk. File akan berisi grup tersembunyi, yang dapat A
 
 Menjalankan program membuat `GroupedShapes.docx` di folder output. Membuka file menunjukkan tidak ada bentuk yang terlihat karena grup tersembunyi, tetapi XML masih merujuk pada persegi panjang dan elips.
 
-![Contoh custom shapes word](https://example.com/images/custom-shapes-word.png "Contoh custom shapes word")
-
 *Screenshot menggambarkan grup tersembunyi (hanya terlihat ketika teks tersembunyi diaktifkan).*
 
 ## Variasi umum dan kasus tepi

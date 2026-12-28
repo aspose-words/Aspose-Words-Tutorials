@@ -158,8 +158,6 @@ namespace AccessiblePdfDemo
 
 **Eseguire il programma** stampa alcune righe di stato e genera `output.pdf`. Aprilo con qualsiasi lettore PDF che supporti i controlli di accessibilità, e vedrai che il documento è correttamente taggato.
 
-![Esempio di PDF accessibile](https://example.com/images/accessible-pdf.png "Screenshot che mostra un PDF con tag creato con Aspose.Words – crea PDF accessibile")
-
 ## Casi Particolari & Domande Frequenti  
 
 ### E se il mio DOCX non ha testo alternativo per le immagini?  

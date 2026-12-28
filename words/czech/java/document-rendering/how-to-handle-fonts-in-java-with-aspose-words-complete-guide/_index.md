@@ -43,8 +43,6 @@ V tomto tutoriálu projdeme reálný příklad, který ukazuje **jak zacházet s
 
 Žádné další frameworky nejsou potřeba – stačí čistá Java a Aspose.Words JAR.
 
-![Diagram ukazující, jak zacházet s fonty v Javě pomocí Aspose.Words](https://example.com/handle-fonts-diagram.png "jak zacházet s fonty diagram")
-
 *Alt text obrázku: diagram jak zacházet s fonty*
 
 ## Krok 1 – Nastavení výstražného callbacku (jádro **jak zacházet s fonty**)

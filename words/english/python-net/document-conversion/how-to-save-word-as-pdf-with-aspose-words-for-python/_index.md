@@ -132,8 +132,6 @@ Calling `doc.save` with the `PdfSaveOptions` instance performs the actual **save
 
 After running the script, you should find `out.pdf` in the specified directory. Opening the PDF in any viewer (Adobe Reader, Chrome, etc.) will display the same content that was in `shapes.docx`, with floating shapes now rendered inline.
 
-![PDF preview after save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Screenshot showing save word as pdf result using Aspose.Words"}
-
 ## Handling common edge cases
 
 ### Large documents or limited memory

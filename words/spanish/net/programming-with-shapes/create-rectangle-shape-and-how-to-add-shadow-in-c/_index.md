@@ -110,8 +110,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 Al abrir *ShadowRectangle.docx* en Microsoft Word, deberías ver un rectángulo de 200 × 100 puntos con una sombra gris‑oscura, ligeramente difuminada, 30 % transparente, desplazada tres puntos a la derecha y hacia abajo. El efecto es sutil pero aporta profundidad a diseños que de otro modo serían planos.
 
-![crear forma de rectángulo con sombra en Aspose.Words](https://example.com/placeholder-image.png "crear forma de rectángulo con sombra en Aspose.Words")
-
 *Texto alternativo de la imagen:* **crear forma de rectángulo con sombra en Aspose.Words** – la imagen muestra el documento final con el rectángulo sombreado.
 
 ## Variaciones comunes y casos límite

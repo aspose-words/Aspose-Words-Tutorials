@@ -52,8 +52,6 @@ dotnet add package Aspose.Words
 
 Bu tek satır, en son kararlı sürümü (Mart 2026 itibarıyla sürüm 23.12) projenize ekler.  
 
-![PDF oluşturma örneği](https://example.com/placeholder-image.png "PDF oluşturma örneği")
-
 *Alt metin: “PDF oluşturma örneği”*  
 
 *(Görsel sadece bir yer tutucudur – yayınlarken kendi ekran görüntünüzle değiştirin.)*

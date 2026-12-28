@@ -166,5 +166,3 @@ We hebben het volledige proces doorlopen van **een document opslaan als txt** te
 Vanaf hier kun je **Word naar txt** in bulk **converteren**, het script integreren in CI‑pipelines, of het zelfs uitbreiden om Markdown of HTML te genereren. De belangrijkste conclusie is dat Aspose.Words je volledige controle geeft over hoe Office Math wordt weergegeven—geen verloren vergelijkingen meer, geen handmatig kopiëren‑plakken meer.
 
 Heb je meer vragen over *hoe je wiskunde exporteert* vanuit andere formaten, of heb je hulp nodig bij het aanpassen van het script voor jouw specifieke workflow? Laat een reactie achter, en happy coding! 
-
-![Een Word‑document opslaan als een TXT‑bestand met LaTeX‑wiskunde‑export](https://example.com/images/save-doc-txt-latex.png "Afbeelding die het output.txt‑bestand toont met LaTeX‑vergelijkingen na conversie – document opslaan als txt")

@@ -38,8 +38,6 @@ V tomto tutoriálu uvidíte, jak **převést DOCX na PDF** **a** vygenerovat př
 
 Žádné externí nástroje, žádné nepořádné post‑processing. Na konci budete mít připravený úryvek kódu, který můžete vložit do jakékoli C# konzolové aplikace, webové služby nebo Azure Function.
 
-![ilustrace převodu docx na pdf](https://example.com/convert-docx-to-pdf.png "převod docx na pdf")
-
 ## Požadavky
 
 | Požadavek | Proč je to důležité |

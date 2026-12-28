@@ -194,8 +194,6 @@ Buka `GroupedShapes.docx` di Microsoft Word:
 - Memilih salah satu bentuk menyorot keduanya, mengonfirmasi bahwa mereka berada dalam grup yang sama.  
 - Grup tersebut dapat dipindahkan, diubah ukurannya, atau diformat sebagai satu objek.
 
-![Diagram persegi panjang dan elips yang dikelompokkan di dalam dokumen Word](https://example.com/grouped-shapes.png){: .center-image alt="Diagram persegi panjang dan elips yang dikelompokkan di dalam dokumen Word"}
-
 *Tangkapan layar ini menggambarkan bentuk yang dikelompokkan akhir.*
 
 ---

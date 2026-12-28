@@ -36,8 +36,6 @@ Bu öğreticide **yazı tiplerini nasıl algılayacağınızı** Aspose.Words ku
 
 Eğer bunlara sahipseniz, harika—hadi başlayalım.
 
-![yazı tiplerini algıla ekran görüntüsü](https://example.com/detect-fonts.png "yazı tiplerini algıla örnek çıktısı")
-
 ## Aspose.Words ile Yazı Tiplerini Algılamak
 
 İlk adım, Aspose.Words’e yazı tipi ikame olaylarına ilgi duyduğunuzu söylemektir. Bu, **Aspose yazı tipi ayarları** aracılığıyla özel bir uyarı geri çağrısı (callback) sağlayarak yapılır. Geri çağrı, her ikame için bir `WarningInfo` nesnesi alır ve size çalışma zamanında **yazı tiplerini algılamanızı** sağlar.

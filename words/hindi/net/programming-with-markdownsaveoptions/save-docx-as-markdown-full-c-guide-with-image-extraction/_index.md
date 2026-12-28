@@ -132,8 +132,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 You can open the Markdown in any viewer (VS Code, GitHub, or a static site generator) and you should see the original images rendered exactly where they appeared in the Word document.
 
-![फ़ोल्डर संरचना जिसमें Resources फ़ोल्डर और निकाली गई इमेज दिखाए गए हैं – save docx as markdown](https://example.com/placeholder.png "निकाली गई इमेज के लिए फ़ोल्डर संरचना – save docx as markdown")
-
 *Image alt text: “Folder structure for extracted images – save docx as markdown” – satisfies the image alt requirement for the primary keyword.*
 
 ## Full Working Example (Copy‑Paste Ready)

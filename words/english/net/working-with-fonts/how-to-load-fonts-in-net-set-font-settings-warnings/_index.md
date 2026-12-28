@@ -62,8 +62,6 @@ In this tutorial we’ll walk through a complete, ready‑to‑run example that 
 
 That’s it—no extra services, no obscure config files. If you’ve got those three items, you’re ready to follow along.
 
-![how to load fonts example diagram](https://example.com/how-to-load-fonts-diagram.png)
-
 *Image alt text: how to load fonts example diagram*
 
 ## Step 1: Create Load Options and Enable Custom Font Settings  

@@ -226,8 +226,6 @@ class Program
 
 **Várt eredmény:** A program futtatása után a `Recovered.docx` megnyílik a Microsoft Wordben az eredeti hibaüzenet nélkül. A túlzottan sérült részek egyszerűen kimaradnak, de a fő szöveg, a címsorok és a legtöbb kép érintetlen marad.
 
-![sérült docx helyreállítási példa](https://example.com/images/recover-corrupted-docx.png "sérült docx – vizuális előtte/utána összehasonlítás")
-
 ## Összegzés
 
 Áttekintettük mindazt, amire szüksége van a **recover corrupted docx** fájlok helyreállításához az Aspose.Words segítségével, a `LoadOptions` konfigurálásától a biztonságos **save recovered document**‑ig. A fő tanulságok a következők:

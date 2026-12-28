@@ -160,8 +160,6 @@ Vous pouvez même animer ces valeurs si vous générez une série de diapositive
 
 Ouvrez `shadow_demo.pdf` avec n’importe quel lecteur PDF. Vous devriez voir un rectangle net avec une ombre noire semi‑transparente, légèrement décalée vers le bas‑droite. Si l’ombre paraît trop forte, réduisez l’`opacity` ou augmentez le `blur`. Vous voulez un rendu plus léger ? Essayez `aw.Color.gray` à la place du noir.
 
-![Exemple d’ajout d’ombre à une forme](https://example.com/shadow_demo.png "Exemple d’ajout d’ombre à une forme")
-
 *Texte alternatif de l’image : « Exemple d’ajout d’ombre à une forme – rectangle avec ombre portée créé avec Aspose.Words for Python. »*
 
 ---

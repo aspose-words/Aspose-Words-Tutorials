@@ -61,8 +61,6 @@ V tomto tutoriálu projdeme kompletním, připraveným k běhu příkladem, kte
 
 Pokud už to máte, skvělé — ponořme se do toho.
 
-![příklad výstupu obnovy poškozeného docx](https://example.com/images/recover-corrupted-docx.png "Screenshot úspěšně obnoveného docx zobrazeného v Microsoft Word")
-
 ## obnovit poškozený docx – režim úplné obnovy
 
 První věc, kterou byste měli vyzkoušet, je **režim úplné obnovy**. Tím říkáte Aspose.Words, aby byl shovívavý: přeskočí nečitelné části, přestaví interní strom dokumentu a vrátí objekt `Document`, se kterým můžete dál pracovat.

@@ -77,8 +77,6 @@ Başlamadan önce üç şeye ihtiyacınız olacak: .NET 6.0 (veya daha yeni), 
 - Normal metin **ve** en az bir Office Math denklemi içeren örnek bir `input.docx`
 - Tercih ettiğiniz IDE (Visual Studio, Rider, VS Code vb.)
 
-![docx'i markdown'a dönüştürme örneği](https://example.com/convert-docx-to-markdown.png "docx'i markdown'a dönüştürme örneği")
-
 *Görsel alt metni: "docx'i markdown'a dönüştürme örneği, kod ve çıktı dosyasını gösteriyor"*  
 
 ## Adım 1: DOCX dosyasını yükleyin

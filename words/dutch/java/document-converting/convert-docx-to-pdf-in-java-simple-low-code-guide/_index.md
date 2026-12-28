@@ -40,8 +40,6 @@ In deze tutorial lopen we stap voor stap door alles wat je nodig hebt om een Wor
 
 ---
 
-![Workflow-diagram dat het proces van docx naar pdf converteren illustreert](https://example.com/convert-docx-to-pdf-workflow.png "workflow docx naar pdf")
-
 *Het diagram hierboven visualiseert de één‑staps conversie van een DOCX‑bestand naar een PDF‑output.*
 
 ## Stap 1 – Installeer de Aspose.Words Low‑Code Bibliotheek

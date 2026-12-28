@@ -116,8 +116,6 @@ Vous avez maintenant un **recover broken word document** qui peut être ouvert d
 
 ## Vue d’ensemble visuelle (Image)
 
-![Diagramme montrant le flux set recovery mode – du fichier corrompu au document récupéré](https://example.com/images/recovery-flow.png "diagramme du flux set recovery mode")
-
 *Le texte alternatif contient explicitement le mot‑clé principal, aidant à la fois les moteurs de recherche et les lecteurs d'écran.*
 
 ## Questions fréquentes & cas limites

@@ -189,6 +189,4 @@ Ab hier können Sie **Word in TXT** massenhaft konvertieren, das Skript in CI‑
 
 Haben Sie weitere Fragen dazu, *wie man Mathematik* aus anderen Formaten exportiert, oder benötigen Sie Hilfe beim Anpassen des Skripts an Ihren spezifischen Workflow? Hinterlassen Sie einen Kommentar und happy coding! 
 
-![Speichern eines Word-Dokuments als TXT-Datei mit LaTeX-Mathematik‑Export](https://example.com/images/save-doc-txt-latex.png "Bild zeigt die output.txt‑Datei mit LaTeX‑Gleichungen nach der Konvertierung – Dokument als TXT speichern")
-
 ---

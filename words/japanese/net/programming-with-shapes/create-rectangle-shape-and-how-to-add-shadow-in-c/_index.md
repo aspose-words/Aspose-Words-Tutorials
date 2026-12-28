@@ -107,8 +107,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 Microsoft Word で *ShadowRectangle.docx* を開くと、200 × 100 ポイントの矩形に、暗いグレーでややぼかされた 30 % 透明の影が右と下にそれぞれ 3 ポイントオフセットされているのが見えるはずです。この効果は控えめですが、平坦なレイアウトに奥行きを加えます。
 
-![Aspose.Words で影付き矩形シェイプを作成](https://example.com/placeholder-image.png "Aspose.Words で影付き矩形シェイプを作成")
-
 *画像の代替テキスト:* **Aspose.Words で影付き矩形シェイプを作成** – この画像は、影付き矩形が入った最終的なドキュメントを示しています。
 
 ## 一般的なバリエーションとエッジケース

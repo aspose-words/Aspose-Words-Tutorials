@@ -245,8 +245,6 @@ Se você tem curiosidade sobre tópicos relacionados, considere explorar:
 
 Experimente, ajuste as opções e deixe o código fazer o trabalho pesado. Boa codificação, e que suas equações sempre sejam renderizadas perfeitamente no LaTeX! 
 
-![Diagrama ilustrando o fluxo de documento Word → Aspose.Words → exportação LaTeX → arquivo de texto simples](https://example.com/diagram-export-math.png "Como exportar matemática do Word para LaTeX")
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

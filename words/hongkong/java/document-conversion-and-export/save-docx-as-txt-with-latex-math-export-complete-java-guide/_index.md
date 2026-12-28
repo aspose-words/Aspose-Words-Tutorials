@@ -176,8 +176,6 @@ public class DocxToTxtConverter {
 
 > **結果：** `Math.txt` 位於相同資料夾，且同時包含原始文字與 LaTeX 格式的方程式。
 
-![將 docx 儲存為 txt 並匯出 LaTeX 數學後的結果 txt 檔案](https://example.com/images/math-txt-output.png "將 docx 儲存為 txt 並匯出 LaTeX 數學後的結果 txt 檔案")
-
 *圖片說明文字：* **將 docx 儲存為 txt 並匯出 LaTeX 數學後的結果 txt 檔案**
 
 ---

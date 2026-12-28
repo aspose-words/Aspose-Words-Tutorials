@@ -45,8 +45,6 @@ Potřebujete .NET 6 (nebo novější) a základní znalost C#. Pro bezplatnou 
 
 ## Jak použít Aspose k převodu DOCX na Markdown
 
-![Diagram ukazující tok od DOCX → Aspose.Words → Markdown s LaTeX rovnicemi](https://example.com/diagram.png "diagram jak použít aspose")
-
 Vysoká úroveň je jednoduchá: **načíst**, **nakonfigurovat**, **uložit**. Rozložme to.
 
 ### 1. Instalace Aspose.Words pro .NET

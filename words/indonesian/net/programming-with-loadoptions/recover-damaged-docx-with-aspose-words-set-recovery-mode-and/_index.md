@@ -211,5 +211,3 @@ Langkah selanjutnya? Coba ubah format output menjadi PDF, jelajahi pencatatan ke
 Selamat coding, semoga dokumen Anda selalu siap!  
 
 ---
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

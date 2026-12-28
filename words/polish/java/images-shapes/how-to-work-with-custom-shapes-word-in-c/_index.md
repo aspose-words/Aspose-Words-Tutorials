@@ -161,8 +161,6 @@ Na koniec zapisz dokument na dysku. Plik będzie zawierał ukrytą grupę, któr
 
 Uruchomienie programu tworzy plik `GroupedShapes.docx` w folderze wyjściowym. Po otwarciu pliku nie widać żadnych kształtów, ponieważ grupa jest ukryta, ale XML wciąż odwołuje się do prostokąta i elipsy.
 
-![Przykład niestandardowych kształtów w Wordzie](https://example.com/images/custom-shapes-word.png "Przykład niestandardowych kształtów w Wordzie")
-
 *Zrzut ekranu ilustruje ukrytą grupę (widoczną tylko po włączeniu ukrytego tekstu).*
 
 ## Typowe warianty i przypadki brzegowe

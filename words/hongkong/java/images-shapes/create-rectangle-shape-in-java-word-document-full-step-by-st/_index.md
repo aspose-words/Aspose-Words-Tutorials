@@ -215,8 +215,6 @@ Aspose.Words 只支援每個形狀單一陰影。若想模擬多重陰影，可�
 
 ## 圖示說明
 
-![在 Java Word 文件中建立矩形形狀的示意圖](https://example.com/images/rectangle-shadow.png)
-
 *替代文字：**create rectangle shape** 示意圖，顯示在 Word 文件中帶有灰色投影的青色矩形。
 
 ---

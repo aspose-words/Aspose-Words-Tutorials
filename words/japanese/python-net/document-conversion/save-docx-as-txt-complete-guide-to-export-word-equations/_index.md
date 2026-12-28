@@ -72,8 +72,6 @@ That’s it—no extra libraries, no heavyweight dependencies.
 
 ---
 
-![save docx as txt ワークフローと LaTeX 方程式エクスポートを示す図](https://example.com/images/save-docx-as-txt-workflow.png "save docx as txt ワークフロー")
-
 *画像の代替テキスト: 変換手順を示す save docx as txt ワークフロー*  
 
 ## ステップ 1: Word 文書の読み込み – save docx as txt の準備

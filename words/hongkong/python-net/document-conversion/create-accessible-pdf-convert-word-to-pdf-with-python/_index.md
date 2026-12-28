@@ -65,8 +65,6 @@ url: /zh-hant/python/document-conversion/create-accessible-pdf-convert-word-to-p
 
 > **Prerequisite:** 具備 Python 基礎知識以及有效的 Aspose.Words 授權（或免費試用）。不需要其他第三方函式庫。
 
-![建立可存取的 PDF 範例](https://example.com/images/create-accessible-pdf.png "顯示已產生可存取 PDF 檔案的螢幕截圖")
-
 ## 步驟 1：安裝 Aspose.Words for Python
 
 在能 **convert word to pdf** 之前，你需要先安裝負責繁重工作的函式庫。打開終端機並執行：

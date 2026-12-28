@@ -118,8 +118,6 @@ print(f"PDF saved to {output_path}")
 
 *Proč PDF?* PDF zachovávají rozvržení napříč platformami, což je činí ideálními pro zprávy, faktury nebo jakýkoli tisknutelný výstup.
 
-![Vytvořit obdélníkový tvar se stínem](https://example.com/images/rectangle-shadow.png){: .align-center alt="vytvořit obdélníkový tvar se stínem příklad"}
-
 *Obrázek výše ukazuje finální výstup PDF – světle modrý obdélník s měkkým šedým vnějším stínem, přesně tak, jak jsme nakonfigurovali.*
 
 ## Časté otázky a varianty

@@ -212,5 +212,3 @@ Sekarang Anda tahu **cara mengekspor latex** dari file Word dengan **mengonversi
 Siap untuk tantangan berikutnya? Coba **menyimpan docx sebagai txt** untuk dokumen multibahasa, atau jelajahi mengonversi potongan LaTeX tersebut menjadi PDF dengan alat seperti `pdflatex`. Tidak ada batasan ketika Anda menggabungkan Aspose.Words dengan alur kerja LaTeX yang solid.
 
 ---
-
-![Diagram yang menunjukkan alur: DOCX → Aspose.Words → TXT dengan persamaan LaTeX](https://example.com/flow-diagram.png "diagram alur cara mengekspor latex")

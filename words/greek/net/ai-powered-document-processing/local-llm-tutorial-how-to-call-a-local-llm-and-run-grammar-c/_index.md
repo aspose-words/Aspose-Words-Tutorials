@@ -64,8 +64,6 @@ url: /el/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-loc
 
 > **Τι θα πάρετε:** ένα πλήρες, εκτελέσιμο πρόγραμμα, μια σαφή εξήγηση κάθε βήματος, και συμβουλές για κλιμάκωση της λύσης σε μεγαλύτερα έγγραφα ή διαφορετικούς παρόχους LLM.
 
-![διάγραμμα τοπικού tutorial LLM](https://example.com/local-llm-tutorial-diagram.png "Διάγραμμα που απεικονίζει τη ροή του τοπικού tutorial LLM")
-
 ## Προαπαιτούμενα
 
 - .NET 6.0 SDK ή νεότερο (μπορείτε να το κατεβάσετε από τον ιστότοπο της Microsoft)

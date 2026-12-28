@@ -109,8 +109,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 عند فتح *ShadowRectangle.docx* في Microsoft Word، يجب أن ترى مستطيلًا بأبعاد 200 × 100 نقطة مع ظل رمادي داكن، تمويه خفيف، شفاف بنسبة 30 % ومُزاح ثلاث نقاط إلى اليمين والأسفل. التأثير خفيف لكنه يضيف عمقًا لتصاميم كانت مسطحة.
 
-![إنشاء شكل مستطيل مع ظل في Aspose.Words](https://example.com/placeholder-image.png "إنشاء شكل مستطيل مع ظل في Aspose.Words")
-
 *نص بديل للصورة:* **create rectangle shape with shadow in Aspose.Words** – الصورة تُظهر المستند النهائي مع المستطيل المظلَل.
 
 ## الاختلافات الشائعة والحالات الحدية

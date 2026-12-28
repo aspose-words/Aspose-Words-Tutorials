@@ -119,8 +119,6 @@ print(f"Document contains {paragraph_count} paragraphs after recovery.")
 
 ## Tóm tắt trực quan
 
-![Ví dụ khôi phục docx bị hỏng](https://example.com/images/recover-corrupted-docx.png "Khôi phục docx bị hỏng")
-
 *Biểu đồ trên minh họa luồng: cài đặt → cấu hình → tải → xác minh/lưu.*
 
 ## Những cạm bẫy thường gặp & Cách tránh

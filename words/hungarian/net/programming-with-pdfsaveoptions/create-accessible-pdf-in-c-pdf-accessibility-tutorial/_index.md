@@ -49,8 +49,6 @@ Mielőtt belemerülnénk, győződjön meg róla, hogy rendelkezik:
 
 Ha bármelyik hiányzik, álljon meg most, és állítsa be őket – különben később fordítási hibákkal fog szembesülni.
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 > *Pro tip:* Az Aspose.PDF ingyenes próba verziója teljes funkcionalitást tartalmaz, így a teljes munkafolyamatot tesztelheti, mielőtt licencet vásárolna.
 
 ## 1. lépés – Aspose.PDF telepítése NuGet-en keresztül

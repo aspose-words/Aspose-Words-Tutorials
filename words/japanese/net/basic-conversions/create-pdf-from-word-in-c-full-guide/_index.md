@@ -43,8 +43,6 @@ Word から **PDF を作成** したいけれど、どの API 呼び出しが必
 
 他のライブラリは必要ありません。
 
-![Word から PDF を作成する例](https://example.com/images/create-pdf-from-word.png "Word から PDF を作成する例")
-
 ## Step 1 – ソース Word 文書をロード
 
 **docx を pdf に変換** する前に、Word ファイルをメモリに読み込む必要があります。`Document` クラスは `.docx` 全体を表し、コンテンツ、スタイル、レイアウトへのフルアクセスを提供します。

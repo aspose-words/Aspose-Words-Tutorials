@@ -35,8 +35,6 @@ url: /zh-hant/net/programming-with-loadoptions/recover-damaged-word-document-com
 
 就是這樣——不需要額外套件，也不需要隱晦的技巧。如果你已經有 .NET 專案，只要加入 Aspose.Words NuGet 套件，即可開始使用。
 
-![Recover damaged word document illustration](https://example.com/images/recover-damaged-word-document.png "Recover damaged word document illustration")
-
 ## 修復損毀的 Word 文件 – 步驟說明
 
 以下我們將流程拆解為清晰、易於執行的步驟。每一步都包含程式碼片段、說明**為何**重要，以及避免常見陷阱的快速提示。

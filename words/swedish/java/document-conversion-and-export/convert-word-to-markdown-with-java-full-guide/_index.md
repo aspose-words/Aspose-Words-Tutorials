@@ -179,8 +179,6 @@ När körningen är klar bör du se två nya objekt i `YOUR_DIRECTORY`:
 
 Den raden bevisar att vi framgångsrikt **extract images from docx** och **generate unique image name** för varje.
 
-![Diagram showing convert word to markdown process](https://example.com/convert-word-to-markdown-diagram.png "convert word to markdown process")
-
 *Diagrammet ovan visualiserar flödet: ladda DOCX → avlyssna resurser → byta namn → spara Markdown.*
 
 ## Steg 4: Hantera vanliga kantfall

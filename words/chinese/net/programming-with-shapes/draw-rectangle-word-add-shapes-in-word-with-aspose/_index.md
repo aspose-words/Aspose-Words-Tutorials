@@ -50,8 +50,6 @@ url: /zh/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with
 
 > **专业提示：** Aspose.Words 支持 .NET 6、.NET 7 和 .NET Framework 4.6+。请选择与您的项目匹配的运行时。
 
-![draw rectangle word example](https://example.com/placeholder-image.png "draw rectangle word – grouped shapes in a Word file")
-
 ## draw rectangle word – 设置文档
 
 在我们能够 **draw rectangle word** 之前，需要一个干净的画布。`Document` 类就是该画布；`DocumentBuilder` 是我们的画笔。

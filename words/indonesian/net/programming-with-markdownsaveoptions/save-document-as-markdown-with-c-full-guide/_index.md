@@ -238,5 +238,3 @@ Jika Anda siap melangkah lebih jauh, coba bereksperimen dengan:
 * Menambahkan metadata front‑matter untuk generator situs statis seperti Hugo atau Jekyll.
 
 Selamat coding, dan semoga Markdown Anda selalu rapi! 
-
-![Diagram yang menunjukkan alur dari dokumen sumber ke Markdown dengan folder sumber daya – Simpan Dokumen sebagai Markdown](https://example.com/placeholder-diagram.png "Diagram alur Simpan Dokumen sebagai Markdown")

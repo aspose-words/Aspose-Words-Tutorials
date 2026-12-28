@@ -229,5 +229,3 @@ Co dalej? Spróbuj podać wygenerowany markdown do generatora stron statycznych,
 Szczęśliwej konwersji i zostaw komentarz, jeśli napotkasz jakiekolwiek problemy! 🚀
 
 ---
-
-![przykład zapisu docx jako markdown](https://example.com/images/save-docx-as-markdown.png)

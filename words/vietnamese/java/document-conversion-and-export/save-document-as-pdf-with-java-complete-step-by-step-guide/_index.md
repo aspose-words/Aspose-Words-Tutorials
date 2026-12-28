@@ -187,6 +187,4 @@ Bây giờ bạn đã có một công thức rõ ràng, từ đầu đến cuố
 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm watermark, mã hoá PDF, hoặc ghép nhiều PDF lại với nhau—tất cả đều khả thi với Aspose.Words và thư viện chị em của nó, Aspose.Pdf. Chúc lập trình vui vẻ!
 
-![Lưu tài liệu dưới dạng PDF ví dụ](https://example.com/images/save-document-as-pdf.png "Minh họa một tệp Word được lưu dưới dạng PDF")
-
 ---

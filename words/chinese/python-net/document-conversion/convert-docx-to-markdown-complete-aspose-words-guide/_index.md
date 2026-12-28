@@ -210,8 +210,6 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 
 ---
 
-![转换 docx 为 markdown 流程图](https://example.com/convert-docx-to-markdown.png "展示转换 docx 为 markdown 过程的图示")
-
 *图片替代文字：* *转换 docx 为 markdown 流程图，展示加载、选项设置和保存步骤。*
 
 ---

@@ -230,8 +230,6 @@ Fühlen Sie sich frei zu experimentieren – ändern Sie die Kodierung, schalten
 
 ---
 
-![Diagram, das den Ablauf von DOCX‑Eingabe zu TXT‑Ausgabe mit LaTeX‑Gleichungen zeigt – Prozess docx in txt konvertieren](https://example.com/convert-docx-to-txt-diagram.png "Workflow zum Konvertieren von docx in txt")
-
 *Bild‑Alt‑Text:* **Workflow-Diagramm zum Konvertieren von docx in txt** – veranschaulicht das Laden eines DOCX, das Konfigurieren von `TxtSaveOptions` und das Speichern als Nur‑Text mit LaTeX‑Gleichungen.
 
 ## Was sollten Sie als Nächstes lernen?

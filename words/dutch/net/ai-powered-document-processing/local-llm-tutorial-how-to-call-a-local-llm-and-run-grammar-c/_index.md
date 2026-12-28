@@ -64,8 +64,6 @@ We lopen elke regel code stap voor stap door, leggen uit waarom elk onderdeel be
 
 > **Wat je krijgt:** een volledig, uitvoerbaar programma, een duidelijke uitleg van elke stap, en tips om de oplossing op te schalen naar grotere documenten of andere LLM‑providers.
 
-![local llm tutorial diagram](https://example.com/local-llm-tutorial-diagram.png "Diagram illustrating the flow of the local llm tutorial")
-
 ## Vereisten
 
 - .NET 6.0 SDK of later (je kunt het downloaden van de site van Microsoft)

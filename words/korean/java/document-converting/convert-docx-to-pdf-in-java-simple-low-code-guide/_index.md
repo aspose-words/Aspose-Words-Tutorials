@@ -40,8 +40,6 @@ url: /ko/java/document-converting/convert-docx-to-pdf-in-java-simple-low-code-gu
 
 ---
 
-![DOCX를 PDF로 변환하는 과정을 보여주는 워크플로우 다이어그램](https://example.com/convert-docx-to-pdf-workflow.png "DOCX를 PDF로 변환하는 워크플로우")
-
 *위 다이어그램은 DOCX 파일을 PDF 출력으로 한 단계에 변환하는 과정을 시각화한 것입니다.*
 
 ## 1단계 – Aspose.Words Low‑Code 라이브러리 설정

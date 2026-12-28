@@ -172,8 +172,6 @@ Nyní jste **uložili DOCX jako TXT** pro každý soubor a každý textový soub
 
 ## Vizualizace
 
-![jak exportovat latex diagram](https://example.com/images/export-latex.png "jak exportovat latex")
-
 *Diagram ukazuje tok: Word → Aspose.Words → TxtSaveOptions (LaTeX) → výstup .txt.*
 
 ## Často kladené otázky

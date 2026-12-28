@@ -201,5 +201,3 @@ A: Apache POI สามารถอ่าน DOCX ได้ แต่ไม่�
 ต่อไปคุณอาจสำรวจคุณสมบัติ **aspose convert docx pdf** เช่น การปฏิบัติตาม PDF/A, ลายเซ็นดิจิทัล หรือการแปลงหลายเอกสารพร้อมกัน ไลบรารีนี้เต็มไปด้วยฟีเจอร์—ลองใช้ตัวเลือกอื่น ๆ เพื่อดูว่าอะไรเหมาะกับ workflow ของคุณ
 
 มีสถานการณ์การแปลงที่ซับซ้อนหรือบั๊กที่แก้ไม่ไหว? แสดงความคิดเห็นและมาช่วยกันแก้ไขกันเถอะ. Happy coding, และสนุกกับ PDF ที่คุณสร้างใหม่!  
-
-![save document as pdf workflow diagram](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")

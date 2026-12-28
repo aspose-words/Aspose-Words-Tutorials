@@ -57,7 +57,6 @@ If you’re comfortable with basic Java syntax, you’re good to go.
 ---
 
 ## A munkafolyamat diagramja
-![Diagram a build grammar checker java munkafolyamatáról – Word dokumentum betöltése, szöveg átadása egy egyedi modell szolgáltatónak, és a nyelvtani hibák jelentése](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

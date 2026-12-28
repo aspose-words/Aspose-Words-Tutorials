@@ -195,8 +195,6 @@ public class MathToLatexMarkdown {
 
 ## 预期输出快照
 
-![保存 Word 为 Markdown 输出（含 LaTeX 公式）](https://example.com/images/markdown-latex-output.png "保存 Word 为 Markdown 输出（含 LaTeX 公式）")
-
 *该图片展示了生成的 Markdown 片段，其中公式 `\int_{a}^{b} f(x)\,dx` 被 `$$` 包裹。*
 
 ---

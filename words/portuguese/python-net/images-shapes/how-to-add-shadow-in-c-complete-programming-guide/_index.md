@@ -43,8 +43,6 @@ Se você já ficou olhando para um retângulo plano e pensou “isso poderia ter
 
 É só isso—sem bibliotecas extras, sem mágica. Vamos mergulhar.
 
-![Exemplo de uma forma com uma sombra preta suave – como adicionar sombra](https://example.com/placeholder-shadow.png "exemplo de como adicionar sombra")
-
 ## Etapa 1: Configurar o Projeto e Importar Namespaces
 
 Primeiro, crie um novo aplicativo console (ou qualquer projeto C#) e adicione o pacote NuGet Aspose.Words:

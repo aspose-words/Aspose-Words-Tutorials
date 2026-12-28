@@ -229,8 +229,6 @@ class FullDemo
 
 ## 시각적 요약
 
-![Save Word as PDF workflow diagram](https://example.com/diagram.png "Save Word as PDF workflow")
-
 *이미지 대체 텍스트:* **Word를 PDF로 저장** 워크플로우는 로딩, 경고 수집, PDF 출력 과정을 보여줍니다.
 
 ## 자주 묻는 질문 & 답변

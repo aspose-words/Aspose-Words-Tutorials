@@ -187,8 +187,6 @@ doc = aw.Document(doc_path, load_opts)
 
 以下は、リカバリプロセスを可視化したシンプルなフローダイアグラムです。
 
-![破損したDOCXを復元するワークフローダイアグラム](https://example.com/images/recover-corrupted-docx.png "Diagram showing steps to recover corrupted docx")
-
 *Alt text:* **破損したDOCX** のワークフローダイアグラムで、ロードオプション、リカバリモード、検証ステップを示しています。
 
 ## 完全スクリプト – ワンクリック復元

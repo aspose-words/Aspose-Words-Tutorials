@@ -127,8 +127,6 @@ document.save("YOUR_DIRECTORY/output.pdf", pdf_options)
 * `output.md` – 空白段落と LaTeX 数式が保持されたクリーンな Markdown ファイル。  
 * `output.pdf` – PDF/UA に準拠し、フローティングシェイプが適切にタグ付けされたアクセシブルな PDF。
 
-![Recovered document preview showing preserved empty paragraphs and LaTeX equations](https://example.com/recovered-doc-preview.png "Recovered document preview")
-
 ## コピー＆ペーストできる完全スクリプト
 
 以下が実行可能な完全プログラムです。`recover_docx.py` として保存し、`python recover_docx.py` を実行してください。

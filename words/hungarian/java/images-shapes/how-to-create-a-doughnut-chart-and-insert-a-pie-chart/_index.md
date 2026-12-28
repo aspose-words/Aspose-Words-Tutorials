@@ -159,8 +159,6 @@ Végül írd a munkafüzetet egy fájlba, hogy megtekintsd a diagramokat Excelbe
 
 **Pro tipp:** Nagy munkafüzetek esetén a diagramok beszúrása után mindig hívd meg a `builder.flush()`-t (ha elérhető). Ez felszabadítja a belső puffereket és megakadályozza a memória szivárgásokat.
 
-![Java kód, amely fánkdiagramot hoz létre és kördiagramot szúr be](https://example.com/images/doughnut-pie-java.png "fánkdiagram példa létrehozása Java-ban")
-
 *A kép a végső munkafüzet elrendezését mutatja, ahol mindkét diagram egymás mellett helyezkedik el.*
 
 ---

@@ -82,8 +82,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Dlaczego to ważne:* Flaga `pdf_a1a_compliance` uruchamia tworzenie tagowanego PDF. Tagowanie definiuje logiczną kolejność czytania, mapuje nagłówki na poziomy konspektu oraz powiązuje tekst alternatywny z obrazami — kluczowe wymagania dla dostępności word do pdf.
 
-![export docx to pdf with accessibility](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="export docx to pdf with accessibility"}
-
 ## Save the document as an accessible PDF
 
 Po skonfigurowaniu opcji możesz zapisać dokument. Powstały plik będzie dokumentem zgodnym z PDF/A‑1a, spełniającym zarówno specyfikacje PDF/A, jak i PDF/UA.

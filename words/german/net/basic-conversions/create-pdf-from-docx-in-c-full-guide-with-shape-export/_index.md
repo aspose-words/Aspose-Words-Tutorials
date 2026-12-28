@@ -40,8 +40,6 @@ Wir decken alles ab, was Sie benötigen: Voraussetzungen, Schritt‑für‑Schri
 
 Es werden keine zusätzlichen Drittanbieter‑Tools benötigt; Aspose.Words übernimmt die schwere Arbeit intern.
 
-![Beispiel für die Erstellung von PDF aus DOCX, das exportierte Shapes zeigt](https://example.com/images/create-pdf-from-docx.png "Beispiel für die Erstellung von PDF aus DOCX, das exportierte Shapes zeigt")
-
 ## PDF aus DOCX erstellen – Schritt 1: Quellendokument laden
 
 Als erstes laden wir die Word‑Datei in ein `Aspose.Words.Document`‑Objekt. Stellen Sie sich das vor wie das Öffnen der Datei im Speicher, sodass wir sie manipulieren können.

@@ -68,8 +68,6 @@ Heb je ooit een **leeg Word‑document** moeten maken en vervolgens een vorm eri
 
 Er zijn geen externe bibliotheken nodig naast Aspose.Words, en de code werkt met versie 24.10 of nieuwer (de `Hidden`‑eigenschap werd geïntroduceerd in die release). Laten we beginnen.
 
-![Diagram van een verborgen ellips in een leeg Word‑document](https://example.com/hidden-ellipse.png "Verborgen ellipsvorm ingevoegd in een leeg Word‑document")
-
 ## Maak een leeg Word‑document en voeg een verborgen ellipsvorm in
 
 De eerste stap is het aanmaken van een gloednieuw document. Beschouw `Document` als een leeg canvas; `DocumentBuilder` is je penseel.

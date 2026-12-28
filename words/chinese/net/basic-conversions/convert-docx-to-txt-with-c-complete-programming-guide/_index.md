@@ -226,8 +226,6 @@ Another line of text follows the math.
 
 ---
 
-![展示从 DOCX 输入到 TXT 输出并带有 LaTeX 公式的流程图 – convert docx to txt 过程](https://example.com/convert-docx-to-txt-diagram.png "convert docx to txt 工作流")
-
 *图片替代文字：* **convert docx to txt 工作流图** – 说明加载 DOCX、配置 `TxtSaveOptions`，并以 LaTeX 公式保存为纯文本。
 
 ## 接下来您应该学习什么？

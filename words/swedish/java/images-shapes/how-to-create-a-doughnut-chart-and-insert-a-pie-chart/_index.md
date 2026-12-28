@@ -151,8 +151,6 @@ Slutligen skriver du arbetsboken till en fil så att du kan visa diagrammen i Ex
 
 **Pro tip:** Anropa alltid `builder.flush()` (om tillgängligt) efter att ha infogat diagram när du arbetar med stora arbetsböcker. Detta frigör interna buffertar och förhindrar minnesläckor.
 
-![Java‑kod som skapar ett doughnut‑diagram och infogar ett pie‑diagram](https://example.com/images/doughnut-pie-java.png "exempel på att skapa doughnut‑diagram i Java")
-
 *Bilden illustrerar den slutgiltiga arbetsbokslayouten med båda diagrammen sida vid sida.*
 
 ## Slutsats

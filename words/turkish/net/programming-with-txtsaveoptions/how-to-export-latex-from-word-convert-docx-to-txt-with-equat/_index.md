@@ -210,5 +210,3 @@ Artık **Word dosyasından LaTeX nasıl dışa aktarılır** ve **docx'i txt'ye 
 Bir sonraki meydan okumaya hazır mısınız? Çok dilli belgeler için **docx'i txt olarak kaydet** ya da bu LaTeX parçacıklarını `pdflatex` gibi bir araçla PDF'ye dönüştürmeyi keşfedin. Aspose.Words ile sağlam bir LaTeX iş akışını birleştirdiğinizde sınır yoktur.
 
 ---
-
-![DOCX → Aspose.Words → LaTeX denklemlerine sahip TXT akışını gösteren diyagram](https://example.com/flow-diagram.png "LaTeX dışa aktarma akış diyagramı")

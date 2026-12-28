@@ -83,8 +83,6 @@ Ebben az oktatóanyagban végigvezetünk a teljes folyamaton – a forma létreh
 
 ---
 
-![Java kód, amely szövegdoboz alakzatot hoz létre árnyékkal](https://example.com/images/shadow-textbox-java.png "Java kód, amely szövegdoboz alakzatot hoz létre árnyékkal")
-
 *(Kép alt szöveg: “Java kód, amely szövegdoboz alakzatot hoz létre árnyékkal” – tartalmazza a fő kulcsszót)*
 
 ## 1. lépés: Projekt beállítása és függőségek importálása

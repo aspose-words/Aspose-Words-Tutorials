@@ -73,8 +73,6 @@ W tym samouczku przeprowadzimy Cię przez lekkie, samodzielnie hostowane rozwią
 
 Nie są wymagane dodatkowe pakiety NuGet poza klientem AI i parserem DOCX; samouczek pokazuje dokładnie, które dyrektywy `using` są potrzebne.
 
-![Diagram illustrating how to create custom AI model, load a DOCX file, run grammar check and view results](https://example.com/ai-grammar-workflow.png "Create custom AI model workflow diagram")
-
 *Alt text: Diagram przedstawiający, jak stworzyć własny model AI i uruchomić sprawdzanie gramatyki w dokumencie Word.*
 
 ## Krok 1: Create Custom AI Model – Konfiguracja endpointu i uwierzytelniania

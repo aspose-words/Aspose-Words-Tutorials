@@ -50,8 +50,6 @@ Bir Word dosyasından **save document PDF** kaydetmeniz gerektiğinde, ancak son
 
 Harici araçlar yok, sadece birkaç satır kod ve Aspose.Words kütüphanesi.
 
-![Yazı tipi değişimiyle PDF belge kaydetme sürecini gösteren diyagram](https://example.com/save-pdf-diagram.png "PDF Belge Kaydetme Akışı")
-
 ## Ön Koşullar
 
 * .NET 6.0 veya üzeri (kod .NET Framework 4.7+ üzerinde de çalışır).  

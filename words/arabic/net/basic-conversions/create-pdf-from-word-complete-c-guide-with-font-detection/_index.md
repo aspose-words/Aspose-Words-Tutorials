@@ -43,8 +43,6 @@ url: /ar/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-font-d
 
 ## مخطط نظرة عامة
 
-![تدفق تحويل إنشاء PDF من Word مع اكتشاف الخطوط](https://example.com/flow-diagram.png "عملية إنشاء PDF من Word")
-
 *نص بديل: مخطط يوضح الخطوات لإنشاء PDF من Word مع اكتشاف الخطوط المفقودة.*
 
 ---

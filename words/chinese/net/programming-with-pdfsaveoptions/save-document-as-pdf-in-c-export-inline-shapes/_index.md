@@ -201,8 +201,6 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 ## 可视化概览  
 
-![保存文档为 PDF 的流程图，展示加载 → 配置 → 保存 步骤](https://example.com/flowchart.png "保存文档为 PDF 的流程图")
-
 *Alt text:* **保存文档为 PDF 的流程图** – 说明了加载 DOCX、配置内联导出以及保存为 PDF 的三步流程。
 
 ## 结论  

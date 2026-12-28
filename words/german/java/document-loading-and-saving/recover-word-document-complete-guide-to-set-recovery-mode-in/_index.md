@@ -43,8 +43,6 @@ Wir behandeln alles, von dem kleinen Import, den Sie benötigen, über das dreis
 - Über `WarningInfo`‑Objekte iterieren, um Probleme zu protokollieren oder anzuzeigen.
 - Verstehen, wann `RECOVER_WITH_WARNINGS` gegenüber `RECOVER_WITHOUT_WARNINGS` zu wählen ist.
 
-![Beispiel für das Wiederherstellen eines Word-Dokuments](https://example.com/images/recover-word-document.png "Beispiel für das Wiederherstellen eines Word-Dokuments")
-
 ---
 
 ## Schritt 1: Projekt vorbereiten und Klassen importieren

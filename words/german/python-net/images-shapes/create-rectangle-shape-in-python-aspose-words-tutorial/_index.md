@@ -211,8 +211,6 @@ All diese Erweiterungen bauen auf denselben Kernkonzepten auf: **Schatten zur Fo
 
 ### Bildvorschau *(optional)*
 
-![Create rectangle shape with shadow in Python](https://example.com/rectangle-shadow.png "Create rectangle shape with shadow in Python")
-
 *Der Screenshot zeigt das endgültige PDF‑Ergebnis mit einem hellblauen Rechteck und einem dezenten äußeren Schatten.*
 
 ---

@@ -160,8 +160,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## Visuelle Übersicht  
 
-![Beispiel für barrierefreies PDF erzeugen](https://example.com/images/accessible-pdf.png "Beispiel für barrierefreies PDF erzeugen")
-
 *Der Screenshot zeigt das Tags‑Panel in Acrobat nach einer erfolgreichen Konvertierung.*
 
 ## Fazit  

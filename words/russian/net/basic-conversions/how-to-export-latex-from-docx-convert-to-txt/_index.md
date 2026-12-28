@@ -30,8 +30,6 @@ url: /ru/net/basic-conversions/how-to-export-latex-from-docx-convert-to-txt/
 
 > **Pro tip:** Этот же подход работает с .NET 6+ и .NET Framework 4.7+. Просто убедитесь, что вы подключили последнюю версию пакета Aspose.Words NuGet.
 
-![Пример экспорта LaTeX из DOCX](https://example.com/images/export-latex-docx.png "Пример экспорта LaTeX из DOCX")
-
 ## Что вы узнаете
 
 - Программно загрузить файл *.docx*.  

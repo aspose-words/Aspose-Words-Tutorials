@@ -203,8 +203,6 @@ doc = aw.Document(doc_path, load_opts)
 
 Dưới đây là một sơ đồ luồng đơn giản minh họa quy trình khôi phục.
 
-![recover corrupted docx workflow diagram](https://example.com/images/recover-corrupted-docx.png "Sơ đồ minh họa các bước khôi phục docx")
-
 *Alt text:* **sơ đồ quy trình khôi phục docx** mô tả các tùy chọn tải, chế độ khôi phục và các bước xác thực.
 
 ---

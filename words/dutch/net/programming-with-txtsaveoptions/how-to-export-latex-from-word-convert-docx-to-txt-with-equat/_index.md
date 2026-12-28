@@ -212,5 +212,3 @@ Je weet nu **hoe je LaTeX kunt exporteren** uit een Word‑bestand door **docx n
 Klaar voor de volgende uitdaging? Probeer **docx als txt opslaan** voor meertalige documenten, of verken het omzetten van die LaTeX‑fragmenten naar PDF’s met een tool zoals `pdflatex`. De mogelijkheden zijn eindeloos wanneer je Aspose.Words combineert met een solide LaTeX‑workflow.
 
 ---
-
-![Diagram die de stroom toont: DOCX → Aspose.Words → TXT met LaTeX‑vergelijkingen](https://example.com/flow-diagram.png "hoe LaTeX exporteren stroomdiagram")

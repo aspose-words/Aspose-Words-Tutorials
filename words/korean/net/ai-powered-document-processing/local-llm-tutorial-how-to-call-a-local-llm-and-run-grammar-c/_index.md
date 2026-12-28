@@ -61,8 +61,6 @@ url: /ko/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-loc
 
 > **얻을 수 있는 것:** 완전한 실행 가능한 프로그램, 각 단계에 대한 명확한 설명, 그리고 더 큰 문서나 다른 LLM 제공업체에 솔루션을 확장하는 팁.
 
-![local llm tutorial diagram](https://example.com/local-llm-tutorial-diagram.png "Diagram illustrating the flow of the local llm tutorial")
-
 ## 사전 요구 사항
 
 Before we dive in, make sure you have:

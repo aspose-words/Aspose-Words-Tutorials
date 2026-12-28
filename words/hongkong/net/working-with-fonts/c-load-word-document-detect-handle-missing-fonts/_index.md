@@ -40,8 +40,6 @@ url: /zh-hant/net/working-with-fonts/c-load-word-document-detect-handle-missing-
 
 準備好了嗎？讓我們開始吧。
 
-![c# load word document 缺失字型偵測](https://example.com/placeholder.png "c# load word document – 偵測缺失字型")
-
 ## 第一步：設定 LoadOptions 以取得字型替代警告
 
 當你 **c# load word document** 時，Aspose.Words 會使用其內部的字型設定引擎。預設情況下，它會靜默地替換缺失的字型，從而隱藏問題。為了讓引擎發聲，我們建立一個 `LoadOptions` 實例並附加一個 `FontSettings` 物件。

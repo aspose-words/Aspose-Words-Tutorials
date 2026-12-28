@@ -32,8 +32,6 @@ url: /ar/java/document-conversion-and-export/save-document-as-txt-convert-docx-t
 
 ---
 
-![save document as txt workflow](https://example.com/placeholder-image.png "Diagram illustrating the save document as txt process")
-
 *نص بديل: مخطط سير عمل حفظ المستند كملف txt يوضح التحميل، تكوين الخيار، وخطوات الحفظ.*
 
 ## ما ستحتاجه

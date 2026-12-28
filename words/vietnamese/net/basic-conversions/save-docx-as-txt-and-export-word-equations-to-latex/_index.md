@@ -38,8 +38,6 @@ Trong hướng dẫn này, bạn sẽ học cách:
 
 Các yêu cầu trước tiên rất tối thiểu: một runtime .NET mới (≥ .NET 6), gói NuGet Aspose.Words, và một tài liệu Word chứa ít nhất một phương trình. Nếu bạn đã quen với C# và có Visual Studio hoặc VS Code, bạn đã sẵn sàng.
 
-![Lưu docx thành txt với các phương trình LaTeX](https://example.com/image.png "Lưu docx thành txt với các phương trình LaTeX")
-
 ## Những gì bạn sẽ cần
 
 | Mục | Lý do |

@@ -133,8 +133,6 @@ namespace DocxToPdfDemo
 
 Orijinal DOCX'in metin biçimlendirmesini, görsellerini ve tablolarını koruyan doğru bir PDF temsili görmelisiniz. Bu, **converted word to pdf** işlemini başarıyla tamamladığınızı doğrular.
 
-![DOCX dosyasından oluşturulan PDF'in ekran görüntüsü – docx to pdf tutorial](https://example.com/images/docx-to-pdf-output.png "docx to pdf tutorial sonucu")
-
 *Resim alt metni:* **docx to pdf tutorial – PDF çıktı önizlemesi**
 
 ## 3. Adım – Yaygın Kenar Durumlarını Ele Alma

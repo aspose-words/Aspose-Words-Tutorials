@@ -292,8 +292,6 @@ Aspose.Words を使用して Word 文書から **アクセシブルな PDF** を
 
 質問や問題があればコメントで教えてください。一緒にトラブルシュートしましょう。コーディングを楽しみながら、すべてのユーザーに優しい PDF を作りましょう！
 
-![アクセシブルな PDF の例](https://example.com/images/create-accessible-pdf.png "アクセシブルな PDF の例")
-
 ## 次に学ぶべきこと
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

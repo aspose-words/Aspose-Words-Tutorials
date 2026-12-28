@@ -73,8 +73,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp nhẹ, tự
 
 Không cần gói NuGet bổ sung nào ngoài AI client và trình phân tích DOCX; hướng dẫn sẽ chỉ ra chính xác các chỉ thị `using` bạn cần.
 
-![Sơ đồ minh họa cách tạo mô hình AI tùy chỉnh, tải tệp DOCX, chạy kiểm tra ngữ pháp và xem kết quả](https://example.com/ai-grammar-workflow.png "Sơ đồ quy trình tạo mô hình AI tùy chỉnh")
-
 *Alt text: Sơ đồ cho thấy cách tạo mô hình AI tùy chỉnh và chạy kiểm tra ngữ pháp trên tài liệu Word.*
 
 ## Bước 1: Tạo Mô Hình AI Tùy Chỉnh – Cài Đặt Endpoint và Xác Thực

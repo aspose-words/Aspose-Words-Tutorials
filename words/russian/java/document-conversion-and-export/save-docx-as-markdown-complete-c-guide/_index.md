@@ -230,5 +230,3 @@ A: Используйте `LoadOptions` с паролем: `new LoadOptions { Pa
 Удачной конвертации, и не стесняйтесь оставлять комментарий, если столкнётесь с проблемами! 🚀
 
 ---
-
-![пример сохранения docx в markdown](https://example.com/images/save-docx-as-markdown.png)

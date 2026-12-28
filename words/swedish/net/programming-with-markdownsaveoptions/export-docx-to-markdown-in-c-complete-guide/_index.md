@@ -205,5 +205,3 @@ Kort sagt är **export docx to markdown** med Aspose.Words i C# enkelt: ladda do
 Känn dig fri att experimentera: prova olika `EmptyParagraphExportMode`‑värden, stäng av Base64‑bildinbäddning, eller koppla processen till en Azure Function för konvertering på begäran. Möjligheterna är oändliga, och huvudmönstret förblir detsamma.
 
 Har du frågor om **export word document markdown** eller behöver hjälp med att finjustera utdata för en statisk webbplatsgenerator? Lämna en kommentar nedan, och lycka till med kodandet!  
-
-![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")

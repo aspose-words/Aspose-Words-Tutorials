@@ -72,8 +72,6 @@ Itu saja—tanpa pustaka tambahan, tanpa ketergantungan berat.
 
 ---
 
-![Diagram yang menggambarkan alur kerja save docx as txt dengan ekspor persamaan LaTeX](https://example.com/images/save-docx-as-txt-workflow.png "alur kerja save docx as txt")
-
 *Teks alt gambar: alur kerja save docx as txt yang menunjukkan langkah-langkah konversi*
 
 ## Langkah 1: Muat Dokumen Word – Menyiapkan untuk save docx as txt

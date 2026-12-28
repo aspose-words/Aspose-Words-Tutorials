@@ -35,8 +35,6 @@ url: /ko/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warni
 
 이미 준비가 되었다면, 바로 시작해 보겠습니다.
 
-![how to detect fonts screenshot](https://example.com/detect-fonts.png "how to detect fonts example output")
-
 ## Aspose.Words로 글꼴 감지하기
 
 첫 번째 단계는 Aspose.Words에 글꼴 대체 이벤트에 관심이 있음을 알려주는 것입니다. 이는 **Aspose 글꼴 설정**을 통해 사용자 정의 경고 콜백을 제공함으로써 이루어집니다. 콜백은 각 대체에 대해 `WarningInfo` 객체를 받아 **런타임에 글꼴을 감지**할 수 있게 합니다.

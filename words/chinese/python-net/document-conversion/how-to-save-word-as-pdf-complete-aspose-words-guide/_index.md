@@ -231,8 +231,6 @@ for filename in os.listdir(source_folder):
 
 ## 可视化概览
 
-![Diagram showing how to save Word as PDF using Aspose.Words – load → configure → save](https://example.com/diagram-save-word-pdf.png "How to save Word as PDF with Aspose.Words")
-
 *Alt text:* **展示如何使用 Aspose.Words 将 Word 保存为 PDF 的示意图，说明加载、配置和保存步骤。**
 
 ---

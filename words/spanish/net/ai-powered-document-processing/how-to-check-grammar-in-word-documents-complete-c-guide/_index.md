@@ -33,8 +33,6 @@ En este tutorial recorreremos un ejemplo práctico que carga un `.docx`, ejecuta
 
 > **Consejo profesional:** Si solo necesitas señalar problemas y no te importa la vista visual de “track changes”, puedes omitir el paso de revisión y simplemente leer la colección `GrammarSuggestion`. Pero a la mayoría de nosotros nos encanta ese bucle de retroalimentación al estilo Word, así que lo cubriremos.
 
-![Cómo comprobar la gramática en un documento Word con cambios controlados](https://example.com/grammar-check-diagram.png "Diagrama que muestra el flujo de comprobación de gramática – cómo comprobar la gramática en un documento Word")
-
 ---
 
 ## Lo que necesitarás

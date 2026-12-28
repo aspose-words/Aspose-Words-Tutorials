@@ -46,8 +46,6 @@ url: /hi/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-c
 
 ---
 
-![Diagram showing how to handle fonts in Java with Aspose.Words](https://example.com/handle-fonts-diagram.png "फ़ॉन्ट्स को कैसे हैंडल करें डाइग्राम")
-
 *Image alt text: फ़ॉन्ट्स को कैसे हैंडल करें डाइग्राम*
 
 ---

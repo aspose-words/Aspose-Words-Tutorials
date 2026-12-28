@@ -50,8 +50,6 @@ Vi börjar med att läsa in ett Word‑dokument, sedan konfigurera **PdfSaveOpti
 
 Inga externa verktyg, bara några rader kod och Aspose.Words‑biblioteket.
 
-![Diagram som illustrerar processen för save document pdf med teckensnittssubstitution](https://example.com/save-pdf-diagram.png "Save Document PDF-flöde")
-
 ## Förutsättningar
 
 * .NET 6.0 eller senare (koden fungerar också på .NET Framework 4.7+).  

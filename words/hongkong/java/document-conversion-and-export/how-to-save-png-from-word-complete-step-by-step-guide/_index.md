@@ -143,8 +143,6 @@ document.save("YOUR_DIRECTORY/Pages.png", saveOptions);
 
 開啟任一檔案，你會看到與原始 Word 完全相同的高品質、無失真 PNG——表格對齊、字型正確渲染，圖片亦保留原始解析度。
 
-![how to save png example output](https://example.com/assets/png-output.png "how to save png example output")
-
 *Alt text: how to save png example output（示範輸出）*
 
 ## 完整範例程式

@@ -144,8 +144,6 @@ public class PdfUaGenerator {
 
 运行程序后会在目标文件夹中生成 `ua‑compliant.pdf`。在 Acrobat Reader 中打开它，并在 *文件 → 属性 → 描述* 下验证 **PDF/UA‑1** 标志。
 
-![创建 PDF UA 示例，显示在 Acrobat Reader 中打开的合规 PDF](https://example.com/images/create-pdf-ua.png "创建 pdf ua 示例")
-
 [创建 PDF UA 示例，显示在 Acrobat Reader 中打开的合规 PDF](https://example.com/images/create-pdf-ua.png "创建 pdf ua 示例")
 
 ## 常见问题

@@ -211,5 +211,3 @@ From here you might:
 Remember, making PDFs accessible isn’t a one‑off task; it’s a habit you’ll build into every export pipeline. Give it a try, break a few PDFs, and watch your code become more inclusive.
 
 *ハッピーコーディング！ すべての人に優しい PDF を保ちましょう！* 
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

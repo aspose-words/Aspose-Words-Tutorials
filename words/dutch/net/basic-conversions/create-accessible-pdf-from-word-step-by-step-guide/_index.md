@@ -158,8 +158,6 @@ namespace AccessiblePdfDemo
 
 **Het programma uitvoeren** geeft een paar statusregels weer en levert `output.pdf`. Open het in een PDF‑lezer die toegankelijkheidscontroles ondersteunt, en je ziet dat het document correct getagd is.
 
-![Voorbeeld van een toegankelijke PDF](https://example.com/images/accessible-pdf.png "Schermafbeelding die een getagde PDF toont, gemaakt met Aspose.Words – create accessible pdf")
-
 ## Randgevallen & Veelgestelde vragen  
 
 ### Wat als mijn DOCX geen alt‑tekst voor afbeeldingen heeft?  

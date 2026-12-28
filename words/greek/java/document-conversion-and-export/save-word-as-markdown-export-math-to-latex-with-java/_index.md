@@ -198,8 +198,6 @@ public class MathToLatexMarkdown {
 
 ## Αναμενόμενη Στιγμιότυπο Εξόδου
 
-![Αποθήκευση Word ως markdown έξοδος με εξισώσεις LaTeX](https://example.com/images/markdown-latex-output.png "Αποθήκευση Word ως markdown έξοδος με εξισώσεις LaTeX")
-
 *Η εικόνα δείχνει ένα απόσπασμα του παραγόμενου Markdown όπου η εξίσωση `\int_{a}^{b} f(x)\,dx` είναι τυλιγμένη σε `$$`.*
 
 ---

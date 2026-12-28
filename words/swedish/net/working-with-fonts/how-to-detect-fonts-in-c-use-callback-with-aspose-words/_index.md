@@ -41,8 +41,6 @@ När du är klar kan du automatiskt **upptäcka teckensnitt** i vilken DOCX-, DO
 
 ---
 
-![Hur man upptäcker teckensnitt i ett Word‑dokument med Aspose.Words varnings‑callback](https://example.com/images/detect-fonts.png "hur man upptäcker teckensnitt i ett Word‑dokument")
-
 ## Vad du behöver
 
 * **.NET 6.0** eller senare (exemplet kompileras även med .NET Framework 4.6+).  

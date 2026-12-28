@@ -177,8 +177,6 @@ Microsoft Word'de `output.docx` dosyasını açın:
 * İnce gri bir kenarlık grafiği çevreler.
 * Patlatma adımını eklediyseniz, dilimler hafifçe ayrılmış olur.
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="Gölge ve gri kenarlıklı Word grafiği"}
-
 ## Yaygın sorular ve uç‑durum yönetimi
 
 ### Belge birden fazla grafik içeriyorsa ne olur?

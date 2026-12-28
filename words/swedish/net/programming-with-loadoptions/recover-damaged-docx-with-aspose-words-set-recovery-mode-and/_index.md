@@ -210,5 +210,3 @@ Nästa steg? Prova att byta ut utdataformatet till PDF, utforska anpassad fel‑
 Lycka till med kodandet, och må dina dokument alltid vara redo!  
 
 ---
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

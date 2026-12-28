@@ -249,6 +249,4 @@ Készen állsz a következő lépésre? Próbáld meg összekapcsolni ezt a ruti
 
 ---
 
-![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram, amely bemutatja a docx txt‑ként mentés folyamatát")
-
 *Image alt text:* **Diagram, amely bemutatja, hogyan mentse a docx‑et txt‑ként az Aspose.Words használatával, kiemelve minden lépést a dokumentum betöltésétől a MathML‑ként történő matematikai exportig.**

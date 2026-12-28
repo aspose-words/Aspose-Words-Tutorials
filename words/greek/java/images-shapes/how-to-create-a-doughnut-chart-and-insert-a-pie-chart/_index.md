@@ -165,8 +165,6 @@ public class DoughnutAndPieDemo {
 
 ---
 
-![Java code creating a doughnut chart and inserting a pie chart](https://example.com/images/doughnut-pie-java.png "παράδειγμα δημιουργίας doughnut chart σε Java")
-
 *Η εικόνα απεικονίζει τη διαρρύθμιση του τελικού workbook με και τα δύο διαγράμματα δίπλα‑δίπλα.*
 
 ---

@@ -197,6 +197,4 @@ Nästa steg? Prova att byta `PdfSaveOptions` mot `ImageSaveOptions` för att gen
 
 Lycka till med kodandet, och lämna gärna en kommentar om du stöter på problem! 
 
-![save docx as pdf output preview](https://example.com/images/save-docx-as-pdf.png "save docx as pdf")
-
 ---

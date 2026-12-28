@@ -43,8 +43,6 @@ No additional third‑party tools are required; Aspose.Words handles the heavy l
 
 > 追加のサードパーティツールは不要です。Aspose.Words が内部で重い処理を行います。
 
-![エクスポートされたシェイプを示す DOCX から PDF 作成の例](https://example.com/images/create-pdf-from-docx.png "エクスポートされたシェイプを示す DOCX から PDF 作成の例")
-
 ## Create PDF from DOCX – Step 1: Load the Source Document
 
 The first thing we do is load the Word file into an `Aspose.Words.Document` object. Think of this as opening the file in memory so we can manipulate it.

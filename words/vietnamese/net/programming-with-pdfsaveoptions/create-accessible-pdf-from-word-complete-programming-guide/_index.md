@@ -294,8 +294,6 @@ Tiếp theo bạn sẽ làm gì? Hãy thử thêm siêu dữ liệu tùy chỉnh
 
 Có câu hỏi hoặc gặp khó khăn? Để lại bình luận bên dưới, chúng ta sẽ cùng giải quyết. Chúc bạn lập trình vui vẻ, và hãy giữ cho các PDF luôn thân thiện với mọi người!
 
-![Ví dụ tạo PDF truy cập được](https://example.com/images/create-accessible-pdf.png "Ví dụ tạo PDF truy cập được")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 - [Tạo PDF Truy cập được từ Word – Hướng dẫn Toàn diện](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

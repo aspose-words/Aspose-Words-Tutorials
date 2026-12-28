@@ -42,8 +42,6 @@ Inga avancerade byggverktyg eller externa tjänster krävs—bara en ny version 
 
 Det är allt. Om du redan har dessa komponenter, låt oss dyka in.
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="Illustration för hur du återställer docx"}
-
 ## Så återställer du DOCX – Steg‑för‑steg‑översikt
 
 Nedan är den övergripande färdplanen innan vi blir praktiska:

@@ -41,8 +41,6 @@ To je vše. Žádné další NuGet balíčky kromě `Aspose.Words` nejsou potře
 
 ## Přehledový diagram
 
-![Tok převodu PDF z Wordu s detekcí písma](https://example.com/flow-diagram.png "Proces vytváření PDF z Wordu")
-
 *Alt text: Diagram ilustrující kroky k vytvoření PDF z Wordu při detekci chybějících písem.*
 
 ---

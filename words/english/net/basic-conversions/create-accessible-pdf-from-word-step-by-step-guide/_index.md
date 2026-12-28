@@ -157,8 +157,6 @@ namespace AccessiblePdfDemo
 
 **Running the program** prints a few status lines and leaves you with `output.pdf`. Open it in any PDF reader that supports accessibility checks, and you’ll see the document is correctly tagged.
 
-![Create accessible PDF example](https://example.com/images/accessible-pdf.png "Screenshot showing a tagged PDF created with Aspose.Words – create accessible pdf")
-
 ## Edge Cases & Common Questions  
 
 ### What if my DOCX has no alt text for images?  

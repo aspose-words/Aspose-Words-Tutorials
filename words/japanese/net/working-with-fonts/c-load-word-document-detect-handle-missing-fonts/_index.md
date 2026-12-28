@@ -40,8 +40,6 @@ url: /ja/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts
 
 準備はできましたか？ それでは始めましょう。
 
-![c# load word document missing fonts detection](https://example.com/placeholder.png "c# load word document – フォントの欠如を検出")
-
 ## Step 1: Set Up LoadOptions for Font Substitution Warnings
 
 **c# load word document** すると、Aspose.Words は内部のフォント設定エンジンを使用します。デフォルトでは、欠如したフォントを黙って代替フォントに置き換えてしまい、問題が隠れてしまいます。エンジンに警告を出させるために、`LoadOptions` インスタンスを作成し、`FontSettings` オブジェクトを添付します。

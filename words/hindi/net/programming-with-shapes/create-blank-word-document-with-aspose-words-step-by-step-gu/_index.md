@@ -199,8 +199,6 @@ rectangleShape.FillColor = Color.LightBlue;
 
 ## विज़ुअल परिणाम
 
-![वर्ड दस्तावेज़ में ग्रे शैडो के साथ आयताकार शैप – add shadow word उदाहरण](https://example.com/placeholder-image.png "add shadow word उदाहरण")
-
 *इमेज़ अल्ट टेक्स्ट में द्वितीयक कीवर्ड **add shadow word** शामिल है ताकि SEO संतुष्ट हो सके।*
 
 ---

@@ -46,8 +46,6 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který ukazu
 
 > **Tip:** Pokud používáte komerční knihovnu, ujistěte se, že je licence nastavena před voláním jakéhokoli API; jinak získáte vodoznak ve výstupu.
 
-![Diagram ukazující zdrojový dokument, výběr rozsahu stránek a výsledný PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "diagram vytvoření pdf ze stránek")
-
 ## Vytvoření PDF ze stránek – Krok za krokem extrakce
 
 Níže je celý program. Můžete jej zkopírovat a vložit do konzolové aplikace, stisknout **F5** a uvidíte zcela nový `extracted.pdf` ve výstupní složce.

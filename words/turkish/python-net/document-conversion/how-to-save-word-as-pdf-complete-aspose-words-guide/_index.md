@@ -215,8 +215,6 @@ for filename in os.listdir(source_folder):
 
 ## Görsel Genel Bakış
 
-![Aspose.Words kullanarak Word'ü PDF olarak kaydetme diyagramı – yükle → yapılandır → kaydet](https://example.com/diagram-save-word-pdf.png "Aspose.Words ile Word'ü PDF Olarak Kaydetme")
-
 *Alt metin:* **Aspose.Words kullanarak Word'ü PDF olarak kaydetme diyagramı, yükleme, yapılandırma ve kaydetme adımlarını gösterir.**
 
 ## Yaygın Sorular & Tuzaklar

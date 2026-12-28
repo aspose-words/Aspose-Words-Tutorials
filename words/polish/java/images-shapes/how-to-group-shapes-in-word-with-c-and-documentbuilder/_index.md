@@ -194,8 +194,6 @@ Otwórz `GroupedShapes.docx` w Microsoft Word:
 - Wybranie dowolnego kształtu podświetli oba, potwierdzając, że należą do tej samej grupy.  
 - Grupę można przeciągać, zmieniać jej rozmiar lub formatować jako pojedynczy obiekt.
 
-![Diagram pogrupowanego prostokąta i elipsy w dokumencie Word](https://example.com/grouped-shapes.png){: .center-image alt="Diagram pogrupowanego prostokąta i elipsy w dokumencie Word"}
-
 *Zrzut ekranu ilustruje ostateczne pogrupowane kształty.*
 
 ---

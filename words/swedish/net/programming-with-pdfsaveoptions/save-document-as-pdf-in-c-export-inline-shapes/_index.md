@@ -224,8 +224,6 @@ Efter att ha justerat `WrapType`, kör samma `doc.Save`‑anrop. Detta ger dig f
 
 ## Visuell översikt  
 
-![Save document as PDF flowchart showing load → configure → save steps](https://example.com/flowchart.png "Save document as PDF flowchart")
-
 *Alt‑text:* **Save document as PDF flowchart** – illustrerar den tre‑stegsprocessen att ladda en DOCX, konfigurera inline‑export och spara som PDF.
 
 ---

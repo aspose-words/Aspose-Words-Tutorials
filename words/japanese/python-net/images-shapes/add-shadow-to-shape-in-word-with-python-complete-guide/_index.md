@@ -193,8 +193,6 @@ if __name__ == "__main__":
 
 `output.docx` を開くと、元の図形に右下に少しずれた柔らかいグレーの影が付いているのが確認できるはずです。この効果は UI で手動で**apply shadow effect word** を適用したときと同様です。
 
-![影付き図形の例](https://example.com/shadowed_shape.png "ソフトな影が付いた Word の図形"){: .center-image width="600" alt="Word 文書内で影が付いた図形を示すスクリーンショット"}
-
 ## Shadow Effect Word の適用 – 詳細オプション
 
 もっと細かく制御したい場合、Aspose.Words では追加プロパティを調整できます:

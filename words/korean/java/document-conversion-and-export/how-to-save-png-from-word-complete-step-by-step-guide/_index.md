@@ -142,8 +142,6 @@ document.save("YOUR_DIRECTORY/Pages.png", saveOptions);
 
 이 파일들을 열면 원본 Word 서식과 일치하는 선명하고 무손실 PNG를 확인할 수 있습니다—표는 정렬된 채로 유지되고, 폰트는 정확히 렌더링되며, 이미지 해상도도 원본 그대로 보존됩니다.
 
-![PNG 저장 예시 출력](https://example.com/assets/png-output.png "PNG 저장 예시 출력")
-
 *Alt text: PNG 저장 예시 출력*
 
 ## 전체 작업 예제

@@ -71,8 +71,6 @@ Já precisou criar um **documento Word em branco** e depois ocultar uma forma de
 
 Nenhuma biblioteca externa além do Aspose.Words é necessária, e o código funciona com a versão 24.10 ou superior (a propriedade `Hidden` foi introduzida nessa versão). Vamos começar.
 
-![Diagrama de uma elipse oculta dentro de um documento Word em branco](https://example.com/hidden-ellipse.png "Forma de elipse oculta inserida em um documento Word em branco")
-
 ## Criar um Documento Word em Branco e Inserir uma Forma de Elipse Oculta
 
 O primeiro passo é iniciar um documento totalmente novo. Pense em `Document` como uma tela vazia; `DocumentBuilder` é seu pincel.

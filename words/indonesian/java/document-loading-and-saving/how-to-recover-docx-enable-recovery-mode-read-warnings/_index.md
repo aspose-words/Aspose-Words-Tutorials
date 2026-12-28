@@ -42,8 +42,6 @@ Tidak diperlukan alat build yang rumit atau layanan eksternal—hanya versi terb
 
 Itu saja. Jika Anda sudah memiliki semua itu, mari kita mulai.
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="Ilustrasi cara memulihkan docx"}
-
 ## Cara Memulihkan DOCX – Ikhtisar Langkah‑per‑Langkah
 
 Berikut adalah peta jalan tingkat tinggi sebelum kita mulai mengerjakan:

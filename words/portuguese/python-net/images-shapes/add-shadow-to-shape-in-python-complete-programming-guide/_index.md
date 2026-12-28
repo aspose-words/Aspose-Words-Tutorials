@@ -158,8 +158,6 @@ Você pode até animar esses valores se estiver gerando uma série de slides —
 
 Abra `shadow_demo.pdf` em qualquer visualizador de PDF. Você deverá ver um retângulo limpo com uma sombra preta semitransparente e suave deslocada diagonalmente para baixo‑direita. Se a sombra parecer muito forte, diminua a `opacity` ou aumente o `blur`. Precisa de um aspecto mais leve? Experimente `aw.Color.gray` em vez de preto.
 
-![Exemplo de adicionar sombra a forma](https://example.com/shadow_demo.png "Exemplo de adicionar sombra a forma")
-
 *Texto alternativo da imagem: “Exemplo de adicionar sombra a forma – retângulo com sombra projetada criado usando Aspose.Words for Python.”*
 
 ---

@@ -38,8 +38,6 @@ I den här handledningen kommer du att se hur du **convert DOCX to PDF** **and**
 
 Inga externa verktyg, ingen rörig efterbehandling. I slutet har du ett färdigt kodsnutt som du kan klistra in i vilken C#‑konsolapp, webbtjänst eller Azure‑funktion som helst.
 
-![illustration av konvertera docx till pdf](https://example.com/convert-docx-to-pdf.png "konvertera docx till pdf")
-
 ## Förutsättningar
 
 | Krav | Varför det är viktigt |

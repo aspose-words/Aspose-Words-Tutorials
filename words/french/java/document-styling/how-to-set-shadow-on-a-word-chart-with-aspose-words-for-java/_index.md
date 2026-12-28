@@ -177,8 +177,6 @@ Ouvrez `output.docx` dans Microsoft Word :
 * Une fine bordure grise entoure le graphique.
 * Si vous avez ajouté l'étape d'explosion, les tranches sont légèrement séparées.
 
-![Graphique Word avec ombre et bordure grise](https://example.com/placeholder-image.png){alt="Graphique Word avec ombre et bordure grise"}
-
 ## Questions fréquentes et gestion des cas limites
 
 ### Et si le document contient plusieurs graphiques ?

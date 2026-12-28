@@ -146,8 +146,6 @@ public class PdfUaGenerator {
 
 Het uitvoeren van het programma maakt `ua‑compliant.pdf` aan in de doelmap. Open het in Acrobat Reader en controleer de **PDF/UA‑1**‑vlag onder *File → Properties → Description*.
 
-![Voorbeeld van PDF UA maken dat een conforme PDF toont geopend in Acrobat Reader](https://example.com/images/create-pdf-ua.png "voorbeeld pdf ua maken")
-
 [Voorbeeld van PDF UA maken dat een conforme PDF toont geopend in Acrobat Reader](https://example.com/images/create-pdf-ua.png "voorbeeld pdf ua maken")
 
 ## Veelgestelde vragen

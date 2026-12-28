@@ -161,8 +161,6 @@ Till sist skriver vi dokumentet till disk. När du öppnar filen i Microsoft Wor
 
 När du öppnar `output.docx` ser du en rektangel med bilden inuti. När du klickar på formen markeras både rektangeln och bilden eftersom de är **grupperade**.
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *Bild alt‑text:* *group shapes in word example* – ett Word‑dokument som visar en grupperad rektangel och bild.
 
 ---

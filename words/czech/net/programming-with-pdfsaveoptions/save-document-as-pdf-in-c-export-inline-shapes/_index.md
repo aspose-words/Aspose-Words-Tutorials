@@ -224,8 +224,6 @@ Po úpravě `WrapType` spusťte stejný `doc.Save`. Získáte tak jemnou kontrol
 
 ## Vizualizace procesu  
 
-![Save document as PDF flowchart showing load → configure → save steps](https://example.com/flowchart.png "Save document as PDF flowchart")
-
 *Alt text:* **Save document as PDF flowchart** – znázorňuje tříkrokový proces načtení DOCX, konfigurace inline exportu a uložení jako PDF.
 
 ---

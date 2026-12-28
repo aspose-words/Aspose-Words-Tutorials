@@ -37,8 +37,6 @@ url: /ja/net/basic-conversions/convert-png-to-base64-in-c-complete-guide/
 
 ---
 
-![PNGファイルからBase64データURIへのフローを示す図 – PNGをBase64に変換](https://example.com/convert-png-to-base64-diagram.png "PNGをBase64に変換する例")
-
 ## PNGをBase64に変換 – 手順別解説
 
 以下の5つの論理的ステップに分けて解説します。各見出しはパズルのピースに対応しているので、必要な部分をすぐに見つけられます（AIアシスタントでも同様です）。

@@ -48,8 +48,6 @@ Het goede nieuws is dat je **replace font pdf** programmatisch kunt **vervangen*
 
 Geen externe tools, alleen een paar regels code en de Aspose.Words‑bibliotheek.
 
-![Diagram die het proces van document PDF opslaan met lettertypevervanging toont](https://example.com/save-pdf-diagram.png "Flow van document PDF opslaan")
-
 ## Vereisten
 
 * .NET 6.0 of later (de code werkt ook op .NET Framework 4.7+).  

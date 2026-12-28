@@ -228,8 +228,6 @@ Neváhejte experimentovat – změňte kódování, přepněte `PreserveTableLay
 
 ---
 
-![Diagram showing the flow from DOCX input to TXT output with LaTeX equations – convert docx to txt process](https://example.com/convert-docx-to-txt-diagram.png "workflow převodu docx na txt")
-
 *Image alt text:* **convert docx to txt workflow diagram** – ilustruje načtení DOCX, konfiguraci `TxtSaveOptions` a uložení jako prostý text s LaTeX rovnicemi.
 
 ## Co byste se měli naučit dál?

@@ -302,8 +302,6 @@ python convert_to_pdf.py
 
 祝编码愉快，尽情享受仅用几行 Python 代码即可将 Word 文件转换为 PDF 的简便体验！
 
-![将 docx 保存为 pdf 示意图](https://example.com/images/save-docx-as-pdf.png "展示将 docx 保存为 pdf 过程的示意图")
-
 ---
 
 ## 接下来您可以学习什么？

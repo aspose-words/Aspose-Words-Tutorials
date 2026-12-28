@@ -214,5 +214,3 @@ Ab hier können Sie:
 Denken Sie daran, PDFs barrierefrei zu machen, ist keine einmalige Aufgabe; es ist eine Gewohnheit, die Sie in jede Export‑Pipeline einbauen sollten. Probieren Sie es aus, brechen Sie ein paar PDFs und sehen Sie, wie Ihr Code inklusiver wird.
 
 *Viel Spaß beim Coden und halten Sie Ihre PDFs freundlich für alle!*
-
-![DOCX in PDF mit Aspose.Words Java Beispiel](https://example.com/images/convert-docx-to-pdf-java.png "DOCX in PDF Beispiel")

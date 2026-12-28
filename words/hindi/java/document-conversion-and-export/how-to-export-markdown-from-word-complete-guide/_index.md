@@ -232,5 +232,3 @@ public class Main {
 कोडिंग का आनंद लें, और आपकी दस्तावेज़ीकरण हमेशा साफ़ और इमेज‑समृद्ध रहे!  
 
 ---  
-
-![डायग्राम जो Word से Markdown निर्यात करने को दर्शाता है – DOCX से Markdown तक की प्रक्रिया जिसमें इमेजेज़ सब‑फ़ोल्डर में होती हैं](https://example.com/placeholder.png "how to export markdown diagram")

@@ -205,5 +205,3 @@ Röviden, **docx exportálása markdown** az Aspose.Words segítségével C#‑b
 Nyugodtan kísérletezz: próbálj ki különböző `EmptyParagraphExportMode` értékeket, kapcsold ki a Base64 képek beágyazását, vagy integráld a folyamatot egy Azure Function‑be igény szerinti konvertáláshoz. A lehetőségek végtelenek, a fő minta pedig változatlan marad.
 
 Van kérdésed a **export word document markdown** témában, vagy segítségre van szükséged a kimenet finomhangolásához egy statikus weboldalkészítőhöz? Írj egy megjegyzést alább, és jó kódolást kívánok!
-
-![docx exportálás markdown ábrázolás](https://example.com/placeholder.png "docx exportálás markdown példa")

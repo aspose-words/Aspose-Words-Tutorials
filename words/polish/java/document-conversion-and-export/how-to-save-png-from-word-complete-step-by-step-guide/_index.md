@@ -145,8 +145,6 @@ If you used the single‑page‑per‑image setting, Aspose will automatically a
 
 When you open any of these files you’ll see crisp, lossless PNGs that match the original Word formatting—tables stay aligned, fonts render correctly, and images retain their original resolution.
 
-![przykładowy wynik zapisu png](https://example.com/assets/png-output.png "przykładowy wynik zapisu png")
-
 *Tekst alternatywny: przykładowy wynik zapisu png*
 
 ## Pełny działający przykład

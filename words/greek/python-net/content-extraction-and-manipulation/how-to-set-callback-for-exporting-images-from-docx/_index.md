@@ -62,8 +62,6 @@ url: /el/python/content-extraction-and-manipulation/how-to-set-callback-for-expo
 
 ---
 
-![Διάγραμμα ορισμού callback](https://example.com/images/how-to-set-callback.png "ορισμός callback")
-
 ## Προαπαιτούμενα
 
 - Python 3.8+ (το παράδειγμα χρησιμοποιεί f‑strings, οπότε 3.6+ είναι εντάξει).  

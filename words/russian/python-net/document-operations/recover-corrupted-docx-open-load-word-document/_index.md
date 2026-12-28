@@ -123,8 +123,6 @@ print(f"Document contains {paragraph_count} paragraphs after recovery.")
 
 ## Визуальное резюме
 
-![Пример восстановления повреждённого docx](https://example.com/images/recover-corrupted-docx.png "Recover corrupted docx")
-
 *Диаграмма выше иллюстрирует поток: установить → настроить → загрузить → проверить/сохранить.*
 
 ## Распространённые ошибки и как их избежать

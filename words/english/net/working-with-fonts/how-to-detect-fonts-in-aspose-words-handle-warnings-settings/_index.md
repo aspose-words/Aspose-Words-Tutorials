@@ -35,8 +35,6 @@ In this tutorial we’ll walk through **how to detect fonts** using Aspose.Words
 
 If you already have those, great—let’s dive in.
 
-![how to detect fonts screenshot](https://example.com/detect-fonts.png "how to detect fonts example output")
-
 ## How to Detect Fonts with Aspose.Words
 
 The first step is to tell Aspose.Words that you care about font‑substitution events. This is done by providing a custom warning callback through **Aspose font settings**. The callback receives a `WarningInfo` object for each substitution, letting you **detect fonts** at runtime.

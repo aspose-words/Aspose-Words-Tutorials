@@ -130,8 +130,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 你可以在任意查看器（VS Code、GitHub 或静态站点生成器）中打开该 Markdown，应该能看到图片准确地出现在 Word 文档中的位置。
 
-![显示已提取图片的 Resources 文件夹结构 – 将 docx 保存为 markdown](https://example.com/placeholder.png "显示已提取图片的 Resources 文件夹结构 – 将 docx 保存为 markdown")
-
 *图片 alt 文本：“显示已提取图片的 Resources 文件夹结构 – 将 docx 保存为 markdown” – 满足主要关键词的图片 alt 要求。*
 
 ## 完整可运行示例（复制粘即用）

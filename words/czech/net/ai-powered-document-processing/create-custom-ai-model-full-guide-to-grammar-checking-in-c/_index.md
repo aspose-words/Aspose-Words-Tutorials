@@ -73,8 +73,6 @@ V tomto tutoriálu vás provedeme úsporným, samostatně hostovaným řešením
 
 Žádné další NuGet balíčky kromě AI klienta a DOCX parseru nejsou potřeba; tutoriál ukazuje přesně, které `using` direktivy jsou potřeba.
 
-![Diagram ukazující, jak vytvořit vlastní AI model, načíst soubor DOCX, spustit kontrolu gramatiky a zobrazit výsledky](https://example.com/ai-grammar-workflow.png "Diagram pracovního postupu vytvoření vlastního AI modelu")
-
 *Alt text: Diagram ukazující, jak vytvořit vlastní AI model a spustit kontrolu gramatiky na dokumentu Word.*
 
 ## Krok 1: Vytvoření vlastního AI modelu – nastavení endpointu a autentizace

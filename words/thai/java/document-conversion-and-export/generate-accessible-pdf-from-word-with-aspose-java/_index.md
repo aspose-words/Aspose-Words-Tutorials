@@ -158,8 +158,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## ภาพรวมโดยภาพ  
 
-![ตัวอย่างการสร้าง PDF ที่เข้าถึงได้](https://example.com/images/accessible-pdf.png "ตัวอย่างการสร้าง PDF ที่เข้าถึงได้")
-
 *ภาพหน้าจอแสดงแผง Tags ใน Acrobat หลังจากการแปลงสำเร็จ.*
 
 ## สรุป  

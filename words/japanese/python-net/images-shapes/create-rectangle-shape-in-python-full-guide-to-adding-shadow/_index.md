@@ -117,8 +117,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Create rectangle shape with shadow](https://example.com/images/rectangle-shadow.png){: .align-center alt="影付き長方形の作成例"}
-
 *上の画像は最終的な PDF 出力例です – 淡いブルーの長方形に柔らかいグレーの外側影が付いており、設定通りに表示されています。*
 
 ## よくある質問とバリエーション

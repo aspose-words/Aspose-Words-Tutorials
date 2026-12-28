@@ -110,8 +110,6 @@ public class AddLeaderLinesDemo {
 
 L'appel `saveAsPng` est optionnel mais utile pour vérifier le résultat visuel. Après l'exécution du programme, vous devriez voir une image similaire à celle ci-dessous.
 
-![Ajouter des lignes de repère à un diagramme circulaire](https://example.com/assets/pie-leader-lines.png "Ajouter des lignes de repère à un diagramme circulaire – tranche explosée avec couleur bleue et lignes de repère")
-
 *Figure : Un diagramme circulaire où la première tranche est explosée, colorée en bleu, et reliée à son étiquette par une ligne de repère.*
 
 ## Personnalisation des lignes de repère (avancé)

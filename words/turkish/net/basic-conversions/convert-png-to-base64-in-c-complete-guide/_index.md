@@ -40,8 +40,6 @@ Harici kütüphanelere gerek yok—sadece .NET ile gelen BCL sınıfları yeterl
 
 ---
 
-![Diagram showing the flow from PNG file to Base64 data‑URI – convert png to base64](https://example.com/convert-png-to-base64-diagram.png "convert png to base64 example")
-
 ## PNG'yi Base64'e Dönüştürme – Adım Adım
 
 Aşağıda süreci beş mantıksal adıma ayırıyoruz. Her başlık, bulmacanın bir parçasını yansıtıyor, böylece sizin (ve AI asistanlarının) ihtiyacınız olan tam bölümü bulması kolaylaşıyor.

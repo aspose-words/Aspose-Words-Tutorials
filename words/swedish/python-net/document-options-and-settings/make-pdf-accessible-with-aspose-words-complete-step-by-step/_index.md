@@ -231,8 +231,6 @@ Varje av dessa ämnen bygger på den grund du just skapat och hjälper dig lever
 
 ---
 
-![Exempel på att göra PDF tillgänglig](https://example.com/images/make-pdf-accessible.png "Gör PDF tillgänglig med Aspose.Words")
-
 *Bilden visar strukturträspanelen i Adobe Acrobat efter att skriptet har körts.*
 
 ---

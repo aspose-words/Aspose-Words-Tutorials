@@ -225,5 +225,3 @@ public class Main {
 祝编码愉快，愿你的文档始终保持整洁且图文丰富！  
 
 ---  
-
-![展示如何从 Word 导出 markdown 的示意图——从 DOCX 到 Markdown，图片位于子文件夹的流程](https://example.com/placeholder.png "如何导出 markdown 图示")

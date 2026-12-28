@@ -74,8 +74,6 @@ Neste tutorial, percorreremos uma solução enxuta e auto‑hospedada que permit
 
 Nenhum pacote NuGet extra além do cliente de IA e do analisador DOCX é necessário; o tutorial mostra exatamente quais diretivas `using` você precisa.
 
-![Diagrama ilustrando como criar modelo de IA personalizado, carregar um arquivo DOCX, executar verificação gramatical e visualizar resultados](https://example.com/ai-grammar-workflow.png "Diagrama do fluxo de trabalho de criação de modelo de IA personalizado")
-
 *Texto alternativo: Diagrama mostrando como criar modelo de IA personalizado e executar verificação gramatical em um documento Word.*
 
 ## Etapa 1: Criar Modelo de IA Personalizado – Configurar Endpoint e Autenticação

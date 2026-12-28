@@ -194,8 +194,6 @@ namespace WordShapeGroupingDemo
 - Выбор любой из фигур выделит обе, подтверждая их принадлежность к одной группе.  
 - Группу можно перетаскивать, изменять её размер или форматировать как единый объект.
 
-![Diagram of grouped rectangle and ellipse inside a Word document](https://example.com/grouped-shapes.png){: .center-image alt="Diagram of grouped rectangle and ellipse inside a Word document"}
-
 *Скриншот иллюстрирует окончательные сгруппированные фигуры.*
 
 ---

@@ -37,8 +37,6 @@ Word 文書内のフォントをプログラムで **検出する方法** が必
 
 ---
 
-![Word 文書でフォントを検出する方法 – Aspose.Words の警告コールバック](https://example.com/images/detect-fonts.png "Word 文書でフォントを検出する方法")
-
 ## 必要な環境
 
 * **.NET 6.0** 以上（例は .NET Framework 4.6+ でもコンパイル可能）。  

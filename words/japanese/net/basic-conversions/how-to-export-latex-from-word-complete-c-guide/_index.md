@@ -167,8 +167,6 @@ foreach (string filePath in Directory.GetFiles(sourceFolder, "*.docx"))
 
 ## ビジュアル概要
 
-![LaTeX エクスポート手順図](https://example.com/images/export-latex.png "LaTeX エクスポート手順図")
-
 *この図はフローを示しています: Word → Aspose.Words → TxtSaveOptions (LaTeX) → .txt 出力。*
 
 ## よくある質問

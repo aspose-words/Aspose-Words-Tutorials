@@ -63,8 +63,6 @@ Dans ce tutoriel, nous allons parcourir **comment récupérer des fichiers docx 
 
 C’est tout—pas de dépendances supplémentaires, pas d’outils obscurs. Prêt ? Commençons.
 
-![recover corrupted word document](https://example.com/images/recover-corrupted-word-document.png)
-
 ## Récupérer un document Word corrompu – Guide étape par étape
 
 ### 1. Configurer Aspose.Words pour Python

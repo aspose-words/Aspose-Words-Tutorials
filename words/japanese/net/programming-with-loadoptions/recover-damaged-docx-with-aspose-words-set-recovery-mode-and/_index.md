@@ -204,5 +204,3 @@ Aspose.Words を使用して破損した docx ファイルを復元するため�
 コーディングを楽しんで、ドキュメントが常に準備万端の状態であることを願っています！  
 
 ---
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

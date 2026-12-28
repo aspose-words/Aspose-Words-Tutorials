@@ -237,5 +237,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 * إضافة بيانات front‑matter للمنصات الثابتة مثل Hugo أو Jekyll.
 
 برمجة سعيدة، ولتظل ملفات Markdown دائمًا مرتبة! 
-
-![مخطط يوضح تدفق التحويل من المستند المصدر إلى Markdown مع مجلد الموارد – حفظ المستند كملف Markdown](https://example.com/placeholder-diagram.png "مخطط تدفق حفظ المستند كملف Markdown")

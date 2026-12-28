@@ -230,8 +230,6 @@ Bạn có thể thoải mái thử nghiệm—thay đổi mã hoá, bật/tắt 
 
 ---
 
-![Diagram showing the flow from DOCX input to TXT output with LaTeX equations – convert docx to txt process](https://example.com/convert-docx-to-txt-diagram.png "convert docx to txt workflow")
-
 *Image alt text:* **convert docx to txt workflow diagram** – minh họa quá trình tải DOCX, cấu hình `TxtSaveOptions`, và lưu dưới dạng plain text với các phương trình LaTeX.
 
 ## Bạn nên học gì tiếp theo?

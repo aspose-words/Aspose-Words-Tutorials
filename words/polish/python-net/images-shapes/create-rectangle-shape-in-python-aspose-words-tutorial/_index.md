@@ -211,8 +211,6 @@ Każde z tych rozszerzeń opiera się na tych samych podstawowych koncepcjach: *
 
 ### Podgląd obrazu *(opcjonalnie)*
 
-![Create rectangle shape with shadow in Python](https://example.com/rectangle-shadow.png "Create rectangle shape with shadow in Python")
-
 *Zrzut ekranu pokazuje końcowy wynik PDF z jasnoniebieskim prostokątem i subtelnym zewnętrznym cieniem.*
 
 ---

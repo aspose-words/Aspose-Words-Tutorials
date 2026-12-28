@@ -210,5 +210,3 @@ namespace WordToLatexExport
 هل أنت مستعد للتحدي التالي؟ جرّب **حفظ docx كـ txt** للمستندات متعددة اللغات، أو استكشف تحويل كتل LaTeX إلى ملفات PDF باستخدام أداة مثل `pdflatex`. السماء هي الحد عندما تجمع Aspose.Words مع سير عمل LaTeX قوي.
 
 ---
-
-![مخطط يوضح التدفق: DOCX → Aspose.Words → TXT مع معادلات LaTeX](https://example.com/flow-diagram.png "مخطط تدفق كيفية تصدير latex")

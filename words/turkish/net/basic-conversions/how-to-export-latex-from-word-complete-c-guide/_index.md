@@ -173,8 +173,6 @@ Artık her dosya için **DOCX'i TXT olarak kaydettiniz** ve her metin dosyası d
 
 ## Görsel Genel Bakış
 
-![how to export latex diagram](https://example.com/images/export-latex.png "how to export latex")
-
 *Şema akışı gösterir: Word → Aspose.Words → TxtSaveOptions (LaTeX) → .txt çıktısı.*
 
 ## Sık Sorulan Sorular

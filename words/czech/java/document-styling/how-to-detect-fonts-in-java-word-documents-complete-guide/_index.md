@@ -130,8 +130,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 To je část **jak číst varování** v praxi—každý řádek vám říká název původního písma a použité náhradní písmo.
 
-![Snímek obrazovky výstupu detekce písem](https://example.com/images/font-warning-output.png "Výstup konzole ukazující, jak detekovat písma v Javě")
-
 *Alt text obrázku:* *Výstup konzole ukazující, jak detekovat písma v Java Word dokumentech.*
 
 ---

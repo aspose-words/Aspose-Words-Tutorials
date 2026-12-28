@@ -40,8 +40,6 @@ We behandelen alles wat je nodig hebt: vereisten, stap‑voor‑stap code, uitle
 
 Er zijn geen extra third‑party tools nodig; Aspose.Words doet het zware werk intern.
 
-![Create PDF from DOCX example showing exported shapes](https://example.com/images/create-pdf-from-docx.png "Create PDF from DOCX example showing exported shapes")
-
 ## PDF maken van DOCX – Stap 1: Laad het bron‑document
 
 Het eerste wat we doen is het Word‑bestand laden in een `Aspose.Words.Document`‑object. Beschouw dit als het openen van het bestand in het geheugen zodat we het kunnen manipuleren.

@@ -71,8 +71,6 @@ Przed rozpoczęciem upewnij się, że masz:
 
 To wszystko. Żadnych dodatkowych bibliotek, żadnej skomplikowanej konfiguracji, tylko czysta Java i Aspose.
 
-![Diagram znajdowania brakujących czcionek](https://example.com/find-missing-fonts.png "Diagram znajdowania brakujących czcionek")
-
 *Powyższy obraz ilustruje przepływ: ładowanie → diagnostyka → ostrzeżenia → wynik.*
 
 ## Krok 1: Przygotuj LoadOptions i określ format dokumentu

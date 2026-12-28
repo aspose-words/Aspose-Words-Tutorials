@@ -160,8 +160,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## 可视化概览  
 
-![generate accessible pdf example](https://example.com/images/accessible-pdf.png "generate accessible pdf example")
-
 *截图展示了成功转换后 Acrobat 中的 Tags 面板。*
 
 ## 小结  

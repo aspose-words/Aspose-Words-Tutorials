@@ -233,8 +233,6 @@ Tento úryvek ukazuje, jak snadno lze **převést Word s rovnicemi** hromadně. 
 
 ## Vizuální přehled
 
-![Převod docx na markdown diagram toku](https://example.com/convert-docx-to-md.png "převod docx na markdown")
-
 *Alt text:* *Diagram ilustrující proces převodu souboru DOCX na Markdown při exportu rovnic z Wordu do LaTeXu.*
 
 Obrázek (placeholder) ukazuje tříkrokový pipeline: Načíst → Nakonfigurovat → Uložit. Je to praktická pomůcka, když workflow vysvětlujete kolegům.

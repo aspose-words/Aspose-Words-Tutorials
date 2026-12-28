@@ -244,8 +244,6 @@ If you’re curious about related topics, consider exploring:
 
 Give it a try, tweak the options, and let the code do the heavy lifting. Happy coding, and may your equations always render perfectly in LaTeX! 
 
-![Diagram illustrating the flow from Word document → Aspose.Words → LaTeX export → Plain‑text file](https://example.com/diagram-export-math.png "How to export math from Word to LaTeX")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

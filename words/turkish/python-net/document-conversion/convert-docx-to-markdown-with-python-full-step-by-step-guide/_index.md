@@ -46,8 +46,6 @@ Bu öğreticide, sadece **docx dosyasını markdown'a dönüştürmek** değil, 
 
 Hepsi bu—ekstra paket yok, karmaşık komut satırı bayrakları da yok. Hadi başlayalım.
 
-![DOCX dosyasından Markdown ve TXT çıktılara akışı gösteren diyagram – docx dosyasını markdown'a dönüştürme iş akışı](https://example.com/convert-docx-workflow.png "docx dosyasını markdown'a dönüştürme iş akışı")
-
 ## Adım 1: Aspose.Words for Python'ı Kurun
 
 İlk olarak, Aspose.Words kütüphanesine ihtiyacınız var. Terminalinizi açın ve şu komutu çalıştırın:

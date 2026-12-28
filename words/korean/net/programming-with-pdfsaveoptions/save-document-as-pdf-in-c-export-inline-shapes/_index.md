@@ -223,8 +223,6 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 ## 시각적 개요  
 
-![Save document as PDF flowchart showing load → configure → save steps](https://example.com/flowchart.png "Save document as PDF flowchart")
-
 *대체 텍스트:* **Save document as PDF 흐름도** – DOCX 로드 → 인라인 내보내기 구성 → PDF 저장의 3단계 프로세스를 보여줍니다.
 
 ---

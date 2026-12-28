@@ -245,8 +245,6 @@ Si vous êtes curieux de sujets connexes, envisagez d’explorer :
 
 Essayez, ajustez les options, et laissez le code faire le gros du travail. Bon codage, et que vos équations se rendent toujours parfaitement en LaTeX ! 
 
-![Diagramme illustrant le flux du document Word → Aspose.Words → Export LaTeX → Fichier texte brut](https://example.com/diagram-export-math.png "Comment exporter des formules de Word vers LaTeX")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

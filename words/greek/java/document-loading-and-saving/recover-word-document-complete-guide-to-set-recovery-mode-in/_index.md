@@ -44,8 +44,6 @@ url: /el/java/document-loading-and-saving/recover-word-document-complete-guide-t
 
 ---
 
-![παράδειγμα ανάκτησης εγγράφου word](https://example.com/images/recover-word-document.png "παράδειγμα ανάκτησης εγγράφου word")
-
 ---
 
 ## Βήμα 1: Προετοιμάστε το Έργο σας και Εισάγετε τις Κλάσεις

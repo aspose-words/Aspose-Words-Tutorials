@@ -247,5 +247,3 @@ class MyMarkdownResourceCallback : IResourceSavingCallback
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να μετατρέψετε μια δέσμη αρχείων DOCX σε βρόχο, ή πειραματιστείτε με τη σημαία `ExportImagesAsBase64` για να ενσωματώσετε τις εικόνες απευθείας στο Markdown – και τα δύο είναι μόλις μερικές γραμμές μακριά. Αν βρήκατε αυτόν τον οδηγό χρήσιμο, μοιραστείτε τον, δώστε αστέρι στο αποθετήριο όπου κρατάτε τα αποσπάσματα, ή αφήστε ένα σχόλιο με τις δικές σας προσαρμογές. Καλή προγραμματιστική!
 
 ---
-
-![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")

@@ -245,8 +245,6 @@ Jika Anda penasaran dengan topik terkait, pertimbangkan untuk menjelajahi:
 
 Cobalah, sesuaikan opsi, dan biarkan kode melakukan pekerjaan berat. Selamat coding, semoga persamaan Anda selalu ter‑render dengan sempurna di LaTeX! 
 
-![Diagram yang menggambarkan alur dari dokumen Word → Aspose.Words → Ekspor LaTeX → File teks biasa](https://example.com/diagram-export-math.png "Cara mengekspor matematika dari Word ke LaTeX")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.

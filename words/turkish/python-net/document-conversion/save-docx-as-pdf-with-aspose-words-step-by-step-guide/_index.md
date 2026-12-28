@@ -304,8 +304,6 @@ Artık Aspose.Words for Python kullanarak **docx dosyasını pdf olarak kaydetme
 
 Kodlamanın tadını çıkarın ve sadece birkaç satır Python ile Word dosyalarını PDF'ye dönüştürmenin basitliğinin keyfini çıkarın!
 
-![docx dosyasını pdf olarak kaydetme illüstrasyonu](https://example.com/images/save-docx-as-pdf.png "docx dosyasını pdf olarak kaydetme sürecini gösteren illüstrasyon")
-
 ---
 
 ## Sonraki Öğrenmeniz Gerekenler

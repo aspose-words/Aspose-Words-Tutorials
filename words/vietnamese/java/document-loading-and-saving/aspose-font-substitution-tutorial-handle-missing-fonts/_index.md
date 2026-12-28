@@ -41,8 +41,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ Java hoàn ch�
 
 ---
 
-![Sơ đồ hướng dẫn thay thế phông chữ Aspose](https://example.com/images/font-substitution-diagram.png "Sơ đồ hướng dẫn thay thế phông chữ Aspose")
-
 ## Bước 1 – Định nghĩa Warning Callback để Ghi lại Các Lần Thay Thế  
 
 Điều đầu tiên Aspose.Words làm khi không tìm thấy phông chữ được yêu cầu là kích hoạt một sự kiện `WarningInfo`. Bằng cách triển khai `IWarningCallback` bạn có thể ghi log, hiển thị, hoặc thậm chí hủy quá trình tải nếu muốn.

@@ -150,8 +150,6 @@ System.out.println("Document saved to: " + outputPath);
 * Текст *Content inside the tag.* внутри контрола.
 * Контрол будет подсвечен, когда включите **Developer → Design Mode**.
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="Диаграмма, показывающая контрол простого текста структурированного тега в файле Word"}
-
 Если контрол отсутствует, проверьте, что вы вызвали `insertStructuredDocumentTag` **до** записи любого содержимого. Курсор builder’а должен находиться внутри тега, когда вы добавляете текст.
 
 ## Полный, готовый к запуску пример

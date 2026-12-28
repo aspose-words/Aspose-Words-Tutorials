@@ -160,8 +160,6 @@ Nakonec zapíšeme dokument na disk. Otevření souboru v Microsoft Wordu zobraz
 
 Když otevřete `output.docx`, uvidíte obdélník s obrázkem uvnitř. Kliknutím na tvar vyberete jak obdélník, tak obrázek, protože jsou **grouped**.
 
-![příklad seskupování tvarů ve Wordu](https://example.com/images/group-shapes-word.png "příklad seskupování tvarů ve Wordu")
-
 *Text alternativy obrázku:* *příklad seskupování tvarů ve Wordu* – dokument Word zobrazující seskupený obdélník a obrázek.
 
 ---

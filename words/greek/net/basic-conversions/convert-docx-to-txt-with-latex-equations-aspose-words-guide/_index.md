@@ -199,5 +199,3 @@ txtSaveOptions.Encoding = System.Text.Encoding.GetEncoding(1252);
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να τροφοδοτήσετε το παραγόμενο `.txt` σε έναν static‑site generator, ή να το περάσετε απευθείας σε έναν μεταγλωττιστή LaTeX για αυτόματη δημιουργία αναφορών. Οι δυνατότητες είναι ατελείωτες, και ο κώδικας που μάθατε κλιμακώνεται άψογα.
 
 Αν αντιμετωπίσετε κάποιο πρόβλημα ή έχετε ιδέες για περαιτέρω βελτιώσεις, αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική! 
-
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")

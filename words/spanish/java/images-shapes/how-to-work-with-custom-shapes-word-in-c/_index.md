@@ -159,8 +159,6 @@ Finalmente, escribe el documento en disco. El archivo contendrá el grupo oculto
 
 Ejecutar el programa crea `GroupedShapes.docx` en la carpeta de salida. Al abrir el archivo no se ven formas visibles porque el grupo está oculto, pero el XML aún hace referencia al rectángulo y a la elipse.
 
-![Ejemplo de formas personalizadas en Word](https://example.com/images/custom-shapes-word.png "Ejemplo de formas personalizadas en Word")
-
 *La captura de pantalla ilustra el grupo oculto (visible solo cuando el texto oculto está habilitado).*
 
 ## Variaciones comunes y casos límite

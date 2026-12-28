@@ -57,7 +57,6 @@ Se você está confortável com a sintaxe básica de Java, está pronto para com
 ---
 
 ## Diagrama do Fluxo de Trabalho
-![Diagrama mostrando o fluxo de construção do verificador gramatical java – carregando um documento Word, passando texto para um provedor de modelo personalizado e reportando problemas gramaticais](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

@@ -179,8 +179,6 @@ Otwórz `output.md` w dowolnym przeglądarce Markdown; zauważysz odwołania do 
 
 Ten wiersz dowodzi, że pomyślnie **extract images from docx** oraz **generate unique image name** dla każdego.
 
-![Diagram showing convert word to markdown process](https://example.com/convert-word-to-markdown-diagram.png "convert word to markdown process")
-
 *Powyższy diagram wizualizuje przepływ: załaduj DOCX → przechwyć zasoby → zmień nazwę → zapisz jako Markdown.*
 
 ## Krok 4: Obsługa typowych przypadków brzegowych

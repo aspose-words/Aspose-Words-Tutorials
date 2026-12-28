@@ -195,8 +195,6 @@ if __name__ == "__main__":
 
 افتح `output.docx` وسترى الشكل الأصلي الآن يضيف ظلًا رماديًا ناعمًا، مائلًا قليلاً إلى اليمين والأسفل. هذا التأثير يعكس ما تحصل عليه عند تطبيق **apply shadow effect word** يدويًا عبر الواجهة.
 
-![Shadowed shape example](https://example.com/shadowed_shape.png "Word shape with a soft shadow"){: .center-image width="600" alt="Screenshot showing a shape with a shadow in a Word document"}
-
 ## تطبيق تأثير الظل في Word – خيارات متقدمة
 
 إذا كنت بحاجة إلى مزيد من التحكم، تتيح لك Aspose.Words تعديل خصائص إضافية:

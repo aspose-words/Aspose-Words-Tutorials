@@ -123,8 +123,6 @@ Dieses Snippet hilft Ihnen zu entscheiden, ob die wiederhergestellte Datei einen
 
 ## Visuelle Zusammenfassung
 
-![Recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "Recover corrupted docx")
-
 *Das obige Diagramm veranschaulicht den Ablauf: installieren → konfigurieren → laden → überprüfen/speichern.*
 
 ## Häufige Fallstricke & wie man sie vermeidet

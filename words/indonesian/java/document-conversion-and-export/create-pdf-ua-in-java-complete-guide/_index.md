@@ -146,8 +146,6 @@ public class PdfUaGenerator {
 
 Menjalankan program membuat `ua‑compliant.pdf` di folder target. Buka di Acrobat Reader dan verifikasi bendera **PDF/UA‑1** di bawah *File → Properties → Description*.
 
-![Create PDF UA example showing a compliant PDF opened in Acrobat Reader](https://example.com/images/create-pdf-ua.png "create pdf ua example")
-
 [Create PDF UA example showing a compliant PDF opened in Acrobat Reader](https://example.com/images/create-pdf-ua.png "create pdf ua example")
 
 ## Pertanyaan yang sering diajukan

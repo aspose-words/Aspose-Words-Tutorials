@@ -39,8 +39,6 @@ url: /zh-hant/java/document-loading-and-saving/recover-word-document-complete-gu
 
 ---
 
-![恢復 Word 文件範例](https://example.com/images/recover-word-document.png "恢復 Word 文件範例")
-
 ---
 
 ## 第一步：準備專案並匯入類別

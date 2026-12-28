@@ -40,8 +40,6 @@ url: /ru/java/document-loading-and-saving/aspose-font-substitution-tutorial-hand
 
 ---
 
-![Aspose font substitution tutorial diagram](https://example.com/images/font-substitution-diagram.png "Aspose font substitution tutorial diagram")
-
 ## Шаг 1 – Определите Warning Callback для фиксации замен  
 
 Первое, что делает Aspose.Words, когда не может найти запрошенный шрифт, — генерирует событие `WarningInfo`. Реализуя `IWarningCallback`, вы можете вести журнал, выводить сообщение или даже прервать загрузку, если это необходимо.

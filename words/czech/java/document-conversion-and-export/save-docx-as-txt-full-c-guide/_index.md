@@ -42,8 +42,6 @@ V tomto průvodci projdeme čistým, end‑to‑end řešením, které nejen **c
 
 Pokud máte vše připravené, pojďme na to.
 
-![Diagram převodu DOCX → TXT](https://example.com/convert-flow.png "Diagram ukazující převod z DOCX na TXT")
-
 ## Uložení docx jako txt – Rychlý přehled
 
 Na vysoké úrovni proces sestává ze čtyř kroků:

@@ -199,8 +199,6 @@ if __name__ == "__main__":
 
 Abre `output.docx` y deberías ver la forma original ahora con una suave sombra gris, desplazada ligeramente a la derecha y hacia abajo. El efecto refleja lo que obtienes al aplicar manualmente **aplicar efecto de sombra en Word** a través de la interfaz.
 
-![Shadowed shape example](https://example.com/shadowed_shape.png "Forma de Word con una sombra suave"){: .center-image width="600" alt="Captura de pantalla que muestra una forma con sombra en un documento de Word"}
-
 ## Aplicar efecto de sombra en Word – Opciones avanzadas
 
 Si necesitas más control, Aspose.Words te permite ajustar propiedades adicionales:

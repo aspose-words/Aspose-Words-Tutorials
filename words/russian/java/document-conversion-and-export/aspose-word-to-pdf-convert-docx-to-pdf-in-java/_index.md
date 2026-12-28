@@ -247,7 +247,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 ## Визуальный результат
 
 Ниже показан скриншот сгенерированного PDF (плавающий объект отображён как встроенный текст).  
-![пример вывода aspose word в pdf](https://example.com/images/aspose-word-to-pdf-output.png)
 
 *Текст alt изображения содержит основной ключевой запрос, удовлетворяя требования SEO.*
 

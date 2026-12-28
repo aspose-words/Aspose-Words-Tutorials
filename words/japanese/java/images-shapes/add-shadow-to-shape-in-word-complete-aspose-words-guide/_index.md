@@ -237,5 +237,3 @@ System.Console.WriteLine($"Blur: {s.BlurRadius}, OffsetX: {s.OffsetX}, OffsetY: 
 次のステップに挑戦したいですか？個々の図形に異なる色を適用したり、影と反射を組み合わせてよりリッチなビジュアル効果を作り出したりしてみましょう。また、Aspose.Words の `ShapeStyle` クラスを使って線の太さ、塗りパターン、3‑D 回転なども調整できます。  
 
 このガイドが役立ったら、チームと共有したり、Aspose.Words リポジトリにスターを付けたり、独自の実験結果をコメントで残したりしてください。ハッピーコーディング！
-
-![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")

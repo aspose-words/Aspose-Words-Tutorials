@@ -42,8 +42,6 @@ Vamos cobrir tudo, desde a pequena importação que você precisa, passando pelo
 
 ---
 
-![recover word document example](https://example.com/images/recover-word-document.png "recover word document example")
-
 ---
 
 ## Etapa 1: Prepare Seu Projeto e Importe as Classes

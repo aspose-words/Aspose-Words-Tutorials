@@ -52,8 +52,6 @@ dotnet add package Aspose.Words
 
 Den enradaren hämtar den senaste stabila versionen (från och med mars 2026, version 23.12).  
 
-![Exempel på hur man skapar PDF](https://example.com/placeholder-image.png "exempel på hur man skapar pdf")
-
 *Alt‑text: “exempel på hur man skapar pdf”*  
 
 *(Bilden är bara en platshållare – ersätt den med din egen skärmdump om du publicerar.)*

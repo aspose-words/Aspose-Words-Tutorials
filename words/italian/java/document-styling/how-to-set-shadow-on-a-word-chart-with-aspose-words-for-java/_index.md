@@ -177,8 +177,6 @@ Apri `output.docx` in Microsoft Word:
 * Un sottile bordo grigio circonda il grafico.
 * Se hai aggiunto il passo di esplosione, le fette sono leggermente separate.
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="Grafico Word con ombra e bordo grigio"}
-
 ## Domande comuni e gestione dei casi limite
 
 ### E se il documento contiene più grafici?

@@ -131,8 +131,6 @@ print(f"Document saved to {output_path}")
 
 Quando apri *ShadowShape.docx*, vedrai una pagina vuota contenente un rettangolo con un'ombra morbida, semi‑trasparente, spostata di 5 pt in entrambe le direzioni.
 
-![Risultato della creazione di un documento Word vuoto con una forma con effetto ombra](https://example.com/placeholder-image.png){: .center-image alt="Risultato della creazione di un documento Word vuoto con una forma con effetto ombra"}
-
 *L'immagine sopra mostra il risultato finale: una forma rettangolare con un'ombra visibile applicata.*
 
 ## Esempio completo eseguibile

@@ -60,8 +60,6 @@ url: /ja/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warni
 
 それだけです—余分なサービスやマニアックな設定ファイルは不要です。上記の 3 つが揃っていれば、すぐに実践できます。
 
-![フォントロード例の図](https://example.com/how-to-load-fonts-diagram.png)
-
 *画像の代替テキスト: フォントロード例の図*
 
 ## 手順 1: Load Options を作成しカスタムフォント設定を有効化  

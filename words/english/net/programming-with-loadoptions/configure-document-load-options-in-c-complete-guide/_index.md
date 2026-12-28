@@ -245,8 +245,6 @@ Absolutely. Just add `Password = "yourPassword"` to `LoadOptions` before creatin
 
 ## Visual Overview
 
-![Diagram showing configure document load options flow](https://example.com/images/load-options-flow.png "Diagram showing configure document load options flow")
-
 *The image illustrates the flow: callback → LoadOptions → Document constructor → warning handling.*
 
 ## Conclusion

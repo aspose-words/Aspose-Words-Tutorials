@@ -198,6 +198,4 @@ Langkah selanjutnya? Coba ganti `PdfSaveOptions` dengan `ImageSaveOptions` untuk
 
 Selamat coding, dan silakan tinggalkan komentar jika Anda mengalami kendala! 
 
-![pratinjau output save docx as pdf](https://example.com/images/save-docx-as-pdf.png "save docx as pdf")
-
 ---

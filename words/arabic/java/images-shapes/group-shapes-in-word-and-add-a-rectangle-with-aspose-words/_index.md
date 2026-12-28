@@ -159,8 +159,6 @@ public class GroupShapesExample {
 
 عند فتح `output.docx`، سترى مستطيلاً يحتوي على الصورة داخله. النقر على الشكل يحدد كلًا من المستطيل والصورة لأنهما **مجمّعان**.
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *نص بديل للصورة:* *group shapes in word example* – مستند Word يُظهر مستطيلًا وصورةً مجمّعين معاً.
 
 ---

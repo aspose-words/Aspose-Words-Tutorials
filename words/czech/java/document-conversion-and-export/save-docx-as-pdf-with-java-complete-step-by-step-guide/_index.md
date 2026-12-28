@@ -181,6 +181,4 @@ Další kroky? Zkuste vyměnit `PdfSaveOptions` za `ImageSaveOptions` pro genero
 
 Šťastné kódování a neváhejte zanechat komentář, pokud narazíte na nějaké potíže! 
 
-![náhled výstupu save docx as pdf](https://example.com/images/save-docx-as-pdf.png "save docx as pdf")
-
 ---

@@ -246,7 +246,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 ## Hasil visual
 
 Di bawah ini adalah tangkapan layar PDF yang dihasilkan (bentuk mengambang ditampilkan sebagai teks inline).  
-![contoh output aspose word ke pdf](https://example.com/images/aspose-word-to-pdf-output.png)
 
 *Teks alt gambar mengandung kata kunci utama, memenuhi persyaratan SEO.*
 

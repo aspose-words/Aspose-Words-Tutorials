@@ -78,8 +78,6 @@ url: /zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-doc
 
 ## 使用 Aspose.Words 建立可存取的 PDF – 概觀
 
-![Diagram showing how to create accessible PDF from a DOCX file](https://example.com/images/create-accessible-pdf-diagram.png "Create accessible PDF workflow")
-
 上圖說明了我們將實作的四步工作流程。請注意 **compliance level** 位於載入文件與儲存之間——這正是正確 **how to set compliance** 的核心。
 
 ## 步驟 1：載入 DOCX 檔案

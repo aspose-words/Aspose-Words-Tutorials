@@ -233,8 +233,6 @@ Ten fragment pokazuje, jak łatwo **konwertować Word z równaniami** masowo. Po
 
 ## Przegląd wizualny
 
-![Diagram procesu konwersji DOCX do Markdown](https://example.com/convert-docx-to-md.png "konwersja docx do markdown")
-
 *Alt text:* *Diagram ilustrujący proces konwersji pliku DOCX do Markdown przy jednoczesnym eksporcie równań Worda do LaTeX.*
 
 Obraz (placeholder) przedstawia trzyetapowy pipeline: Wczytaj → Skonfiguruj → Zapisz. To przydatna referencja, gdy tłumaczysz workflow współpracownikom.

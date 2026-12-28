@@ -47,8 +47,6 @@ Before we dive in, make sure you have:
 
 이 중 하나라도 없으면 지금 중단하고 설정하십시오—그렇지 않으면 나중에 컴파일 오류가 발생합니다.
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 > *Pro tip:* Aspose.PDF 무료 체험판은 전체 기능을 포함하므로 라이선스를 구매하기 전에 전체 워크플로를 테스트할 수 있습니다.
 
 ## Step 1 – NuGet을 통해 Aspose.PDF 설치

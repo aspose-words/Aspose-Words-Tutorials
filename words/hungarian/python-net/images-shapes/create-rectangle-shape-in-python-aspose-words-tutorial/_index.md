@@ -211,8 +211,6 @@ Ezek a kiterjesztések mind ugyanazon alapelveken nyugszanak: **árnyék hozzáa
 
 ### Kép előnézet *(opcionális)*
 
-![Rectangle alakzat árnyékkal Pythonban](https://example.com/rectangle-shadow.png "Rectangle alakzat árnyékkal Pythonban")
-
 *A képernyőképen a végső PDF kimenet látható, egy világoskék rectangle‑tal és egy finom külső árnyékkal.*
 
 ---

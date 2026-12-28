@@ -40,8 +40,6 @@ Nous couvrirons tout ce dont vous avez besoin : les prérequis, le code étape p
 
 Aucun outil tiers supplémentaire n’est requis ; Aspose.Words gère la lourde tâche en interne.
 
-![Create PDF from DOCX example showing exported shapes](https://example.com/images/create-pdf-from-docx.png "Create PDF from DOCX example showing exported shapes")
-
 ## Créer un PDF à partir de DOCX – Étape 1 : charger le document source
 
 La première chose que nous faisons est de charger le fichier Word dans un objet `Aspose.Words.Document`. Considérez cela comme l’ouverture du fichier en mémoire afin de pouvoir le manipuler.

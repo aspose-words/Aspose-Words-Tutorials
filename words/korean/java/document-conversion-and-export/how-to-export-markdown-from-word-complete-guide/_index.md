@@ -230,5 +230,3 @@ public class Main {
 행복한 코딩 되시고, 문서가 언제나 깔끔하고 이미지가 풍부하길 바랍니다!  
 
 ---  
-
-![Diagram illustrating how to export markdown from Word – the flow from DOCX to Markdown with images in a sub‑folder](https://example.com/placeholder.png "how to export markdown diagram")

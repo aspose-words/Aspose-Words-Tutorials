@@ -225,5 +225,3 @@ Callback จะใช้ค่า `args.Index` ซึ่งเป็นค่า
 ตอนนี้คุณมีโซลูชันครบวงจรที่มั่นคงสำหรับ **save docx as markdown**, **convert word to markdown**, และ **extract images from docx** ด้วย C# การใช้ `IResourceSavingCallback` ทำให้คุณควบคุมตำแหน่งที่รูปภาพแต่ละรูปจะถูกบันทึก, ทำให้ผลลัพธ์พร้อมใช้กับ static‑site generators, กระบวนการเอกสาร, หรือเวิร์กโฟลว์ใด ๆ ที่ใช้ Markdown ธรรมดา.
 
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองแปลงชุดไฟล์ DOCX ในลูป, หรือทดลองใช้ flag `ExportImagesAsBase64` เพื่อฝังรูปภาพโดยตรงใน Markdown – ทั้งสองทำได้เพียงไม่กี่บรรทัด หากคุณพบว่าคู่มือนี้เป็นประโยชน์ อย่าลังเลที่จะแบ่งปัน, ให้ดาวน์โหลด repository ที่คุณเก็บโค้ด snippet, หรือแสดงความคิดเห็นพร้อมการปรับแต่งของคุณเอง. Happy coding!
-
-![แผนภาพการทำงานแสดงกระบวนการ save docx as markdown](https://example.com/placeholder.png "workflow save docx as markdown")

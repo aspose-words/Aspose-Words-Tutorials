@@ -241,5 +241,3 @@ Nous avons montré **comment ajouter une ombre à une forme** dans un document W
 Prêt pour le prochain défi ? Essayez d’appliquer des couleurs différentes à chaque forme, ou combinez ombres et reflets pour un effet visuel plus riche. Vous pouvez également explorer la classe `ShapeStyle` d’Aspose.Words pour ajuster l’épaisseur des lignes, les motifs de remplissage ou la rotation 3‑D.  
 
 Si ce guide vous a été utile, partagez‑le avec vos collègues, ajoutez une étoile au dépôt Aspose.Words, ou laissez un commentaire avec vos propres expériences. Bon codage !  
-
-![Forme Word avec ombre bleue – exemple d’ajout d’ombre à une forme](https://example.com/images/shape-shadow.png "exemple d’ajout d’ombre à une forme")

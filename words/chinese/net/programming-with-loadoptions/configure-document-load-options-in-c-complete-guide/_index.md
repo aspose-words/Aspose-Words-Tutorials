@@ -243,8 +243,6 @@ Document loaded and saved to C:\Your\Path\output.pdf
 
 ## Visual Overview
 
-![展示配置文档加载选项流程的图示](https://example.com/images/load-options-flow.png "展示配置文档加载选项流程的图示")
-
 *该图示说明了流程：回调 → LoadOptions → Document 构造函数 → 警告处理。*
 
 ## 结论

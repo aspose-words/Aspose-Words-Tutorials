@@ -82,8 +82,6 @@ V tomto tutoriálu projdeme celý proces – od vytvoření tvaru po nastavení 
 
 ---
 
-![Java kód vytvářející tvar textového pole se stínem](https://example.com/images/shadow-textbox-java.png "Java kód vytvářející tvar textového pole se stínem")
-
 *(Image alt text: “Java kód vytvářející tvar textového pole se stínem” – includes primary keyword)*
 
 ## Krok 1: Nastavte svůj projekt a importujte závislosti

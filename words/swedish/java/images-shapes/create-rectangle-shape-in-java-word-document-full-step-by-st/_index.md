@@ -202,8 +202,6 @@ Byt bara ut `java.awt.Color.GRAY` mot någon `java.awt.Color` du föredrar, till
 
 ## Bildillustration
 
-![create rectangle shape i Java Word-dokument](https://example.com/images/rectangle-shadow.png)
-
 *Alt text:* **create rectangle shape** illustration som visar en cyan rektangel med en grå drop‑shadow i ett Word‑dokument.
 
 ## Sammanfattning & nästa steg

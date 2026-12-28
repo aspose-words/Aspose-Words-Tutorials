@@ -62,8 +62,6 @@ url: /ja/python/document-operations/recover-corrupted-word-document-with-aspose-
 
 以上です—追加の依存関係やマニアックなツールは不要です。準備はいいですか？さっそく始めましょう。
 
-![recover corrupted word document](https://example.com/images/recover-corrupted-word-document.png)
-
 ## 破損したWord文書の復元 – ステップバイステップガイド
 
 ### 1. Aspose.Words for Python のセットアップ

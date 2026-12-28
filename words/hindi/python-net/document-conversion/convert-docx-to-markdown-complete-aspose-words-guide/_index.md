@@ -210,8 +210,6 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 
 ---
 
-![docx को markdown में बदलने का फ्लोचार्ट](https://example.com/convert-docx-to-markdown.png "डायग्राम जो docx को markdown में बदलने की प्रक्रिया दिखाता है")
-
 *Image alt text:* *docx को markdown में बदलने का फ्लोचार्ट जो लोडिंग, ऑप्शन सेटिंग, और सेविंग स्टेप्स को दर्शाता है।*
 
 ---

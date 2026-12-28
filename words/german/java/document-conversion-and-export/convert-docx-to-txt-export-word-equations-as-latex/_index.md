@@ -217,8 +217,6 @@ Die Aufzählung `OfficeMathExportMode` bestimmt, wie Office‑Math‑Objekte exp
 
 ## Visuelle Übersicht
 
-![Beispiel für die Konvertierung von docx zu txt](https://example.com/images/convert-docx-to-txt.png "Beispiel für die Konvertierung von docx zu txt")
-
 [Beispiel für die Konvertierung von docx zu txt](https://example.com/images/convert-docx-to-txt.png "Beispiel für die Konvertierung von docx zu txt")
 
 *Alt‑Text:* “Beispiel für die Konvertierung von docx zu txt, das zeigt, wie eine Word‑Datei als Klartext mit LaTeX‑Gleichungen gespeichert wird”

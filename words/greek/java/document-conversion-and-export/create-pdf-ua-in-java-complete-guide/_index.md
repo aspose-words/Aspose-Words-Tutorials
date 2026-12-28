@@ -146,8 +146,6 @@ public class PdfUaGenerator {
 
 Η εκτέλεση του προγράμματος δημιουργεί το `ua‑compliant.pdf` στον φάκελο προορισμού. Ανοίξτε το στο Acrobat Reader και επαληθεύστε τη σημαία **PDF/UA‑1** κάτω από *File → Properties → Description*.
 
-![Create PDF UA example showing a compliant PDF opened in Acrobat Reader](https://example.com/images/create-pdf-ua.png "create pdf ua example")
-
 [Create PDF UA example showing a compliant PDF opened in Acrobat Reader](https://example.com/images/create-pdf-ua.png "create pdf ua example")
 
 ## Συχνές ερωτήσεις

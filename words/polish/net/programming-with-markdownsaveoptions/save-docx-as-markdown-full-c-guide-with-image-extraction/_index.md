@@ -132,8 +132,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 Możesz otworzyć Markdown w dowolnym przeglądarce (VS Code, GitHub lub generatorze stron statycznych) i powinieneś zobaczyć oryginalne obrazy wyświetlone dokładnie tam, gdzie znajdowały się w dokumencie Word.
 
-![Struktura folderów pokazująca folder Resources z wyodrębnionymi obrazami – zapisz docx jako markdown](https://example.com/placeholder.png "Struktura folderu dla wyodrębnionych obrazów – zapisz docx jako markdown")
-
 *Tekst alternatywny obrazu: „Struktura folderu dla wyodrębnionych obrazów – zapisz docx jako markdown” – spełnia wymóg alt obrazu dla głównego słowa kluczowego.*
 
 ## Pełny działający przykład (gotowy do kopiowania i wklejania)

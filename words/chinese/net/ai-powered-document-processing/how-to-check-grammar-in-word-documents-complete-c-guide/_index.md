@@ -31,8 +31,6 @@ Ever wondered **how to check grammar in Word documents** without opening the fil
 
 > **小贴士：** 如果你只需要标记问题而不在意可视化的“修订”视图，可以跳过修订步骤，直接读取 `GrammarSuggestion` 集合。但大多数人都喜欢 Word 那样的反馈循环——所以我们会覆盖它。
 
-![如何在带有修订的 Word 文档中检查语法](https://example.com/grammar-check-diagram.png "显示语法检查工作流的示意图 – 如何在 Word 文档中检查语法")
-
 ---
 
 ## 需要的环境

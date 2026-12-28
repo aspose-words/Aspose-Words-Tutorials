@@ -198,8 +198,6 @@ if __name__ == "__main__":
 
 Open `output.docx` and you should see the original shape now sporting a gentle gray shadow, offset slightly to the right and down. The effect mirrors what you get when you manually apply **apply shadow effect word** through the UI.
 
-![Shadowed shape example](https://example.com/shadowed_shape.png "Word shape with a soft shadow"){: .center-image width="600" alt="Screenshot showing a shape with a shadow in a Word document"}
-
 ## Applying Shadow Effect Word – Advanced Options
 
 If you need more control, Aspose.Words lets you tweak additional properties:

@@ -45,8 +45,6 @@ Keine ausgefallenen Build‑Tools oder externen Dienste sind erforderlich – nu
 
 Das war’s. Wenn Sie diese Komponenten bereits haben, lassen Sie uns loslegen.
 
-![Diagramm des Wiederherstellungs‑Workflows für eine DOCX‑Datei](https://example.com/recovery-diagram.png){: .img-responsive alt="Illustration zum Wiederherstellen von docx"}
-
 ## Wie man DOCX wiederherstellt – Schritt‑für‑Schritt‑Übersicht
 
 Im Folgenden finden Sie die grobe Roadmap, bevor wir uns ans Eingemachte machen:

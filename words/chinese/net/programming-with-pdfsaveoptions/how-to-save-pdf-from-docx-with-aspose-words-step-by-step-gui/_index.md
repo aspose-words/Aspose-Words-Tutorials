@@ -182,5 +182,3 @@ class Program
 准备好迎接下一个挑战了吗？尝试使用 `document.Save("output.html")` 导出为其他格式（如 HTML、EPUB），或实验 PDF/A 合规以实现长期归档。加载、配置选项、保存——这些原则在所有格式转换中都通用。
 
 祝编码愉快，愿你的 PDF 始终如你所愿！ 
-
-![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")

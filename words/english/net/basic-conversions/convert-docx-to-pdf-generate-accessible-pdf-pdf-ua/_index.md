@@ -39,8 +39,6 @@ No external tools, no messy post‑processing. By the end you’ll have a ready�
 
 ---
 
-![convert docx to pdf illustration](https://example.com/convert-docx-to-pdf.png "convert docx to pdf")
-
 ## Prerequisites
 
 | Requirement | Why it matters |

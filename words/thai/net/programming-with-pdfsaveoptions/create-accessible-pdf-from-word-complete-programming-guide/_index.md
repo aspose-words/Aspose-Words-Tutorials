@@ -276,8 +276,6 @@ namespace AccessiblePdfDemo
 
 มีคำถามหรือเจออุปสรรค? แสดงความคิดเห็นด้านล่าง, แล้วเราจะช่วยกันแก้ไข. Happy coding, และทำให้ PDF ของคุณเป็นมิตรกับทุกคน!
 
-![ตัวอย่างการสร้าง PDF ที่เข้าถึงได้](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 - [สร้าง PDF ที่เข้าถึงได้จาก Word – คู่มือเต็ม](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

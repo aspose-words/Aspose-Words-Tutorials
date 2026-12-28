@@ -184,5 +184,3 @@ Probrali jsme **jak uložit PDF** z DOCX souboru pomocí Aspose.Words, ukázali 
 Jste připraveni na další výzvu? Zkuste exportovat do jiných formátů (např. HTML, EPUB) pomocí `document.Save("output.html")` nebo experimentujte se shodou PDF/A pro dlouhodobé archivování. Stejné principy – načtení, konfigurace možností, uložení – platí všude.
 
 Šťastné kódování a ať vaše PDF vždy vypadají přesně tak, jak jste zamýšleli! 
-
-![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")

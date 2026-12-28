@@ -48,8 +48,6 @@ url: /zh-hant/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-su
 
 不需要外部工具，只需幾行程式碼與 Aspose.Words 函式庫。
 
-![說明字型替換的 save document pdf 流程圖](https://example.com/save-pdf-diagram.png "Save Document PDF 流程")
-
 ## 前置條件
 
 * .NET 6.0 或更新版本（程式碼亦可在 .NET Framework 4.7+ 上執行）。  

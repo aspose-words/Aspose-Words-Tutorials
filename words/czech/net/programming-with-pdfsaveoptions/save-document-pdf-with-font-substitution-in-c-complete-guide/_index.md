@@ -49,8 +49,6 @@ Nejprve načteme Word dokument, poté nakonfigurujeme **PdfSaveOptions**, aby se
 
 Žádné externí nástroje, jen několik řádků kódu a knihovna Aspose.Words.
 
-![Diagram illustrating the save document pdf process with font substitution](https://example.com/save-pdf-diagram.png "Save Document PDF Flow")
-
 ## Požadavky
 
 * .NET 6.0 nebo novější (kód také funguje na .NET Framework 4.7+).  

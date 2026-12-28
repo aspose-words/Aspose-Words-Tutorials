@@ -41,8 +41,6 @@ url: /el/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-u
 
 ---
 
-![convert docx to pdf illustration](https://example.com/convert-docx-to-pdf.png "convert docx to pdf")
-
 ## Προαπαιτούμενα
 
 | Απαίτηση | Γιατί είναι σημαντικό |

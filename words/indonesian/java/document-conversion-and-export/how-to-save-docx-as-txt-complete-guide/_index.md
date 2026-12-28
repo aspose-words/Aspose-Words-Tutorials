@@ -249,6 +249,4 @@ Siap untuk langkah berikutnya? Coba rangkaian rutin ini dengan layanan file‑wa
 
 ---
 
-![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
-
 *Teks alternatif gambar:* **Diagram yang menunjukkan cara menyimpan docx sebagai txt menggunakan Aspose.Words, menyoroti setiap langkah mulai dari memuat dokumen hingga mengekspor matematika sebagai MathML.**

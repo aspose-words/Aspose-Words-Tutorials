@@ -37,8 +37,6 @@ In deze gids leer je hoe je:
 
 De vereisten zijn minimaal: een recente .NET‑runtime (≥ .NET 6), het Aspose.Words‑NuGet‑pakket, en een Word‑document dat minstens één vergelijking bevat. Als je al vertrouwd bent met C# en Visual Studio of VS Code bij de hand hebt, ben je klaar om te starten.
 
-![Docx opslaan als txt met LaTeX‑vergelijkingen](https://example.com/image.png "Docx opslaan als txt met LaTeX‑vergelijkingen")
-
 ## Wat je nodig hebt
 
 | Item | Reden |

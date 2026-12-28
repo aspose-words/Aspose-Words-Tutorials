@@ -120,8 +120,6 @@ Detta kodsnutt hjälper dig att avgöra om den återställda filen uppfyller ett
 
 ## Visuell sammanfattning
 
-![Exempel på återställning av korrupt docx](https://example.com/images/recover-corrupted-docx.png "Återställning av korrupt docx")
-
 *Diagrammet ovan illustrerar flödet: install → configure → load → verify/save.*
 
 ## Vanliga fallgropar & hur du undviker dem

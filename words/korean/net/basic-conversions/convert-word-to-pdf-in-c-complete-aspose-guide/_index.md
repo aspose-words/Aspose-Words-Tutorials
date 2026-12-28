@@ -147,8 +147,6 @@ foreach (var file in wordFiles)
 
 ## 시각적 개요
 
-![convert word to pdf 예시 다이어그램](https://example.com/images/convert-word-to-pdf-diagram.png "Aspose.Words를 사용한 DOCX에서 PDF로 흐름을 보여주는 다이어그램")
-
 *Alt text: “convert word to pdf 예시 다이어그램: 로드‑프로세스‑저장 파이프라인을 설명합니다.”*
 
 ---

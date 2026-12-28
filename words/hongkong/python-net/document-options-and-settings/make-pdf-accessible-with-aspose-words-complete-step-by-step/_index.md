@@ -231,8 +231,6 @@ A: 當然可以。若自動標記不足，可使用 `pdf_save_options.custom_tag
 
 ---
 
-![使 PDF 可存取範例](https://example.com/images/make-pdf-accessible.png "使用 Aspose.Words 讓 PDF 可存取")
-
 *圖片顯示執行腳本後在 Adobe Acrobat 中的結構樹面板。*
 
 ---

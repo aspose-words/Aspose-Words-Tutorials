@@ -110,8 +110,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 När du öppnar *ShadowRectangle.docx* i Microsoft Word bör du se en 200 × 100‑punkts rektangel med en mörkgrå, lätt suddig, 30 % transparent skugga som är förskjuten tre punkter åt höger och ner. Effekten är subtil men ger djup till annars platta layouter.
 
-![Skapa rektangelform med skugga i Aspose.Words](https://example.com/placeholder-image.png "Skapa rektangelform med skugga i Aspose.Words")
-
 *Bild alt‑text:* **create rectangle shape with shadow in Aspose.Words** – bilden visar det färdiga dokumentet med den skuggade rektangeln.
 
 ## Vanliga variationer och kantfall

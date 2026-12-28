@@ -51,8 +51,6 @@ Először betöltünk egy Word dokumentumot, majd beállítjuk a **PdfSaveOption
 
 Nincs szükség külső eszközökre, csak néhány kódsorra és az Aspose.Words könyvtárra.
 
-![Diagram illustrating the save document pdf process with font substitution](https://example.com/save-pdf-diagram.png "Save Document PDF Flow")
-
 ## Előfeltételek
 
 * .NET 6.0 vagy újabb (a kód .NET Framework 4.7+‑on is működik).  

@@ -158,8 +158,6 @@ Bu değerleri bir slayt serisi oluşturuyorsanız hatta animasyonlu hâle getire
 
 `shadow_demo.pdf` dosyasını herhangi bir PDF görüntüleyicide açın. Köşegen aşağı‑sağa kaymış, yumuşak, yarı‑saydam siyah bir gölgeyle temiz bir dikdörtgen görmelisiniz. Gölge çok sert görünüyorsa, `opacity` değerini düşürün veya `blur`'ı artırın. Daha hafif bir his mi istiyorsunuz? Siyah yerine `aw.Color.gray` deneyin.
 
-![Şekle gölge ekleme örneği](https://example.com/shadow_demo.png "Şekle gölge ekleme örneği")
-
 *Görsel alt metni: “Şekle gölge ekleme örneği – Aspose.Words for Python kullanılarak oluşturulan dikdörtgen ve düşen gölge.”*
 
 ---

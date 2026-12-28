@@ -72,8 +72,6 @@ url: /el/net/basic-conversions/convert-docx-to-pdf-c-complete-step-by-step-guide
 
 Αυτό είναι όλο — χωρίς εγκατάσταση Office, χωρίς COM interop, μόνο απλό C#.
 
-![Διάγραμμα που δείχνει τη ροή μετατροπής DOCX σε PDF C# χρησιμοποιώντας το Aspose.Words](https://example.com/convert-docx-to-pdf-csharp.png "ροή εργασίας convert docx to pdf c#")
-
 *(alt text: διάγραμμα ροής convert docx to pdf c#)*
 
 ## Βήμα 1: Εγκατάσταση Aspose.Words μέσω NuGet

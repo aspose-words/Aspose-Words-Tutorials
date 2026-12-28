@@ -48,8 +48,6 @@ Word 문서를 로드한 뒤 **PdfSaveOptions** 를 구성해 소스 글꼴(예:
 
 외부 도구 없이 몇 줄의 코드와 Aspose.Words 라이브러리만 있으면 됩니다.
 
-![Diagram illustrating the save document pdf process with font substitution](https://example.com/save-pdf-diagram.png "Save Document PDF Flow")
-
 ## Prerequisites
 
 * .NET 6.0 이상 (코드는 .NET Framework 4.7+에서도 동작)

@@ -52,8 +52,6 @@ UI를 매번 열지 않고도 **draw rectangle word** 문서를 만들 수 있�
 
 > **Pro tip:** Aspose.Words는 .NET 6, .NET 7 및 .NET Framework 4.6+와 호환됩니다. 프로젝트에 맞는 런타임을 선택하세요.
 
-![draw rectangle word example](https://example.com/placeholder-image.png "draw rectangle word – grouped shapes in a Word file")
-
 ## draw rectangle word – 문서 설정
 
 먼저 **draw rectangle word**를 수행하려면 깨끗한 캔버스가 필요합니다. `Document` 클래스가 바로 그 캔버스이며, `DocumentBuilder`가 우리의 브러시 역할을 합니다.

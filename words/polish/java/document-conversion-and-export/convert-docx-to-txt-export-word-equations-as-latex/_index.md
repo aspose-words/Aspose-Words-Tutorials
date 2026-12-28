@@ -217,8 +217,6 @@ Wyliczenie `OfficeMathExportMode` określa, jak obiekty Office Math są eksporto
 
 ## Przegląd wizualny
 
-![przykład konwersji docx na txt](https://example.com/images/convert-docx-to-txt.png "przykład konwersji docx na txt")
-
 [przykład konwersji docx na txt](https://example.com/images/convert-docx-to-txt.png "przykład konwersji docx na txt")
 
 *Alt text:* „przykład konwersji docx na txt pokazujący zapis pliku Word jako zwykły tekst z równaniami LaTeX”

@@ -238,7 +238,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 ## Vizuální výsledek
 
 Níže je snímek obrazovky vygenerovaného PDF (plovoucí tvar vykreslený jako inline text).  
-![příklad výstupu aspose word do pdf](https://example.com/images/aspose-word-to-pdf-output.png)
 
 *Alt text obrázku obsahuje hlavní klíčové slovo, což splňuje SEO požadavky.*
 

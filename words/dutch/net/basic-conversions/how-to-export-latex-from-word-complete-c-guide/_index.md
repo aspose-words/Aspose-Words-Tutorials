@@ -173,8 +173,6 @@ Nu heb je **DOCX opgeslagen als TXT** voor elk bestand, en elk tekstbestand draa
 
 ## Visueel overzicht
 
-![how to export latex diagram](https://example.com/images/export-latex.png "how to export latex")
-
 *Het diagram toont de stroom: Word → Aspose.Words → TxtSaveOptions (LaTeX) → .txt‑output.*
 
 ## Veelgestelde vragen

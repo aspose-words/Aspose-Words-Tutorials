@@ -182,6 +182,4 @@ Bước tiếp theo? Hãy thử thay `PdfSaveOptions` bằng `ImageSaveOptions` 
 
 Chúc lập trình vui vẻ, và đừng ngần ngại để lại bình luận nếu gặp bất kỳ khó khăn nào! 
 
-![preview kết quả lưu docx thành pdf](https://example.com/images/save-docx-as-pdf.png "save docx as pdf")
-
 ---

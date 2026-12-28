@@ -37,8 +37,6 @@ url: /zh-hant/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-
 
 ---
 
-![使用 Aspose.Words 警告回呼偵測 Word 文件字型的方法](https://example.com/images/detect-fonts.png "如何偵測 Word 文件中的字型")
-
 ## 需求環境
 
 * **.NET 6.0** 或更新版本（此範例亦可在 .NET Framework 4.6+ 編譯）。  

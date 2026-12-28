@@ -60,8 +60,6 @@ url: /zh-hant/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-
 
 就這樣——不需要額外服務，也不需要複雜的設定檔。只要具備上述三項，你就可以跟著操作了。
 
-![載入字型範例圖示](https://example.com/how-to-load-fonts-diagram.png)
-
 *圖片說明：載入字型範例圖示*
 
 ## 步驟 1：建立 Load Options 並啟用自訂字型設定  

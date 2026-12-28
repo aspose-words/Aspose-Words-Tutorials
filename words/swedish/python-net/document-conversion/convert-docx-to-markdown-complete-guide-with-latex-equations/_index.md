@@ -217,8 +217,6 @@ Det här kodsnutten visar hur enkelt det är att **convert word with equations**
 
 ## Visuell översikt
 
-![Convert docx to markdown flow diagram](https://example.com/convert-docx-to-md.png "convert docx to markdown")
-
 *Alt text:* *Diagram som illustrerar processen att konvertera en DOCX‑fil till Markdown samtidigt som Word‑ekvationer exporteras till LaTeX.*
 
 Bilden (platshållare) visar den tre‑stegs pipeline: Load → Configure → Save. Den är en praktisk referens när du förklarar arbetsflödet för dina kollegor.

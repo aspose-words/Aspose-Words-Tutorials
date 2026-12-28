@@ -203,5 +203,3 @@ Kami baru saja menunjukkan cara **save document as pdf** menggunakan Aspose.Word
 Selanjutnya, Anda mungkin ingin menjelajahi fitur **aspose convert docx pdf** seperti kepatuhan PDF/A, tanda tangan digital, atau mengonversi beberapa dokumen secara paralel. Perpustakaan ini kaya—cobalah opsi lainnya untuk melihat apa yang cocok dengan alur kerja Anda.
 
 Memiliki skenario konversi yang rumit atau bug yang tidak dapat Anda atasi? Tinggalkan komentar, dan mari kita selesaikan bersama. Selamat coding, dan nikmati PDF baru Anda!  
-
-![save document as pdf workflow diagram](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")

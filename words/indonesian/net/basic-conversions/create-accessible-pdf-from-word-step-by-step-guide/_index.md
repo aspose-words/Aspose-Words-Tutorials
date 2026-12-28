@@ -159,8 +159,6 @@ namespace AccessiblePdfDemo
 
 **Menjalankan program** akan mencetak beberapa baris status dan menghasilkan `output.pdf`. Buka di pembaca PDF apa pun yang mendukung pemeriksaan aksesibilitas, dan Anda akan melihat dokumen telah ditandai dengan benar.
 
-![Create accessible PDF example](https://example.com/images/accessible-pdf.png "Screenshot showing a tagged PDF created with Aspose.Words – create accessible pdf")
-
 ## Kasus Tepi & Pertanyaan Umum  
 
 ### Bagaimana jika DOCX saya tidak memiliki teks alternatif untuk gambar?  

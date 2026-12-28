@@ -144,8 +144,6 @@ public class PdfUaGenerator {
 
 Running the program creates `ua‑compliant.pdf` in the target folder. Open it in Acrobat Reader and verify the **PDF/UA‑1** flag under *File → Properties → Description*.
 
-![สร้างตัวอย่าง PDF UA แสดง PDF ที่สอดคล้องเปิดใน Acrobat Reader](https://example.com/images/create-pdf-ua.png "สร้างตัวอย่าง PDF UA แสดง PDF ที่สอดคล้องเปิดใน Acrobat Reader")
-
 [สร้างตัวอย่าง PDF UA แสดง PDF ที่สอดคล้องเปิดใน Acrobat Reader](https://example.com/images/create-pdf-ua.png "สร้างตัวอย่าง PDF UA แสดง PDF ที่สอดคล้องเปิดใน Acrobat Reader")
 
 ## คำถามที่พบบ่อย

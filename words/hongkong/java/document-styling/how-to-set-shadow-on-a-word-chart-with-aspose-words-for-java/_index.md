@@ -173,8 +173,6 @@ Aspose.Words 在 `Chart` 類別中提供 `setShadow(boolean)` 方法。啟用陰
 * 圖表四周有細薄的灰色邊框。
 * 若您加入了切片分離步驟，切片會略為分開。
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="帶有陰影和灰色邊框的 Word 圖表"}
-
 ## 常見問題與邊緣情況處理
 
 ### 如果文件包含多個圖表，該怎麼辦？

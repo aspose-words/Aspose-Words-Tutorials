@@ -43,8 +43,6 @@ Aspose를 **사용하여** 방정식이 가득한 Word 파일을 깔끔한 Markd
 
 ## Aspose를 사용하여 DOCX를 Markdown으로 변환하는 방법
 
-![DOCX → Aspose.Words → LaTeX 수식이 포함된 Markdown으로 흐름을 보여주는 다이어그램](https://example.com/diagram.png "Aspose 사용 방법 다이어그램")
-
 전체적인 흐름은 간단합니다: **load**, **configure**, **save**. 각각을 자세히 살펴보겠습니다.
 
 ### 1. Install Aspose.Words for .NET

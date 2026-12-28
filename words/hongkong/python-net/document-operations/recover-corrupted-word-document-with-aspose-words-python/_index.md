@@ -61,8 +61,6 @@ url: /zh-hant/python/document-operations/recover-corrupted-word-document-with-as
 
 就這樣——不需要額外的相依套件，也不需要奇怪的工具。準備好了嗎？讓我們開始吧。
 
-![recover corrupted word document](https://example.com/images/recover-corrupted-word-document.png)
-
 ## 修復損毀的 Word 文件 – 步驟指南
 
 ### 1. 設定 Aspose.Words for Python

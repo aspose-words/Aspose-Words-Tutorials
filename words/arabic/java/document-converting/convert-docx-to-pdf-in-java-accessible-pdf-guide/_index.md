@@ -213,5 +213,3 @@ public class ConvertDocxToPdfAccessible {
 تذكر، جعل ملفات PDF قابلة للوصول ليس مهمة لمرة واحدة؛ إنها عادة ستدمجها في كل عملية تصدير. جرّبها، اكسر بعض ملفات PDF، وشاهد شفرتك تصبح أكثر شمولية.
 
 *برمجة سعيدة، واحرص على أن تكون ملفات PDF صديقة للجميع!* 
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

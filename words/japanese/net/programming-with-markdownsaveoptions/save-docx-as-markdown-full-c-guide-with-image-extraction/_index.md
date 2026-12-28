@@ -129,8 +129,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 任意の Markdown ビューア（VS Code、GitHub、または静的サイトジェネレーター）で開くと、Word 文書で表示されていた画像がそのまま表示されます。
 
-![Folder structure showing Resources folder with extracted images – save docx as markdown](https://example.com/placeholder.png "Folder structure for extracted images – save docx as markdown")
-
 *Image alt text: “Folder structure for extracted images – save docx as markdown” – satisfies the image alt requirement for the primary keyword.*
 
 ## Full Working Example (Copy‑Paste Ready)

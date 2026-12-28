@@ -229,8 +229,6 @@ Erscheinen keine Warnungen, hat Ihre **save word as pdf**‑Operation exakt dies
 
 ## Visuelle Zusammenfassung
 
-![Save Word as PDF Workflow-Diagramm](https://example.com/diagram.png "Save Word as PDF workflow")
-
 *Bildbeschreibung:* **save word as pdf** Workflow, der Laden, Warnsammlung und PDF‑Ausgabe zeigt.
 
 ## Häufige Fragen & Antworten

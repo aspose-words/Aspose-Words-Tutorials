@@ -156,8 +156,6 @@ license.set_license("Aspose.Words.lic")
 
 `shadow_demo.pdf` を任意の PDF ビューアで開きます。左下から右下へ斜めにオフセットされた、柔らかく半透明の黒い影が付いた長方形が表示されるはずです。影が強すぎる場合は `opacity` を下げるか `blur` を上げて調整してください。もっと明るい印象にしたい場合は、黒の代わりに `aw.Color.gray` を試してみましょう。
 
-![影付き図形の例](https://example.com/shadow_demo.png "影付き図形の例")
-
 *画像代替テキスト: 「影付き図形の例 – Aspose.Words for Python で作成したドロップシャドウ付き長方形」*
 
 ---

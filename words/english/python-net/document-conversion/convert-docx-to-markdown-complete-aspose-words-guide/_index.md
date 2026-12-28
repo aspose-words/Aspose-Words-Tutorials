@@ -210,8 +210,6 @@ Ready to take it further? Try converting tables, preserving footnotes, or integr
 
 ---
 
-![Convert docx to markdown flowchart](https://example.com/convert-docx-to-markdown.png "Diagram showing the convert docx to markdown process")
-
 *Image alt text:* *convert docx to markdown flowchart illustrating loading, option setting, and saving steps.*
 
 ---

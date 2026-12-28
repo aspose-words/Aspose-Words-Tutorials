@@ -136,8 +136,6 @@ Wenn Sie `CommandButtonDemo.docx` in Microsoft Word öffnen, sehen Sie einen **S
 
 ### Erwarteter Screenshot der Ausgabe
 
-![Button-Größe in einem Word-Dokument mit Java festlegen](https://example.com/images/set-button-size.png "Screenshot einer Word-Datei, in der die Button-Größe mit Aspose.Words für Java festgelegt wurde")
-
 *Alt-Text:* Button-Größe in einem Word-Dokument mit Java festlegen
 
 ## Schritt 5 (Optional): Weitere Steuerelemente hinzufügen oder den Button stylen

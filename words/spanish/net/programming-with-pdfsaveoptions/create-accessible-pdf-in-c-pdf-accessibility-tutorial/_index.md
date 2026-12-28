@@ -46,8 +46,6 @@ No se requiere experiencia previa en accesibilidad de PDF; solo necesitas un ent
 
 Si falta alguno de estos, detente ahora y configúralo; de lo contrario tendrás errores de compilación más adelante.
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 > *Consejo profesional:* La prueba gratuita de Aspose.PDF incluye la funcionalidad completa, por lo que puedes probar todo el flujo de trabajo antes de comprar una licencia.
 
 ## Paso 1 – Instalar Aspose.PDF vía NuGet

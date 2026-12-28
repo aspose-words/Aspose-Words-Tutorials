@@ -257,5 +257,3 @@ Nästa steg? Prova att byta ut `FontWarningHandler` mot en logger som skriver ti
 Har du frågor om ett särskilt kantfall – som att hantera OpenType‑funktioner eller krypterade DOCX‑filer? Lämna en kommentar nedan, och lycka till med kodandet!  
 
 ---
-
-![Skapa varningsåteruppringning diagram](https://example.com/images/create-warning-callback.png "Skapa varningsåteruppringning diagram")

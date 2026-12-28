@@ -82,8 +82,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Pourquoi c’est important :* Le drapeau `pdf_a1a_compliance` déclenche la création d’un PDF balisé. Les balises définissent l’ordre de lecture logique, associent les titres aux niveaux du plan et lient le texte alternatif aux images — des exigences fondamentales pour l’accessibilité de word à pdf.
 
-![export docx to pdf with accessibility](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="exporter docx en pdf avec accessibilité"}
-
 ## Enregistrer le document en tant que PDF accessible
 
 Avec les options configurées, vous pouvez enregistrer le document. Le fichier résultant sera un document conforme à PDF/A‑1a qui satisfait à la fois les spécifications PDF/A et PDF/UA.

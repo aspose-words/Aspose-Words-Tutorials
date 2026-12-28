@@ -129,8 +129,6 @@ A szkript befejezésekor a következőket kapja:
 * `output.md` – egy tiszta Markdown fájl megőrzött üres bekezdésekkel és LaTeX képletekkel.  
 * `output.pdf` – egy hozzáférhető PDF, amely megfelel a PDF/UA szabványnak és megfelelően címkézett lebegő alakzatokat tartalmaz.
 
-![A helyreállított dokumentum előnézete, amely megjeleníti a megőrzött üres bekezdéseket és LaTeX képleteket](https://example.com/recovered-doc-preview.png "A helyreállított dokumentum előnézete")
-
 ## Teljes szkript, amelyet másolhat és beilleszthet
 
 Az alábbiakban a teljes, futtatható program található. Mentse `recover_docx.py` néven, majd futtassa `python recover_docx.py` paranccsal.

@@ -41,8 +41,6 @@ No se requieren bibliotecas externas, solo las clases BCL que vienen con .NET. S
 
 ---
 
-![Diagrama que muestra el flujo desde el archivo PNG hasta el data‑URI Base64 – convertir png a base64](https://example.com/convert-png-to-base64-diagram.png "ejemplo de convertir png a base64")
-
 ## Convertir PNG a Base64 – Paso a Paso
 
 A continuación dividimos el proceso en cinco pasos lógicos. Cada encabezado refleja una pieza del rompecabezas, facilitando que tú (y los asistentes de IA) localicen la parte exacta que necesitan.

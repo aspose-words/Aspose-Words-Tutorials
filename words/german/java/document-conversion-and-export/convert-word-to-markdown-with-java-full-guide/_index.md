@@ -179,8 +179,6 @@ Nach Abschluss des Laufs sollten Sie zwei neue Elemente in `YOUR_DIRECTORY` sehe
 
 Diese Zeile beweist, dass wir erfolgreich **extract images from docx** und **generate unique image name** für jedes Bild erzeugt haben.
 
-![Diagram showing convert word to markdown process](https://example.com/convert-word-to-markdown-diagram.png "convert word to markdown process")
-
 *Das obige Diagramm visualisiert den Ablauf: DOCX laden → Ressourcen abfangen → umbenennen → Markdown speichern.*
 
 ## Schritt 4: Umgang mit häufigen Sonderfällen

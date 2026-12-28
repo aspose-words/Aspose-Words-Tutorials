@@ -62,8 +62,6 @@ En este tutorial recorreremos un ejemplo completo, listo para ejecutar, que mues
 
 Si ya los tienes, genial—¡vamos al grano!
 
-![salida de ejemplo de recuperación de docx](https://example.com/images/recover-corrupted-docx.png "Captura de pantalla de un docx recuperado exitosamente mostrado en Microsoft Word")
-
 ## recuperar docx corrupto – Modo de recuperación completa
 
 Lo primero que querrás probar es el **modo de recuperación completa**. Esto indica a Aspose.Words que sea indulgente: omitirá las partes ilegibles, reconstruirá el árbol interno del documento y devolverá un objeto `Document` con el que aún podrás trabajar.

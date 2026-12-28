@@ -44,8 +44,6 @@ Bu öğreticide **save Word as markdown** adımlarını tam olarak göstereceği
 
 ## Aspose Kullanarak DOCX'i Markdown'a Dönüştürme
 
-![Diagram showing the flow from DOCX → Aspose.Words → Markdown with LaTeX equations](https://example.com/diagram.png "how to use aspose diagram")
-
 Yüksek‑seviye görünüm basit: **load**, **configure**, **save**. Hadi adımlara bakalım.
 
 ### 1. Aspose.Words for .NET'i Kurun

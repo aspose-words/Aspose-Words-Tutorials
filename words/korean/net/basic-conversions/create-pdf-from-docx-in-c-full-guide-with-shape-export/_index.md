@@ -39,8 +39,6 @@ url: /ko/net/basic-conversions/create-pdf-from-docx-in-c-full-guide-with-shape-e
 
 추가적인 서드파티 도구는 필요하지 않습니다; Aspose.Words가 내부적으로 모든 무거운 작업을 처리합니다.
 
-![내보낸 도형을 보여주는 DOCX에서 PDF 생성 예시](https://example.com/images/create-pdf-from-docx.png "내보낸 도형을 보여주는 DOCX에서 PDF 생성 예시")
-
 ## Create PDF from DOCX – 단계 1: 원본 문서 로드
 
 먼저 Word 파일을 `Aspose.Words.Document` 객체에 로드합니다. 이는 파일을 메모리에서 열어 조작할 수 있게 하는 것입니다.

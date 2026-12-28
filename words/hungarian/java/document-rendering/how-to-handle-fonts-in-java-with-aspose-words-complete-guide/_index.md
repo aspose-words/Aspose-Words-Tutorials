@@ -48,8 +48,6 @@ Nem szükséges további keretrendszer – csak tiszta Java és az Aspose.Words 
 
 ---
 
-![Diagram showing how to handle fonts in Java with Aspose.Words](https://example.com/handle-fonts-diagram.png "betűtípus‑kezelési diagram")
-
 *Image alt text: betűtípus‑kezelési diagram*
 
 ---

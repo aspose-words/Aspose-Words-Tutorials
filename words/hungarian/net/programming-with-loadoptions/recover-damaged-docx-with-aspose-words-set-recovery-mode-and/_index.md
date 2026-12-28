@@ -212,5 +212,3 @@ Mi a következő lépés? Próbáld meg a kimeneti formátumot PDF‑re cseréln
 Boldog kódolást, és legyenek a dokumentumaid mindig készen állóak!  
 
 ---
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

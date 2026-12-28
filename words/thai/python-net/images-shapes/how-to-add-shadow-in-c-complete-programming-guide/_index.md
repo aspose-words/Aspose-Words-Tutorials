@@ -42,8 +42,6 @@ url: /th/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 
 แค่นั้น—ไม่มีไลบรารีเพิ่มเติม ไม่มีเวทมนตร์ มาเริ่มกันเลย
 
-![ตัวอย่างของรูปทรงที่มีเงาดำนุ่ม – วิธีเพิ่มเงา](https://example.com/placeholder-shadow.png "ตัวอย่างวิธีเพิ่มเงา")
-
 ## ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์และนำเข้า Namespaces
 
 ก่อนอื่น สร้างแอปคอนโซลใหม่ (หรือโปรเจกต์ C# ใด ๆ) แล้วเพิ่มแพคเกจ NuGet ของ Aspose.Words:

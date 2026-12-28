@@ -232,8 +232,6 @@ for filename in os.listdir(source_folder):
 
 ## Vizualizace
 
-![Diagram showing how to save Word as PDF using Aspose.Words – load → configure → save](https://example.com/diagram-save-word-pdf.png "How to save Word as PDF with Aspose.Words")
-
 *Alt text:* **Diagram ukazující, jak uložit Word jako PDF pomocí Aspose.Words, ilustrující kroky načtení, konfigurace a uložení.**
 
 ---

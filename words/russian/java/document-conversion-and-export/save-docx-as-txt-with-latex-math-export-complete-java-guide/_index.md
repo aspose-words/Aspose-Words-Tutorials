@@ -182,7 +182,6 @@ public class DocxToTxtConverter {
 
 > **Результат:** `Math.txt` появляется в той же папке и содержит как исходный текст, так и уравнения в формате LaTeX.
 
-![Resulting txt file after saving docx as txt with LaTeX math](https://example.com/images/math-txt-output.png "Resulting txt file after saving docx as txt with LaTeX math")
 *Текст альтернативы изображения:* **Полученный txt‑файл после сохранения docx как txt с LaTeX‑формулами**
 
 ---

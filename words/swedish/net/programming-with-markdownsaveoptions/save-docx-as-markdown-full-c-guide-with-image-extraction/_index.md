@@ -131,8 +131,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 Du kan öppna Markdown‑filen i vilken visare som helst (VS Code, GitHub eller en statisk webbplatsgenerator) och du bör se de ursprungliga bilderna renderade exakt där de förekom i Word‑dokumentet.
 
-![Mappstruktur som visar Resources‑mapp med extraherade bilder – spara docx som markdown](https://example.com/placeholder.png "Mappstruktur för extraherade bilder – spara docx som markdown")
-
 *Bildens alt‑text: “Mappstruktur för extraherade bilder – spara docx som markdown” – uppfyller alt‑kravet för huvudnyckelordet.*
 
 ## Fullt fungerande exempel (klart att kopiera och klistra in)

@@ -62,8 +62,6 @@ url: /ru/net/ai-powered-document-processing/local-llm-tutorial-how-to-call-a-loc
 
 > **Что вы получите:** полную, исполняемую программу, понятное объяснение каждого шага и советы по масштабированию решения для больших документов или разных поставщиков LLM.
 
-![local llm tutorial diagram](https://example.com/local-llm-tutorial-diagram.png "Diagram illustrating the flow of the local llm tutorial")
-
 ## Предварительные требования
 
 - .NET 6.0 SDK или новее (можете скачать с сайта Microsoft)

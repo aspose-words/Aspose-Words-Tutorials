@@ -28,8 +28,6 @@ url: /zh/net/basic-conversions/how-to-export-latex-from-docx-convert-to-txt/
 
 > **技巧提示：** 同样的方法适用于 .NET 6+ 和 .NET Framework 4.7+。只需确保已引用最新的 Aspose.Words NuGet 包。
 
-![从 DOCX 导出 LaTeX 示例](https://example.com/images/export-latex-docx.png "从 DOCX 导出 LaTeX")
-
 ## 你将学到的内容
 
 - 以编程方式加载 *.docx* 文件。  

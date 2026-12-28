@@ -227,8 +227,6 @@ class FullDemo
 
 ## ビジュアルサマリー
 
-![Save Word as PDF workflow diagram](https://example.com/diagram.png "Save Word as PDF workflow")
-
 *画像代替テキスト:* **save word as pdf** ワークフロー（ロード、警告収集、PDF 出力）を示す図。
 
 ## よくある質問 & 回答

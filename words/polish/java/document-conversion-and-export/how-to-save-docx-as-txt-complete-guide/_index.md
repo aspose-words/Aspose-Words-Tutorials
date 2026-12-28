@@ -248,6 +248,4 @@ Masz teraz solidną, gotową do produkcji odpowiedź na pytanie **jak zapisać d
 
 Gotowy na kolejny krok? Spróbuj połączyć tę procedurę z usługą monitorującą pliki, aby automatycznie przekształcać przychodzące raporty Word w przeszukiwalne archiwa `.txt`, lub podać MathML do renderera internetowego w celu podglądu równań na żywo. Nie ma granic, gdy opanujesz podstawy **zapisywania dokumentu jako txt** z Aspose.Words.
 
-![Diagram jak zapisać docx jako txt](https://example.com/placeholder.png "Diagram ilustrujący przepływ zapisywania docx jako txt")
-
 *Image alt text:* **Diagram pokazujący, jak zapisać docx jako txt przy użyciu Aspose.Words, podkreślający każdy krok od załadowania dokumentu po eksportowanie równań jako MathML.**

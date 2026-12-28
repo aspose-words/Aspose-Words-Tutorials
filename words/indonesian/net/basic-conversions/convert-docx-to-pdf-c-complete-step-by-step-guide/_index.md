@@ -72,8 +72,6 @@ Berikut faktanya: dengan perpustakaan yang tepat Anda dapat melakukan konversi d
 
 Itu saja—tanpa instalasi Office, tanpa COM interop, hanya C# biasa.
 
-![Diagram yang menunjukkan alur mengonversi DOCX ke PDF C# menggunakan Aspose.Words](https://example.com/convert-docx-to-pdf-csharp.png "convert docx to pdf c# workflow")
-
 *(teks alt: convert docx to pdf c# workflow diagram)*
 
 ## Langkah 1: Instal Aspose.Words via NuGet

@@ -194,8 +194,6 @@ Je kunt de vorm direct aan een `Run` of aan een `Story` toevoegen. Voor precieze
 
 ## Visueel resultaat
 
-![Rectangle shape with gray shadow in a Word document – add shadow word example](https://example.com/placeholder-image.png "add shadow word voorbeeld")
-
 *Afbeeldings‑alt‑tekst bevat het secundaire zoekwoord **add shadow word** om SEO‑vereisten te vervullen.*
 
 ---

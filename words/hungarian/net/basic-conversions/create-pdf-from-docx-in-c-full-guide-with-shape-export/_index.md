@@ -41,8 +41,6 @@ Mindent lefedünk, amire szükséged lesz: előkövetelmények, lépésről‑l�
 
 Nem szükséges további harmadik féltől származó eszköz; az Aspose.Words belülről végzi a nehéz munkát.
 
-![PDF létrehozása DOCX-ből példa az exportált alakzatokkal](https://example.com/images/create-pdf-from-docx.png "PDF létrehozása DOCX-ből példa az exportált alakzatokkal")
-
 ## PDF létrehozása DOCX‑ből – 1. lépés: Forrásdokumentum betöltése
 
 Az első lépés a Word fájl betöltése egy `Aspose.Words.Document` objektumba. Ezt úgy képzelheted el, mintha a fájlt a memóriában nyitnád meg, hogy manipulálni tudd.

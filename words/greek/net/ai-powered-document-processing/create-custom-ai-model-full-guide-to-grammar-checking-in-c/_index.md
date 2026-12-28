@@ -76,8 +76,6 @@ url: /el/net/ai-powered-document-processing/create-custom-ai-model-full-guide-to
 
 ---
 
-![Diagram illustrating how to create custom AI model, load a DOCX file, run grammar check and view results](https://example.com/ai-grammar-workflow.png "Create custom AI model workflow diagram")
-
 *Alt text: Διάγραμμα που δείχνει πώς να δημιουργήσετε προσαρμοσμένο μοντέλο AI και να εκτελέσετε έλεγχο γραμματικής σε ένα έγγραφο Word.*
 
 ---

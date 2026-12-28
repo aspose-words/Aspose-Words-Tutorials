@@ -173,8 +173,6 @@ Nu har du **sparat DOCX som TXT** för varje fil, och varje textfil innehåller 
 
 ## Visuell översikt
 
-![diagram för hur man exporterar latex](https://example.com/images/export-latex.png "hur man exporterar latex")
-
 *Diagrammet visar flödet: Word → Aspose.Words → TxtSaveOptions (LaTeX) → .txt‑output.*
 
 ## Vanliga frågor

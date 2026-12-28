@@ -62,8 +62,6 @@ Recorreremos cada línea de código, explicaremos por qué cada pieza es importa
 
 > **Lo que obtendrás:** un programa completo y ejecutable, una explicación clara de cada paso, y consejos para escalar la solución a documentos más grandes o diferentes proveedores de LLM.
 
-![local llm tutorial diagram](https://example.com/local-llm-tutorial-diagram.png "Diagram illustrating the flow of the local llm tutorial")
-
 ## Requisitos Previos
 
 Antes de sumergirnos, asegúrate de tener:

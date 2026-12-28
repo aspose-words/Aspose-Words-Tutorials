@@ -77,8 +77,6 @@ Bạn sẽ cần ba thứ trước khi bắt đầu: .NET 6.0 (hoặc mới h�
 - Một mẫu `input.docx` có văn bản thường **và** ít nhất một công thức Office Math
 - IDE bạn ưa thích (Visual Studio, Rider, VS Code, v.v.)
 
-![Ví dụ chuyển đổi docx sang markdown](https://example.com/convert-docx-to-markdown.png "Ví dụ chuyển đổi docx sang markdown")
-
 *Văn bản thay thế hình ảnh: "Ví dụ chuyển đổi docx sang markdown hiển thị mã và tệp đầu ra"*  
 
 ## Bước 1: Tải tệp DOCX

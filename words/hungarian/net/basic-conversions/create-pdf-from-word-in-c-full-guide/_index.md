@@ -45,8 +45,6 @@ Ebben az útmutatóban végigvezetünk a Word dokumentum PDF‑re konvertálás�
 
 Más könyvtárak nem szükségesek.
 
-![PDF létrehozása Wordből példa](https://example.com/images/create-pdf-from-word.png "PDF létrehozása Wordből az Aspose.Words használatával")
-
 ## 1. lépés – A forrás Word dokumentum betöltése
 
 Mielőtt **docx‑et pdf‑re konvertálhatnál**, be kell töltened a Word fájlt a memóriába. A `Document` osztály képviseli a teljes `.docx`-et, és teljes hozzáférést biztosít a tartalmához, stílusaihoz és elrendezéséhez.

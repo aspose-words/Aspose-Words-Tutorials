@@ -69,8 +69,6 @@ url: /hi/java/document-rendering/find-missing-fonts-in-java-with-aspose-words-co
 
 बस इतना ही। कोई अतिरिक्त लाइब्रेरी नहीं, कोई जटिल कॉन्फ़िगरेशन नहीं, सिर्फ साधारण Java और Aspose।
 
-![Find missing fonts diagram](https://example.com/find-missing-fonts.png "Find missing fonts diagram")
-
 *ऊपर की छवि प्रवाह को दर्शाती है: लोड → डायग्नोस्टिक्स → चेतावनियाँ → आउटपुट।*
 
 ## चरण 1: LoadOptions तैयार करें और दस्तावेज़ फ़ॉर्मेट निर्दिष्ट करें

@@ -161,8 +161,6 @@ Son olarak belgeyi diske yazıyoruz. Dosyayı Microsoft Word'de açtığınızda
 
 `output.docx` dosyasını açtığınızda, içinde resim bulunan bir dikdörtgen göreceksiniz. Şekle tıkladığınızda hem dikdörtgen hem de resim seçilir çünkü **gruplandırılmıştır**.
 
-![Word'de grup şekilleri örneği](https://example.com/images/group-shapes-word.png "Word'de grup şekilleri örneği")
-
 *Resim alt metni:* *Word'de grup şekilleri örneği* – bir grup dikdörtgen ve resim gösteren bir Word belgesi.
 
 ---

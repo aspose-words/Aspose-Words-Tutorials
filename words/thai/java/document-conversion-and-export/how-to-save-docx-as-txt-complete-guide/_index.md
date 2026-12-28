@@ -247,6 +247,4 @@ class Program
 
 ---
 
-![Diagram showing how to save docx as txt using Aspose.Words, highlighting each step from loading the document to exporting math as MathML](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
-
 *ข้อความแทนภาพ:* **แผนภาพแสดงวิธีบันทึก docx เป็น txt ด้วย Aspose.Words, เน้นแต่ละขั้นตอนตั้งแต่การโหลดเอกสารจนถึงการส่งออกสมการเป็น MathML**  

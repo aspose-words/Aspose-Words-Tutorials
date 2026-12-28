@@ -163,8 +163,6 @@ Son olarak, çalışma kitabını bir dosyaya yazarak grafikleri Excel'de veya u
 
 ---
 
-![Java kodu ile doughnut grafiği oluşturma ve pie grafiği ekleme](https://example.com/images/doughnut-pie-java.png "Java'da doughnut grafiği örneği oluşturma")
-
 *Görsel, her iki grafiğin yan yana olduğu son çalışma kitabı düzenini göstermektedir.*
 
 ---

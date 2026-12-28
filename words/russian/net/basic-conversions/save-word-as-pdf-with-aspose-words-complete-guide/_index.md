@@ -229,8 +229,6 @@ class FullDemo
 
 ## Визуальное резюме
 
-![Save Word as PDF workflow diagram](https://example.com/diagram.png "Save Word as PDF workflow")
-
 *Текст альтернативы изображения:* **save word as pdf** workflow, показывающий загрузку, сбор предупреждений и вывод PDF.
 
 ## Часто задаваемые вопросы

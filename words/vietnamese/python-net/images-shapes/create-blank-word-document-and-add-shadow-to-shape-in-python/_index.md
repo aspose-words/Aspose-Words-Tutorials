@@ -134,8 +134,6 @@ print(f"Document saved to {output_path}")
 
 Khi mở *ShadowShape.docx*, bạn sẽ thấy một trang trống chứa một hình chữ nhật với bóng mềm, bán trong suốt, dịch 5 pt theo cả hai hướng.
 
-![Kết quả của việc tạo tài liệu Word trống với một hình dạng có hiệu ứng bóng](https://example.com/placeholder-image.png){: .center-image alt="Kết quả của việc tạo tài liệu Word trống với một hình dạng có hiệu ứng bóng"}
-
 *Hình ảnh trên hiển thị kết quả cuối cùng: một hình chữ nhật với bóng đã được áp dụng và hiển thị rõ ràng.*
 
 ## Ví dụ đầy đủ có thể chạy

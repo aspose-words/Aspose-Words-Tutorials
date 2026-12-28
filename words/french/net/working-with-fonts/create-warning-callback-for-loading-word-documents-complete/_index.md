@@ -258,5 +258,3 @@ Prochaines étapes ? Essayez de remplacer le `FontWarningHandler` par un logge
 Des questions sur un cas particulier — par exemple la gestion des fonctionnalités OpenType ou des fichiers DOCX chiffrés ? Laissez un commentaire ci‑dessous, et bon codage !  
 
 ---
-
-![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")

@@ -63,8 +63,6 @@ V tomto tutoriálu projdeme kompletním, připraveným příkladem, který ukazu
 
 To je vše—žádné další služby, žádné nejasné konfigurační soubory. Pokud máte tyto tři položky, můžete pokračovat.
 
-![diagram příkladu načítání písem](https://example.com/how-to-load-fonts-diagram.png)
-
 *Text obrázku: diagram příkladu načítání písem*
 
 ## Krok 1: Vytvořit Load Options a povolit vlastní nastavení písma  

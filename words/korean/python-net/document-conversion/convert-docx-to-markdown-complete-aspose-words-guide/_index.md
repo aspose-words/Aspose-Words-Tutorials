@@ -206,8 +206,6 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 
 ---
 
-![docx를 markdown으로 변환 흐름도](https://example.com/convert-docx-to-markdown.png "docx를 markdown으로 변환하는 과정을 보여주는 다이어그램")
-
 *이미지 대체 텍스트:* *로드, 옵션 설정 및 저장 단계를 보여주는 docx를 markdown으로 변환 흐름도.*
 
 ---

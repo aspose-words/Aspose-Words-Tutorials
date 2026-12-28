@@ -186,5 +186,3 @@ Kami telah membahas **cara menyimpan PDF** dari file DOCX menggunakan Aspose.Wor
 Siap untuk tantangan berikutnya? Cobalah mengekspor ke format lain (mis., HTML, EPUB) dengan `document.Save("output.html")`, atau bereksperimen dengan kepatuhan PDF/A untuk pengarsipan jangka panjang. Prinsip yang sama—muat, konfigurasikan opsi, simpan—berlaku di semua kasus.
 
 Selamat coding, dan semoga PDF Anda selalu terlihat persis seperti yang Anda inginkan!
-
-![Diagram yang menggambarkan bagaimana file DOCX dimuat, opsi diterapkan, dan PDF dihasilkan – cara menyimpan pdf](https://example.com/images/how-to-save-pdf-diagram.png "diagram cara menyimpan pdf")

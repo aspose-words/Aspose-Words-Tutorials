@@ -193,6 +193,4 @@ Vous avez d’autres questions sur *comment exporter les formules* depuis d’au
 
 ---
 
-![Enregistrement d'un document Word au format TXT avec exportation des formules LaTeX](https://example.com/images/save-doc-txt-latex.png "Image montrant le fichier output.txt avec des équations LaTeX après conversion – enregistrer le document au format txt")
-
 ---

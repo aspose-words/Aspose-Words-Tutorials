@@ -134,8 +134,6 @@ print(f"Document saved to {output_path}")
 
 Wanneer je *ShadowShape.docx* opent, zie je een lege pagina met een rechthoek en een zachte, half‑transparante schaduw die 5 pt in beide richtingen is verschoven.
 
-![Resultaat van het maken van een leeg Word-document met een vorm met een schaduweffect](https://example.com/placeholder-image.png){: .center-image alt="Resultaat van het maken van een leeg Word-document met een vorm met een schaduweffect"}
-
 *De bovenstaande afbeelding toont de uiteindelijke output: een rechthoekige vorm met een zichtbare schaduw toegepast.*
 
 ## Volledig uitvoerbaar voorbeeld

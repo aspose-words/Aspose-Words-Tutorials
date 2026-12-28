@@ -197,6 +197,4 @@ public class DocxToPdfConverter {
 
 Καλό κώδικα, και μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε κάποιο πρόβλημα! 
 
-![προεπισκόπηση εξόδου αποθήκευσης docx ως pdf](https://example.com/images/save-docx-as-pdf.png "αποθήκευση docx ως pdf")
-
 ---

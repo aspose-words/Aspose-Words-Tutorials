@@ -161,8 +161,6 @@ public class GroupShapesExample {
 
 जब आप `output.docx` खोलेंगे, तो आपको आयत के अंदर चित्र दिखेगा। शैप पर क्लिक करने से आयत और चित्र दोनों चयनित हो जाते हैं क्योंकि वे **ग्रुपेड** हैं।
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *चित्र वैकल्पिक पाठ:* *group shapes in word example* – एक Word दस्तावेज़ जिसमें ग्रुपेड आयत और चित्र दिखाया गया है।
 
 ---

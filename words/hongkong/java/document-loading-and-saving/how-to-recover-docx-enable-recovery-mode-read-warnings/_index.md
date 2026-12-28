@@ -40,8 +40,6 @@ url: /zh-hant/java/document-loading-and-saving/how-to-recover-docx-enable-recove
 
 就這樣。如果你已經備妥上述項目，讓我們開始吧。
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="如何恢復 docx 插圖"}
-
 ## 如何恢復 DOCX – 步驟概覽
 
 以下是在動手之前的高階路線圖：

@@ -162,8 +162,6 @@ Végül a dokumentumot lemezre írjuk. A fájl megnyitása a Microsoft Wordben a
 
 Amikor megnyitja a `output.docx` fájlt, egy téglalapot fog látni a benne lévő képpel. A forma kattintásával mind a téglalap, mind a kép ki lesz jelölve, mivel **csoportosítva** vannak.
 
-![csoportosított formák Word példája](https://example.com/images/group-shapes-word.png "csoportosított formák Word példája")
-
 *Kép alternatív szövege:* *csoportosított formák Word példája* – egy Word-dokumentum, amely egy csoportosított téglalapot és képet mutat.
 
 ---

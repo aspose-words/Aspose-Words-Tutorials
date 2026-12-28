@@ -48,8 +48,6 @@ dotnet add package Aspose.Words
 
 這行指令會下載最新的穩定版（截至 2026 年 3 月，版本 23.12）。  
 
-![如何建立 PDF 範例](https://example.com/placeholder-image.png "如何建立 PDF 範例")
-
 *Alt text: “如何建立 PDF 範例”*  
 
 （此圖僅為佔位圖 – 若發佈時請換成自己的螢幕截圖。）

@@ -300,8 +300,6 @@ A: `options.save_mode = aw.saving.PdfSaveMode.PDF_A_2B`를 사용하세요. Aspo
 
 행복한 코딩 되시고, 몇 줄의 Python 코드만으로 Word 파일을 PDF로 변환하는 간편함을 만끽하세요! 
 
-![save docx as pdf illustration](https://example.com/images/save-docx-as-pdf.png "Illustration showing the save docx as pdf process")
-
 ---
 
 ## 다음에 배울 내용은?

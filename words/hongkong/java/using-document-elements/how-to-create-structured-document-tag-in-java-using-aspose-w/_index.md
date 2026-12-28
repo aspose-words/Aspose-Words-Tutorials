@@ -146,8 +146,6 @@ System.out.println("Document saved to: " + outputPath);
 * 文字 *Content inside the tag.* 顯示在控制項內部。
 * 當啟用 **Developer → Design Mode** 時，控制項會被突顯。
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="示意圖：Word 檔案中插入的純文字結構化文件標記"}
-
 若控制項未出現，請再次確認您已在寫入任何內容 **之前** 呼叫 `insertStructuredDocumentTag`。Builder 的游標必須位於標記內部才能加入文字。
 
 ## 完整可執行範例

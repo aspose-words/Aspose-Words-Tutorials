@@ -71,8 +71,6 @@ Bevor wir loslegen, stellen Sie sicher, dass Sie Folgendes haben:
 
 Das war’s – keine zusätzlichen Bibliotheken, keine schweren Abhängigkeiten.  
 
-![Diagramm, das den Workflow zum Speichern von docx als txt mit LaTeX‑Gleichungsexport veranschaulicht](https://example.com/images/save-docx-as-txt-workflow.png "Workflow zum Speichern von docx als txt")
-
 *Bildbeschreibung: Workflow zum Speichern von docx als txt, der die Konvertierungsschritte zeigt*
 
 ## Schritt 1: Word‑Dokument laden – Vorbereitung zum Speichern von docx als txt

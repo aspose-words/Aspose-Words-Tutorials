@@ -149,8 +149,6 @@ public class PdfUaGenerator {
 
 प्रोग्राम चलाने से लक्ष्य फ़ोल्डर में `ua‑compliant.pdf` बनता है। इसे Acrobat Reader में खोलें और *File → Properties → Description* के तहत **PDF/UA‑1** फ़्लैग की पुष्टि करें।
 
-![एक अनुपालन PDF को Acrobat Reader में खोलते हुए दिखाने वाला PDF UA उदाहरण](https://example.com/images/create-pdf-ua.png "pdf ua उदाहरण बनाएं")
-
 [एक अनुपालन PDF को Acrobat Reader में खोलते हुए दिखाने वाला PDF UA उदाहरण](https://example.com/images/create-pdf-ua.png "pdf ua उदाहरण बनाएं")
 
 ## अक्सर पूछे जाने वाले प्रश्न

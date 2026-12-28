@@ -51,8 +51,6 @@ If you already have a Java project, just add the Maven coordinate:
 
 No fancy setup beyond that—just a plain `public static void main` method will do.
 
-![사각형 도형 예시](https://example.com/rectangle-shadow.png "Word에서 그림자와 함께 사각형 도형 만들기")
-
 *Image alt text: 사각형 도형 예시가 시안 사각형과 회색 그림자를 보여줍니다.*
 
 ## Step 1 – Create a New Word Document

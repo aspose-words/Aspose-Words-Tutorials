@@ -188,8 +188,6 @@ public class MathToLatexMarkdown {
 
 ## 예상 출력 스냅샷
 
-![LaTeX 수식이 포함된 워드 파일을 마크다운으로 저장한 출력](https://example.com/images/markdown-latex-output.png "LaTeX 수식이 포함된 워드 파일을 마크다운으로 저장한 출력")
-
 *이미지는 생성된 마크다운의 일부를 보여주며, 수식 `\int_{a}^{b} f(x)\,dx` 가 `$$` 로 감싸져 있음을 나타냅니다.*
 
 ## 결론

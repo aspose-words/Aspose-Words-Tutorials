@@ -211,5 +211,3 @@ Anda kini memiliki solusi menyeluruh end‑to‑end yang **convert docx to txt**
 Siap untuk tantangan berikutnya? Cobalah memberi file `.txt` yang dihasilkan ke generator situs statis, atau alirkan langsung ke kompiler LaTeX untuk pembuatan laporan otomatis. Kemungkinannya tak terbatas, dan kode yang baru Anda pelajari dapat diskalakan dengan baik.
 
 Jika Anda menemui kendala atau memiliki ide untuk peningkatan lebih lanjut, tinggalkan komentar di bawah. Selamat coding! 
-
-![contoh mengonversi docx ke txt](https://example.com/images/convert-docx-to-txt.png "contoh mengonversi docx ke txt")

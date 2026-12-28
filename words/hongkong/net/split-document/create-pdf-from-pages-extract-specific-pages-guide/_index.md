@@ -42,8 +42,6 @@ url: /zh-hant/net/split-document/create-pdf-from-pages-extract-specific-pages-gu
 
 > **專業提示：** 若使用商業函式庫，請確保在呼叫任何 API 前已設定授權，否則輸出檔會出現浮水印。
 
-![顯示來源文件、頁面範圍選擇與產生的 PDF 圖示 – 從頁面建立 PDF](https://example.com/images/create-pdf-from-pages-diagram.png "從頁面建立 PDF 圖示")
-
 ## 從頁面建立 PDF – 步驟式提取
 
 以下是完整程式碼。您可以將其複製貼上到 Console 應用程式，按 **F5**，即可在輸出資料夾看到全新的 `extracted.pdf`。

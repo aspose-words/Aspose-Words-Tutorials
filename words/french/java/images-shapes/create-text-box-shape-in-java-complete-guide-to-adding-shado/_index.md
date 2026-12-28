@@ -81,8 +81,6 @@ Dans ce tutoriel, nous parcourrons l’ensemble du processus—de la création d
 
 > **Astuce :** Si vous n’avez pas encore installé Aspose.Words, récupérez le dernier JAR depuis le dépôt officiel Maven—ce tutoriel cible la version 23.12, qui prend en charge toutes les API liées aux ombres que nous utiliserons.
 
-![Code Java créant une forme de zone de texte avec ombre](https://example.com/images/shadow-textbox-java.png "Code Java créant une forme de zone de texte avec ombre")
-
 *(Texte alternatif de l’image : « Java code creating text box shape with shadow » – comprend le mot‑clé principal)*
 
 ## Étape 1 : Configurer votre projet et importer les dépendances

@@ -44,8 +44,6 @@ Ha már valaha is egy lapos téglalapra néztél, és azt gondoltad: „kellene 
 
 Ennyi – nincs extra könyvtár, nincs varázslat. Merüljünk bele.
 
-![Példa egy formára lágy fekete árnyékkal – hogyan adjunk árnyékot](https://example.com/placeholder-shadow.png "hogyan adjunk árnyékot példa")
-
 ## 1. lépés: A projekt beállítása és a névterek importálása
 
 Először hozz létre egy új konzolalkalmazást (vagy bármilyen C# projektet), és add hozzá az Aspose.Words NuGet csomagot:

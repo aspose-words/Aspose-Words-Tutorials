@@ -53,7 +53,6 @@ url: /ja/java/ai-machine-learning-integration/build-grammar-checker-java-complet
 ---
 
 ## Diagram of the Workflow
-![ビルド文法チェッカー Java ワークフローの図 – Word ドキュメントの読み込み、カスタムモデルプロバイダーへのテキスト渡し、文法問題の報告](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

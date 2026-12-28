@@ -187,5 +187,3 @@ Recovered file saved to: C:\Docs\output_recovered.docx
 祝编码愉快，愿你的文档始终保持可用！  
 
 ---
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

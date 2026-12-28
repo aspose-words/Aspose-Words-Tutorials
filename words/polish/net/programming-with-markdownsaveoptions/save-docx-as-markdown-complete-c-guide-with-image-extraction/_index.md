@@ -232,5 +232,3 @@ Masz teraz solidne, kompleksowe rozwiązanie do **save docx as markdown**, **con
 Gotowy na kolejny krok? Spróbuj konwertować partię plików DOCX w pętli lub poeksperymentuj z flagą `ExportImagesAsBase64`, aby osadzić obrazy bezpośrednio w Markdown – oba rozwiązania są tylko kilka linii kodu od Ciebie.  
 
 Jeśli ten przewodnik okazał się pomocny, śmiało udostępnij go, dodaj gwiazdkę do repozytorium, w którym przechowujesz swoje fragmenty kodu, lub zostaw komentarz z własnymi modyfikacjami. Szczęśliwego kodowania!
-
-![Diagram przepływu pokazujący proces zapisywania docx jako markdown](https://example.com/placeholder.png "przepływ zapisywania docx jako markdown")

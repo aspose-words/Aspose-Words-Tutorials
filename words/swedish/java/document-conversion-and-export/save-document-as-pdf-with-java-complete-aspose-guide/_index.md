@@ -202,5 +202,3 @@ Vi har just visat dig hur du **save document as pdf** med Aspose.Words för Java
 Nästa steg kan vara att utforska **aspose convert docx pdf**‑funktioner som PDF/A‑kompatibilitet, digitala signaturer eller konvertering av flera dokument parallellt. Biblioteket är omfattande—experimentera med dess andra alternativ för att se vad som passar ditt arbetsflöde.
 
 Har du ett knepigt konverteringsscenario eller en bugg du inte kan lösa? Lämna en kommentar, så felsöker vi tillsammans. Lycka till med kodandet, och njut av dina nyskapade PDF‑filer!  
-
-![save document as pdf workflow diagram](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")

@@ -229,5 +229,3 @@ Volgende stappen? Probeer de gegenereerde markdown te voeden aan een static‑si
 Veel succes met converteren, en laat gerust een reactie achter als je ergens tegenaan loopt! 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

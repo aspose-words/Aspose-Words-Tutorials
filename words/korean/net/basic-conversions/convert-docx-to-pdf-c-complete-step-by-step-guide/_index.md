@@ -70,8 +70,6 @@ Microsoft Word를 실행하지 않고 **convert docx to pdf c#** 하는 방법�
 
 그게 전부입니다—Office 설치도, COM 인터옵도 필요 없으며, 순수 C#만 사용합니다.
 
-![Aspose.Words를 사용하여 DOCX를 PDF C#으로 변환하는 흐름을 보여주는 다이어그램](https://example.com/convert-docx-to-pdf-csharp.png "convert docx to pdf c# 워크플로우")
-
 *(alt text: convert docx to pdf c# 워크플로우 다이어그램)*
 
 ## 단계 1: NuGet을 통해 Aspose.Words 설치

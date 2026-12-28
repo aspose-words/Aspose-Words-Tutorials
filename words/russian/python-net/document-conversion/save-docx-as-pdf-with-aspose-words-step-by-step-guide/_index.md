@@ -304,8 +304,6 @@ python convert_to_pdf.py
 
 Приятного кодинга и наслаждайтесь простотой превращения файлов Word в PDF всего несколькими строками Python! 
 
-![save docx as pdf illustration](https://example.com/images/save-docx-as-pdf.png "Illustration showing the save docx as pdf process")
-
 ---
 
 ## Что изучать дальше?

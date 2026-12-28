@@ -131,8 +131,6 @@ System.out.println("Recovered file saved as Recovered.docx");
 
 ## Visual Overview (Image)
 
-![แผนภาพแสดงกระบวนการ set recovery mode – จากไฟล์ที่เสียหายไปยังเอกสารที่กู้คืน](https://example.com/images/recovery-flow.png "แผนภาพกระบวนการ set recovery mode")
-
 *ข้อความ alt มีคีย์เวิร์ดหลักอย่างชัดเจน, ช่วยทั้งเครื่องมือค้นหาและโปรแกรมอ่านหน้าจอ*
 
 ---

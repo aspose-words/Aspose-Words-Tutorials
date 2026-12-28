@@ -110,8 +110,6 @@ public class AddLeaderLinesDemo {
 
 La chiamata `saveAsPng` è opzionale ma utile per verificare il risultato visivo. Dopo aver eseguito il programma, dovresti vedere un'immagine simile a quella mostrata di seguito.
 
-![Aggiungi linee guida a un grafico a torta](https://example.com/assets/pie-leader-lines.png "Aggiungi linee guida a un grafico a torta – fetta esplosa con colore blu e linee guida")
-
 *Figura: Un grafico a torta in cui la prima fetta è esplosa, colorata di blu e collegata alla sua etichetta da una linea guida.*
 
 ## Personalizzare le linee guida (avanzato)

@@ -50,8 +50,6 @@ Começaremos carregando um documento Word, depois configuraremos **PdfSaveOption
 
 Sem ferramentas externas, apenas algumas linhas de código e a biblioteca Aspose.Words.
 
-![Diagrama ilustrando o processo de salvar documento pdf com substituição de fonte](https://example.com/save-pdf-diagram.png "Fluxo de Salvar Documento PDF")
-
 ## Pré-requisitos
 
 * .NET 6.0 ou posterior (o código também funciona no .NET Framework 4.7+).  

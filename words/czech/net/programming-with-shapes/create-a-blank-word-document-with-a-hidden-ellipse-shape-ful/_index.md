@@ -69,8 +69,6 @@ Už jste někdy potřebovali vytvořit **prázdný dokument Word** a poté v n�
 
 Žádné externí knihovny kromě Aspose.Words nejsou potřeba a kód funguje s verzí 24.10 nebo novější (vlastnost `Hidden` byla zavedena v této verzi). Pojďme na to.
 
-![Diagram skrytého elipsu uvnitř prázdného dokumentu Word](https://example.com/hidden-ellipse.png "Skrytý eliptický tvar vložený do prázdného dokumentu Word")
-
 ## Vytvořte prázdný dokument Word a vložte skrytý eliptický tvar
 
 Prvním krokem je vytvořit zcela nový dokument. Představte si `Document` jako prázdné plátno; `DocumentBuilder` je váš štětec.

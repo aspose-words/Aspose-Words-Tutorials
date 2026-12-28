@@ -45,8 +45,6 @@ url: /ko/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-c
 
 ---
 
-![Diagram showing how to handle fonts in Java with Aspose.Words](https://example.com/handle-fonts-diagram.png "how to handle fonts diagram")
-
 *이미지 대체 텍스트: 폰트 처리 흐름도*
 
 ---

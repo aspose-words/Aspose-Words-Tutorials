@@ -231,5 +231,3 @@ Volgende stappen? Probeer de gegenereerde Markdown in een static‑site generato
 Veel programmeerplezier, en moge je documentatie altijd schoon en rijk aan afbeeldingen blijven!  
 
 ---  
-
-![Diagram dat laat zien hoe markdown te exporteren vanuit Word – de stroom van DOCX naar Markdown met afbeeldingen in een sub‑folder](https://example.com/placeholder.png "diagram hoe markdown exporteren")

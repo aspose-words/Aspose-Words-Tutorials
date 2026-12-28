@@ -197,6 +197,4 @@ Next steps? Try swapping `PdfSaveOptions` for `ImageSaveOptions` to generate PNG
 
 Happy coding, and feel free to drop a comment if you hit any snags! 
 
-![save docx as pdf output preview](https://example.com/images/save-docx-as-pdf.png "save docx as pdf")
-
 ---

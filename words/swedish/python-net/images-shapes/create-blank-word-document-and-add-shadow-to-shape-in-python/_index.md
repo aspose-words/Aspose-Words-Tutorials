@@ -133,8 +133,6 @@ print(f"Document saved to {output_path}")
 
 När du öppnar *ShadowShape.docx* kommer du att se en tom sida som innehåller en rektangel med en mjuk, halvgenomskinlig skugga förskjuten med 5 pt i båda riktningarna.
 
-![Result of create blank word document with a shape featuring a shadow effect](https://example.com/placeholder-image.png){: .center-image alt="Resultat av att skapa tomt Word-dokument med en form som har en skuggeffekt"}
-
 *Bilden ovan visar slutresultatet: en rektangel med en synlig skugga applicerad.*
 
 ## Fullt körbart exempel

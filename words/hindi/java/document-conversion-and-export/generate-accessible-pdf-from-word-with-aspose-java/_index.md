@@ -158,8 +158,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## दृश्य अवलोकन  
 
-![generate accessible pdf example](https://example.com/images/accessible-pdf.png "generate accessible pdf example")
-
 *यह स्क्रीनशॉट सफल परिवर्तन के बाद Acrobat में टैग्स पैनल दिखाता है।*
 
 ## निष्कर्ष  

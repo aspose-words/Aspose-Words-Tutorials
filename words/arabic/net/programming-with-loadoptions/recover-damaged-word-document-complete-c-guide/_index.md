@@ -37,8 +37,6 @@ url: /ar/net/programming-with-loadoptions/recover-damaged-word-document-complete
 
 هذا كل شيء—لا حزم إضافية، ولا حيل غامضة. إذا كان لديك مشروع .NET بالفعل، فقط أضف حزمة Aspose.Words عبر NuGet وستكون جاهزًا للانطلاق.
 
-![Recover damaged word document illustration](https://example.com/images/recover-damaged-word-document.png "Recover damaged word document illustration")
-
 ## استعادة مستند Word التالف – خطوة بخطوة
 
 فيما يلي نقسم العملية إلى خطوات واضحة ومختصرة. كل خطوة تتضمن مقتطفًا من الشيفرة، شرحًا لـ **سبب** أهميتها، ونصيحة سريعة لتجنب الأخطاء الشائعة.

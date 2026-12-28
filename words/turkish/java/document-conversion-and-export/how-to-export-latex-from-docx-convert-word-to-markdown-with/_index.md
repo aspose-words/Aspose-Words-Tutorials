@@ -211,5 +211,3 @@ Aspose.Words for .NET kullanarak bir Word belgesinden **how to export latex** ya
 Bir sonraki meydan okumaya hazır mısınız? Bu pipeline'ı, yeni `.docx` dosyalarını izleyen bir CI/CD işiyle birleştirip, anında Markdown'a dönüştürüp static‑site jeneratörüne yayımlayın. Ayrıca **save document as markdown** işlemini çeşitli ortamlar (Docker, Azure Functions vb.) içinde nasıl yapacağınızı keşfedeceksiniz.
 
 Herhangi bir sorunla (ör. eksik denklemler veya beklenmedik resim boyutları) karşılaşırsanız, ipuçları bölümüne geri dönün ya da aşağıya yorum bırakın. İyi dönüşümler! 
-
-![Diagram showing the conversion flow from DOCX to Markdown with LaTeX export – how to export latex](https://example.com/convert-flow.png "Diagram illustrating how to export latex while converting DOCX to Markdown")

@@ -211,5 +211,3 @@ Aspose मूल रूप से `.tex` राइटर प्रदान न�
 अगली चुनौती के लिए तैयार हैं? बहुभाषी दस्तावेज़ों के लिए **docx को txt के रूप में सहेजें** आज़माएँ, या `pdflatex` जैसे टूल से उन LaTeX स्निपेट्स को PDF में बदलने का अन्वेषण करें। Aspose.Words को एक ठोस LaTeX वर्कफ़्लो के साथ मिलाकर आप असीम संभावनाओं को प्राप्त कर सकते हैं।
 
 ---
-
-![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")

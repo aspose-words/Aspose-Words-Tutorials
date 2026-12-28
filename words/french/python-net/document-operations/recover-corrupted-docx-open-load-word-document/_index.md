@@ -121,8 +121,6 @@ Ce fragment vous aide à décider si le fichier récupéré atteint un seuil de 
 
 ## Résumé visuel
 
-![Exemple de récupération de docx corrompu](https://example.com/images/recover-corrupted-docx.png "Récupérer un docx corrompu")
-
 *Le diagramme ci‑dessus illustre le flux : installer → configurer → charger → vérifier/enregistrer.*
 
 ## Pièges courants & comment les éviter

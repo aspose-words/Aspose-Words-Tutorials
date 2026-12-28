@@ -237,5 +237,3 @@ System.Console.WriteLine($"Blur: {s.BlurRadius}, OffsetX: {s.OffsetX}, OffsetY: 
 准备好迎接下一个挑战了吗？尝试为不同形状应用不同颜色，或将阴影与反射结合以获得更丰富的视觉效果。你还可以探索 Aspose.Words 的 `ShapeStyle` 类，以调整线条粗细、填充图案或 3‑D 旋转。  
 
 如果你觉得本指南有帮助，请与团队分享，给 Aspose.Words 仓库加星，或在评论中留下你的实验心得。祝编码愉快！  
-
-![Word 形状带蓝色阴影 – 添加阴影示例](https://example.com/images/shape-shadow.png "添加阴影示例")

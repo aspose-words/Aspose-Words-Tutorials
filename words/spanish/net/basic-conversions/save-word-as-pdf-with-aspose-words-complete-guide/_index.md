@@ -229,8 +229,6 @@ Si no aparecen advertencias, tu operación de **guardar word como pdf** utilizó
 
 ## Resumen visual
 
-![Diagrama del flujo de trabajo Guardar Word como PDF](https://example.com/diagram.png "Flujo de trabajo Guardar Word como PDF")
-
 *Texto alternativo de la imagen:* **guardar word como pdf** flujo que muestra la carga, la recopilación de advertencias y la salida PDF.
 
 ## Preguntas frecuentes y respuestas

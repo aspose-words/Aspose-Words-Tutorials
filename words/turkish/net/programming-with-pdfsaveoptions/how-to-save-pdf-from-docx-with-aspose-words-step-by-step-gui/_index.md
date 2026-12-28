@@ -186,5 +186,3 @@ Aspose.Words kullanarak bir DOCX dosyasından **PDF nasıl kaydedilir** konusunu
 Bir sonraki zorluğa hazır mısınız? `document.Save("output.html")` ile diğer formatlara (HTML, EPUB vb.) dışa aktarmayı deneyin veya uzun vadeli arşivleme için PDF/A uyumluluğu üzerinde çalışın. Aynı prensipler—yükle, seçenekleri yapılandır, kaydet—her yerde geçerlidir.
 
 Kodlamaktan keyif alın ve PDF'leriniz her zaman istediğiniz gibi görünsün!
-
-![Bir DOCX dosyasının nasıl yüklendiğini, seçeneklerin nasıl uygulandığını ve bir PDF'in nasıl üretildiğini gösteren diyagram – nasıl pdf kaydedilir](https://example.com/images/how-to-save-pdf-diagram.png "pdf kaydetme diyagramı")

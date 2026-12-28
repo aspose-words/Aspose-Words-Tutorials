@@ -54,7 +54,6 @@ We’ll walk through every line, explain why each piece matters, and give you a 
 ---
 
 ## 工作流图示
-![Diagram showing build grammar checker java workflow – loading a Word document, passing text to a custom model provider, and reporting grammar issues](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

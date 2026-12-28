@@ -184,5 +184,3 @@ class Program
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองส่งออกเป็นรูปแบบอื่น (เช่น HTML, EPUB) ด้วย `document.Save("output.html")` หรือทดลอง PDF/A สำหรับการเก็บถาวร หลักการเดียวกัน—โหลด, ตั้งค่าตัวเลือก, บันทึก—ใช้ได้กับทุกกรณี
 
 ขอให้เขียนโค้ดสนุกและ PDF ของคุณออกมาตรงตามที่คุณต้องการเสมอ!
-
-![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "แผนภาพวิธีบันทึก pdf") 

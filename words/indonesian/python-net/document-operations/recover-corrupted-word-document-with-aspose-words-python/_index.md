@@ -65,8 +65,6 @@ Sebelum kita menyelam lebih dalam, pastikan Anda memiliki:
 
 Itu saja—tanpa dependensi tambahan, tanpa alat yang tidak dikenal. Siap? Mari kita mulai.
 
-![recover corrupted word document](https://example.com/images/recover-corrupted-word-document.png)
-
 ## Pulihkan Dokumen Word Rusak – Panduan Langkah‑ demi‑Langkah
 
 ### 1. Siapkan Aspose.Words untuk Python

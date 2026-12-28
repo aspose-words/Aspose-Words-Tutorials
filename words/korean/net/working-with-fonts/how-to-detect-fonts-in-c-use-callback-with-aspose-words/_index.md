@@ -39,8 +39,6 @@ url: /ko/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspos
 
 ---
 
-![How to detect fonts in a Word document using Aspose.Words warning callback](https://example.com/images/detect-fonts.png "how to detect fonts in a Word document")
-
 ## 필요 사항
 
 * **.NET 6.0** 이상(예제는 .NET Framework 4.6+에서도 컴파일됩니다).  

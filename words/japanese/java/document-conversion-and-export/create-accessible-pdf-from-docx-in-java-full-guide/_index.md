@@ -249,7 +249,6 @@ doc.save("output.pdf", SaveFormat.PDF);
 
 次はカスタムフォントを使用した **save word as pdf** や、ハイパーリンクを保持したまま **export docx to pdf** に挑戦してみてください。パターンは変わりません：ロード → 設定 → 保存。コーディングを楽しみながら、常にアクセシブルな PDF を目指しましょう！
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "アクセシブル PDF の例")
 [create accessible pdf example](https://example.com/accessible-pdf.png "アクセシブル PDF の例")
 
 ## Frequently asked questions

@@ -234,8 +234,6 @@ Ezek a témák mind a most létrehozott alapra épülnek, segítve, hogy valóba
 
 ---
 
-![Make PDF accessible example](https://example.com/images/make-pdf-accessible.png "Make PDF accessible using Aspose.Words")
-
 *Az ábra az Adobe Acrobat struktúrafa paneljét mutatja a szkript futtatása után.*
 
 ---

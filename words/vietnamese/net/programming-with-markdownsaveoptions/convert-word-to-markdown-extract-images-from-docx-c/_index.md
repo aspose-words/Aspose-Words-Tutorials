@@ -40,8 +40,6 @@ Trong hướng dẫn này, bạn sẽ thấy **cách chuyển đổi docx** sang
 
 **Yêu cầu trước** – bạn cần .NET 6+ (hoặc .NET Framework 4.7.2+) và một giấy phép Aspose.Words (bản dùng thử miễn phí đủ cho demo này). Kiến thức cơ bản về C# và I/O file sẽ giúp quá trình suôn sẻ hơn, nhưng hướng dẫn này đã tự chứa đầy đủ.
 
-![Bố cục thư mục chuyển Word sang Markdown](https://example.com/convert-word-to-markdown.png "Bố cục thư mục chuyển Word sang Markdown")
-
 *Bố cục thư mục sau khi chuyển đổi – file markdown nằm cạnh một thư mục `assets` chứa mọi hình ảnh đã được trích xuất.*
 
 ---

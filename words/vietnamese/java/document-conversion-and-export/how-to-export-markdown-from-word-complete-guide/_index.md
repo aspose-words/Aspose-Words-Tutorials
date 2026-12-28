@@ -230,5 +230,3 @@ Bước tiếp theo? Hãy thử đưa Markdown đã tạo vào một trình tạ
 Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn sạch sẽ, giàu hình ảnh!  
 
 ---  
-
-![Sơ đồ minh họa cách xuất markdown từ Word – quy trình từ DOCX sang Markdown với hình ảnh trong thư mục con](https://example.com/placeholder.png "sơ đồ cách xuất markdown")

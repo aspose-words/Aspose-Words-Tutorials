@@ -63,8 +63,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua **cách khôi phục các tệ
 
 Chỉ vậy thôi—không có phụ thuộc nào khác, không có công cụ lạ. Sẵn sàng? Hãy bắt đầu.
 
-![recover corrupted word document](https://example.com/images/recover-corrupted-word-document.png)
-
 ## Khôi phục tài liệu Word bị hỏng – Hướng dẫn từng bước
 
 ### 1. Thiết lập Aspose.Words cho Python

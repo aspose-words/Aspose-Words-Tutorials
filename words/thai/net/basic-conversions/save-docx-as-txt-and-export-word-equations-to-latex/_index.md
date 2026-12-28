@@ -36,8 +36,6 @@ url: /th/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-lat
 
 ข้อกำหนดเบื้องต้นมีเพียงเล็กน้อย: .NET runtime เวอร์ชันล่าสุด (≥ .NET 6), แพคเกจ Aspose.Words NuGet, และไฟล์ Word ที่มีสมการอย่างน้อยหนึ่งสมการ หากคุณคุ้นเคยกับ C# และมี Visual Studio หรือ VS Code อยู่แล้ว คุณก็พร้อมแล้ว
 
-![บันทึกไฟล์ docx เป็น txt พร้อมสมการ LaTeX](https://example.com/image.png "บันทึกไฟล์ docx เป็น txt พร้อมสมการ LaTeX")
-
 ## สิ่งที่คุณต้องมี
 
 | รายการ | เหตุผล |

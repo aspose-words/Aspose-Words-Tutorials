@@ -230,8 +230,6 @@ Deney yapmaktan çekinmeyin—kodlamayı değiştirin, `PreserveTableLayout`'ı 
 
 ---
 
-![DOCX girişinden TXT çıkışına LaTeX denklemleriyle akışı gösteren diyagram – docx'i txt'ye dönüştürme süreci](https://example.com/convert-docx-to-txt-diagram.png "docx'i txt'ye dönüştürme iş akışı")
-
 *Görsel alt metni:* **docx'i txt'ye dönüştürme iş akışı diyagramı** – bir DOCX'in yüklenmesini, `TxtSaveOptions`'ın yapılandırılmasını ve LaTeX denklemleriyle düz metin olarak kaydedilmesini gösterir.
 
 ## Sonraki Öğrenmeniz Gerekenler

@@ -39,8 +39,6 @@ url: /hi/java/document-loading-and-saving/recover-word-document-complete-guide-t
 - `WarningInfo` ऑब्जेक्ट्स पर इटरेट करके समस्याओं को लॉग या डिस्प्ले करें।
 - समझें कि कब `RECOVER_WITH_WARNINGS` बनाम `RECOVER_WITHOUT_WARNINGS` चुनना है।
 
-![recover word document example](https://example.com/images/recover-word-document.png "recover word document example")
-
 ---
 
 ## Step 1: Prepare Your Project and Import Classes

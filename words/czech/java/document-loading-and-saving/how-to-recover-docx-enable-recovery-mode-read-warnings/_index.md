@@ -42,8 +42,6 @@ Nejsou potřeba žádné složité nástroje pro sestavení ani externí služby
 
 To je vše. Pokud už máte tyto komponenty, pojďme na to.
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="Ilustrace jak obnovit docx"}
-
 ## Jak obnovit DOCX – Přehled krok za krokem
 
 Níže je vysoká úroveň plánu, než se pustíme do detailů:

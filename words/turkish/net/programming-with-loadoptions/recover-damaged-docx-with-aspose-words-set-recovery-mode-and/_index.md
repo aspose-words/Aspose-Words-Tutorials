@@ -211,5 +211,3 @@ Sonraki adım? Çıktı formatını PDF’ye dönüştürmeyi deneyin, özel hat
 İyi kodlamalar, ve belgeleriniz her zaman hazır olsun!  
 
 ---
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

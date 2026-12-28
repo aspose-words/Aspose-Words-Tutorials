@@ -133,8 +133,6 @@ Volání `doc.save` s instancí `PdfSaveOptions` provádí skutečnou operaci **
 
 Po spuštění skriptu byste měli v určeném adresáři najít soubor `out.pdf`. Otevření PDF v libovolném prohlížeči (Adobe Reader, Chrome atd.) zobrazí stejný obsah jako v `shapes.docx`, přičemž plovoucí tvary jsou nyní vykresleny inline.
 
-![Náhled PDF po uložení Word jako PDF](https://example.com/images/pdf-preview.png){: .center-image alt="Snímek obrazovky ukazující výsledek uložení Word jako PDF pomocí Aspose.Words"}
-
 ## Řešení běžných okrajových případů
 
 ### Velké dokumenty nebo omezená paměť

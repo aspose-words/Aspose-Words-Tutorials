@@ -212,5 +212,3 @@ Du vet nu **hur man exporterar latex** från en Word‑fil genom att **konverter
 Redo för nästa utmaning? Prova **spara docx som txt** för flerspråkiga dokument, eller utforska att konvertera dessa LaTeX‑snuttar till PDF‑filer med ett verktyg som `pdflatex`. Himlen är gränsen när du kombinerar Aspose.Words med ett robust LaTeX‑arbetsflöde.
 
 ---
-
-![Diagram som visar flödet: DOCX → Aspose.Words → TXT med LaTeX‑ekvationer](https://example.com/flow-diagram.png "hur man exporterar latex flödesdiagram")

@@ -132,8 +132,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 Markdown dosyasını herhangi bir görüntüleyicide (VS Code, GitHub veya bir statik site jeneratörü) açabilirsiniz ve orijinal resimlerin Word belgesinde göründükleri yerde tam olarak render edildiğini görmelisiniz.
 
-![Resources klasörünü ve çıkarılan resimleri gösteren klasör yapısı – docx'i markdown olarak kaydet](https://example.com/placeholder.png "Çıkarılan resimler için klasör yapısı – docx'i markdown olarak kaydet")
-
 *Resim alt metni: “Çıkarılan resimler için klasör yapısı – docx'i markdown olarak kaydet” – birincil anahtar kelime için resim alt gereksinimini karşılar.*
 
 ## Tam Çalışan Örnek (Kopyala‑Yapıştır Hazır)

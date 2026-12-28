@@ -135,8 +135,6 @@ When you open `CommandButtonDemo.docx` in Microsoft Word, you’ll see a **Submi
 
 ### 예상 출력 스크린샷
 
-![삽입된 버튼과 설정된 버튼 크기가 표시된 Word 문서](https://example.com/images/set-button-size.png "Aspose.Words for Java를 사용하여 버튼 크기가 설정된 Word 파일의 스크린샷")
-
 *Alt text:* Java를 사용한 Word 문서에서 버튼 크기 설정
 
 ## 단계 5 (옵션): 추가 컨트롤 추가 또는 버튼 스타일링

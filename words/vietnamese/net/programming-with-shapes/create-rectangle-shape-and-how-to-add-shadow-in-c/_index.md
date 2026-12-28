@@ -111,8 +111,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 Khi bạn mở *ShadowRectangle.docx* trong Microsoft Word, bạn sẽ thấy một hình chữ nhật 200 × 100 point với bóng màu xám đậm, hơi mờ, độ trong suốt 30 % và dịch chuyển ba point sang phải và xuống. Hiệu ứng này nhẹ nhàng nhưng thêm chiều sâu cho các bố cục phẳng.
 
-![tạo hình chữ nhật với bóng trong Aspose.Words](https://example.com/placeholder-image.png "tạo hình chữ nhật với bóng trong Aspose.Words")
-
 *Văn bản thay thế hình ảnh:* **create rectangle shape with shadow in Aspose.Words** – hình ảnh cho thấy tài liệu cuối cùng với hình chữ nhật có bóng.
 
 ## Các biến thể phổ biến và trường hợp đặc biệt

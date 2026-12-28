@@ -217,8 +217,6 @@ Aspose.Words يدعم ظلًا واحدًا فقط لكل شكل. لمحاكاة
 
 ## توضيح بصري
 
-![create rectangle shape in Java Word document](https://example.com/images/rectangle-shadow.png)
-
 *نص بديل:* **create rectangle shape** توضيح يُظهر مستطيلًا سيناًا مع ظل رمادي إسقاطي في مستند Word.
 
 ---

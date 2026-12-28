@@ -194,8 +194,6 @@ Ouvrez `GroupedShapes.docx` dans Microsoft Word :
 - Sélectionner l’une ou l’autre forme met en surbrillance les deux, confirmant qu’elles appartiennent au même groupe.  
 - Le groupe peut être déplacé, redimensionné ou formaté comme un seul objet.
 
-![Diagram of grouped rectangle and ellipse inside a Word document](https://example.com/grouped-shapes.png){: .center-image alt="Diagramme du rectangle groupé et de l’ellipse dans un document Word"}
-
 *La capture d’écran illustre les formes groupées finales.*
 
 ---

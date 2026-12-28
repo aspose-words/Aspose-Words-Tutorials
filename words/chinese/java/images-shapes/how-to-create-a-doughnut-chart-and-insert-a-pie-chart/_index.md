@@ -160,8 +160,6 @@ public class DoughnutAndPieDemo {
 
 **专业提示：** 在处理大型工作簿时，插入图表后始终调用 `builder.flush()`（如果可用）。这会释放内部缓冲区，防止内存泄漏。
 
-![Java 代码创建环形图并插入饼图](https://example.com/images/doughnut-pie-java.png "Java 中创建环形图示例")
-
 *该图片展示了最终工作簿的布局，两个图表并排显示。*
 
 ---

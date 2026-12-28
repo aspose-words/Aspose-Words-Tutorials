@@ -31,8 +31,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható C# péld�
 
 > **Pro tipp:** Ugyanez a megközelítés működik .NET 6+ és .NET Framework 4.7+ esetén is. Csak győződj meg róla, hogy a legújabb Aspose.Words NuGet csomagra hivatkozol.
 
-![Hogyan exportáljunk LaTeX-et DOCX‑ből példa](https://example.com/images/export-latex-docx.png "Hogyan exportáljunk LaTeX-et DOCX‑ből")
-
 ## Amit megtanulsz
 
 - Tölts be egy *.docx* fájlt programozott módon.  

@@ -80,8 +80,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Why this matters:* `pdf_a1a_compliance` 플래그는 태그가 포함된 PDF 생성을 트리거합니다. 태그는 논리적인 읽기 순서를 정의하고, 제목을 개요 레벨에 매핑하며, 이미지에 대체 텍스트를 연결합니다—word to pdf 접근성의 핵심 요구 사항입니다.
 
-![export docx to pdf with accessibility](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="접근성을 갖춘 docx를 pdf로 내보내기"}
-
 ## Save the document as an accessible PDF
 
 옵션을 구성한 뒤에는 문서를 저장하면 됩니다. 결과 파일은 PDF/A‑1a‑준수를 만족하는 PDF/A 및 PDF/UA 사양을 모두 충족하는 문서가 됩니다.

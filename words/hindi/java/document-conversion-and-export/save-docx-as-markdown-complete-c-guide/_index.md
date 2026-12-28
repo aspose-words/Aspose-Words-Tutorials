@@ -230,5 +230,3 @@ A: `LoadOptions` के साथ पासवर्ड उपयोग कर�
 खुशहाल रूपांतरण, और यदि कोई समस्या आती है तो टिप्पणी छोड़ने में संकोच न करें! 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

@@ -217,8 +217,6 @@ De `OfficeMathExportMode`‑enumeratie bepaalt hoe Office‑Math‑objecten word
 
 ## Visueel overzicht
 
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
 [convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
 
 *Alt‑tekst:* “convert docx to txt example die een Word‑bestand toont dat wordt opgeslagen als platte tekst met LaTeX‑vergelijkingen”

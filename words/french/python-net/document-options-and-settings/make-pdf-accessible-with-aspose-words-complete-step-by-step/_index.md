@@ -233,8 +233,6 @@ Chacun de ces sujets s’appuie sur les bases que vous venez de créer, vous aid
 
 ---
 
-![Exemple de PDF accessible](https://example.com/images/make-pdf-accessible.png "Rendre un PDF accessible avec Aspose.Words")
-
 *L'image montre le panneau de l'arbre de structure dans Adobe Acrobat après l'exécution du script.*
 
 ---

@@ -146,8 +146,6 @@ System.out.println("Document saved to: " + outputPath);
 * ข้อความ *Content inside the tag.* แสดงภายใน control.
 * control จะถูกไฮไลท์เมื่อคุณเปิด **Developer → Design Mode**.
 
-![เอกสาร Word แสดง Structured Document Tag ที่แทรกไว้](https://example.com/images/sdt-screenshot.png){alt="แผนภาพแสดง plain‑text structured document tag ในไฟล์ Word"}
-
 หากไม่พบ control ให้ตรวจสอบอีกครั้งว่าคุณเรียก `insertStructuredDocumentTag` **ก่อน** เขียนเนื้อหาใด ๆ เคอร์เซอร์ของ builder ต้องอยู่ภายใน tag เมื่อคุณเพิ่มข้อความ
 
 ## ตัวอย่างเต็มที่สามารถรันได้

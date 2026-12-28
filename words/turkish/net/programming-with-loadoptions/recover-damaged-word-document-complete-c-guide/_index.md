@@ -38,8 +38,6 @@ Bu öğreticide Aspose.Words kullanarak **bozuk docx dosyalarını nasıl açaca
 
 Hepsi bu—ekstra paket yok, karmaşık hileler yok. Zaten bir .NET projeniz varsa, sadece Aspose.Words NuGet paketini ekleyin ve hazırsınız.
 
-![Recover damaged word document illustration](https://example.com/images/recover-damaged-word-document.png "Recover damaged word document illustration")
-
 ## Hasar Görmüş Word Belgesini Kurtarma – Adım‑Adım
 
 Aşağıda süreci net, küçük adımlara bölüyoruz. Her adım bir kod parçacığı, **neden** önemli olduğuna dair bir açıklama ve yaygın tuzaklardan kaçınmak için hızlı bir ipucu içerir.

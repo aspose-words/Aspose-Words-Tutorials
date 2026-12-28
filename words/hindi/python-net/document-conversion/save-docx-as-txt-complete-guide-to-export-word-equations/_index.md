@@ -73,8 +73,6 @@ url: /hi/python/document-conversion/save-docx-as-txt-complete-guide-to-export-wo
 
 ---
 
-![save docx as txt कार्यप्रवाह को LaTeX समीकरण निर्यात के साथ दर्शाता आरेख](https://example.com/images/save-docx-as-txt-workflow.png "save docx as txt कार्यप्रवाह")
-
 *Image alt text: save docx as txt कार्यप्रवाह दिखाता है रूपांतरण चरणों को*
 
 ## चरण 1: Word दस्तावेज़ लोड करें – save docx as txt की तैयारी

@@ -44,8 +44,6 @@ Du behöver .NET 6 (eller senare) och en grundläggande kunskap om C#. Inga sp
 
 ## Så här använder du Aspose för att konvertera DOCX till Markdown
 
-![Diagram showing the flow from DOCX → Aspose.Words → Markdown with LaTeX equations](https://example.com/diagram.png "how to use aspose diagram")
-
 Den övergripande bilden är enkel: **load**, **configure**, **save**. Låt oss bryta ner det.
 
 ### 1. Installera Aspose.Words för .NET

@@ -70,8 +70,6 @@ url: /ar/java/document-rendering/find-missing-fonts-in-java-with-aspose-words-co
 
 هذا كل ما تحتاجه. لا مكتبات إضافية، لا إعدادات معقدة، فقط Java صافية وAspose.
 
-![مخطط العثور على الخطوط المفقودة](https://example.com/find-missing-fonts.png "مخطط العثور على الخطوط المفقودة")
-
 *الصورة أعلاه توضح التدفق: تحميل → تشخيص → تحذيرات → إخراج.*
 
 ## الخطوة 1: إعداد LoadOptions وتحديد تنسيق المستند

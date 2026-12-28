@@ -121,8 +121,6 @@ This snippet helps you decide whether the recovered file meets a minimum content
 
 ## Visual Summary
 
-![Recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "Recover corrupted docx")
-
 *The diagram above illustrates the flow: install → configure → load → verify/save.*
 
 ## Common Pitfalls & How to Avoid Them

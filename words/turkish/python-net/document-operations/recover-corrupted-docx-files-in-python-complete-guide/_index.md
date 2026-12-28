@@ -189,8 +189,6 @@ Bu, “X görüntü parçası yüklenemedi – atlandı” gibi uyarılar yazdı
 
 Aşağıda, kurtarma sürecini görselleştiren basit bir akış diyagramı bulunmaktadır.  
 
-![recover corrupted docx workflow diagram](https://example.com/images/recover-corrupted-docx.png "Diagram showing steps to recover corrupted docx")
-
 *Alt metin:* **recover corrupted docx** iş akışı diyagramı, load options, recovery mode ve doğrulama adımlarını gösterir.
 
 ## Tam Betik – Tek‑Tıkla Kurtarma

@@ -251,7 +251,6 @@ doc.save("output.pdf", SaveFormat.PDF);
 
 接下来，你可以探索带自定义字体的**save word as pdf**，或在**export docx to pdf**时保留超链接。无论怎样，模式都是相同的：加载、配置、保存。祝编码愉快，愿你的 PDF 永远可访问！
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "创建可访问的 PDF 示例")
 [create accessible pdf example](https://example.com/accessible-pdf.png "创建可访问的 PDF 示例")
 
 ## 常见问答

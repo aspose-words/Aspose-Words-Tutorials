@@ -253,7 +253,6 @@ Anda kini tahu **cara menyimpan word sebagai pdf** dari DOCX menggunakan Java, d
 
 Selanjutnya, Anda mungkin ingin menjelajahi **save word as pdf** dengan font khusus, atau menyelami **export docx to pdf** sambil mempertahankan hyperlink. Bagaimanapun, pola tetap sama: muat, konfigurasikan, simpan. Selamat coding, dan semoga PDF Anda selalu dapat diakses! 
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 [create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 
 ## Pertanyaan yang sering diajukan

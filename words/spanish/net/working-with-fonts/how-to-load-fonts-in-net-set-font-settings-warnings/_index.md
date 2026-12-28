@@ -64,8 +64,6 @@ En este tutorial recorreremos un ejemplo completo, listo para ejecutar, que mues
 
 Eso es todo: sin servicios extra, sin archivos de configuración obscuros. Si tienes esos tres elementos, estás listo para seguir.
 
-![how to load fonts example diagram](https://example.com/how-to-load-fonts-diagram.png)
-
 *Texto alternativo de la imagen: diagrama de ejemplo de cómo cargar fuentes*
 
 ## Paso 1: Crear Load Options y habilitar la configuración de fuentes personalizadas  

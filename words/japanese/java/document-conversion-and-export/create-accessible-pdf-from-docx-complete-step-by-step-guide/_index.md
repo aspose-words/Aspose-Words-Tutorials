@@ -79,8 +79,6 @@ Aspose.Words 以外の外部ライブラリは不要で、コードは Java 17
 
 ## Aspose.Words でアクセシブル PDF を作成 – 概要
 
-![DOCX ファイルからアクセシブル PDF を作成する方法を示す図](https://example.com/images/create-accessible-pdf-diagram.png "アクセシブル PDF 作成ワークフロー")
-
 上の画像は、実装する4ステップのワークフローを示しています。**コンプライアンスレベル** がドキュメントの読み込みと保存の間に位置していることに注目してください—これが **how to set compliance** を正しく設定する要点です。
 
 ## ステップ 1: DOCX ファイルの読み込み

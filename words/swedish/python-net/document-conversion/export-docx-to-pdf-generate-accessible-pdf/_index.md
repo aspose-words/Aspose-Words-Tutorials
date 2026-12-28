@@ -82,8 +82,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Varför detta är viktigt:* Flaggan `pdf_a1a_compliance` utlöser skapandet av en taggad PDF. Taggar definierar den logiska läsordningen, mappar rubriker till outline‑nivåer och associerar alternativ text med bilder – grundläggande krav för word‑till‑pdf‑tillgänglighet.
 
-![exportera docx till pdf med tillgänglighet](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="exportera docx till pdf med tillgänglighet"}
-
 ## Spara dokumentet som en tillgänglig PDF
 
 När alternativen är konfigurerade kan du spara dokumentet. Den resulterande filen blir ett PDF/A‑1a‑kompatibelt dokument som uppfyller både PDF/A‑ och PDF/UA‑specifikationerna.

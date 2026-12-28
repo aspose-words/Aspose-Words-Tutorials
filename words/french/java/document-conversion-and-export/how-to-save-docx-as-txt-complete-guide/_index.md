@@ -249,6 +249,4 @@ Prêt pour l’étape suivante ? Essayez de chaîner cette routine avec un ser
 
 ---
 
-![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
-
 *Texte alternatif de l’image :* **Diagramme montrant comment enregistrer un docx en txt avec Aspose.Words, en soulignant chaque étape du chargement du document à l’exportation des mathématiques en MathML.**

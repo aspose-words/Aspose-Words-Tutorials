@@ -79,8 +79,6 @@ Aspose.Words 외에 추가 라이브러리는 필요 없으며, 코드는 Java�
 
 ## Aspose.Words 로 접근 가능한 PDF 만들기 – 개요
 
-![DOCX 파일에서 접근 가능한 PDF를 만드는 방법을 보여주는 다이어그램](https://example.com/images/create-accessible-pdf-diagram.png "접근 가능한 PDF 워크플로우")
-
 위 이미지는 구현할 네 단계 워크플로우를 요약합니다. **compliance level** 가 문서 로드와 저장 사이에 위치하는 것을 확인하세요—이것이 **how to set compliance** 를 올바르게 적용하는 핵심입니다.
 
 ## 1단계: DOCX 파일 로드

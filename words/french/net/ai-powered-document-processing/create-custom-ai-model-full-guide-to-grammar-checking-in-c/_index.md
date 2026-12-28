@@ -74,8 +74,6 @@ Dans ce tutoriel, nous parcourrons une solution légère et auto‑hébergée qu
 
 Aucun package NuGet supplémentaire au-delà du client IA et du parseur DOCX n’est requis ; le tutoriel indique exactement quelles directives `using` vous devez inclure.
 
-![Diagramme illustrant comment créer un modèle IA personnalisé, charger un fichier DOCX, exécuter une vérification grammaticale et visualiser les résultats](https://example.com/ai-grammar-workflow.png "Diagramme du flux de travail du modèle IA personnalisé")
-
 *Texte alternatif : Diagramme montrant comment créer un modèle IA personnalisé et exécuter une vérification grammaticale sur un document Word.*
 
 ## Étape 1 : Créer un modèle IA personnalisé – Configurer le point de terminaison et l’authentification

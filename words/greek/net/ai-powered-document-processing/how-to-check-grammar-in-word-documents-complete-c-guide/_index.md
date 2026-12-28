@@ -33,8 +33,6 @@ url: /el/net/ai-powered-document-processing/how-to-check-grammar-in-word-documen
 
 > **Pro tip:** Αν χρειάζεστε μόνο να επισημάνετε προβλήματα και δεν σας ενδιαφέρει η οπτική προβολή “track changes”, μπορείτε να παραλείψετε το βήμα των αλλαγών και να διαβάσετε απλώς τη συλλογή `GrammarSuggestion`. Αλλά στους περισσότερους μας αρέσει ο βρόχος ανατροφοδότησης τύπου Word – γι' αυτό θα το καλύψουμε.
 
-![How to check grammar in a Word document with tracked changes](https://example.com/grammar-check-diagram.png "Diagram showing grammar check workflow – how to check grammar in a Word document")
-
 ---
 
 ## Τι Θα Χρειαστεί

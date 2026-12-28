@@ -67,8 +67,6 @@ url: /hi/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-
 
 Aspose.Words के अलावा कोई बाहरी लाइब्रेरी आवश्यक नहीं है, और कोड संस्करण 24.10 या उससे नए के साथ काम करता है (इस रिलीज़ में `Hidden` प्रॉपर्टी पेश की गई थी)। चलिए शुरू करते हैं।
 
-![Diagram of a hidden ellipse inside a blank Word document](https://example.com/hidden-ellipse.png "Hidden ellipse shape inserted into a blank Word document")
-
 ## एक खाली Word दस्तावेज़ बनाएं और छिपा हुआ एलिप्स आकार डालें
 
 पहला कदम एक बिल्कुल नया दस्तावेज़ बनाना है। `Document` को एक खाली कैनवास समझें; `DocumentBuilder` आपका ब्रश है।

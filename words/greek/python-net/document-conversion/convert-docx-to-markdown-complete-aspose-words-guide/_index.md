@@ -210,8 +210,6 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 
 ---
 
-![Διάγραμμα ροής μετατροπής docx σε markdown](https://example.com/convert-docx-to-markdown.png "Διάγραμμα που δείχνει τη διαδικασία μετατροπής docx σε markdown")
-
 *Image alt text:* *διάγραμμα ροής μετατροπής docx σε markdown που απεικονίζει τα βήματα φόρτωσης, ρύθμισης επιλογών και αποθήκευσης.*
 
 ---

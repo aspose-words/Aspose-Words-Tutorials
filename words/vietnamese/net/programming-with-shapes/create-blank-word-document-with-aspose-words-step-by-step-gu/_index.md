@@ -192,8 +192,6 @@ Bạn có thể thêm hình dạng trực tiếp vào một `Run` hoặc vào m�
 
 ## Kết quả hình ảnh
 
-![Rectangle shape with gray shadow in a Word document – add shadow word example](https://example.com/placeholder-image.png "add shadow word example")
-
 *Văn bản alt của hình ảnh bao gồm từ khóa phụ **add shadow word** để đáp ứng SEO.*
 
 ---

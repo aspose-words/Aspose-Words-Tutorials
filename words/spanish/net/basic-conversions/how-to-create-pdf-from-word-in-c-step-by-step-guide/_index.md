@@ -49,8 +49,6 @@ dotnet add package Aspose.Words
 
 Esa única línea descarga la versión estable más reciente (a partir de marzo 2026, versión 23.12).  
 
-![Ejemplo de cómo crear PDF](https://example.com/placeholder-image.png "ejemplo de cómo crear pdf")
-
 *Texto alternativo: “Ejemplo de cómo crear PDF”*  
 
 *(La imagen es solo un marcador de posición – reemplázala con tu propia captura de pantalla si publicas.)*

@@ -203,6 +203,4 @@ Bir sonraki meydan okumaya hazır mısınız? Bir filigran eklemeyi, PDF'yi şif
 
 ---
 
-![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
-
 ---

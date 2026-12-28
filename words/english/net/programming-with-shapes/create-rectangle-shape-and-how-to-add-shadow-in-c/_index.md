@@ -109,8 +109,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 When you open *ShadowRectangle.docx* in Microsoft Word, you should see a 200 × 100‑point rectangle with a dark‑gray, slightly blurred, 30 % transparent shadow offset by three points to the right and down. The effect is subtle but adds depth to otherwise flat layouts.
 
-![create rectangle shape with shadow in Aspose.Words](https://example.com/placeholder-image.png "create rectangle shape with shadow in Aspose.Words")
-
 *Image alt text:* **create rectangle shape with shadow in Aspose.Words** – the picture shows the final document with the shaded rectangle.
 
 ## Common variations and edge cases

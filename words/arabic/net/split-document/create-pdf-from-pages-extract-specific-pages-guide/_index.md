@@ -44,8 +44,6 @@ url: /ar/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 
 > **نصيحة محترف:** إذا كنت تستخدم مكتبة تجارية، تأكد من ضبط الترخيص قبل استدعاء أي API؛ وإلا ستحصل على علامة مائية في الناتج.
 
-![Diagram showing source document, page range selection, and resulting PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## إنشاء PDF من الصفحات – استخراج خطوة بخطوة
 
 فيما يلي البرنامج الكامل. يمكنك نسخه ولصقه في تطبيق Console، الضغط على **F5**، وستجد ملف `extracted.pdf` جديدًا في مجلد الإخراج.

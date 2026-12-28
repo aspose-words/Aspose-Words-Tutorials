@@ -246,6 +246,4 @@ class Program
 
 ---
 
-![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
-
 *图片替代文字：* **展示如何使用 Aspose.Words 将 docx 保存为 txt 的流程图，突出从加载文档到将数学公式导出为 MathML 的每一步。**

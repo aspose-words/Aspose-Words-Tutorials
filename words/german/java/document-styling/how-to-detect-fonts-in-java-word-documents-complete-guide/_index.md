@@ -130,8 +130,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 Das ist der **how to read warnings** Teil in Aktion – jede Zeile gibt Ihnen den ursprünglichen Schriftartnamen und die verwendete Ersatzschriftart an.
 
-![Wie man Schriftarten erkennt Ausgabe‑Screenshot](https://example.com/images/font-warning-output.png "Konsolenausgabe, die zeigt, wie man Schriftarten in Java erkennt")
-
 *Bild‑Alt‑Text:* *Konsolenausgabe, die zeigt, wie man Schriftarten in Java‑Word‑Dokumenten erkennt.*
 
 ---

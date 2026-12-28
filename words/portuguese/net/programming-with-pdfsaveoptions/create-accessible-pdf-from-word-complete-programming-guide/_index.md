@@ -294,8 +294,6 @@ Qual o próximo passo? Experimente adicionar metadados personalizados, testar di
 
 Tem dúvidas ou encontrou algum obstáculo? Deixe um comentário abaixo e vamos solucionar juntos. Boa codificação, e mantenha esses PDFs amigáveis para todos! 
 
-![Exemplo de criação de PDF acessível](https://example.com/images/create-accessible-pdf.png "Exemplo de criação de PDF acessível")
-
 ## O que Você Deve Aprender a Seguir?
 
 - [Criar PDF Acessível a partir do Word – Guia Completo](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

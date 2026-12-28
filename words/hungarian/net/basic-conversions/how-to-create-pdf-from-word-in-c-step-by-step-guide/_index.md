@@ -50,8 +50,6 @@ dotnet add package Aspose.Words
 
 Ez az egy‑soros parancs a legújabb stabil verziót húzza be (2026. március állapotában, 23.12 verzió).  
 
-![PDF létrehozásának példája](https://example.com/placeholder-image.png "pdf létrehozásának példája")
-
 *Alt szöveg: “pdf létrehozásának példája”*  
 
 *(A kép csak egy helyőrző – cseréld le a saját képernyőképedre, ha közzéteszed.)*

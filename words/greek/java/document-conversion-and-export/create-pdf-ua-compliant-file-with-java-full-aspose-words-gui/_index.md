@@ -248,8 +248,6 @@ public class PdfUaDemo {
 }
 ```
 
-![παράδειγμα δημιουργίας pdf/ua compliant file](https://example.com/images/pdfua-demo.png "παράδειγμα δημιουργίας pdf/ua compliant file")
-
 *Το παραπάνω στιγμιότυπο δείχνει την προβολή IDE του πλήρους προγράμματος έτοιμου για εκτέλεση.*
 
 ### Αναμενόμενο Αποτέλεσμα

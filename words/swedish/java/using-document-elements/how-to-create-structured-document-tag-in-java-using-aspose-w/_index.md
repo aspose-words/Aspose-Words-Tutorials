@@ -147,8 +147,6 @@ System.out.println("Document saved to: " + outputPath);
 * Texten *Content inside the tag.* visas inom kontrollen.
 * Kontrollens markeras när du aktiverar **Developer → Design Mode**.
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="Diagram som visar en plain‑text structured document tag i en Word‑fil"}
-
 Om kontrollen saknas, dubbelkolla att du anropade `insertStructuredDocumentTag` **före** du skrev något innehåll. Builderns markör måste vara inne i taggen när du lägger till text.
 
 ## Fullständigt, körbart exempel

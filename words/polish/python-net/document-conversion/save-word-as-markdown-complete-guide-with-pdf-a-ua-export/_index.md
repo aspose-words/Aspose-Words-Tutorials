@@ -46,8 +46,6 @@ Na końcu otrzymasz czysty plik `.md`, który odzwierciedla oryginalny `.docx`
 
 Jeśli masz to wszystko, zaczynamy.
 
-![Diagram of the conversion pipeline – save word as markdown, then convert to PDF/A‑UA](https://example.com/images/convert-pipeline.png "save word as markdown pipeline")
-
 ## Zapisz Word jako Markdown – krok po kroku
 
 ### Ładowanie DOCX w trybie odzyskiwania

@@ -252,5 +252,3 @@ Next steps? Try swapping out the `FontWarningHandler` for a logger that writes t
 Got questions about a particular edge case—like handling OpenType features or dealing with encrypted DOCX files? Drop a comment below, and happy coding!  
 
 ---
-
-![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")

@@ -64,8 +64,6 @@ url: /ru/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warni
 
 Вот и всё — никаких дополнительных сервисов, никаких скрытых конфигурационных файлов. Если у вас есть эти три пункта, можно приступать.
 
-![how to load fonts example diagram](https://example.com/how-to-load-fonts-diagram.png)
-
 *Image alt text: how to load fonts example diagram*
 
 ## Шаг 1: Создать Load Options и включить пользовательские настройки шрифтов  

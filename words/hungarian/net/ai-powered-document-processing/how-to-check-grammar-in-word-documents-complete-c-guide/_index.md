@@ -33,8 +33,6 @@ Ebben a bemutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan töl
 
 > **Pro tipp:** Ha csak a hibákat szeretnéd megjelölni, és nem érdekel a vizuális „track changes” nézet, kihagyhatod a revízió lépést, és egyszerűen elolvashatod a `GrammarSuggestion` gyűjteményt. De a legtöbben szeretik a Word‑szerű visszajelzési ciklust – ezért ezt is bemutatjuk.
 
-![Hogyan ellenőrizhetjük a nyelvtant egy Word dokumentumban nyomon követett változtatásokkal](https://example.com/grammar-check-diagram.png "Diagram a nyelvtani ellenőrzés munkafolyamatáról – hogyan ellenőrizhetjük a nyelvtant egy Word dokumentumban")
-
 ---
 
 ## Amire szüksége lesz

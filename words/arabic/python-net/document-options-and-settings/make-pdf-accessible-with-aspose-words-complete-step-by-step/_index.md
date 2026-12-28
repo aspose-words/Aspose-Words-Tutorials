@@ -231,8 +231,6 @@ if __name__ == "__main__":
 
 ---
 
-![Make PDF accessible example](https://example.com/images/make-pdf-accessible.png "Make PDF accessible using Aspose.Words")
-
 *تظهر الصورة لوحة شجرة البنية في Adobe Acrobat بعد تشغيل السكريبت.*
 
 ---

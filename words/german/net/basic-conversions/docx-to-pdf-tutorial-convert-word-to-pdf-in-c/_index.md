@@ -135,8 +135,6 @@ namespace DocxToPdfDemo
 
 Sie sollten eine getreue PDF‑Darstellung des ursprünglichen DOCX sehen, wobei Textformatierung, Bilder und Tabellen erhalten bleiben. Das bestätigt, dass Sie **converted word to pdf** erfolgreich durchgeführt haben.
 
-![Screenshot einer aus einer DOCX‑Datei generierten PDF – docx to pdf tutorial](https://example.com/images/docx-to-pdf-output.png "docx to pdf tutorial Ergebnis")
-
 *Bild‑Alt‑Text:* **docx to pdf tutorial – PDF‑Ausgabe‑Vorschau**
 
 ## Schritt 3 – Umgang mit gängigen Sonderfällen

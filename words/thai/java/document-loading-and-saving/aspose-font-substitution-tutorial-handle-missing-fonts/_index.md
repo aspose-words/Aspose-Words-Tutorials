@@ -39,8 +39,6 @@ url: /th/java/document-loading-and-saving/aspose-font-substitution-tutorial-hand
 
 ---
 
-![Aspose font substitution tutorial diagram](https://example.com/images/font-substitution-diagram.png "แผนภาพ Aspose font substitution tutorial")
-
 ## ขั้นตอนที่ 1 – กำหนด Warning Callback เพื่อจับการแทนที่ฟอนต์  
 
 สิ่งแรกที่ Aspose.Words ทำเมื่อไม่พบฟอนต์ที่ร้องขอคือส่งเหตุการณ์ `WarningInfo` โดยการทำ `IWarningCallback` คุณสามารถบันทึก แสดงผล หรือแม้แต่ยกเลิกการโหลดได้หากต้องการ

@@ -62,8 +62,6 @@ Kami akan menelusuri setiap baris kode, menjelaskan mengapa setiap bagian pentin
 
 > **Apa yang akan Anda dapatkan:** program lengkap yang dapat dijalankan, penjelasan jelas setiap langkah, dan tip untuk menskalakan solusi ke dokumen yang lebih besar atau penyedia LLM yang berbeda.
 
-![diagram tutorial llm lokal](https://example.com/local-llm-tutorial-diagram.png "Diagram yang menggambarkan alur tutorial llm lokal")
-
 ## Prasyarat
 
 - .NET 6.0 SDK atau lebih baru (Anda dapat mengunduhnya dari situs Microsoft)

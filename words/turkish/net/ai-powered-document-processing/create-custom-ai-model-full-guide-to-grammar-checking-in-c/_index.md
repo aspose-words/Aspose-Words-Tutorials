@@ -73,8 +73,6 @@ Bu öğreticide, birkaç satır C# koduyla **load docx file**, **run grammar che
 
 AI istemcisi ve DOCX ayrıştırıcısı dışındaki ekstra NuGet paketlerine gerek yok; öğreticide tam olarak hangi `using` yönergelerinin gerektiği gösteriliyor.
 
-![Özel AI modeli oluşturmayı, bir DOCX dosyası yüklemeyi, dilbilgisi kontrolü çalıştırmayı ve sonuçları görüntülemeyi gösteren diyagram](https://example.com/ai-grammar-workflow.png "Özel AI modeli iş akışı diyagramı")
-
 *Alt metin: Özel AI modeli oluşturmayı ve bir Word belgesinde dilbilgisi kontrolü çalıştırmayı gösteren diyagram.*
 
 ## Adım 1: Özel AI Modeli Oluştur – Uç Noktayı ve Kimlik Doğrulamayı Ayarlama

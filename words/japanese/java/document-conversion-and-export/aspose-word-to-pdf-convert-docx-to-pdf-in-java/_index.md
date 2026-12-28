@@ -236,8 +236,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 ## ビジュアル結果
 以下は生成された PDF のスクリーンショットです（浮動形状がインラインテキストとしてレンダリングされています）。
 
-![aspose word to pdf 出力例](https://example.com/images/aspose-word-to-pdf-output.png)
-
 *画像の alt テキストには主要キーワードが含まれており、SEO 要件を満たしています。*
 
 ## よくある質問

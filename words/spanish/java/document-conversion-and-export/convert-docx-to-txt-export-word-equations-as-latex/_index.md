@@ -217,8 +217,6 @@ La enumeración `OfficeMathExportMode` determina cómo se exportan los objetos O
 
 ## Visión general visual
 
-![ejemplo de convertir docx a txt](https://example.com/images/convert-docx-to-txt.png "ejemplo de convertir docx a txt")
-
 [ejemplo de convertir docx a txt](https://example.com/images/convert-docx-to-txt.png "ejemplo de convertir docx a txt")
 
 *Texto alternativo:* “ejemplo de convertir docx a txt que muestra un archivo Word guardado como texto plano con ecuaciones LaTeX”

@@ -162,8 +162,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## نظرة بصرية عامة  
 
-![generate accessible pdf example](https://example.com/images/accessible-pdf.png "generate accessible pdf example")
-
 *تظهر اللقطة لوحة العلامات في Acrobat بعد تحويل ناجح.*
 
 ## الخلاصة  

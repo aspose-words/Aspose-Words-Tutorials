@@ -212,5 +212,3 @@ Kami telah membahas **how to export latex** dari dokumen Word sambil Anda **conv
 Siap untuk tantangan berikutnya? Cobalah menggabungkan pipeline ini dengan pekerjaan CI/CD yang memantau repositori Git untuk file `.docx` baru, mengonversinya secara langsung, dan memublikasikan Markdown yang dihasilkan ke generator situs statis. Anda juga akan menemukan cara **save document as markdown** di berbagai lingkungan (Docker, Azure Functions, dll.).
 
 Jika Anda mengalami kendala—seperti persamaan yang hilang atau ukuran gambar yang tidak terduga—kembali ke bagian tips atau tinggalkan komentar di bawah. Selamat mengonversi! 
-
-![Diagram yang menunjukkan alur konversi dari DOCX ke Markdown dengan ekspor LaTeX – how to export latex](https://example.com/convert-flow.png "Diagram yang menggambarkan cara mengekspor latex saat mengonversi DOCX ke Markdown")

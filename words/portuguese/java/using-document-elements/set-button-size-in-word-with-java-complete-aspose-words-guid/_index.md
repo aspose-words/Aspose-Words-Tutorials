@@ -137,8 +137,6 @@ Quando você abrir `CommandButtonDemo.docx` no Microsoft Word, verá um botão *
 
 ### Captura de Tela do Resultado Esperado
 
-![Documento Word mostrando o botão inserido com o tamanho definido](https://example.com/images/set-button-size.png "Screenshot of a Word file where the button size has been set using Aspose.Words for Java")
-
 *Texto alternativo:* definir tamanho do botão em um documento Word usando Java
 
 ## Etapa 5 (Opcional): Adicionar Mais Controles ou Estilizar o Botão

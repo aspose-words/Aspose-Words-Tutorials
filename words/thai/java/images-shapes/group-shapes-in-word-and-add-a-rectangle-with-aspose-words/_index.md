@@ -159,8 +159,6 @@ public class GroupShapesExample {
 
 เมื่อคุณเปิด `output.docx` คุณจะเห็นสี่เหลี่ยมผืนผ้าที่มีรูปภาพอยู่ภายใน การคลิกที่รูปร่างจะเลือกทั้งสี่เหลี่ยมผืนผ้าและรูปภาพพร้อมกัน เพราะพวกมัน **ถูกจัดกลุ่ม** แล้ว
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *ข้อความแทนภาพ:* *group shapes in word example* – เอกสาร Word ที่แสดงสี่เหลี่ยมผืนผ้าและรูปภาพที่จัดกลุ่ม
 
 ---

@@ -41,8 +41,6 @@ Neste tutorial vamos percorrer tudo o que você precisa para transformar um docu
 
 ---
 
-![Diagrama de fluxo ilustrando o processo de conversão de docx para pdf](https://example.com/convert-docx-to-pdf-workflow.png "fluxo de conversão de docx para pdf")
-
 *O diagrama acima visualiza a conversão em um único passo de um arquivo DOCX para um PDF de saída.*
 
 ## Etapa 1 – Configurar a Biblioteca Low‑Code da Aspose.Words

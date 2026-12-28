@@ -39,8 +39,6 @@ Den goda nyheten är att Aspose.Words gör detta till en barnlek. I den här han
 
 > **Förutsättningar:** .NET 6+ (eller .NET Framework 4.7.2+), Visual Studio 2022 eller någon C#‑IDE, samt en Aspose.Words‑licens (gratis provversion fungerar för testning).
 
-![Skapa tillgänglig PDF exempel](https://example.com/create-accessible-pdf.png "Skärmbild som visar en framgångsrikt genererad tillgänglig PDF")
-
 ## Steg 1: Installera Aspose.Words för .NET
 
 Innan vi dyker ner i koden behöver vi själva biblioteket.

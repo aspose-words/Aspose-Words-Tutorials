@@ -72,8 +72,6 @@ Než se pustíme dál, ujistěte se, že máte:
 
 A to je vše – žádná instalace Office, žádný COM interop, jen čistý C#.
 
-![Diagram zobrazující tok převodu DOCX na PDF C# pomocí Aspose.Words](https://example.com/convert-docx-to-pdf-csharp.png "workflow převodu docx to pdf c#")
-
 *(alt text: diagram workflow převodu docx to pdf c#)*
 
 ## Krok 1: Instalace Aspose.Words přes NuGet

@@ -46,8 +46,6 @@ Vous avez déjà eu besoin d'**enregistrer Word en markdown** sans savoir commen
 
 Si vous avez tout cela, plongeons‑y.
 
-![Diagram of the conversion pipeline – save word as markdown, then convert to PDF/A‑UA](https://example.com/images/convert-pipeline.png "pipeline d’enregistrement Word en markdown")
-
 ## Enregistrer Word en markdown – Étape par étape
 
 ### Charger le DOCX en mode récupération

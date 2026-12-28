@@ -44,8 +44,6 @@ Bu rehberde, **word dosyasını txt'ye dönüştürmek** ve **latex denklemlerin
 
 Bu koşulları karşıladığınızda, başlayalım.
 
-![DOCX → TXT dönüşüm akışı diyagramı](https://example.com/convert-flow.png "DOCX'ten TXT'ye dönüşümü gösteren diyagram")
-
 ## docx dosyasını txt olarak kaydet – Hızlı Bakış
 
 Genel hatlarıyla süreç dört adımdan oluşur:

@@ -131,8 +131,6 @@ Bây giờ bạn có một **recover broken word document** có thể mở trong
 
 ## Visual Overview (Image)
 
-![Sơ đồ mô tả luồng set recovery mode – từ tệp bị hỏng đến tài liệu đã khôi phục](https://example.com/images/recovery-flow.png "sơ đồ luồng set recovery mode")
-
 *Văn bản alt chứa rõ ràng từ khóa chính, giúp cả công cụ tìm kiếm và trình đọc màn hình.*
 
 ---

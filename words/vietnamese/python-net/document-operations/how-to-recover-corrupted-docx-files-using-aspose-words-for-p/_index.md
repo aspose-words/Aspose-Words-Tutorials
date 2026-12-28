@@ -126,8 +126,6 @@ Khi script hoàn thành, bạn sẽ có:
 * `output.md` – tệp Markdown sạch với các đoạn trống được bảo tồn và các phương trình LaTeX.  
 * `output.pdf` – PDF có khả năng truy cập, tuân thủ PDF/UA và chứa các hình dạng nổi được gắn thẻ đúng cách.
 
-![Xem trước tài liệu đã khôi phục hiển thị các đoạn trống được bảo tồn và các phương trình LaTeX](https://example.com/recovered-doc-preview.png "Xem trước tài liệu đã khôi phục")
-
 ## Toàn bộ script bạn có thể sao chép‑dán
 
 Dưới đây là chương trình đầy đủ, có thể chạy được. Lưu lại với tên `recover_docx.py` và thực thi `python recover_docx.py`.

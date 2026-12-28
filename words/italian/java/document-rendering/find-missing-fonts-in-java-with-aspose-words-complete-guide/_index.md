@@ -71,8 +71,6 @@ Prima di iniziare, assicurati di avere:
 
 Tutto qui. Nessuna libreria aggiuntiva, nessuna configurazione complessa, solo Java puro e Aspose.
 
-![Diagramma di ricerca dei font mancanti](https://example.com/find-missing-fonts.png "Diagramma di ricerca dei font mancanti")
-
 *L'immagine sopra illustra il flusso: caricamento → diagnostica → avvisi → output.*
 
 ## Passo 1: Preparare LoadOptions e Specificare il Formato del Documento

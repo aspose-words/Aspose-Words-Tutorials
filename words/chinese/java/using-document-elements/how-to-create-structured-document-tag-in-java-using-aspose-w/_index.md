@@ -146,8 +146,6 @@ System.out.println("Document saved to: " + outputPath);
 * 文本 *Content inside the tag.* 显示在控件内部。
 * 当启用 **Developer → Design Mode** 时，控件会被高亮显示。
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="展示在 Word 文件中插入的纯文本结构化文档标签的示意图"}
-
 如果控件缺失，请再次确认您在写入任何内容**之前**调用了 `insertStructuredDocumentTag`。构建器的光标必须位于标签内部才能添加文本。
 
 ## 完整可运行示例

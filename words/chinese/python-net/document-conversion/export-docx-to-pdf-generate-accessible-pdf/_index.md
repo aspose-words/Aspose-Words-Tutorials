@@ -80,8 +80,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *为什么重要：* `pdf_a1a_compliance` 标志会触发创建带标记的 PDF。标记定义逻辑阅读顺序、将标题映射到大纲层级，并将替代文本关联到图像——这些都是实现 Word 转 PDF 可访问性的核心要求。
 
-![导出 docx 为 pdf 并具备可访问性](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="导出 docx 为 pdf 并具备可访问性"}
-
 ## 将文档保存为可访问的 PDF
 
 配置好选项后，即可保存文档。生成的文件将是符合 PDF/A‑1a 标准的 PDF，满足 PDF/A 与 PDF/UA 规范。

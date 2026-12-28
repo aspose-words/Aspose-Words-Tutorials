@@ -209,5 +209,3 @@ foreach (var file in Directory.GetFiles(@"C:\Docs\Batch", "*.docx"))
 准备好迎接下一个挑战了吗？尝试将此流水线与 CI/CD 作业结合，监视 Git 仓库中新上传的 `.docx` 文件，实时转换并将生成的 Markdown 发布到静态站点生成器。你还会发现如何在各种环境（Docker、Azure Functions 等）中 **save document as markdown**。
 
 如果遇到任何问题——比如公式缺失或图片尺寸异常——请回顾技巧章节或在下方留言。祝转换愉快！
-
-![从 DOCX 到 Markdown 的转换流程图，带 LaTeX 导出 – how to export latex](https://example.com/convert-flow.png "展示如何在将 DOCX 转换为 Markdown 时导出 latex 的图示")

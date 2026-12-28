@@ -228,8 +228,6 @@ Another line of text follows the math.
 
 ---
 
-![DOCX 입력에서 TXT 출력으로 LaTeX 수식이 포함된 흐름을 보여주는 다이어그램 – convert docx to txt 프로세스](https://example.com/convert-docx-to-txt-diagram.png "convert docx to txt 워크플로우")
-
 *이미지 대체 텍스트:* **convert docx to txt workflow diagram** – DOCX를 로드하고 `TxtSaveOptions`를 구성한 뒤 LaTeX 수식이 포함된 일반 텍스트로 저장하는 과정을 보여줍니다.
 
 ## What Should You Learn Next?

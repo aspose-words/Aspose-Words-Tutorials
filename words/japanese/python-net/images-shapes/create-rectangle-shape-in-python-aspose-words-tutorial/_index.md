@@ -209,8 +209,6 @@ print(f"Document saved to {output_path}")
 
 ### 画像プレビュー *(任意)*
 
-![Pythonで影付き矩形シェイプを作成](https://example.com/rectangle-shadow.png "Pythonで影付き矩形シェイプを作成")
-
 *スクリーンショットは、淡い青色の矩形と控えめな外側影が付いた最終 PDF 出力を示しています。*
 
 ---

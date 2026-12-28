@@ -60,8 +60,6 @@ url: /ar/python/content-extraction-and-manipulation/how-to-set-callback-for-expo
 
 > **نصيحة احترافية:** إذا كنت تستخدم Aspose.Words بالفعل في خط أنابيب أكبر، يمكنك إضافة هذا رد النداء دون تعديل باقي الكود.
 
-![مخطط كيفية تعيين رد النداء](https://example.com/images/how-to-set-callback.png "كيفية تعيين رد النداء")
-
 ## المتطلبات المسبقة
 
 - Python 3.8+ (المثال يستخدم f‑strings، لذا 3.6+ يكفي).  

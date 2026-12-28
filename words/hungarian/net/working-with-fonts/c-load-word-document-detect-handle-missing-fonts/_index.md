@@ -44,8 +44,6 @@ Ebben a bemutatóban egy teljes, azonnal futtatható megoldáson vezetünk végi
 
 Készen áll? Merüljünk el.
 
-![c# load word document missing fonts detection](https://example.com/placeholder.png "c# load word document – hiányzó betűkészletek észlelése")
-
 ## 1. lépés: LoadOptions beállítása a betűkészlet‑helyettesítési figyelmeztetésekhez
 
 Amikor **c# load word document**, az Aspose.Words a saját belső betűkészlet‑beállító motorját használja. Alapértelmezés szerint csendben helyettesíti a hiányzó betűkészleteket, ami elrejtheti a problémákat. Ahhoz, hogy a motor „beszéljen”, létrehozunk egy `LoadOptions` példányt, és hozzákapcsolunk egy `FontSettings` objektumot.

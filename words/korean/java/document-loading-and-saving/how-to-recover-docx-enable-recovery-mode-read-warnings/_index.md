@@ -41,8 +41,6 @@ docx 파일을 복구하는 방법은 사무 자동화를 할 때 흔히 마주�
 
 그게 전부입니다. 위 요소들을 이미 갖추고 있다면, 바로 시작해 보세요.
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="docx 복구 방법 일러스트"}
-
 ## How to Recover DOCX – Step‑by‑Step Overview
 
 아래는 실제 코드를 작성하기 전에 살펴볼 고수준 로드맵입니다:

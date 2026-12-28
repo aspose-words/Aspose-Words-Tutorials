@@ -169,8 +169,6 @@ for (File docx : folder.listFiles((d, name) -> name.endsWith(".docx"))) {
 
 ## Visual Summary
 
-![how to save markdown example](https://example.com/markdown-save-diagram.png)
-
 *Alt text:* **how to save markdown** फ्लो डायग्राम जो Word → Aspose.Words → Markdown को दिखाता है, जिसमें LaTeX समीकरण और हाई‑रेज़ोल्यूशन इमेज शामिल हैं।
 
 ---

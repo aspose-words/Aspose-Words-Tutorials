@@ -60,8 +60,6 @@ I den här handledningen går vi igenom ett komplett, körbart exempel som visar
 
 Om du redan har detta, bra – låt oss dyka ner.
 
-![recover corrupted docx example output](https://example.com/images/recover-corrupted-docx.png "Screenshot of a successfully recovered docx displayed in Microsoft Word")
-
 ## återställ korrupt docx – Full återställningsläge
 
 Det första du vill prova är **full återställningsläge**. Detta talar om för Aspose.Words att vara förlåtande: den hoppar över oläsbara delar, bygger om det interna dokumentträdet och returnerar ett `Document`‑objekt som du fortfarande kan arbeta med.

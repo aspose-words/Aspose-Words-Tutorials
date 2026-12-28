@@ -61,8 +61,6 @@ DOCX를 Markdown으로 변환하면서 **콜백을 설정**하고 **이미지를
 
 ---
 
-![How to set callback diagram](https://example.com/images/how-to-set-callback.png "how to set callback")
-
 ## 사전 요구 사항
 
 - Python 3.8+ (예제는 f‑strings를 사용하므로 3.6 이상이면 충분합니다).  

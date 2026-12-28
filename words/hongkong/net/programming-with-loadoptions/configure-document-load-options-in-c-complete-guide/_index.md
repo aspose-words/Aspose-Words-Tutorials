@@ -243,8 +243,6 @@ Document loaded and saved to C:\Your\Path\output.pdf
 
 ## 視覺概覽
 
-![Diagram showing configure document load options flow](https://example.com/images/load-options-flow.png "Diagram showing configure document load options flow")
-
 *此圖說明了流程：回呼 → LoadOptions → Document 建構子 → 警告處理。*
 
 ## 結論

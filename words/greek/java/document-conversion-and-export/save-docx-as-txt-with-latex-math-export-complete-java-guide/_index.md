@@ -181,8 +181,6 @@ public class DocxToTxtConverter {
 
 > **Αποτέλεσμα:** Το `Math.txt` δημιουργείται στον ίδιο φάκελο και περιέχει τόσο το αρχικό κείμενο όσο και τις εξισώσεις μορφοποιημένες σε LaTeX.
 
-![Resulting txt file after saving docx as txt with LaTeX math](https://example.com/images/math-txt-output.png "Resulting txt file after saving docx as txt with LaTeX math")
-
 *Κείμενο εναλλακτικής εικόνας:* **Αρχείο txt που προκύπτει μετά την αποθήκευση docx ως txt με μαθηματικά LaTeX**
 
 ---

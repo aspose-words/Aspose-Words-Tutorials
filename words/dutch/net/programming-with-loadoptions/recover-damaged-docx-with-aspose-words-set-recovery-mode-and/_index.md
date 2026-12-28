@@ -210,5 +210,3 @@ Volgende stap? Probeer het uitvoerformaat te wijzigen naar PDF, verken aangepast
 Happy coding, en moge je documenten altijd klaarstaan!  
 
 ---
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

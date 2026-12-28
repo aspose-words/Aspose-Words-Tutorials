@@ -246,7 +246,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 ## Görsel sonuç
 
 Aşağıda, oluşturulan PDF'in (yüzen şeklin satır içi metin olarak render edildiği) bir ekran görüntüsü bulunmaktadır.  
-![aspose word to pdf çıktı örneği](https://example.com/images/aspose-word-to-pdf-output.png)
 
 *Görselin alt metni ana anahtar kelimeyi içerir, SEO gereksinimlerini karşılar.*
 

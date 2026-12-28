@@ -201,6 +201,4 @@ Agora você tem uma receita clara, de ponta a ponta, para **salvar documento com
 
 Pronto para o próximo desafio? Experimente adicionar uma marca d'água, criptografar o PDF ou juntar vários PDFs — tudo possível com Aspose.Words e sua biblioteca irmã, Aspose.Pdf. Feliz codificação!
 
-![Exemplo de salvar documento como PDF](https://example.com/images/save-document-as-pdf.png "Ilustração de um arquivo Word sendo salvo como PDF")
-
 ---

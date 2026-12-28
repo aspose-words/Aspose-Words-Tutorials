@@ -237,5 +237,3 @@ Pokud jste připraveni na další krok, zkuste experimentovat s:
 * Přidáním front‑matter metadat pro generátory statických stránek jako Hugo nebo Jekyll.
 
 Šťastné kódování a ať vám Markdown vždy zůstane úhledný! 
-
-![Diagram zobrazující tok od zdrojového dokumentu k Markdownu se složkou zdrojů – Uložení dokumentu jako Markdown](https://example.com/placeholder-diagram.png "Diagram toku Uložení dokumentu jako Markdown")

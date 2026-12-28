@@ -171,5 +171,3 @@ A szkript futtatása egy tiszta `output.txt`‑t hoz létre, amelyet bármely do
 Innen kiindulva **Word‑ot txt‑re konvertálhatsz** tömegesen, integrálhatod a szkriptet CI pipeline‑okba, vagy akár kiterjesztheted, hogy Markdown‑ot vagy HTML‑t generáljon. A fő tanulság, hogy az Aspose.Words teljes irányítást ad arról, hogyan jelenik meg az Office Math – többé nem veszik el egyenletek, többé nem kell manuálisan másolni‑beilleszteni.
 
 További kérdésed van arról, *hogyan exportáljunk matematikát* más formátumokból, vagy segítségre van szükséged a szkript finomhangolásához a saját munkafolyamatodhoz? Hagyj egy megjegyzést, és jó kódolást!
-
-![Word dokumentum mentése TXT fájlba LaTeX matematikai exporttal](https://example.com/images/save-doc-txt-latex.png "Kép, amely a konverzió után a LaTeX egyenletekkel ellátott output.txt fájlt mutatja – dokumentum mentése txt")

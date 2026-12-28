@@ -50,8 +50,6 @@ url: /ru/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substit
 
 Никаких внешних инструментов, только несколько строк кода и библиотека Aspose.Words.
 
-![Диаграмма, иллюстрирующая процесс сохранения PDF‑документа с заменой шрифтов](https://example.com/save-pdf-diagram.png "Процесс сохранения PDF‑документа")
-
 ## Требования
 
 * .NET 6.0 или новее (код также работает на .NET Framework 4.7+).  

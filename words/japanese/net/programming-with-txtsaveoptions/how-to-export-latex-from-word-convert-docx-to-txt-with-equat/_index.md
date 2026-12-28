@@ -210,5 +210,3 @@ You now know **LaTeX をエクスポートする方法** from a Word file by **d
 Ready for the next challenge? Try **docx を txt として保存** for multilingual documents, or explore converting those LaTeX snippets into PDFs with a tool like `pdflatex`. The sky’s the limit when you combine Aspose.Words with a solid LaTeX workflow.
 
 ---
-
-![フローを示す図: DOCX → Aspose.Words → LaTeX 方程式付き TXT](https://example.com/flow-diagram.png "LaTeX エクスポートのフローダイアグラム")

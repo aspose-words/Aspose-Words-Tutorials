@@ -79,8 +79,6 @@ Javaで**テキストボックス形状を作成**し、洗練されたドロッ
 
 ---
 
-![Java code creating text box shape with shadow](https://example.com/images/shadow-textbox-java.png "Java code creating text box shape with shadow")
-
 *(画像代替テキスト: “Java code creating text box shape with shadow” – 主要キーワードを含む)*
 
 ## Step 1: Set Up Your Project and Import Dependencies

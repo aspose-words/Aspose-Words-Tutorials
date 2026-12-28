@@ -194,8 +194,6 @@ Open `GroupedShapes.docx` in Microsoft Word:
 - Het selecteren van een van beide vormen markeert beide, wat bevestigt dat ze tot dezelfde groep behoren.  
 - De groep kan worden versleept, van grootte worden veranderd of opgemaakt als één enkel object.
 
-![Diagram van gegroepeerde rechthoek en ellips in een Word‑document](https://example.com/grouped-shapes.png){: .center-image alt="Diagram van gegroepeerde rechthoek en ellips in een Word‑document"}
-
 *De screenshot illustreert de uiteindelijke gegroepeerde vormen.*
 
 ---

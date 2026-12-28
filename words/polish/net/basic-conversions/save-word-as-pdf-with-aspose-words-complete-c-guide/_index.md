@@ -231,5 +231,3 @@ Omówiliśmy wszystko, co potrzebne, aby **save Word as PDF** przy użyciu Aspos
 Spróbuj, eksperymentuj z opcjonalnymi ustawieniami i wkrótce będziesz konwertować dokumenty Word na dostępne PDF w dużej skali — bez ręcznych kroków. Jeśli napotkasz problem, przejrzyj powyższe FAQ lub sprawdź dokumentację Aspose.Words; biblioteka jest dobrze utrzymana i zawiera wiele przykładów.
 
 Miłego kodowania i niech Twoje PDF będą zawsze dostępne! 🚀
-
-![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")

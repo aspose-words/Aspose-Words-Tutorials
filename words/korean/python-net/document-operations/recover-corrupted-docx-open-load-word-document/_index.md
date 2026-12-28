@@ -119,8 +119,6 @@ print(f"Document contains {paragraph_count} paragraphs after recovery.")
 
 ## 시각적 요약
 
-![손상된 docx 복구 예시](https://example.com/images/recover-corrupted-docx.png "손상된 docx 복구")
-
 *위 다이어그램은 흐름을 보여줍니다: 설치 → 구성 → 로드 → 확인/저장.*
 
 ## 흔히 발생하는 실수 및 회피 방법

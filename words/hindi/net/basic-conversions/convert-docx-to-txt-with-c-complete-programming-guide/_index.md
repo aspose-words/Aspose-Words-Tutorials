@@ -230,8 +230,6 @@ Another line of text follows the math.
 
 ---
 
-![DOCX इनपुट से TXT आउटपुट तक LaTeX समीकरणों के साथ प्रवाह दिखाता आरेख – convert docx to txt प्रक्रिया](https://example.com/convert-docx-to-txt-diagram.png "convert docx to txt कार्यप्रवाह")
-
 *Image alt text:* **convert docx to txt workflow diagram** – एक DOCX लोड करने, `TxtSaveOptions` कॉन्फ़िगर करने, और LaTeX समीकरणों के साथ साधारण टेक्स्ट के रूप में सहेजने को दर्शाता है।
 
 ## अब आपको क्या सीखना चाहिए?

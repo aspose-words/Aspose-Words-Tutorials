@@ -120,8 +120,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Skapa rektangelform med skugga](https://example.com/images/rectangle-shadow.png){: .align-center alt="exempel på rektangelform med skugga"}
-
 *Bilden ovan visar den slutgiltiga PDF‑utmatningen – en ljusblå rektangel med en mjuk grå yttre skugga, exakt som vi konfigurerade.*
 
 ## Vanliga frågor & variationer

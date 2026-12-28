@@ -129,8 +129,6 @@ Al finalizar el script, tendrás:
 * `output.md` – un archivo Markdown limpio con párrafos vacíos preservados y ecuaciones en LaTeX.  
 * `output.pdf` – un PDF accesible que cumple con PDF/UA y contiene formas flotantes correctamente etiquetadas.
 
-![Vista previa del documento recuperado que muestra párrafos vacíos preservados y ecuaciones LaTeX](https://example.com/recovered-doc-preview.png "Vista previa del documento recuperado")
-
 ## Script completo que puedes copiar‑pegar
 
 A continuación tienes el programa completo y ejecutable. Guárdalo como `recover_docx.py` y ejecuta `python recover_docx.py`.

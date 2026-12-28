@@ -43,8 +43,6 @@ Word 문서에서 **PDF 만들기**가 필요했지만 어떤 API 호출을 사�
 
 다른 라이브러리는 필요하지 않습니다.
 
-![Create PDF from Word example](https://example.com/images/create-pdf-from-word.png "Aspose.Words를 사용한 Word에서 PDF 만들기")
-
 ## Step 1 – Load the Source Word Document
 
 **docx를 pdf로 변환**하려면 먼저 Word 파일을 메모리로 가져와야 합니다. `Document` 클래스는 전체 `.docx`를 나타내며 내용, 스타일, 레이아웃에 대한 완전한 접근 권한을 제공합니다.

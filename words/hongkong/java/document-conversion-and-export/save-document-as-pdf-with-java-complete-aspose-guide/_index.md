@@ -199,5 +199,3 @@ A: Apache POI 能讀取 DOCX，但缺乏穩定的 PDF 渲染能力。若追求�
 接下來，你可以探索 **aspose convert docx pdf** 的其他功能，例如 PDF/A 相容性、數位簽章，或平行轉換多份文件。此函式庫功能豐富——不妨試試其他選項，找出最適合你工作流程的設定。
 
 有任何棘手的轉換情境或無法解決的錯誤嗎？歡迎留言，我們一起排除問題。祝開發順利，享受全新產出的 PDF 吧！  
-
-![將文件保存為 PDF 的工作流程圖](https://example.com/images/save-document-as-pdf.png "save document as pdf workflow")

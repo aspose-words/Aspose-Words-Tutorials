@@ -42,8 +42,6 @@ In deze gids lopen we stap voor stap door een schone, end‑to‑end oplossing d
 
 Als je dat hebt geregeld, laten we erin duiken.
 
-![Diagram van DOCX → TXT conversiestroom](https://example.com/convert-flow.png "Diagram dat conversie van DOCX naar TXT toont")
-
 ## DOCX opslaan als txt – Snel overzicht
 
 Op een hoog niveau bestaat het proces uit vier stappen:

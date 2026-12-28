@@ -132,8 +132,6 @@ print(f"Document saved to {output_path}")
 
 When you open *ShadowShape.docx*, you will see a blank page containing a rectangle with a soft, semi‑transparent shadow offset by 5 pt in both directions.
 
-![그림자 효과가 적용된 도형이 포함된 빈 워드 문서 생성 결과](https://example.com/placeholder-image.png){: .center-image alt="그림자 효과가 적용된 도형이 포함된 빈 워드 문서 생성 결과"}
-
 *위 이미지는 최종 출력 결과를 보여줍니다: 그림자가 적용된 사각형 도형.*
 
 ## 전체 실행 가능한 예제

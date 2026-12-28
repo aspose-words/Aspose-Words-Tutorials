@@ -247,6 +247,4 @@ Sẵn sàng cho bước tiếp theo? Hãy thử nối chuỗi quy trình này v�
 
 ---
 
-![Sơ đồ cách lưu docx thành txt](https://example.com/placeholder.png "Sơ đồ minh họa luồng quá trình lưu docx thành txt")
-
 *Văn bản thay thế hình ảnh:* **Sơ đồ cho thấy cách lưu docx thành txt bằng Aspose.Words, làm nổi bật từng bước từ tải tài liệu đến xuất công thức dưới dạng MathML.**

@@ -57,7 +57,6 @@ Om du är bekväm med grundläggande Java‑syntax är du redo att köra.
 ---
 
 ## Diagram över arbetsflödet
-![Diagram showing build grammar checker java workflow – loading a Word document, passing text to a custom model provider, and reporting grammar issues](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

@@ -44,8 +44,6 @@ Se ti sei mai trovato a fissare un rettangolo piatto pensando “potrebbe avere 
 
 Questo è tutto—nessuna libreria aggiuntiva, nessuna magia. Immergiamoci.
 
-![Esempio di una forma con un'ombra nera morbida – come aggiungere l'ombra](https://example.com/placeholder-shadow.png "esempio di come aggiungere l'ombra")
-
 ## Passo 1: Configura il progetto e importa i namespace
 
 Per prima cosa, crea una nuova app console (o qualsiasi progetto C#) e aggiungi il pacchetto NuGet Aspose.Words:

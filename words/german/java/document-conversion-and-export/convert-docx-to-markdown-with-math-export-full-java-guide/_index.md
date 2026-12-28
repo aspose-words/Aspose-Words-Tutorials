@@ -119,8 +119,6 @@ implementation 'com.aspose:aspose-words:23.10'
 
 Now that the groundwork is set, let’s walk through the conversion process step by step.
 
-![Beispiel für DOCX‑zu‑Markdown‑Konvertierung](https://example.com/convert-docx-to-markdown.png "DOCX in Markdown konvertieren")
-
 *Bild‑Alt‑Text: „Beispiel für DOCX‑zu‑Markdown‑Konvertierung, das Vorher und Nachher zeigt“*
 
 ## Wie lade ich eine DOCX‑Datei sicher?

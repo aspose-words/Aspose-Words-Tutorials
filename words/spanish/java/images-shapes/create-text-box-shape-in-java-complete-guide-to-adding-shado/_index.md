@@ -81,8 +81,6 @@ En este tutorial recorreremos todo el proceso —desde crear la forma hasta conf
 
 > **Consejo profesional:** Si aún no has instalado Aspose.Words, descarga el último JAR del repositorio oficial de Maven —este tutorial está dirigido a la versión 23.12, que soporta todas las APIs relacionadas con sombras que utilizaremos.
 
-![Código Java creando forma de cuadro de texto con sombra](https://example.com/images/shadow-textbox-java.png "Código Java creando forma de cuadro de texto con sombra")
-
 *(Texto alternativo de la imagen: “Java code creating text box shape with shadow” – incluye la palabra clave principal)*
 
 ## Paso 1: Configura tu proyecto e importa dependencias

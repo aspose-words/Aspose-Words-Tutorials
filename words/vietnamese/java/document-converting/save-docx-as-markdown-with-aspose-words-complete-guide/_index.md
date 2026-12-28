@@ -199,5 +199,3 @@ Hãy thoải mái thử nghiệm—đổi `LATEX` sang `Unicode`, bật nhúng h
 - Nếu bạn cần chuyển ngược lại—**convert word document markdown** về lại `.docx`—hãy kiểm tra `LoadOptions` của Aspose cho markdown và overload `Document.save` ghi ra `docx`.
 
 Chúc lập trình vui vẻ, và hy vọng tài liệu của bạn luôn đồng bộ!
-
-![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")

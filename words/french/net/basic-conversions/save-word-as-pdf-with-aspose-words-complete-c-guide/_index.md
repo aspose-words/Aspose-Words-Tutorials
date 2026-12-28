@@ -228,5 +228,3 @@ Nous avons couvert tout ce qu’il faut savoir pour **sauvegarder Word en PDF** 
 Essayez, expérimentez avec les paramètres optionnels, et vous serez bientôt capable de convertir des documents Word en PDFs accessibles à grande échelle—sans étapes manuelles. En cas de problème, consultez la FAQ ci‑dessus ou la documentation d’Aspose.Words ; la bibliothèque est bien maintenue et propose de nombreux exemples.
 
 Bon codage, et que vos PDFs soient toujours accessibles ! 🚀
-
-![exemple de sauvegarde de word en pdf](https://example.com/images/save-word-as-pdf.png "Capture d’écran montrant un DOCX converti en PDF accessible")

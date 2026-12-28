@@ -235,8 +235,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 ## 視覺結果
 以下是產生的 PDF 截圖（浮動圖形呈現為內聯文字）。
 
-![aspose word to pdf 輸出範例](https://example.com/images/aspose-word-to-pdf-output.png)
-
 *圖片的 alt 文字包含主要關鍵字，符合 SEO 要求。*
 
 ## 常見問與答

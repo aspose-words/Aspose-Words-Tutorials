@@ -207,5 +207,3 @@ Voel je vrij om te experimenteren: probeer verschillende `EmptyParagraphExportMo
 Heb je vragen over **export word document markdown** of heb je hulp nodig bij het afstemmen van de output voor een static‑site generator? Laat een reactie achter hieronder, en happy coding!  
 
 ---
-
-![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")

@@ -80,8 +80,6 @@ I den här handledningen går vi igenom hela processen—från att skapa formen 
 
 > **Pro tip:** Om du ännu inte har installerat Aspose.Words, hämta den senaste JAR-filen från det officiella Maven‑arkivet—denna handledning riktar sig mot version 23.12, som stöder alla skuggrelaterade API:er vi kommer att använda.
 
-![Java‑kod som skapar text box shape med skugga](https://example.com/images/shadow-textbox-java.png "Java‑kod som skapar text box shape med skugga")
-
 *(Bildens alt‑text: “Java code creating text box shape with shadow” – innehåller huvudnyckelordet)*
 
 ## Steg 1: Ställ in ditt projekt och importera beroenden

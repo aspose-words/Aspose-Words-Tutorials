@@ -63,8 +63,6 @@ Przejdziemy przez każdy wiersz kodu, wyjaśnimy, dlaczego każdy element ma zna
 
 > **Co otrzymasz:** kompletny, działający program, jasne wyjaśnienie każdego kroku oraz wskazówki, jak skalować rozwiązanie na większe dokumenty lub różne dostawców LLM.
 
-![diagram samouczka lokalnego LLM](https://example.com/local-llm-tutorial-diagram.png "Diagram ilustrujący przepływ samouczka lokalnego LLM")
-
 ## Wymagania wstępne
 
 - .NET 6.0 SDK lub nowszy (możesz pobrać go ze strony Microsoftu)

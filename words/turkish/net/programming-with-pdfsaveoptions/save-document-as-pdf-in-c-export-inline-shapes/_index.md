@@ -224,8 +224,6 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 ## Görsel Genel Bakış  
 
-![Save document as PDF akış şeması, yükle → yapılandır → kaydet adımlarını gösterir](https://example.com/flowchart.png "Save document as PDF akış şeması")
-
 *Alt metin:* **Save document as PDF akış şeması** – bir DOCX'i yükleme, satır içi dışa aktarmayı yapılandırma ve PDF olarak kaydetme üç adımlı sürecini gösterir.
 
 ---

@@ -228,8 +228,6 @@ class FullDemo
 
 ## สรุปภาพรวม
 
-![แผนภาพการทำงานบันทึก Word เป็น PDF](https://example.com/diagram.png "การทำงานบันทึก Word เป็น PDF")
-
 *ข้อความแทนภาพ:* **save word as pdf** workflow แสดงการโหลด, การเก็บ warning, และการสร้าง PDF.
 
 ## คำถามที่พบบ่อย & คำตอบ

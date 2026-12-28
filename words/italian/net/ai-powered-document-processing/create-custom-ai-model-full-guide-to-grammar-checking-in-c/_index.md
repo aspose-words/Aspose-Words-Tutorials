@@ -76,8 +76,6 @@ Non sono necessari pacchetti NuGet aggiuntivi oltre al client AI e al parser DOC
 
 ---
 
-![Diagramma che illustra come creare un modello AI personalizzato, caricare un file DOCX, eseguire il controllo grammaticale e visualizzare i risultati](https://example.com/ai-grammar-workflow.png "Diagramma del flusso di lavoro per creare un modello AI personalizzato")
-
 *Testo alternativo: Diagramma che mostra come creare un modello AI personalizzato e eseguire il controllo grammaticale su un documento Word.*
 
 ---

@@ -46,8 +46,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ đầy đủ,
 
 Chỉ vậy—không cần gói bổ sung, không cần cờ dòng lệnh phức tạp. Hãy bắt đầu.
 
-![Sơ đồ mô tả luồng từ tệp DOCX tới các đầu ra Markdown và TXT – quy trình convert docx to markdown](https://example.com/convert-docx-workflow.png "quy trình convert docx to markdown")
-
 ## Bước 1: Cài đặt Aspose.Words cho Python
 
 Đầu tiên, bạn cần thư viện Aspose.Words. Mở terminal và chạy:

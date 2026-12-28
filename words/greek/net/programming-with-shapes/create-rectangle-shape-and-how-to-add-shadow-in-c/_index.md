@@ -111,8 +111,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 Όταν ανοίξετε το *ShadowRectangle.docx* στο Microsoft Word, θα δείτε ένα ορθογώνιο 200 × 100 σημείων με σκιά σκούρου γκρι, ελαφρώς θολή, 30 % διαφανή, μετατοπισμένη τρία σημεία προς τα δεξιά και κάτω. Το αποτέλεσμα είναι διακριτικό αλλά προσθέτει βάθος σε διαφορετικά επίπεδες διατάξεις.
 
-![create rectangle shape with shadow in Aspose.Words](https://example.com/placeholder-image.png "create rectangle shape with shadow in Aspose.Words")
-
 *Κείμενο alt εικόνας:* **δημιουργία σχήματος ορθογωνίου με σκιά στο Aspose.Words** – η εικόνα δείχνει το τελικό έγγραφο με το σκιασμένο ορθογώνιο.
 
 ## Συνηθισμένες παραλλαγές και ειδικές περιπτώσεις

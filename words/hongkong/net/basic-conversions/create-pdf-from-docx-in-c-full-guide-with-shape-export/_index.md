@@ -39,8 +39,6 @@ url: /zh-hant/net/basic-conversions/create-pdf-from-docx-in-c-full-guide-with-sh
 
 不需要額外的第三方工具；Aspose.Words 會在內部處理繁重的工作。
 
-![Create PDF from DOCX example showing exported shapes](https://example.com/images/create-pdf-from-docx.png "Create PDF from DOCX example showing exported shapes")
-
 ## 從 DOCX 建立 PDF – 步驟 1：載入來源文件
 
 我們首先要將 Word 檔載入到 `Aspose.Words.Document` 物件中。可以把它想像成在記憶體中開啟檔案，以便進行操作。

@@ -223,8 +223,6 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 ## نظرة بصرية عامة  
 
-![مخطط تدفق حفظ المستند كملف PDF يظهر خطوات التحميل → التكوين → الحفظ](https://example.com/flowchart.png "مخطط تدفق حفظ المستند كملف PDF")
-
 *نص بديل:* **مخطط تدفق حفظ المستند كملف PDF** — يوضح عملية الثلاث خطوات: تحميل DOCX، تكوين تصدير المضمّن، وحفظ كـ PDF.
 
 ---

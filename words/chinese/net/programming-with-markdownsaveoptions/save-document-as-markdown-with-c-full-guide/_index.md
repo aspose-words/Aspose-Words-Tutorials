@@ -235,5 +235,3 @@ string uniqueName = $"{Guid.NewGuid()}_{fileName}";
 * 为 Hugo 或 Jekyll 等静态站点生成器添加 front‑matter 元数据。
 
 祝编码愉快，愿你的 Markdown 永远保持整洁！
-
-![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")

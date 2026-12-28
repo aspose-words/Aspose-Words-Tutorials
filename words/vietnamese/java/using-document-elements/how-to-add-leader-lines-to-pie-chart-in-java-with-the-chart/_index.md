@@ -108,8 +108,6 @@ public class AddLeaderLinesDemo {
 
 Lệnh `saveAsPng` là tùy chọn nhưng hữu ích để xác minh kết quả hình ảnh. Sau khi chạy chương trình, bạn sẽ thấy một hình ảnh tương tự như dưới đây.
 
-![Thêm leader lines vào biểu đồ tròn](https://example.com/assets/pie-leader-lines.png "Thêm leader lines vào biểu đồ tròn – lát nổ với màu xanh dương và leader lines")
-
 *Hình: Một biểu đồ tròn trong đó lát đầu tiên được nổ, màu xanh dương, và được kết nối với nhãn bằng một leader line.*
 
 ## Tùy chỉnh leader lines (nâng cao)

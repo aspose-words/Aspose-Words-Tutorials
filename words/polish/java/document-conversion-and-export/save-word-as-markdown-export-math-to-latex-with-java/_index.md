@@ -198,8 +198,6 @@ Uruchom program (`java MathToLatexMarkdown`) i zobaczysz komunikat w konsoli pot
 
 ## Oczekiwany zrzut ekranu wyniku
 
-![zapisz word jako markdown wynik z równaniami LaTeX](https://example.com/images/markdown-latex-output.png "zapisz word jako markdown wynik z równaniami LaTeX")
-
 *Obraz przedstawia fragment wygenerowanego Markdownu, w którym równanie `\int_{a}^{b} f(x)\,dx` jest otoczone `$$`.*
 
 ---

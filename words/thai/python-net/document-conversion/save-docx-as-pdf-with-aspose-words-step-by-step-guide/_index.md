@@ -302,8 +302,6 @@ A: Use `options.save_mode = aw.saving.PdfSaveMode.PDF_A_2B`. Aspose.Words provid
 
 ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับความง่ายในการแปลงไฟล์ Word เป็น PDF เพียงไม่กี่บรรทัดของ Python!
 
-![save docx as pdf illustration](https://example.com/images/save-docx-as-pdf.png "Illustration showing the save docx as pdf process")
-
 ---
 
 ## What Should You Learn Next?

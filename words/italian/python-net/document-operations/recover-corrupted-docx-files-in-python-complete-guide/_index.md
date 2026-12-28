@@ -203,8 +203,6 @@ Questo stampa avvisi come “Failed to load image part X – skipped”, aiutand
 
 Di seguito trovi un semplice diagramma di flusso che visualizza il processo di recupero.  
 
-![recover corrupted docx workflow diagram](https://example.com/images/recover-corrupted-docx.png "Diagramma che mostra i passaggi per recuperare docx corrotto")
-
 *Alt text:* **diagramma del flusso di recupero di docx corrotto** che illustra le opzioni di caricamento, la modalità di recupero e i passaggi di validazione.
 
 ---

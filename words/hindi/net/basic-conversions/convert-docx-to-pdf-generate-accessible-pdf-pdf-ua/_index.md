@@ -38,8 +38,6 @@ url: /hi/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-u
 
 कोई बाहरी टूल नहीं, कोई गड़बड़ पोस्ट‑प्रोसेसिंग नहीं। अंत तक आपके पास एक तैयार‑उपयोग स्निपेट होगा जिसे आप किसी भी C# कंसोल ऐप, वेब सर्विस, या Azure फ़ंक्शन में डाल सकते हैं।
 
-![DOCX को PDF में बदलने का चित्रण](https://example.com/convert-docx-to-pdf.png "DOCX को PDF में बदलें")
-
 ## आवश्यकताएँ
 
 | आवश्यकता | क्यों महत्वपूर्ण है |

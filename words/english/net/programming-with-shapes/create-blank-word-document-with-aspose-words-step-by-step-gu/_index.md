@@ -186,8 +186,6 @@ Shapes must be added to a node that can contain them, such as a `Paragraph`. The
 
 ## Visual Result
 
-![Rectangle shape with gray shadow in a Word document – add shadow word example](https://example.com/placeholder-image.png "add shadow word example")
-
 *Image alt text includes the secondary keyword **add shadow word** to satisfy SEO.*
 
 ---

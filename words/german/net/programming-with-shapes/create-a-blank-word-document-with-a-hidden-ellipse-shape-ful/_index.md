@@ -70,8 +70,6 @@ Haben Sie jemals ein **leeres Word‑Dokument** erstellen und darin eine Form ve
 
 Keine externen Bibliotheken außer Aspose.Words sind erforderlich, und der Code funktioniert mit Version 24.10 oder neuer (die `Hidden`‑Eigenschaft wurde in diesem Release eingeführt). Lassen Sie uns beginnen.
 
-![Diagramm einer versteckten Ellipse in einem leeren Word‑Dokument](https://example.com/hidden-ellipse.png "Versteckte Ellipsenform in ein leeres Word‑Dokument eingefügt")
-
 ## Leeres Word‑Dokument erstellen und eine versteckte Ellipsenform einfügen
 
 Der erste Schritt besteht darin, ein brandneues Dokument zu erzeugen. Denken Sie an `Document` als leere Leinwand; `DocumentBuilder` ist Ihr Pinsel.

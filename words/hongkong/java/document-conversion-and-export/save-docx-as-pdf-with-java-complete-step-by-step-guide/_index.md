@@ -181,6 +181,4 @@ public class DocxToPdfConverter {
 
 祝開發順利，如有任何問題，歡迎留下評論！ 
 
-![save docx as pdf output preview](https://example.com/images/save-docx-as-pdf.png "save docx as pdf")
-
 ---

@@ -119,8 +119,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Tạo hình chữ nhật có bóng](https://example.com/images/rectangle-shadow.png){: .align-center alt="ví dụ tạo hình chữ nhật có bóng"}
-
 *Hình ảnh trên hiển thị kết quả PDF cuối cùng – một hình chữ nhật màu xanh nhạt với bóng ngoài màu xám mềm mại, chính xác như chúng ta đã cấu hình.*
 
 ## Câu hỏi thường gặp & Biến thể

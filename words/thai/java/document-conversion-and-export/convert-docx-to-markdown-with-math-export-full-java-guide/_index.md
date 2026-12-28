@@ -117,8 +117,6 @@ implementation 'com.aspose:aspose-words:23.10'
 
 เมื่อพื้นฐานพร้อมแล้ว, มาดูขั้นตอนการแปลงกันทีละขั้นตอน
 
-![Convert DOCX to Markdown example](https://example.com/convert-docx-to-markdown.png "convert docx to markdown")
-
 *Image alt text: “convert docx to markdown example showing before and after”*
 
 ## จะโหลดไฟล์ DOCX อย่างปลอดภัยได้อย่างไร?

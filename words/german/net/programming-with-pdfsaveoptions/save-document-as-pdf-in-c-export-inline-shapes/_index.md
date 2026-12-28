@@ -203,8 +203,6 @@ Nachdem Sie den `WrapType` angepasst haben, führen Sie denselben `doc.Save`‑A
 
 ## Visuelle Übersicht  
 
-![Flussdiagramm zum Speichern eines Dokuments als PDF, das die Schritte Laden → Konfigurieren → Speichern zeigt](https://example.com/flowchart.png "Flussdiagramm zum Speichern eines Dokuments als PDF")
-
 *Alt‑Text:* **Flussdiagramm zum Speichern eines Dokuments als PDF** – veranschaulicht den dreischrittigen Prozess des Ladens einer DOCX, der Konfiguration des Inline‑Exports und des Speicherns als PDF.
 
 ## Fazit  

@@ -211,8 +211,6 @@ Varje av dessa utökningar bygger på samma grundkoncept: **lägg till skugga p�
 
 ### Bildförhandsgranskning *(valfritt)*
 
-![Skapa rektangulär form med skugga i Python](https://example.com/rectangle-shadow.png "Skapa rektangulär form med skugga i Python")
-
 *Skärmdumpen visar det slutgiltiga PDF‑utdata med en ljusblå rektangel och en subtil yttre skugga.*
 
 ---

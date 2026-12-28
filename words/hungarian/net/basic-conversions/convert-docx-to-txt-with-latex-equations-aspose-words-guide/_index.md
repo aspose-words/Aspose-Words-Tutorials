@@ -213,5 +213,3 @@ Most már egy stabil, vég‑a‑végig megoldással rendelkezel, amely **docx k
 Készen állsz a következő kihívásra? Próbáld meg a generált `.txt`‑et egy statikus weboldalkészítőbe betáplálni, vagy közvetlenül egy LaTeX fordítóba irányítani az automatikus jelentéskészítéshez. A lehetőségek végtelenek, és a most tanult kód könnyen skálázható.
 
 Ha elakadsz, vagy ötleteid vannak a további fejlesztésekhez, hagyj egy megjegyzést alább. Boldog kódolást! 
-
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")

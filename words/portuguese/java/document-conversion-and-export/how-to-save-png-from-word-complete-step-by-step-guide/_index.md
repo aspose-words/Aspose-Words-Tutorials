@@ -145,8 +145,6 @@ Se você usou a configuração de uma página por imagem, o Aspose adicionará a
 
 Ao abrir qualquer um desses arquivos, você verá PNGs nítidos e sem perdas que correspondem à formatação original do Word—tabelas permanecem alinhadas, fontes são renderizadas corretamente e imagens mantêm sua resolução original.
 
-![como salvar png exemplo de saída](https://example.com/assets/png-output.png "como salvar png exemplo de saída")
-
 *Texto alternativo: como salvar png exemplo de saída*
 
 ## Exemplo completo em funcionamento

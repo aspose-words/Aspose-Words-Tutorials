@@ -158,8 +158,6 @@ Cuối cùng, ghi tài liệu ra đĩa. Tệp sẽ chứa nhóm ẩn, bạn có 
 
 Chạy chương trình sẽ tạo ra `GroupedShapes.docx` trong thư mục output. Mở tệp sẽ không thấy bất kỳ hình nào vì nhóm đã bị ẩn, nhưng XML vẫn tham chiếu tới hình chữ nhật và ellipse.
 
-![Ví dụ custom shapes word](https://example.com/images/custom-shapes-word.png "Ví dụ custom shapes word")
-
 *Ảnh chụp màn hình minh họa nhóm ẩn (chỉ hiển thị khi bật văn bản ẩn).*
 
 ## Các biến thể phổ biến và trường hợp đặc biệt

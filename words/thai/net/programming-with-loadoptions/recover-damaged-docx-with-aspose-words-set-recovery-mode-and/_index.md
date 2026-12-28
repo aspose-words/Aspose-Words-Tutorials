@@ -186,5 +186,3 @@ A: ใช้ `RecoveryMode.RecoverAll`. มันพยายามเก็บ�
 ขั้นตอนต่อไป? ลองเปลี่ยนรูปแบบผลลัพธ์เป็น PDF, สำรวจการบันทึกข้อผิดพลาดแบบกำหนดเอง, หรือรวมตรรกะนี้เข้าไปใน Web API ที่ซ่อมแซมเอกสารที่อัปโหลดโดยอัตโนมัติ. ความเป็นไปได้ไม่มีที่สิ้นสุด, และด้วยกลยุทธ์ **load word document recovery** ที่เหมาะสม, ไฟล์ Word ที่เสียจะไม่เป็นอุปสรรคอีกต่อไป.
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้เอกสารของคุณพร้อมใช้งานเสมอ!  
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

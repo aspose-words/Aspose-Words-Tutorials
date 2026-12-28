@@ -135,8 +135,6 @@ public class InsertCommandButtonDemo {
 
 ### لقطة الشاشة المتوقعة
 
-![مستند Word يظهر الزر المدرج مع حجم الزر المحدد](https://example.com/images/set-button-size.png "لقطة شاشة لملف Word حيث تم تعيين حجم الزر باستخدام Aspose.Words for Java")
-
 *نص بديل:* تعيين حجم الزر في مستند Word باستخدام Java
 
 ## الخطوة 5 (اختياري): إضافة المزيد من العناصر أو تنسيق الزر

@@ -39,8 +39,6 @@ url: /ru/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extra
 
 **Prerequisites** – вам нужен .NET 6+ (или .NET Framework 4.7.2+) и лицензия Aspose.Words (бесплатная trial‑версия подходит для этой демонстрации). Базовые знания C# и работы с файловой системой упростят процесс, но руководство полностью автономно.
 
-![Макет папки после конвертации Word в Markdown](https://example.com/convert-word-to-markdown.png "Макет папки после конвертации Word в Markdown")
-
 *Макет папки после конвертации — файл markdown находится рядом с папкой `assets`, в которой хранятся все извлечённые изображения.*
 
 ---

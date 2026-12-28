@@ -43,8 +43,6 @@ That’s it.  No extra NuGet packages beyond `Aspose.Words` are required.
 
 ## Overview Diagram
 
-![Create PDF from Word conversion flow with font detection](https://example.com/flow-diagram.png "Create PDF from Word process")
-
 *Alt text: Diagram illustrating the steps to create PDF from Word while detecting missing fonts.*
 
 ---

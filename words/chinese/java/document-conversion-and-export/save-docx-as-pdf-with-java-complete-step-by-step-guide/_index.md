@@ -197,6 +197,4 @@ public class DocxToPdfConverter {
 
 祝编码愉快，如有问题欢迎留言交流！
 
-![将 docx 保存为 pdf 的输出预览](https://example.com/images/save-docx-as-pdf.png "将 docx 保存为 pdf")
-
 ---

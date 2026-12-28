@@ -217,8 +217,6 @@ Aspose.Words รองรับเงาเพียงหนึ่งเงา�
 
 ## ภาพประกอบ
 
-![สร้างรูปสี่เหลี่ยมในเอกสาร Word ด้วย Java](https://example.com/images/rectangle-shadow.png)
-
 *ข้อความแทนภาพ:* **create rectangle shape** แสดงภาพสี่เหลี่ยมสีไซอานพร้อมเงาตกสีเทาในเอกสาร Word.
 
 ---

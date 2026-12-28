@@ -163,8 +163,6 @@ Infine, scrivi il documento su disco. Il file conterrà il gruppo nascosto, che 
 
 L’esecuzione del programma crea `GroupedShapes.docx` nella cartella di output. L’apertura del file non mostra forme visibili perché il gruppo è nascosto, ma l’XML fa ancora riferimento al rettangolo e all’ellisse.
 
-![Esempio di forme personalizzate in Word](https://example.com/images/custom-shapes-word.png "Esempio di forme personalizzate in Word")
-
 *Lo screenshot illustra il gruppo nascosto (visibile solo quando il testo nascosto è abilitato).*
 
 ## Varianti comuni e casi limite

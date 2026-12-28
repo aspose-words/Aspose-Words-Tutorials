@@ -201,6 +201,4 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 
 ---
 
-![将文档保存为 PDF 示例](https://example.com/images/save-document-as-pdf.png "Word 文件保存为 PDF 的示意图")
-
 ---

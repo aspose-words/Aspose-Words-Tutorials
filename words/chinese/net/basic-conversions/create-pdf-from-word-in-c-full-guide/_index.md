@@ -41,8 +41,6 @@ url: /zh/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 
 不需要其他库。
 
-![从 Word 创建 PDF 示例](https://example.com/images/create-pdf-from-word.png "使用 Aspose.Words 从 Word 创建 PDF")
-
 ## 第一步 – 加载源 Word 文档
 
 在你能够**将 docx 转换为 pdf**之前，需要先将 Word 文件加载到内存中。`Document` 类代表整个 `.docx`，并提供对其内容、样式和布局的完整访问。

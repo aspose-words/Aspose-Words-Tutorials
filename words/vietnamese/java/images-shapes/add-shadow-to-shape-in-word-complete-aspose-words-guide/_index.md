@@ -235,5 +235,3 @@ Chúng tôi đã chỉ ra **cách thêm bóng cho hình dạng** trong tài li�
 Sẵn sàng cho thử thách tiếp theo? Hãy thử áp dụng các màu khác nhau cho từng hình dạng, hoặc kết hợp bóng với phản chiếu để có hiệu ứng hình ảnh phong phú hơn. Bạn cũng có thể khám phá lớp `ShapeStyle` của Aspose.Words để điều chỉnh độ dày đường viền, mẫu nền hoặc quay 3‑D.  
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ với đồng nghiệp, star repo Aspose.Words, hoặc để lại bình luận với các thử nghiệm của mình. Chúc lập trình vui vẻ!  
-
-![Hình dạng Word với bóng xanh – ví dụ thêm bóng cho hình dạng](https://example.com/images/shape-shadow.png "ví dụ thêm bóng cho hình dạng")

@@ -258,5 +258,3 @@ Co dalej? Spróbuj zamienić `FontWarningHandler` na logger zapisujący do bazy 
 Masz pytania dotyczące konkretnego przypadku brzegowego — np. obsługi funkcji OpenType lub pracy z zaszyfrowanymi plikami DOCX? Zostaw komentarz poniżej i powodzenia w kodowaniu!  
 
 ---
-
-![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")

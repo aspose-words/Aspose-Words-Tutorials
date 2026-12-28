@@ -179,8 +179,6 @@ Open `output.md` in een Markdown‑viewer; je zult afbeeldingsreferenties zien z
 
 Die regel bewijst dat we succesvol **extract images from docx** en **generate unique image name** voor elk hebben uitgevoerd.
 
-![Diagram showing convert word to markdown process](https://example.com/convert-word-to-markdown-diagram.png "convert word to markdown process")
-
 *Het diagram hierboven visualiseert de stroom: laad DOCX → onderschep resources → hernoem → sla Markdown op.*
 
 ## Stap 4: Veelvoorkomende randgevallen afhandelen

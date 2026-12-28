@@ -133,8 +133,6 @@ print(f"Document saved to {output_path}")
 
 Когда вы откроете *ShadowShape.docx*, вы увидите пустую страницу с прямоугольником, у которого мягкая полупрозрачная тень смещена на 5 pt в обе стороны.
 
-![Result of create blank word document with a shape featuring a shadow effect](https://example.com/placeholder-image.png){: .center-image alt="Результат создания пустого документа Word с фигурой, содержащей эффект тени"}
-
 *Изображение выше показывает окончательный результат: прямоугольная фигура с видимой применённой тенью.*
 
 ## Полный исполняемый пример

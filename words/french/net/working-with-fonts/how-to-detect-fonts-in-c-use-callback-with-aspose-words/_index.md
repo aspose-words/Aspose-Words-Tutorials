@@ -41,8 +41,6 @@ Nous couvrirons :
 
 ---
 
-![Comment détecter les polices dans un document Word à l’aide du rappel d’avertissement Aspose.Words](https://example.com/images/detect-fonts.png "comment détecter les polices dans un document Word")
-
 ## Ce dont vous avez besoin
 
 * **.NET 6.0** ou version ultérieure (l’exemple compile également avec .NET Framework 4.6+).  

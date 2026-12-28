@@ -130,8 +130,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 Markdown을 VS Code, GitHub, 혹은 정적 사이트 생성기 등 어떤 뷰어에서 열어도 Word 문서에 있던 원본 이미지가 정확히 같은 위치에 렌더링되는 것을 확인할 수 있습니다.
 
-![Resources 폴더와 추출된 이미지가 표시된 폴더 구조 – docx를 markdown으로 저장](https://example.com/placeholder.png "추출된 이미지의 폴더 구조 – docx를 markdown으로 저장")
-
 *Image alt text: “Resources 폴더와 추출된 이미지가 표시된 폴더 구조 – docx를 markdown으로 저장” – 주요 키워드에 대한 이미지 alt 요구 사항을 충족합니다.*
 
 ## Full Working Example (Copy‑Paste Ready)

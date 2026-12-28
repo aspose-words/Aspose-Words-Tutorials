@@ -130,8 +130,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 你可以在任何檢視器（VS Code、GitHub 或靜態網站產生器）中開啟此 Markdown，應能看到原始圖片正確呈現在 Word 文件中的位置。
 
-![顯示 Resources 資料夾及提取圖片的資料夾結構 – save docx as markdown](https://example.com/placeholder.png "提取圖片的資料夾結構 – save docx as markdown")
-
 *圖片 alt 文字：“提取圖片的資料夾結構 – save docx as markdown” – 符合主要關鍵字的圖片 alt 要求。*
 
 ## 完整範例（可直接複製貼上）

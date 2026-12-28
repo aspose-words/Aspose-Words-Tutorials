@@ -45,8 +45,6 @@ Word ファイルにたくさんの数式が含まれているものを、きれ
 
 ## Aspose を使用して DOCX を Markdown に変換する方法
 
-![DOCX → Aspose.Words → LaTeX 数式付き Markdown へのフローを示す図](https://example.com/diagram.png "Aspose の使い方図")
-
 全体像はシンプルです：**load**、**configure**、**save**。それぞれを詳しく見ていきましょう。
 
 ### 1. Aspose.Words for .NET をインストールする

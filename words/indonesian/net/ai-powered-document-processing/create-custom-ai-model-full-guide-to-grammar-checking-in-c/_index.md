@@ -73,8 +73,6 @@ Dalam tutorial ini kami akan membahas solusi ringan yang di‑host sendiri yang 
 
 Tidak diperlukan paket NuGet tambahan selain klien AI dan parser DOCX; tutorial ini menunjukkan secara tepat direktif `using` yang Anda perlukan.
 
-![Diagram yang menunjukkan cara membuat model AI kustom dan menjalankan pemeriksaan tata bahasa pada dokumen Word.](https://example.com/ai-grammar-workflow.png "Diagram alur kerja membuat model AI kustom")
-
 *​Teks alternatif: Diagram yang menunjukkan cara membuat model AI kustom dan menjalankan pemeriksaan tata bahasa pada dokumen Word.*
 
 ## Langkah 1: Buat Model AI Kustom – Siapkan Endpoint dan Autentikasi

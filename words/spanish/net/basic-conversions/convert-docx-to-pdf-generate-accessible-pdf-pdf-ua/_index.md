@@ -40,8 +40,6 @@ Sin herramientas externas, sin procesamiento posterior desordenado. Al final ten
 
 ---
 
-![ilustración de convertir docx a pdf](https://example.com/convert-docx-to-pdf.png "convertir docx a pdf")
-
 ## Requisitos previos
 
 | Requisito | Por qué es importante |

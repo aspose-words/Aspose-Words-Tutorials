@@ -245,8 +245,6 @@ Kesinlikle. `Document` oluşturulmadan önce `LoadOptions`'a `Password = "yourPa
 
 ## Görsel Genel Bakış
 
-![Belge yükleme seçeneklerini yapılandırma akışını gösteren diyagram](https://example.com/images/load-options-flow.png "Belge yükleme seçeneklerini yapılandırma akışını gösteren diyagram")
-
 *Görsel akışı gösterir: callback → LoadOptions → Document yapıcı → uyarı işleme.*
 
 ## Sonuç

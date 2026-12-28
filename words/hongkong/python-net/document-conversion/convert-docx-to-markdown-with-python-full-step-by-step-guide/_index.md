@@ -44,8 +44,6 @@ url: /zh-hant/python/document-conversion/convert-docx-to-markdown-with-python-fu
 
 就這些——不需額外套件，也不需要繁雜的指令列參數。現在就開始吧。
 
-![說明 DOCX 檔案到 Markdown 與 TXT 輸出的流程圖 – convert docx to markdown workflow](https://example.com/convert-docx-workflow.png "convert docx to markdown workflow")
-
 ## 步驟 1：安裝 Aspose.Words for Python
 
 首先，你需要 Aspose.Words 套件。打開終端機並執行：

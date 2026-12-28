@@ -174,8 +174,6 @@ Aspose.Words `Chart` क्लास पर `setShadow(boolean)` मेथड �
 * चार्ट के चारों ओर एक पतला ग्रे बॉर्डर है।
 * यदि आपने एक्सप्लोड चरण जोड़ा है, तो स्लाइस थोड़े अलग हो गए हैं।
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="शैडो और ग्रे बॉर्डर वाला Word चार्ट"}
-
 ## सामान्य प्रश्न और किनारे‑के‑केस हैंडलिंग
 
 ### यदि दस्तावेज़ में कई चार्ट हों तो क्या करें?

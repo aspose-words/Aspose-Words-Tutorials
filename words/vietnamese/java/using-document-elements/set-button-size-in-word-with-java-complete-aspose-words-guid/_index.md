@@ -135,8 +135,6 @@ Khi bạn mở `CommandButtonDemo.docx` trong Microsoft Word, bạn sẽ thấy 
 
 ### Expected Output Screenshot
 
-![Word document showing the inserted button with the set button size](https://example.com/images/set-button-size.png "Screenshot of a Word file where the button size has been set using Aspose.Words for Java")
-
 *Alt text:* set button size in a Word document using Java
 
 ## Step 5 (Optional): Add More Controls or Style the Button

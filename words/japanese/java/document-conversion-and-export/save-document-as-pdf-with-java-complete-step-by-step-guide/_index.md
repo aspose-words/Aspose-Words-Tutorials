@@ -200,6 +200,4 @@ You now have a clear, end‑to‑end recipe to **save document as PDF** using Ja
 
 ---
 
-![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
-
 ---

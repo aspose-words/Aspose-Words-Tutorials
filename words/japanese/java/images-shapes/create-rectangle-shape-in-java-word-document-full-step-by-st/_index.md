@@ -199,8 +199,6 @@ Aspose.Words はシェイプごとに単一の影しかサポートしていま�
 
 ## 画像イラスト
 
-![create rectangle shape in Java Word document](https://example.com/images/rectangle-shadow.png)
-
 *Alt text:* **create rectangle shape** のイラストで、Word ドキュメント内にシアンの矩形とグレーのドロップシャドウが表示されています。
 
 ## まとめと次のステップ

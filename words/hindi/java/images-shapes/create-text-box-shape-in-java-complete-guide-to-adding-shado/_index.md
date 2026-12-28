@@ -82,8 +82,6 @@ url: /hi/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-addi
 
 ---
 
-![Java code creating text box shape with shadow](https://example.com/images/shadow-textbox-java.png "Java code creating text box shape with shadow")
-
 *(Image alt text: “शैडो के साथ टेक्स्ट बॉक्स शैप बनाते हुए जावा कोड” – includes primary keyword)*
 
 ## चरण 1: प्रोजेक्ट सेट अप करें और डिपेंडेंसीज़ इम्पोर्ट करें

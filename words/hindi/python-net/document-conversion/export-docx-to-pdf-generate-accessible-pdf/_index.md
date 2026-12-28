@@ -82,8 +82,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Why this matters:* `pdf_a1a_compliance` फ़्लैग टैग्ड PDF बनाने को ट्रिगर करता है। टैग्स तार्किक पढ़ने का क्रम निर्धारित करते हैं, हेडिंग को आउटलाइन लेवल से मैप करते हैं, और चित्रों के साथ वैकल्पिक टेक्स्ट जोड़ते हैं—जो word to pdf accessibility के मुख्य आवश्यकताएँ हैं।
 
-![export docx to pdf with accessibility](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="सुलभता के साथ docx को pdf में निर्यात"}
-
 ## Save the document as an accessible PDF
 
 विकल्पों को कॉन्फ़िगर करने के बाद, आप दस्तावेज़ को सहेज सकते हैं। परिणामी फ़ाइल एक PDF/A‑1a‑अनुपालन दस्तावेज़ होगी जो PDF/A और PDF/UA दोनों विनिर्देशों को पूरा करती है।

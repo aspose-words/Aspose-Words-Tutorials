@@ -43,8 +43,6 @@ C’est tout. Aucun paquet NuGet supplémentaire au-delà de `Aspose.Words` n’
 
 ## Diagramme d’aperçu
 
-![Diagramme illustrant les étapes de création de PDF à partir de Word tout en détectant les polices manquantes](https://example.com/flow-diagram.png "Processus de création de PDF à partir de Word")
-
 *Texte alternatif : Diagramme illustrant les étapes de création de PDF à partir de Word tout en détectant les polices manquantes.*
 
 ---

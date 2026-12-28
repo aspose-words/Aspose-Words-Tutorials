@@ -179,8 +179,6 @@ mvn compile exec:java -Dexec.mainClass="com.example.markdown.WordToMarkdownConve
 
 Эта строка доказывает, что мы успешно **extract images from docx** и **generate unique image name** для каждого.
 
-![Диаграмма, показывающая процесс конвертации Word в Markdown](https://example.com/convert-word-to-markdown-diagram.png "процесс конвертации word в markdown")
-
 *Диаграмма выше визуализирует поток: загрузка DOCX → перехват ресурсов → переименование → сохранение Markdown.*
 
 ## Шаг 4: Обработка распространённых граничных случаев

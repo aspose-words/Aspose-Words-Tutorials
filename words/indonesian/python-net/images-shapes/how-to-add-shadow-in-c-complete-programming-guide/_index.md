@@ -43,8 +43,6 @@ Jika Anda pernah menatap sebuah persegi panjang datar dan berpikir “ini butuh 
 
 Itu saja—tanpa pustaka tambahan, tanpa sulap. Mari kita mulai.
 
-![Contoh bentuk dengan bayangan hitam lembut – cara menambahkan bayangan](https://example.com/placeholder-shadow.png "contoh cara menambahkan bayangan")
-
 ## Langkah 1: Siapkan Proyek dan Impor Namespace
 
 Pertama, buat aplikasi console baru (atau proyek C# apa pun) dan tambahkan paket NuGet Aspose.Words:

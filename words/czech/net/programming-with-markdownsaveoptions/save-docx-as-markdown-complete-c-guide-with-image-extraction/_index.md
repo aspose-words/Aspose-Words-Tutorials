@@ -231,5 +231,3 @@ Nyní máte robustní, end‑to‑end řešení pro **uložení docx jako markdo
 Připraveni na další krok? Zkuste převést dávku DOCX souborů ve smyčce, nebo experimentujte s příznakem `ExportImagesAsBase64`, který vloží obrázky přímo do Markdown – oba jsou jen pár řádků daleko.  
 
 Pokud vám tento průvodce přišel užitečný, neváhejte ho sdílet, dát hvězdičku repozitáři, kde uchováváte své ukázky, nebo zanechat komentář s vlastními úpravami. Šťastné kódování!
-
-![Diagram pracovního postupu ukazující proces uložení docx jako markdown](https://example.com/placeholder.png "workflow ukládání docx jako markdown")

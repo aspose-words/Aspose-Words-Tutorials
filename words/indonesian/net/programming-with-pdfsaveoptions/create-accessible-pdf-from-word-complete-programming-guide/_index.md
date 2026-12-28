@@ -280,8 +280,6 @@ Apa selanjutnya? Cobalah menambahkan metadata kustom, bereksperimen dengan bahas
 
 Ada pertanyaan atau mengalami kendala? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding, dan jadikan PDF Anda ramah untuk semua orang! 
 
-![Contoh membuat PDF aksesibel](https://example.com/images/create-accessible-pdf.png "Contoh membuat PDF aksesibel")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Membuat PDF Aksesibel dari Word – Panduan Lengkap](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

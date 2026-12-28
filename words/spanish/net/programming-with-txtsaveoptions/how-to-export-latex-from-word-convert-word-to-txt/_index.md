@@ -181,8 +181,6 @@ class Program
 
 Guarda el archivo como `Program.cs`, ejecuta `dotnet run -- input.docx output.txt`, y tendrás una utilidad de **convertir Word a TXT** que también **extrae LaTeX de Word**.
 
-![Cómo exportar LaTeX desde Word diagrama](https://example.com/placeholder.png "Cómo exportar LaTeX desde Word")
-
 *El texto alternativo de la imagen incluye la palabra clave principal para SEO.*
 
 ## Preguntas frecuentes

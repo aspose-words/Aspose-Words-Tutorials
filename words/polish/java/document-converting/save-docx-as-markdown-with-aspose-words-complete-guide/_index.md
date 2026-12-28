@@ -200,5 +200,3 @@ Nauczyłeś się właśnie, jak **save docx as markdown** przy użyciu Aspose.Wo
 - Jeśli potrzebujesz zrobić to w drugą stronę — **convert word document markdown** z powrotem do `.docx` — sprawdź `LoadOptions` Aspose dla markdown oraz przeciążenie `Document.save`, które zapisuje do `docx`.
 
 Szczęśliwego kodowania i niech Twoja dokumentacja zawsze pozostaje zsynchronizowana!  
-
-![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")

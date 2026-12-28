@@ -69,8 +69,6 @@ In diesem Tutorial gehen wir ein praxisnahes Beispiel durch, das ein DOCX lädt,
 
 Das ist alles. Keine zusätzlichen Bibliotheken, keine komplexe Konfiguration, nur reines Java und Aspose.
 
-![Diagramm zum Finden fehlender Schriftarten](https://example.com/find-missing-fonts.png "Diagramm zum Finden fehlender Schriftarten")
-
 *Das obige Bild veranschaulicht den Ablauf: Laden → Diagnostik → Warnungen → Ausgabe.*
 
 ## Schritt 1: LoadOptions vorbereiten und das Dokumentformat angeben

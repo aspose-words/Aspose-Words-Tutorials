@@ -117,8 +117,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![그림자가 있는 직사각형 모양 만들기](https://example.com/images/rectangle-shadow.png){: .align-center alt="그림자 예시가 있는 직사각형 모양 만들기"}
-
 *위 이미지는 최종 PDF 출력물을 보여줍니다 – 연한 파란색 직사각형에 부드러운 회색 외부 그림자가 적용된 모습이며, 우리가 설정한 대로 정확히 표시됩니다.*
 
 ## Common Questions & Variations

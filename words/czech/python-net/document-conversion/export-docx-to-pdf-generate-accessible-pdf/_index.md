@@ -82,8 +82,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Proč je to důležité:* Příznak `pdf_a1a_compliance` spouští vytvoření označeného PDF. Štítky definují logické pořadí čtení, mapují nadpisy na úrovně osnovy a přiřazují alternativní texty k obrázkům – klíčové požadavky pro přístupnost při převodu z Wordu do PDF.
 
-![export docx to pdf with accessibility](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="export docx to pdf with accessibility"}
-
 ## Save the document as an accessible PDF
 
 Po nastavení možností můžete dokument uložit. Výsledný soubor bude dokument splňující PDF/A‑1a, který vyhovuje jak specifikacím PDF/A, tak PDF/UA.

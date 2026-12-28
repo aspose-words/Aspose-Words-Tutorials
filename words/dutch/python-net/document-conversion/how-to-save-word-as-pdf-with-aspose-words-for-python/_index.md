@@ -130,8 +130,6 @@ Het aanroepen van `doc.save` met de `PdfSaveOptions`‑instantie voert de daadwe
 
 Na het uitvoeren van het script zou je `out.pdf` in de opgegeven map moeten vinden. Het openen van de PDF in een viewer (Adobe Reader, Chrome, enz.) toont dezelfde inhoud als in `shapes.docx`, waarbij zwevende vormen nu inline worden weergegeven.
 
-![PDF-preview na save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Schermafbeelding die het resultaat van save word as pdf toont met Aspose.Words"}
-
 ## Veelvoorkomende randgevallen afhandelen
 
 ### Grote documenten of beperkt geheugen

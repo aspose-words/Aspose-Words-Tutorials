@@ -72,8 +72,6 @@ A lényeg: a megfelelő könyvtárral egyetlen hívással elvégezheted a konver
 
 Ennyi—nincs Office telepítés, nincs COM interop, csak tiszta C#.
 
-![Diagram a DOCX PDF-re konvertálásának folyamata C#‑ben az Aspose.Words használatával](https://example.com/convert-docx-to-pdf-csharp.png "convert docx to pdf c# munkafolyamat")
-
 *(alternatív szöveg: convert docx to pdf c# munkafolyamat diagram)*
 
 ## 1. lépés: Aspose.Words telepítése NuGet‑en keresztül

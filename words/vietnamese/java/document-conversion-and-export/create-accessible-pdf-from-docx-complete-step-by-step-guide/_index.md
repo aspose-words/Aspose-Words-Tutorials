@@ -81,8 +81,6 @@ Bây giờ hãy đi sâu vào mã.
 
 ## Tạo PDF Truy cập được với Aspose.Words – Tổng Quan
 
-![Sơ đồ cho thấy cách tạo PDF truy cập được từ tệp DOCX](https://example.com/images/create-accessible-pdf-diagram.png "Quy trình tạo PDF truy cập được")
-
 Hình ảnh trên mô tả quy trình bốn bước mà chúng ta sẽ thực hiện. Lưu ý cách **compliance level** nằm giữa việc tải tài liệu và lưu — đây là phần cốt lõi của **how to set compliance** một cách chính xác.
 
 ## Bước 1: Tải Tệp DOCX

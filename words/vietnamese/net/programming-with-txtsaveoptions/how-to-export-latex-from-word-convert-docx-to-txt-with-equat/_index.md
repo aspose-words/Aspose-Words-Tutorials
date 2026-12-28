@@ -211,5 +211,3 @@ Bây giờ bạn đã biết **cách xuất latex** từ một tệp Word bằng
 Sẵn sàng cho thử thách tiếp theo? Hãy thử **lưu docx thành txt** cho các tài liệu đa ngôn ngữ, hoặc khám phá việc chuyển các đoạn LaTeX này thành PDF bằng công cụ như `pdflatex`. Không gì là không thể khi bạn kết hợp Aspose.Words với một quy trình LaTeX vững chắc.
 
 ---
-
-![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")

@@ -162,8 +162,6 @@ Enfin, écrivez le document sur le disque. Le fichier contiendra le groupe masqu
 
 L’exécution du programme crée `GroupedShapes.docx` dans le dossier de sortie. L’ouverture du fichier ne montre aucune forme visible parce que le groupe est masqué, mais le XML fait toujours référence au rectangle et à l’ellipse.
 
-![Exemple de formes personnalisées Word](https://example.com/images/custom-shapes-word.png "Exemple de formes personnalisées Word")
-
 *La capture d’écran illustre le groupe masqué (visible uniquement lorsque le texte masqué est activé).*
 
 ## Variations courantes et cas limites

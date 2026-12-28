@@ -119,8 +119,6 @@ implementation 'com.aspose:aspose-words:23.10'
 
 Bây giờ nền tảng đã sẵn sàng, hãy cùng đi qua quy trình chuyển đổi từng bước.
 
-![Ví dụ chuyển đổi DOCX sang Markdown](https://example.com/convert-docx-to-markdown.png "chuyển đổi docx sang markdown")
-
 *Văn bản thay thế hình ảnh: “ví dụ chuyển đổi docx sang markdown hiển thị trước và sau”*
 
 ## Làm sao để tải tệp DOCX một cách an toàn?

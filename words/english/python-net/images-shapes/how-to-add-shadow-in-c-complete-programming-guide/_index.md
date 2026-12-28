@@ -42,8 +42,6 @@ If you’ve ever stared at a flat rectangle and thought “this could use a litt
 
 That’s it—no extra libraries, no magic. Let’s dive in.
 
-![Example of a shape with a soft black shadow – how to add shadow](https://example.com/placeholder-shadow.png "how to add shadow example")
-
 ## Step 1: Set Up the Project and Import Namespaces
 
 First, create a new console app (or any C# project) and add the Aspose.Words NuGet package:

@@ -116,8 +116,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Create rectangle shape with shadow](https://example.com/images/rectangle-shadow.png){: .align-center alt="create rectangle shape with shadow example"}
-
 *上圖展示最終的 PDF 輸出——淡藍色矩形搭配柔和的灰色外陰影，正如我們所設定的樣子。*
 
 ## 常見問題與變化

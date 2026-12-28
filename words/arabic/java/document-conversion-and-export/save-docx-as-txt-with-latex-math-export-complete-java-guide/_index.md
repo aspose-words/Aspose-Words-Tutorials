@@ -179,8 +179,6 @@ public class DocxToTxtConverter {
 
 > **النتيجة:** `Math.txt` موجود في نفس المجلد ويحتوي على النص الأصلي ومعادلات بصيغة LaTeX.
 
-![ملف txt الناتج بعد حفظ docx كملف txt مع رياضيات LaTeX](https://example.com/images/math-txt-output.png "ملف txt الناتج بعد حفظ docx كملف txt مع رياضيات LaTeX")
-
 *نص بديل للصورة:* **ملف txt الناتج بعد حفظ docx كملف txt مع رياضيات LaTeX**
 
 ---

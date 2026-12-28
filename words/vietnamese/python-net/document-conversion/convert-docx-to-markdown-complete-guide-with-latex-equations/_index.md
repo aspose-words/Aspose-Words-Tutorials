@@ -233,8 +233,6 @@ for filename in os.listdir(source_dir):
 
 ## Visual Overview
 
-![Sơ đồ quy trình chuyển đổi docx sang markdown](https://example.com/convert-docx-to-md.png "chuyển đổi docx sang markdown")
-
 *Alt text:* *Sơ đồ minh họa quy trình chuyển đổi file DOCX sang Markdown đồng thời xuất các phương trình Word thành LaTeX.*
 
 ---

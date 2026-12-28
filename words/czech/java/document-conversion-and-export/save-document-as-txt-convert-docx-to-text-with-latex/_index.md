@@ -32,8 +32,6 @@ V tomto tutoriálu vás provedeme přesnými kroky, jak **convert docx to txt** 
 
 ---
 
-![save document as txt workflow](https://example.com/placeholder-image.png "Diagram znázorňující proces ukládání dokumentu jako txt")
-
 *Alt text: průběh ukládání dokumentu jako txt diagram ukazující načítání, konfiguraci možností a kroky ukládání.*
 
 ## Co budete potřebovat

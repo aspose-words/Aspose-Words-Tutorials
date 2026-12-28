@@ -46,8 +46,6 @@ url: /el/java/document-rendering/how-to-handle-fonts-in-java-with-aspose-words-c
 
 Δεν απαιτούνται πρόσθετα frameworks—απλώς καθαρή Java και το Aspose.Words JAR.
 
-![Διάγραμμα που δείχνει πώς να διαχειριστείτε τις γραμματοσειρές σε Java με Aspose.Words](https://example.com/handle-fonts-diagram.png "διάγραμμα πώς να διαχειριστείτε τις γραμματοσειρές")
-
 *Κείμενο alt εικόνας: διάγραμμα πώς να διαχειριστείτε τις γραμματοσειρές*
 
 ---

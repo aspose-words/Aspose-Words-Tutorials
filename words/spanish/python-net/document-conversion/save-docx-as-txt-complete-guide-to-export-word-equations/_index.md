@@ -73,8 +73,6 @@ Eso es todo—sin bibliotecas extra, sin dependencias pesadas.
 
 ---
 
-![Diagrama que ilustra el flujo de guardar docx como txt con exportación de ecuaciones LaTeX](https://example.com/images/save-docx-as-txt-workflow.png "flujo de guardar docx como txt")
-
 *Texto alternativo de la imagen: flujo de guardar docx como txt mostrando los pasos de conversión*
 
 ## Paso 1: Cargar el documento de Word – Preparándose para save docx as txt

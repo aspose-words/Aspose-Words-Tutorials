@@ -119,8 +119,6 @@ implementation 'com.aspose:aspose-words:23.10'
 
 Sekarang fondasi telah siap, mari kita jalani proses konversi langkah demi langkah.
 
-![contoh convert docx to markdown menunjukkan sebelum dan sesudah](https://example.com/convert-docx-to-markdown.png "convert docx to markdown")
-
 *Image alt text: “convert docx to markdown example showing before and after”*
 
 ## Bagaimana cara memuat file DOCX dengan aman?

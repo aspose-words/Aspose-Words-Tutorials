@@ -41,8 +41,6 @@ Než se pustíme do práce, ujistěte se, že máte po ruce:
 
 Žádné další třetí strany nejsou potřeba; Aspose.Words zvládne těžkou práci interně.
 
-![Create PDF from DOCX example showing exported shapes](https://example.com/images/create-pdf-from-docx.png "Create PDF from DOCX example showing exported shapes")
-
 ## Vytvoření PDF z DOCX – Krok 1: Načtení zdrojového dokumentu
 
 Prvním krokem je načíst Word soubor do objektu `Aspose.Words.Document`. Představte si to jako otevření souboru v paměti, abyste s ním mohli manipulovat.

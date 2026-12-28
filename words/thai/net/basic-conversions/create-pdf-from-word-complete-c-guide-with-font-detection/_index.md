@@ -43,8 +43,6 @@ url: /th/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-font-d
 
 ## แผนภาพภาพรวม
 
-![สร้าง PDF จาก Word ด้วยการตรวจจับฟอนต์ที่หายไป](https://example.com/flow-diagram.png "กระบวนการสร้าง PDF จาก Word")
-
 *Alt text: แผนภาพแสดงขั้นตอนการสร้าง PDF จาก Word พร้อมการตรวจจับฟอนต์ที่หายไป.*
 
 ---

@@ -33,8 +33,6 @@ In deze tutorial lopen we een praktische voorbeeld door dat een `.docx` laadt, e
 
 > **Pro tip:** Als je alleen problemen wilt markeren en je geeft niet om de visuele “track changes” weergave, kun je de revisiestap overslaan en gewoon de `GrammarSuggestion`‑collectie lezen. Maar de meesten houden van die Word‑achtige feedback‑lus—dus behandelen we die.
 
-![Hoe grammatica te controleren in een Word‑document met getrackte wijzigingen](https://example.com/grammar-check-diagram.png "Diagram dat de grammaticacontrole workflow toont – hoe grammatica te controleren in een Word‑document")
-
 ---
 
 ## Wat je nodig hebt

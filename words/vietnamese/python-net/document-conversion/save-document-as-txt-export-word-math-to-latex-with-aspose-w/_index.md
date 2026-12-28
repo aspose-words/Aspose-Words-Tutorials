@@ -189,6 +189,4 @@ Có thêm câu hỏi về *cách xuất công thức* từ các định dạng k
 
 ---
 
-![Lưu tài liệu Word dưới dạng tệp TXT với xuất công thức LaTeX](https://example.com/images/save-doc-txt-latex.png "Hình ảnh hiển thị file output.txt với các công thức LaTeX sau khi chuyển đổi – lưu tài liệu dưới dạng txt")
-
 ---

@@ -132,8 +132,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 Je kunt de Markdown openen in elke viewer (VS Code, GitHub, of een statische site‑generator) en je zou de oorspronkelijke afbeeldingen precies op de plek moeten zien waar ze in het Word‑document stonden.
 
-![Mappenstructuur die Resources‑map toont met geëxtraheerde afbeeldingen – docx opslaan als markdown](https://example.com/placeholder.png "Mappenstructuur voor geëxtraheerde afbeeldingen – docx opslaan als markdown")
-
 *Afbeeldings‑alt‑tekst: “Folder structure for extracted images – save docx as markdown” – voldoet aan de alt‑vereiste voor het primaire zoekwoord.*
 
 ## Volledig werkend voorbeeld (klaar om te kopiëren‑plakken)

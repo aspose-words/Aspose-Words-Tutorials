@@ -68,8 +68,6 @@ Har du någonsin behövt skapa ett **tomt Word-dokument** och sedan dölja en fo
 
 Inga externa bibliotek utöver Aspose.Words krävs, och koden fungerar med version 24.10 eller nyare (egenskapen `Hidden` introducerades i den releasen). Låt oss komma igång.
 
-![Diagram av en dold ellips i ett tomt Word-dokument](https://example.com/hidden-ellipse.png "Dold ellipsform infogad i ett tomt Word-dokument")
-
 ## Skapa ett tomt Word-dokument och infoga en dold ellipsform
 
 Det första steget är att skapa ett helt nytt dokument. Tänk på `Document` som en tom duk; `DocumentBuilder` är din pensel.

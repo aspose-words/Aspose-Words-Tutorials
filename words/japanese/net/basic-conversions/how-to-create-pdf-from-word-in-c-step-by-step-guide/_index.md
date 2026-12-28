@@ -48,8 +48,6 @@ dotnet add package Aspose.Words
 
 このワンライナーで最新の安定版（2026年3月時点、バージョン 23.12）が取得されます。  
 
-![PDF作成例](https://example.com/placeholder-image.png "PDF作成例")
-
 *Alt text: “PDF作成例”*  
 
 *(この画像はプレースホルダーです – 公開時にはご自身のスクリーンショットに差し替えてください。)*

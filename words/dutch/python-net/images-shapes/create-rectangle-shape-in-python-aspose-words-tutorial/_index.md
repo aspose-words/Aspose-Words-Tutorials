@@ -209,8 +209,6 @@ Elk van deze uitbreidingen bouwt voort op dezelfde kernconcepten: **schaduw toev
 
 ### Voorbeeld afbeelding *(optioneel)*
 
-![Rechthoekvorm maken met schaduw in Python](https://example.com/rectangle-shadow.png "Rechthoekvorm maken met schaduw in Python")
-
 *De screenshot toont de uiteindelijke PDF‑output met een lichtblauwe rechthoek en een subtiele buitenste schaduw.*
 
 ---

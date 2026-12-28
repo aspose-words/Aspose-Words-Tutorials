@@ -157,8 +157,6 @@ namespace AccessiblePdfDemo
 
 **Exécuter le programme** affiche quelques lignes d’état et vous laisse avec `output.pdf`. Ouvrez‑le dans n’importe quel lecteur PDF qui prend en charge les vérifications d’accessibilité, et vous verrez que le document est correctement balisé.
 
-![Exemple de création de PDF accessible](https://example.com/images/accessible-pdf.png "Capture d'écran montrant un PDF balisé créé avec Aspose.Words – créer un PDF accessible")
-
 ## Cas limites et questions fréquentes  
 
 ### Que faire si mon DOCX n’a pas de texte alternatif pour les images ?  

@@ -179,8 +179,6 @@ Open `output.md` in any Markdown viewer; you’ll notice image references like:
 
 That line proves we successfully **extract images from docx** and **generate unique image name** for each.
 
-![Diagram showing convert word to markdown process](https://example.com/convert-word-to-markdown-diagram.png "convert word to markdown process")
-
 *The diagram above visualizes the flow: load DOCX → intercept resources → rename → save Markdown.*
 
 ## Step 4: Handling Common Edge Cases

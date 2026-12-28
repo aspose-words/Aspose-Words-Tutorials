@@ -211,5 +211,3 @@ Další kroky? Zkuste změnit výstupní formát na PDF, prozkoumejte vlastní l
 Šťastné kódování a ať jsou vaše dokumenty vždy připravené!  
 
 ---
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

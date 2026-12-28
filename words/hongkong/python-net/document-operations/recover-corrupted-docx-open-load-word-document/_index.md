@@ -117,8 +117,6 @@ print(f"Document contains {paragraph_count} paragraphs after recovery.")
 
 ## 視覺摘要
 
-![修復損毀 docx 範例](https://example.com/images/recover-corrupted-docx.png "修復損毀 docx")
-
 *上圖說明了流程：安裝 → 設定 → 載入 → 驗證/儲存。*
 
 ## 常見陷阱與避免方法

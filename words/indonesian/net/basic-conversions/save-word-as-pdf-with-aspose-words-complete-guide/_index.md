@@ -230,8 +230,6 @@ Jika tidak ada peringatan yang muncul, operasi **save word as pdf** Anda menggun
 
 ## Ringkasan Visual
 
-![Save Word as PDF workflow diagram](https://example.com/diagram.png "Save Word as PDF workflow")
-
 *Image alt text:* **save word as pdf** workflow yang menunjukkan pemuatan, pengumpulan peringatan, dan output PDF.
 
 ## Pertanyaan Umum & Jawaban

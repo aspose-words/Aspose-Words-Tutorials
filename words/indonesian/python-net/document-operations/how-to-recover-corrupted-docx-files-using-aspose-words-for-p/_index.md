@@ -127,8 +127,6 @@ Setelah skrip selesai, Anda akan memiliki:
 * `output.md` – file Markdown bersih dengan paragraf kosong yang dipertahankan dan persamaan LaTeX.  
 * `output.pdf` – PDF yang dapat diakses dan mematuhi PDF/UA serta berisi bentuk mengambang yang ditandai dengan benar.
 
-![Pratinjau dokumen yang dipulihkan menampilkan paragraf kosong yang dipertahankan dan persamaan LaTeX](https://example.com/recovered-doc-preview.png "Pratinjau dokumen yang dipulihkan")
-
 ## Skrip lengkap yang dapat Anda salin‑tempel
 
 Berikut adalah program lengkap yang dapat dijalankan. Simpan sebagai `recover_docx.py` dan jalankan `python recover_docx.py`.

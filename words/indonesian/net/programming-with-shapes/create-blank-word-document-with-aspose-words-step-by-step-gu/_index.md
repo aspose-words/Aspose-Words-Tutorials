@@ -194,8 +194,6 @@ Anda dapat menambahkan shape langsung ke `Run` atau ke `Story`. Untuk penempatan
 
 ## Hasil Visual
 
-![Bentuk persegi panjang dengan bayangan abu-abu dalam dokumen Word – add shadow word example](https://example.com/placeholder-image.png "add shadow word example")
-
 *Teks alt gambar mencakup kata kunci sekunder **add shadow word** untuk memenuhi kebutuhan SEO.*
 
 ---

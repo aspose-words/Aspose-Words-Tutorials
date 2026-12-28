@@ -78,8 +78,6 @@ Sie benötigen drei Dinge, bevor Sie beginnen: .NET 6.0 (oder neuer), das Aspo
 - Eine Beispiel‑`input.docx` mit normalem Text **und** mindestens einer Office‑Math‑Gleichung
 - Ihre bevorzugte IDE (Visual Studio, Rider, VS Code usw.)
 
-![Beispiel für die Konvertierung von docx zu markdown](https://example.com/convert-docx-to-markdown.png "Beispiel für die Konvertierung von docx zu markdown")
-
 *Bild‑Alt‑Text: "Beispiel für die Konvertierung von docx zu markdown, das Code und Ausgabedatei zeigt"*  
 
 ## Schritt 1: Laden der DOCX‑Datei

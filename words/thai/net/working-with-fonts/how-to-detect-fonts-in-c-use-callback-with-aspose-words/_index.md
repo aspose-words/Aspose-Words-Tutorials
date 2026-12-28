@@ -38,8 +38,6 @@ url: /th/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspos
 
 ---
 
-![วิธีตรวจจับฟอนต์ในเอกสาร Word ด้วย Aspose.Words warning callback](https://example.com/images/detect-fonts.png "วิธีตรวจจับฟอนต์ในเอกสาร Word")
-
 ## สิ่งที่คุณต้องการ
 
 * **.NET 6.0** หรือใหม่กว่า (ตัวอย่างนี้ยังคอมไพล์ได้กับ .NET Framework 4.6+)  

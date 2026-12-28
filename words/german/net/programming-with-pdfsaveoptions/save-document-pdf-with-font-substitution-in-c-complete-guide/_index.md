@@ -50,8 +50,6 @@ Wir beginnen damit, ein Word‑Dokument zu laden, dann konfigurieren wir **PdfSa
 
 Keine externen Tools, nur ein paar Code‑Zeilen und die Aspose.Words‑Bibliothek.
 
-![Diagram illustrating the save document pdf process with font substitution](https://example.com/save-pdf-diagram.png "Save Document PDF Flow")
-
 ## Voraussetzungen
 
 * .NET 6.0 oder höher (der Code funktioniert auch mit .NET Framework 4.7+).  

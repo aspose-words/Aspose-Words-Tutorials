@@ -123,8 +123,6 @@ Bu kod parçası, kurtarılan dosyanın aşağı akış sistemlerine teslim edil
 
 ## Görsel Özet
 
-![Bozuk docx dosyasını kurtarma örneği](https://example.com/images/recover-corrupted-docx.png "Bozuk docx dosyasını kurtarma")
-
 *Yukarıdaki diyagram akışı gösterir: kur → yapılandır → yükle → doğrula/kaydet.*
 
 ## Yaygın Tuzaklar ve Nasıl Kaçınılır

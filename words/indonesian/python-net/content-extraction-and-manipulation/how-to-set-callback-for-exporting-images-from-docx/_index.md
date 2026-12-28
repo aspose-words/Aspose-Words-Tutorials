@@ -60,8 +60,6 @@ Dalam tutorial ini kami akan membahas solusi lengkap yang siap dijalankan yang m
 
 > **Pro tip:** Jika Anda sudah menggunakan Aspose.Words dalam pipeline yang lebih besar, Anda dapat menambahkan callback ini tanpa mengubah kode lainnya.
 
-![Diagram cara menetapkan callback](https://example.com/images/how-to-set-callback.png "cara menetapkan callback")
-
 ## Prasyarat
 
 - Python 3.8+ (contoh menggunakan f‑strings, jadi 3.6+ sudah cukup).  

@@ -209,8 +209,6 @@ Each of these extensions builds on the same core concepts: **add shadow to shape
 
 ### Image Preview *(optional)*
 
-![Create rectangle shape with shadow in Python](https://example.com/rectangle-shadow.png "Create rectangle shape with shadow in Python")
-
 *The screenshot shows the final PDF output with a light‑blue rectangle and a subtle outer shadow.*
 
 ---

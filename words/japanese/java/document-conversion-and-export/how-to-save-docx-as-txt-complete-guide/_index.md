@@ -246,6 +246,4 @@ Ready for the next step? Try chaining this routine with a file‑watcher service
 
 ---
 
-![DOCX を TXT に保存する方法の図](https://example.com/placeholder.png "DOCX を TXT に保存するフローを示す図")
-
 *画像の代替テキスト:* **Aspose.Words を使用して DOCX を TXT に保存する手順を示す図で、ドキュメントの読み込みから数式を MathML としてエクスポートするまでの各ステップをハイライトしています。**

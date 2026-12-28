@@ -181,8 +181,6 @@ public class DocxToTxtConverter {
 
 > **परिणाम:** `Math.txt` उसी फ़ोल्डर में बनता है और इसमें मूल टेक्स्ट के साथ LaTeX‑फ़ॉर्मेटेड समीकरण भी होते हैं।
 
-![Resulting txt file after saving docx as txt with LaTeX math](https://example.com/images/math-txt-output.png "Resulting txt file after saving docx as txt with LaTeX math")
-
 *Image alt text:* **Resulting txt file after saving docx as txt with LaTeX math**
 
 ---

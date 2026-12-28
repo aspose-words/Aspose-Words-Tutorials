@@ -230,8 +230,6 @@ Zauważ, że całka pojawia się jako czysty ciąg LaTeX, podczas gdy otaczając
 
 ---
 
-![Diagram przedstawiający przepływ od wejścia DOCX do wyjścia TXT z równaniami LaTeX – proces konwersji docx do txt](https://example.com/convert-docx-to-txt-diagram.png "przepływ konwersji docx do txt")
-
 *Image alt text:* **diagram przepływu konwersji docx do txt** – ilustruje ładowanie DOCX, konfigurowanie `TxtSaveOptions` i zapisywanie jako czysty tekst z równaniami LaTeX.
 
 ## Co powinieneś się nauczyć dalej?

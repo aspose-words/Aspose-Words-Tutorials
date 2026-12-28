@@ -241,5 +241,3 @@ We hebben laten zien **hoe je schaduw aan een vorm** toevoegt in een Word‑docu
 Klaar voor de volgende uitdaging? Probeer verschillende kleuren toe te passen op individuele vormen, of combineer schaduwen met reflecties voor een rijker visueel effect. Je kunt ook de `ShapeStyle`‑klasse van Aspose.Words verkennen om lijndikte, vulpatronen of 3‑D‑rotatie aan te passen.  
 
 Als je deze gids nuttig vond, deel hem dan met teamgenoten, geef een ster aan de Aspose.Words‑repo, of laat een reactie achter met je eigen experimenten. Veel programmeerplezier!  
-
-![Word‑vorm met blauwe schaduw – voorbeeld van schaduw toevoegen aan vorm](https://example.com/images/shape-shadow.png "voorbeeld van schaduw toevoegen aan vorm")

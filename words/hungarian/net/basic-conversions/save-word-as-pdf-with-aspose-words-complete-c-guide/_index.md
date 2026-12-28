@@ -230,5 +230,3 @@ Mindent áttekintettünk, ami ahhoz szükséges, hogy **save Word as PDF**‑t v
 Próbáld ki, kísérletezz a opcionális beállításokkal, és hamarosan nagy mennyiségben tudsz Word dokumentumokat hozzáférhető PDF‑ekké konvertálni – manuális lépések nélkül. Ha elakadsz, nézd át a fenti FAQ‑t vagy a Aspose.Words dokumentációt; a könyvtár jól karbantartott és rengeteg mintát tartalmaz.
 
 Boldog kódolást, és legyenek a PDF‑eid mindig hozzáférhetőek! 🚀
-
-![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")

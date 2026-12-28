@@ -39,8 +39,6 @@ url: /ar/java/document-loading-and-saving/aspose-font-substitution-tutorial-hand
 
 ---
 
-![مخطط درس استبدال الخطوط في Aspose](https://example.com/images/font-substitution-diagram.png "مخطط درس استبدال الخطوط في Aspose")
-
 ## الخطوة 1 – تعريف Callback للتحذير لالتقاط عمليات الاستبدال  
 
 أول شيء تقوم به Aspose.Words عندما لا يستطيع العثور على الخط المطلوب هو إطلاق حدث `WarningInfo`. من خلال تنفيذ `IWarningCallback` يمكنك تسجيله، عرضه، أو حتى إلغاء التحميل إذا رغبت.

@@ -136,8 +136,6 @@ Gdy otworzysz `CommandButtonDemo.docx` w Microsoft Word, zobaczysz przycisk **Su
 
 ### Oczekiwany zrzut ekranu
 
-![Dokument Word pokazujący wstawiony przycisk z ustawionym rozmiarem przycisku](https://example.com/images/set-button-size.png "Zrzut ekranu pliku Word, w którym rozmiar przycisku został ustawiony przy użyciu Aspose.Words for Java")
-
 *Alt text:* ustaw rozmiar przycisku w dokumencie Word przy użyciu Javy
 
 ## Krok 5 (Opcjonalnie): Dodaj więcej kontrolek lub stylizuj przycisk

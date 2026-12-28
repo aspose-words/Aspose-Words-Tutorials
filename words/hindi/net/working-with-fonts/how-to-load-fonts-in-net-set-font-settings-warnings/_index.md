@@ -63,8 +63,6 @@ url: /hi/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warni
 
 बस इतना ही—कोई अतिरिक्त सेवा, कोई अजीब कॉन्फ़िग फ़ाइल नहीं। यदि आपके पास ये तीन चीज़ें हैं, तो आप आगे बढ़ सकते हैं।
 
-![how to load fonts example diagram](https://example.com/how-to-load-fonts-diagram.png)
-
 *Image alt text: how to load fonts example diagram*
 
 ## चरण 1: Load Options बनाएं और कस्टम फ़ॉन्ट सेटिंग्स सक्षम करें  

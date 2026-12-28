@@ -217,8 +217,6 @@ The `OfficeMathExportMode` enumeration determines how Office Math objects are ex
 
 ## Vizuální přehled
 
-![příklad převodu docx na txt](https://example.com/images/convert-docx-to-txt.png "příklad převodu docx na txt")
-
 [příklad převodu docx na txt](https://example.com/images/convert-docx-to-txt.png "příklad převodu docx na txt")
 
 *Alt text:* “příklad převodu docx na txt ukazující, jak je soubor Word uložen jako prostý text s rovnicemi LaTeX”

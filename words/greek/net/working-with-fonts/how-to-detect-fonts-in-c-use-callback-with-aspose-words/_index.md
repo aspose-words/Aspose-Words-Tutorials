@@ -43,8 +43,6 @@ url: /el/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspos
 
 ---
 
-![Πώς να εντοπίσετε γραμματοσειρές σε ένα έγγραφο Word χρησιμοποιώντας το Aspose.Words warning callback](https://example.com/images/detect-fonts.png "πώς να εντοπίσετε γραμματοσειρές σε ένα έγγραφο Word")
-
 ## Τι Θα Χρειαστείτε
 
 * **.NET 6.0** ή νεότερη έκδοση (το παράδειγμα μεταγλωττίζεται επίσης με .NET Framework 4.6+).  

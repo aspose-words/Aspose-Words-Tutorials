@@ -161,8 +161,6 @@ public class GroupShapesExample {
 
 Όταν ανοίξετε το `output.docx`, θα δείτε ένα ορθογώνιο με την εικόνα μέσα του. Κάνοντας κλικ στο σχήμα επιλέγονται τόσο το ορθογώνιο όσο και η εικόνα επειδή είναι **ομαδοποιημένα**.
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *Κείμενο alt εικόνας:* *παράδειγμα ομαδοποίησης σχημάτων στο word* – ένα έγγραφο Word που δείχνει ένα ομαδοποιημένο ορθογώνιο και εικόνα.
 
 ---

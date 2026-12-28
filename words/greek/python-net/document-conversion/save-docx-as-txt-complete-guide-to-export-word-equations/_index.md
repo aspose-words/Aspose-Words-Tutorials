@@ -73,8 +73,6 @@ url: /el/python/document-conversion/save-docx-as-txt-complete-guide-to-export-wo
 
 ---
 
-![Διάγραμμα που απεικονίζει τη ροή εργασίας save docx as txt με εξαγωγή εξισώσεων LaTeX](https://example.com/images/save-docx-as-txt-workflow.png "save docx as txt workflow")
-
 *Κείμενο εναλλακτικής εικόνας: ροή εργασίας save docx as txt που δείχνει τα βήματα μετατροπής*
 
 ## Step 1: Load the Word Document – Preparing to save docx as txt

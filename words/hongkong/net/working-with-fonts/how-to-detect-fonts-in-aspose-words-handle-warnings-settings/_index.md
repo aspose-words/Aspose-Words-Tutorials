@@ -33,8 +33,6 @@ url: /zh-hant/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-
 
 如果以上都已備妥，太好了——讓我們開始吧。
 
-![如何偵測字型截圖](https://example.com/detect-fonts.png "如何偵測字型範例輸出")
-
 ## 使用 Aspose.Words 偵測字型的方法
 
 第一步是告訴 Aspose.Words 你關心字型替換事件。這可以透過 **Aspose 字型設定** 提供自訂的警告回呼 (warning callback) 來完成。回呼會為每一次替換收到一個 `WarningInfo` 物件，讓你在執行期間 **偵測字型**。

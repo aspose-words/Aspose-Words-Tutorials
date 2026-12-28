@@ -122,8 +122,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Create rectangle shape with shadow](https://example.com/images/rectangle-shadow.png){: .align-center alt="téglalap alak létrehozása árnyékkal példa"}
-
 *A fenti kép a végső PDF kimenetet mutatja – egy világoskék téglalap lágy szürke külső árnyékkal, pontosan úgy, ahogy beállítottuk.*
 
 ## Gyakori kérdések és változatok

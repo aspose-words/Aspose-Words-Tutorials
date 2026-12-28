@@ -205,8 +205,6 @@ Feel free to experiment—change the encoding, toggle `PreserveTableLayout`, or 
 
 ---
 
-![Diagram showing the flow from DOCX input to TXT output with LaTeX equations – convert docx to txt process](https://example.com/convert-docx-to-txt-diagram.png "convert docx to txt workflow")
-
 *Image alt text:* **convert docx to txt workflow diagram** – illustrates loading a DOCX, configuring `TxtSaveOptions`, and saving as plain text with LaTeX equations.
 
 ## What Should You Learn Next?

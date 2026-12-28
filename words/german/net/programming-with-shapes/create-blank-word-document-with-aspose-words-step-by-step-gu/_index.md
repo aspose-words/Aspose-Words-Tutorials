@@ -194,8 +194,6 @@ Sie können das Shape direkt zu einem `Run` oder zu einer `Story` hinzufügen. F
 
 ## Visuelles Ergebnis
 
-![Rechteck-Shape mit grauem Schatten in einem Word-Dokument – add shadow word Beispiel](https://example.com/placeholder-image.png "add shadow word example")
-
 *Der Alt‑Text des Bildes enthält das sekundäre Schlüsselwort **add shadow word**, um SEO‑Anforderungen zu erfüllen.*
 
 ---

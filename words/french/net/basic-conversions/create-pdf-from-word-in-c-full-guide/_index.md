@@ -45,8 +45,6 @@ Dans ce tutoriel, nous vous guiderons à travers la conversion d'un document Wor
 
 Aucune autre bibliothèque n'est requise.
 
-![Exemple de création de PDF à partir de Word](https://example.com/images/create-pdf-from-word.png "Créer un PDF à partir de Word avec Aspose.Words")
-
 ## Étape 1 – Charger le document Word source
 
 Avant de pouvoir **convertir docx en pdf**, vous devez charger le fichier Word en mémoire. La classe `Document` représente l'ensemble du `.docx` et vous donne un accès complet à son contenu, ses styles et sa mise en page.

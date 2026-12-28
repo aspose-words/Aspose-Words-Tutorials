@@ -212,5 +212,3 @@ Most már tudod, **hogyan exportálj latex-et** egy Word fájlból **convert doc
 Készen állsz a következő kihívásra? Próbáld ki a **save docx as txt** megoldást többnyelvű dokumentumoknál, vagy fedezd fel, hogyan konvertálhatod ezeket a LaTeX kódrészleteket PDF‑ekké egy `pdflatex`‑hez hasonló eszközzel. Az ég a határ, ha az Aspose.Words‑t egy szilárd LaTeX munkafolyammal kombinálod.
 
 ---
-
-![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")

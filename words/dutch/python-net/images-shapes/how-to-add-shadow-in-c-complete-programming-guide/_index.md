@@ -43,8 +43,6 @@ Als je ooit naar een plat rechthoekje hebt gekeken en dacht “dit kan wel een b
 
 Dat is alles—geen extra libraries, geen magie. Laten we beginnen.
 
-![Voorbeeld van een vorm met een zachte zwarte schaduw – hoe schaduw toe te voegen](https://example.com/placeholder-shadow.png "how to add shadow example")
-
 ## Stap 1: Het project opzetten en namespaces importeren
 
 Maak eerst een nieuwe console‑app (of elk C#‑project) en voeg het Aspose.Words NuGet‑pakket toe:

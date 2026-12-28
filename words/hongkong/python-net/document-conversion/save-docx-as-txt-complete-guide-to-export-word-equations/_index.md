@@ -70,8 +70,6 @@ url: /zh-hant/python/document-conversion/save-docx-as-txt-complete-guide-to-expo
 
 ---
 
-![說明 save docx as txt 工作流程及 LaTeX 公式匯出的圖示](https://example.com/images/save-docx-as-txt-workflow.png "save docx as txt 工作流程")
-
 *圖片說明：save docx as txt 工作流程顯示轉換步驟*
 
 ## 步驟 1：載入 Word 文件 – 為 save docx as txt 做準備

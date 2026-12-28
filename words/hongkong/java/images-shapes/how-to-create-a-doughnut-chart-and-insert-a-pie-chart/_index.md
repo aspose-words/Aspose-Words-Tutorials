@@ -159,8 +159,6 @@ public class DoughnutAndPieDemo {
 
 **專業提示：** 在處理大型活頁簿時，插入圖表後務必呼叫 `builder.flush()`（若可用），可釋放內部緩衝區，防止記憶體洩漏。
 
-![Java 程式碼建立環形圖並插入圓餅圖](https://example.com/images/doughnut-pie-java.png "在 Java 中建立環形圖範例")
-
 *此圖示說明最終活頁簿的版面配置，兩個圖表並排顯示。*
 
 ---

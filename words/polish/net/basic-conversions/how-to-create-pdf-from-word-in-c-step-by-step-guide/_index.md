@@ -52,8 +52,6 @@ dotnet add package Aspose.Words
 
 To jednowierszowy polecenie pobiera najnowszą stabilną wersję (stan na marzec 2026, wersja 23.12).  
 
-![Przykład tworzenia PDF](https://example.com/placeholder-image.png "przykład tworzenia pdf")
-
 *Tekst alternatywny: “przykład tworzenia pdf”*  
 
 *(Obraz jest tylko przykładem – zamień go na własny zrzut ekranu, jeśli publikujesz.)*

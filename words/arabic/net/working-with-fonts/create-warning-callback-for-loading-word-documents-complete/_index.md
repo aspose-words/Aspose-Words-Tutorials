@@ -254,5 +254,3 @@ namespace FontWarningDemo
 هل لديك أسئلة حول حالة خاصة – مثل التعامل مع ميزات OpenType أو ملفات DOCX المشفرة؟ اترك تعليقاً أدناه، وتمنياتنا لك ببرمجة سعيدة!  
 
 ---
-
-![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")

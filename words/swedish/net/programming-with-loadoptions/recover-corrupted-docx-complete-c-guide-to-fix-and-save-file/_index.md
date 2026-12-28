@@ -225,8 +225,6 @@ class Program
 
 **Förväntat resultat:** Efter att ha kört programmet öppnas `Recovered.docx` i Microsoft Word utan den ursprungliga felrutan. Eventuella delar som var för skadade utelämnas helt enkelt, men huvudtexten, rubrikerna och de flesta bilderna förblir intakta.
 
-![recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "recover corrupted docx – visual before/after comparison")
-
 ## Slutsats
 
 Vi har gått igenom allt du behöver för att **recover corrupted docx**‑filer med Aspose.Words, från att konfigurera `LoadOptions` till att säkert **save recovered document**. De viktigaste slutsatserna är:

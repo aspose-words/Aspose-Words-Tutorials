@@ -151,8 +151,6 @@ Ouvrez `output.docx` dans Microsoft Word. Vous devriez voir :
 * Le texte *Content inside the tag.* affiché à l’intérieur du contrôle.
 * Le contrôle mis en évidence lorsque vous activez **Développeur → Mode conception**.
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="Diagramme montrant une balise de document structuré texte brut dans un fichier Word"}
-
 Si le contrôle est absent, revérifiez que vous avez appelé `insertStructuredDocumentTag` **avant** d’écrire du contenu. Le curseur du builder doit être à l’intérieur de la balise lors de l’ajout du texte.
 
 ## Exemple complet et exécutable

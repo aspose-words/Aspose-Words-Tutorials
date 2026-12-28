@@ -228,8 +228,6 @@ If no warnings appear, your **save word as pdf** operation used the exact same f
 
 ## Visual Summary
 
-![Save Word as PDF workflow diagram](https://example.com/diagram.png "Save Word as PDF workflow")
-
 *Image alt text:* **save word as pdf** workflow showing loading, warning collection, and PDF output.
 
 ## Common Questions & Answers

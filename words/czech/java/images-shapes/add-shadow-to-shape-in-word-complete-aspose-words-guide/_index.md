@@ -240,5 +240,3 @@ Ukázali jsme **jak přidat stín k tvaru** v dokumentu Word pomocí Aspose.Word
 Jste připraveni na další výzvu? Zkuste aplikovat různé barvy na jednotlivé tvary nebo kombinovat stíny s odrazy pro bohatší vizuální efekt. Můžete také prozkoumat třídu `ShapeStyle` v Aspose.Words a doladit tloušťku čáry, výplňové vzory nebo 3‑D rotaci.  
 
 Pokud se vám tento průvodce hodil, sdílejte ho s kolegy, dejte hvězdičku repozitáři Aspose.Words nebo zanechte komentář s vlastními experimenty. Šťastné kódování!  
-
-![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")

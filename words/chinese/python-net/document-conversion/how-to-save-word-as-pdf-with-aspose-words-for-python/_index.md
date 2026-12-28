@@ -132,8 +132,6 @@ print(f"PDF saved to {output_path}")
 
 运行脚本后，您应在指定目录中看到 `out.pdf`。使用任意阅读器（Adobe Reader、Chrome 等）打开 PDF，内容将与 `shapes.docx` 完全一致，浮动形状已以内联方式渲染。
 
-![PDF preview after save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="使用 Aspose.Words 保存 Word 为 PDF 的结果截图"}
-
 ## 处理常见边缘情况
 
 ### 大文档或内存受限

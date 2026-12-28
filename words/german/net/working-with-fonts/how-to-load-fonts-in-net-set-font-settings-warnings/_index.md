@@ -64,8 +64,6 @@ In diesem Tutorial führen wir Sie durch ein komplettes, sofort ausführbares Be
 
 Das war’s – keine zusätzlichen Dienste, keine obskuren Konfigurationsdateien. Wenn Sie diese drei Dinge haben, können Sie loslegen.
 
-![Diagramm zum Laden von Schriftarten Beispiel](https://example.com/how-to-load-fonts-diagram.png)
-
 *Bildbeschreibung: Diagramm zum Laden von Schriftarten Beispiel*
 
 ## Schritt 1: Load‑Optionen erstellen und benutzerdefinierte Schriftarteinstellungen aktivieren  

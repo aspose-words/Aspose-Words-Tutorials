@@ -47,8 +47,6 @@ Aucun framework supplémentaire n’est requis—juste du Java pur et le JAR Asp
 
 ---
 
-![Diagram showing how to handle fonts in Java with Aspose.Words](https://example.com/handle-fonts-diagram.png "diagramme de gestion des polices")
-
 *Texte alternatif de l’image : diagramme de gestion des polices*
 
 ---

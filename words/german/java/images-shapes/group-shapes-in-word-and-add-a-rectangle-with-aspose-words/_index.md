@@ -155,8 +155,6 @@ Abschließend schreiben wir das Dokument auf die Festplatte. Das Öffnen der Dat
 
 Wenn Sie `output.docx` öffnen, sehen Sie ein Rechteck mit dem Bild darin. Durch Klicken auf das Shape werden sowohl das Rechteck als auch das Bild ausgewählt, weil sie **gruppiert** sind.
 
-![Gruppierte Formen in Word Beispiel](https://example.com/images/group-shapes-word.png "Gruppierte Formen in Word Beispiel")
-
 *Bild‑Alt‑Text:* *Gruppierte Formen in Word Beispiel* – ein Word‑Dokument, das ein gruppiertes Rechteck und Bild zeigt.
 
 ## Häufige Fragen und Sonderfall‑Behandlung

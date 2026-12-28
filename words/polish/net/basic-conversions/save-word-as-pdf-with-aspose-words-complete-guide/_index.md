@@ -229,8 +229,6 @@ Jeśli nie pojawią się ostrzeżenia, operacja **zapisz Word jako PDF** użyła
 
 ## Podsumowanie wizualne
 
-![Save Word as PDF workflow diagram](https://example.com/diagram.png "Save Word as PDF workflow")
-
 *Tekst alternatywny obrazu:* **save word as pdf** workflow pokazujący ładowanie, zbieranie ostrzeżeń i wyjście PDF.
 
 ## Często zadawane pytania

@@ -215,8 +215,6 @@ Este fragmento muestra lo fácil que es **convertir word con ecuaciones** en mas
 
 ## Visión general visual
 
-![Diagrama de flujo de conversión de docx a markdown](https://example.com/convert-docx-to-md.png "convertir docx a markdown")
-
 *Texto alternativo:* *Diagrama que ilustra el proceso de convertir un archivo DOCX a Markdown mientras se exportan las ecuaciones de Word a LaTeX.*
 
 ## Conclusión

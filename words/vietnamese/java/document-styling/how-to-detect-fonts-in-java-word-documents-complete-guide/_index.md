@@ -122,8 +122,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 Đó là phần **cách đọc cảnh báo** đang hoạt động—mỗi dòng cho bạn biết tên phông chữ gốc và phông chữ dự phòng đã được sử dụng.
 
-![Ảnh chụp màn hình kết quả phát hiện phông chữ](https://example.com/images/font-warning-output.png "Kết quả console hiển thị cách phát hiện phông chữ trong Java")
-
 *Văn bản thay thế hình ảnh:* *Kết quả console hiển thị cách phát hiện phông chữ trong tài liệu Word Java.*
 
 ## Bonus – Cách Kiểm Tra Phông Chữ Thiếu Một Cách Lập Trình

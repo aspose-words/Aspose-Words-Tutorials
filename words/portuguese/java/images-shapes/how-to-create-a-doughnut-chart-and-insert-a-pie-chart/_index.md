@@ -163,8 +163,6 @@ Por fim, grave a pasta de trabalho em um arquivo para que você possa visualizar
 
 ---
 
-![Java code creating a doughnut chart and inserting a pie chart](https://example.com/images/doughnut-pie-java.png "exemplo de criação de gráfico de rosca em Java")
-
 *A imagem ilustra o layout final da pasta de trabalho com ambos os gráficos lado a lado.*
 
 ---

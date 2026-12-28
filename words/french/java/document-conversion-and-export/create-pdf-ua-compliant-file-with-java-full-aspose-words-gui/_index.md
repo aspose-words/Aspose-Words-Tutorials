@@ -251,8 +251,6 @@ public class PdfUaDemo {
 }
 ```
 
-![exemple de création de fichier pdf/ua conforme](https://example.com/images/pdfua-demo.png "exemple de création de fichier pdf/ua conforme")
-
 *La capture d'écran ci‑dessus montre la vue IDE du programme complet prêt à être exécuté.*
 
 ### Sortie attendue

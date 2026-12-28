@@ -202,5 +202,3 @@ We’ve just shown you how to **save document as pdf** using Aspose.Words for Ja
 Next up, you might explore **aspose convert docx pdf** features like PDF/A compliance, digital signatures, or converting multiple documents in parallel. The library is rich—experiment with its other options to see what fits your workflow.
 
 Got a tricky conversion scenario or a bug you can’t squash? Drop a comment, and let’s troubleshoot together. Happy coding, and enjoy your newly minted PDFs!  
-
-![diagram przepływu zapisu dokumentu jako pdf](https://example.com/images/save-document-as-pdf.png "przepływ zapisu dokumentu jako pdf")

@@ -41,8 +41,6 @@ url: /el/java/document-converting/convert-docx-to-pdf-in-java-simple-low-code-gu
 
 ---
 
-![Διάγραμμα ροής που απεικονίζει τη διαδικασία μετατροπής docx σε pdf](https://example.com/convert-docx-to-pdf-workflow.png "convert docx to pdf workflow")
-
 *Το παραπάνω διάγραμμα οπτικοποιεί τη μονοβήμα μετατροπή από αρχείο DOCX σε έξοδο PDF.*
 
 ## Βήμα 1 – Ρύθμιση Βιβλιοθήκης Aspose.Words Low‑Code

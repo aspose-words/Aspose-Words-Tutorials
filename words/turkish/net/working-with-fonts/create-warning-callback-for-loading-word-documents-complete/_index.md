@@ -257,5 +257,3 @@ Sonraki adımlar? `FontWarningHandler`’ı bir veritabanına yazan bir logger i
 Belirli bir uç durum hakkında sorularınız var mı—ör. OpenType özelliklerini işleme ya da şifreli DOCX dosyalarıyla başa çıkma? Aşağıya yorum bırakın, kodlamanın tadını çıkarın!  
 
 ---
-
-![Uyarı geri araması diyagramı](https://example.com/images/create-warning-callback.png "Uyarı geri araması diyagramı")

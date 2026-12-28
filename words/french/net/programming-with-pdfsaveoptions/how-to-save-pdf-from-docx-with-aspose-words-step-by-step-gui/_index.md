@@ -187,5 +187,3 @@ Nous avons couvert **comment enregistrer un PDF** à partir d’un fichier DOCX 
 Prêt pour le prochain défi ? Essayez d’exporter vers d’autres formats (par ex. HTML, EPUB) avec `document.Save("output.html")`, ou expérimentez la conformité PDF/A pour l’archivage à long terme. Les mêmes principes—charger, configurer les options, enregistrer—s’appliquent partout.
 
 Bon codage, et que vos PDFs ressemblent toujours exactement à ce que vous avez prévu ! 
-
-![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")

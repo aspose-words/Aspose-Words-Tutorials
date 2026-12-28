@@ -123,8 +123,6 @@ Ez a kódrészlet segít eldönteni, hogy a helyreállított fájl eléri‑e a 
 
 ## Vizuális összefoglaló
 
-![Recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "Recover corrupted docx")
-
 *Az ábra a folyamatot mutatja: telepítés → konfiguráció → betöltés → ellenőrzés/mentés.*
 
 ## Gyakori hibák és elkerülésük

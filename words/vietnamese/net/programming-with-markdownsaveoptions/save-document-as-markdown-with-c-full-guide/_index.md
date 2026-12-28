@@ -235,5 +235,3 @@ Nếu bạn đã sẵn sàng cho bước tiếp theo, hãy thử nghiệm với:
 * Thêm siêu dữ liệu front‑matter cho các trình tạo site tĩnh như Hugo hoặc Jekyll.
 
 Chúc lập trình vui vẻ, và mong Markdown của bạn luôn gọn gàng! 
-
-![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")

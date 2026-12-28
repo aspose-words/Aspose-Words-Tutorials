@@ -68,8 +68,6 @@ url: /ru/net/basic-conversions/convert-docx-to-pdf-c-complete-step-by-step-guide
 * Ссылка на **Aspose.Words for .NET** (доступна бесплатная пробная версия, коммерческая лицензия для производства)
 * Папка на диске, где можно прочитать файл `.docx` и записать полученный `.pdf`
 
-![Диаграмма, показывающая процесс конвертации DOCX в PDF C# с использованием Aspose.Words](https://example.com/convert-docx-to-pdf-csharp.png "workflow конвертации docx в pdf c#")
-
 *(alt text: диаграмма workflow конвертации docx в pdf c#)*
 
 ## Шаг 1: Установить Aspose.Words через NuGet

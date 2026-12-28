@@ -72,8 +72,6 @@ Det är allt—inga extra bibliotek, inga tunga beroenden.
 
 ---
 
-![Diagram som illustrerar arbetsflödet för save docx as txt med LaTeX‑ekvationsexport](https://example.com/images/save-docx-as-txt-workflow.png "save docx as txt arbetsflöde")
-
 *Bildtext: save docx as txt arbetsflöde som visar konverteringssteg*
 
 ## Steg 1: Ladda Word‑dokumentet – Förbereder för att save docx as txt

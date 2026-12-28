@@ -230,5 +230,3 @@ public class Main {
 برمجة سعيدة، ولتظل وثائقك دائمًا نظيفة وغنية بالصور!  
 
 ---  
-
-![مخطط يوضح كيفية تصدير markdown من Word – التدفق من DOCX إلى Markdown مع الصور في مجلد فرعي](https://example.com/placeholder.png "مخطط تصدير markdown")

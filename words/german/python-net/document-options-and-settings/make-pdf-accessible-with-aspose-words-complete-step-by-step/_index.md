@@ -233,8 +233,6 @@ Jedes dieser Themen baut auf dem Fundament auf, das Sie gerade geschaffen haben,
 
 ---
 
-![Beispiel für barrierefreies PDF](https://example.com/images/make-pdf-accessible.png "Barrierefreies PDF mit Aspose.Words erstellen")
-
 *Das Bild zeigt das Struktur‑Baum‑Panel in Adobe Acrobat nach Ausführung des Skripts.*
 
 ---

@@ -179,8 +179,6 @@ Otevřete `output.md` v libovolném Markdown prohlížeči; všimnete si odkazů
 
 Tento řádek dokazuje, že jsme úspěšně **extract images from docx** a **generate unique image name** pro každý.
 
-![Diagram showing convert word to markdown process](https://example.com/convert-word-to-markdown-diagram.png "convert word to markdown process")
-
 *Diagram výše vizualizuje tok: načíst DOCX → zachytit zdroje → přejmenovat → uložit Markdown.*
 
 ## Krok 4: Řešení běžných okrajových případů

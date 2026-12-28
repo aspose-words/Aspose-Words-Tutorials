@@ -64,8 +64,6 @@ W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przy
 
 To wszystko—bez dodatkowych usług, bez skomplikowanych plików konfiguracyjnych. Jeśli masz te trzy elementy, możesz śmiało iść dalej.
 
-![diagram przykładu ładowania czcionek](https://example.com/how-to-load-fonts-diagram.png)
-
 *Tekst alternatywny obrazu: diagram przykładu ładowania czcionek*
 
 ## Krok 1: Utwórz Load Options i włącz ustawienia własnych czcionek  

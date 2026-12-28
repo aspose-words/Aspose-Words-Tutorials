@@ -245,8 +245,6 @@ Absoluut. Voeg gewoon `Password = "yourPassword"` toe aan `LoadOptions` voordat 
 
 ## Visueel overzicht
 
-![Diagram dat de stroom van document laadopties configureren toont](https://example.com/images/load-options-flow.png "Diagram dat de stroom van document laadopties configureren toont")
-
 *De afbeelding illustreert de stroom: callback → LoadOptions → Document‑constructor → waarschuwingafhandeling.*
 
 ## Conclusie

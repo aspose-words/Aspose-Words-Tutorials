@@ -194,8 +194,6 @@ Nyissa meg a `GroupedShapes.docx` fájlt a Microsoft Wordben:
 - Bármelyik alakzat kiválasztása mindkettőt kiemeli, megerősítve, hogy ugyanahhoz a csoporthoz tartoznak.  
 - A csoport húzható, átméretezhető vagy formázható egyetlen objektumként.
 
-![Diagram of grouped rectangle and ellipse inside a Word document](https://example.com/grouped-shapes.png){: .center-image alt="A csoportosított téglalap és ellipszis diagramja egy Word dokumentumban"}
-
 *A képernyőkép a végső csoportosított alakzatokat mutatja.*
 
 ---

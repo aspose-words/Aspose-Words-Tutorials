@@ -41,8 +41,6 @@ Khi hoàn thành, bạn sẽ có thể tự động **phát hiện phông chữ*
 
 ---
 
-![Cách phát hiện phông chữ trong tài liệu Word bằng Aspose.Words warning callback](https://example.com/images/detect-fonts.png "cách phát hiện phông chữ trong tài liệu Word")
-
 ## Những gì bạn cần
 
 * **.NET 6.0** trở lên (ví dụ biên dịch được với .NET Framework 4.6+).  

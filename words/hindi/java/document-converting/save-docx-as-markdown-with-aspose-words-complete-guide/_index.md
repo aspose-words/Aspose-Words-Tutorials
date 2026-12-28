@@ -200,5 +200,3 @@ A: हाँ, जब तक आप प्रत्येक थ्रेड क�
 - यदि आपको विपरीत दिशा में जाना है—**convert word document markdown** को फिर से `.docx` में बदलना—तो markdown के लिए Aspose के `LoadOptions` और `Document.save` ओवरलोड जो `docx` में लिखता है, देखें।  
 
 कोडिंग का आनंद लें, और आपकी दस्तावेज़ीकरण हमेशा सिंक्रनाइज़ रहे!  
-
-![docx को markdown के रूप में सहेजने का उदाहरण](https://example.com/images/save-docx-as-markdown.png "एक Word फ़ाइल को markdown में बदलते हुए चित्रण")

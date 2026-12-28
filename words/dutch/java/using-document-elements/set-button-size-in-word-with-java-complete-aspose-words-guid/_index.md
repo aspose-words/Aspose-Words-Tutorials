@@ -136,8 +136,6 @@ Wanneer je `CommandButtonDemo.docx` opent in Microsoft Word, zie je een **Submit
 
 ### Verwachte output screenshot
 
-![Word-document dat de ingevoegde knop toont met de ingestelde knopgrootte](https://example.com/images/set-button-size.png "Screenshot van een Word‑bestand waarin de knopgrootte is ingesteld met Aspose.Words voor Java")
-
 *Alt‑tekst:* knopgrootte instellen in een Word‑document met Java
 
 ## Stap 5 (Optioneel): Meer besturingselementen toevoegen of de knop stijlen

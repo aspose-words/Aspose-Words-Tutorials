@@ -247,8 +247,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 
 Az alábbi képernyőkép a generált PDF-et mutatja (lebegő alakzat inline szövegként megjelenítve).
 
-![aspose word to pdf kimeneti példa](https://example.com/images/aspose-word-to-pdf-output.png)
-
 *A kép alt szövege tartalmazza az elsődleges kulcsszót, ezzel megfelelve az SEO követelményeknek.*
 
 ## Gyakran ismételt kérdések

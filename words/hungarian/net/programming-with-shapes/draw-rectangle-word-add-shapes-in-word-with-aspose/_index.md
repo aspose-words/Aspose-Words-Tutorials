@@ -54,8 +54,6 @@ Ha már ismered az alap C#‑t és rendelkezel egy Aspose.Words példánnyal, k�
 
 > **Pro tip:** Az Aspose.Words működik a .NET 6, .NET 7 és a .NET Framework 4.6+ verziókkal. Válaszd a projektedhez illő futtatókörnyezetet.
 
-![draw rectangle word example](https://example.com/placeholder-image.png "draw rectangle word – grouped shapes in a Word file")
-
 ## draw rectangle word – Setting Up the Document
 
 Mielőtt **draw rectangle word**-t végrehajtanánk, szükségünk van egy tiszta vászonra. A `Document` osztály ez a vászon; a `DocumentBuilder` a festőecsetünk.

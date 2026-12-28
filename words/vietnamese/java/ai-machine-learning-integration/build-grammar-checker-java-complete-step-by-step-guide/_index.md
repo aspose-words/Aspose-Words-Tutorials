@@ -57,7 +57,6 @@ Nếu bạn đã quen với cú pháp Java cơ bản, bạn đã sẵn sàng.
 ---
 
 ## Sơ đồ quy trình làm việc
-![Sơ đồ mô tả quy trình xây dựng trình kiểm tra ngữ pháp Java – tải tài liệu Word, truyền văn bản tới nhà cung cấp mô hình tùy chỉnh, và báo cáo các lỗi ngữ pháp](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

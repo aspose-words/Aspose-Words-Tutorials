@@ -158,8 +158,6 @@ You can even animate these values if you’re generating a series of slides—ju
 
 Open `shadow_demo.pdf` in any PDF viewer. You should see a clean rectangle with a soft, semi‑transparent black shadow offset diagonally down‑right. If the shadow looks too harsh, lower the `opacity` or increase the `blur`. Need a lighter feel? Try `aw.Color.gray` instead of black.
 
-![Add shadow to shape example](https://example.com/shadow_demo.png "Add shadow to shape example")
-
 *Image alt text: “Add shadow to shape example – rectangle with drop shadow created using Aspose.Words for Python.”*
 
 ---

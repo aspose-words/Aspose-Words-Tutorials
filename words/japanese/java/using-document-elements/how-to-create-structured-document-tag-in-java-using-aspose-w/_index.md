@@ -147,8 +147,6 @@ System.out.println("Document saved to: " + outputPath);
 * コントロール内部に表示されるテキスト *Content inside the tag.*。
 * **Developer → Design Mode** を有効にするとコントロールがハイライト表示されます。
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="Word ファイルに挿入された plain‑text 構造化ドキュメントタグを示す図"}
-
 コントロールが表示されない場合は、テキストを書き込む前に **`insertStructuredDocumentTag`** を呼び出したかどうかを再確認してください。ビルダーのカーソルはテキスト追加時にタグ内部にある必要があります。
 
 ## 完全な実行可能サンプル

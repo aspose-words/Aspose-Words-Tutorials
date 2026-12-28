@@ -216,8 +216,6 @@ Bu ayarlamalar, **Word'ü txt olarak kaydetmenizi** tam istediğiniz gibi sağla
 
 ## Görsel genel bakış
 
-![docx'i txt'ye dönüştürme örneği](https://example.com/images/convert-docx-to-txt.png "docx'i txt'ye dönüştürme örneği")
-
 [docx'i txt'ye dönüştürme örneği](https://example.com/images/convert-docx-to-txt.png "docx'i txt'ye dönüştürme örneği")
 
 *Alt metin:* “docx'i txt'ye dönüştürme örneği, bir Word dosyasının LaTeX denklemleriyle düz metin olarak kaydedildiğini gösterir”

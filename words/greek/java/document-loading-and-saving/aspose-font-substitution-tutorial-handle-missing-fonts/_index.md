@@ -42,8 +42,6 @@ url: /el/java/document-loading-and-saving/aspose-font-substitution-tutorial-hand
 
 ---
 
-![Aspose font substitution tutorial diagram](https://example.com/images/font-substitution-diagram.png "Aspose font substitution tutorial diagram")
-
 ## Βήμα 1 – Ορισμός Callback Προειδοποίησης για Καταγραφή Αντικαταστάσεων  
 
 Το πρώτο πράγμα που κάνει το Aspose.Words όταν δεν μπορεί να βρει τη ζητούμενη γραμματοσειρά είναι να εκδώσει ένα συμβάν `WarningInfo`. Με την υλοποίηση του `IWarningCallback` μπορείτε να καταγράψετε, να εμφανίσετε ή ακόμη και να ακυρώσετε τη φόρτωση αν το προτιμάτε.

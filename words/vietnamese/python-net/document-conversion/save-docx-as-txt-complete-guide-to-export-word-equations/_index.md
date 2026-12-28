@@ -72,8 +72,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 ---
 
-![Sơ đồ minh họa quy trình save docx as txt với xuất công thức LaTeX](https://example.com/images/save-docx-as-txt-workflow.png "quy trình save docx as txt")
-
 *Văn bản thay thế ảnh: quy trình save docx as txt hiển thị các bước chuyển đổi*
 
 ## Bước 1: Tải Tài Liệu Word – Chuẩn Bị để save docx as txt

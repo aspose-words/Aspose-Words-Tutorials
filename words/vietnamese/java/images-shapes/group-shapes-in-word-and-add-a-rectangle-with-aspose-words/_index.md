@@ -161,8 +161,6 @@ Cuối cùng, chúng ta ghi tài liệu ra đĩa. Mở tệp trong Microsoft Wor
 
 Khi bạn mở `output.docx`, bạn sẽ thấy một rectangle với hình ảnh bên trong. Nhấp vào shape sẽ chọn cả rectangle và picture vì chúng đã **grouped**.
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *Image alt text:* *group shapes in word example* – một tài liệu Word hiển thị một rectangle và hình ảnh đã được **grouped**.
 
 ---

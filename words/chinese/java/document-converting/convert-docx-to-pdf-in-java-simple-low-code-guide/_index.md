@@ -40,8 +40,6 @@ url: /zh/java/document-converting/convert-docx-to-pdf-in-java-simple-low-code-gu
 
 ---
 
-![展示将 DOCX 转换为 PDF 过程的工作流图](https://example.com/convert-docx-to-pdf-workflow.png "convert docx to pdf 工作流")
-
 *上图可视化了从 DOCX 文件到 PDF 输出的一步转换过程。*
 
 ## 第一步 – 设置 Aspose.Words 低代码库

@@ -200,5 +200,3 @@ Deney yapmaktan çekinmeyin—`LATEX`'i `Unicode` ile değiştirin, base‑64 g�
 - Diğer yöne gitmeniz gerekiyorsa—**word belgesi markdown'ını** `.docx`'e geri dönüştürmek—Aspose'un markdown için `LoadOptions` ve `Document.save` aşırı yüklemesini `docx`'e yazmak için kontrol edin.
 
 Kodlamaktan keyif alın, ve dokümantasyonunuz her zaman senkronize kalsın!  
-
-![docx'i markdown olarak kaydetme örneği](https://example.com/images/save-docx-as-markdown.png "Bir Word dosyasının markdown'a dönüştürülmesinin illüstrasyonu")

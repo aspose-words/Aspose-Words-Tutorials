@@ -192,8 +192,6 @@ namespace WordShapeGroupingDemo
 - När du markerar någon av formerna markeras båda, vilket bekräftar att de tillhör samma grupp.  
 - Gruppen kan dras, skalas eller formateras som ett enda objekt.
 
-![Diagram av grupperad rektangel och ellips i ett Word-dokument](https://example.com/grouped-shapes.png){: .center-image alt="Diagram av grupperad rektangel och ellips i ett Word-dokument"}
-
 *Skärmbilden illustrerar de slutliga grupperade formerna.*
 
 ---

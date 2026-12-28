@@ -149,8 +149,6 @@ System.out.println("Document saved to: " + outputPath);
 * Kontrol içinde gösterilen *Content inside the tag.* metni.
 * **Developer → Design Mode**'u etkinleştirdiğinizde kontrol vurgulanır.
 
-![Word belgesinde eklenmiş Structured Document Tag'i gösteren belge](https://example.com/images/sdt-screenshot.png){alt="Word dosyasında bir plain‑text structured document tag'i gösteren diyagram"}
-
 Kontrol eksikse, `insertStructuredDocumentTag` çağrısını **metin eklemeden önce** yaptığınızdan emin olun. Builder’ın imleci metin eklerken etiketin içinde olmalıdır.
 
 ## Tam, çalıştırılabilir örnek

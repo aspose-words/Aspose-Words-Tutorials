@@ -54,8 +54,6 @@ Jika Anda sudah nyaman dengan C# dasar dan memiliki salinan Aspose.Words, Anda s
 
 > **Pro tip:** Aspose.Words bekerja dengan .NET 6, .NET 7, dan .NET Framework 4.6+. Pilih runtime yang sesuai dengan proyek Anda.
 
-![contoh draw rectangle word](https://example.com/placeholder-image.png "draw rectangle word – bentuk terkelompok dalam file Word")
-
 ## draw rectangle word – Menyiapkan Dokumen
 
 Sebelum kita dapat **draw rectangle word** kita memerlukan kanvas bersih. Kelas `Document` adalah kanvas itu; `DocumentBuilder` adalah kuas kita.

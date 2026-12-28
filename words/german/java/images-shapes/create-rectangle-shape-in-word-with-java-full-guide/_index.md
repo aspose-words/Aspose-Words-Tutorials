@@ -51,8 +51,6 @@ Wenn Sie bereits ein Java-Projekt haben, fügen Sie einfach die Maven-Koordinate
 
 Keine aufwändige Einrichtung darüber hinaus – eine einfache `public static void main`‑Methode reicht aus.
 
-![Beispiel für Rechteckform](https://example.com/rectangle-shadow.png "Rechteckform mit Schatten in Word")
-
 *Bildbeschreibung: Beispiel für Rechteckform, das ein cyanblaues Rechteck mit einem grauen Schatten zeigt.*
 
 ## Schritt 1 – Neues Word-Dokument erstellen

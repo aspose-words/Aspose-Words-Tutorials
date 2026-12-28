@@ -137,8 +137,6 @@ namespace DocxToPdfDemo
 
 Θα πρέπει να δείτε μια ακριβή αναπαράσταση PDF του αρχικού DOCX, διατηρώντας τη μορφοποίηση κειμένου, τις εικόνες και τους πίνακες. Αυτό επιβεβαιώνει ότι έχετε μετατρέψει επιτυχώς **converted word to pdf**.
 
-![Στιγμιότυπο οθόνης PDF που δημιουργήθηκε από αρχείο DOCX – docx to pdf tutorial](https://example.com/images/docx-to-pdf-output.png "αποτέλεσμα tutorial docx σε pdf")
-
 *Κείμενο alt εικόνας:* **docx to pdf tutorial – Προεπισκόπηση εξόδου PDF**
 
 ---

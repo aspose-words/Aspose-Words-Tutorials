@@ -286,8 +286,6 @@ Nếu bạn muốn khám phá các bước tiếp theo, hãy xem xét:
 
 Chúc lập trình vui vẻ, và tận hưởng sự đơn giản của việc chuyển đổi tệp Word thành PDF chỉ với vài dòng Python!
 
-![save docx as pdf illustration](https://example.com/images/save-docx-as-pdf.png "Illustration showing the save docx as pdf process")
-
 ---
 
 ## Bạn nên học gì tiếp theo?

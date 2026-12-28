@@ -42,8 +42,6 @@ url: /ja/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 
 > **プロのコツ:** 商用ライブラリを使用している場合、API を呼び出す前にライセンスを設定してください。設定しないと出力に透かしが入ります。
 
-![ソースドキュメント、ページ範囲選択、結果のPDFを示す図 – ページからPDFを作成](https://example.com/images/create-pdf-from-pages-diagram.png "ページからPDFを作成の図")
-
 ## ページからPDFを作成 – ステップバイステップ抽出
 
 以下が完全なプログラムです。コンソールアプリにコピー＆ペーストして **F5** を押すと、出力フォルダーに新しい `extracted.pdf` が作成されます。

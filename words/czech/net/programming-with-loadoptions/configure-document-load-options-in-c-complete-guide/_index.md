@@ -246,8 +246,6 @@ Rozhodně. Stačí přidat `Password = "yourPassword"` do `LoadOptions` před vy
 
 ## Vizualizace
 
-![Diagram ukazující tok konfigurace možností načítání dokumentu](https://example.com/images/load-options-flow.png "Diagram ukazující tok konfigurace možností načítání dokumentu")
-
 *Obrázek ilustruje tok: callback → LoadOptions → konstruktor Document → zpracování varování.*
 
 ## Závěr

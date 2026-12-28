@@ -215,8 +215,6 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 
 ## ภาพรวมเชิงภาพ
 
-![ตัวอย่างการแปลง docx เป็น txt](https://example.com/images/convert-docx-to-txt.png "ตัวอย่างการแปลง docx เป็น txt")
-
 [ตัวอย่างการแปลง docx เป็น txt](https://example.com/images/convert-docx-to-txt.png "ตัวอย่างการแปลง docx เป็น txt")
 
 *Alt text:* “ตัวอย่างการแปลง docx เป็น txt แสดงไฟล์ Word ที่ถูกบันทึกเป็นข้อความธรรมดาพร้อมสมการ LaTeX”

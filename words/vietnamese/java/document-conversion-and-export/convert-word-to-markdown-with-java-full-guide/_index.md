@@ -179,8 +179,6 @@ Mở `output.md` bằng bất kỳ trình xem Markdown nào; bạn sẽ thấy c
 
 Dòng này chứng minh chúng ta đã **extract images from docx** và **generate unique image name** cho mỗi hình ảnh.
 
-![Sơ đồ quy trình chuyển đổi word sang markdown](https://example.com/convert-word-to-markdown-diagram.png "quy trình chuyển đổi word sang markdown")
-
 *Bản đồ trên mô tả luồng công việc: tải DOCX → chặn tài nguyên → đổi tên → lưu Markdown.*
 
 ## Bước 4: Xử lý các trường hợp góc thường gặp

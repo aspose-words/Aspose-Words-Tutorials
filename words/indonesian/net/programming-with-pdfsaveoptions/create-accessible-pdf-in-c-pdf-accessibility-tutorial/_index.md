@@ -49,8 +49,6 @@ Sebelum kita menyelam lebih dalam, pastikan Anda memiliki:
 
 Jika ada yang belum ada, berhentilah sejenak dan siapkan—jika tidak, Anda akan mengalami kesalahan kompilasi nanti.
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 > *Pro tip:* Versi percobaan gratis Aspose.PDF mencakup semua fungsionalitas, sehingga Anda dapat menguji seluruh alur kerja sebelum membeli lisensi.
 
 ## Langkah 1 – Instal Aspose.PDF via NuGet

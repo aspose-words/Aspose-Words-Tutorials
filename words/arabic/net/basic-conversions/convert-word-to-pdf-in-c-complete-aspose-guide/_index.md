@@ -147,8 +147,6 @@ foreach (var file in wordFiles)
 
 ## نظرة بصرية
 
-![مخطط مثال تحويل Word إلى PDF](https://example.com/images/convert-word-to-pdf-diagram.png "مخطط يوضح تدفق التحويل من DOCX إلى PDF باستخدام Aspose.Words")
-
 *نص بديل: “مخطط مثال تحويل Word إلى PDF يوضح خط أنابيب التحميل‑المعالجة‑الحفظ.”*
 
 ---

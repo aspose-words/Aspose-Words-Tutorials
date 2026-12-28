@@ -227,8 +227,6 @@ Another line of text follows the math.
 
 ---
 
-![Diagram showing the flow from DOCX input to TXT output with LaTeX equations – convert docx to txt process](https://example.com/convert-docx-to-txt-diagram.png "convert docx to txt workflow")
-
 *画像代替テキスト:* **convert docx to txt workflow diagram** – DOCX の読み込み、`TxtSaveOptions` の設定、LaTeX 数式付きプレーンテキストとしての保存フローを示しています。
 
 ## 次に学ぶべきことは？

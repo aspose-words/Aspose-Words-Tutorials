@@ -162,8 +162,6 @@ public class DoughnutAndPieDemo {
 
 ---
 
-![Java code creating a doughnut chart and inserting a pie chart](https://example.com/images/doughnut-pie-java.png "Java에서 도넛 차트 예제 만들기")
-
 *이미지는 두 차트가 나란히 배치된 최종 워크북 레이아웃을 보여줍니다.*
 
 ---

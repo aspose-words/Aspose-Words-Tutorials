@@ -41,8 +41,6 @@ Ebben az útmutatóban egy teljes, azonnal futtatható Java példát mutatunk be
 
 ---
 
-![Aspose betűtípus helyettesítés oktatóanyag diagram](https://example.com/images/font-substitution-diagram.png "Aspose betűtípus helyettesítés oktatóanyag diagram")
-
 ## 1. lépés – Figyelmeztető callback definiálása a helyettesítések rögzítéséhez  
 
 Az első dolog, amit az Aspose.Words tesz, amikor nem találja a kért betűtípust, egy `WarningInfo` esemény kibocsátása. Az `IWarningCallback` megvalósításával naplózhatsz, megjeleníthetsz, vagy akár megszakíthatod a betöltést, ha úgy szeretnéd.

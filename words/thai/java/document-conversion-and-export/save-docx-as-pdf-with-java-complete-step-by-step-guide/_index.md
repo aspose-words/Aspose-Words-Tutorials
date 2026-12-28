@@ -181,6 +181,4 @@ public class DocxToPdfConverter {
 
 ขอให้สนุกกับการเขียนโค้ด, และอย่าลังเลที่จะคอมเมนต์หากเจอปัญหาใด!  
 
-![ภาพตัวอย่างผลลัพธ์การบันทึก docx เป็น pdf](https://example.com/images/save-docx-as-pdf.png "บันทึก docx เป็น pdf")
-
 ---

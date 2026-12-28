@@ -237,5 +237,3 @@ Eğer bir sonraki adıma hazırsanız, şunları denemeyi düşünün:
 * Hugo veya Jekyll gibi statik site üreticileri için front‑matter meta verileri eklemek.
 
 Kodlamaktan keyif alın ve Markdown'ınız her zaman düzenli kalsın!
-
-![Kaynak belgeden Markdown'a ve kaynaklar klasörüne akışı gösteren diyagram – Belgeyi Markdown Olarak Kaydet](https://example.com/placeholder-diagram.png "Belgeyi Markdown Olarak Kaydet akış diyagramı")

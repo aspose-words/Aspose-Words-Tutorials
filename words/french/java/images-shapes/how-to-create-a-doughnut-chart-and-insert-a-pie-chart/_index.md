@@ -165,8 +165,6 @@ Enfin, écrivez le classeur dans un fichier afin de pouvoir visualiser les graph
 
 ---
 
-![Java code creating a doughnut chart and inserting a pie chart](https://example.com/images/doughnut-pie-java.png "exemple de création de doughnut chart en Java")
-
 *L’image illustre la disposition finale du classeur avec les deux graphiques côte à côte.*
 
 ---

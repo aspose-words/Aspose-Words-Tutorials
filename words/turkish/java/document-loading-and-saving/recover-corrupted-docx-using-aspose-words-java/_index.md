@@ -60,8 +60,6 @@ Bu öğreticide, kırık bir `.docx` dosyasını *tam* kurtarma ile nasıl yükl
 
 Eğer bunlara zaten sahipseniz, harika—hadi başlayalım.
 
-![recover corrupted docx example output](https://example.com/images/recover-corrupted-docx.png "Screenshot of a successfully recovered docx displayed in Microsoft Word")
-
 ## bozuk docx dosyasını kurtarma – Tam Kurtarma Modu
 
 İlk denemeniz gereken şey **tam kurtarma modu**. Bu, Aspose.Words'ı hoşgörülü olmaya yönlendirir: okunamayan bölümleri atlar, iç belge ağacını yeniden oluşturur ve hâlâ çalışabileceğiniz bir `Document` nesnesi döndürür.

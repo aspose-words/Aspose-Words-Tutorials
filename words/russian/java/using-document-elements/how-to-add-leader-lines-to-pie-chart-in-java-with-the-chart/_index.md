@@ -110,8 +110,6 @@ public class AddLeaderLinesDemo {
 
 Вызов `saveAsPng` необязателен, но полезен для проверки визуального результата. После выполнения программы вы должны увидеть изображение, похожее на показанное ниже.
 
-![Add leader lines to pie chart](https://example.com/assets/pie-leader-lines.png "Add leader lines to pie chart – exploded slice with blue color and leader lines")
-
 *Рисунок: Круговая диаграмма, где первый сектор взорван, окрашен в синий и соединён с меткой направляющей линией.*
 
 ## Настройка направляющих линий (расширенно)

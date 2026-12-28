@@ -208,5 +208,3 @@ Aspose 并未提供原生的 `.tex` 写入器，但导出后你可以将 `.txt` 
 准备好迎接下一个挑战了吗？尝试对多语言文档执行 **save docx as txt**，或使用 `pdflatex` 等工具将这些 LaTeX 片段转换为 PDF。将 Aspose.Words 与稳健的 LaTeX 工作流相结合，可能性无限。
 
 ---
-
-![Diagram showing the flow: DOCX → Aspose.Words → TXT with LaTeX equations](https://example.com/flow-diagram.png "how to export latex flow diagram")

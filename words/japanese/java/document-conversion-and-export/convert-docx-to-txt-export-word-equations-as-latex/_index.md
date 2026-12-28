@@ -215,8 +215,6 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 
 ## ビジュアル概要
 
-![docx を txt に変換する例](https://example.com/images/convert-docx-to-txt.png "docx を txt に変換する例")
-
 [docx を txt に変換する例](https://example.com/images/convert-docx-to-txt.png "docx を txt に変換する例")
 
 *Alt text:* “docx を txt に変換する例：Word ファイルが LaTeX 方程式付きのプレーンテキストとして保存される様子”

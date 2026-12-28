@@ -210,8 +210,6 @@ for filename in os.listdir(source_folder):
 
 ## Vizuális áttekintés
 
-![Diagram, amely bemutatja, hogyan mentse a Word dokumentumot PDF‑ként az Aspose.Words‑szal – betöltés → konfigurálás → mentés](https://example.com/diagram-save-word-pdf.png "Hogyan mentse a Word dokumentumot PDF‑ként az Aspose.Words‑szal")
-
 *Alt text:* **Diagram, amely bemutatja, hogyan mentse a Word dokumentumot PDF‑ként az Aspose.Words‑szal, ábrázolva a betöltés, konfigurálás és mentés lépéseit.**
 
 ## Gyakori kérdések és buktatók

@@ -213,5 +213,3 @@ Från här kan du:
 Kom ihåg, att göra PDF‑filer tillgängliga är inte en engångsuppgift; det är en vana du bygger in i varje export‑pipeline. Prova det, bryt några PDF‑filer, och se hur din kod blir mer inkluderande.
 
 *Lycklig kodning, och håll PDF‑filerna vänliga för alla!* 
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

@@ -108,8 +108,6 @@ public class AddLeaderLinesDemo {
 
 A chamada `saveAsPng` é opcional, mas útil para verificar o resultado visual. Após executar o programa, você deverá ver uma imagem semelhante à abaixo.
 
-![Adicionar linhas de ligação a um gráfico de pizza](https://example.com/assets/pie-leader-lines.png "Adicionar linhas de ligação a um gráfico de pizza – fatia explodida com cor azul e linhas de ligação")
-
 *Figura: Um gráfico de pizza onde a primeira fatia está explodida, colorida de azul, e conectada ao seu rótulo por uma linha de ligação.*
 
 ## Personalizando linhas de ligação (avançado)

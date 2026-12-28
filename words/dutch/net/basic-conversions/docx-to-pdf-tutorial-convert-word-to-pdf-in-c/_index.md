@@ -137,8 +137,6 @@ namespace DocxToPdfDemo
 
 Je zou een getrouwe PDF‑weergave van de oorspronkelijke DOCX moeten zien, met behoud van tekstopmaak, afbeeldingen en tabellen. Dit bevestigt dat je succesvol **converted word to pdf**.
 
-![Screenshot van een PDF gegenereerd vanuit een DOCX‑bestand – docx naar pdf tutorial](https://example.com/images/docx-to-pdf-output.png "docx naar pdf tutorial resultaat")
-
 *Afbeeldingsalt‑tekst:* **docx naar pdf tutorial – PDF‑output preview**
 
 ---

@@ -120,8 +120,6 @@ Artık Microsoft Word, Google Docs veya başka bir görüntüleyicide açılabil
 
 ## Görsel Genel Bakış (Resim)
 
-![set recovery mode akışını gösteren diyagram – bozuk dosyadan kurtarılmış belgeye](https://example.com/images/recovery-flow.png "set recovery mode akış diyagramı")
-
 *Alt metin, birincil anahtar kelimeyi açıkça içerir, bu da arama motorları ve ekran okuyucular için faydalıdır.*
 
 ## Yaygın Sorular & Uç Durumlar

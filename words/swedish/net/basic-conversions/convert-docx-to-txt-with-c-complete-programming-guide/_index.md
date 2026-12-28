@@ -230,8 +230,6 @@ Känn dig fri att experimentera—ändra kodningen, slå på/av `PreserveTableLa
 
 ---
 
-![Diagram som visar flödet från DOCX‑inmatning till TXT‑utmatning med LaTeX‑ekvationer – konvertera docx till txt‑process](https://example.com/convert-docx-to-txt-diagram.png "konvertera docx till txt arbetsflöde")
-
 *Image alt text:* **konvertera docx till txt arbetsflöde diagram** – illustrerar laddning av en DOCX, konfiguration av `TxtSaveOptions` och sparande som ren text med LaTeX‑ekvationer.
 
 ## Vad bör du lära dig härnäst?

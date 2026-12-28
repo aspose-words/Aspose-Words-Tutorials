@@ -199,5 +199,3 @@ From here you might:
 Pamatujte, že vytváření přístupných PDF není jednorázová úloha; je to zvyk, který začleníte do každého exportního procesu. Vyzkoušejte to, rozbijte pár PDF a sledujte, jak se váš kód stává inkluzivnějším.
 
 *Šťastné programování a mějte PDF přátelská pro všechny!* 
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

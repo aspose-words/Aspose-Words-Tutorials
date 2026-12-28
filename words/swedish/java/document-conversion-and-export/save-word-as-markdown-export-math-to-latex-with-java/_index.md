@@ -185,8 +185,6 @@ Kör programmet (`java MathToLatexMarkdown`) så får du ett konsolmeddelande so
 
 ## Förväntad utsnitt av resultatet
 
-![spara word som markdown-utdata med LaTeX‑ekvationer](https://example.com/images/markdown-latex-output.png "spara word som markdown-utdata med LaTeX‑ekvationer")
-
 *Bilden visar ett utdrag av den genererade Markdown där ekvationen `\int_{a}^{b} f(x)\,dx` är omsluten av `$$`.*
 
 ## Slutsats

@@ -41,8 +41,6 @@ A végére képes leszel automatikusan **betűtípusok észlelésére** bármely
 
 ---
 
-![Hogyan lehet betűtípusokat észlelni egy Word‑dokumentumban az Aspose.Words figyelmeztető visszahívásával](https://example.com/images/detect-fonts.png "hogyan lehet betűtípusokat észlelni egy Word‑dokumentumban")
-
 ## Amit szükséged lesz
 
 * **.NET 6.0** vagy újabb (a példa .NET Framework 4.6+‑al is lefordítható).  

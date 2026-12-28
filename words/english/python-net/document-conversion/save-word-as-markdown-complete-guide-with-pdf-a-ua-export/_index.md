@@ -45,8 +45,6 @@ What you’ll get at the end is a clean `.md` file that mirrors the original `
 
 If you’ve got those, let’s dive in.
 
-![Diagram of the conversion pipeline – save word as markdown, then convert to PDF/A‑UA](https://example.com/images/convert-pipeline.png "save word as markdown pipeline")
-
 ## Save Word as Markdown – Step‑by‑Step
 
 ### Load DOCX with Recovery Mode

@@ -181,6 +181,4 @@ Próximos passos? Experimente substituir `PdfSaveOptions` por `ImageSaveOptions`
 
 Feliz codificação, e sinta‑se à vontade para deixar um comentário se encontrar algum problema! 
 
-![pré‑visualização da saída salvar docx como pdf](https://example.com/images/save-docx-as-pdf.png "salvar docx como pdf")
-
 ---

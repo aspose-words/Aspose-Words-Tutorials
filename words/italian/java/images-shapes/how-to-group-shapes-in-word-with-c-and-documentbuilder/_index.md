@@ -194,8 +194,6 @@ Apri `GroupedShapes.docx` in Microsoft Word:
 - Selezionando una delle due forme, entrambe vengono evidenziate, confermando che appartengono allo stesso gruppo.  
 - Il gruppo può essere trascinato, ridimensionato o formattato come un unico oggetto.
 
-![Diagramma del rettangolo e dell'ellisse raggruppati all'interno di un documento Word](https://example.com/grouped-shapes.png){: .center-image alt="Diagramma del rettangolo e dell'ellisse raggruppati all'interno di un documento Word"}
-
 *Lo screenshot illustra le forme raggruppate finali.*
 
 ---

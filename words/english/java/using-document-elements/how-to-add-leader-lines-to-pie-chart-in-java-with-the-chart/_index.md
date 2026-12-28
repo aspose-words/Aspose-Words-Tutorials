@@ -108,8 +108,6 @@ public class AddLeaderLinesDemo {
 
 The `saveAsPng` call is optional but useful for verifying the visual result. After running the program, you should see an image similar to the one below.
 
-![Add leader lines to pie chart](https://example.com/assets/pie-leader-lines.png "Add leader lines to pie chart – exploded slice with blue color and leader lines")
-
 *Figure: A pie chart where the first slice is exploded, colored blue, and connected to its label by a leader line.*
 
 ## Customizing leader lines (advanced)

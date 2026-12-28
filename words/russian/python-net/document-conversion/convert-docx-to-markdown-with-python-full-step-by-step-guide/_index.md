@@ -46,8 +46,6 @@ url: /ru/python/document-conversion/convert-docx-to-markdown-with-python-full-st
 
 И всё — никаких дополнительных пакетов, никаких сложных флагов командной строки. Приступим.
 
-![Диаграмма, показывающая поток от файла DOCX к выводам Markdown и TXT – процесс конвертации docx в markdown](https://example.com/convert-docx-workflow.png "конвертация docx в markdown workflow")
-
 ## Шаг 1: Установить Aspose.Words for Python
 
 Сначала вам нужна библиотека Aspose.Words. Откройте терминал и выполните:

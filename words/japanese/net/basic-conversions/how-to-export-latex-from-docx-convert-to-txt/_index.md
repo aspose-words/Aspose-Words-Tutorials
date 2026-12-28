@@ -28,8 +28,6 @@ Word の *.docx* ファイルを手動で開かずに **LaTeX をエクスポー
 
 > **プロのコツ:** 同じアプローチは .NET 6+ および .NET Framework 4.7+ でも動作します。最新の Aspose.Words NuGet パッケージを参照していることを確認してください。
 
-![DOCXからLaTeXをエクスポートする例](https://example.com/images/export-latex-docx.png "DOCXからLaTeXをエクスポートする例")
-
 ## 学べること
 
 - プログラムで *.docx* ファイルをロードする。  

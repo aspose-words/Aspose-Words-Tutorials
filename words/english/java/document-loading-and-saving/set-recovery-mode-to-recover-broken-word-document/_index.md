@@ -131,8 +131,6 @@ Now you have a **recover broken word document** that can be opened in Microsoft 
 
 ## Visual Overview (Image)
 
-![Diagram showing set recovery mode flow – from corrupted file to recovered document](https://example.com/images/recovery-flow.png "set recovery mode flow diagram")
-
 *The alt text explicitly contains the primary keyword, helping both search engines and screen readers.*
 
 ---

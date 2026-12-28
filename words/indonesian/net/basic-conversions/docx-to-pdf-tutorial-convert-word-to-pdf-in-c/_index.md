@@ -137,8 +137,6 @@ namespace DocxToPdfDemo
 
 Anda seharusnya melihat representasi PDF yang setia dari DOCX asli, mempertahankan format teks, gambar, dan tabel. Ini mengonfirmasi bahwa Anda telah berhasil **mengonversi word ke pdf**.
 
-![Tangkapan layar PDF yang dihasilkan dari file DOCX – tutorial docx ke pdf](https://example.com/images/docx-to-pdf-output.png "hasil tutorial docx ke pdf")
-
 *Teks alt gambar:* **tutorial docx ke pdf – pratinjau output PDF**
 
 ---

@@ -44,8 +44,6 @@ Wenn Sie jemals auf ein flaches Rechteck gestarrt haben und gedacht haben „das
 
 Das war’s – keine zusätzlichen Bibliotheken, kein Zauber. Lassen Sie uns eintauchen.
 
-![Beispiel einer Form mit einem weichen schwarzen Schatten – wie man Schatten hinzufügt](https://example.com/placeholder-shadow.png "Beispiel für das Hinzufügen eines Schattens")
-
 ## Schritt 1: Projekt einrichten und Namespaces importieren
 
 Zuerst erstellen Sie eine neue Konsolenanwendung (oder ein beliebiges C#‑Projekt) und fügen das Aspose.Words‑NuGet‑Paket hinzu:

@@ -224,8 +224,6 @@ Setelah menyesuaikan `WrapType`, jalankan panggilan `doc.Save` yang sama. Ini me
 
 ## Gambaran Visual  
 
-![Diagram alur Save document as PDF yang menunjukkan langkah load → configure → save](https://example.com/flowchart.png "Diagram alur Save document as PDF")
-
 *Teks alternatif:* **Diagram alur Save document as PDF** – menggambarkan proses tiga langkah memuat DOCX, mengkonfigurasi ekspor inline, dan menyimpan sebagai PDF.
 
 ---

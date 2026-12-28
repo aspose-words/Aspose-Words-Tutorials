@@ -229,8 +229,6 @@ Wenn Sie neugierig auf verwandte Themen sind, schauen Sie sich folgende Artikel 
 
 Probieren Sie es aus, passen Sie die Optionen an und lassen Sie den Code die schwere Arbeit erledigen. Viel Spaß beim Programmieren, und möge Ihre Gleichungen stets perfekt in LaTeX gerendert werden!
 
-![Diagramm, das den Ablauf von Word‑Dokument → Aspose.Words → LaTeX‑Export → Klartext‑Datei veranschaulicht](https://example.com/diagram-export-math.png "Wie man Mathematik von Word nach LaTeX exportiert")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

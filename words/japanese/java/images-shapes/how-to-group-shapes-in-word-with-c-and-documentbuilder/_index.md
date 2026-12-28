@@ -192,8 +192,6 @@ Microsoft Word で `GroupedShapes.docx` を開くと:
 - どちらかの図形を選択すると両方がハイライトされ、同じグループに属していることが確認できます。  
 - グループは単一のオブジェクトとしてドラッグ、サイズ変更、書式設定が可能です。
 
-![Diagram of grouped rectangle and ellipse inside a Word document](https://example.com/grouped-shapes.png){: .center-image alt="Word 文書内でグループ化された矩形と楕円の図"}
-
 *スクリーンショットは最終的なグループ化図形を示しています。*
 
 ---

@@ -221,5 +221,3 @@ foreach (var file in docxFiles)
 Έχεις ερωτήσεις για **εξαγωγή εγγράφου Word σε markdown** ή χρειάζεσαι βοήθεια να προσαρμόσεις την έξοδο για στατικό δημιουργό ιστοτόπων; Άφησε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!  
 
 ---
-
-![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")

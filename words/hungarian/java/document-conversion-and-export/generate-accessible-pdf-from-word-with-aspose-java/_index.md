@@ -160,8 +160,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## Vizuális áttekintés  
 
-![hozzáférhető pdf példa](https://example.com/images/accessible-pdf.png "hozzáférhető pdf példa")
-
 *A képernyőkép az Acrobat Tags panelt mutatja egy sikeres konverzió után.*
 
 ## Összegzés  

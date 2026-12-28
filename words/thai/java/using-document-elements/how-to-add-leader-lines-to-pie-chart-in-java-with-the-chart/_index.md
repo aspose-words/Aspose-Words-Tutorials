@@ -106,8 +106,6 @@ public class AddLeaderLinesDemo {
 
 `saveAsPng` เป็นการเรียกที่เป็นทางเลือกแต่มีประโยชน์สำหรับการตรวจสอบผลลัพธ์ภาพ หลังจากรันโปรแกรม คุณควรเห็นภาพที่คล้ายกับด้านล่าง
 
-![เพิ่ม leader lines ให้กับ pie chart](https://example.com/assets/pie-leader-lines.png "เพิ่ม leader lines ให้กับ pie chart – ส่วนที่ระเบิดสีฟ้าและ leader lines")
-
 *รูปภาพ: pie chart ที่ส่วนแรกระเบิดออก, มีสีฟ้า, และเชื่อมต่อกับป้ายกำกับด้วย leader line.*
 
 ## ปรับแต่ง leader lines (ขั้นสูง)

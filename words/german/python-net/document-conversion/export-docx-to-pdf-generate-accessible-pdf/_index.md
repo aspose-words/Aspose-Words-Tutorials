@@ -82,8 +82,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Warum das wichtig ist:* Das Flag `pdf_a1a_compliance` löst die Erstellung eines getaggten PDFs aus. Tags definieren die logische Lesereihenfolge, ordnen Überschriften den Gliederungsebenen zu und verknüpfen alternativen Text mit Bildern – zentrale Anforderungen für Word‑zu‑PDF‑Barrierefreiheit.
 
-![export docx to pdf with accessibility](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="docx nach pdf exportieren mit Barrierefreiheit"}
-
 ## Dokument als barrierefreies PDF speichern
 
 Mit den konfigurierten Optionen können Sie das Dokument speichern. Die resultierende Datei wird ein PDF/A‑1a‑konformes Dokument sein, das sowohl die PDF/A‑ als auch die PDF/UA‑Spezifikationen erfüllt.

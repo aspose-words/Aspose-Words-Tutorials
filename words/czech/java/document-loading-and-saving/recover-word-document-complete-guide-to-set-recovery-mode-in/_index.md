@@ -41,8 +41,6 @@ Probereme vše od drobného importu, který potřebujete, přes tříkrokový ú
 
 ---
 
-![obnovit word dokument příklad](https://example.com/images/recover-word-document.png "obnovit word dokument příklad")
-
 ---
 
 ## Krok 1: Připravte projekt a importujte třídy

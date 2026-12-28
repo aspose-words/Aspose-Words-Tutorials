@@ -135,8 +135,6 @@ namespace DocxToPdfDemo
 
 Du bör se en trogen PDF‑representation av den ursprungliga DOCX‑filen, med bevarad textformatering, bilder och tabeller. Detta bekräftar att du framgångsrikt har **converted word to pdf**.
 
-![Skärmbild av en PDF genererad från en DOCX‑fil – docx to pdf tutorial](https://example.com/images/docx-to-pdf-output.png "docx to pdf tutorial resultat")
-
 *Bildtext:* **docx to pdf tutorial – PDF output preview**
 
 ## Steg 3 – Hantera vanliga edge cases

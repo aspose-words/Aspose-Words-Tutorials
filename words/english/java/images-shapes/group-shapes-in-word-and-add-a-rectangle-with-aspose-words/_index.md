@@ -160,8 +160,6 @@ Finally, we write the document to disk. Opening the file in Microsoft Word shows
 
 When you open `output.docx`, you’ll see a rectangle with the image inside it. Clicking the shape selects both the rectangle and the picture because they are **grouped**.
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *Image alt text:* *group shapes in word example* – a Word document showing a grouped rectangle and picture.
 
 ---

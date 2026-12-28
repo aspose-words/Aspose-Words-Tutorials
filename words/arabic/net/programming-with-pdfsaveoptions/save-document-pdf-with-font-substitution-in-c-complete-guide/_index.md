@@ -48,8 +48,6 @@ url: /ar/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substit
 
 بدون أدوات خارجية، فقط بضع أسطر من الكود ومكتبة Aspose.Words.
 
-![مخطط يوضح عملية حفظ مستند PDF مع استبدال الخط](https://example.com/save-pdf-diagram.png "تدفق حفظ مستند PDF")
-
 ## المتطلبات المسبقة
 
 * .NET 6.0 أو أحدث (الكود يعمل أيضاً على .NET Framework 4.7+).  

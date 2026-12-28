@@ -81,8 +81,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Why this matters:* The `pdf_a1a_compliance` flag triggers the creation of a tagged PDF. Tags define the logical reading order, map headings to outline levels, and associate alternative text with images—core requirements for word to pdf accessibility.
 
-![export docx to pdf with accessibility](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="export docx to pdf with accessibility"}
-
 ## Save the document as an accessible PDF
 
 With the options configured, you can save the document. The resulting file will be a PDF/A‑1a‑compliant document that satisfies both PDF/A and PDF/UA specifications.

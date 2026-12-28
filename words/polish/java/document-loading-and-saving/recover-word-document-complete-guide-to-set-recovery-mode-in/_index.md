@@ -42,8 +42,6 @@ Omówimy wszystko – od niezbędnego importu, przez trzy‑etapowy fragment kod
 
 ---
 
-![przykład odzyskiwania dokumentu Word](https://example.com/images/recover-word-document.png "przykład odzyskiwania dokumentu Word")
-
 ---
 
 ## Krok 1: Przygotuj projekt i zaimportuj klasy

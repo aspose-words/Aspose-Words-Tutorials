@@ -254,7 +254,6 @@ Vous savez maintenant **comment enregistrer un document Word en PDF** à partir 
 
 Ensuite, vous voudrez peut‑être explorer **save word as pdf** avec des polices personnalisées, ou plonger dans **export docx to pdf** tout en conservant les hyperliens. Dans tous les cas, le schéma reste le même : charger, configurer, enregistrer. Bon codage, et que vos PDF soient toujours accessibles !
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 [create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 
 ## Questions fréquentes

@@ -181,8 +181,6 @@ public class DocxToTxtConverter {
 
 > **Resultat:** `Math.txt` ligger i samma mapp och innehåller både originaltexten och LaTeX‑formaterade ekvationer.
 
-![Resultat‑txt‑fil efter att ha sparat docx som txt med LaTeX‑matte](https://example.com/images/math-txt-output.png "Resultat‑txt‑fil efter att ha sparat docx som txt med LaTeX‑matte")
-
 *Bildens alt‑text:* **Resultat‑txt‑fil efter att ha sparat docx som txt med LaTeX‑matte**
 
 ---

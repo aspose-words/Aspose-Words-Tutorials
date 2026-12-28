@@ -218,8 +218,6 @@ Aspose.Words поддерживает только одну тень на фор
 
 ## Иллюстрация
 
-![create rectangle shape in Java Word document](https://example.com/images/rectangle-shadow.png)
-
 *Alt text:* **create rectangle shape** иллюстрация, показывающая циановый прямоугольник с серой падающей тенью в документе Word.
 
 ---

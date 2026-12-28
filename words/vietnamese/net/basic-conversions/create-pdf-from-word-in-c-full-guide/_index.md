@@ -43,8 +43,6 @@ Trong tutorial này, chúng tôi sẽ hướng dẫn bạn cách chuyển đổi
 
 Không cần thư viện nào khác.
 
-![Ví dụ tạo PDF từ Word](https://example.com/images/create-pdf-from-word.png "Tạo PDF từ Word bằng Aspose.Words")
-
 ## Bước 1 – Tải tài liệu Word nguồn
 
 Trước khi bạn có thể **chuyển đổi docx sang pdf**, cần đưa tệp Word vào bộ nhớ. Lớp `Document` đại diện cho toàn bộ `.docx` và cho phép bạn truy cập đầy đủ nội dung, kiểu dáng và bố cục của nó.

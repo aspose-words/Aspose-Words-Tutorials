@@ -186,8 +186,6 @@ Chạy chương trình (`java MathToLatexMarkdown`) và bạn sẽ thấy thông
 
 ## Ảnh chụp Đầu ra Dự kiến
 
-![đầu ra lưu word as markdown với các công thức LaTeX](https://example.com/images/markdown-latex-output.png "đầu ra lưu word as markdown với các công thức LaTeX")
-
 *Hình ảnh hiển thị một đoạn của Markdown được tạo ra, trong đó công thức `\int_{a}^{b} f(x)\,dx` được bao quanh bởi `$$`.*
 
 ## Kết luận

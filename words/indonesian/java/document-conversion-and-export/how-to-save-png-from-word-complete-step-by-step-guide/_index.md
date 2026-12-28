@@ -143,8 +143,6 @@ Jika Anda menggunakan pengaturan satu‑halaman‑per‑gambar, Aspose secara ot
 
 Saat Anda membuka salah satu file ini, Anda akan melihat PNG yang tajam dan lossless yang cocok dengan format Word asli—tabel tetap rata, font dirender dengan benar, dan gambar mempertahankan resolusi aslinya.
 
-![contoh output cara menyimpan png](https://example.com/assets/png-output.png "contoh output cara menyimpan png")
-
 *Teks alternatif: contoh output cara menyimpan png*
 
 ## Contoh Kerja Lengkap

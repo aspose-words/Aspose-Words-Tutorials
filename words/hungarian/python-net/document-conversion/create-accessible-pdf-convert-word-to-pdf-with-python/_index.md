@@ -68,8 +68,6 @@ Ebben az útmutatóban lépésről‑lépésre végigvezetünk a **Word PDF‑be
 
 > **Előfeltétel:** Alapvető Python ismeretek és egy aktív Aspose.Words licenc (vagy ingyenes próba). Más harmadik féltől származó könyvtárra nincs szükség.
 
-![Akadálymentes PDF létrehozása példa](https://example.com/images/create-accessible-pdf.png "Képernyőkép egy generált akadálymentes PDF fájlról")
-
 ## 1. lépés: Aspose.Words for Python telepítése
 
 Mielőtt **word PDF‑be konvertálhatnád**, szükséged van a nehéz munkát elvégző könyvtárra. Nyiss egy terminált, és futtasd:

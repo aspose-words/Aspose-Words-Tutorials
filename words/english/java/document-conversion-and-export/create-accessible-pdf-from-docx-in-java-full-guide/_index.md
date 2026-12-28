@@ -256,7 +256,6 @@ You now know **how to save word as pdf** files from DOCX using Java, and you’v
 
 Next, you might want to explore **save word as pdf** with custom fonts, or dive into **export docx to pdf** while preserving hyperlinks. Either way, the pattern stays the same: load, configure, save. Happy coding, and may your PDFs always be accessible! 
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 [create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 
 ## Frequently asked questions

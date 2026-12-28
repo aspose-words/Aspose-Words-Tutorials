@@ -227,8 +227,6 @@ class Program
 
 **Beklenen sonuç:** Programı çalıştırdıktan sonra, `Recovered.docx` Microsoft Word'de orijinal hata iletişim kutusu olmadan açılır. Çok fazla hasar görmüş bölümler basitçe atlanır, ancak ana gövde, başlıklar ve çoğu görsel sağlam kalır.
 
-![recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "recover corrupted docx – visual before/after comparison")
-
 ## Sonuç
 
 Aspose.Words kullanarak **recover corrupted docx** dosyalarını nasıl yapılandıracağınızdan güvenli bir şekilde **save recovered document** yapmaya kadar ihtiyacınız olan her şeyi ele aldık. Önemli çıkarımlar şunlardır:

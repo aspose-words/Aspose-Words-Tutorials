@@ -40,8 +40,6 @@ Harici araçlar yok, karışık post‑processing yok. Sonuna kadar, herhangi bi
 
 ---
 
-![convert docx to pdf illustration](https://example.com/convert-docx-to-pdf.png "convert docx to pdf")
-
 ## Önkoşullar
 
 | Requirement | Why it matters |

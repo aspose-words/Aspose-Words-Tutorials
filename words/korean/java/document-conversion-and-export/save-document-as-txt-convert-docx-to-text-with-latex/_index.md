@@ -32,8 +32,6 @@ url: /ko/java/document-conversion-and-export/save-document-as-txt-convert-docx-t
 
 ---
 
-![save document as txt workflow](https://example.com/placeholder-image.png "Diagram illustrating the save document as txt process")
-
 *대체 텍스트: 문서를 txt로 저장하는 워크플로우 다이어그램(로드, 옵션 구성, 저장 단계 표시).*
 
 ## 필요 사항

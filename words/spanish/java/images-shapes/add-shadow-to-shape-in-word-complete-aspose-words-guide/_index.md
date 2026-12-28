@@ -241,5 +241,3 @@ Hemos demostrado **cómo añadir sombra a una forma** en un documento de Word us
 ¿Listo para el siguiente reto? Prueba aplicar colores diferentes a formas individuales, o combina sombras con reflejos para un efecto visual más rico. También puedes explorar la clase `ShapeStyle` de Aspose.Words para ajustar el grosor de línea, patrones de relleno o rotación 3‑D.  
 
 Si este guía te resultó útil, compártela con tus compañeros, pon una estrella al repositorio de Aspose.Words o deja un comentario con tus propias pruebas. ¡Feliz codificación!  
-
-![Forma de Word con sombra azul – ejemplo de añadir sombra a una forma](https://example.com/images/shape-shadow.png "ejemplo de añadir sombra a una forma")

@@ -184,5 +184,3 @@ We’ve covered **how to save PDF** from a DOCX file using Aspose.Words, demonst
 Ready for the next challenge? Try exporting to other formats (e.g., HTML, EPUB) with `document.Save("output.html")`, or experiment with PDF/A compliance for long‑term archiving. The same principles—load, configure options, save—apply across the board.
 
 Happy coding, and may your PDFs always look exactly as you intended! 
-
-![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")

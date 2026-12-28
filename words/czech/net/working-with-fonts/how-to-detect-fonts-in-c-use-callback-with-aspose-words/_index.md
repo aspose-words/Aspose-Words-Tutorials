@@ -40,8 +40,6 @@ Na konci budete schopni automaticky **detekovat písma** v libovolném souboru D
 
 ---
 
-![Jak detekovat písma v dokumentu Word pomocí warning callbacku Aspose.Words](https://example.com/images/detect-fonts.png "jak detekovat písma v dokumentu Word")
-
 ## Co budete potřebovat
 
 * **.NET 6.0** nebo novější (příklad se také kompiluje s .NET Framework 4.6+).  

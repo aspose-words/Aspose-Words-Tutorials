@@ -175,8 +175,6 @@ public class ChartShadowDemo {
 * إطار رمادي رفيع يحيط بالمخطط.
 * إذا أضفت خطوة التفجير، فإن الشرائح تكون منفصلة قليلاً.
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="مخطط Word مع ظل وإطار رمادي"}
-
 ## أسئلة شائعة ومعالجة الحالات الخاصة
 
 ### ماذا لو كان المستند يحتوي على مخططات متعددة؟

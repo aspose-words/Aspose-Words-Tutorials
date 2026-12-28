@@ -230,5 +230,3 @@ Nästa steg? Prova att mata in den genererade Markdown‑filen i en statisk webb
 Lycka till med kodandet, och må din dokumentation alltid vara ren och bildrik!  
 
 ---  
-
-![Diagram som illustrerar hur man exporterar markdown från Word – flödet från DOCX till Markdown med bilder i en undermapp](https://example.com/placeholder.png "diagram för hur man exporterar markdown")

@@ -82,8 +82,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Why this matters:* De `pdf_a1a_compliance`‑vlag activeert het maken van een getagde PDF. Tags definiëren de logische leesvolgorde, koppelen koppen aan outline‑niveaus en associëren alternatieve tekst met afbeeldingen — kernvereisten voor Word‑naar‑PDF toegankelijkheid.
 
-![export docx to pdf with accessibility](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="export docx naar pdf met toegankelijkheid"}
-
 ## Save the document as an accessible PDF
 
 Met de opties geconfigureerd, kun je het document opslaan. Het resulterende bestand zal een PDF/A‑1a‑conform document zijn dat zowel aan PDF/A‑ als PDF/UA‑specificaties voldoet.

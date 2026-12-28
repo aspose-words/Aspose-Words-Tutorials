@@ -158,8 +158,6 @@ Bạn thậm chí có thể tạo hoạt ảnh cho các giá trị này nếu đ
 
 Mở `shadow_demo.pdf` bằng bất kỳ trình xem PDF nào. Bạn sẽ thấy một hình chữ nhật sạch sẽ với bóng đen bán trong suốt, lệch chéo xuống‑phải. Nếu bóng quá mạnh, giảm `opacity` hoặc tăng `blur`. Muốn cảm giác nhẹ hơn? Thử `aw.Color.gray` thay vì màu đen.
 
-![Add shadow to shape example](https://example.com/shadow_demo.png "Add shadow to shape example")
-
 *Văn bản thay thế ảnh: “Ví dụ thêm bóng cho hình dạng – hình chữ nhật với bóng đổ được tạo bằng Aspose.Words for Python.”*
 
 ---

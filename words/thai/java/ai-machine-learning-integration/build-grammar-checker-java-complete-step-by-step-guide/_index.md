@@ -56,7 +56,6 @@ url: /th/java/ai-machine-learning-integration/build-grammar-checker-java-complet
 ---
 
 ## Diagram of the Workflow
-![Diagram showing build grammar checker java workflow – loading a Word document, passing text to a custom model provider, and reporting grammar issues](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

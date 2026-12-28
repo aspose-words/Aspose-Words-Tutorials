@@ -132,8 +132,6 @@ Appeler `doc.save` avec l’instance `PdfSaveOptions` effectue réellement l’o
 
 Après l’exécution du script, vous devriez trouver `out.pdf` dans le répertoire spécifié. Ouvrir le PDF avec n’importe quel visualiseur (Adobe Reader, Chrome, etc.) affichera le même contenu que celui de `shapes.docx`, les formes flottantes étant désormais rendues en ligne.
 
-![PDF preview after save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Capture d’écran montrant le résultat de save word as pdf avec Aspose.Words"}
-
 ## Gestion des cas limites courants
 
 ### Documents volumineux ou mémoire limitée

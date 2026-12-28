@@ -37,8 +37,6 @@ url: /zh/java/document-loading-and-saving/recover-word-document-complete-guide-t
 - 遍历 `WarningInfo` 对象以记录或显示问题。
 - 了解何时选择 `RECOVER_WITH_WARNINGS` 与 `RECOVER_WITHOUT_WARNINGS`。
 
-![recover word document example](https://example.com/images/recover-word-document.png "recover word document example")
-
 ---
 
 ## 步骤 1：准备项目并导入类

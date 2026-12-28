@@ -221,5 +221,3 @@ Silakan bereksperimen: coba nilai `EmptyParagraphExportMode` yang berbeda, matik
 Punya pertanyaan tentang **mengekspor dokumen Word ke markdown** atau butuh bantuan menyesuaikan output untuk generator situs statis? Tinggalkan komentar di bawah, dan selamat coding!  
 
 ---
-
-![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")

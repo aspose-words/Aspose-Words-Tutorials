@@ -198,5 +198,3 @@ public class DocxToMarkdown {
 - إذا احتجت إلى الاتجاه العكسي—**تحويل markdown إلى مستند Word** مرة أخرى إلى `.docx`—اطلع على `LoadOptions` الخاصة بـ markdown و `Document.save` التي تكتب إلى `docx`.
 
 برمجة سعيدة، ولتظل وثائقك دائمًا متزامنة!  
-
-![مثال على حفظ docx كـ markdown](https://example.com/images/save-docx-as-markdown.png "توضيح تحويل ملف Word إلى markdown")

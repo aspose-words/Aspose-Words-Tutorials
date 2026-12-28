@@ -43,8 +43,6 @@ Eso es todo. No se requieren paquetes NuGet adicionales más allá de `Aspose.Wo
 
 ## Diagrama de visión general
 
-![Flujo de conversión de crear PDF desde Word con detección de fuentes](https://example.com/flow-diagram.png "Proceso de crear PDF desde Word")
-
 *Texto alternativo: Diagrama que ilustra los pasos para crear PDF desde Word mientras se detectan fuentes faltantes.*
 
 ---

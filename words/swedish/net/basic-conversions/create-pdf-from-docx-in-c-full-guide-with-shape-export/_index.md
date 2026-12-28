@@ -42,8 +42,6 @@ Innan vi dyker ner, se till att du har följande tillgängligt:
 
 Inga ytterligare tredjepartsverktyg krävs; Aspose.Words sköter det tunga arbetet internt.
 
-![Skapa PDF från DOCX‑exempel som visar exporterade former](https://example.com/images/create-pdf-from-docx.png "Skapa PDF från DOCX‑exempel som visar exporterade former")
-
 ## Skapa PDF från DOCX – Steg 1: Läs in källdokumentet
 
 Det första vi gör är att läsa in Word‑filen i ett `Aspose.Words.Document`‑objekt. Tänk på det som att öppna filen i minnet så att vi kan manipulera den.

@@ -217,8 +217,6 @@ Chỉ cần thay `java.awt.Color.GRAY` bằng bất kỳ `java.awt.Color` nào b
 
 ## Minh hoạ hình ảnh
 
-![tạo hình chữ nhật trong tài liệu Word Java](https://example.com/images/rectangle-shadow.png)
-
 *Alt text:* **create rectangle shape** minh họa cho một hình chữ nhật màu xanh lơ với bóng đổ màu xám trong tài liệu Word.
 
 ---

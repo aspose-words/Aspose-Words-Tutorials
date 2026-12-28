@@ -232,5 +232,3 @@ Prochaines étapes ? Essayez d’alimenter le Markdown généré dans un gén�
 Bon codage, et que votre documentation reste toujours propre et riche en images !  
 
 ---  
-
-![Diagram illustrating how to export markdown from Word – the flow from DOCX to Markdown with images in a sub‑folder](https://example.com/placeholder.png "how to export markdown diagram")

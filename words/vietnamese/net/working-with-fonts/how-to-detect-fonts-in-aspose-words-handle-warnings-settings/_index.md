@@ -35,8 +35,6 @@ Trong tutorial này, chúng ta sẽ đi qua **cách phát hiện phông chữ** 
 
 Nếu bạn đã có những thứ trên, tuyệt vời—hãy bắt đầu.
 
-![ảnh chụp màn hình cách phát hiện phông chữ](https://example.com/detect-fonts.png "kết quả ví dụ cách phát hiện phông chữ")
-
 ## Cách phát hiện phông chữ với Aspose.Words
 
 Bước đầu tiên là thông báo cho Aspose.Words rằng bạn quan tâm tới các sự kiện thay thế phông chữ. Điều này được thực hiện bằng cách cung cấp một callback cảnh báo tùy chỉnh thông qua **cài đặt phông chữ Aspose**. Callback sẽ nhận một đối tượng `WarningInfo` cho mỗi lần thay thế, cho phép bạn **phát hiện phông chữ** trong thời gian chạy.

@@ -41,8 +41,6 @@ En esta guía recorreremos un ejemplo completo, listo‑para‑ejecutar en Java 
 
 ---
 
-![Diagrama del tutorial de sustitución de fuentes Aspose](https://example.com/images/font-substitution-diagram.png "Aspose font substitution tutorial diagram")
-
 ## Paso 1 – Definir un Callback de Advertencia para Capturar Sustituciones  
 
 Lo primero que hace Aspose.Words cuando no puede encontrar una fuente solicitada es disparar un evento `WarningInfo`. Implementando `IWarningCallback` puedes registrar, mostrar o incluso abortar la carga si lo prefieres.

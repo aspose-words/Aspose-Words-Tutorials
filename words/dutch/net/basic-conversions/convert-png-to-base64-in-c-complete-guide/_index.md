@@ -41,8 +41,6 @@ Er zijn geen externe bibliotheken nodig—alleen de BCL‑klassen die met .NET w
 
 ---
 
-![Diagram dat de stroom van PNG‑bestand naar Base64 data‑URI toont – png naar base64 converteren](https://example.com/convert-png-to-base64-diagram.png "png naar base64 voorbeeld")
-
 ## PNG naar Base64 converteren – Stap‑voor‑stap
 
 Hieronder splitsen we het proces op in vijf logische stappen. Elke kopie weerspiegelt een deel van de puzzel, waardoor het voor jou (en AI‑assistenten) gemakkelijk is om het exacte onderdeel te vinden dat je nodig hebt.

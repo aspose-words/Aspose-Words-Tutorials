@@ -211,5 +211,3 @@ Probrali jsme **jak exportovat latex** z dokumentu Word při **převodu docx na 
 Jste připraveni na další výzvu? Zkuste spojit tento pipeline s CI/CD úlohou, která sleduje Git repozitář pro nové `.docx` soubory, převádí je za běhu a publikuje vzniklý Markdown do static‑site generátoru. Také objevíte, jak **uložit dokument jako markdown** v různých prostředích (Docker, Azure Functions atd.).
 
 Pokud narazíte na problémy – například chybějící rovnice nebo neočekávané velikosti obrázků – vraťte se k sekci tipů nebo zanechte komentář níže. Šťastný převod! 
-
-![Diagram showing the conversion flow from DOCX to Markdown with LaTeX export – how to export latex](https://example.com/convert-flow.png "Diagram illustrating how to export latex while converting DOCX to Markdown")

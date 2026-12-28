@@ -44,8 +44,6 @@ url: /ru/net/split-document/create-pdf-from-pages-extract-specific-pages-guide/
 
 > **Pro tip:** Если вы используете коммерческую библиотеку, убедитесь, что лицензия установлена до вызова любого API; иначе на выходе будет водяной знак.
 
-![Diagram showing source document, page range selection, and resulting PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## Создание PDF из страниц – пошаговое извлечение
 
 Ниже полная программа. Скопируйте‑вставьте её в консольное приложение, нажмите **F5**, и вы увидите новый файл `extracted.pdf` в папке вывода.

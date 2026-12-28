@@ -230,5 +230,3 @@ Aspose.Words 會保留大部分格式（標題、粗體、清單、表格）。�
 準備好進一步了嗎？試著在迴圈中批次轉換多個 DOCX 檔，或是實驗 `ExportImagesAsBase64` 旗標，將圖片直接嵌入 Markdown——只需幾行程式碼即可。  
 
 如果你覺得本指南對你有幫助，歡迎分享、為你保存程式碼的倉庫加星，或留下評論分享你的調整。祝編程愉快！
-
-![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")

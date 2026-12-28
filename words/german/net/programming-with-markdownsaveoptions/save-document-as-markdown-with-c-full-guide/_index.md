@@ -236,5 +236,3 @@ Wenn Sie bereit für den nächsten Schritt sind, probieren Sie Folgendes aus:
 * Front‑Matter‑Metadaten für statische Site‑Generatoren wie Hugo oder Jekyll hinzufügen.
 
 Viel Spaß beim Coden, und möge Ihr Markdown stets ordentlich bleiben!
-
-![Diagramm, das den Ablauf vom Quelldokument zum Markdown mit Ressourcen‑Ordner – Dokument als Markdown speichern](https://example.com/placeholder-diagram.png "Ablaufdiagramm Dokument als Markdown speichern")

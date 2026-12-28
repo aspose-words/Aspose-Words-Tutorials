@@ -231,8 +231,6 @@ for filename in os.listdir(source_folder):
 
 ## Visual Overview
 
-![顯示如何使用 Aspose.Words 將 Word 儲存為 PDF 的流程圖 – 載入 → 設定 → 儲存](https://example.com/diagram-save-word-pdf.png "如何使用 Aspose.Words 將 Word 儲存為 PDF")
-
 *Alt text:* **顯示如何使用 Aspose.Words 將 Word 儲存為 PDF 的流程圖，說明載入、設定與儲存步驟。**
 
 ## Common Questions & Gotchas

@@ -45,8 +45,6 @@ Das war’s. Keine zusätzlichen NuGet‑Pakete außer `Aspose.Words` werden ben
 
 ## Übersichtsdiagramm
 
-![PDF aus Word Konvertierungsablauf mit Schrifterkennung](https://example.com/flow-diagram.png "PDF aus Word Prozess")
-
 *Alt‑Text: Diagramm, das die Schritte zur Erstellung von PDF aus Word bei gleichzeitiger Erkennung fehlender Schriftarten illustriert.*
 
 ---

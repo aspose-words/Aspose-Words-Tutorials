@@ -42,8 +42,6 @@ In diesem Tutorial führen wir Sie durch eine komplette, sofort ausführbare Lö
 
 Bereit? Dann legen wir los.
 
-![c# Word-Dokument laden – Erkennung fehlender Schriftarten](https://example.com/placeholder.png "c# Word-Dokument laden – fehlende Schriftarten erkennen")
-
 ## Step 1: Set Up LoadOptions for Font Substitution Warnings
 
 Wenn Sie **c# load word document** ausführen, verwendet Aspose.Words seine interne Schrift‑Einstellungs‑Engine. Standardmäßig ersetzt sie fehlende Schriftarten stillschweigend, was Probleme verbergen kann. Damit die Engine laut wird, erstellen wir eine `LoadOptions`‑Instanz und hängen ein `FontSettings`‑Objekt an.

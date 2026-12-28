@@ -73,8 +73,6 @@ Ever wondered how to **save docx as txt** while keeping those pesky math formula
 
 ---
 
-![Диаграмма, иллюстрирующая процесс save docx as txt с экспортом уравнений в LaTeX](https://example.com/images/save-docx-as-txt-workflow.png "рабочий процесс save docx as txt")
-
 *Текст альтернативного изображения: рабочий процесс save docx as txt, показывающий шаги конвертации*
 
 ## Шаг 1: Загрузка документа Word – Подготовка к save docx as txt

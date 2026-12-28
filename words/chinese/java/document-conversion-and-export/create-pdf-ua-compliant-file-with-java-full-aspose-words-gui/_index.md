@@ -248,8 +248,6 @@ public class PdfUaDemo {
 }
 ```
 
-![创建符合 PDF/UA 标准的文件示例](https://example.com/images/pdfua-demo.png "创建符合 PDF/UA 标准的文件示例")
-
 *上图展示了完整程序在 IDE 中的视图，已准备好运行。*
 
 ### 预期输出

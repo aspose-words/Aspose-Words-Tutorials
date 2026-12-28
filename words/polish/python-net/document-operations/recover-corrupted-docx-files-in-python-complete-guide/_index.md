@@ -203,8 +203,6 @@ To wypisuje ostrzeżenia takie jak „Failed to load image part X – skipped”
 
 Poniżej znajduje się prosty diagram przepływu, który wizualizuje proces odzyskiwania.  
 
-![diagram przepływu odzyskiwania uszkodzonego docx](https://example.com/images/recover-corrupted-docx.png "Diagram pokazujący kroki odzyskiwania uszkodzonego docx")
-
 *Alt text:* **diagram odzyskiwania uszkodzonego docx** ilustrujący opcje ładowania, tryb odzyskiwania i kroki walidacji.
 
 ---

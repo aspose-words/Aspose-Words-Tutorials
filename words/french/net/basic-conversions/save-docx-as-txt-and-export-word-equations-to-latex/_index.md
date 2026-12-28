@@ -38,8 +38,6 @@ Dans ce guide, vous apprendrez à :
 
 Les prérequis sont minimes : un runtime .NET récent (≥ .NET 6), le package NuGet Aspose.Words, et un document Word contenant au moins une équation. Si vous êtes déjà à l’aise avec C# et que vous avez Visual Studio ou VS Code sous la main, vous êtes prêt à démarrer.
 
-![Enregistrer le docx en txt avec des équations LaTeX](https://example.com/image.png "Enregistrer le docx en txt avec des équations LaTeX")
-
 ## Ce dont vous aurez besoin
 
 | Élément | Raison |

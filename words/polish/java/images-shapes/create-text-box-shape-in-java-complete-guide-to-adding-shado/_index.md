@@ -83,8 +83,6 @@ W tym samouczku przejdziemy przez cały proces – od stworzenia kształtu po sk
 
 ---
 
-![Java code creating text box shape with shadow](https://example.com/images/shadow-textbox-java.png "Java code creating text box shape with shadow")
-
 *(Image alt text: “Java code creating text box shape with shadow” – includes primary keyword)*
 
 ## Krok 1: Skonfiguruj projekt i zaimportuj zależności

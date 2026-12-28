@@ -128,8 +128,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 이것이 **경고를 읽는 방법**의 실제 예시입니다—각 라인은 원본 폰트 이름과 사용된 대체 폰트를 알려 줍니다.
 
-![How to detect fonts output screenshot](https://example.com/images/font-warning-output.png "Console output showing how to detect fonts in Java")
-
 *이미지 대체 텍스트:* *Java Word 문서에서 폰트를 감지하는 콘솔 출력 화면.*
 
 ---

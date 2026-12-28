@@ -294,8 +294,6 @@ Wat nu? Probeer aangepaste metadata toe te voegen, experimenteer met verschillen
 
 Heb je vragen of loop je tegen een probleem aan? Laat een reactie achter hieronder, en laten we samen troubleshootten. Veel plezier met coderen, en houd die PDF's vriendelijk voor iedereen! 
 
-![Voorbeeld van toegankelijke PDF maken](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 ## Wat moet je hierna leren?
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

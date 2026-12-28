@@ -40,8 +40,6 @@ Geen externe tools, geen rommelige post‑processing. Aan het einde heb je een k
 
 ---
 
-![illustratie conversie docx naar pdf](https://example.com/convert-docx-to-pdf.png "conversie docx naar pdf")
-
 ## Vereisten
 
 | Vereiste | Waarom het belangrijk is |

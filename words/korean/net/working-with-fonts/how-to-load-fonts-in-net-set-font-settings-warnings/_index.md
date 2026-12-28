@@ -62,8 +62,6 @@ url: /ko/net/working-with-fonts/how-to-load-fonts-in-net-set-font-settings-warni
 
 그것만 있으면 됩니다—추가 서비스나 복잡한 설정 파일은 필요 없습니다. 위 세 가지가 준비되었다면 바로 따라하실 수 있습니다.
 
-![글꼴 로드 예제 다이어그램](https://example.com/how-to-load-fonts-diagram.png)
-
 *Image alt text: 글꼴 로드 예제 다이어그램*
 
 ## 단계 1: Load Options 생성 및 사용자 정의 글꼴 설정 활성화  

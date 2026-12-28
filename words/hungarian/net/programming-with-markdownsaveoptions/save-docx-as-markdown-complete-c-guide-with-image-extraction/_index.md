@@ -232,5 +232,3 @@ Most már egy robusztus, vég‑a‑végig megoldással rendelkezel a **save doc
 Készen állsz a következő lépésre? Próbáld meg egy ciklusban konvertálni a DOCX fájlok egy kötegét, vagy kísérletezz az `ExportImagesAsBase64` kapcsolóval, hogy a képeket közvetlenül a Markdown‑ba ágyazd – mindkettő csak néhány sorra van. Ha hasznosnak találtad ezt az útmutatót, nyugodtan oszd meg, csillagozd meg a tárolót, ahol a kódrészleteket tárolod, vagy hagyj egy megjegyzést a saját módosításaiddal. Boldog kódolást!
 
 ---
-
-![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")

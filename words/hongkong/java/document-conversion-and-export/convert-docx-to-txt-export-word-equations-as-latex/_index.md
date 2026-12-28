@@ -213,8 +213,6 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 
 ## 視覺概覽
 
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
 [convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
 
 *Alt text:* “顯示將 Word 檔案儲存為含 LaTeX 方程式的純文字範例”

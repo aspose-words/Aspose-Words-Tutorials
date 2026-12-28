@@ -245,8 +245,6 @@ Artık **Word denklemlerini LaTeX'e dönüştür** boru hattınız, derlenebilir
 
 Deneyin, seçenekleri ayarlayın ve kodun işi halletmesine izin verin. Mutlu kodlamalar, denklemleriniz her zaman LaTeX'te kusursuz görünsün!
 
-![Word belgesi → Aspose.Words → LaTeX dışa aktarımı → Düz‑metin dosyası akışını gösteren diyagram](https://example.com/diagram-export-math.png "Word'ten LaTeX'e Matematik Nasıl Dışa Aktarılır")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak yakın konuları kapsar. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif yaklaşımları keşfedebilirsiniz.

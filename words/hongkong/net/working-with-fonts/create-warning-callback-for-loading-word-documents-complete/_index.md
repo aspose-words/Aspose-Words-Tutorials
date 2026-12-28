@@ -234,5 +234,3 @@ namespace FontWarningDemo
 接下來的步驟？可以將 `FontWarningHandler` 換成寫入資料庫的記錄器，或試驗 **字型替換規則**，將特定缺少的字型對映到品牌批准的替代字型。若你的應用在容器化環境中執行，也可以探索從雲端儲存動態載入字型的方式。
 
 對於特定的邊緣案例有疑問——例如處理 OpenType 功能或加密的 DOCX 檔案？歡迎在下方留言，祝編程愉快！  
-
-![建立警告回呼示意圖](https://example.com/images/create-warning-callback.png "建立警告回呼示意圖")

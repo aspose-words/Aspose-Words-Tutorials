@@ -136,8 +136,6 @@ Když otevřete `CommandButtonDemo.docx` v Microsoft Word, uvidíte tlačítko *
 
 ### Očekávaný výstup – Screenshot
 
-![Word dokument zobrazující vložené tlačítko s nastavenou velikostí tlačítka](https://example.com/images/set-button-size.png "Screenshot Word souboru, kde byla velikost tlačítka nastavena pomocí Aspose.Words pro Java")
-
 *Alt text:* nastavení velikosti tlačítka ve Word dokumentu pomocí Javy
 
 ## Krok 5 (volitelně): Přidat další ovládací prvky nebo stylovat tlačítko

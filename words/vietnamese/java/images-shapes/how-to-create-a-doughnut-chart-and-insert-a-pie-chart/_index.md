@@ -163,8 +163,6 @@ Cuối cùng, ghi workbook ra file để bạn có thể xem các biểu đồ t
 
 ---
 
-![Mã Java tạo biểu đồ donut và chèn biểu đồ tròn](https://example.com/images/doughnut-pie-java.png "ví dụ tạo biểu đồ donut trong Java")
-
 *Hình ảnh minh họa bố cục workbook cuối cùng với cả hai biểu đồ đặt cạnh nhau.*
 
 ---

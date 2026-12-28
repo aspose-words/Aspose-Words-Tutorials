@@ -40,8 +40,6 @@ V tomto tutoriálu vás provedeme vším, co potřebujete k převodu dokumentu W
 
 ---
 
-![Diagram pracovního postupu ilustrující převod docx na pdf](https://example.com/convert-docx-to-pdf-workflow.png "workflow převodu docx na pdf")
-
 *Diagram výše vizualizuje jednosměrný převod z DOCX souboru na PDF výstup.*
 
 ## Krok 1 – Nastavení knihovny Aspose.Words Low‑Code

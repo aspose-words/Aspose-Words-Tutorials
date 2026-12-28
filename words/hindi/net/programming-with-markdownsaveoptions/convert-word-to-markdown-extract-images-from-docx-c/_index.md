@@ -38,8 +38,6 @@ url: /hi/net/programming-with-markdownsaveoptions/convert-word-to-markdown-extra
 
 **Prerequisites** – आपको .NET 6+ (या .NET Framework 4.7.2+) और एक Aspose.Words लाइसेंस चाहिए (इस डेमो के लिए मुफ्त ट्रायल काम करता है)। C# और फ़ाइल I/O की बुनियादी समझ चीज़ों को आसान बनाएगी, लेकिन गाइड स्वयं‑समावेशी है।  
 
-![Word को Markdown में बदलने की फ़ोल्डर लेआउट](https://example.com/convert-word-to-markdown.png "Word को Markdown में बदलने की फ़ोल्डर लेआउट")
-
 *परिवर्तन के बाद फ़ोल्डर लेआउट – markdown फ़ाइल एक `assets` फ़ोल्डर के बगल में रहती है जो प्रत्येक निकाले गए चित्र को रखता है।*
 
 ---

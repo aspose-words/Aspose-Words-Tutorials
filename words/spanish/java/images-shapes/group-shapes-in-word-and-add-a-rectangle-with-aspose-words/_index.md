@@ -161,8 +161,6 @@ Finalmente, escribimos el documento en disco. Abrir el archivo en Microsoft Word
 
 Cuando abras `output.docx`, verás un rectángulo con la imagen dentro. Al hacer clic en la forma se seleccionan tanto el rectángulo como la imagen porque están **agrupados**.
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *Texto alternativo de la imagen:* *group shapes in word example* – un documento Word que muestra un rectángulo y una imagen agrupados.
 
 ## Preguntas frecuentes y manejo de casos límite

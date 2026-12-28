@@ -79,8 +79,6 @@ Java에서 **create text box shape**을(를) 만들고 세련된 드롭 그림�
 
 > **Pro tip:** 아직 Aspose.Words를 설치하지 않았다면 공식 Maven 저장소에서 최신 JAR를 받아세요—이 튜토리얼은 그림자 관련 모든 API를 지원하는 23.12 버전을 대상으로 합니다.
 
-![그림자와 함께 텍스트 상자 모양을 만드는 Java 코드](https://example.com/images/shadow-textbox-java.png "그림자와 함께 텍스트 상자 모양을 만드는 Java 코드")
-
 *(이미지 대체 텍스트: “Java code creating text box shape with shadow” – 주요 키워드 포함)*
 
 ## 단계 1: 프로젝트 설정 및 종속성 가져오기

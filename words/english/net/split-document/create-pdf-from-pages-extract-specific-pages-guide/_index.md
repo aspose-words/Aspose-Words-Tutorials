@@ -46,8 +46,6 @@ In this tutorial we’ll walk through a complete, runnable example that shows **
 
 > **Pro tip:** If you’re using a commercial library, make sure the license is set before invoking any API; otherwise you’ll get a watermark on the output.
 
-![Diagram showing source document, page range selection, and resulting PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## Create PDF from Pages – Step‑by‑Step Extraction
 
 Below is the full program. You can copy‑paste it into a console app, hit **F5**, and you’ll see a brand‑new `extracted.pdf` in the output folder.

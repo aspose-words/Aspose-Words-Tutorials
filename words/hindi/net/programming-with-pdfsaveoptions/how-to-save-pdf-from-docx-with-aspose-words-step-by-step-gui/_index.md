@@ -186,5 +186,3 @@ class Program
 अगली चुनौती के लिए तैयार हैं? `document.Save("output.html")` के साथ अन्य फ़ॉर्मैट्स (जैसे HTML, EPUB) में एक्सपोर्ट करने की कोशिश करें, या लॉन्ग‑टर्म आर्काइविंग के लिए PDF/A कॉम्प्लायंस पर प्रयोग करें। वही सिद्धांत—लोड, ऑप्शन कॉन्फ़िगर, सेव—सभी फ़ॉर्मैट्स पर लागू होते हैं।
 
 Happy coding, and may your PDFs always look exactly as you intended! 
-
-![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")

@@ -227,5 +227,3 @@ A: `LoadOptions` にパスワードを設定します: `new LoadOptions { Passwo
 Happy converting, and feel free to drop a comment if you hit any snags! 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

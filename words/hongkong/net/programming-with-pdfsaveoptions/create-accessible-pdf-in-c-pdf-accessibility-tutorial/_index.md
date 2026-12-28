@@ -46,8 +46,6 @@ url: /zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf
 
 如果缺少上述任何項目，請先暫停並完成安裝——否則稍後會遇到編譯錯誤。
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 > *小技巧:* Aspose.PDF 的免費試用版包含完整功能，讓你在購買授權前測試整個工作流程。
 
 ## 第一步 – 透過 NuGet 安裝 Aspose.PDF

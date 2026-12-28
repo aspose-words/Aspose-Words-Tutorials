@@ -209,5 +209,3 @@ Từ đây bạn có thể:
 Hãy nhớ, việc làm cho PDF có thể truy cập không phải là một nhiệm vụ duy nhất; đó là thói quen bạn sẽ tích hợp vào mọi quy trình xuất dữ liệu. Hãy thử, phá vỡ một vài PDF, và xem code của bạn trở nên bao trùm hơn.
 
 *Chúc lập trình vui vẻ, và hãy giữ các PDF thân thiện với mọi người!* 
-
-![chuyển đổi docx sang pdf bằng ví dụ Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "ví dụ chuyển đổi docx sang pdf")

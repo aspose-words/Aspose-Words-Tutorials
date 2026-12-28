@@ -304,8 +304,6 @@ If you’re curious about the next steps, consider exploring:
 
 Happy coding, and enjoy the simplicity of turning Word files into PDFs with just a few lines of Python! 
 
-![illustration de la sauvegarde docx en pdf](https://example.com/images/save-docx-as-pdf.png "Illustration montrant le processus de sauvegarde docx en pdf")
-
 ---
 
 ## What Should You Learn Next?

@@ -199,8 +199,6 @@ Futtasd a programot (`java MathToLatexMarkdown`), és a konzolon megjelenik egy 
 
 ## Várt kimenet pillanatképe
 
-![save word as markdown output with LaTeX equations](https://example.com/images/markdown-latex-output.png "save word as markdown output with LaTeX equations")
-
 *A kép egy részletet mutat a generált Markdown-ból, ahol a `\int_{a}^{b} f(x)\,dx` egyenlet `$$`-be van ágyazva.*
 
 ---

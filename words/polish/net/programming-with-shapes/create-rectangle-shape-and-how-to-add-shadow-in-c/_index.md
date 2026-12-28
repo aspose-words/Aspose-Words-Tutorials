@@ -111,8 +111,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 Kiedy otworzysz *ShadowRectangle.docx* w Microsoft Word, powinieneś zobaczyć prostokąt o wymiarach 200 × 100 punktów z ciemnoszarym, lekko rozmytym, w 30 % przezroczystym cieniem, przesuniętym o trzy punkty w prawo i w dół. Efekt jest subtelny, ale dodaje głębi do wcześniej płaskich układów.
 
-![utwórz kształt prostokąta z cieniem w Aspose.Words](https://example.com/placeholder-image.png "utwórz kształt prostokąta z cieniem w Aspose.Words")
-
 *Tekst alternatywny obrazu:* **utwórz kształt prostokąta z cieniem w Aspose.Words** – obraz przedstawia końcowy dokument z zacienionym prostokątem.
 
 ## Typowe warianty i przypadki brzegowe

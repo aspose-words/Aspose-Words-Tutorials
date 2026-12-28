@@ -38,8 +38,6 @@ Word文書から **アクセシブルPDFを作成** したいと思ったこと�
 
 > **前提条件:** .NET 6+（または .NET Framework 4.7.2+）、Visual Studio 2022 もしくは任意の C# IDE、そして Aspose.Words ライセンス（無料トライアルでもテストは可能）。
 
-![アクセシブルPDFの作成例](https://example.com/create-accessible-pdf.png "アクセシブルPDFが正常に生成されたスクリーンショット")
-
 ## Step 1: Install Aspose.Words for .NET
 
 コードに入る前に、まずはライブラリ自体を入手します。

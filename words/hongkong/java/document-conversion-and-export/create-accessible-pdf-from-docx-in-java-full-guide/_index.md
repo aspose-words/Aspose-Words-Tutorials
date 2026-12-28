@@ -251,7 +251,6 @@ doc.save("output.pdf", SaveFormat.PDF);
 
 接下來，你或許想探索 **save word as pdf** 搭配自訂字型，或深入 **export docx to pdf** 同時保留超連結。無論如何，流程始終如一：載入、設定、儲存。祝開發順利，願你的 PDF 永遠可存取！
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 [create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 
 ## 常見問答

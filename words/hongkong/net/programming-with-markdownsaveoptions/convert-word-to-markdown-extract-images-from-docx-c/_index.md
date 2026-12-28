@@ -36,8 +36,6 @@ url: /zh-hant/net/programming-with-markdownsaveoptions/convert-word-to-markdown-
 
 **先備條件** – 需要 .NET 6+（或 .NET Framework 4.7.2+）以及 Aspose.Words 授權（免費試用版即可完成本示範）。具備 C# 與檔案 I/O 基礎會更順利，但本指南是自足的。
 
-![Convert Word to Markdown folder layout](https://example.com/convert-word-to-markdown.png "Convert Word to Markdown folder layout")
-
 *轉換後的資料夾結構 – markdown 檔與存放所有提取圖片的 `assets` 資料夾並列。*
 
 ---

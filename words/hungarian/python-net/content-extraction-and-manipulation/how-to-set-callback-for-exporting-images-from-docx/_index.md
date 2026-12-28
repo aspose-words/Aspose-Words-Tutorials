@@ -61,8 +61,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható megoldás
 
 > **Pro tipp:** Ha már használod az Aspose.Words‑t egy nagyobb folyamatban, egyszerűen beillesztheted ezt a visszahívást anélkül, hogy a kód többi részét módosítanád.
 
-![Hogyan állíts be visszahívást diagram](https://example.com/images/how-to-set-callback.png "hogyan állíts be visszahívást")
-
 ## Előfeltételek
 
 - Python 3.8+ (a példa f‑stringeket használ, így a 3.6+ is megfelelő).  

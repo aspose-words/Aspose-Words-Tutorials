@@ -254,5 +254,3 @@ namespace FontWarningDemo
 특정 엣지 케이스—예를 들어 OpenType 기능 처리나 암호화된 DOCX 파일 다루기 등에 대한 질문이 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!  
 
 ---
-
-![경고 콜백 생성 다이어그램](https://example.com/images/create-warning-callback.png "경고 콜백 생성 다이어그램")

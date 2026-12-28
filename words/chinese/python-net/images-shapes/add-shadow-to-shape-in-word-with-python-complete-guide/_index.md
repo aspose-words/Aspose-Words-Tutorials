@@ -195,8 +195,6 @@ if __name__ == "__main__":
 
 打开 `output.docx`，您应当看到原始形状现在拥有柔和的灰色阴影，略微向右下方偏移。该效果与在 UI 中手动**为 Word 应用阴影效果**时得到的效果相同。
 
-![带阴影的形状示例](https://example.com/shadowed_shape.png "Word 形状的柔和阴影"){: .center-image width="600" alt="显示 Word 文档中带阴影形状的截图"}
-
 ## 应用 Shadow Effect Word – 高级选项
 
 如果需要更精细的控制，Aspose.Words 允许您调整更多属性：

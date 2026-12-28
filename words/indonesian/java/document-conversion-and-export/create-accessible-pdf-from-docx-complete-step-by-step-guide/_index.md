@@ -81,8 +81,6 @@ Sekarang mari kita selami kodenya.
 
 ## Membuat PDF yang Aksesibel dengan Aspose.Words – Ikhtisar
 
-![Diagram yang menunjukkan cara membuat PDF yang aksesibel dari file DOCX](https://example.com/images/create-accessible-pdf-diagram.png "Create accessible PDF workflow")
-
 Gambar di atas menggambarkan alur kerja empat langkah yang akan kami terapkan. Perhatikan bagaimana **compliance level** berada di antara pemuatan dokumen dan penyimpanan—ini adalah inti dari **how to set compliance** yang benar.
 
 ## Langkah 1: Muat File DOCX

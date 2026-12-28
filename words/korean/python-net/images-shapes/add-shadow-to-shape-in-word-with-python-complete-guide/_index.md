@@ -195,8 +195,6 @@ if __name__ == "__main__":
 
 `output.docx`를 열면 원래 도형에 부드러운 회색 그림자가 오른쪽과 아래쪽으로 약간 오프셋된 것을 확인할 수 있습니다. 이 효과는 UI에서 수동으로 **apply shadow effect word**를 적용했을 때와 동일합니다.
 
-![Shadowed shape example](https://example.com/shadowed_shape.png "부드러운 그림자가 있는 Word 도형"){: .center-image width="600" alt="Word 문서에서 그림자가 있는 도형을 보여주는 스크린샷"}
-
 ## 그림자 효과 적용 Word – 고급 옵션
 
 더 많은 제어가 필요하면 Aspose.Words를 사용하여 추가 속성을 조정할 수 있습니다:

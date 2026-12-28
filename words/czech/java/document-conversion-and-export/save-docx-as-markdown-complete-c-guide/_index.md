@@ -229,5 +229,3 @@ Další kroky? Zkuste vložit vygenerovaný markdown do generátoru statických 
 Šťastné převádění a neváhejte zanechat komentář, pokud narazíte na potíže! 🚀
 
 ---
-
-![příklad uložení docx jako markdown](https://example.com/images/save-docx-as-markdown.png)

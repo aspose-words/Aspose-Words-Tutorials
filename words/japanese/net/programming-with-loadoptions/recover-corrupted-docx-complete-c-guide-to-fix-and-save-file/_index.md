@@ -223,8 +223,6 @@ class Program
 
 **Expected result:** プログラム実行後、`Recovered.docx` は元のエラーダイアログなしで Microsoft Word で開きます。過度に損傷した部分は単に省かれますが、本文、見出し、ほとんどの画像はそのまま残ります。
 
-![recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "recover corrupted docx – visual before/after comparison")
-
 ## 結論
 
 Aspose.Words を使用して **recover corrupted docx** ファイルを復元し、安全に **save recovered document** するために必要なすべてをカバーしました。主なポイントは次の通りです：

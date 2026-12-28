@@ -37,8 +37,6 @@ En este tutorial veremos **cómo abrir docx corruptos** usando Aspose.Words, dem
 
 Eso es todo—sin paquetes adicionales, sin trucos oscuros. Si ya tienes un proyecto .NET, solo agrega el paquete NuGet de Aspose.Words y estarás listo para comenzar.
 
-![Recover damaged word document illustration](https://example.com/images/recover-damaged-word-document.png "Recover damaged word document illustration")
-
 ## Recuperar documento Word dañado – Paso a paso
 
 A continuación dividimos el proceso en pasos claros y manejables. Cada paso incluye un fragmento de código, una explicación de **por qué** es importante y un consejo rápido para evitar errores comunes.

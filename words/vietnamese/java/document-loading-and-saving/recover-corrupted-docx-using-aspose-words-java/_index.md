@@ -61,8 +61,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, 
 
 Nếu bạn đã có những thứ trên, tuyệt vời—hãy bắt đầu ngay.
 
-![recover corrupted docx example output](https://example.com/images/recover-corrupted-docx.png "Screenshot of a successfully recovered docx displayed in Microsoft Word")
-
 ## khôi phục docx bị hỏng – Chế độ khôi phục đầy đủ
 
 Điều đầu tiên bạn nên thử là **chế độ khôi phục đầy đủ**. Điều này yêu cầu Aspose.Words bỏ qua các phần không đọc được, xây dựng lại cây tài liệu nội bộ, và trả về một đối tượng `Document` mà bạn vẫn có thể làm việc.

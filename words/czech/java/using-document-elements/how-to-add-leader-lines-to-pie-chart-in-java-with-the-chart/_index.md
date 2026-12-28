@@ -110,8 +110,6 @@ public class AddLeaderLinesDemo {
 
 Volání `saveAsPng` je volitelné, ale užitečné pro ověření vizuálního výsledku. Po spuštění programu byste měli vidět obrázek podobný tomu níže.
 
-![Přidat vodící čáry do koláčového grafu](https://example.com/assets/pie-leader-lines.png "Přidat vodící čáry do koláčového grafu – explodovaný výsek s modrou barvou a vodícími čarami")
-
 *Obrázek: Koláčový graf, kde je první výsek explodovaný, zbarvený modře a spojený s popiskem vodící čárou.*
 
 ## Přizpůsobení vodících čar (pokročilé)

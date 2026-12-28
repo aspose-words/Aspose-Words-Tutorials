@@ -130,8 +130,6 @@ print(f"Document saved to {output_path}")
 
 打开 *ShadowShape.docx* 时，您会看到一个空白页面，其中包含一个矩形，带有柔和的半透明阴影，水平和垂直方向均偏移 5 pt。
 
-![创建空白 Word 文档并为形状添加阴影效果的结果](https://example.com/placeholder-image.png){: .center-image alt="创建空白 Word 文档并为形状添加阴影效果的结果"}
-
 *上图显示了最终输出：一个带有可见阴影的矩形形状。*
 
 ## 完整可运行示例

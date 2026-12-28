@@ -70,8 +70,6 @@ Oto co: z odpowiednią biblioteką możesz wykonać konwersję w jednym wywołan
 
 To wszystko — bez instalacji Office, bez COM interop, po prostu czysty C#.
 
-![Diagram przedstawiający przepływ konwersji DOCX na PDF C# przy użyciu Aspose.Words](https://example.com/convert-docx-to-pdf-csharp.png "przepływ pracy convert docx to pdf c#")
-
 *(tekst alternatywny: diagram przepływu convert docx to pdf c#)*
 
 ## Krok 1: Zainstaluj Aspose.Words przez NuGet

@@ -246,7 +246,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 ## النتيجة البصرية
 
 فيما يلي لقطة شاشة للملف PDF الناتج (الشكل العائم تم عرضه كنص داخل).  
-![مثال ناتج aspose word إلى pdf](https://example.com/images/aspose-word-to-pdf-output.png)
 
 *يحتوي نص alt للصورة على الكلمة المفتاحية الأساسية، لتلبية متطلبات تحسين محركات البحث.*
 

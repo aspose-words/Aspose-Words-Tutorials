@@ -196,6 +196,4 @@ Nächste Schritte? Ersetzen Sie `PdfSaveOptions` durch `ImageSaveOptions`, um PN
 
 Viel Spaß beim Coden, und hinterlassen Sie gerne einen Kommentar, falls Sie auf Probleme stoßen! 
 
-![Vorschau der Ausgabe: docx als pdf speichern](https://example.com/images/save-docx-as-pdf.png "docx als pdf speichern")
-
 ---

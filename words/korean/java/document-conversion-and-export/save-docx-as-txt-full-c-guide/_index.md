@@ -42,8 +42,6 @@ docx를 txt로 **저장**해야 할 때, 수식을 그대로 유지하는 방법
 
 위 사항을 모두 갖췄다면, 시작해봅시다.
 
-![DOCX → TXT 변환 흐름 다이어그램](https://example.com/convert-flow.png "DOCX에서 TXT로 변환 과정을 보여주는 다이어그램")
-
 ## docx를 txt로 저장 – 빠른 개요
 
 전체적인 흐름은 네 단계로 구성됩니다:

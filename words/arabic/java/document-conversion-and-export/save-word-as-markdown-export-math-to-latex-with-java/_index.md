@@ -196,8 +196,6 @@ public class MathToLatexMarkdown {
 
 ## لقطة من الناتج المتوقع
 
-![ناتج حفظ Word كـ Markdown مع معادلات LaTeX](https://example.com/images/markdown-latex-output.png "ناتج حفظ Word كـ Markdown مع معادلات LaTeX")
-
 *تُظهر الصورة مقتطفاً من الـ Markdown المُولَّد حيث تُغلف المعادلة `\int_{a}^{b} f(x)\,dx` بـ `$$`.*
 
 ---

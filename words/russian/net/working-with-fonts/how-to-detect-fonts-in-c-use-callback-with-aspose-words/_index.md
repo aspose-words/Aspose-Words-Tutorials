@@ -41,8 +41,6 @@ url: /ru/net/working-with-fonts/how-to-detect-fonts-in-c-use-callback-with-aspos
 
 ---
 
-![Как обнаружить шрифты в документе Word с помощью обратного вызова предупреждения Aspose.Words](https://example.com/images/detect-fonts.png "как обнаружить шрифты в документе Word")
-
 ## Что понадобится
 
 * **.NET 6.0** или новее (пример также компилируется с .NET Framework 4.6+).  

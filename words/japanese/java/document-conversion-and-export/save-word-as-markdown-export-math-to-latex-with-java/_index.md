@@ -211,8 +211,6 @@ Run the program (`java MathToLatexMarkdown`) and you’ll see the console messag
 
 ## 期待される出力スナップショット
 
-![LaTeX 方程式付きの Word を Markdown に保存した出力](https://example.com/images/markdown-latex-output.png "LaTeX 方程式付きの Word を Markdown に保存した出力")
-
 *この画像は、生成された Markdown のスニペットを示しており、方程式 `\int_{a}^{b} f(x)\,dx` が `$$` で囲まれています。*
 
 ---

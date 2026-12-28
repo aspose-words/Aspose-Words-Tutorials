@@ -46,8 +46,6 @@ Na konci získáte čistý soubor `.md`, který odráží původní `.docx` (v
 
 Pokud je máte, pojďme na to.
 
-![Diagram převodního pipeline – uložit Word jako markdown, pak převést na PDF/A‑UA](https://example.com/images/convert-pipeline.png "pipeline pro uložení Word jako markdown")
-
 ## Uložit Word jako Markdown – Krok za krokem
 
 ### Načíst DOCX v režimu obnovy

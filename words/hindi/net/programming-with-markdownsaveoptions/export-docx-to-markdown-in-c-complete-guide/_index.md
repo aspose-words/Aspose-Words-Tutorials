@@ -219,5 +219,3 @@ foreach (var file in docxFiles)
 यदि आपके पास **export word document markdown** के बारे में प्रश्न हैं या स्थैतिक साइट जेनरेटर के लिए आउटपुट को ट्यून करने में मदद चाहिए, तो नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!  
 
 ---
-
-![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")

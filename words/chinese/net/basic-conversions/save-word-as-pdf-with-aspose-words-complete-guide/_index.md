@@ -226,8 +226,6 @@ class FullDemo
 
 ## 可视化概览
 
-![保存 Word 为 PDF 工作流图示](https://example.com/diagram.png "保存 Word 为 PDF 工作流")
-
 *图片说明：* **save word as pdf** 工作流展示了加载、警告收集和 PDF 输出。
 
 ## 常见问题与解答

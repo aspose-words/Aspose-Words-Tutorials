@@ -43,8 +43,6 @@ url: /el/net/basic-conversions/create-pdf-from-word-complete-c-guide-with-font-d
 
 ## Διάγραμμα Επισκόπησης
 
-![Διάγραμμα ροής μετατροπής PDF από Word με εντοπισμό γραμματοσειρών](https://example.com/flow-diagram.png "Διαδικασία δημιουργίας PDF από Word")
-
 *Alt text: Διάγραμμα που απεικονίζει τα βήματα για τη δημιουργία PDF από Word ενώ εντοπίζονται ελλιπείς γραμματοσειρές.*
 
 ---

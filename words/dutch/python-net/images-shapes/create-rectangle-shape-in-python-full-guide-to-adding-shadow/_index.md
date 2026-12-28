@@ -120,8 +120,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Rechthoekvorm maken met schaduw](https://example.com/images/rectangle-shadow.png){: .align-center alt="voorbeeld van rechthoekvorm met schaduw"}
-
 *De bovenstaande afbeelding toont de uiteindelijke PDF‑output – een lichtblauwe rechthoek met een zachte grijze buitenste schaduw, precies zoals we hebben geconfigureerd.*
 
 ## Veelgestelde vragen & variaties

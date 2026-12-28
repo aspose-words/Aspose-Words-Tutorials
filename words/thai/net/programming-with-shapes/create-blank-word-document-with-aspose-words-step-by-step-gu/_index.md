@@ -192,8 +192,6 @@ rectangleShape.FillColor = Color.LightBlue;
 
 ## ผลลัพธ์ภาพ
 
-![รูปสี่เหลี่ยมผืนผ้าพร้อมเงาสีเทาในเอกสาร Word – add shadow word example](https://example.com/placeholder-image.png "add shadow word example")
-
 *ข้อความอธิบายภาพรวมถึงคีย์เวิร์ดรอง **add shadow word** เพื่อให้สอดคล้องกับ SEO.*
 
 ---

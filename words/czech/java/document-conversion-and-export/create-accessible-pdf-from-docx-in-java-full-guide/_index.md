@@ -251,7 +251,6 @@ Nyní víte, **jak uložit Word jako PDF** soubory z DOCX pomocí Javy, a viděl
 
 Dále můžete chtít prozkoumat **save word as pdf** s vlastními fonty, nebo se ponořit do **export docx to pdf** při zachování hypertextových odkazů. V každém případě zůstává vzorec stejný: načíst, nakonfigurovat, uložit. Šťastné programování a ať jsou vaše PDF vždy přístupná!
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 [create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 
 ## Často kladené otázky

@@ -49,8 +49,6 @@ Trước khi chúng ta bắt đầu, hãy chắc chắn rằng bạn có:
 
 Nếu thiếu bất kỳ mục nào, hãy tạm dừng và cài đặt chúng ngay—nếu không, bạn sẽ gặp lỗi biên dịch sau này.
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 > *Pro tip:* Bản dùng thử miễn phí của Aspose.PDF bao gồm đầy đủ chức năng, vì vậy bạn có thể thử toàn bộ quy trình trước khi mua giấy phép.
 
 ## Bước 1 – Cài đặt Aspose.PDF qua NuGet

@@ -221,5 +221,3 @@ W skrócie, **eksport docx do markdown** przy użyciu Aspose.Words w C# jest pro
 Masz pytania o **eksport dokumentu Word do markdown** lub potrzebujesz pomocy przy dostosowywaniu wyniku dla generatora stron statycznych? Zostaw komentarz poniżej i powodzenia w kodowaniu!  
 
 ---
-
-![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")

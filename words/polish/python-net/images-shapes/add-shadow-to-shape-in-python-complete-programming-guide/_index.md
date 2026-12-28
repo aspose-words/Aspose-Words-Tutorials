@@ -152,8 +152,6 @@ Możesz nawet animować te wartości, generując serię slajdów — po prostu i
 
 Otwórz `shadow_demo.pdf` w dowolnym przeglądarce PDF. Powinieneś zobaczyć czysty prostokąt z miękkim, półprzezroczystym czarnym cieniem przesuniętym po przekątnej w dół i w prawo. Jeśli cień jest zbyt intensywny, zmniejsz `opacity` lub zwiększ `blur`. Potrzebujesz lżejszego efektu? Spróbuj `aw.Color.gray` zamiast czarnego.
 
-![Przykład dodania cienia do kształtu](https://example.com/shadow_demo.png "Przykład dodania cienia do kształtu")
-
 *Tekst alternatywny obrazu: „Przykład dodania cienia do kształtu – prostokąt z cieniem rzucanym, utworzony przy użyciu Aspose.Words for Python.”*
 
 ## Częste pułapki i jak ich unikać

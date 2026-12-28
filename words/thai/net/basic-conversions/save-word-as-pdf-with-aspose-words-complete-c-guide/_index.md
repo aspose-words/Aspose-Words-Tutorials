@@ -228,5 +228,3 @@ Document largeDoc = new Document(inputPath, loadOptions);
 ลองทำดู ทดลองกับการตั้งค่าเพิ่มเติม แล้วคุณจะสามารถแปลงเอกสาร Word เป็น PDF ที่เข้าถึงได้ในระดับใหญ่โดยไม่ต้องทำขั้นตอนด้วยตนเอง หากเจอปัญหา ให้ตรวจสอบ FAQ ด้านบนหรือดูเอกสาร Aspose.Words; ไลบรารีนี้ได้รับการดูแลอย่างดีและมีตัวอย่างมากมาย
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้ PDF ของคุณเข้าถึงได้เสมอ! 🚀
-
-![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")

@@ -228,8 +228,6 @@ Another line of text follows the math.
 
 ---
 
-![مخطط يوضح تدفق العملية من إدخال DOCX إلى إخراج TXT مع معادلات LaTeX – عملية تحويل docx إلى txt](https://example.com/convert-docx-to-txt-diagram.png "مخطط سير عمل تحويل docx إلى txt")
-
 *نص بديل للصورة:* **مخطط سير عمل تحويل docx إلى txt** – يوضح تحميل DOCX، تكوين `TxtSaveOptions`، وحفظه كنص عادي مع معادلات LaTeX.
 
 ## ماذا يجب أن تتعلم بعد ذلك؟

@@ -176,8 +176,6 @@ Open `output.docx` in Microsoft Word:
 * A thin gray border surrounds the chart.
 * If you added the explode step, the slices are separated slightly.
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="Word chart with shadow and gray border"}
-
 ## Common questions and edge‑case handling
 
 ### What if the document contains multiple charts?

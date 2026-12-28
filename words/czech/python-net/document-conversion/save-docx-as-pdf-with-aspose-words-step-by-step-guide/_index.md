@@ -287,8 +287,6 @@ Pokud vás zajímají další kroky, zvažte prozkoumání:
 
 Šťastné kódování a užijte si jednoduchost převodu Word souborů na PDF pomocí několika řádků Pythonu!
 
-![save docx as pdf illustration](https://example.com/images/save-docx-as-pdf.png "Illustration showing the save docx as pdf process")
-
 ---
 
 ## Co byste se měli naučit dál?

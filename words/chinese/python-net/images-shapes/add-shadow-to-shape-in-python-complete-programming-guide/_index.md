@@ -156,8 +156,6 @@ license.set_license("Aspose.Words.lic")
 
 在任意 PDF 查看器中打开 `shadow_demo.pdf`。你应该会看到一个干净的矩形，带有柔和、半透明的黑色阴影，向右下角偏移。如果阴影显得过于刺眼，可降低 `opacity` 或增加 `blur`。想要更轻盈的效果？尝试使用 `aw.Color.gray` 代替黑色。
 
-![为形状添加阴影示例](https://example.com/shadow_demo.png "为形状添加阴影示例")
-
 *图片替代文字：“为形状添加阴影示例 – 使用 Aspose.Words for Python 创建的带投影的矩形”。*
 
 ---

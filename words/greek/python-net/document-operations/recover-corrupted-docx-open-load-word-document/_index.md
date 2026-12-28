@@ -121,8 +121,6 @@ print(f"Document contains {paragraph_count} paragraphs after recovery.")
 
 ## Οπτική Σύνοψη
 
-![Παράδειγμα ανάκτησης κατεστραμμένου docx](https://example.com/images/recover-corrupted-docx.png "Παράδειγμα ανάκτησης κατεστραμμένου docx")
-
 *Το παραπάνω διάγραμμα απεικονίζει τη ροή: εγκατάσταση → ρύθμιση → φόρτωση → επαλήθευση/αποθήκευση.*
 
 ## Συνηθισμένα Πίπτα και Πώς να τα Αποφύγετε

@@ -221,5 +221,3 @@ Denemekten çekinmeyin: farklı `EmptyParagraphExportMode` değerlerini deneyin,
 **export word document markdown** hakkında sorularınız varsa veya çıktıyı bir statik site jeneratörü için özelleştirme konusunda yardıma ihtiyacınız olursa, aşağıya yorum bırakın. Mutlu kodlamalar!  
 
 ---
-
-![docx'i markdown'a dışa aktarma illüstrasyonu](https://example.com/placeholder.png "docx'i markdown'a dışa aktarma örneği")

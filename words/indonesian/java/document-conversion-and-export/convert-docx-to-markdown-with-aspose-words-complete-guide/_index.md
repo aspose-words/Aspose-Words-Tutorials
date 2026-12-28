@@ -78,8 +78,6 @@ Anda memerlukan tiga hal sebelum memulai: .NET 6.0 (atau lebih baru), paket Nu
 - Contoh `input.docx` dengan teks biasa **dan** setidaknya satu persamaan Office Math
 - IDE pilihan Anda (Visual Studio, Rider, VS Code, dll.)
 
-![Contoh mengonversi docx ke markdown menampilkan kode dan file output](https://example.com/convert-docx-to-markdown.png "Contoh mengonversi docx ke markdown")
-
 *Teks alt gambar: "Contoh mengonversi docx ke markdown menampilkan kode dan file output"*  
 
 ## Langkah 1: Muat file DOCX

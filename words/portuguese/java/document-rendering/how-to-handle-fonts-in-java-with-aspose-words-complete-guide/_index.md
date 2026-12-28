@@ -45,8 +45,6 @@ Antes de mergulharmos, certifique‑se de que você tem:
 
 Nenhum framework adicional é necessário — apenas Java puro e o JAR do Aspose.Words.
 
-![Diagrama mostrando como lidar com fontes em Java com Aspose.Words](https://example.com/handle-fonts-diagram.png "diagrama de como lidar com fontes")
-
 *Texto alternativo da imagem: diagrama de como lidar com fontes*
 
 ---

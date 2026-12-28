@@ -169,8 +169,6 @@ for (File docx : folder.listFiles((d, name) -> name.endsWith(".docx"))) {
 
 ## Podsumowanie wizualne
 
-![how to save markdown example](https://example.com/markdown-save-diagram.png)
-
 *Alt text:* **jak zapisać markdown** diagram przepływu pokazujący Word → Aspose.Words → Markdown z równaniami LaTeX i obrazami wysokiej rozdzielczości.
 
 ---

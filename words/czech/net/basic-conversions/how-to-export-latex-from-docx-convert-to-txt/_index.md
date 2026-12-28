@@ -30,8 +30,6 @@ V tomto tutoriálu projdeme kompletním, připraveným příkladem v C#, který 
 
 > **Tip:** Stejný přístup funguje s .NET 6+ a .NET Framework 4.7+. Jen se ujistěte, že odkazujete na nejnovější NuGet balíček Aspose.Words.
 
-![Jak exportovat LaTeX z DOCX – příklad](https://example.com/images/export-latex-docx.png "Jak exportovat LaTeX z DOCX")
-
 ## Co se naučíte
 
 - Načíst *.docx* soubor programově.  

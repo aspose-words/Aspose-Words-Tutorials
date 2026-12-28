@@ -179,8 +179,6 @@ public class DocxToTxtConverter {
 
 > **결과:** `Math.txt`는 동일한 폴더에 생성되며 원본 텍스트와 LaTeX 형식의 수식이 모두 포함됩니다.
 
-![docx를 txt로 저장하고 LaTeX 수식을 포함한 결과 txt 파일](https://example.com/images/math-txt-output.png "docx를 txt로 저장하고 LaTeX 수식을 포함한 결과 txt 파일")
-
 *이미지 대체 텍스트:* **docx를 txt로 저장하고 LaTeX 수식을 포함한 결과 txt 파일**
 
 ---

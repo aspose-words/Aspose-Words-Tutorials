@@ -74,8 +74,6 @@ You’ll need three things before you start: .NET 6.0 (or later), the Aspose.W
 - 通常のテキスト **と** 少なくとも1つの Office Math 方程式が含まれるサンプル `input.docx`
 - お好みの IDE（Visual Studio、Rider、VS Code など）
 
-![docx を markdown に変換する例](https://example.com/convert-docx-to-markdown.png "docx を markdown に変換する例")
-
 *画像の代替テキスト: "コードと出力ファイルを示す docx を markdown に変換する例"*  
 
 ## ステップ 1: DOCX ファイルの読み込み

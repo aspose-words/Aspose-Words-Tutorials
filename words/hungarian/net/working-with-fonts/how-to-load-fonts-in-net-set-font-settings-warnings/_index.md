@@ -64,8 +64,6 @@ Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül vezet
 
 Ennyi—nincs szükség extra szolgáltatásokra, nincs rejtett konfigurációs fájl. Ha megvannak ezek a három dolog, készen állsz a követésre.
 
-![betűtípus betöltésének példadiagramja](https://example.com/how-to-load-fonts-diagram.png)
-
 *Kép alternatív szöveg: betűtípus betöltésének példadiagramja*
 
 ## 1. lépés: Load Options létrehozása és egyedi betűtípus beállítások engedélyezése  

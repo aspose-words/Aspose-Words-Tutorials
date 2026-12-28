@@ -37,8 +37,6 @@ In deze tutorial lopen we stap voor stap door **hoe je corrupte docx**-bestanden
 
 Dat is alles—geen extra pakketten, geen obscure hacks. Als je al een .NET‑project hebt, voeg dan gewoon het Aspose.Words NuGet‑pakket toe en je bent klaar om te gaan.
 
-![Recover damaged word document illustration](https://example.com/images/recover-damaged-word-document.png "Recover damaged word document illustration")
-
 ## Herstel Beschadigd Word-document – Stap‑voor‑Stap
 
 Hieronder splitsen we het proces op in duidelijke, hapklare stappen. Elke stap bevat een code‑fragment, een uitleg **waarom** het belangrijk is, en een snelle tip om veelvoorkomende valkuilen te vermijden.

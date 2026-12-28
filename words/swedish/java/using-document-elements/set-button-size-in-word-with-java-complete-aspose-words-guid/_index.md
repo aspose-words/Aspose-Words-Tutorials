@@ -137,8 +137,6 @@ När du öppnar `CommandButtonDemo.docx` i Microsoft Word ser du en **Submit**�
 
 ### Förväntad utskriftsbild
 
-![Word-dokument som visar den infogade knappen med den inställda knappstorleken](https://example.com/images/set-button-size.png "Skärmdump av en Word-fil där knappstorleken har ställts in med Aspose.Words för Java")
-
 *Alt‑text:* set button size in a Word document using Java
 
 ## Steg 5 (Valfritt): Lägg till fler kontroller eller stilisera knappen

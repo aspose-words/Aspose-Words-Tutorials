@@ -39,8 +39,6 @@ Word から PDF を **create PDF from Word** したいのに、髪の毛を抜�
 
 ## 概要図
 
-![フォント検出付き Word から PDF への変換フロー](https://example.com/flow-diagram.png "Word から PDF へのプロセス")
-
 *Alt text: フォントが欠落しているか検出しながら Word から PDF を作成する手順を示す図。*
 
 ---

@@ -65,8 +65,6 @@ Word 文書から直接 **アクセシブルな PDF** ファイルを作成し�
 
 > **前提条件:** Python の基本的な知識と有効な Aspose.Words ライセンス（または無料トライアル）が必要です。他のサードパーティライブラリは不要です。
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Screenshot showing a generated accessible PDF file")
-
 ## Step 1: Install Aspose.Words for Python
 
 **Word を PDF に変換**するために、まずは重い処理を担うライブラリをインストールします。ターミナルを開いて次のコマンドを実行してください。

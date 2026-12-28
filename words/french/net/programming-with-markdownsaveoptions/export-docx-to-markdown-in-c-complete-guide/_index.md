@@ -221,5 +221,3 @@ N’hésitez pas à expérimenter : essayez différentes valeurs de `EmptyPara
 Des questions sur **exporter document Word markdown** ou besoin d’aide pour ajuster la sortie d’un générateur de site statique ? Laissez un commentaire ci‑dessous, et bon codage !  
 
 ---
-
-![export docx to markdown illustration](https://example.com/placeholder.png "export docx to markdown example")

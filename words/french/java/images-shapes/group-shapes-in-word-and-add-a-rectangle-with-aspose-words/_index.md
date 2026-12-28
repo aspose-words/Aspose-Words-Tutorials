@@ -161,8 +161,6 @@ Enfin, nous écrivons le document sur le disque. L’ouverture du fichier dans M
 
 Lorsque vous ouvrez `output.docx`, vous verrez un rectangle contenant l’image. Cliquer sur la forme sélectionne à la fois le rectangle et l’image parce qu’ils sont **groupés**.
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *Texte alternatif de l’image :* *group shapes in word example* – un document Word affichant un rectangle et une image regroupés.
 
 ---

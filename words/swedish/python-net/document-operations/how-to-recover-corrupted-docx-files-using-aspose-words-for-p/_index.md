@@ -127,8 +127,6 @@ När skriptet är klart har du:
 * `output.md` – en ren Markdown‑fil med bevarade tomma stycken och LaTeX‑ekvationer.  
 * `output.pdf` – en tillgänglig PDF som följer PDF/UA‑standarden och innehåller korrekt taggade flytande former.
 
-![Förhandsgranskning av återställt dokument som visar bevarade tomma stycken och LaTeX‑ekvationer](https://example.com/recovered-doc-preview.png "Förhandsgranskning av återställt dokument")
-
 ## Fullt skript du kan kopiera‑och‑klistra
 
 Nedan är det kompletta, körbara programmet. Spara det som `recover_docx.py` och kör `python recover_docx.py`.

@@ -113,8 +113,6 @@ System.out.println("Recovered file saved as Recovered.docx");
 
 ## نظرة بصرية (صورة)
 
-![مخطط يوضح تدفق set recovery mode – من ملف تالف إلى مستند مستعاد](https://example.com/images/recovery-flow.png "مخطط تدفق set recovery mode")
-
 *نص alt يحتوي صراحةً على الكلمة المفتاحية الأساسية، مما يساعد كلًا من محركات البحث وقارئات الشاشة.*
 
 ## أسئلة شائعة وحالات حدية

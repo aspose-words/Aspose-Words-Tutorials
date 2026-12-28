@@ -246,7 +246,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 ## Kết quả hình ảnh
 
 Dưới đây là ảnh chụp màn hình của PDF đã tạo (hình dạng nổi được hiển thị như văn bản nội tuyến).  
-![ví dụ đầu ra aspose word sang pdf](https://example.com/images/aspose-word-to-pdf-output.png)
 
 *Văn bản alt của hình ảnh chứa từ khóa chính, đáp ứng yêu cầu SEO.*
 

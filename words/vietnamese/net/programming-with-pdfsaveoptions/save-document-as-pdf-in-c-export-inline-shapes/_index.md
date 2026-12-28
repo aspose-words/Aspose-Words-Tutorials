@@ -202,8 +202,6 @@ Sau khi điều chỉnh `WrapType`, chạy lại lệnh `doc.Save` giống như 
 
 ## Tổng quan hình ảnh  
 
-![Save document as PDF flowchart showing load → configure → save steps](https://example.com/flowchart.png "Save document as PDF flowchart")
-
 *Alt text:* **Save document as PDF flowchart** – illustrates the three‑step process of loading a DOCX, configuring inline export, and saving as PDF.
 
 ## Kết luận  

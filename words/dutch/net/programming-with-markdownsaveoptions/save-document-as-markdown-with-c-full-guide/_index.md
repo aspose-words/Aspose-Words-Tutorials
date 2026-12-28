@@ -236,5 +236,3 @@ Als je klaar bent voor de volgende stap, probeer dan te experimenteren met:
 * Front‑matter‑metadata toevoegen voor static site generators zoals Hugo of Jekyll.
 
 Veel plezier met coderen, en moge je Markdown altijd netjes blijven!
-
-![Diagram dat de stroom van bron‑document naar Markdown met resources‑map toont – Document opslaan als Markdown](https://example.com/placeholder-diagram.png "Diagram van document opslaan als Markdown stroom")

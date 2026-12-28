@@ -126,8 +126,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 这就是 **如何读取警告** 的实际演示——每一行都会告诉你原始字体名称以及使用的回退字体。
 
-![检测字体输出截图](https://example.com/images/font-warning-output.png "控制台输出显示在 Java 中如何检测字体")
-
 *图片替代文字：* *控制台输出显示在 Java Word 文档中如何检测字体。*
 
 ---

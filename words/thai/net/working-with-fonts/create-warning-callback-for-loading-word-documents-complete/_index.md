@@ -254,5 +254,3 @@ namespace FontWarningDemo
 มีคำถามเกี่ยวกับกรณีขอบเฉพาะ—เช่นการจัดการคุณลักษณะ OpenType หรือไฟล์ DOCX ที่เข้ารหัส? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
 
 ---
-
-![สร้างการแจ้งเตือน callback diagram](https://example.com/images/create-warning-callback.png "สร้างการแจ้งเตือน callback diagram")

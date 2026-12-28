@@ -231,8 +231,6 @@ for filename in os.listdir(source_dir):
 
 ## 可视化概览
 
-![Convert docx to markdown flow diagram](https://example.com/convert-docx-to-md.png "convert docx to markdown")
-
 *Alt text:* *Diagram illustrating the process of converting a DOCX file to Markdown while exporting Word equations to LaTeX.*
 
 该示意图（占位）展示了三步流水线：加载 → 配置 → 保存。向团队解释工作流时，它是一个很好的参考。

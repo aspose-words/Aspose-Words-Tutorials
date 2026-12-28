@@ -146,8 +146,6 @@ public class PdfUaGenerator {
 
 L'esecuzione del programma crea `ua‑compliant.pdf` nella cartella di destinazione. Aprilo in Acrobat Reader e verifica la bandiera **PDF/UA‑1** sotto *File → Properties → Description*.
 
-![Esempio di creazione PDF UA che mostra un PDF conforme aperto in Acrobat Reader](https://example.com/images/create-pdf-ua.png "esempio pdf ua")
-
 [ Esempio di creazione PDF UA che mostra un PDF conforme aperto in Acrobat Reader ](https://example.com/images/create-pdf-ua.png "esempio pdf ua")
 
 ## Domande frequenti

@@ -33,8 +33,6 @@ V tomto tutoriálu projdeme praktickým příkladem, který načte `.docx`, spus
 
 > **Pro tip:** Pokud potřebujete jen označit problémy a nezajímá vás vizuální zobrazení „track changes“, můžete krok s revizemi přeskočit a jen přečíst kolekci `GrammarSuggestion`. Většina z nás však miluje zpětnou vazbu podobnou Wordu — takže to pokryjeme.
 
-![How to check grammar in a Word document with tracked changes](https://example.com/grammar-check-diagram.png "Diagram showing grammar check workflow – how to check grammar in a Word document")
-
 ---
 
 ## Co budete potřebovat

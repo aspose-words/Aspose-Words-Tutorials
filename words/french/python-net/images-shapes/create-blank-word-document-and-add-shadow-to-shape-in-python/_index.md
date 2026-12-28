@@ -132,8 +132,6 @@ print(f"Document saved to {output_path}")
 
 Lorsque vous ouvrez *ShadowShape.docx*, vous verrez une page blanche contenant un rectangle avec une ombre douce, semi‑transparente, décalée de 5 pt dans les deux directions.
 
-![Result of create blank word document with a shape featuring a shadow effect](https://example.com/placeholder-image.png){: .center-image alt="Résultat de la création d'un document Word vierge avec une forme comportant un effet d'ombre"}
-
 *L'image ci‑dessus montre le résultat final : une forme rectangulaire avec une ombre visible appliquée.*
 
 ## Exemple complet exécutable

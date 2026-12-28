@@ -130,8 +130,6 @@ print(f"PDF saved to {output_path}")
 
 執行腳本後，您應該會在指定目錄中看到 `out.pdf`。使用任何 PDF 檢視器（Adobe Reader、Chrome 等）開啟時，會顯示與 `shapes.docx` 相同的內容，且浮動圖形已以行內方式呈現。
 
-![PDF preview after save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="使用 Aspose.Words 產生 save word as pdf 結果的螢幕截圖"}
-
 ## 處理常見的邊緣案例
 
 ### 大型文件或記憶體受限

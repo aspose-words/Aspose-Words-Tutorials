@@ -39,8 +39,6 @@ url: /ar/net/basic-conversions/create-pdf-from-docx-in-c-full-guide-with-shape-e
 
 لا توجد أدوات طرف ثالث إضافية مطلوبة؛ Aspose.Words يتولى كل العمل ثقيلًا داخليًا.
 
-![مثال إنشاء PDF من DOCX يوضح الأشكال المصدرة](https://example.com/images/create-pdf-from-docx.png "مثال إنشاء PDF من DOCX يوضح الأشكال المصدرة")
-
 ## إنشاء PDF من DOCX – الخطوة 1: تحميل المستند المصدر
 
 الأول الذي نقوم به هو تحميل ملف Word إلى كائن `Aspose.Words.Document`. فكر في ذلك كفتح الملف في الذاكرة حتى نتمكن من التلاعب به.

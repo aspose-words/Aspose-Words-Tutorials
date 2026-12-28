@@ -211,5 +211,3 @@ Ahora dispones de una solución sólida, de extremo a extremo, que **convert doc
 ¿Listo para el próximo desafío? Prueba alimentar el `.txt` generado a un generador de sitios estáticos, o pásalo directamente a un compilador LaTeX para crear informes automatizados. Las posibilidades son infinitas, y el código que acabas de aprender escala sin problemas.
 
 Si encuentras algún obstáculo o tienes ideas para mejoras adicionales, deja un comentario abajo. ¡Feliz codificación! 
-
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")

@@ -109,8 +109,6 @@ public class AddLeaderLinesDemo {
 
 Η κλήση `saveAsPng` είναι προαιρετική αλλά χρήσιμη για την επαλήθευση του οπτικού αποτελέσματος. Μετά την εκτέλεση του προγράμματος, θα πρέπει να δείτε μια εικόνα παρόμοια με την παρακάτω.
 
-![Add leader lines to pie chart](https://example.com/assets/pie-leader-lines.png "Add leader lines to pie chart – exploded slice with blue color and leader lines")
-
 *Σχήμα: Ένα διάγραμμα πίτας όπου το πρώτο τμήμα είναι εκτοξευμένο, χρωματισμένο μπλε, και συνδεδεμένο με την ετικέτα του μέσω μιας γραμμής οδηγού.*
 
 ## Προσαρμογή γραμμών οδηγού (προχωρημένο)

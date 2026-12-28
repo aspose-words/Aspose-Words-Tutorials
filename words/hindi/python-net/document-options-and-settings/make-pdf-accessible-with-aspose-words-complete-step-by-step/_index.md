@@ -234,8 +234,6 @@ if __name__ == "__main__":
 
 ---
 
-![PDF को सुलभ बनाने का उदाहरण](https://example.com/images/make-pdf-accessible.png "Aspose.Words का उपयोग करके PDF को सुलभ बनाना")
-
 *छवि स्क्रिप्ट चलाने के बाद Adobe Acrobat में संरचना ट्री पैनल दिखाती है।*
 
 ---

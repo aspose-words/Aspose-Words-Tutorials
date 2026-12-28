@@ -60,8 +60,6 @@ Markdown に変換する際に **コールバックの設定方法** を知り�
 
 ---
 
-![コールバック設定方法の図](https://example.com/images/how-to-set-callback.png "コールバック設定方法")
-
 ## 前提条件
 
 - Python 3.8+（例では f‑strings を使用しているので 3.6 以上で OK）。  

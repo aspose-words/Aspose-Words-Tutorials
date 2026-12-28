@@ -229,5 +229,3 @@ public class Main {
 祝開發愉快，願你的文件永遠保持乾淨且圖像豐富！  
 
 ---  
-
-![說明如何從 Word 匯出 markdown 的圖示 – 從 DOCX 到 Markdown 的流程，圖片位於子資料夾](https://example.com/placeholder.png "如何匯出 markdown 圖示")

@@ -51,8 +51,6 @@ url: /ar/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/
 
 لا حاجة لإعدادات معقدة أكثر من ذلك—طريقة `public static void main` العادية تكفي.
 
-![مثال على إنشاء شكل مستطيل](https://example.com/rectangle-shadow.png "إنشاء شكل مستطيل مع ظل في Word")
-
 *نص بديل للصورة: مثال على إنشاء شكل مستطيل يظهر مستطيلًا سيناويًا مع ظل رمادي.*
 
 ## الخطوة 1 – إنشاء مستند Word جديد

@@ -197,8 +197,6 @@ if __name__ == "__main__":
 
 Nyisd meg a `output.docx` fájlt, és látnod kell, hogy az eredeti alakzat most egy enyhe szürke árnyékkal rendelkezik, amely kissé jobbra és lejjebb van eltolva. A hatás megegyezik azzal, amit a **apply shadow effect word** manuális alkalmazásával a felhasználói felületen kapsz.
 
-![Shadowed shape example](https://example.com/shadowed_shape.png "Word alakzat lágy árnyékkal"){: .center-image width="600" alt="Képernyőkép, amely egy árnyékkal rendelkező alakzatot mutat egy Word dokumentumban"}
-
 ## Árnyék alkalmazása Wordben – Haladó beállítások
 
 Ha több vezérlésre van szükséged, az Aspose.Words lehetővé teszi további tulajdonságok finomhangolását:

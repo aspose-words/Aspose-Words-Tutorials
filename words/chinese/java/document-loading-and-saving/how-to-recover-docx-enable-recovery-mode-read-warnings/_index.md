@@ -40,8 +40,6 @@ url: /zh/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mo
 
 就这些。如果你已经拥有上述所有内容，下面开始吧。
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="如何恢复 docx 示意图"}
-
 ## 如何恢复 DOCX – 步骤概览
 
 下面是我们动手之前的高级路线图：

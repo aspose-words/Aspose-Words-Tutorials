@@ -197,5 +197,3 @@ A: 是，只要每個執行緒建立獨立的 `Document` 實例。靜態的設�
 - 若需反向操作——**將 word 文件 markdown** 轉回 `.docx`——請參考 Aspose 的 `LoadOptions`（支援 markdown）以及 `Document.save` 的 docx 輸出重載。
 
 祝程式開發順利，願你的文件永遠保持同步！
-
-![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")

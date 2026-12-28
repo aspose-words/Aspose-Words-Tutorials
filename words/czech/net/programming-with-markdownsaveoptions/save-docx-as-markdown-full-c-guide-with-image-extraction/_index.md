@@ -132,8 +132,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 Můžete otevřít Markdown v libovolném prohlížeči (VS Code, GitHub nebo generátor statických stránek) a měli byste vidět původní obrázky vykreslené přesně tam, kde se objevily ve Word dokumentu.
 
-![Folder structure showing Resources folder with extracted images – save docx as markdown](https://example.com/placeholder.png "Folder structure for extracted images – save docx as markdown")
-
 *Text alternativy obrázku: “Folder structure for extracted images – save docx as markdown” – splňuje požadavek na alt text obrázku pro hlavní klíčové slovo.*
 
 ## Kompletní funkční příklad (připravený ke kopírování)

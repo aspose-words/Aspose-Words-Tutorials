@@ -228,5 +228,3 @@ class Program
 祝转换愉快，遇到问题欢迎留言交流！ 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

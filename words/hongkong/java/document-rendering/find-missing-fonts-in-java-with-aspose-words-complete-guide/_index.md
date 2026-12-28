@@ -68,8 +68,6 @@ url: /zh-hant/java/document-rendering/find-missing-fonts-in-java-with-aspose-wor
 
 就這些。無需額外函式庫、複雜設定，只要純 Java 加上 Aspose 即可。
 
-![尋找缺失字型示意圖](https://example.com/find-missing-fonts.png "尋找缺失字型示意圖")
-
 *上圖說明了流程：載入 → 診斷 → 警告 → 輸出*。
 
 ## 步驟 1：準備 LoadOptions 並指定文件格式

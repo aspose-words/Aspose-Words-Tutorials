@@ -35,8 +35,6 @@ En este tutorial recorreremos **cómo detectar fuentes** usando Aspose.Words, mo
 
 Si ya los tienes, genial—¡vamos al grano!
 
-![captura de pantalla de cómo detectar fuentes](https://example.com/detect-fonts.png "ejemplo de salida de cómo detectar fuentes")
-
 ## Cómo detectar fuentes con Aspose.Words
 
 El primer paso es indicarle a Aspose.Words que te importan los eventos de sustitución de fuentes. Esto se logra proporcionando una devolución de llamada de advertencia personalizada a través de **la configuración de fuentes de Aspose**. La devolución de llamada recibe un objeto `WarningInfo` por cada sustitución, permitiéndote **detectar fuentes** en tiempo de ejecución.

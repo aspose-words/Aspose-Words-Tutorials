@@ -124,8 +124,6 @@ implementation 'com.aspose:aspose-words:23.10'
 
 अब जब बुनियादी सेटिंग्स तैयार हो गई हैं, चलिए चरण‑बद्ध रूप से रूपांतरण प्रक्रिया को देखते हैं।
 
-![DOCX को Markdown में बदलने का उदाहरण](https://example.com/convert-docx-to-markdown.png "docx को markdown में बदलें")
-
 *छवि वैकल्पिक पाठ: “docx को markdown में बदलने का उदाहरण, पहले और बाद दिखाते हुए”*
 
 ## DOCX फ़ाइल को सुरक्षित रूप से कैसे लोड करें?

@@ -159,8 +159,6 @@ namespace AccessiblePdfDemo
 
 **Programı çalıştırmak** birkaç durum satırı yazdırır ve size `output.pdf` bırakır. Erişilebilirlik kontrollerini destekleyen herhangi bir PDF okuyucusunda açın, belgeyi doğru şekilde etiketlenmiş olarak göreceksiniz.
 
-![Create accessible PDF example](https://example.com/images/accessible-pdf.png "Screenshot showing a tagged PDF created with Aspose.Words – create accessible pdf")
-
 ## Kenar Durumları ve Yaygın Sorular  
 
 ### DOCX dosyamda resimler için alt metin yoksa ne olur?  

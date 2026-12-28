@@ -115,8 +115,6 @@ print(f"Document contains {paragraph_count} paragraphs after recovery.")
 
 ## 可视化摘要
 
-![恢复损坏的 docx 示例](https://example.com/images/recover-corrupted-docx.png "恢复损坏的 docx")
-
 *上图展示了流程：安装 → 配置 → 加载 → 验证/保存。*
 
 ## 常见陷阱及避免方法

@@ -218,8 +218,6 @@ Vervang simpelweg `java.awt.Color.GRAY` door een `java.awt.Color` naar keuze, bi
 
 ## Illustratie
 
-![create rectangle shape in Java Word document](https://example.com/images/rectangle-shadow.png)
-
 *Alt‑tekst:* **create rectangle shape** illustratie die een cyaan rechthoek met een grijze slagschaduw in een Word‑document toont.
 
 ---

@@ -230,8 +230,6 @@ N’hésitez pas à expérimenter—modifiez l’encodage, activez ou désactive
 
 ---
 
-![Diagramme montrant le flux de l’entrée DOCX vers la sortie TXT avec des équations LaTeX – processus de conversion docx en txt](https://example.com/convert-docx-to-txt-diagram.png "flux de travail de conversion docx en txt")
-
 *Texte alternatif de l’image :* **diagramme du flux de travail de conversion docx en txt** – illustre le chargement d’un DOCX, la configuration de `TxtSaveOptions`, et la sauvegarde en texte brut avec des équations LaTeX.
 
 ## Que devriez‑vous apprendre ensuite ?

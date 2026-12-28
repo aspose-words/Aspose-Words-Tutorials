@@ -192,8 +192,6 @@ Microsoft Word에서 `GroupedShapes.docx`를 엽니다:
 - 어느 도형을 선택해도 두 도형 모두 강조 표시되어 같은 그룹에 속함을 확인합니다.  
 - 그룹을 하나의 객체처럼 끌어다 놓거나, 크기를 조정하거나, 서식을 적용할 수 있습니다.
 
-![Diagram of grouped rectangle and ellipse inside a Word document](https://example.com/grouped-shapes.png){: .center-image alt="Word 문서 내부에 그룹화된 사각형과 타원의 다이어그램"}
-
 *스크린샷은 최종 그룹화된 도형을 보여줍니다.*
 
 ---

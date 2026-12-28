@@ -61,8 +61,6 @@ Chúng tôi sẽ đi qua từng dòng mã, giải thích tại sao mỗi phần 
 
 > **Bạn sẽ nhận được:** một chương trình hoàn chỉnh, có thể chạy được, giải thích rõ ràng từng bước, và các mẹo để mở rộng giải pháp cho tài liệu lớn hơn hoặc các nhà cung cấp LLM khác.
 
-![local llm tutorial diagram](https://example.com/local-llm-tutorial-diagram.png "Diagram illustrating the flow of the local llm tutorial")
-
 ## Yêu cầu trước
 
 Trước khi bắt đầu, hãy chắc chắn bạn có:

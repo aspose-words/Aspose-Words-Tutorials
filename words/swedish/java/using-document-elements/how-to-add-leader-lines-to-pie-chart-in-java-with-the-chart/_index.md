@@ -108,8 +108,6 @@ public class AddLeaderLinesDemo {
 
 `saveAsPng`-anropet är valfritt men användbart för att verifiera det visuella resultatet. Efter att ha kört programmet bör du se en bild som liknar den nedan.
 
-![Lägg till ledlinjer i pajdiagram](https://example.com/assets/pie-leader-lines.png "Lägg till ledlinjer i pajdiagram – exploderad skiva med blå färg och ledlinjer")
-
 *Figur: Ett pajdiagram där den första skivan är exploderad, färgad blå, och kopplad till sin etikett med en ledlinje.*
 
 ## Anpassa ledlinjer (avancerat)

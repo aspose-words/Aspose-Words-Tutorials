@@ -43,8 +43,6 @@ Det är allt. Inga extra NuGet‑paket utöver `Aspose.Words` behövs.
 
 ## Översiktsdiagram
 
-![Skapa PDF från Word konverteringsflöde med typsnittdetektering](https://example.com/flow-diagram.png "Skapa PDF från Word-process")
-
 *Alt text: Diagram som illustrerar stegen för att skapa PDF från Word samtidigt som man upptäcker saknade typsnitt.*
 
 ---

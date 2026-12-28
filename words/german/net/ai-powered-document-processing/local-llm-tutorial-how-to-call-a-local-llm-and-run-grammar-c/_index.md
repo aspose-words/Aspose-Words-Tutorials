@@ -62,8 +62,6 @@ Wir gehen jede Codezeile durch, erklären, warum jedes Teil wichtig ist, und zei
 
 > **Was Sie erhalten:** ein vollständiges, ausführbares Programm, eine klare Erklärung jedes Schrittes und Tipps zum Skalieren der Lösung für größere Dokumente oder verschiedene LLM‑Anbieter.
 
-![Diagramm zum lokalen LLM‑Tutorial](https://example.com/local-llm-tutorial-diagram.png "Diagramm, das den Ablauf des lokalen LLM‑Tutorials veranschaulicht")
-
 ## Voraussetzungen
 
 - .NET 6.0 SDK oder neuer (Sie können es von der Microsoft‑Website herunterladen)

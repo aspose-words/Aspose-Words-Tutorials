@@ -177,8 +177,6 @@ mvn compile exec:java -Dexec.mainClass="com.example.markdown.WordToMarkdownConve
 
 이 줄은 우리가 **extract images from docx** 를 성공적으로 수행했고 각 이미지에 대해 **generate unique image name** 을 생성했음을 증명합니다.
 
-![Diagram showing convert word to markdown process](https://example.com/convert-word-to-markdown-diagram.png "convert word to markdown process")
-
 *위 다이어그램은 흐름을 시각화합니다: DOCX 로드 → 리소스 가로채기 → 이름 변경 → Markdown 저장.*
 
 ## 단계 4: 일반적인 엣지 케이스 처리

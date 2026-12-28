@@ -126,8 +126,6 @@ document.save("YOUR_DIRECTORY/output.pdf", pdf_options)
 * `output.md` – 乾淨的 Markdown 檔案，保留空白段落與 LaTeX 公式。  
 * `output.pdf` – 符合 PDF/UA 的可存取 PDF，且浮動圖形已正確標記。
 
-![Recovered document preview showing preserved empty paragraphs and LaTeX equations](https://example.com/recovered-doc-preview.png "Recovered document preview")
-
 ## 完整可直接複製貼上的腳本
 
 以下是完整、可執行的程式。將其儲存為 `recover_docx.py`，然後執行 `python recover_docx.py`。

@@ -41,8 +41,6 @@ In diesem Tutorial führen wir Sie durch alles, was Sie benötigen, um ein Word�
 
 ---
 
-![Workflow-Diagramm, das den Konvertierungsprozess von DOCX zu PDF veranschaulicht](https://example.com/convert-docx-to-pdf-workflow.png "DOCX zu PDF Konvertierungsablauf")
-
 *Das obige Diagramm visualisiert die einstufige Konvertierung von einer DOCX‑Datei zu einer PDF‑Ausgabe.*
 
 ## Schritt 1 – Aspose.Words Low‑Code‑Bibliothek einrichten

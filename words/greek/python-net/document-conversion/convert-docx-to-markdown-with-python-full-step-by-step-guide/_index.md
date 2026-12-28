@@ -46,8 +46,6 @@ url: /el/python/document-conversion/convert-docx-to-markdown-with-python-full-st
 
 Αυτό είναι όλο—χωρίς επιπλέον πακέτα, χωρίς περίπλοκες επιλογές γραμμής εντολών. Ας βουτήξουμε.
 
-![Διάγραμμα που δείχνει τη ροή από ένα αρχείο DOCX σε εξόδους Markdown και TXT – workflow μετατροπής docx σε markdown](https://example.com/convert-docx-workflow.png "workflow μετατροπής docx σε markdown")
-
 ## Βήμα 1: Εγκατάσταση Aspose.Words for Python
 
 Πρώτα απ' όλα, χρειάζεστε τη βιβλιοθήκη Aspose.Words. Ανοίξτε το τερματικό σας και τρέξτε:

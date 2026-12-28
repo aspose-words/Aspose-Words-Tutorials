@@ -234,8 +234,6 @@ Ez a kódrészlet bemutatja, milyen egyszerű a **convert word with equations** 
 
 ## Vizuális áttekintés
 
-![DOCX konvertálása Markdownra folyamatábra](https://example.com/convert-docx-to-md.png "convert docx to markdown")
-
 *Alt szöveg:* *Diagram, amely bemutatja a DOCX fájl Markdownra konvertálásának folyamatát, miközben a Word egyenleteket LaTeX‑re exportálja.*
 
 ---

@@ -65,8 +65,6 @@ url: /zh-hant/net/programming-with-shapes/create-a-blank-word-document-with-a-hi
 
 不需要除 Aspose.Words 之外的其他函式庫，程式碼相容於 24.10 版或更新版本（`Hidden` 屬性於該版首次推出）。讓我們開始吧。
 
-![隱藏橢圓形狀於空白 Word 文件中的示意圖](https://example.com/hidden-ellipse.png "已插入空白 Word 文件的隱藏橢圓形狀")
-
 ## 建立空白 Word 文件並插入隱藏橢圓形狀
 
 第一步是建立全新的文件。把 `Document` 想成空白畫布；`DocumentBuilder` 則是您的畫筆。

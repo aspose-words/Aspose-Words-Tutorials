@@ -73,8 +73,6 @@ url: /zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-with-
 - 一個包含普通文字 **以及** 至少一個 Office Math 方程式的 `input.docx` 範例
 - 您慣用的 IDE（Visual Studio、Rider、VS Code 等）
 
-![將 docx 轉換為 markdown 範例](https://example.com/convert-docx-to-markdown.png "將 docx 轉換為 markdown 範例")
-
 *圖片說明文字: 「將 docx 轉換為 markdown 範例，顯示程式碼與輸出檔案」*  
 
 ## 步驟 1：載入 DOCX 檔案

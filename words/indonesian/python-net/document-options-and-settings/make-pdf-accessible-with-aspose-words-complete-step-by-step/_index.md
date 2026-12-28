@@ -233,8 +233,6 @@ Setiap topik ini membangun di atas fondasi yang baru saja Anda buat, membantu An
 
 ---
 
-![Make PDF accessible example](https://example.com/images/make-pdf-accessible.png "Make PDF accessible using Aspose.Words")
-
 *Gambar menunjukkan panel structure tree di Adobe Acrobat setelah menjalankan skrip.*
 
 ---

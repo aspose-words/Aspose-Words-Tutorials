@@ -230,8 +230,6 @@ Voel je vrij om te experimenteren—verander de codering, schakel `PreserveTable
 
 ---
 
-![Diagram dat de stroom van DOCX-invoer naar TXT-uitvoer met LaTeX‑vergelijkingen toont – convert docx to txt proces](https://example.com/convert-docx-to-txt-diagram.png "convert docx naar txt workflow")
-
 *Afbeeldingsalt‑tekst:* **convert docx to txt workflow diagram** – illustreert het laden van een DOCX, het configureren van `TxtSaveOptions`, en het opslaan als platte tekst met LaTeX‑vergelijkingen.
 
 ## Wat moet je hierna leren?

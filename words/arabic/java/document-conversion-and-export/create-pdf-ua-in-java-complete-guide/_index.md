@@ -144,8 +144,6 @@ public class PdfUaGenerator {
 
 تشغيل البرنامج يُنشئ ملف `ua‑compliant.pdf` في المجلد المستهدف. افتحه في Acrobat Reader وتحقق من علم **PDF/UA‑1** تحت *File → Properties → Description*.
 
-![إنشاء مثال PDF UA يُظهر PDF متوافق مفتوح في Acrobat Reader](https://example.com/images/create-pdf-ua.png "إنشاء مثال PDF UA")
-
 [إنشاء مثال PDF UA يُظهر PDF متوافق مفتوح في Acrobat Reader](https://example.com/images/create-pdf-ua.png "إنشاء مثال PDF UA")
 
 ## الأسئلة المتكررة

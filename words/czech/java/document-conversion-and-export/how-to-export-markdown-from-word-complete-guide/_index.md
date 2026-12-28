@@ -230,5 +230,3 @@ Další kroky? Zkuste vložit vygenerovaný Markdown do generátoru statických 
 Šťastné programování a ať je vaše dokumentace vždy čistá a bohatá na obrázky!  
 
 ---  
-
-![Diagram ilustrující, jak exportovat markdown z Wordu – tok od DOCX k Markdown s obrázky v podsložce](https://example.com/placeholder.png "diagram exportu markdown")

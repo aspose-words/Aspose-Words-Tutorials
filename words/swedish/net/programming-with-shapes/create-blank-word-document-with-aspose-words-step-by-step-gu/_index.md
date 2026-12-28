@@ -194,8 +194,6 @@ Du kan lägga till formen direkt i ett `Run` eller i en `Story`. För mer exakt 
 
 ## Visuellt resultat
 
-![Rektangel form med grå skugga i ett Word-dokument – add shadow word example](https://example.com/placeholder-image.png "add shadow word example")
-
 *Bildens alt‑text innehåller det sekundära nyckelordet **add shadow word** för att uppfylla SEO.*
 
 ---

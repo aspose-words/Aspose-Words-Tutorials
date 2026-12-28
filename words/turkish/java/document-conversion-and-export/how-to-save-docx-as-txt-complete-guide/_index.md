@@ -233,6 +233,4 @@ Artık **how to save docx** işlemini düz metin dosyası olarak, **convert docx
 
 Bir sonraki adıma hazır mısınız? Bu rutini bir dosya‑izleyici servisiyle zincirleyerek gelen Word raporlarını otomatik olarak aranabilir `.txt` arşivlerine dönüştürmeyi deneyin ya da MathML'i canlı denklem ön izlemeleri için bir web‑render’a besleyin. Aspose.Words ile **save document as txt** temellerini kavradığınızda, sınır yoktur.
 
-![DOCX'i TXT olarak kaydetme diyagramı](https://example.com/placeholder.png "DOCX'i TXT olarak kaydetme akışını gösteren diyagram")
-
 *Image alt text:* **Aspose.Words kullanarak docx'i txt olarak kaydetmeyi gösteren diyagram, belgeyi yüklemeden matematiği MathML olarak dışa aktarmaya kadar her adımı vurgular.**

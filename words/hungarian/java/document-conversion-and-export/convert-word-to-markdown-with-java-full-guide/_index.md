@@ -179,8 +179,6 @@ Nyisd meg az `output.md`‑t bármely Markdown nézőben; észre fogod venni a k
 
 Ez a sor bizonyítja, hogy sikeresen **extract images from docx** és **generate unique image name** minden egyes képhez.
 
-![Diagram showing convert word to markdown process](https://example.com/convert-word-to-markdown-diagram.png "convert word to markdown process")
-
 *A fenti diagram a folyamatot ábrázolja: DOCX betöltése → erőforrások elfogása → átnevezés → Markdown mentése.*
 
 ## 4. lépés: Gyakori szélhelyzetek kezelése

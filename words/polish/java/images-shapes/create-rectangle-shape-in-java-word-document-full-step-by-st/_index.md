@@ -219,8 +219,6 @@ Po prostu zamień `java.awt.Color.GRAY` na dowolny `java.awt.Color`, np. `new ja
 
 ## Ilustracja
 
-![create rectangle shape in Java Word document](https://example.com/images/rectangle-shadow.png)
-
 *Alt text:* **create rectangle shape** illustration showing a cyan rectangle with a gray drop shadow in a Word document.
 
 ---

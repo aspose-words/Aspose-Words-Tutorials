@@ -50,8 +50,6 @@ Kami akan mulai dengan memuat dokumen Word, lalu mengonfigurasi **PdfSaveOptions
 
 Tanpa alat eksternal, hanya beberapa baris kode dan perpustakaan Aspose.Words.
 
-![Diagram yang menggambarkan proses save document pdf dengan substitusi font](https://example.com/save-pdf-diagram.png "Alur Save Document PDF")
-
 ## Prasyarat
 
 * .NET 6.0 atau lebih baru (kode juga berfungsi pada .NET Framework 4.7+).  

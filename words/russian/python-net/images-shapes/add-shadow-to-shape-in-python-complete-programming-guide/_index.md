@@ -158,8 +158,6 @@ license.set_license("Aspose.Words.lic")
 
 Откройте `shadow_demo.pdf` в любом PDF‑просмотрщике. Вы должны увидеть чистый прямоугольник с мягкой, полупрозрачной чёрной тенью, смещённой по диагонали вниз‑вправо. Если тень выглядит слишком резкой, уменьшите `opacity` или увеличьте `blur`. Нужно более лёгкое ощущение? Попробуйте `aw.Color.gray` вместо чёрного.
 
-![Add shadow to shape example](https://example.com/shadow_demo.png "Add shadow to shape example")
-
 *Текст alt изображения: “Пример добавления тени к фигуре — прямоугольник с падающей тенью, созданный с помощью Aspose.Words for Python.”*
 
 ---

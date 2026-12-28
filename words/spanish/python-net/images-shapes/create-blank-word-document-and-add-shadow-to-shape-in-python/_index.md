@@ -134,8 +134,6 @@ print(f"Document saved to {output_path}")
 
 Al abrir *ShadowShape.docx*, verás una página en blanco que contiene un rectángulo con una sombra suave, semitransparente, desplazada 5 pt en ambas direcciones.
 
-![Resultado de crear documento Word en blanco con una forma que presenta un efecto de sombra](https://example.com/placeholder-image.png){: .center-image alt="Resultado de crear documento Word en blanco con una forma que presenta un efecto de sombra"}
-
 *La imagen anterior muestra el resultado final: una forma rectangular con una sombra visible aplicada.*
 
 ## Ejemplo completo ejecutable

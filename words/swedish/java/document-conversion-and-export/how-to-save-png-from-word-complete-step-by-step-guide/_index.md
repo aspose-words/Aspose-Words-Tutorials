@@ -143,8 +143,6 @@ Om du använde inställningen en sida per bild kommer Aspose automatiskt att lä
 
 När du öppnar någon av dessa filer ser du skarpa, förlustfria PNG‑bilder som matchar den ursprungliga Word‑formateringen—tabeller förblir justerade, teckensnitt renderas korrekt och bilder behåller sin ursprungliga upplösning.
 
-![exempel på hur man sparar png](https://example.com/assets/png-output.png "exempel på hur man sparar png")
-
 *Alt‑text: exempel på hur man sparar png*
 
 ## Fullt fungerande exempel

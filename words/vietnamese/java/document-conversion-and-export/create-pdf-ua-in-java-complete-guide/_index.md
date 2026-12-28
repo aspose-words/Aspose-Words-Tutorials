@@ -146,8 +146,6 @@ public class PdfUaGenerator {
 
 Chạy chương trình sẽ tạo `ua‑compliant.pdf` trong thư mục đích. Mở nó trong Acrobat Reader và xác minh cờ **PDF/UA‑1** dưới *File → Properties → Description*.
 
-![Create PDF UA example showing a compliant PDF opened in Acrobat Reader](https://example.com/images/create-pdf-ua.png "create pdf ua example")
-
 [Create PDF UA example showing a compliant PDF opened in Acrobat Reader](https://example.com/images/create-pdf-ua.png "create pdf ua example")
 
 ## Câu hỏi thường gặp

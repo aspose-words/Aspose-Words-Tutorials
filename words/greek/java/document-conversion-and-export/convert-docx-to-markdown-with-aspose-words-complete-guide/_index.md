@@ -76,8 +76,6 @@ url: /el/java/document-conversion-and-export/convert-docx-to-markdown-with-aspos
 - Ένα δείγμα `input.docx` με κανονικό κείμενο **και** τουλάχιστον μία εξίσωση Office Math
 - Το προτιμώμενο IDE σας (Visual Studio, Rider, VS Code, κ.λπ.)
 
-![Μετατροπή docx σε markdown παράδειγμα](https://example.com/convert-docx-to-markdown.png "Μετατροπή docx σε markdown παράδειγμα")
-
 *Κείμενο εναλλακτικής εικόνας: "Μετατροπή docx σε markdown παράδειγμα που δείχνει κώδικα και αρχείο εξόδου"*  
 
 ## Βήμα 1: Φόρτωση του αρχείου DOCX

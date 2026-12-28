@@ -210,5 +210,3 @@ Prossimi passi? Prova a cambiare il formato di output in PDF, esplora il logging
 Buon coding, e che i tuoi documenti rimangano sempre pronti!  
 
 ---
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

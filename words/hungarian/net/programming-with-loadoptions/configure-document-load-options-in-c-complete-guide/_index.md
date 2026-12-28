@@ -247,8 +247,6 @@ A `DocumentBuilder` a dokumentum *létrehozására* vagy *módosítására* szol
 
 ## Vizuális áttekintés
 
-![Diagram a dokumentum betöltési beállítások konfigurálásának folyamatáról](https://example.com/images/load-options-flow.png "Diagram a dokumentum betöltési beállítások konfigurálásának folyamatáról")
-
 *A kép illusztrálja a folyamatot: callback → LoadOptions → Document konstruktor → figyelmeztetés kezelése.*
 
 ## Következtetés

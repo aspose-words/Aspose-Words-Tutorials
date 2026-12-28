@@ -38,8 +38,6 @@ url: /ru/net/basic-conversions/save-docx-as-txt-and-export-word-equations-to-lat
 
 Требования минимальны: современный .NET‑runtime (≥ .NET 6), пакет Aspose.Words NuGet и документ Word, содержащий хотя бы одно уравнение. Если вы уже знакомы с C# и у вас под рукой Visual Studio или VS Code, вы готовы к работе.
 
-![Сохранить docx как txt с уравнениями LaTeX](https://example.com/image.png "Сохранить docx как txt с уравнениями LaTeX")
-
 ## Что понадобится
 
 | Элемент | Причина |

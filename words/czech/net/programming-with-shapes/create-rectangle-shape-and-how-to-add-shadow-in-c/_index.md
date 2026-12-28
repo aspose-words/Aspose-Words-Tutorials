@@ -109,8 +109,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 Když otevřete *ShadowRectangle.docx* v Microsoft Word, měli byste vidět obdélník 200 × 100 bodů s tmavě šedým, mírně rozmazaným, 30 % průhledným stínem posunutým o tři body doprava a dolů. Efekt je jemný, ale přidává hloubku do jinak plochých rozvržení.
 
-![vytvořit obdélníkový tvar se stínem v Aspose.Words](https://example.com/placeholder-image.png "vytvořit obdélníkový tvar se stínem v Aspose.Words")
-
 *Text alternativy obrázku:* **vytvořit obdélníkový tvar se stínem v Aspose.Words** – obrázek ukazuje finální dokument s osvíceným obdélníkem.
 
 ## Běžné varianty a okrajové případy

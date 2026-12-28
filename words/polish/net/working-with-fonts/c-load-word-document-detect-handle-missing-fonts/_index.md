@@ -43,8 +43,6 @@ W tym samouczku przeprowadzimy Cię przez kompletną, gotową do uruchomienia ro
 
 Gotowy? Zanurzmy się.
 
-![c# load word document wykrywanie brakujących czcionek](https://example.com/placeholder.png "c# load word document – wykrywanie brakujących czcionek")
-
 ## Krok 1: Konfiguracja LoadOptions dla ostrzeżeń o podstawianiu czcionek
 
 Kiedy **c# load word document**, Aspose.Words używa swojego wewnętrznego silnika ustawień czcionek. Domyślnie cicho podstawia brakujące czcionki, co może ukrywać problemy. Aby zmusić silnik do zgłaszania, tworzymy instancję `LoadOptions` i dołączamy obiekt `FontSettings`.

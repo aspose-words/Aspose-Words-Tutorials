@@ -235,5 +235,3 @@ Kami telah menunjukkan **cara menambahkan bayangan ke bentuk** dalam dokumen Wor
 Siap untuk tantangan berikutnya? Cobalah menerapkan warna berbeda pada bentuk individual, atau gabungkan bayangan dengan refleksi untuk efek visual yang lebih kaya. Anda juga dapat menjelajahi kelas `ShapeStyle` Aspose.Words untuk menyesuaikan ketebalan garis, pola isi, atau rotasi 3‑D.  
 
 Jika Anda menemukan panduan ini berguna, bagikan kepada rekan tim, beri bintang pada repo Aspose.Words, atau tinggalkan komentar dengan eksperimen Anda sendiri. Selamat coding!  
-
-![Bentuk Word dengan bayangan biru – contoh menambahkan bayangan ke bentuk](https://example.com/images/shape-shadow.png "contoh menambahkan bayangan ke bentuk")

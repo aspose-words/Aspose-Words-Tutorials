@@ -62,8 +62,6 @@ Ebben az útmutatóban egy teljes, azonnal futtatható példát mutatunk be, ame
 
 Ha már megvannak ezek, nagyszerű – vágjunk bele.
 
-![sérült docx helyreállítási példa kimenete](https://example.com/images/recover-corrupted-docx.png "Képernyőkép egy sikeresen helyreállított docx fájlról, amely a Microsoft Wordben jelenik meg")
-
 ## sérült docx – Teljes helyreállítási mód
 
 Az első dolog, amit érdemes kipróbálni, a **teljes helyreállítási mód**. Ez azt mondja az Aspose.Words-nak, hogy legyen engedékeny: átugorja a nem olvasható részeket, újraépíti a belső dokumentumfát, és egy `Document` objektumot ad vissza, amellyel továbbra is dolgozhatsz.

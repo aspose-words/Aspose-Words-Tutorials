@@ -233,8 +233,6 @@ Bu konular, yeni oluşturduğunuz temele dayanarak, gerçekten kapsayıcı dijit
 
 ---
 
-![Make PDF accessible example](https://example.com/images/make-pdf-accessible.png "Make PDF accessible using Aspose.Words")
-
 *Görsel, script'i çalıştırdıktan sonra Adobe Acrobat'ta yapı ağacı panelini gösterir.*
 
 ---

@@ -160,8 +160,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## Tổng quan hình ảnh  
 
-![ví dụ tạo pdf có thể truy cập](https://example.com/images/accessible-pdf.png "ví dụ tạo pdf có thể truy cập")
-
 *Ảnh chụp màn hình hiển thị bảng Tags trong Acrobat sau khi chuyển đổi thành công.*
 
 ## Tổng kết  

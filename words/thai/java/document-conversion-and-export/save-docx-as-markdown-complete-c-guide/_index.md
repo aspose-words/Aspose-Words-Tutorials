@@ -210,5 +210,3 @@ class Program
 ขั้นตอนต่อไป? ลองนำ markdown ที่สร้างขึ้นไปใส่ใน static‑site generator อย่าง Hugo หรือ MkDocs, ทดลองแมปสไตล์กำหนดเอง, หรือประมวลผลหลายไฟล์ในโฟลเดอร์เอกสารทั้งหมด หากคุณทำงานกับ PDF, Aspose.Words API เดียวกันสามารถส่งออกเป็น PDF, HTML หรือแม้แต่ข้อความธรรมดา—เพียงเปลี่ยนคลาส `SaveOptions`  
 
 ขอให้แปลงสำเร็จ และอย่าลังเลที่จะคอมเมนต์หากเจอปัญหาใด! 🚀
-
-![ตัวอย่างการบันทึก docx เป็น markdown](https://example.com/images/save-docx-as-markdown.png)

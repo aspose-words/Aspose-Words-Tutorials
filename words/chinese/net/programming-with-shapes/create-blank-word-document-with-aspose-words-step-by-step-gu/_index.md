@@ -192,8 +192,6 @@ rectangleShape.FillColor = Color.LightBlue;
 
 ## 可视化结果
 
-![Word 文档中带灰色阴影的矩形形状 – add shadow word 示例](https://example.com/placeholder-image.png "add shadow word example")
-
 *图片 alt 文本包含二级关键词 **add shadow word** 以满足 SEO。*
 
 ---

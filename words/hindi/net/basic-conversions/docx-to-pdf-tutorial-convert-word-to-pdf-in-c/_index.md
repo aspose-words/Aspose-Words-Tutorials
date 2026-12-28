@@ -137,8 +137,6 @@ namespace DocxToPdfDemo
 
 आपको मूल DOCX का सटीक PDF प्रतिनिधित्व दिखना चाहिए, जिसमें टेक्स्ट फॉर्मेटिंग, इमेजेज़ और टेबल्स संरक्षित हों। यह पुष्टि करता है कि आपने सफलतापूर्वक **converted word to pdf** किया है।
 
-![DOCX फ़ाइल से उत्पन्न PDF का स्क्रीनशॉट – docx to pdf ट्यूटोरियल](https://example.com/images/docx-to-pdf-output.png "docx to pdf ट्यूटोरियल परिणाम")
-
 *छवि वैकल्पिक पाठ:* **docx to pdf ट्यूटोरियल – PDF आउटपुट पूर्वावलोकन**
 
 ---

@@ -52,8 +52,6 @@ Nếu bạn đã có một dự án Java, chỉ cần thêm tọa độ Maven:
 
 Không cần cài đặt phức tạp hơn—chỉ một phương thức `public static void main` đơn giản là đủ.
 
-![ví dụ tạo hình chữ nhật](https://example.com/rectangle-shadow.png "tạo hình chữ nhật có bóng trong Word")
-
 *Image alt text: ví dụ tạo hình chữ nhật cho thấy một hình chữ nhật màu cyan với bóng xám.*
 
 ## Bước 1 – Tạo tài liệu Word mới

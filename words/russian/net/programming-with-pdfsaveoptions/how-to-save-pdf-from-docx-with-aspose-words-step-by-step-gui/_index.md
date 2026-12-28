@@ -185,5 +185,3 @@ class Program
 Готовы к следующему вызову? Попробуйте экспортировать в другие форматы (например, HTML, EPUB) с помощью `document.Save("output.html")` или поэкспериментируйте с соответствием PDF/A для долгосрочного архивирования. Те же принципы — загрузка, настройка параметров, сохранение — применимы во всех случаях.
 
 Счастливого кодинга, и пусть ваши PDF всегда выглядят точно так, как вы задумали! 
-
-![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")

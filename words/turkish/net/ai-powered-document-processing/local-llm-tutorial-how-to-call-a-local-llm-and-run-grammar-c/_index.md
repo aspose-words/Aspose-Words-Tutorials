@@ -63,8 +63,6 @@ Her kod satırını adım adım inceleyecek, her parçanın neden önemli olduğ
 
 > **Ne elde edeceksiniz:** tam, çalıştırılabilir bir program, her adımın net açıklaması ve çözümü daha büyük belgeler veya farklı LLM sağlayıcıları için ölçeklendirme ipuçları.
 
-![yerel llm öğretici diyagramı](https://example.com/local-llm-tutorial-diagram.png "Yerel llm öğreticisinin akışını gösteren diyagram")
-
 ## Önkoşullar
 
 Başlamadan önce şunlara sahip olduğunuzdan emin olun:

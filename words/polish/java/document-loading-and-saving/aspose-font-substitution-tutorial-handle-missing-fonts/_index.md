@@ -41,8 +41,6 @@ W tym przewodniku przejdziemy przez kompletny, gotowy do uruchomienia przykład 
 
 ---
 
-![Aspose font substitution tutorial diagram](https://example.com/images/font-substitution-diagram.png "Aspose font substitution tutorial diagram")
-
 ## Krok 1 – Zdefiniuj Warning Callback, aby przechwycić zamiany  
 
 Pierwszą rzeczą, którą robi Aspose.Words, gdy nie może znaleźć żądanej czcionki, jest wywołanie zdarzenia `WarningInfo`. Implementując `IWarningCallback` możesz logować, wyświetlać lub nawet przerwać ładowanie, jeśli tego potrzebujesz.

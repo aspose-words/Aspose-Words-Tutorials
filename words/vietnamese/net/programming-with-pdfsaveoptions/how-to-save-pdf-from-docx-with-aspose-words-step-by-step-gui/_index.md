@@ -184,5 +184,3 @@ Chúng ta đã khám phá **cách lưu PDF** từ tệp DOCX bằng Aspose.Words
 Sẵn sàng cho thử thách tiếp theo? Hãy thử xuất sang các định dạng khác (ví dụ: HTML, EPUB) bằng `document.Save("output.html")`, hoặc thử nghiệm tuân thủ PDF/A cho việc lưu trữ lâu dài. Các nguyên tắc—tải, cấu hình tùy chọn, lưu—đều áp dụng cho mọi định dạng.
 
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn hiển thị đúng như mong muốn!
-
-![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "sơ đồ cách lưu pdf")

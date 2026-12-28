@@ -73,8 +73,6 @@ Tutto qui—nessuna libreria aggiuntiva, nessuna dipendenza pesante.
 
 ---
 
-![Diagram illustrating the save docx as txt workflow with LaTeX equation export](https://example.com/images/save-docx-as-txt-workflow.png "save docx as txt workflow")
-
 *Image alt text: save docx as txt workflow showing conversion steps*
 
 ## Step 1: Load the Word Document – Preparing to save docx as txt

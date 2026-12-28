@@ -35,8 +35,6 @@ I den här handledningen går vi igenom **hur man upptäcker teckensnitt** med A
 
 Om du redan har detta, bra—låt oss dyka ner.
 
-![how to detect fonts screenshot](https://example.com/detect-fonts.png "exempel på utdata för hur man upptäcker teckensnitt")
-
 ## Hur man upptäcker teckensnitt med Aspose.Words
 
 Det första steget är att tala om för Aspose.Words att du bryr dig om händelser för teckensnittsersättning. Detta görs genom att tillhandahålla en anpassad varnings‑callback via **Aspose‑teckensnittinställningar**. Callback‑en får ett `WarningInfo`‑objekt för varje ersättning, vilket låter dig **upptäcka teckensnitt** vid körning.

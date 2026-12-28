@@ -203,8 +203,6 @@ Depois de ajustar o `WrapType`, execute a mesma chamada `doc.Save`. Isso lhe dá
 
 ## Visão Geral Visual  
 
-![Fluxograma de salvar documento como PDF](https://example.com/flowchart.png "Fluxograma de salvar documento como PDF")
-
 *Texto alternativo:* **Fluxograma de salvar documento como PDF** – ilustra o processo de três etapas de carregar um DOCX, configurar exportação inline e salvar como PDF.
 
 ## Conclusão  

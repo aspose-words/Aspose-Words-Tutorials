@@ -41,8 +41,6 @@ Alla fine, sarai in grado di **rilevare automaticamente i font** in qualsiasi fi
 
 ---
 
-![Come rilevare i font in un documento Word usando il callback di avviso di Aspose.Words](https://example.com/images/detect-fonts.png "come rilevare i font in un documento Word")
-
 ## Cosa ti serve
 
 * **.NET 6.0** o versioni successive (l'esempio compila anche con .NET Framework 4.6+).  

@@ -43,8 +43,6 @@ Dans ce tutoriel, nous vous guiderons à travers une solution complète, prête 
 
 Prêt ? Plongeons‑y.
 
-![c# load word document détection des polices manquantes](https://example.com/placeholder.png "c# load word document – détecter les polices manquantes")
-
 ## Étape 1 : Configurer LoadOptions pour les avertissements de substitution de police
 
 Lorsque vous **c# load word document**, Aspose.Words utilise son moteur interne de paramètres de police. Par défaut, il substitue silencieusement les polices manquantes, ce qui peut masquer les problèmes. Pour faire parler le moteur, nous créons une instance de `LoadOptions` et y attachons un objet `FontSettings`.

@@ -135,8 +135,6 @@ System.out.println("Recovered file saved as Recovered.docx");
 
 ## Οπτική Επισκόπηση (Εικόνα)
 
-![Διάγραμμα που δείχνει τη ροή set recovery mode – από το κατεστραμμένο αρχείο στο ανακτηθέν έγγραφο](https://example.com/images/recovery-flow.png "διάγραμμα ροής set recovery mode")
-
 *Το κείμενο alt περιέχει ρητά τη βασική λέξη-κλειδί, βοηθώντας τόσο τις μηχανές αναζήτησης όσο και τους αναγνώστες οθόνης.*
 
 ---

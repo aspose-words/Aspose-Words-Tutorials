@@ -228,5 +228,3 @@ Próximos passos? Experimente alimentar o markdown gerado em um gerador de sites
 Boa conversão, e sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo! 🚀
 
 ---
-
-![exemplo de salvar docx como markdown](https://example.com/images/save-docx-as-markdown.png)

@@ -229,8 +229,6 @@ Siéntete libre de experimentar—cambia la codificación, alterna `PreserveTabl
 
 ---
 
-![Diagrama que muestra el flujo desde la entrada DOCX hasta la salida TXT con ecuaciones LaTeX – proceso de convertir docx a txt](https://example.com/convert-docx-to-txt-diagram.png "flujo de convertir docx a txt")
-
 *Texto alternativo de la imagen:* **diagrama del flujo de convertir docx a txt** – ilustra la carga de un DOCX, la configuración de `TxtSaveOptions` y el guardado como texto plano con ecuaciones LaTeX.
 
 ## ¿Qué deberías aprender a continuación?

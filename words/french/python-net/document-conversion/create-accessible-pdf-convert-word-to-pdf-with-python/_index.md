@@ -67,8 +67,6 @@ Dans ce tutoriel, nous parcourrons les étapes exactes pour **convertir Word en 
 
 > **Pré‑requis :** Une compréhension de base de Python et une licence active Aspose.Words (ou un essai gratuit). Aucune autre bibliothèque tierce n'est nécessaire.
 
-![Exemple de création de PDF accessible](https://example.com/images/create-accessible-pdf.png "Capture d'écran montrant un fichier PDF accessible généré")
-
 ## Étape 1 : Installer Aspose.Words pour Python
 
 Avant de pouvoir **convertir word en pdf**, vous avez besoin de la bibliothèque qui effectue le travail lourd. Ouvrez un terminal et exécutez :

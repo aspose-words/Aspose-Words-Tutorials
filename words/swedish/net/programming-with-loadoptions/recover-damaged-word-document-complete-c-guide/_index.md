@@ -37,8 +37,6 @@ I den här tutorialen går vi igenom **hur man öppnar korrupta docx**‑filer m
 
 Det är allt – inga extra paket, inga obskyra hack. Om du redan har ett .NET‑projekt, lägg bara till Aspose.Words‑NuGet‑paketet så är du redo att köra.
 
-![Återskapa skadat word‑dokument illustration](https://example.com/images/recover-damaged-word-document.png "Recover damaged word document illustration")
-
 ## Återskapa skadat Word‑dokument – Steg‑för‑steg
 
 Nedan delar vi upp processen i tydliga, hanterbara steg. Varje steg innehåller ett kodexempel, en förklaring av **varför** det är viktigt, och ett snabbt tips för att undvika vanliga fallgropar.

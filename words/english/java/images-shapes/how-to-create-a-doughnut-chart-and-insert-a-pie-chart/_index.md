@@ -163,8 +163,6 @@ Finally, write the workbook to a file so you can view the charts in Excel or any
 
 ---
 
-![Java code creating a doughnut chart and inserting a pie chart](https://example.com/images/doughnut-pie-java.png "create doughnut chart example in Java")
-
 *The image illustrates the final workbook layout with both charts side by side.*
 
 ---

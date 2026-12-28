@@ -43,8 +43,6 @@ Neste tutorial, percorreremos um cenário real: carregar um `.docx` que faz refe
 
 ## Diagrama de Visão Geral
 
-![Fluxo de conversão de PDF a partir do Word com detecção de fontes](https://example.com/flow-diagram.png "Processo de criação de PDF a partir do Word")
-
 *Texto alternativo: Diagrama ilustrando as etapas para criar PDF a partir do Word enquanto detecta fontes ausentes.*
 
 ---

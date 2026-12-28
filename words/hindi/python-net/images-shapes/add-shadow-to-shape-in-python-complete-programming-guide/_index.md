@@ -158,8 +158,6 @@ license.set_license("Aspose.Words.lic")
 
 `shadow_demo.pdf` को किसी भी PDF व्यूअर में खोलें। आपको एक साफ़ आयत के साथ एक नरम, अर्द्ध‑पारदर्शी काली शैडो दिखनी चाहिए जो तिरछी नीचे‑दाएँ ओर ऑफ़सेट हो। यदि शैडो बहुत कठोर लग रही है, तो `opacity` को कम करें या `blur` बढ़ाएँ। हल्का महसूस चाहिए? काली के बजाय `aw.Color.gray` आज़माएँ।
 
-![शेप में शैडो जोड़ने का उदाहरण](https://example.com/shadow_demo.png "शेप में शैडो जोड़ने का उदाहरण")
-
 *छवि वैकल्पिक पाठ: “Add shadow to shape example – rectangle with drop shadow created using Aspose.Words for Python।”*
 
 ---

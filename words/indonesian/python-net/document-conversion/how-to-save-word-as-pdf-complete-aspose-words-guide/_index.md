@@ -234,8 +234,6 @@ for filename in os.listdir(source_folder):
 
 ## Gambaran Visual
 
-![Diagram showing how to save Word as PDF using Aspose.Words – load → configure → save](https://example.com/diagram-save-word-pdf.png "How to save Word as PDF with Aspose.Words")
-
 *Alt text:* **Diagram showing how to save Word as PDF using Aspose.Words, illustrating the load, configure, and save steps.**
 
 ---

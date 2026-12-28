@@ -42,8 +42,6 @@ url: /ar/python/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/
 
 هذا كل شيء—لا مكتبات إضافية، لا سحر. لنبدأ.
 
-![مثال على شكل بظل أسود ناعم – كيفية إضافة الظل](https://example.com/placeholder-shadow.png "مثال على إضافة الظل")
-
 ## الخطوة 1: إعداد المشروع واستيراد المساحات الاسمية
 
 أولاً، أنشئ تطبيق console جديد (أو أي مشروع C#) وأضف حزمة NuGet الخاصة بـ Aspose.Words:

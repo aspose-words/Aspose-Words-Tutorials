@@ -120,8 +120,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Gölgeyle dikdörtgen şekli oluşturma](https://example.com/images/rectangle-shadow.png){: .align-center alt="gölgeyle dikdörtgen şekli oluşturma örneği"}
-
 *Yukarıdaki görsel, son PDF çıktısını gösterir – hafif mavi bir dikdörtgen ve yumuşak gri dış gölge, tam olarak yapılandırdığımız gibi.*
 
 ## Yaygın Sorular & Varyasyonlar

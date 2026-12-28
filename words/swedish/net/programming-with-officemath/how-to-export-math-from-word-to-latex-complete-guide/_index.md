@@ -227,8 +227,6 @@ Om du är nyfiken på relaterade ämnen, överväg att utforska:
 
 Ge det ett försök, justera alternativen, och låt koden göra det tunga lyftet. Lycka till med kodandet, och må dina ekvationer alltid renderas perfekt i LaTeX!
 
-![Diagram som illustrerar flödet från Word‑dokument → Aspose.Words → LaTeX‑export → Ren‑text‑fil](https://example.com/diagram-export-math.png "Hur man exporterar matematik från Word till LaTeX")
-
 ## Vad bör du lära dig härnäst?
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

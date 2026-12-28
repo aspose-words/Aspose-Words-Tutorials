@@ -122,8 +122,6 @@ Questo snippet ti aiuta a decidere se il file recuperato soddisfa una soglia min
 
 ## Riepilogo Visivo
 
-![Recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "Recover corrupted docx")
-
 *Il diagramma sopra illustra il flusso: install → configure → load → verify/save.*
 
 ## Errori Comuni & Come Evitarli

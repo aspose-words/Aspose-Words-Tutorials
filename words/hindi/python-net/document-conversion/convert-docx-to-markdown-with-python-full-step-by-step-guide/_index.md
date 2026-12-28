@@ -46,8 +46,6 @@ url: /hi/python/document-conversion/convert-docx-to-markdown-with-python-full-st
 
 बस इतना ही—कोई अतिरिक्त पैकेज नहीं, कोई जटिल कमांड‑लाइन फ़्लैग नहीं। चलिए शुरू करते हैं।
 
-![Diagram showing the flow from a DOCX file to Markdown and TXT outputs – convert docx to markdown workflow](https://example.com/convert-docx-workflow.png "docx को markdown में बदलने की कार्यप्रणाली")
-
 ## चरण 1: Aspose.Words for Python स्थापित करें
 
 सबसे पहले, आपको Aspose.Words लाइब्रेरी की आवश्यकता है। अपना टर्मिनल खोलें और चलाएँ:

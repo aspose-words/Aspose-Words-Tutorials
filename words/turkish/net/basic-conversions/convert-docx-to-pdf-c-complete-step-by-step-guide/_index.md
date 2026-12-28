@@ -73,8 +73,6 @@ Hiç Microsoft Word'ü başlatmadan **convert docx to pdf c#** yapmayı merak et
 
 Hepsi bu—Office kurulumu, COM interop yok, sadece saf C#.
 
-![Diagram showing the flow of converting DOCX to PDF C# using Aspose.Words](https://example.com/convert-docx-to-pdf-csharp.png "convert docx to pdf c# workflow")
-
 *(alt metin: convert docx to pdf c# iş akışı diyagramı)*
 
 ## Adım 1: NuGet üzerinden Aspose.Words'i Kurun

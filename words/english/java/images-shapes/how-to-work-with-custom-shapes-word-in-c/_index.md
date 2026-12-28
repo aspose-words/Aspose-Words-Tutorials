@@ -160,8 +160,6 @@ Finally, write the document to disk. The file will contain the hidden group, whi
 
 Running the program creates `GroupedShapes.docx` in the output folder. Opening the file shows no visible shapes because the group is hidden, but the XML still references the rectangle and ellipse.
 
-![Custom shapes word example](https://example.com/images/custom-shapes-word.png "Custom shapes word example")
-
 *The screenshot illustrates the hidden group (visible only when hidden text is enabled).*
 
 ## Common variations and edge cases

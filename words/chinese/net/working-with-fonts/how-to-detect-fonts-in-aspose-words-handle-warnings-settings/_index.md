@@ -33,8 +33,6 @@ url: /zh/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warni
 
 如果你已经具备上述条件，太好了——让我们开始吧。
 
-![检测字体截图](https://example.com/detect-fonts.png "检测字体示例输出")
-
 ## 使用 Aspose.Words 检测字体
 
 第一步是告诉 Aspose.Words 你关注字体替换事件。这可以通过 **Aspose 字体设置** 提供自定义警告回调来实现。回调会为每一次替换接收一个 `WarningInfo` 对象，从而让你在运行时**检测字体**。

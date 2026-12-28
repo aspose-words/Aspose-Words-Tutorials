@@ -202,8 +202,6 @@ Jednoduše vyměňte `java.awt.Color.GRAY` za libovolnou `java.awt.Color`, ktero
 
 ## Ilustrace
 
-![vytvoření obdélníkového tvaru v Java Word dokumentu](https://example.com/images/rectangle-shadow.png)
-
 *Alt text:* **create rectangle shape** ilustrace zobrazující azurový obdélník se šedým vrženým stínem ve Word dokumentu.
 
 ## Shrnutí a další kroky

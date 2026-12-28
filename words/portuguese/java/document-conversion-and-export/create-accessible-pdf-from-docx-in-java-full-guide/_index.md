@@ -253,7 +253,6 @@ Agora você sabe **como salvar word como pdf** a partir de arquivos DOCX usando 
 
 Em seguida, você pode querer explorar **save word as pdf** com fontes personalizadas, ou mergulhar em **export docx to pdf** preservando hyperlinks. De qualquer forma, o padrão permanece o mesmo: carregar, configurar, salvar. Feliz codificação, e que seus PDFs estejam sempre acessíveis!
 
-![create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 [create accessible pdf example](https://example.com/accessible-pdf.png "create accessible pdf example")
 
 ## Perguntas frequentes

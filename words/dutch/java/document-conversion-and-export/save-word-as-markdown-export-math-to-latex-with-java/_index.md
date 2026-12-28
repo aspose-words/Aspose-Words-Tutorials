@@ -198,8 +198,6 @@ Voer het programma uit (`java MathToLatexMarkdown`) en je ziet het console‑ber
 
 ## Verwachte output‑snapshot
 
-![output van word opslaan als markdown met LaTeX‑vergelijkingen](https://example.com/images/markdown-latex-output.png "output van word opslaan als markdown met LaTeX‑vergelijkingen")
-
 *De afbeelding toont een fragment van de gegenereerde Markdown waarin de vergelijking `\int_{a}^{b} f(x)\,dx` is omgeven door `$$`.*
 
 ---

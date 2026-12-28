@@ -195,5 +195,3 @@ Aspose.Words는 파일을 스트리밍하므로 메모리 사용량이 적당하
 다음 도전에 준비가 되셨나요? 생성된 `.txt`를 정적 사이트 생성기에 전달하거나, 자동 보고서 작성을 위해 LaTeX 컴파일러에 바로 파이프해 보세요. 가능성은 무궁무진하며, 방금 배운 코드는 확장성이 뛰어납니다.
 
 문제가 발생하거나 추가 개선 아이디어가 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
-
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")

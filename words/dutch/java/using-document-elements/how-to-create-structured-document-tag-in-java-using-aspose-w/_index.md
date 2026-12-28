@@ -148,8 +148,6 @@ Open `output.docx` in Microsoft Word. Je zou moeten zien:
 * De tekst *Content inside the tag.* weergegeven binnen de control.
 * De control gemarkeerd wanneer je **Developer → Design Mode** inschakelt.
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="Diagram dat een plain‑text gestructureerde documenttag in een Word‑bestand toont"}
-
 Als de control ontbreekt, controleer dan dubbel dat je `insertStructuredDocumentTag` **vóór** het schrijven van enige inhoud hebt aangeroepen. De cursor van de builder moet zich binnen de tag bevinden wanneer je tekst toevoegt.
 
 ## Volledig, uitvoerbaar voorbeeld

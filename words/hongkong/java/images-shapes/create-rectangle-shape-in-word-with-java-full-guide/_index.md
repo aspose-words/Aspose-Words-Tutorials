@@ -51,8 +51,6 @@ url: /zh-hant/java/images-shapes/create-rectangle-shape-in-word-with-java-full-g
 
 不需要其他繁雜設定——只要一個普通的 `public static void main` 方法即可。
 
-![建立矩形形狀範例](https://example.com/rectangle-shadow.png "在 Word 中建立帶陰影的矩形形狀")
-
 *圖片說明：展示帶有灰色陰影的青色矩形的 create rectangle shape 範例。*
 
 ## 步驟 1 – 建立新 Word 文件

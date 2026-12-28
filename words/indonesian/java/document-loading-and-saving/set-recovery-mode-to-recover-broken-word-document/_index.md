@@ -113,8 +113,6 @@ Sekarang Anda memiliki **recover broken word document** yang dapat dibuka di Mic
 
 ## Gambaran Visual (Gambar)
 
-![Diagram yang menunjukkan alur set recovery mode – dari file yang rusak ke dokumen yang dipulihkan](https://example.com/images/recovery-flow.png "diagram alur set recovery mode")
-
 *Teks alt secara eksplisit berisi kata kunci utama, membantu mesin pencari dan pembaca layar.*
 
 ## Pertanyaan Umum & Kasus Tepi

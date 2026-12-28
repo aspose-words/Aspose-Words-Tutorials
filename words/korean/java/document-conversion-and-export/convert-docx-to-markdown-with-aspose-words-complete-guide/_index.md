@@ -76,8 +76,6 @@ docx를 **markdown으로 변환**하면서 모든 Office Math 수식을 그대�
 - 일반 텍스트 **와** 최소 하나의 Office Math 수식이 들어있는 `input.docx` 샘플
 - 선호하는 IDE (Visual Studio, Rider, VS Code 등)
 
-![docx를 markdown으로 변환 예시](https://example.com/convert-docx-to-markdown.png "docx를 markdown으로 변환 예시")
-
 *이미지 대체 텍스트: "코드와 출력 파일을 보여주는 docx를 markdown으로 변환 예시"*  
 
 ## 1단계: DOCX 파일 로드

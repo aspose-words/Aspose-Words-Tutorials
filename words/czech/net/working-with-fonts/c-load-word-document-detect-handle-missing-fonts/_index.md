@@ -42,8 +42,6 @@ V tomto tutoriálu vás provedeme kompletním, připraveným řešením, které 
 
 Připravení? Pojďme na to.
 
-![c# load word document missing fonts detection](https://example.com/placeholder.png "c# load word document – detect missing fonts")
-
 ## Krok 1: Nastavení LoadOptions pro varování o substituci fontů
 
 Když **c# load word document**, Aspose.Words používá svůj interní engine pro nastavení fontů. Ve výchozím nastavení tiše nahrazuje chybějící fonty, což může skrýt problémy. Aby engine „mluvil“, vytvoříme instanci `LoadOptions` a připojíme objekt `FontSettings`.

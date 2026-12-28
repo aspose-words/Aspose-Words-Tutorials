@@ -161,8 +161,6 @@ Schließlich schreiben Sie das Dokument auf die Festplatte. Die Datei enthält d
 
 Das Ausführen des Programms erzeugt `GroupedShapes.docx` im Ausgabeverzeichnis. Beim Öffnen der Datei sind keine sichtbaren Shapes zu sehen, weil die Gruppe versteckt ist, aber das XML verweist weiterhin auf das Rechteck und die Ellipse.
 
-![Custom shapes word example](https://example.com/images/custom-shapes-word.png "Custom shapes word example")
-
 *Der Screenshot veranschaulicht die versteckte Gruppe (nur sichtbar, wenn versteckter Text aktiviert ist).*
 
 ## Häufige Variationen und Sonderfälle

@@ -247,8 +247,6 @@ Assolutamente. Basta aggiungere `Password = "yourPassword"` a `LoadOptions` prim
 
 ## Panoramica visiva
 
-![Diagramma che mostra il flusso di configurazione delle opzioni di caricamento del documento](https://example.com/images/load-options-flow.png "Diagramma che mostra il flusso di configurazione delle opzioni di caricamento del documento")
-
 *L’immagine illustra il flusso: callback → LoadOptions → costruttore Document → gestione degli avvisi.*
 
 ## Conclusione

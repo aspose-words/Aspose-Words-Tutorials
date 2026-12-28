@@ -121,8 +121,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Create rectangle shape with shadow](https://example.com/images/rectangle-shadow.png){: .align-center alt="παράδειγμα δημιουργίας σχήματος ορθογωνίου με σκιά"}
-
 *Η παραπάνω εικόνα δείχνει το τελικό αποτέλεσμα PDF – ένα ανοιχτό‑μπλε ορθογώνιο με μια ήπια γκρι εξωτερική σκιά, ακριβώς όπως το ρυθμίσαμε.*
 
 ## Συχνές Ερωτήσεις & Παραλλαγές

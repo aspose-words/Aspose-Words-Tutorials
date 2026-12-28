@@ -213,5 +213,3 @@ From here you might:
 Ne feledd, a PDF-ek hozzáférhetővé tétele nem egyszeri feladat; ez egy szokás, amelyet minden exportfolyamatba beépítesz. Próbáld ki, törj össze néhány PDF-et, és nézd, ahogy a kódod inkluzívabbá válik.
 
 *Boldog kódolást, és tartsd a PDF-eket barátságosnak mindenki számára!* 
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

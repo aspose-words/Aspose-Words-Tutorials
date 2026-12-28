@@ -230,8 +230,6 @@ Sinta‑se à vontade para experimentar—alterar a codificação, alternar `Pre
 
 ---
 
-![Diagrama mostrando o fluxo da entrada DOCX para a saída TXT com equações LaTeX – processo de convert docx to txt](https://example.com/convert-docx-to-txt-diagram.png "fluxo de convert docx to txt")
-
 *Texto alternativo da imagem:* **diagrama de fluxo de convert docx to txt** – ilustra o carregamento de um DOCX, a configuração do `TxtSaveOptions` e a gravação como texto simples com equações LaTeX.
 
 ## O que você deve aprender a seguir?

@@ -186,5 +186,3 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 अब आपके पास Java का उपयोग करके **save document as PDF** करने की एक स्पष्ट, अंत‑से‑अंत रेसिपी है। Word फ़ाइल को लोड करके, फ्लोटिंग शैप्स के लिए `PdfSaveOptions` को कॉन्फ़िगर करके, और `doc.save` को कॉल करके, आप किसी भी Java प्रोजेक्ट में विश्वसनीय रूप से **convert word to pdf** और **convert docx to pdf** कर सकते हैं। वही पैटर्न *how to convert word pdf* का उत्तर देता है, लेआउट, सुरक्षा और प्रदर्शन पर सूक्ष्म नियंत्रण के साथ।
 
 अगली चुनौती के लिए तैयार हैं? एक वॉटरमार्क जोड़ने, PDF को एन्क्रिप्ट करने, या कई PDFs को एक साथ जोड़ने की कोशिश करें—ये सब Aspose.Words और उसकी सिस्टर लाइब्रेरी, Aspose.Pdf के साथ संभव है। कोडिंग का आनंद लें!
-
-![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")

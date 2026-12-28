@@ -177,8 +177,6 @@ När programmet körs produceras `output.docx` där det första diagrammet nu ha
 * En tunn grå ram omger diagrammet.
 * Om du lade till explode‑steget är segmenten separerade något.
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="Word chart with shadow and gray border"}
-
 ## Vanliga frågor och hantering av kantfall
 
 ### Vad händer om dokumentet innehåller flera diagram?

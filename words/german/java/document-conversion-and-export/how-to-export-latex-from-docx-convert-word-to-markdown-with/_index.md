@@ -213,5 +213,3 @@ Wir haben **how to export latex** aus einem Word‑Dokument behandelt, während 
 Bereit für die nächste Herausforderung? Kombinieren Sie diese Pipeline mit einem CI/CD‑Job, der ein Git‑Repository auf neue `.docx`‑Dateien überwacht, sie on‑the‑fly konvertiert und das resultierende Markdown an einen Static‑Site‑Generator veröffentlicht. Sie entdecken dabei auch, wie man **save document as markdown** in verschiedenen Umgebungen (Docker, Azure Functions usw.) durchführt.
 
 Wenn Sie auf Probleme stoßen – etwa fehlende Gleichungen oder unerwartete Bildgrößen – schauen Sie zurück in den Tipps‑Abschnitt oder hinterlassen Sie einen Kommentar unten. Viel Spaß beim Konvertieren!
-
-![Diagramm, das den Konvertierungsablauf von DOCX zu Markdown mit LaTeX‑Export – how to export latex](https://example.com/convert-flow.png "Diagramm, das zeigt, wie man LaTeX beim Konvertieren von DOCX zu Markdown exportiert")

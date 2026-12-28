@@ -45,8 +45,6 @@ Bu öğreticide, modern bir C# PDF kütüphanesi kullanarak **sayfaları nasıl 
 
 > **Pro tip:** Ticari bir kütüphane kullanıyorsanız, herhangi bir API çağrısı yapmadan önce lisansın ayarlandığından emin olun; aksi takdirde çıktıda filigran görürsünüz.
 
-![Diagram showing source document, page range selection, and resulting PDF – create pdf from pages](https://example.com/images/create-pdf-from-pages-diagram.png "create pdf from pages diagram")
-
 ## Sayfalardan PDF Oluştur – Adım‑Adım Çıkarma
 
 Aşağıda tam program yer alıyor. Kopyalayıp bir console uygulamasına yapıştırın, **F5** tuşuna basın ve çıktı klasöründe yepyeni bir `extracted.pdf` gördüğünüzde başarınız tamamlanmış demektir.

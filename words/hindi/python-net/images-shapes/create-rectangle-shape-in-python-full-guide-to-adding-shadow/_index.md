@@ -119,8 +119,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Create rectangle shape with shadow](https://example.com/images/rectangle-shadow.png){: .align-center alt="शैडो के साथ आयताकार आकार बनाने का उदाहरण"}
-
 *ऊपर की छवि अंतिम PDF आउटपुट दिखाती है – एक हल्के‑नीले आयत के साथ एक नरम ग्रे आउटर शैडो, बिल्कुल वही जैसा हमने कॉन्फ़िगर किया था।*
 
 ## सामान्य प्रश्न और विविधताएँ

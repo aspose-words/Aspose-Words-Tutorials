@@ -46,8 +46,6 @@ Vad du får i slutet är en ren `.md`‑fil som speglar den ursprungliga `.doc
 
 Om du har det, låt oss dyka in.
 
-![Diagram över konverteringspipeline – spara word som markdown, sedan konvertera till PDF/A‑UA](https://example.com/images/convert-pipeline.png "pipeline för att spara word som markdown")
-
 ## Spara Word som Markdown – Steg‑för‑steg
 
 ### Ladda DOCX med återställningsläge

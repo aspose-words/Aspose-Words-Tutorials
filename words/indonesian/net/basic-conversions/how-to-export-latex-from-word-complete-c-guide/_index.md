@@ -171,8 +171,6 @@ Sekarang Anda telah **menyimpan DOCX sebagai TXT** untuk setiap file, dan setiap
 
 ## Ikhtisar Visual
 
-![diagram cara mengekspor latex](https://example.com/images/export-latex.png "cara mengekspor latex")
-
 *Diagram menunjukkan alur: Word → Aspose.Words → TxtSaveOptions (LaTeX) → output .txt.*
 
 ## Pertanyaan yang Sering Diajukan

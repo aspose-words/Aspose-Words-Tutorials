@@ -250,8 +250,6 @@ public class PdfUaDemo {
 }
 ```
 
-![create pdf/ua compliant file example](https://example.com/images/pdfua-demo.png "create pdf/ua compliant file example")
-
 *De bovenstaande screenshot toont de IDE‑weergave van het volledige programma klaar om te draaien.*
 
 ### Verwachte output

@@ -81,8 +81,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *Por qué es importante:* La bandera `pdf_a1a_compliance` activa la creación de un PDF etiquetado. Las etiquetas definen el orden lógico de lectura, asignan los encabezados a niveles de esquema y asocian texto alternativo con las imágenes—requisitos clave para la accesibilidad de word a pdf.
 
-![exportar docx a pdf con accesibilidad](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="exportar docx a pdf con accesibilidad"}
-
 ## Guardar el documento como PDF accesible
 
 Con las opciones configuradas, puedes guardar el documento. El archivo resultante será un documento compatible con PDF/A‑1a que satisface tanto las especificaciones PDF/A como PDF/UA.

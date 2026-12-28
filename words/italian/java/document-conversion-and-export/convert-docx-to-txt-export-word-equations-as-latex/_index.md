@@ -217,8 +217,6 @@ L'enumerazione `OfficeMathExportMode` determina come gli oggetti Office Math ven
 
 ## Panoramica visiva
 
-![esempio di conversione docx in txt](https://example.com/images/convert-docx-to-txt.png "esempio di conversione docx in txt")
-
 [esempio di conversione docx in txt](https://example.com/images/convert-docx-to-txt.png "esempio di conversione docx in txt")
 
 *Testo alternativo:* “esempio di conversione docx in txt che mostra un file Word salvato come testo semplice con equazioni LaTeX”

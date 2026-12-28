@@ -36,8 +36,6 @@ In diesem Tutorial zeigen wir Ihnen **wie man Schriftarten** mit Aspose.Words er
 
 Wenn Sie das bereits haben, großartig — lassen Sie uns loslegen.
 
-![Screenshot zur Schriftartenerkennung](https://example.com/detect-fonts.png "Beispielausgabe zur Schriftartenerkennung")
-
 ## Wie man Schriftarten mit Aspose.Words erkennt
 
 Der erste Schritt besteht darin, Aspose.Words mitzuteilen, dass Sie an Font‑Substitution‑Ereignissen interessiert sind. Dies geschieht, indem Sie über **Aspose Font Settings** einen benutzerdefinierten Warnungs‑Callback bereitstellen. Der Callback erhält für jede Substitution ein `WarningInfo`‑Objekt, sodass Sie **Schriftarten** zur Laufzeit **erkennen** können.

@@ -143,8 +143,6 @@ public class PdfUaGenerator {
 
 執行程式後會在目標資料夾產生 `ua‑compliant.pdf`。在 Acrobat Reader 中開啟，並於 *File → Properties → Description* 內驗證 **PDF/UA‑1** 標誌。
 
-![Create PDF UA example showing a compliant PDF opened in Acrobat Reader](https://example.com/images/create-pdf-ua.png "create pdf ua example")
-
 [Create PDF UA example showing a compliant PDF opened in Acrobat Reader](https://example.com/images/create-pdf-ua.png "create pdf ua example")
 
 ## 常見問答

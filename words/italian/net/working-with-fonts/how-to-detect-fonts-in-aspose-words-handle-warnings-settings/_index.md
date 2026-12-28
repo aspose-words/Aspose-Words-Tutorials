@@ -35,8 +35,6 @@ In questo tutorial vedremo **come rilevare i font** usando Aspose.Words, mostrer
 
 Se li hai già, ottimo—iniziamo.
 
-![screenshot di come rilevare i font](https://example.com/detect-fonts.png "esempio di output di come rilevare i font")
-
 ## Come rilevare i font con Aspose.Words
 
 Il primo passo è dire ad Aspose.Words che ti interessano gli eventi di sostituzione dei font. Questo si ottiene fornendo un callback di avviso personalizzato tramite **le impostazioni dei font di Aspose**. Il callback riceve un oggetto `WarningInfo` per ogni sostituzione, permettendoti di **rilevare i font** a runtime.

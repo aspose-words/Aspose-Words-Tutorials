@@ -33,8 +33,6 @@ In diesem Tutorial führen wir Sie durch ein praktisches Beispiel, das eine `.do
 
 > **Profi‑Tipp:** Wenn Sie nur Probleme markieren müssen und die visuelle „Track Changes“-Ansicht nicht benötigen, können Sie den Revisionsschritt überspringen und einfach die `GrammarSuggestion`‑Sammlung auslesen. Aber die meisten von uns lieben diese Word‑ähnliche Rückkopplungsschleife – daher werden wir sie behandeln.
 
-![Wie man Grammatik in einem Word-Dokument mit nachverfolgten Änderungen prüft](https://example.com/grammar-check-diagram.png "Diagramm, das den Grammatikprüfungs-Workflow zeigt – wie man Grammatik in einem Word-Dokument prüft")
-
 ---
 
 ## Was Sie benötigen

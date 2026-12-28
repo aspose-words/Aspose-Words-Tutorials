@@ -252,5 +252,3 @@ namespace FontWarningDemo
 对特定边缘案例有疑问——比如处理 OpenType 特性或加密的 DOCX 文件？欢迎在下方留言，祝编码愉快！
 
 ---
-
-![创建警告回调示意图](https://example.com/images/create-warning-callback.png "创建警告回调示意图")

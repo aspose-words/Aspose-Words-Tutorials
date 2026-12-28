@@ -107,8 +107,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 當你在 Microsoft Word 中開啟 *ShadowRectangle.docx* 時，應該會看到一個 200 × 100 點的矩形，帶有深灰、略為模糊、透明度 30% 的陰影，且陰影向右下各偏移三點。此效果雖然細膩，卻能為原本平面的版面增添深度。
 
-![在 Aspose.Words 中建立帶陰影的矩形形狀](https://example.com/placeholder-image.png "在 Aspose.Words 中建立帶陰影的矩形形狀")
-
 *圖片替代文字:* **在 Aspose.Words 中建立帶陰影的矩形形狀** – 圖片顯示最終文件中帶有陰影的矩形。
 
 ## 常見變化與邊緣情況

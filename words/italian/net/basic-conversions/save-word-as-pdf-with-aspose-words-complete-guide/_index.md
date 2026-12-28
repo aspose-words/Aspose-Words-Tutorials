@@ -229,8 +229,6 @@ Se non compaiono avvisi, la tua operazione **save word as pdf** ha usato esattam
 
 ## Riepilogo Visivo
 
-![Salva Word come PDF workflow diagram](https://example.com/diagram.png "Salva Word come PDF workflow")
-
 *Testo alternativo immagine:* **save word as pdf** workflow che mostra il caricamento, la raccolta degli avvisi e l'output PDF.
 
 ## Domande Frequenti

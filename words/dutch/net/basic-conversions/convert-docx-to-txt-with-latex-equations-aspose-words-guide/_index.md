@@ -212,5 +212,3 @@ Je hebt nu een solide, end‑to‑end‑oplossing die **docx naar txt convertere
 Klaar voor de volgende uitdaging? Probeer het gegenereerde `.txt`‑bestand te voeden aan een static‑site generator, of pipe het rechtstreeks naar een LaTeX‑compiler voor geautomatiseerde rapportgeneratie. De mogelijkheden zijn eindeloos, en de code die je zojuist hebt geleerd schaalt prima.
 
 Als je ergens vastloopt of ideeën hebt voor verdere verbeteringen, laat dan een reactie achter. Happy coding! 
-
-![voorbeeld van docx naar txt converteren](https://example.com/images/convert-docx-to-txt.png "voorbeeld van docx naar txt converteren")

@@ -235,5 +235,3 @@ Bemutattuk, **hogyan adjunk árnyékot alakzathoz** egy Word dokumentumban az As
 Készen állsz a következő kihívásra? Próbálj ki különböző színeket egyedi alakzatokon, vagy kombináld az árnyékot tükröződésekkel egy gazdagabb vizuális hatásért. Felfedezheted az Aspose.Words `ShapeStyle` osztályát is, hogy módosítsd a vonalvastagságot, kitöltési mintákat vagy a 3‑D forgatást.
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg a csapattagokkal, csillagozd meg az Aspose.Words repót, vagy hagyj egy megjegyzést a saját kísérleteiddel. Boldog kódolást!  
-
-![Word shape with blue shadow – add shadow to shape example](https://example.com/images/shape-shadow.png "add shadow to shape example")

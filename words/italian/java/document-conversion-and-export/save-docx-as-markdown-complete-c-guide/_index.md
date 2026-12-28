@@ -230,5 +230,3 @@ Prossimi passi? Prova a inserire il markdown generato in un generatore di siti s
 Buona conversione, e sentiti libero di lasciare un commento se incontri problemi! 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

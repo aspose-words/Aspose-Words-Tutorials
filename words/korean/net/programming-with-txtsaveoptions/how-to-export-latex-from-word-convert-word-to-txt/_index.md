@@ -181,8 +181,6 @@ class Program
 
 파일을 `Program.cs` 로 저장하고 `dotnet run -- input.docx output.txt` 를 실행하면 **Word를 TXT로 변환**하면서 **Word에서 LaTeX를 추출**하는 유틸리티가 완성됩니다.
 
-![Word에서 LaTeX 내보내기 방법 다이어그램](https://example.com/placeholder.png "Word에서 LaTeX 내보내기 방법")
-
 *이미지 대체 텍스트는 SEO를 위한 주요 키워드를 포함합니다.*
 
 ## Frequently Asked Questions

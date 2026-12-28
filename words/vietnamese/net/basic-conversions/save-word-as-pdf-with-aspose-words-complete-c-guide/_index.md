@@ -229,5 +229,3 @@ Chúng ta đã bao quát mọi thứ bạn cần để **lưu Word dưới dạn
 Hãy thử, điều chỉnh các thiết lập tùy chọn, và bạn sẽ nhanh chóng chuyển đổi tài liệu Word sang PDF có khả năng truy cập ở quy mô lớn—không cần thao tác thủ công. Nếu gặp khó khăn, xem lại phần FAQ ở trên hoặc tham khảo tài liệu Aspose.Words; thư viện được duy trì tốt và có rất nhiều mẫu code.
 
 Chúc lập trình vui vẻ, và chúc PDF của bạn luôn có khả năng truy cập! 🚀
-
-![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")

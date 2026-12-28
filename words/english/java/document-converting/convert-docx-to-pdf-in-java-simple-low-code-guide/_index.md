@@ -38,8 +38,6 @@ In this tutorial we’ll walk through everything you need to turn a Word documen
 
 ---
 
-![Workflow diagram illustrating convert docx to pdf process](https://example.com/convert-docx-to-pdf-workflow.png "convert docx to pdf workflow")
-
 *The diagram above visualizes the one‑step conversion from a DOCX file to a PDF output.*
 
 ## Step 1 – set up Aspose.Words low‑Code library

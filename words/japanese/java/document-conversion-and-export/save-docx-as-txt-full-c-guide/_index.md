@@ -48,8 +48,6 @@ If you’ve got those covered, let’s dive in.
 
 これらが揃っているなら、さっそく始めましょう。  
 
-![Diagram of DOCX → TXT conversion flow](https://example.com/convert-flow.png "Diagram showing conversion from DOCX to TXT")
-
 ## docx を txt に保存 – クイック概要
 
 At a high level the process consists of four moves:

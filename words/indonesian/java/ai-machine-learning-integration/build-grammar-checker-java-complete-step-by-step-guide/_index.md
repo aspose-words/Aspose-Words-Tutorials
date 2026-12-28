@@ -57,7 +57,6 @@ Jika Anda sudah nyaman dengan sintaks Java dasar, Anda siap memulai.
 ---
 
 ## Diagram Alur Kerja
-![Diagram yang menunjukkan alur kerja build grammar checker java – memuat dokumen Word, mengirim teks ke penyedia model khusus, dan melaporkan masalah tata bahasa](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

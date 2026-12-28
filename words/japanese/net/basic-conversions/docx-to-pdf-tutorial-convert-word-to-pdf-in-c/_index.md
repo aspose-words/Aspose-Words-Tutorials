@@ -134,8 +134,6 @@ namespace DocxToPdfDemo
 
 元の DOCX と同等のテキスト書式、画像、テーブルを保持した忠実な PDF が表示されます。これで **converted word to pdf** に成功したことが確認できます。
 
-![DOCX ファイルから生成された PDF のスクリーンショット – docx to pdf tutorial](https://example.com/images/docx-to-pdf-output.png "docx to pdf tutorial result")
-
 *画像の代替テキスト:* **docx to pdf tutorial – PDF 出力プレビュー**
 
 ---

@@ -53,8 +53,6 @@ Jika Anda sudah memiliki proyek Java, cukup tambahkan koordinat Maven:
 
 Tidak ada pengaturan rumit selain itu—hanya metode `public static void main` biasa sudah cukup.
 
-![contoh bentuk persegi panjang](https://example.com/rectangle-shadow.png "contoh bentuk persegi panjang dengan bayangan di Word")
-
 *Teks alt gambar: contoh bentuk persegi panjang yang menampilkan persegi panjang sian dengan bayangan abu‑abu.*
 
 ## Langkah 1 – Buat Dokumen Word Baru

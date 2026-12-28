@@ -42,8 +42,6 @@ W tym tutorialu przeprowadzimy Cię przez wszystko, co potrzebne, aby przekszta�
 
 ---
 
-![Diagram przepływu ilustrujący proces konwersji docx do pdf](https://example.com/convert-docx-to-pdf-workflow.png "przepływ konwersji docx do pdf")
-
 *Powyższy diagram wizualizuje jednoczęściową konwersję z pliku DOCX na wyjściowy PDF.*
 
 ## Krok 1 – Skonfiguruj bibliotekę Aspose.Words Low‑Code

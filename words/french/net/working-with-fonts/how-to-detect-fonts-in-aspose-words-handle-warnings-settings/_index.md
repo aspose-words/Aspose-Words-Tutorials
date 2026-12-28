@@ -36,8 +36,6 @@ Dans ce tutoriel, nous allons parcourir **comment détecter les polices** à l�
 
 Si vous avez déjà tout cela, super—plongeons‑y.
 
-![capture d’écran de la détection des polices](https://example.com/detect-fonts.png "exemple de sortie de la détection des polices")
-
 ## Comment détecter les polices avec Aspose.Words
 
 La première étape consiste à dire à Aspose.Words que vous vous souciez des événements de substitution de police. Cela se fait en fournissant un rappel d’avertissement personnalisé via **les paramètres de police Aspose**. Le rappel reçoit un objet `WarningInfo` pour chaque substitution, vous permettant de **détecter les polices** à l’exécution.

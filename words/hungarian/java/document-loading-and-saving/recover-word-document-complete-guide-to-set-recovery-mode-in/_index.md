@@ -43,8 +43,6 @@ Valaha is előfordult, hogy egy **sérült .docx** fájlt bámult, és azon t�
 - Iteráljon a `WarningInfo` objektumokon a problémák naplózásához vagy megjelenítéséhez.
 - Értse meg, mikor válassza a `RECOVER_WITH_WARNINGS` és a `RECOVER_WITHOUT_WARNINGS` módot.
 
-![Word dokumentum helyreállítási példa](https://example.com/images/recover-word-document.png "Word dokumentum helyreállítási példa")
-
 ---
 
 ## 1. lépés: Projekt előkészítése és osztályok importálása

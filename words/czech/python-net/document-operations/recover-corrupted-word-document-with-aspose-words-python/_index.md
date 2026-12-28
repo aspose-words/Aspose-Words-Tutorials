@@ -63,8 +63,6 @@ V tomto tutoriálu vás provedeme **jak obnovit poškozené docx** soubory pomoc
 
 To je vše – žádné další závislosti, žádné neznámé nástroje. Připravení? Pojďme na to.
 
-![recover corrupted word document](https://example.com/images/recover-corrupted-word-document.png)
-
 ## Obnovit poškozený Word dokument – Průvodce krok za krokem
 
 ### 1. Nastavení Aspose.Words pro Python

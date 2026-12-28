@@ -30,8 +30,6 @@ In diesem Tutorial führen wir Sie durch ein vollständiges, sofort ausführbare
 
 > **Pro Tipp:** Der gleiche Ansatz funktioniert mit .NET 6+ und .NET Framework 4.7+. Stellen Sie lediglich sicher, dass Sie das neueste Aspose.Words‑NuGet‑Paket referenziert haben.
 
-![Wie man LaTeX aus DOCX exportiert – Beispiel](https://example.com/images/export-latex-docx.png "Wie man LaTeX aus DOCX exportiert")
-
 ## Was Sie lernen werden
 
 - Ein *.docx*-Datei programmgesteuert laden.  

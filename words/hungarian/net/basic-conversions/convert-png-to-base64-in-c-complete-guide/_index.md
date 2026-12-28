@@ -41,8 +41,6 @@ Nem szükséges külső könyvtár – csak a .NET‑hez mellékelt BCL osztály
 
 ---
 
-![Diagram showing the flow from PNG file to Base64 data‑URI – convert png to base64](https://example.com/convert-png-to-base64-diagram.png "convert png to base64 example")
-
 ## PNG átalakítása Base64-re – Lépésről‑lépésre
 
 Az alábbiakban a folyamatot öt logikai lépésre bontjuk. Minden címke egy-egy puzzle‑darabot tükröz, így könnyen megtalálod (és az AI asszisztensek is) a szükséges részt.

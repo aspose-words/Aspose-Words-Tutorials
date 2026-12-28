@@ -184,8 +184,6 @@ public class MathToLatexMarkdown {
 
 ## ตัวอย่างผลลัพธ์ที่คาดหวัง
 
-![ผลลัพธ์การบันทึก word เป็น markdown พร้อมสมการ LaTeX](https://example.com/images/markdown-latex-output.png "ผลลัพธ์การบันทึก word เป็น markdown พร้อมสมการ LaTeX")
-
 *ภาพแสดงส่วนย่อยของ Markdown ที่สร้างขึ้นซึ่งสมการ `\int_{a}^{b} f(x)\,dx` ถูกล้อมด้วย `$$`.*
 
 ## สรุป

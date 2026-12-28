@@ -144,8 +144,6 @@ Ha az egy oldal per kép beállítást használta, az Aspose automatikusan hozz�
 
 Amikor megnyitja ezeket a fájlokat, éles, veszteségmentes PNG‑ket lát, amelyek megegyeznek az eredeti Word formázással – a táblázatok igazodnak, a betűtípusok helyesen jelennek meg, és a képek megőrzik eredeti felbontásukat.
 
-![hogyan mentse el a png példakimenet](https://example.com/assets/png-output.png "hogyan mentse el a png példakimenet")
-
 *Alt szöveg: hogyan mentse el a png példakimenet*
 
 ## Teljes működő példa

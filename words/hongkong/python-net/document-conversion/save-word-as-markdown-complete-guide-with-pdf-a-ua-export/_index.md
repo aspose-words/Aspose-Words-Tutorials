@@ -44,8 +44,6 @@ url: /zh-hant/python/document-conversion/save-word-as-markdown-complete-guide-wi
 
 如果您已具備上述條件，讓我們開始吧。
 
-![轉換流程圖 – 先將 Word 另存為 markdown，然後轉換為 PDF/A‑UA](https://example.com/images/convert-pipeline.png "將 Word 另存為 markdown 流程")
-
 ## 將 Word 另存為 Markdown – 步驟說明
 
 ### 以復原模式載入 DOCX

@@ -304,8 +304,6 @@ If you’re curious about the next steps, consider exploring:
 
 Happy coding, and enjoy the simplicity of turning Word files into PDFs with just a few lines of Python! 
 
-![docx को pdf के रूप में सहेजने का चित्रण](https://example.com/images/save-docx-as-pdf.png "docx को pdf के रूप में सहेजने की प्रक्रिया दिखाने वाला चित्रण")
-
 ---
 
 ## What Should You Learn Next?

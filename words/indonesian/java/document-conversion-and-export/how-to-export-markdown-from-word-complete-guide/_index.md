@@ -231,5 +231,3 @@ Langkah selanjutnya? Cobalah mengirimkan Markdown yang dihasilkan ke generator s
 Selamat coding, semoga dokumentasi Anda selalu bersih dan kaya gambar!  
 
 ---  
-
-![Diagram illustrating how to export markdown from Word – the flow from DOCX to Markdown with images in a sub‑folder](https://example.com/placeholder.png "how to export markdown diagram")

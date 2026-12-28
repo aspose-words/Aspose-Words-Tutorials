@@ -225,8 +225,6 @@ class Program
 
 **النتيجة المتوقعة:** بعد تشغيل البرنامج، يفتح `Recovered.docx` في Microsoft Word دون مربع الحوار الخطأ الأصلي. أي أجزاء كانت متضررة جدًا تُحذف ببساطة، لكن النص الرئيسي والعناوين ومعظم الصور تبقى سليمة.
 
-![مثال على استعادة DOCX تالف](https://example.com/images/recover-corrupted-docx.png "استعادة DOCX تالف – مقارنة بصرية قبل/بعد")
-
 ## الخلاصة
 
 لقد غطينا كل ما تحتاجه لاستعادة ملفات **recover corrupted docx** باستخدام Aspose.Words، من تكوين `LoadOptions` إلى **save recovered document** بأمان. النقاط الرئيسية هي:

@@ -146,8 +146,6 @@ Se hai usato l’impostazione “una pagina per immagine”, Aspose aggiungerà 
 
 Aprendo uno di questi file vedrai PNG nitidi e lossless che corrispondono alla formattazione originale di Word—tabelle allineate, caratteri renderizzati correttamente e immagini con la risoluzione originale.
 
-![esempio di output png](https://example.com/assets/png-output.png "esempio di output png")
-
 *Alt text: esempio di output png*
 
 ## Esempio completo funzionante

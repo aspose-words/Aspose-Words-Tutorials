@@ -201,5 +201,3 @@ Nyugodtan kísérletezz – cseréld le a `LATEX`‑t `Unicode`‑ra, engedélye
 - Ha a másik irányra van szükséged – **word dokumentum markdown** vissza `.docx`-re konvertálásához – nézd meg az Aspose `LoadOptions`‑t markdown esetén és a `Document.save` túlterhelést, amely `docx`‑be ír.
 
 Boldog kódolást, és legyen a dokumentációd mindig szinkronban!  
-
-![Save docx as markdown example](https://example.com/images/save-docx-as-markdown.png "Illustration of a Word file being transformed into markdown")

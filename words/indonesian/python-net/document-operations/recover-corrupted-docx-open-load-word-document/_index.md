@@ -123,8 +123,6 @@ Potongan kode ini membantu Anda memutuskan apakah file yang dipulihkan memenuhi 
 
 ## Ringkasan Visual
 
-![Contoh pemulihan docx rusak](https://example.com/images/recover-corrupted-docx.png "Pemulihan docx rusak")
-
 *Diagram di atas menggambarkan alur: instal → konfigurasikan → muat → verifikasi/simpan.*
 
 ## Kesalahan Umum & Cara Menghindarinya

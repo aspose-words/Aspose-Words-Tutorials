@@ -228,5 +228,3 @@ We hebben alles behandeld wat je nodig hebt om **Word op te slaan als PDF** met 
 Probeer het, experimenteer met de optionele instellingen, en al snel converteer je Word‑documenten naar toegankelijke PDF’s op schaal — zonder handmatige stappen. Als je ergens vastloopt, raadpleeg dan de FAQ hierboven of de Aspose.Words‑documentatie; de bibliotheek wordt goed onderhouden en bevat tal van voorbeelden.
 
 Veel programmeerplezier, en moge je PDF’s altijd toegankelijk zijn! 🚀
-
-![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")

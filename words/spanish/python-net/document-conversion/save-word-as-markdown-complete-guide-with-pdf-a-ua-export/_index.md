@@ -46,8 +46,6 @@ Lo que obtendrás al final es un archivo `.md` limpio que refleja el `.docx` ori
 
 Si los tienes, vamos a sumergirnos.
 
-![Diagrama de la cadena de conversión – guardar Word como markdown, luego convertir a PDF/A‑UA](https://example.com/images/convert-pipeline.png "pipeline para guardar Word como markdown")
-
 ## Guardar Word como Markdown – Paso a paso
 
 ### Cargar DOCX con modo de recuperación

@@ -33,8 +33,6 @@ Trong tutorial này chúng ta sẽ đi qua các bước **convert docx to txt** 
 
 ---
 
-![save document as txt workflow](https://example.com/placeholder-image.png "Diagram illustrating the save document as txt process")
-
 *Alt text: sơ đồ quy trình save document as txt cho thấy các bước tải, cấu hình tùy chọn, và lưu.*
 
 ## Những gì bạn cần

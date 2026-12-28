@@ -186,5 +186,3 @@ We hebben behandeld **hoe je PDF opslaat** vanuit een DOCX‑bestand met Aspose.
 Klaar voor de volgende uitdaging? Probeer te exporteren naar andere formaten (bijv. HTML, EPUB) met `document.Save("output.html")`, of experimenteer met PDF/A‑compliance voor langdurige archivering. Dezelfde principes—laden, opties configureren, opslaan—gelden overal.
 
 Happy coding, en moge je PDF’s altijd precies zo eruitzien als jij ze bedoeld hebt! 
-
-![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")

@@ -132,8 +132,6 @@ print(f"PDF saved to {output_path}")
 
 स्क्रिप्ट चलाने के बाद, आपको निर्दिष्ट डायरेक्टरी में `out.pdf` मिलना चाहिए। किसी भी व्यूअर (Adobe Reader, Chrome, आदि) में PDF खोलने पर वही सामग्री दिखेगी जो `shapes.docx` में थी, और फ्लोटिंग शैप्स अब इनलाइन रेंडर हो चुके होंगे।
 
-![PDF preview after save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Aspose.Words का उपयोग करके save word as pdf परिणाम दिखाता स्क्रीनशॉट"}
-
 ## सामान्य किनारे के मामलों का समाधान
 
 ### बड़े दस्तावेज़ या सीमित मेमोरी

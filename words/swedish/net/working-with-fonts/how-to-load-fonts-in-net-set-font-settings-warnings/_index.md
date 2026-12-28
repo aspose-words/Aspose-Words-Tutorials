@@ -66,8 +66,6 @@ I den här handledningen går vi igenom ett komplett, färdigt‑att‑köra‑e
 
 Det är allt—inga extra tjänster, inga kryptiska konfigurationsfiler. Om du har dessa tre saker är du redo att följa med.
 
-![exempel på hur man laddar teckensnitt](https://example.com/how-to-load-fonts-diagram.png)
-
 *Image alt text: exempel på hur man laddar teckensnitt*
 
 ## Steg 1: Skapa Load‑alternativ och aktivera anpassade teckensnittinställningar  

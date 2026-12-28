@@ -179,8 +179,6 @@ public class DocxToTxtConverter {
 
 > **Eredmény:** A `Math.txt` ugyanabban a mappában van, és tartalmazza az eredeti szöveget és a LaTeX‑formázott egyenleteket.
 
-![Az eredményül kapott txt fájl a docx txt‑ként mentése után LaTeX matematikával](https://example.com/images/math-txt-output.png "Az eredményül kapott txt fájl a docx txt‑ként mentése után LaTeX matematikával")
-
 *Kép alternatív szövege:* **Az eredményül kapott txt fájl a docx txt‑ként mentése után LaTeX matematikával**
 
 ---

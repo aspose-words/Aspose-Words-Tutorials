@@ -65,8 +65,6 @@ url: /ja/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-
 
 Aspose.Words 以外の外部ライブラリは不要で、コードはバージョン 24.10 以降（`Hidden` プロパティが導入されたバージョン）で動作します。さあ、始めましょう。
 
-![空白の Word ドキュメント内にある非表示楕円の図](https://example.com/hidden-ellipse.png "空白の Word ドキュメントに挿入された非表示楕円シェイプ")
-
 ## 空白の Word ドキュメントを作成し、非表示楕円シェイプを挿入する
 
 最初のステップは、まっさらなドキュメントを作成することです。`Document` は空のキャンバス、`DocumentBuilder` はその筆です。

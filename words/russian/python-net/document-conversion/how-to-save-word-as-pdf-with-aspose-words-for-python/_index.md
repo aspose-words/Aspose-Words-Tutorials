@@ -131,8 +131,6 @@ print(f"PDF saved to {output_path}")
 
 После выполнения скрипта вы должны найти `out.pdf` в указанном каталоге. Открытие PDF в любом просмотрщике (Adobe Reader, Chrome и т.д.) покажет тот же контент, что был в `shapes.docx`, при этом плавающие фигуры теперь отображаются встроенно.
 
-![PDF preview after save word as pdf](https://example.com/images/pdf-preview.png){: .center-image alt="Снимок экрана, показывающий результат save word as pdf с использованием Aspose.Words"}
-
 ## Обработка распространённых граничных случаев
 
 ### Большие документы или ограниченная память

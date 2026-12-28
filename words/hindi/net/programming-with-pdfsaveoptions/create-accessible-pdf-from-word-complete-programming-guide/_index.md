@@ -287,8 +287,6 @@ namespace AccessiblePdfDemo
 
 कोई सवाल या समस्या है? नीचे कमेंट करें, हम साथ मिलकर ट्रबलशूट करेंगे। हैप्पी कोडिंग, और PDFs को सभी के लिए फ्रेंडली रखें! 
 
-![एक्सेसिबल PDF उदाहरण बनाएं](https://example.com/images/create-accessible-pdf.png "एक्सेसिबल PDF उदाहरण बनाएं")
-
 ## आगे आप क्या सीखें?
 
 - [Word से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

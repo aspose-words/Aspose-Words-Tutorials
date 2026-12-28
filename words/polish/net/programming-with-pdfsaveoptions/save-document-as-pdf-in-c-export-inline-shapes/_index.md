@@ -224,8 +224,6 @@ Po dostosowaniu `WrapType`, uruchom ponownie wywołanie `doc.Save`. Daje to prec
 
 ## Przegląd wizualny  
 
-![Zapisz dokument jako PDF – diagram przepływu pokazujący kroki ładowania → konfiguracji → zapisu](https://example.com/flowchart.png "Zapisz dokument jako PDF – diagram przepływu")
-
 *Tekst alternatywny:* **Zapisz dokument jako PDF – diagram przepływu** – ilustruje trzyetapowy proces ładowania DOCX, konfigurowania eksportu w‑linii i zapisu jako PDF.
 
 ---

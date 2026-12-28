@@ -132,8 +132,6 @@ Wywołanie `doc.save` z instancją `PdfSaveOptions` wykonuje rzeczywistą operac
 
 Po uruchomieniu skryptu powinieneś znaleźć plik `out.pdf` w określonym katalogu. Otworzenie PDF w dowolnym przeglądarce (Adobe Reader, Chrome itp.) wyświetli tę samą zawartość, co w `shapes.docx`, a pływające kształty będą teraz renderowane jako inline.
 
-![Podgląd PDF po zapisaniu dokumentu Word jako PDF](https://example.com/images/pdf-preview.png){: .center-image alt="Zrzut ekranu pokazujący wynik zapisu Word jako PDF przy użyciu Aspose.Words"}
-
 ## Obsługa typowych przypadków brzegowych
 
 ### Duże dokumenty lub ograniczona pamięć

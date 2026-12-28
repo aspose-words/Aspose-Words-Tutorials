@@ -158,8 +158,6 @@ namespace AccessiblePdfDemo
 
 **Uruchomienie programu** wypisuje kilka linii statusu i pozostawia Ci `output.pdf`. Otwórz go w dowolnym czytniku PDF obsługującym sprawdzanie dostępności, a zobaczysz, że dokument jest poprawnie otagowany.
 
-![Przykład tworzenia dostępnego PDF](https://example.com/images/accessible-pdf.png "Zrzut ekranu pokazujący otagowany PDF utworzony przy użyciu Aspose.Words – create accessible pdf")
-
 ## Przypadki brzegowe i najczęstsze pytania  
 
 ### Co zrobić, jeśli mój DOCX nie ma tekstu alternatywnego dla obrazów?  

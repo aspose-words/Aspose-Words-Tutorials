@@ -67,8 +67,6 @@ V tomto tutoriálu projdeme přesné kroky, jak **převést Word na PDF**, nasta
 
 > **Předpoklad:** Základní znalost Pythonu a aktivní licence Aspose.Words (nebo bezplatná zkušební verze). Žádné další knihovny třetích stran nejsou potřeba.
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Screenshot showing a generated accessible PDF file")
-
 ## Krok 1: Instalace Aspose.Words for Python
 
 Než budete moci **převést word na pdf**, potřebujete knihovnu, která udělá těžkou práci. Otevřete terminál a spusťte:

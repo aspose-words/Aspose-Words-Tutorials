@@ -123,8 +123,6 @@ Dit fragment helpt je bepalen of het herstelde bestand voldoet aan een minimale 
 
 ## Visuele samenvatting
 
-![Voorbeeld van herstel van corrupte docx](https://example.com/images/recover-corrupted-docx.png "Herstel van corrupte docx")
-
 *Het diagram hierboven illustreert de stroom: installeren → configureren → laden → verifiëren/opslaan.*
 
 ## Veelvoorkomende valkuilen & hoe ze te vermijden

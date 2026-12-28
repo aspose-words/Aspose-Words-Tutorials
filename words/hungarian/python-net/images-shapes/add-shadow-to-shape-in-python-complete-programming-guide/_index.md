@@ -160,8 +160,6 @@ Még animálhatod is ezeket az értékeket, ha diák sorozatát generálod – e
 
 Nyisd meg a `shadow_demo.pdf` fájlt bármely PDF‑olvasóban. Egy tiszta téglalapot kell látnod, amelynek egy puha, félig átlátszó fekete árnyéka van, átlósan lefelé‑jobbra eltolva. Ha az árnyék túl erős, csökkentsd az `opacity`‑t vagy növeld a `blur`‑t. Könnyebb hatásért próbáld ki a `aw.Color.gray`‑t a fekete helyett.
 
-![Árnyék hozzáadása alakzathoz példa](https://example.com/shadow_demo.png "Árnyék hozzáadása alakzathoz példa")
-
 *Image alt text: “Árnyék hozzáadása alakzathoz példa – téglalap vetett árnyékkal, amelyet az Aspose.Words for Python hozott létre.”*
 
 ---

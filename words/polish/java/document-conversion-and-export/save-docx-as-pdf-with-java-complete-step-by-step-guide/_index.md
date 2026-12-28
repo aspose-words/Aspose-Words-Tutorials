@@ -197,6 +197,4 @@ Co dalej? Spróbuj zamienić `PdfSaveOptions` na `ImageSaveOptions`, aby generow
 
 Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz problemy! 
 
-![podgląd wyniku zapisu docx jako pdf](https://example.com/images/save-docx-as-pdf.png "zapisz docx jako pdf")
-
 ---

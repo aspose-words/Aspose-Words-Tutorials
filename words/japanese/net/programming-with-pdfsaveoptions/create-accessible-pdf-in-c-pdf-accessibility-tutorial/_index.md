@@ -44,8 +44,6 @@ PDF アクセシビリティの事前経験は不要です。C# の開発環境�
 
 これらのいずれかが不足している場合は、先にセットアップしてください—そうしないと後でコンパイルエラーが発生します。
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 > *Pro tip:* Aspose.PDF の無料トライアルはフル機能を含んでいるので、ライセンス購入前にワークフロー全体をテストできます。
 
 ## ステップ 1 – NuGet で Aspose.PDF をインストール

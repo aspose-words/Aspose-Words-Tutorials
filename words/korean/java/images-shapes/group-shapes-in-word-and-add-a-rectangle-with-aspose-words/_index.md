@@ -159,8 +159,6 @@ public class GroupShapesExample {
 
 `output.docx`를 열면 이미지가 들어간 사각형을 볼 수 있습니다. 도형을 클릭하면 사각형과 그림이 모두 선택되는데, 이는 두 도형이 **그룹화**되어 있기 때문입니다.
 
-![Word에서 그룹 도형 예시](https://example.com/images/group-shapes-word.png "Word에서 그룹 도형 예시")
-
 *이미지 대체 텍스트:* *Word에서 그룹 도형 예시* – 그룹화된 사각형과 그림을 보여주는 Word 문서.
 
 ---

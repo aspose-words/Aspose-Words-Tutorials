@@ -43,8 +43,6 @@ url: /hi/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 
 यदि आपके पास ये सब है, तो चलिए शुरू करते हैं।
 
-![DOCX → TXT रूपांतरण प्रवाह का आरेख](https://example.com/convert-flow.png "DOCX से TXT में रूपांतरण दिखाता आरेख")
-
 ## DOCX को TXT के रूप में सहेजें – त्वरित अवलोकन
 
 उच्च स्तर पर प्रक्रिया चार चरणों में विभाजित है:

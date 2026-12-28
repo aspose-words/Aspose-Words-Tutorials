@@ -50,8 +50,6 @@ dotnet add package Aspose.Words
 
 Dieser Einzeiler holt die neueste stabile Version (Stand März 2026, Version 23.12).  
 
-![Beispiel für PDF-Erstellung](https://example.com/placeholder-image.png "Beispiel für PDF-Erstellung")
-
 *Alt‑Text: „Beispiel für PDF-Erstellung“*  
 
 *(Das Bild ist nur ein Platzhalter – ersetzen Sie es durch Ihren eigenen Screenshot, wenn Sie veröffentlichen.)*

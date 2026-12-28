@@ -172,8 +172,6 @@ Bây giờ bạn đã **lưu DOCX dưới dạng TXT** cho mọi tệp, và mỗ
 
 ## Tổng quan trực quan
 
-![sơ đồ cách xuất latex](https://example.com/images/export-latex.png "cách xuất latex")
-
 *Sơ đồ cho thấy luồng xử lý: Word → Aspose.Words → TxtSaveOptions (LaTeX) → đầu ra .txt.*
 
 ## Câu hỏi thường gặp

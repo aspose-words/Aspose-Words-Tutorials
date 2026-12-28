@@ -219,8 +219,6 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 
 ## Οπτική επισκόπηση
 
-![παράδειγμα μετατροπής docx σε txt](https://example.com/images/convert-docx-to-txt.png "παράδειγμα μετατροπής docx σε txt")
-
 [παράδειγμα μετατροπής docx σε txt](https://example.com/images/convert-docx-to-txt.png "παράδειγμα μετατροπής docx σε txt")
 
 *Κείμενο εναλλακτικού:* “παράδειγμα μετατροπής docx σε txt που δείχνει ένα αρχείο Word να αποθηκεύεται ως απλό κείμενο με εξισώσεις LaTeX”

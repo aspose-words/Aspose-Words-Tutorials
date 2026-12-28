@@ -47,8 +47,6 @@ La buona notizia è che puoi **replace font pdf** programmaticamente, mantenere 
 
 Nessuno strumento esterno, solo poche righe di codice e la libreria Aspose.Words.
 
-![Diagramma che illustra il processo di salvataggio documento pdf con sostituzione dei font](https://example.com/save-pdf-diagram.png "Flusso Salvataggio Documento PDF")
-
 ## Prerequisiti
 
 * .NET 6.0 o versioni successive (il codice funziona anche su .NET Framework 4.7+).  

@@ -31,8 +31,6 @@ url: /ko/net/ai-powered-document-processing/how-to-check-grammar-in-word-documen
 
 > **프로 팁:** 문제만 표시하고 시각적인 “변경 내용 추적” 뷰가 필요 없으면 수정 단계는 건너뛰고 `GrammarSuggestion` 컬렉션만 읽어도 됩니다. 하지만 대부분은 Word와 같은 피드백 루프를 좋아하니 여기서는 그 과정을 다룹니다.
 
-![Word 문서에서 추적된 변경 내용으로 문법 검사하기](https://example.com/grammar-check-diagram.png "문법 검사 워크플로우 다이어그램 – Word 문서에서 문법 검사하는 방법")
-
 ---
 
 ## 준비물

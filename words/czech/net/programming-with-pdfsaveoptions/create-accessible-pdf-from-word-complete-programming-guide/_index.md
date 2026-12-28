@@ -280,8 +280,6 @@ Co dál? Zkuste přidat vlastní metadata, experimentovat s různými jazyky neb
 
 Máte otázky nebo narazíte na problém? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování a ať jsou vaše PDF přátelské pro všechny! 
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 ## Co byste se měli naučit dál?
 
 - [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

@@ -160,8 +160,6 @@ Sie können diese Werte sogar animieren, wenn Sie eine Reihe von Folien erzeugen
 
 Öffnen Sie `shadow_demo.pdf` in einem beliebigen PDF‑Betrachter. Sie sollten ein sauberes Rechteck mit einem weichen, halbtransparenten schwarzen Schatten sehen, der diagonal nach unten rechts versetzt ist. Wenn der Schatten zu stark wirkt, reduzieren Sie die `opacity` oder erhöhen Sie die `blur`. Brauchen Sie ein leichteres Gefühl? Versuchen Sie `aw.Color.gray` anstelle von Schwarz.
 
-![Beispiel für Schatten zu Form – Rechteck mit Schlagschatten erstellt mit Aspose.Words für Python](https://example.com/shadow_demo.png "Beispiel für Schatten zu Form – Rechteck mit Schlagschatten erstellt mit Aspose.Words für Python")
-
 *Bild‑Alt‑Text: „Beispiel für Schatten zu Form – Rechteck mit Schlagschatten erstellt mit Aspose.Words für Python.“*
 
 ---

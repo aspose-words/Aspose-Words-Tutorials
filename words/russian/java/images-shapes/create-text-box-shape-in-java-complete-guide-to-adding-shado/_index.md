@@ -82,8 +82,6 @@ url: /ru/java/images-shapes/create-text-box-shape-in-java-complete-guide-to-addi
 
 ---
 
-![Java‑код, создающий форму текстового поля с тенью](https://example.com/images/shadow-textbox-java.png "Java‑код, создающий форму текстового поля с тенью")
-
 *(Текст alt: “Java‑код, создающий форму текстового поля с тенью” – включает основной ключевой запрос)*
 
 ## Шаг 1: Настройте проект и импортируйте зависимости

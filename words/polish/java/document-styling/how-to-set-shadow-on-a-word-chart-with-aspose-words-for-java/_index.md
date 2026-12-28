@@ -177,8 +177,6 @@ Otwórz `output.docx` w Microsoft Word:
 * Cienka szara ramka otacza wykres.
 * Jeśli dodałeś krok rozdzielenia, fragmenty są lekko oddzielone.
 
-![Wykres Word z cieniem i szarą ramką](https://example.com/placeholder-image.png){alt="Wykres Word z cieniem i szarą ramką"}
-
 ## Częste pytania i obsługa przypadków brzegowych
 
 ### Co jeśli dokument zawiera wiele wykresów?

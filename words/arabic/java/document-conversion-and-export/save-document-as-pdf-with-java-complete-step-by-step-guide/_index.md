@@ -201,6 +201,4 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 
 ---
 
-![مثال على حفظ المستند كملف PDF](https://example.com/images/save-document-as-pdf.png "توضيح لملف Word يتم حفظه كملف PDF")
-
 ---

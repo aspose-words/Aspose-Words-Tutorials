@@ -53,8 +53,6 @@ Jeśli już masz projekt Java, po prostu dodaj współrzędną Maven:
 
 Nie potrzebujesz żadnej skomplikowanej konfiguracji — wystarczy zwykła metoda `public static void main`.
 
-![przykład tworzenia prostokątnego kształtu](https://example.com/rectangle-shadow.png "tworzenie prostokątnego kształtu z cieniem w Wordzie")
-
 *Tekst alternatywny obrazu: przykład tworzenia prostokątnego kształtu pokazujący cyjanowy prostokąt z szarym cieniem.*
 
 ## Krok 1 – Utworzenie nowego dokumentu Word

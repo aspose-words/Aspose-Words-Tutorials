@@ -43,8 +43,6 @@ url: /ru/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mo
 
 И всё. Если у вас уже есть эти компоненты, давайте приступим.
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="Иллюстрация как восстановить docx"}
-
 ## Как восстановить DOCX – пошаговый обзор
 
 Ниже представлена высокоуровневая дорожная карта перед тем, как мы начнём «грязную работу»:

@@ -228,8 +228,6 @@ class FullDemo
 
 ## ملخص بصري
 
-![مخطط سير عمل حفظ Word كملف PDF](https://example.com/diagram.png "مخطط سير عمل حفظ Word كملف PDF")
-
 *نص بديل للصورة:* **save word as pdf** workflow يُظهر التحميل، جمع التحذيرات، وإخراج PDF.
 
 ## أسئلة شائعة وإجابات

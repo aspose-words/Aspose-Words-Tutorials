@@ -137,8 +137,6 @@ namespace DocxToPdfDemo
 
 Egy hűséges PDF ábrázolást kell látnod az eredeti DOCX-ről, megőrizve a szövegformázást, képeket és táblázatokat. Ez megerősíti, hogy sikeresen **converted word to pdf**.
 
-![DOCX fájlból generált PDF képernyőképe – docx to pdf tutorial](https://example.com/images/docx-to-pdf-output.png "docx to pdf tutorial eredmény")
-
 *Kép alternatív szöveg:* **docx to pdf tutorial – PDF kimenet előnézete**
 
 ---

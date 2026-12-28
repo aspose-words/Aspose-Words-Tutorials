@@ -201,8 +201,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## Vue d’ensemble visuelle  
 
-![exemple de génération de PDF accessible](https://example.com/images/accessible-pdf.png "exemple de génération de PDF accessible")
-
 *La capture d’écran montre le panneau Balises dans Acrobat après une conversion réussie.*
 
 ## Conclusion  

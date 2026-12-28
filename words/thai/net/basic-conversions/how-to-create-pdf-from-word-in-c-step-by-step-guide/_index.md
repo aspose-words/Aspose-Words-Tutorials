@@ -50,8 +50,6 @@ dotnet add package Aspose.Words
 
 บรรทัดเดียวนี้จะดึงเวอร์ชันล่าสุดที่เสถียร (ณ มีนาคม 2026, เวอร์ชัน 23.12)  
 
-![How to create PDF example](https://example.com/placeholder-image.png "how to create pdf example")
-
 *Alt text: “how to create pdf example”*  
 
 *(รูปภาพเป็นเพียงตัวอย่าง – แทนที่ด้วยสกรีนช็อตของคุณเองหากเผยแพร่)*

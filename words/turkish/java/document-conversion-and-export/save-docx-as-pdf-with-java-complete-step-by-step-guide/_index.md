@@ -181,5 +181,3 @@ Java ve Aspose.Words kullanarak **docx dosyasını pdf olarak kaydetmek** için 
 Sonraki adımlar? PNG ön izlemeleri oluşturmak için `PdfSaveOptions` yerine `ImageSaveOptions` kullanmayı deneyin ya da dönüştürücüyü, yüklemeleri kabul edip anında PDF döndüren bir REST uç noktasına entegre edin. Aynı prensipler geçerlidir ve Word'ü PDF'ye dönüştürmenin bir çocuk oyunu olduğunu göreceksiniz.
 
 Kodlamanın tadını çıkarın, ve herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin! 
-
-![docx dosyasını pdf olarak kaydetme çıktısı önizlemesi](https://example.com/images/save-docx-as-pdf.png "docx dosyasını pdf olarak kaydet")

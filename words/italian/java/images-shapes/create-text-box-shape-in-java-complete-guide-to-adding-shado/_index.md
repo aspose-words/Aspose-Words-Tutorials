@@ -82,8 +82,6 @@ In questo tutorial percorreremo l'intero processo—dalla creazione della forma 
 
 ---
 
-![Codice Java che crea forma di casella di testo con ombra](https://example.com/images/shadow-textbox-java.png "Codice Java che crea forma di casella di testo con ombra")
-
 *(Testo alternativo dell'immagine: “Java code creating text box shape with shadow” – include la parola chiave principale)*
 
 ## Passo 1: Configura il tuo progetto e importa le dipendenze

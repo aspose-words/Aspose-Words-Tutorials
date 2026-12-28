@@ -53,8 +53,6 @@ Pokud již máte Java projekt, stačí přidat Maven koordináty:
 
 Žádné složité nastavení nad rámec toho — stačí obyčejná metoda `public static void main`.
 
-![create rectangle shape example](https://example.com/rectangle-shadow.png "vytvoření obdélníkového tvaru se stínem ve Wordu")
-
 *Obrázek: příklad vytvoření obdélníkového tvaru ukazující cyanový obdélník se šedým stínem.*
 
 ## Krok 1 – Vytvoření nového Word dokumentu

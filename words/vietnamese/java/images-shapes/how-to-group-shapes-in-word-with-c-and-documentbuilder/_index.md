@@ -194,8 +194,6 @@ Mở `GroupedShapes.docx` trong Microsoft Word:
 - Khi chọn bất kỳ hình nào, cả hai sẽ được đánh dấu, xác nhận chúng thuộc cùng một nhóm.  
 - Nhóm có thể được kéo, thay đổi kích thước, hoặc định dạng như một đối tượng duy nhất.
 
-![Diagram of grouped rectangle and ellipse inside a Word document](https://example.com/grouped-shapes.png){: .center-image alt="Sơ đồ hình chữ nhật và ellipse đã được nhóm trong tài liệu Word"}
-
 *Ảnh chụp màn hình minh họa các hình dạng đã được nhóm cuối cùng.*
 
 ---

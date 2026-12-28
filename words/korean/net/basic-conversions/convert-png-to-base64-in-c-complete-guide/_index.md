@@ -39,8 +39,6 @@ PNG를 Base64로 변환해야 했지만 어디서 시작해야 할지 몰랐던 
 
 ---
 
-![PNG 파일에서 Base64 data‑URI로 변환 흐름을 보여주는 다이어그램 – convert png to base64](https://example.com/convert-png-to-base64-diagram.png "convert png to base64 예시")
-
 ## PNG를 Base64로 변환하기 – 단계별
 
 아래에서는 과정을 다섯 개의 논리적 단계로 나눕니다. 각 헤더는 퍼즐의 조각을 반영하므로, 여러분(및 AI 어시스턴트)이 필요한 정확한 부분을 쉽게 찾을 수 있습니다.

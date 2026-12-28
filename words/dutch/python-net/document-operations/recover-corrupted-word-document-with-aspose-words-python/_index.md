@@ -63,8 +63,6 @@ In deze tutorial lopen we stap voor stap door **hoe je corrupte docx**‑bestand
 
 Dat is alles—geen extra afhankelijkheden, geen obscure tools. Klaar? Laten we beginnen.
 
-![herstel beschadigd Word-document](https://example.com/images/recover-corrupted-word-document.png)
-
 ## Beschadigd Word-document herstellen – Stapsgewijze handleiding
 
 ### 1. Aspose.Words voor Python instellen

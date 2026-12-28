@@ -158,8 +158,6 @@ class Program
 
 執行程式後會在輸出資料夾產生 `GroupedShapes.docx`。開啟檔案時不會看到可見的形狀，因為群組已隱藏，但 XML 仍參考矩形與橢圓。
 
-![Custom shapes word example](https://example.com/images/custom-shapes-word.png "Custom shapes word example")
-
 *此螢幕截圖說明了隱藏的群組（僅在啟用隱藏文字時可見）。*
 
 ## 常見變化與邊緣案例

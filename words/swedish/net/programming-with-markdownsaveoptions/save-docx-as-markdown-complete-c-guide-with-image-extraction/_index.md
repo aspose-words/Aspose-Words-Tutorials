@@ -230,5 +230,3 @@ Sätt `args.KeepResourceStreamOpen = false` (som visas) så att biblioteket stä
 Du har nu en robust, end‑to‑end‑lösning för att **spara docx som markdown**, **konvertera word till markdown** och **extrahera bilder från docx** i C#. Genom att utnyttja `IResourceSavingCallback` styr du exakt var varje bild hamnar, vilket gör utdata redo för statiska webbplatsgeneratorer, dokumentationspipeline eller vilket arbetsflöde som helst som konsumerar ren Markdown.
 
 Redo för nästa steg? Prova att konvertera en batch av DOCX‑filer i en loop, eller experimentera med flaggan `ExportImagesAsBase64` för att bädda in bilder direkt i Markdown – båda är bara några rader bort. Om du fann den här guiden hjälpsam, dela gärna den, ge stjärna till repot där du förvarar dina snippets, eller lämna en kommentar med dina egna justeringar. Lycka till med kodandet!
-
-![Arbetsflödesdiagram som visar processen för att spara docx som markdown](https://example.com/placeholder.png "arbetsflöde för att spara docx som markdown")

@@ -43,8 +43,6 @@ Hiçbir karmaşık derleme aracı veya harici hizmete ihtiyaç yok—sadece **As
 
 Hepsi bu. Bu bileşenlere zaten sahipseniz, hemen başlayalım.
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="docx nasıl kurtarılır illüstrasyonu"}
-
 ## DOCX Nasıl Kurtarılır – Adım‑Adım Genel Bakış
 
 Aşağıda, işe koyulmadan önceki yüksek‑seviye yol haritası yer alıyor:

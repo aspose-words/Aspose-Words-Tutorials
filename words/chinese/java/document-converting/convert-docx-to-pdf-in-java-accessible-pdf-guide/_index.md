@@ -211,5 +211,3 @@ public class ConvertDocxToPdfAccessible {
 请记住，制作可访问的 PDF 不是一次性任务，而是你在每个导出流程中都应养成的习惯。尝试一下，打破几个 PDF，看看你的代码变得多么包容。
 
 *Happy coding, and keep those PDFs friendly for everyone!* 
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

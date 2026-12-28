@@ -38,8 +38,6 @@ Word 문서에서 **접근성 PDF 만들기**가 필요했지만 어떤 라이�
 
 > **전제 조건:** .NET 6+ (또는 .NET Framework 4.7.2+), Visual Studio 2022 또는 any C# IDE, 그리고 Aspose.Words 라이선스(무료 체험판으로 테스트 가능).
 
-![접근성 PDF 생성 예시](https://example.com/create-accessible-pdf.png "성공적으로 생성된 접근성 PDF를 보여주는 스크린샷")
-
 ## 1단계: .NET용 Aspose.Words 설치
 
 코드 작성을 시작하기 전에, 먼저 라이브러리가 필요합니다.

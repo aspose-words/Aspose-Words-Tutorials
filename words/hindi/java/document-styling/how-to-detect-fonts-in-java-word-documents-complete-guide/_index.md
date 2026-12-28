@@ -130,8 +130,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 यह **how to read warnings** भाग का प्रदर्शन है—प्रत्येक पंक्ति मूल फ़ॉन्ट नाम और उपयोग किए गए फ़ॉलबैक को बताती है।
 
-![फ़ॉन्ट डिटेक्ट करने का आउटपुट स्क्रीनशॉट](https://example.com/images/font-warning-output.png "जावा में फ़ॉन्ट्स का पता लगाने का कंसोल आउटपुट")
-
 *Image alt text:* *जावा Word दस्तावेज़ों में फ़ॉन्ट्स का पता लगाने का कंसोल आउटपुट।*
 
 ---

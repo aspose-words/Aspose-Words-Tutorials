@@ -38,8 +38,6 @@ Ebben az útmutatóban végigvezetünk a **betűtípusok észlelésének** folya
 
 Ha már megvannak ezek, nagyszerű—merüljünk el.
 
-![betűtípusok észlelésének képernyőképe](https://example.com/detect-fonts.png "betűtípusok észlelésének példakimenete")
-
 ## Betűtípusok észlelése az Aspose.Words segítségével
 
 Az első lépés, hogy jelezd az Aspose.Words‑nek, hogy érdekelnek a betűtípus‑helyettesítési események. Ezt egy egyedi figyelmeztetési visszahívás biztosításával teheted meg az **Aspose betűtípus beállításokon** keresztül. A visszahívás egy `WarningInfo` objektumot kap minden egyes helyettesítéshez, lehetővé téve a **betűtípusok észlelését** futásidőben.

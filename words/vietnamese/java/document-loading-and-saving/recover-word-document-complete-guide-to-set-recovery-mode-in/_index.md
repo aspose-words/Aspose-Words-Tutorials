@@ -44,8 +44,6 @@ Chúng tôi sẽ bao phủ mọi thứ từ việc nhập khẩu nhỏ nhất b�
 
 ---
 
-![recover word document example](https://example.com/images/recover-word-document.png "recover word document example")
-
 ---
 
 ## Bước 1: Chuẩn bị dự án và nhập các lớp

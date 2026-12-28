@@ -129,8 +129,6 @@ document.save("YOUR_DIRECTORY/output.pdf", pdf_options)
 * `output.md` – एक साफ़ Markdown फ़ाइल जिसमें खाली पैराग्राफ और LaTeX समीकरण संरक्षित हैं।  
 * `output.pdf` – एक एक्सेसिबल PDF जो PDF/UA के अनुरूप है और सही ढंग से टैग किए गए फ्लोटिंग शैप्स शामिल करता है।
 
-![Recovered document preview showing preserved empty paragraphs and LaTeX equations](https://example.com/recovered-doc-preview.png "Recovered document preview")
-
 ## पूर्ण स्क्रिप्ट जिसे आप कॉपी‑पेस्ट कर सकते हैं
 
 नीचे पूरा, चलाने योग्य प्रोग्राम दिया गया है। इसे `recover_docx.py` के रूप में सहेजें और `python recover_docx.py` चलाएँ।

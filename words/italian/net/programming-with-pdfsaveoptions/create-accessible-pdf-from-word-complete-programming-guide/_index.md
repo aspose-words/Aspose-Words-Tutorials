@@ -294,8 +294,6 @@ Qual è il prossimo passo? Prova ad aggiungere metadati personalizzati, sperimen
 
 Hai domande o incontri un problema? Lascia un commento qui sotto e risolviamolo insieme. Buon coding, e mantieni i PDF amichevoli per tutti! 
 
-![Esempio di PDF accessibile](https://example.com/images/create-accessible-pdf.png "Esempio di PDF accessibile")
-
 ## Cosa dovresti imparare dopo?
 
 - [Crea PDF accessibile da Word – Guida completa](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

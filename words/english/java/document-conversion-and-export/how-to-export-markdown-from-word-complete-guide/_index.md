@@ -230,5 +230,3 @@ Next steps? Try feeding the generated Markdown into a static‑site generator li
 Happy coding, and may your documentation always stay clean and image‑rich!  
 
 ---  
-
-![Diagram illustrating how to export markdown from Word – the flow from DOCX to Markdown with images in a sub‑folder](https://example.com/placeholder.png "how to export markdown diagram")

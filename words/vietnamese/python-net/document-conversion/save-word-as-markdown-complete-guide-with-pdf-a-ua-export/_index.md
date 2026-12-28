@@ -46,8 +46,6 @@ Kết quả cuối cùng bạn sẽ có là một tệp `.md` sạch sẽ, phả
 
 Nếu bạn đã có những thứ này, hãy bắt đầu.
 
-![Diagram of the conversion pipeline – save word as markdown, then convert to PDF/A‑UA](https://example.com/images/convert-pipeline.png "save word as markdown pipeline")
-
 ## Lưu Word dưới dạng Markdown – Các bước thực hiện
 
 ### Tải DOCX với chế độ Khôi phục

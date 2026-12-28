@@ -223,8 +223,6 @@ Dopo aver modificato il `WrapType`, esegui la stessa chiamata `doc.Save`. Questo
 
 ## Panoramica visiva  
 
-![Flusso di salvataggio documento come PDF che mostra i passaggi carica → configura → salva](https://example.com/flowchart.png "Flusso di salvataggio documento come PDF")
-
 *Testo alternativo:* **Flusso di salvataggio documento come PDF** – illustra il processo a tre passaggi di caricamento di un DOCX, configurazione dell'esportazione inline e salvataggio come PDF.
 
 ---

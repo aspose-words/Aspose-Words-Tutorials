@@ -137,8 +137,6 @@ namespace DocxToPdfDemo
 
 Měli byste vidět věrnou PDF reprezentaci původního DOCX, zachovávající formátování textu, obrázky a tabulky. To potvrzuje, že jste úspěšně **převést Word do PDF**.
 
-![Snímek obrazovky PDF vygenerovaného z DOCX souboru – docx na pdf průvodce](https://example.com/images/docx-to-pdf-output.png "výsledek docx na pdf průvodce")
-
 *Text alternativního obrázku:* **docx na pdf průvodce – Náhled PDF výstupu**
 
 ---

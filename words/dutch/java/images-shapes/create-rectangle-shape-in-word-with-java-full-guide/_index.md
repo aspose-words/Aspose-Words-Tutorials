@@ -53,8 +53,6 @@ Als je al een Java‑project hebt, voeg dan gewoon de Maven‑coördinaat toe:
 
 Geen ingewikkelde setup nodig—een eenvoudige `public static void main`‑methode volstaat.
 
-![voorbeeld van rechthoekvorm](https://example.com/rectangle-shadow.png "rechthoekvorm met schaduw in Word")
-
 *Afbeeldings‑alt‑tekst: voorbeeld van rechthoekvorm dat een cyaan rechthoek met een grijze schaduw toont.*
 
 ## Stap 1 – Een nieuw Word‑document maken

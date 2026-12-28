@@ -73,8 +73,6 @@ Hepsi bu kadar—ekstra kütüphane yok, ağır bağımlılıklar yok.
 
 ---
 
-![save docx as txt iş akışını LaTeX denklem dışa aktarımıyla gösteren diyagram](https://example.com/images/save-docx-as-txt-workflow.png "save docx as txt iş akışı")
-
 *Görsel alt metni: save docx as txt iş akışı dönüşüm adımlarını gösteriyor*
 
 ## Adım 1: Word Belgesini Yükleme – save docx as txt hazırlığı

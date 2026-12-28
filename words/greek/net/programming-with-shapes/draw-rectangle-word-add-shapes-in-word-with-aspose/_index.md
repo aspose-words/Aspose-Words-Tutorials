@@ -54,8 +54,6 @@ url: /el/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with
 
 > **Pro tip:** Το Aspose.Words λειτουργεί με .NET 6, .NET 7, και .NET Framework 4.6+. Επιλέξτε το runtime που ταιριάζει με το έργο σας.
 
-![παράδειγμα draw rectangle word](https://example.com/placeholder-image.png "draw rectangle word – ομαδοποιημένα σχήματα σε αρχείο Word")
-
 ## draw rectangle word – Ρύθμιση του Εγγράφου
 
 Πριν μπορέσουμε να **draw rectangle word** χρειάζεται ένας καθαρός καμβάς. Η κλάση `Document` είναι αυτός ο καμβάς· το `DocumentBuilder` είναι το πινέλο μας.

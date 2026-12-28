@@ -45,8 +45,6 @@ Tutto qui. Non sono necessari pacchetti NuGet aggiuntivi oltre a `Aspose.Words`.
 
 ## Diagramma di Panoramica
 
-![Flusso di conversione per creare PDF da Word con rilevamento dei font mancanti](https://example.com/flow-diagram.png "Processo di creazione PDF da Word")
-
 *Testo alternativo: Diagramma che illustra i passaggi per creare PDF da Word rilevando i font mancanti.*
 
 ---

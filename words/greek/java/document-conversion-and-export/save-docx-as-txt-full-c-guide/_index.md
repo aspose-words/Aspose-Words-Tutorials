@@ -44,8 +44,6 @@ url: /el/java/document-conversion-and-export/save-docx-as-txt-full-c-guide/
 
 Αν έχετε καλύψει αυτά, ας βουτήξουμε.
 
-![Διάγραμμα ροής μετατροπής DOCX → TXT](https://example.com/convert-flow.png "Διάγραμμα που δείχνει τη μετατροπή από DOCX σε TXT")
-
 ## Αποθήκευση docx ως txt – Γρήγορη Επισκόπηση
 
 Σε υψηλό επίπεδο η διαδικασία αποτελείται από τέσσερα βήματα:

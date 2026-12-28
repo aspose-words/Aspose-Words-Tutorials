@@ -219,8 +219,6 @@ Basta sostituire `java.awt.Color.GRAY` con qualsiasi `java.awt.Color` preferisci
 
 ## Image Illustration
 
-![crea forma rettangolare in documento Word Java](https://example.com/images/rectangle-shadow.png)
-
 *Alt text:* **create rectangle shape** illustrazione che mostra un rettangolo ciano con un'ombra grigia a caduta in un documento Word.
 
 ---

@@ -44,8 +44,6 @@ Si vous avez déjà regardé un rectangle plat et pensé « cela pourrait gagn
 
 C’est tout—pas de bibliothèques supplémentaires, pas de magie. Plongeons‑y.
 
-![Exemple d’une forme avec une ombre noire douce – comment ajouter une ombre](https://example.com/placeholder-shadow.png "exemple d’ajout d’ombre")
-
 ## Étape 1 : Configurer le projet et importer les espaces de noms
 
 Tout d’abord, créez une nouvelle application console (ou tout projet C#) et ajoutez le package NuGet Aspose.Words :

@@ -233,8 +233,6 @@ Ce fragment montre à quel point il est simple de **convertir word avec équatio
 
 ## Vue d’ensemble visuelle
 
-![Diagramme du flux de conversion docx en markdown](https://example.com/convert-docx-to-md.png "convertir docx en markdown")
-
 *Texte alternatif :* *Diagramme illustrant le processus de conversion d’un fichier DOCX en Markdown tout en exportant les équations Word en LaTeX.*
 
 L’image (espace réservé) montre le pipeline en trois étapes : Charger → Configurer → Enregistrer. C’est une référence pratique lorsque vous expliquez le workflow à vos coéquipiers.

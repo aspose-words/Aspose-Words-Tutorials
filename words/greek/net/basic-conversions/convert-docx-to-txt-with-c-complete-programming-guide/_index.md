@@ -230,8 +230,6 @@ Another line of text follows the math.
 
 ---
 
-![Diagram showing the flow from DOCX input to TXT output with LaTeX equations – convert docx to txt process](https://example.com/convert-docx-to-txt-diagram.png "convert docx to txt workflow")
-
 *Image alt text:* **διάγραμμα ροής μετατροπής docx σε txt** – απεικονίζει τη φόρτωση ενός DOCX, τη διαμόρφωση του `TxtSaveOptions` και την αποθήκευση ως plain text με εξισώσεις LaTeX.
 
 ## Τι Θα Μάθεις Στη Σειρά;

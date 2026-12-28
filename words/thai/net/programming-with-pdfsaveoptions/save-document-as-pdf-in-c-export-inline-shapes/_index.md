@@ -223,8 +223,6 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 ## ภาพรวมเชิงภาพ  
 
-![แผนภาพการบันทึกเอกสารเป็น PDF แสดงขั้นตอนโหลด → กำหนดค่า → บันทึก](https://example.com/flowchart.png "แผนภาพการบันทึกเอกสารเป็น PDF")
-
 *ข้อความแทนภาพ:* **Save document as PDF flowchart** – แสดงกระบวนการสามขั้นตอนของการโหลด DOCX, การกำหนดค่า inline export, และการบันทึกเป็น PDF.
 
 ---

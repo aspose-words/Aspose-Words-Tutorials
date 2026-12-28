@@ -163,8 +163,6 @@ Nakonec zapíšeme sešit do souboru, abyste mohli grafy zobrazit v Excelu nebo 
 
 ---
 
-![Java kód vytvářející donutový graf a vkládající koláčový graf](https://example.com/images/doughnut-pie-java.png "příklad vytvoření donutového grafu v Javě")
-
 *Obrázek ilustruje finální rozložení sešitu s oběma grafy vedle sebe.*
 
 ---

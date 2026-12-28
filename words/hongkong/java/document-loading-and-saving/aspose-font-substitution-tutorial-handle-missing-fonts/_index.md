@@ -37,8 +37,6 @@ url: /zh-hant/java/document-loading-and-saving/aspose-font-substitution-tutorial
 
 ---
 
-![Aspose 字型替換教學圖示](https://example.com/images/font-substitution-diagram.png "Aspose 字型替換教學圖示")
-
 ## 步驟 1 – 定義警告回呼以捕捉替換  
 
 當 Aspose.Words 找不到請求的字型時，會觸發 `WarningInfo` 事件。實作 `IWarningCallback` 後，你可以記錄、顯示，甚至在需要時中止載入。

@@ -60,8 +60,6 @@ Dalam tutorial ini kita akan membahas contoh lengkap yang siap dijalankan, menun
 
 Jika Anda sudah memiliki semua itu, bagus—mari kita mulai.
 
-![contoh output pemulihan docx yang rusak](https://example.com/images/recover-corrupted-docx.png "Tangkapan layar docx yang berhasil dipulihkan ditampilkan di Microsoft Word")
-
 ## memulihkan docx – Mode Pemulihan Penuh
 
 Hal pertama yang ingin Anda coba adalah **full recovery mode**. Ini memberi tahu Aspose.Words untuk bersikap toleran: ia akan melewati bagian yang tidak dapat dibaca, membangun kembali pohon dokumen internal, dan mengembalikan objek `Document` yang masih dapat Anda gunakan.

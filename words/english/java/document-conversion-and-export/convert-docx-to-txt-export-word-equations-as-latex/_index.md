@@ -218,8 +218,6 @@ The `OfficeMathExportMode` enumeration determines how Office Math objects are ex
 
 ## Visual overview
 
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
-
 [convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")
 
 *Alt text:* “convert docx to txt example showing a Word file being saved as plain text with LaTeX equations”

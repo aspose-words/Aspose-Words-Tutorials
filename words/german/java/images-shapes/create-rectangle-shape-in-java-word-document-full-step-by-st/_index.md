@@ -203,8 +203,6 @@ Tauschen Sie einfach `java.awt.Color.GRAY` gegen jede gewünschte `java.awt.Colo
 
 ## Bildillustration
 
-![Rechteckform in Java Word-Dokument erstellen](https://example.com/images/rectangle-shadow.png)
-
 *Alt-Text:* **create rectangle shape** Illustration, die ein cyanblaues Rechteck mit einem grauen Drop‑Shadow in einem Word‑Dokument zeigt.
 
 ## Zusammenfassung & nächste Schritte

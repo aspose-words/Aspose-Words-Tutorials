@@ -149,8 +149,6 @@ Buka `output.docx` di Microsoft Word. Anda harus melihat:
 * Teks *Content inside the tag.* ditampilkan di dalam kontrol.
 * Kontrol disorot ketika Anda mengaktifkan **Developer → Design Mode**.
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="Diagram yang menunjukkan plain‑text structured document tag dalam file Word"}
-
 Jika kontrol tidak muncul, periksa kembali bahwa Anda memanggil `insertStructuredDocumentTag` **sebelum** menulis konten apa pun. Kursor builder harus berada di dalam tag ketika Anda menambahkan teks.
 
 ## Contoh lengkap yang dapat dijalankan

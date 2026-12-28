@@ -111,8 +111,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 Amikor megnyitod a *ShadowRectangle.docx* fájlt a Microsoft Wordben, egy 200 × 100 pont méretű téglalapot kell látnod, amelynek sötétszürke, enyhén elmosódott, 30 % átlátszó árnyéka három ponttal jobbra és lefelé van eltolva. A hatás finom, de mélységet ad a egyébként lapos elrendezéseknek.
 
-![téglalap alakzat létrehozása árnyékkal az Aspose.Words-ben](https://example.com/placeholder-image.png "téglalap alakzat létrehozása árnyékkal az Aspose.Words-ben")
-
 *Kép alternatív szövege:* **téglalap alakzat létrehozása árnyékkal az Aspose.Words-ben** – a kép a végleges dokumentumot mutatja a árnyékolt téglalappal.
 
 ## Gyakori variációk és szélhelyzetek

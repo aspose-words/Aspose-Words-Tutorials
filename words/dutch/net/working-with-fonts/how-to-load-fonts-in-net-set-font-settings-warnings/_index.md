@@ -64,8 +64,6 @@ In deze tutorial lopen we een volledig, kant‑klaar voorbeeld door dat laat zie
 
 Dat is alles—geen extra services, geen obscure configuratiebestanden. Als je die drie items hebt, ben je klaar om mee te doen.
 
-![hoe lettertypen voorbeeld diagram](https://example.com/how-to-load-fonts-diagram.png)
-
 *Image alt text: hoe lettertypen voorbeeld diagram*
 
 ## Stap 1: Maak Load Options en Schakel Aangepaste Lettertype‑Instellingen In  

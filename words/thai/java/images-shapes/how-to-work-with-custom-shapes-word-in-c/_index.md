@@ -160,8 +160,6 @@ class Program
 
 การรันโปรแกรมจะสร้างไฟล์ `GroupedShapes.docx` ในโฟลเดอร์ output การเปิดไฟล์จะแสดงไม่มีรูปที่มองเห็นได้เพราะกลุ่มถูกซ่อนอยู่ แต่ XML ยังคงอ้างอิงสี่เหลี่ยมผืนผ้าและวงรี
 
-![ตัวอย่าง custom shapes word](https://example.com/images/custom-shapes-word.png "ตัวอย่าง custom shapes word")
-
 *ภาพหน้าจอแสดงกลุ่มที่ซ่อนอยู่ (มองเห็นได้เฉพาะเมื่อเปิดแสดงข้อความที่ซ่อน)*
 
 ## Common variations and edge cases

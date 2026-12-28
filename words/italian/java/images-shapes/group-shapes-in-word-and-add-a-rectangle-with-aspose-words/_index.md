@@ -161,8 +161,6 @@ Infine, scriviamo il documento su disco. Aprendo il file in Microsoft Word vedra
 
 Quando apri `output.docx`, vedrai un rettangolo con l'immagine al suo interno. Cliccando sulla forma vengono selezionati sia il rettangolo sia l'immagine perché sono **raggruppati**.
 
-![group shapes in word example](https://example.com/images/group-shapes-word.png "group shapes in word example")
-
 *Testo alternativo immagine:* *group shapes in word example* – un documento Word che mostra un rettangolo e un'immagine raggruppati.
 
 ---

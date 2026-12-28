@@ -72,8 +72,6 @@ Avant de commencer, assurez-vous d'avoir :
 
 C'est tout — aucune bibliothèque supplémentaire, aucune dépendance lourde.  
 
-![Diagramme illustrant le flux de travail save docx as txt avec export d'équations LaTeX](https://example.com/images/save-docx-as-txt-workflow.png "save docx as txt workflow")
-
 *Texte alternatif de l'image : flux de travail save docx as txt montrant les étapes de conversion*
 
 ## Étape 1 : Charger le document Word – Préparer le save docx as txt

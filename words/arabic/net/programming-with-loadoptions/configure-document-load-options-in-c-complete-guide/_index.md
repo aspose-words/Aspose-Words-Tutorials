@@ -245,8 +245,6 @@ Document loaded and saved to C:\Your\Path\output.pdf
 
 ## نظرة بصرية
 
-![مخطط يوضح تدفق تكوين خيارات تحميل المستند](https://example.com/images/load-options-flow.png "مخطط يوضح تدفق تكوين خيارات تحميل المستند")
-
 *الصورة توضح التدفق: رد نداء → LoadOptions → مُنشئ Document → معالجة التحذير.*
 
 ## الخلاصة

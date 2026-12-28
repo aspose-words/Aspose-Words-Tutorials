@@ -51,8 +51,6 @@ url: /el/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substit
 
 Χωρίς εξωτερικά εργαλεία, μόνο με λίγες γραμμές κώδικα και τη βιβλιοθήκη Aspose.Words.
 
-![Diagram illustrating the save document pdf process with font substitution](https://example.com/save-pdf-diagram.png "Save Document PDF Flow")
-
 ## Προαπαιτούμενα
 
 * .NET 6.0 ή νεότερο (ο κώδικας λειτουργεί επίσης σε .NET Framework 4.7+).  

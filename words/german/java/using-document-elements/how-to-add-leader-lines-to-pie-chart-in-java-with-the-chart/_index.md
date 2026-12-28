@@ -108,8 +108,6 @@ public class AddLeaderLinesDemo {
 
 Der Aufruf `saveAsPng` ist optional, aber nützlich, um das visuelle Ergebnis zu überprüfen. Nach dem Ausführen des Programms sollten Sie ein Bild sehen, das dem unten gezeigten ähnelt.
 
-![Führungs‑Linien zu Kreisdiagramm hinzufügen](https://example.com/assets/pie-leader-lines.png "Führungs‑Linien zu Kreisdiagramm – herausgelöstes Segment mit blauer Farbe und Führungs‑Linien")
-
 *Abbildung: Ein Kreisdiagramm, bei dem das erste Segment herausgelöst, blau gefärbt und über eine Führungs‑Linie mit seinem Label verbunden ist.*
 
 ## Anpassung von Führungs‑Linien (fortgeschritten)

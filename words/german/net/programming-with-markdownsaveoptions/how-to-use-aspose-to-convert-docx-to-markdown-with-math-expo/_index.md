@@ -45,8 +45,6 @@ Sie benötigen .NET 6 (oder höher) und grundlegende Kenntnisse in C#. Für di
 
 ## Wie man Aspose verwendet, um DOCX in Markdown zu konvertieren
 
-![Diagramm, das den Ablauf von DOCX → Aspose.Words → Markdown mit LaTeX‑Gleichungen zeigt](https://example.com/diagram.png "how to use aspose diagram")
-
 Das grobe Bild ist einfach: **load**, **configure**, **save**. Lassen Sie uns das aufschlüsseln.
 
 ### 1. Installieren Sie Aspose.Words für .NET

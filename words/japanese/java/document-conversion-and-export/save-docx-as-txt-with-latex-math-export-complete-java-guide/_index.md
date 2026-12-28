@@ -170,8 +170,6 @@ public class DocxToTxtConverter {
 
 > **Result:** `Math.txt` は同じフォルダーに作成され、元のテキストと LaTeX 形式の数式の両方が含まれます。
 
-![LaTeX 数式で docx を txt に保存した結果の txt ファイル](https://example.com/images/math-txt-output.png "LaTeX 数式で docx を txt に保存した結果の txt ファイル")
-
 *Image alt text:* **LaTeX 数式で docx を txt に保存した結果の txt ファイル**
 
 ## よくある質問とエッジケース  

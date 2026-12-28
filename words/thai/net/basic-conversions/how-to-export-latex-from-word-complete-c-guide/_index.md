@@ -169,8 +169,6 @@ foreach (string filePath in Directory.GetFiles(sourceFolder, "*.docx"))
 
 ## ภาพรวมโดยรวม
 
-![แผนภาพวิธีส่งออก latex](https://example.com/images/export-latex.png "แผนภาพวิธีส่งออก latex")
-
 *แผนภาพแสดงกระบวนการ: Word → Aspose.Words → TxtSaveOptions (LaTeX) → ผลลัพธ์ .txt*
 
 ## คำถามที่พบบ่อย

@@ -236,5 +236,3 @@ We’ve covered everything you need to **save Word as PDF** using Aspose.Words, 
 Give it a try, experiment with the optional settings, and soon you’ll be converting Word documents to accessible PDFs at scale—no manual steps required. If you hit a snag, review the FAQ above or check the Aspose.Words documentation; the library is well‑maintained and includes plenty of samples.
 
 Happy coding, and may your PDFs always be accessible! 🚀
-
-![save word as pdf example](https://example.com/images/save-word-as-pdf.png "Screenshot showing a DOCX converted to an accessible PDF")

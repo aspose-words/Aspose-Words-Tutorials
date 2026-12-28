@@ -211,5 +211,3 @@ Du har nu en solid, end‑to‑end‑lösning som **convert docx to txt**, **how
 Redo för nästa utmaning? Försök att mata den genererade `.txt`‑filen i en statisk webbplatsgenerator, eller skicka den direkt till en LaTeX‑kompilator för automatiserad rapportgenerering. Möjligheterna är oändliga, och koden du just lärt dig skalar bra.
 
 Om du stöter på problem eller har idéer för vidare förbättringar, lämna en kommentar nedan. Lycka till med kodandet!
-
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")

@@ -207,8 +207,6 @@ Bu uzantıların her biri aynı temel kavramlar üzerine inşa edilir: **şekle 
 
 ### Görsel Önizleme *(isteğe bağlı)*
 
-![Python’da gölgeyle dikdörtgen şekil oluşturma](https://example.com/rectangle-shadow.png "Python’da gölgeyle dikdörtgen şekil oluşturma")
-
 *Ekran görüntüsü, hafif mavi bir dikdörtgen ve ince bir dış gölge ile son PDF çıktısını gösterir.*
 
 ## Sonuç

@@ -203,8 +203,6 @@ Cela affiche des avertissements tels que « Failed to load image part X – sk
 
 Voici un diagramme simple qui visualise le processus de récupération.  
 
-![diagramme du flux de récupération de docx corrompu](https://example.com/images/recover-corrupted-docx.png "Diagramme montrant les étapes pour récupérer un docx corrompu")
-
 *Texte alternatif :* **diagramme du flux de récupération de docx** illustrant les options de chargement, le mode de récupération et les étapes de validation.
 
 ---

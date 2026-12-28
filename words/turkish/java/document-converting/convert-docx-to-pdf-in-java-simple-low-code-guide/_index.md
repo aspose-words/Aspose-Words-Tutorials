@@ -40,8 +40,6 @@ Bu öğreticide, kütüphaneyi kurmaktan sonucun doğrulanmasına kadar bir Word
 
 ---
 
-![DOCX’i PDF’e dönüştürme sürecini gösteren iş akışı diyagramı](https://example.com/convert-docx-to-pdf-workflow.png "docx’i pdf’e dönüştürme iş akışı")
-
 *Yukarıdaki diyagram, bir DOCX dosyasından PDF çıktısına tek adımlı dönüşümü görselleştirir.*
 
 ## Adım 1 – Aspose.Words Düşük‑Kod Kütüphanesini Kurun

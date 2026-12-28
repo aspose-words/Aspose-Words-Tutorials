@@ -192,8 +192,6 @@ Możesz dodać kształt bezpośrednio do `Run` lub `Story`. Dla precyzyjniejszeg
 
 ## Wynik wizualny
 
-![Kształt prostokąta z szarym cieniem w dokumencie Word – przykład add shadow word](https://example.com/placeholder-image.png "przykład add shadow word")
-
 *Tekst alternatywny obrazu zawiera drugorzędne słowo kluczowe **add shadow word**, aby spełnić wymagania SEO.*
 
 ## Zakończenie

@@ -194,8 +194,6 @@ Otevřete `GroupedShapes.docx` v Microsoft Word:
 - Výběrem kterékoli z tvarů se zvýrazní oba, což potvrzuje, že patří do stejné skupiny.  
 - Skupinu lze táhnout, měnit její velikost nebo formátovat jako jeden objekt.
 
-![Diagram of grouped rectangle and ellipse inside a Word document](https://example.com/grouped-shapes.png){: .center-image alt="Diagram seskupeného obdélníku a elipsy uvnitř dokumentu Word"}
-
 *Snímek obrazovky ilustruje finální seskupené tvary.*
 
 ---

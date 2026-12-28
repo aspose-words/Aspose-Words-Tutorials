@@ -42,8 +42,6 @@ url: /ar/net/working-with-fonts/c-load-word-document-detect-handle-missing-fonts
 
 هل أنت مستعد؟ لنبدأ.
 
-![c# load word document missing fonts detection](https://example.com/placeholder.png "c# load word document – اكتشاف الخطوط المفقودة")
-
 ## الخطوة 1: إعداد LoadOptions لتحذيرات استبدال الخطوط
 
 عند **c# load word document**، يستخدم Aspose.Words محرك إعدادات الخطوط الداخلي. بشكل افتراضي، يقوم باستبدال الخطوط المفقودة بصمت، مما قد يخفي المشكلات. لجعل المحرك يتحدث، نقوم بإنشاء كائن `LoadOptions` وربطه بكائن `FontSettings`.

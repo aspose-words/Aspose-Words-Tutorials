@@ -227,5 +227,3 @@ Sie haben nun ein solides, produktionsreifes Rezept für **docx als Markdown spe
 Nächste Schritte? Versuchen Sie, das erzeugte Markdown in einen Static‑Site‑Generator wie Hugo oder MkDocs zu speisen, experimentieren Sie mit benutzerdefinierten Stilzuweisungen oder verarbeiten Sie einen gesamten Dokumentationsordner stapelweise. Wenn Sie mit PDFs arbeiten, kann dieselbe Aspose.Words‑API auch nach PDF, HTML oder sogar Klartext exportieren – einfach die `SaveOptions`‑Klasse austauschen.
 
 Viel Spaß beim Konvertieren und hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen! 🚀
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

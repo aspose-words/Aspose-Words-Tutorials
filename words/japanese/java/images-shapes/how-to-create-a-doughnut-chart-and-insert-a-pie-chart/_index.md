@@ -161,8 +161,6 @@ public class DoughnutAndPieDemo {
 
 ---
 
-![Java code creating a doughnut chart and inserting a pie chart](https://example.com/images/doughnut-pie-java.png "create doughnut chart example in Java")
-
 *画像は、両方のチャートが横並びに配置された最終的なワークブックレイアウトを示しています。*
 
 ---

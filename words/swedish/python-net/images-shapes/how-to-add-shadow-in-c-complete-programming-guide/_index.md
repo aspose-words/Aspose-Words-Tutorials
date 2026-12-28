@@ -42,8 +42,6 @@ Om du någonsin har stirrat på en platt rektangel och tänkt “det här skulle
 
 Det är allt—inga extra bibliotek, ingen magi. Låt oss dyka in.
 
-![Exempel på en form med en mjuk svart skugga – hur man lägger till skugga](https://example.com/placeholder-shadow.png "exempel på hur man lägger till skugga")
-
 ## Steg 1: Ställ in projektet och importera namnrymder
 
 Först, skapa en ny konsolapp (eller något C#-projekt) och lägg till Aspose.Words NuGet-paketet:

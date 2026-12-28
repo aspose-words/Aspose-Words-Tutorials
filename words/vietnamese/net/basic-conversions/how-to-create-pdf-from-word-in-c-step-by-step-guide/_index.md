@@ -51,8 +51,6 @@ dotnet add package Aspose.Words
 
 Dòng lệnh ngắn gọn này sẽ tải về phiên bản ổn định mới nhất (tính đến tháng 3 2026, phiên bản 23.12).  
 
-![How to create PDF example](https://example.com/placeholder-image.png "how to create pdf example")
-
 *Alt text: “ví dụ tạo pdf”*  
 
 *(Hình ảnh chỉ là placeholder – thay bằng ảnh chụp màn hình của bạn nếu đăng tải.)*

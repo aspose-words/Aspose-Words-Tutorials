@@ -231,5 +231,3 @@ Ahora sabes **cómo exportar markdown** desde un archivo Word, **convertir docx 
 ¡Feliz codificación, y que tu documentación siempre permanezca limpia y rica en imágenes!  
 
 ---  
-
-![Diagrama que ilustra cómo exportar markdown desde Word – el flujo de DOCX a Markdown con imágenes en una sub‑carpeta](https://example.com/placeholder.png "diagrama de cómo exportar markdown")

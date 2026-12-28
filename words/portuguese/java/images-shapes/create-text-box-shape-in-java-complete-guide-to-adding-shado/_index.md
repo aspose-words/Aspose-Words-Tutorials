@@ -82,8 +82,6 @@ Neste tutorial vamos percorrer todo o processo — desde a criação da forma at
 
 ---
 
-![Java code creating text box shape with shadow](https://example.com/images/shadow-textbox-java.png "Código Java criando forma de caixa de texto com sombra")
-
 *(Texto alternativo da imagem: “Código Java criando forma de caixa de texto com sombra” – inclui palavra‑chave principal)*
 
 ## Etapa 1: Configure seu Projeto e Importe as Dependências

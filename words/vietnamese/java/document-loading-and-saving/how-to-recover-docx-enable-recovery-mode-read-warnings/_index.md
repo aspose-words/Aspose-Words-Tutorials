@@ -42,8 +42,6 @@ Không cần công cụ xây dựng phức tạp hay dịch vụ bên ngoài—c
 
 Đó là tất cả. Nếu bạn đã có những thứ trên, hãy bắt đầu.
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="Minh hoạ cách khôi phục docx"}
-
 ## Cách khôi phục DOCX – Tổng quan từng bước
 
 Dưới đây là lộ trình cấp cao trước khi chúng ta bắt tay vào thực hiện:

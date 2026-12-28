@@ -251,7 +251,6 @@ Teraz wiesz **jak zapisać dokument Word jako PDF** z plików DOCX przy użyciu 
 
 Następnie możesz chcieć zbadać **save word as pdf** z własnymi czcionkami lub zagłębić się w **export docx to pdf** zachowując hiperłącza. W każdym przypadku schemat pozostaje ten sam: załaduj, skonfiguruj, zapisz. Szczęśliwego kodowania i niech Twoje PDFy zawsze będą dostępne!
 
-![przykład tworzenia dostępnego pdf](https://example.com/accessible-pdf.png "przykład tworzenia dostępnego pdf")
 [przykład tworzenia dostępnego pdf](https://example.com/accessible-pdf.png "przykład tworzenia dostępnego pdf")
 
 ## Najczęściej zadawane pytania

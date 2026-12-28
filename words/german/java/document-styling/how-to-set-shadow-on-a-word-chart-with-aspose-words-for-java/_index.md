@@ -177,8 +177,6 @@ Das Ausführen des Programms erzeugt `output.docx`, wobei das erste Diagramm nun
 * Ein dünner grauer Rand umgibt das Diagramm.
 * Wenn Sie den Explosions‑Schritt hinzugefügt haben, sind die Slices leicht getrennt.
 
-![Word chart with shadow and gray border](https://example.com/placeholder-image.png){alt="Word‑Diagramm mit Schatten und grauem Rand"}
-
 ## Häufige Fragen und Sonderfall‑Behandlung
 
 ### Was, wenn das Dokument mehrere Diagramme enthält?

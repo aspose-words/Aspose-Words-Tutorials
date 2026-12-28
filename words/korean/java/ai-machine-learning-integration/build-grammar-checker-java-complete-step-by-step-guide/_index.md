@@ -55,7 +55,6 @@ Java 기본 문법에 익숙하다면 바로 시작할 수 있습니다.
 ---
 
 ## Diagram of the Workflow
-![Diagram showing build grammar checker java workflow – loading a Word document, passing text to a custom model provider, and reporting grammar issues](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

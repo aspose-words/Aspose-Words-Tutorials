@@ -125,8 +125,6 @@ document.save("YOUR_DIRECTORY/output.pdf", pdf_options)
 * `output.md` – ملف Markdown نظيف مع الحفاظ على الفقرات الفارغة ومعادلات LaTeX.  
 * `output.pdf` – PDF قابل للوصول يلتزم بـ PDF/UA ويحتوي على أشكال عائمة مُعلمة بشكل صحيح.
 
-![معاينة المستند المستعاد تُظهر الفقرات الفارغة المحفوظة ومعادلات LaTeX](https://example.com/recovered-doc-preview.png "معاينة المستند المستعاد")
-
 ## البرنامج الكامل الذي يمكنك نسخه ولصقه
 
 فيما يلي البرنامج الكامل القابل للتنفيذ. احفظه باسم `recover_docx.py` وشغّله باستخدام `python recover_docx.py`.

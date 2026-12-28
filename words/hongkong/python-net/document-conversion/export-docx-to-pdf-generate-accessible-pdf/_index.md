@@ -78,8 +78,6 @@ pdf_opts.pdf_a1a_compliance = aw.saving.PdfA1ACompliance.PDF_A_1A
 
 *為何重要：* `pdf_a1a_compliance` 旗標會觸發產生已標記的 PDF。標記定義邏輯閱讀順序、將標題對應至大綱層級，並將替代文字與圖片關聯——這是 word to pdf 可存取性的核心需求。
 
-![匯出 docx 為 pdf 並確保可存取性](https://example.com/images/export-docx-to-pdf.png){.align-center width=600 alt="匯出 docx 為 pdf 並確保可存取性"}
-
 ## 將文件儲存為可存取的 PDF
 
 設定好選項後，即可儲存文件。產生的檔案將符合 PDF/A‑1a 標準，同時滿足 PDF/A 與 PDF/UA 規範。

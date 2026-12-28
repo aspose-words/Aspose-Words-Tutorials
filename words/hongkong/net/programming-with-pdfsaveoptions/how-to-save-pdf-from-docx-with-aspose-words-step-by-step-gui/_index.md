@@ -182,5 +182,3 @@ class Program
 準備好接受下一個挑戰了嗎？可嘗試使用 `document.Save("output.html")` 匯出至其他格式（例如 HTML、EPUB），或實驗 PDF/A 合規以進行長期保存。相同的原則——載入、設定選項、儲存——適用於所有情況。
 
 祝開發順利，願你的 PDF 永遠如你所預期的那樣完美呈現！
-
-![說明 DOCX 檔案載入、套用選項並產生 PDF 的流程圖 – 如何儲存 PDF](https://example.com/images/how-to-save-pdf-diagram.png "如何儲存 PDF 圖示")

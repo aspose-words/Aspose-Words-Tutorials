@@ -30,8 +30,6 @@ url: /zh-hant/java/document-conversion-and-export/save-document-as-txt-convert-d
 
 > **快速預覽：** 我們將載入 `.docx`，指示 Aspose 將 Office Math 匯出為 LaTeX，並將結果寫入 `.txt` 檔案——僅需三行簡潔程式碼。
 
-![將文件另存為 txt 工作流程圖](https://example.com/placeholder-image.png "說明將文件另存為 txt 流程的圖示")
-
 *Alt text: 將文件另存為 txt 工作流程圖，顯示載入、選項設定與儲存步驟。*
 
 ## 需要的條件

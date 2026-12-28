@@ -177,8 +177,6 @@ Open `output.docx` in Microsoft Word:
 * Een dunne grijze rand omringt het diagram.
 * Als je de explode‑stap hebt toegevoegd, zijn de segmenten licht gescheiden.
 
-![Word-diagram met schaduw en grijze rand](https://example.com/placeholder-image.png){alt="Word-diagram met schaduw en grijze rand"}
-
 ## Veelgestelde vragen en edge‑case handling
 
 ### Wat als het document meerdere diagrammen bevat?

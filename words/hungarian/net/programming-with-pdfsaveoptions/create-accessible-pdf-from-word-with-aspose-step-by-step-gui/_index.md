@@ -40,8 +40,6 @@ A jó hír, hogy az Aspose.Words ezt gyerekjátékká teszi. Ebben az útmutató
 
 > **Előfeltételek:** .NET 6+ (vagy .NET Framework 4.7.2+), Visual Studio 2022 vagy bármely C# IDE, valamint egy Aspose.Words licenc (az ingyenes próba a teszteléshez megfelelő).
 
-![Create accessible PDF example](https://example.com/create-accessible-pdf.png "Screenshot showing a successfully generated accessible PDF")
-
 ## 1. lépés: Aspose.Words telepítése .NET-hez
 
 Mielőtt a kódba merülnénk, szükségünk van magára a könyvtárra.

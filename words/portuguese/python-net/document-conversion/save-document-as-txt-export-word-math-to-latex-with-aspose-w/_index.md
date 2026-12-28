@@ -189,6 +189,4 @@ Tem mais perguntas sobre *como exportar matemática* de outros formatos, ou prec
 
 ---
 
-![Salvando um documento Word como arquivo TXT com exportação de matemática LaTeX](https://example.com/images/save-doc-txt-latex.png "Imagem mostrando o arquivo output.txt com equações LaTeX após a conversão – salvar documento como txt")
-
 ---

@@ -71,8 +71,6 @@ AI クライアントと DOCX パーサー以外に追加の NuGet パッケー�
 
 ---
 
-![Diagram illustrating how to create custom AI model, load a DOCX file, run grammar check and view results](https://example.com/ai-grammar-workflow.png "Create custom AI model workflow diagram")
-
 *Alt text: カスタム AI モデルを作成し、Word 文書で文法チェックを実行する流れを示す図。*
 
 ---

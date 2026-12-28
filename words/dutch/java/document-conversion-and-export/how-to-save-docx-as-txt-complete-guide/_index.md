@@ -248,6 +248,4 @@ Klaar voor de volgende stap? Probeer deze routine te koppelen aan een bestands�
 
 ---
 
-![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
-
 *Afbeeldings‑alt‑tekst:* **Diagram dat laat zien hoe je docx opslaat als txt met Aspose.Words, waarbij elke stap van het laden van het document tot het exporteren van wiskunde als MathML wordt benadrukt.**

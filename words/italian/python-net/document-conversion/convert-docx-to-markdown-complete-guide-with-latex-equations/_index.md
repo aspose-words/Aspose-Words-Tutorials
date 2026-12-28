@@ -219,8 +219,6 @@ Questo snippet dimostra quanto sia facile **convertire word con equazioni** in m
 
 ## Panoramica visiva
 
-![Diagramma del flusso di conversione da DOCX a Markdown con esportazione delle equazioni Word in LaTeX](https://example.com/convert-docx-to-md.png "converti docx in markdown")
-
 *Testo alternativo:* *Diagramma che illustra il processo di conversione di un file DOCX in Markdown con esportazione delle equazioni Word in LaTeX.*
 
 ## Conclusione

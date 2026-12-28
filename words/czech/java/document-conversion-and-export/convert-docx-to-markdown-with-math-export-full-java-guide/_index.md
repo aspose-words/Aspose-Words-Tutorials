@@ -117,8 +117,6 @@ implementation 'com.aspose:aspose-words:23.10'
 
 Nyní, když je základ připraven, projděme proces konverze krok za krokem.
 
-![Příklad převodu DOCX do Markdown](https://example.com/convert-docx-to-markdown.png "převod docx do markdown")
-
 *Text obrázku: “příklad převodu docx do markdown ukazující před a po”*
 
 ## Jak bezpečně načíst soubor DOCX?

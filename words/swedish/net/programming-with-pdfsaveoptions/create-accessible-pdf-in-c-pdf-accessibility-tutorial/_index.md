@@ -46,8 +46,6 @@ Ingen tidigare erfarenhet av PDF-tillgänglighet krävs; bara en fungerande C#-m
 
 Om någon av dessa saknas, pausa nu och skaffa dem—annars får du kompileringsfel senare.
 
-![Create accessible PDF example](https://example.com/images/create-accessible-pdf.png "Create accessible PDF example")
-
 > *Proffstips:* Gratisprovversionen av Aspose.PDF inkluderar full funktionalitet, så du kan testa hela arbetsflödet innan du köper en licens.
 
 ## Steg 1 – Installera Aspose.PDF via NuGet

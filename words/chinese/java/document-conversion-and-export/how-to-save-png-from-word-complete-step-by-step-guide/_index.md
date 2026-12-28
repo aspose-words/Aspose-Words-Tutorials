@@ -143,8 +143,6 @@ document.save("YOUR_DIRECTORY/Pages.png", saveOptions);
 
 打开这些文件，你会看到与原始 Word 格式完全一致的清晰、无损 PNG——表格对齐、字体渲染正确，图像保持原始分辨率。
 
-![如何保存 png 示例输出](https://example.com/assets/png-output.png "如何保存 png 示例输出")
-
 *Alt text: 如何保存 png 示例输出*
 
 ## 完整可运行示例

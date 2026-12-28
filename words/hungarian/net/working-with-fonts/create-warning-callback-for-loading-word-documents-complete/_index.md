@@ -256,5 +256,3 @@ Most **létrehoztunk egy figyelmeztető visszahívást**, amely megbízhatóan *
 Következő lépések? Próbáld megcserélni a `FontWarningHandler`-t egy adatbázisba író naplózóval, vagy kísérletezz **betűtípus helyettesítési szabályokkal**, hogy a konkrét hiányzó betűtípusokat márka‑jóváhagyott alternatívákra térképezd. Emellett felfedezheted a **dinamikus betűtípus betöltést** felhő tárolóból, ha az alkalmazásod konténerizált környezetben fut.
 
 Van kérdésed egy adott széljeggyel kapcsolatban – például OpenType funkciók kezelése vagy titkosított DOCX fájlok kezelése? Hagyj egy megjegyzést alább, és jó kódolást!  
-
-![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")

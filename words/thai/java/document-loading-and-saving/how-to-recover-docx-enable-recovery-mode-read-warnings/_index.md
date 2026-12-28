@@ -42,8 +42,6 @@ url: /th/java/document-loading-and-saving/how-to-recover-docx-enable-recovery-mo
 
 แค่นั้นเอง หากคุณมีทั้งหมดแล้ว ไปต่อกันเลย
 
-![แผนภาพการทำงานของกระบวนการกู้คืนสำหรับไฟล์ DOCX](https://example.com/recovery-diagram.png){: .img-responsive alt="ภาพแสดงวิธีกู้คืน docx"}
-
 ## วิธีกู้คืน DOCX – ภาพรวมขั้นตอนโดยละเอียด
 
 ต่อไปนี้คือแผนภาพระดับสูงก่อนที่เราจะลงมือทำจริง:

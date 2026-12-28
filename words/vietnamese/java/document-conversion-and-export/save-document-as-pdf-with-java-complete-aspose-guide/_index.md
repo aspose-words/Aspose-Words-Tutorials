@@ -202,5 +202,3 @@ Chúng tôi vừa cho bạn thấy cách **save document as pdf** bằng Aspose.
 Tiếp theo, bạn có thể khám phá các tính năng **aspose convert docx pdf** như tuân thủ PDF/A, chữ ký số, hoặc chuyển đổi nhiều tài liệu đồng thời. Thư viện này rất phong phú—hãy thử nghiệm các tùy chọn khác để tìm ra giải pháp phù hợp với quy trình làm việc của bạn.
 
 Có kịch bản chuyển đổi khó khăn hoặc lỗi không thể khắc phục? Hãy để lại bình luận, chúng ta cùng nhau giải quyết. Chúc lập trình vui vẻ, và tận hưởng các PDF mới của bạn!  
-
-![sơ đồ quy trình lưu tài liệu dưới dạng pdf](https://example.com/images/save-document-as-pdf.png "quy trình lưu tài liệu dưới dạng pdf")

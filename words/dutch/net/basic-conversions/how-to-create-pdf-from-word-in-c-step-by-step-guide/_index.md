@@ -52,8 +52,6 @@ dotnet add package Aspose.Words
 
 Die één‑regel haalt de nieuwste stabiele versie op (vanaf maart 2026, versie 23.12).  
 
-![Voorbeeld van PDF maken](https://example.com/placeholder-image.png "voorbeeld van pdf maken")
-
 *Alt‑tekst: “voorbeeld van pdf maken”*  
 
 *(De afbeelding is slechts een placeholder – vervang door je eigen screenshot als je publiceert.)*

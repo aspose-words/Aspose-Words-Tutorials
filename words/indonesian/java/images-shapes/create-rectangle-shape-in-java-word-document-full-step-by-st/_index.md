@@ -219,8 +219,6 @@ Cukup ganti `java.awt.Color.GRAY` dengan `java.awt.Color` apa pun yang Anda ingi
 
 ## Ilustrasi Gambar
 
-![buat bentuk persegi panjang di dokumen Word Java](https://example.com/images/rectangle-shadow.png)
-
 *Teks alt:* **create rectangle shape** ilustrasi yang menunjukkan persegi panjang sian dengan bayangan jatuh abu-abu dalam dokumen Word.
 
 ---

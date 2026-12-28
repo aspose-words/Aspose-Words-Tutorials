@@ -33,8 +33,6 @@ Dalam tutorial ini kami akan membimbing Anda melalui contoh praktis yang memuat 
 
 > **Pro tip:** Jika Anda hanya perlu menandai masalah dan tidak peduli dengan tampilan visual “track changes”, Anda dapat melewati langkah revisi dan cukup membaca koleksi `GrammarSuggestion`. Namun kebanyakan dari kami menyukai umpan balik seperti Word—jadi kami akan membahasnya.
 
-![Cara memeriksa tata bahasa dalam dokumen Word dengan perubahan yang dilacak](https://example.com/grammar-check-diagram.png "Diagram yang menunjukkan alur kerja pemeriksaan tata bahasa – cara memeriksa tata bahasa dalam dokumen Word")
-
 ---
 
 ## Apa yang Anda Butuhkan

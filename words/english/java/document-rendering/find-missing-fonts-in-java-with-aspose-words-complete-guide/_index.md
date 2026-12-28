@@ -70,8 +70,6 @@ Before we dive in, make sure you have:
 
 That’s all. No extra libraries, no complex configuration, just plain Java and Aspose.
 
-![Find missing fonts diagram](https://example.com/find-missing-fonts.png "Find missing fonts diagram")
-
 *The image above illustrates the flow: load → diagnostics → warnings → output.*
 
 ## Step 1: Prepare LoadOptions and Specify the Document Format

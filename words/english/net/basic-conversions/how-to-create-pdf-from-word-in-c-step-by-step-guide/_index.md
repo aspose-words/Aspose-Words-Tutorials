@@ -50,8 +50,6 @@ dotnet add package Aspose.Words
 
 That one‑liner pulls in the latest stable version (as of March 2026, version 23.12).  
 
-![How to create PDF example](https://example.com/placeholder-image.png "how to create pdf example")
-
 *Alt text: “how to create pdf example”*  
 
 *(The image is just a placeholder – replace with your own screenshot if you publish.)*

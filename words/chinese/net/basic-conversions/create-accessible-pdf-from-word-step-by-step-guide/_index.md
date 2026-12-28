@@ -157,8 +157,6 @@ namespace AccessiblePdfDemo
 
 **运行程序** 会打印几行状态信息，并生成 `output.pdf`。在任何支持可访问性检查的 PDF 阅读器中打开它，你会看到文档已正确打标签。
 
-![创建可访问 PDF 示例](https://example.com/images/accessible-pdf.png "显示使用 Aspose.Words 创建的带标签 PDF 的截图 – create accessible pdf")
-
 ## 边缘情况与常见问题  
 
 ### 如果我的 DOCX 没有图像的 alt 文本怎么办？

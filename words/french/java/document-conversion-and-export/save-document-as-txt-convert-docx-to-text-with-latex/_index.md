@@ -34,8 +34,6 @@ Dans ce tutoriel, nous passerons en revue les étapes exactes pour **convertir d
 
 ---
 
-![flux de travail d'enregistrement du document au format txt](https://example.com/placeholder-image.png "Diagramme illustrant le processus d'enregistrement du document au format txt")
-
 *Texte alternatif : diagramme du flux de travail d'enregistrement du document au format txt montrant le chargement, la configuration des options et les étapes d’enregistrement.*
 
 ## Ce dont vous aurez besoin

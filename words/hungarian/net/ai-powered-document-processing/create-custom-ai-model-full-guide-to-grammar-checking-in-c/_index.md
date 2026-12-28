@@ -73,8 +73,6 @@ Ebben az útmutatóban egy könnyű, ön‑hostolt megoldáson keresztül vezet�
 
 Nem szükséges további NuGet csomag az AI kliens és a DOCX parser mellett; az útmutató pontosan megmutatja, mely `using` direktívákra van szükség.
 
-![Diagram illustrating how to create custom AI model, load a DOCX file, run grammar check and view results](https://example.com/ai-grammar-workflow.png "Create custom AI model workflow diagram")
-
 *Alt text: Diagram mutatja, hogyan hozhatsz létre egy egyedi AI modellt és futtathatsz nyelvtani ellenőrzést egy Word dokumentumon.*
 
 ---

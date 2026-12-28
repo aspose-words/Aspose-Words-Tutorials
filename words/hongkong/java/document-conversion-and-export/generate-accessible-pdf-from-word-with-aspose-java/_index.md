@@ -160,8 +160,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## Visual Overview  
 
-![產生可存取的 PDF 範例](https://example.com/images/accessible-pdf.png "產生可存取的 PDF 範例")
-
 *此螢幕截圖顯示成功轉換後 Acrobat 中的 Tags 面板。*
 
 ## Wrap‑Up  

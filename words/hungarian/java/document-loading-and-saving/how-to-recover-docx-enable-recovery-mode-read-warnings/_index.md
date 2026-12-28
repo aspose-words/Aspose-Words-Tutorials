@@ -46,8 +46,6 @@ Nincs szükség bonyolult build eszközökre vagy külső szolgáltatásokra –
 
 Ennyi. Ha már megvannak ezek az elemek, vágjunk bele.
 
-![Diagram of recovery workflow for a DOCX file](https://example.com/recovery-diagram.png){: .img-responsive alt="Hogyan állítsuk helyre a docx illusztráció"}
-
 ## Hogyan állítsuk helyre a DOCX – Lépésről‑lépésre áttekintés
 
 Az alábbiakban a magas szintű ütemterv, mielőtt belevágunk:

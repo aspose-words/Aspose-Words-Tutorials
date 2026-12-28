@@ -225,8 +225,6 @@ Après avoir ajusté le `WrapType`, exécutez le même appel `doc.Save`. Cela vo
 
 ## Vue d’ensemble visuelle  
 
-![Diagramme du processus d’enregistrement du document au format PDF montrant les étapes charger → configurer → enregistrer](https://example.com/flowchart.png "Diagramme du processus d’enregistrement du document au format PDF")
-
 *Texte alternatif :* **Diagramme du processus d’enregistrement du document au format PDF** – illustre le processus en trois étapes de chargement d’un DOCX, de configuration de l’exportation en ligne et d’enregistrement en PDF.
 
 ---

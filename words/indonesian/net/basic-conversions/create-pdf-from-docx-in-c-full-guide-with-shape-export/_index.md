@@ -42,8 +42,6 @@ Sebelum kita mulai, pastikan Anda memiliki hal‑hal berikut:
 
 Tidak ada alat pihak ketiga tambahan yang diperlukan; Aspose.Words menangani semua proses berat secara internal.
 
-![Contoh Membuat PDF dari DOCX menampilkan bentuk yang diekspor](https://example.com/images/create-pdf-from-docx.png "Contoh Membuat PDF dari DOCX menampilkan bentuk yang diekspor")
-
 ## Membuat PDF dari DOCX – Langkah 1: Muat Dokumen Sumber
 
 Hal pertama yang kita lakukan adalah memuat file Word ke dalam objek `Aspose.Words.Document`. Anggap ini seperti membuka file di memori sehingga kita dapat memanipulasinya.

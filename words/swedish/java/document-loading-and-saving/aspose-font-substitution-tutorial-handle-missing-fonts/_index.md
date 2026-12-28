@@ -41,8 +41,6 @@ I den här guiden går vi igenom ett komplett, färdigt‑att‑köra Java‑exe
 
 ---
 
-![Aspose font substitution tutorial diagram](https://example.com/images/font-substitution-diagram.png "Aspose font substitution tutorial diagram")
-
 ## Steg 1 – Definiera en varnings‑callback för att fånga substitutioner  
 
 Det första Aspose.Words gör när den inte kan hitta ett begärt teckensnitt är att avfyra en `WarningInfo`‑händelse. Genom att implementera `IWarningCallback` kan du logga, visa eller till och med avbryta inläsningen om du föredrar.

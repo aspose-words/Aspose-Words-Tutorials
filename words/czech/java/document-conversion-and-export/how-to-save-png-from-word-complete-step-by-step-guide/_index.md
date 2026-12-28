@@ -143,8 +143,6 @@ Pokud jste použili nastavení jedna stránka na obrázek, Aspose automaticky p�
 
 Když otevřete kterýkoli z těchto souborů, uvidíte ostré, bezztrátové PNG, které odpovídají původnímu formátování Wordu – tabulky zůstávají zarovnané, písma se vykreslují správně a obrázky zachovávají původní rozlišení.
 
-![příklad výstupu jak uložit png](https://example.com/assets/png-output.png "příklad výstupu jak uložit png")
-
 *Alt text: příklad výstupu jak uložit png*
 
 ## Kompletní funkční příklad

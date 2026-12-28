@@ -155,8 +155,6 @@ namespace AccessiblePdfDemo
 
 **Spuštění programu** vypíše několik stavových řádků a vytvoří `output.pdf`. Otevřete jej v libovolném PDF čtečce, která podporuje kontrolu přístupnosti, a uvidíte, že dokument je správně označen.
 
-![Create accessible PDF example](https://example.com/images/accessible-pdf.png "Screenshot showing a tagged PDF created with Aspose.Words – create accessible pdf")
-
 ## Okrajové případy a časté otázky  
 
 ### Co když můj DOCX nemá alternativní text pro obrázky?  

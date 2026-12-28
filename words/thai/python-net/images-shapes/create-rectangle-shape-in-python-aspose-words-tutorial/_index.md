@@ -209,8 +209,6 @@ print(f"Document saved to {output_path}")
 
 ### ตัวอย่างภาพ *(optional)*
 
-![Create rectangle shape with shadow in Python](https://example.com/rectangle-shadow.png "Create rectangle shape with shadow in Python")
-
 *ภาพหน้าจอแสดงผล PDF สุดท้ายที่มีสี่เหลี่ยมสีฟ้าอ่อนและเงาแบบ outer ที่อ่อนโยน*
 
 ---

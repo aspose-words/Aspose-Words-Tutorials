@@ -211,5 +211,3 @@ Ahora sabes **cómo exportar latex** desde un archivo Word mediante **convertir 
 ¿Listo para el próximo desafío? Prueba **guardar docx como txt** para documentos multilingües, o explora convertir esos fragmentos LaTeX en PDFs con una herramienta como `pdflatex`. El cielo es el límite cuando combinas Aspose.Words con un flujo de trabajo sólido de LaTeX.
 
 ---
-
-![Diagrama que muestra el flujo: DOCX → Aspose.Words → TXT con ecuaciones LaTeX](https://example.com/flow-diagram.png "diagrama de flujo de cómo exportar latex")

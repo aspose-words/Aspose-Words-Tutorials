@@ -231,8 +231,6 @@ Each of these topics builds on the foundation you’ve just created, helping you
 
 ---
 
-![Make PDF accessible example](https://example.com/images/make-pdf-accessible.png "Make PDF accessible using Aspose.Words")
-
 *Image shows the structure tree panel in Adobe Acrobat after running the script.*
 
 ---

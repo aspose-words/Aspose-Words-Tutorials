@@ -132,8 +132,6 @@ print(f"Document saved to {output_path}")
 
 When you open *ShadowShape.docx*, you will see a blank page containing a rectangle with a soft, semi‑transparent shadow offset by 5 pt in both directions.
 
-![Result of create blank word document with a shape featuring a shadow effect](https://example.com/placeholder-image.png){: .center-image alt="Result of create blank word document with a shape featuring a shadow effect"}
-
 *The image above shows the final output: a rectangle shape with a visible shadow applied.*
 
 ## Full runnable example

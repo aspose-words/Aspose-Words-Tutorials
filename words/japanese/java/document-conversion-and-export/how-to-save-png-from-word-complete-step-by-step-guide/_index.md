@@ -141,8 +141,6 @@ document.save("YOUR_DIRECTORY/Pages.png", saveOptions);
 
 これらのファイルを開くと、元の Word の書式と一致した鮮明でロスレスな PNG が表示されます—テーブルは整列したまま、フォントは正しくレンダリングされ、画像は元の解像度を保持しています。
 
-![PNG 保存例の出力](https://example.com/assets/png-output.png "PNG 保存例の出力")
-
 *代替テキスト: PNG 保存例の出力*
 
 ## 完全動作例

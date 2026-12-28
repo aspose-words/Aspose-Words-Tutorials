@@ -129,8 +129,6 @@ Script tamamlandığında şunlara sahip olacaksınız:
 * `output.md` – boş paragraflar ve LaTeX denklemleri korunmuş temiz bir Markdown dosyası.  
 * `output.pdf` – PDF/UA uyumlu, erişilebilir bir PDF ve doğru etiketlenmiş yüzen şekiller içerir.
 
-![Kurtarılmış belge önizlemesi, korunmuş boş paragrafları ve LaTeX denklemlerini gösterir](https://example.com/recovered-doc-preview.png "Kurtarılmış belge önizlemesi")
-
 ## Full script you can copy‑paste
 
 Below is the complete, runnable program. Save it as `recover_docx.py` and execute `python recover_docx.py`.

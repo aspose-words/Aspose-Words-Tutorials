@@ -164,8 +164,6 @@ Infine, scrivi la cartella di lavoro su un file così potrai visualizzare i graf
 
 ---
 
-![Codice Java che crea un doughnut chart e inserisce un pie chart](https://example.com/images/doughnut-pie-java.png "esempio di creazione di doughnut chart in Java")
-
 *L'immagine illustra il layout finale della cartella di lavoro con entrambi i grafici affiancati.*
 
 ---

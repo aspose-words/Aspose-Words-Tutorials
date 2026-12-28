@@ -210,5 +210,3 @@ Aspose.Words 会以流的方式处理文件，因此内存占用保持在适度�
 准备好迎接下一个挑战了吗？尝试将生成的 `.txt` 输入静态站点生成器，或直接管道到 LaTeX 编译器以实现自动化报告生成。可能性无限，而您刚学到的代码也易于扩展。
 
 如果您遇到问题或有进一步改进的想法，请在下方留言。祝编码愉快！ 
-
-![convert docx to txt example](https://example.com/images/convert-docx-to-txt.png "convert docx to txt example")

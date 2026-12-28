@@ -37,8 +37,6 @@ Dalam tutorial ini kami akan menunjukkan **cara membuka file docx yang korup** m
 
 Itu saja—tanpa paket tambahan, tanpa trik yang rumit. Jika Anda sudah memiliki proyek .NET, cukup tambahkan paket NuGet Aspose.Words dan Anda siap meluncur.
 
-![Recover damaged word document illustration](https://example.com/images/recover-damaged-word-document.png "Recover damaged word document illustration")
-
 ## Memulihkan Dokumen Word Rusak – Langkah‑per‑Langkah
 
 Berikut kami uraikan prosesnya menjadi langkah‑langkah yang jelas dan mudah diikuti. Setiap langkah menyertakan cuplikan kode, penjelasan **mengapa** langkah tersebut penting, serta tip singkat untuk menghindari jebakan umum.

@@ -247,8 +247,6 @@ Oczywiście. Wystarczy dodać `Password = "yourPassword"` do `LoadOptions` przed
 
 ## Wizualny przegląd
 
-![Diagram przedstawiający przepływ konfiguracji opcji ładowania dokumentu](https://example.com/images/load-options-flow.png "Diagram przedstawiający przepływ konfiguracji opcji ładowania dokumentu")
-
 *Obraz ilustruje przepływ: callback → LoadOptions → konstruktor Document → obsługa ostrzeżeń.*
 
 ## Zakończenie

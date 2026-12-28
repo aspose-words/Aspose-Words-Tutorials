@@ -53,8 +53,6 @@ Se hai già un progetto Java, aggiungi semplicemente la coordinata Maven:
 
 Nessuna configurazione complessa oltre a questo—basta un semplice metodo `public static void main`.
 
-![create rectangle shape example](https://example.com/rectangle-shadow.png "crea una forma rettangolare con ombra in Word")
-
 *Testo alternativo immagine: esempio di forma rettangolare che mostra un rettangolo ciano con un’ombra grigia.*
 
 ## Passo 1 – Crea un nuovo documento Word

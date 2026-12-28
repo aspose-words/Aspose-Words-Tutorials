@@ -181,8 +181,6 @@ public class DocxToTxtConverter {
 
 > **Wynik:** `Math.txt` znajduje się w tym samym folderze i zawiera zarówno oryginalny tekst, jak i równania sformatowane w LaTeX.
 
-![Wynikowy plik txt po zapisaniu docx jako txt z równaniami LaTeX](https://example.com/images/math-txt-output.png "Wynikowy plik txt po zapisaniu docx jako txt z równaniami LaTeX")
-
 *Tekst alternatywny obrazu:* **Wynikowy plik txt po zapisaniu docx jako txt z równaniami LaTeX**
 
 ---

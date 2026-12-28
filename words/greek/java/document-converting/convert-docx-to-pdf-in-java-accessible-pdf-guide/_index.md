@@ -197,5 +197,3 @@ public class ConvertDocxToPdfAccessible {
 Θυμηθείτε, η δημιουργία προσβάσιμων PDF δεν είναι μια μοναδική εργασία· είναι μια συνήθεια που θα ενσωματώσετε σε κάθε pipeline εξαγωγής. Δοκιμάστε το, σπάστε μερικά PDF, και δείτε τον κώδικά σας να γίνεται πιο ενσωματωτικός.
 
 *Καλό προγραμματισμό, και κρατήστε αυτά τα PDF φιλικά για όλους!* 
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

@@ -219,8 +219,6 @@ for filename in os.listdir(source_dir):
 
 ## Οπτική Επισκόπηση
 
-![Convert docx to markdown flow diagram](https://example.com/convert-docx-to-md.png "convert docx to markdown")
-
 *Alt text:* *Διάγραμμα που απεικονίζει τη διαδικασία μετατροπής ενός αρχείου DOCX σε Markdown ενώ εξάγει τις εξισώσεις Word σε LaTeX.*
 
 ## Συμπέρασμα

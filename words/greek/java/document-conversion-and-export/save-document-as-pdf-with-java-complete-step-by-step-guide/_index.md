@@ -189,6 +189,4 @@ pdfOptions.setCompressionLevel(5); // balanced quality & size
 
 ---
 
-![Save document as PDF example](https://example.com/images/save-document-as-pdf.png "Illustration of a Word file being saved as PDF")
-
 ---

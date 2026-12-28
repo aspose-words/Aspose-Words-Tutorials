@@ -37,8 +37,6 @@ url: /zh/java/document-loading-and-saving/aspose-font-substitution-tutorial-hand
 
 ---
 
-![Aspose font substitution tutorial diagram](https://example.com/images/font-substitution-diagram.png "Aspose font substitution tutorial diagram")
-
 ## 第一步 – 定义 Warning Callback 以捕获替换  
 
 当 Aspose.Words 找不到请求的字体时，会触发 `WarningInfo` 事件。实现 `IWarningCallback` 后，你可以记录、显示，甚至在需要时中止加载。

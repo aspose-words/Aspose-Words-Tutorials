@@ -38,8 +38,6 @@ In diesem Tutorial zeigen wir Ihnen **wie man beschädigte docx‑Dateien** mit 
 
 Das ist alles – keine zusätzlichen Pakete, keine obskuren Hacks. Wenn Sie bereits ein .NET‑Projekt haben, fügen Sie einfach das Aspose.Words‑NuGet‑Paket hinzu und Sie können loslegen.
 
-![Beschädigtes Word‑Dokument wiederherstellen Illustration](https://example.com/images/recover-damaged-word-document.png "Beschädigtes Word‑Dokument wiederherstellen Illustration")
-
 ## Beschädigtes Word‑Dokument wiederherstellen – Schritt für Schritt
 
 Im Folgenden teilen wir den Prozess in klare, leicht verdauliche Schritte auf. Jeder Schritt enthält ein Code‑Snippet, eine Erklärung **warum** er wichtig ist, und einen kurzen Tipp, um häufige Fallstricke zu vermeiden.

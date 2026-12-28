@@ -187,8 +187,6 @@ Dit print waarschuwingen zoals “Failed to load image part X – skipped”, wa
 
 Hieronder staat een eenvoudige stroomdiagram die het herstelproces visualiseert.  
 
-![herstel corrupte docx workflow diagram](https://example.com/images/recover-corrupted-docx.png "Diagram dat de stappen toont om corrupte docx te herstellen")
-
 *Alt‑tekst:* **herstel corrupte docx** workflow‑diagram dat load‑opties, herstelmodus en validatiestappen illustreert.
 
 ## Volledig script – Eén‑klik herstel

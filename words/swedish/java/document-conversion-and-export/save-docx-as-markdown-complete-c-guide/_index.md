@@ -229,5 +229,3 @@ Nästa steg? Prova att mata in den genererade markdownen i en statisk‑sidgener
 Lycka till med konverteringen, och känn dig fri att lämna en kommentar om du stöter på några problem! 🚀
 
 ---
-
-![save docx as markdown example](https://example.com/images/save-docx-as-markdown.png)

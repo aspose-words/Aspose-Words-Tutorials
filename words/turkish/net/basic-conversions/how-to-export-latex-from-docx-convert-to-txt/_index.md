@@ -30,8 +30,6 @@ In this tutorial we’ll walk through a complete, ready‑to‑run C# example th
 
 > **Pro tip:** The same approach works with .NET 6+ and .NET Framework 4.7+. Just make sure you’ve referenced the latest Aspose.Words NuGet package.
 
-![DOCX'ten LaTeX Dışa Aktarma örneği](https://example.com/images/export-latex-docx.png "DOCX'ten LaTeX Dışa Aktarma")
-
 ## Öğrenecekleriniz
 
 - Load a *.docx* file programmatically.  

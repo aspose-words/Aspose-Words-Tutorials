@@ -131,8 +131,6 @@ print(f"PDF saved to {output_path}")
 
 Betik çalıştırıldıktan sonra, belirtilen dizinde `out.pdf` dosyasını bulmalısınız. PDF'i herhangi bir görüntüleyicide (Adobe Reader, Chrome vb.) açtığınızda, `shapes.docx` içindeki aynı içerik gösterilir; yüzen şekiller artık satır içi render edilmiştir.
 
-![PDF önizlemesi (save word as pdf sonrası)](https://example.com/images/pdf-preview.png){: .center-image alt="Aspose.Words kullanarak save word as pdf sonucunu gösteren ekran görüntüsü"}
-
 ## Yaygın uç durumları ele alma
 
 ### Büyük belgeler veya sınırlı bellek

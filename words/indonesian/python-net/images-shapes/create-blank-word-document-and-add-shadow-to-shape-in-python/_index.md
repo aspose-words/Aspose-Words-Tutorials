@@ -134,8 +134,6 @@ print(f"Document saved to {output_path}")
 
 Saat Anda membuka *ShadowShape.docx*, Anda akan melihat halaman kosong yang berisi persegi panjang dengan bayangan lembut, semi‑transparan yang bergeser 5 pt ke kedua arah.
 
-![Hasil pembuatan dokumen Word kosong dengan bentuk yang memiliki efek bayangan](https://example.com/placeholder-image.png){: .center-image alt="Hasil pembuatan dokumen Word kosong dengan bentuk yang memiliki efek bayangan"}
-
 *Gambar di atas menunjukkan output akhir: sebuah bentuk persegi panjang dengan bayangan yang terlihat.*
 
 ## Contoh lengkap yang dapat dijalankan

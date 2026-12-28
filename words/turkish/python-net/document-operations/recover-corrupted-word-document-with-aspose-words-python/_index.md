@@ -63,8 +63,6 @@ Bu öğreticide, Aspose.Words kütüphanesini kullanarak **bozuk docx dosyaları
 
 Hepsi bu—ekstra bağımlılık yok, karmaşık araçlar yok. Hazır mısınız? Hadi başlayalım.
 
-![recover corrupted word document](https://example.com/images/recover-corrupted-word-document.png)
-
 ## Bozuk Word Belgesini Kurtarma – Adım‑Adım Kılavuz
 
 ### 1. Aspose.Words for Python'ı Kurun

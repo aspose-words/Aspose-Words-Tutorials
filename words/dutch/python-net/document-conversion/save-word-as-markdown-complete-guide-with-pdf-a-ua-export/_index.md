@@ -46,8 +46,6 @@ Wat je aan het einde krijgt is een schoon `.md`‑bestand dat het originele `.
 
 Als je dat hebt, laten we beginnen.
 
-![Diagram of the conversion pipeline – save word as markdown, then convert to PDF/A‑UA](https://example.com/images/convert-pipeline.png "save word as markdown pipeline")
-
 ## Word opslaan als markdown – Stap‑voor‑stap
 
 ### Load DOCX with Recovery Mode

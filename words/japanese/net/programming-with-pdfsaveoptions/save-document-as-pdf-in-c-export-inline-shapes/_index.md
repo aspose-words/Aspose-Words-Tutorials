@@ -199,8 +199,6 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 ## ビジュアル概要  
 
-![Save document as PDF フローチャート（ロード → 設定 → 保存 手順）](https://example.com/flowchart.png "Save document as PDF フローチャート")
-
 *Alt text:* **Save document as PDF flowchart** – DOCX のロード、インラインエクスポートの設定、PDF への保存という3ステッププロセスを示しています。
 
 ## 結論  

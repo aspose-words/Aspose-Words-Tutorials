@@ -44,8 +44,6 @@ Bu öğreticide Aspose.Words for .NET kullanarak bir Word belgesini PDF'ye dön�
 
 Başka bir kütüphane gerekmez.
 
-![Word'ten PDF Oluşturma örneği](https://example.com/images/create-pdf-from-word.png "Aspose.Words kullanarak Word'ten PDF Oluşturma")
-
 ## Adım 1 – Kaynak Word Belgesini Yükleyin
 
 **docx'i pdf'e dönüştürmeden** önce Word dosyasını belleğe almanız gerekir. `Document` sınıfı tüm `.docx` dosyasını temsil eder ve içeriğine, stillerine ve düzenine tam erişim sağlar.

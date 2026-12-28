@@ -38,8 +38,6 @@ url: /th/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-wit
 
 > **Prerequisites:** .NET 6+ (หรือ .NET Framework 4.7.2+), Visual Studio 2022 หรือ IDE C# ใด ๆ, และลิขสิทธิ์ Aspose.Words (รุ่นทดลองฟรีใช้สำหรับทดสอบได้)
 
-![สร้าง PDF ที่เข้าถึงได้ ตัวอย่าง](https://example.com/create-accessible-pdf.png "ภาพหน้าจอแสดง PDF ที่สร้างสำเร็จและเข้าถึงได้")
-
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.Words สำหรับ .NET
 
 ก่อนที่เราจะลงมือเขียนโค้ด เราต้องมีไลบรารีนี้ก่อน

@@ -157,8 +157,6 @@ namespace AccessiblePdfDemo
 
 **프로그램 실행** 시 몇 줄의 상태 메시지가 출력되고 `output.pdf` 파일이 생성됩니다. 접근성 검사를 지원하는 PDF 리더에서 열어 보면 문서가 올바르게 태그 처리된 것을 확인할 수 있습니다.
 
-![접근 가능한 PDF 만들기 예시](https://example.com/images/accessible-pdf.png "Aspose.Words로 만든 태그가 있는 PDF를 보여주는 스크린샷 – 접근 가능한 PDF 만들기")
-
 ## 엣지 케이스 및 흔히 묻는 질문  
 
 ### DOCX에 이미지 대체 텍스트가 없으면 어떻게 되나요?  

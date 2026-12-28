@@ -46,8 +46,6 @@ I den här handledningen går vi igenom ett komplett, körbart exempel som inte 
 
 Det är allt – inga extra paket, inga krångliga kommandoradsflaggor. Låt oss sätta igång.
 
-![Diagram som visar flödet från en DOCX‑fil till Markdown‑ och TXT‑utdata – konvertera docx till markdown‑arbetsflöde](https://example.com/convert-docx-workflow.png "convert docx to markdown workflow")
-
 ## Steg 1: Installera Aspose.Words för Python
 
 Först och främst behöver du Aspose.Words‑biblioteket. Öppna din terminal och kör:

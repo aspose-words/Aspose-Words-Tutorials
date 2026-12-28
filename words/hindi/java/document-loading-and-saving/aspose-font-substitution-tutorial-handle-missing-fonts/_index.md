@@ -41,8 +41,6 @@ url: /hi/java/document-loading-and-saving/aspose-font-substitution-tutorial-hand
 
 ---
 
-![Aspose font substitution tutorial diagram](https://example.com/images/font-substitution-diagram.png "Aspose font substitution tutorial diagram")
-
 ## चरण 1 – प्रतिस्थापन को कैप्चर करने के लिए एक Warning Callback परिभाषित करें  
 
 जब Aspose.Words को अनुरोधित फ़ॉन्ट नहीं मिलता, तो वह एक `WarningInfo` इवेंट फायर करता है। `IWarningCallback` को इम्प्लीमेंट करके आप लॉग, डिस्प्ले या यहाँ तक कि लोड को रोक भी सकते हैं यदि आप चाहें।

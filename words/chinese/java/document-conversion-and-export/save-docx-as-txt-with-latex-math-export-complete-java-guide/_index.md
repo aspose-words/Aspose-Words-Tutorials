@@ -176,8 +176,6 @@ public class DocxToTxtConverter {
 
 > **结果：** `Math.txt` 位于同一文件夹中，包含原始文本和 LaTeX 格式的公式。
 
-![将 docx 保存为 txt 并带有 LaTeX 数学的结果 txt 文件](https://example.com/images/math-txt-output.png "将 docx 保存为 txt 并带有 LaTeX 数学的结果 txt 文件")
-
 *图片替代文字：* **将 docx 保存为 txt 并带有 LaTeX 数学的结果 txt 文件**
 
 ---

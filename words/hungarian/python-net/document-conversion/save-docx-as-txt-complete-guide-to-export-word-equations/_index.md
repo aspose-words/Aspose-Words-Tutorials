@@ -74,8 +74,6 @@ Ennyi – nincs extra könyvtár, nincs nehéz függőség.
 
 ---
 
-![Ábra, amely bemutatja a save docx as txt munkafolyamatot LaTeX egyenlet exporttal](https://example.com/images/save-docx-as-txt-workflow.png "save docx as txt munkafolyamat")
-
 *Kép alt szöveg: save docx as txt munkafolyamat, amely bemutatja a konverziós lépéseket*
 
 ## 1. lépés: Word dokumentum betöltése – A save docx as txt előkészítése

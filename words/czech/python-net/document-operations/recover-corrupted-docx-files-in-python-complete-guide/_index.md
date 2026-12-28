@@ -188,8 +188,6 @@ Toto vypíše varování jako „Failed to load image part X – skipped“, co�
 
 Below is a simple flow diagram that visualizes the recovery process.  
 
-![diagram obnovy poškozeného docx](https://example.com/images/recover-corrupted-docx.png "Diagram ukazující kroky k obnově poškozeného docx")
-
 *Alt text:* **obnova poškozeného docx** diagram pracovního postupu ilustrující možnosti načtení, režim obnovy a kroky validace.
 
 ## Kompletní skript – Obnova jedním kliknutím

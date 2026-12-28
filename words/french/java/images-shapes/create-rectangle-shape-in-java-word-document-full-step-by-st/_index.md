@@ -220,8 +220,6 @@ Il suffit d'échanger `java.awt.Color.GRAY` contre n'importe quel `java.awt.Colo
 
 ## Illustration d'image
 
-![create rectangle shape in Java Word document](https://example.com/images/rectangle-shadow.png)
-
 *Texte alternatif :* illustration **create rectangle shape** montrant un rectangle cyan avec une ombre portée grise dans un document Word.
 
 ---

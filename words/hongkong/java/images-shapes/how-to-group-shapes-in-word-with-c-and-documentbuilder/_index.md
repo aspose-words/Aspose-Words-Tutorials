@@ -191,8 +191,6 @@ namespace WordShapeGroupingDemo
 - 選取任一圖形時，兩者皆會被高亮，證明它們屬於同一群組。  
 - 該群組可被拖曳、調整大小，或作為單一物件進行格式設定。
 
-![Diagram of grouped rectangle and ellipse inside a Word document](https://example.com/grouped-shapes.png){: .center-image alt="Word 文件中群組的矩形與橢圓示意圖"}
-
 *此螢幕截圖說明最終的群組圖形。*
 
 ---

@@ -229,8 +229,6 @@ Ha érdekelnek a kapcsolódó témák, érdemes megtekinteni:
 
 Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a kód végezze a nehéz munkát. Boldog kódolást, és legyenek az egyenleteid mindig tökéletesen renderelve LaTeX‑ben! 
 
-![Diagram illustrating the flow from Word document → Aspose.Words → LaTeX export → Plain‑text file](https://example.com/diagram-export-math.png "How to export math from Word to LaTeX")
-
 ## Mi legyen a következő tanulnivalód?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

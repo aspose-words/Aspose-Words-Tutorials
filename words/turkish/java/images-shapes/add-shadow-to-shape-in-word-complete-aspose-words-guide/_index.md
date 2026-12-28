@@ -235,5 +235,3 @@ Word belgesinde bir shape'e **gölge eklemek** için Aspose.Words kullanmayı ve
 Bir sonraki meydan okumaya hazır mısınız? Tek tek şekillere farklı renkler uygulamayı deneyin ya da gölgeleri yansımalarla birleştirerek daha zengin bir görsel etki yaratın. Ayrıca Aspose.Words’ün `ShapeStyle` sınıfını keşfederek çizgi kalınlığını, dolgu desenlerini veya 3‑D dönüşümleri ayarlayabilirsiniz.  
 
 Bu rehberi faydalı bulduysanız, ekip arkadaşlarınızla paylaşın, Aspose.Words deposuna yıldız verin ya da kendi denemelerinizle ilgili bir yorum bırakın. Kodlamanın tadını çıkarın!  
-
-![Mavi gölgeyle Word şekli – gölge ekleme örneği](https://example.com/images/shape-shadow.png "gölge ekleme örneği")

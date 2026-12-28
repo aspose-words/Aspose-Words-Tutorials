@@ -37,8 +37,6 @@ W tym przewodniku dowiesz się, jak:
 
 Wymagania wstępne są minimalne: aktualny runtime .NET (≥ .NET 6), pakiet NuGet Aspose.Words oraz dokument Word zawierający przynajmniej jedno równanie. Jeśli jesteś już zaznajomiony z C# i masz pod ręką Visual Studio lub VS Code, możesz od razu przystąpić do działania.
 
-![Save docx as txt with LaTeX equations](https://example.com/image.png "Save docx as txt with LaTeX equations")
-
 ## Czego będziesz potrzebować
 
 | Item | Reason |

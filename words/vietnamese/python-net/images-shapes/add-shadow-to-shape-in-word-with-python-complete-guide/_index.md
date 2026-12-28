@@ -197,8 +197,6 @@ if __name__ == "__main__":
 
 Mở `output.docx` và bạn sẽ thấy shape gốc hiện đang có một bóng xám nhẹ, dịch sang phải và xuống một chút. Hiệu ứng này giống như khi bạn tự tay **apply shadow effect word** qua giao diện người dùng.
 
-![Ví dụ hình có bóng](https://example.com/shadowed_shape.png "Hình Word với bóng mềm"){: .center-image width="600" alt="Ảnh chụp màn hình hiển thị một hình có bóng trong tài liệu Word"}
-
 ## Áp dụng Shadow Effect Word – Tùy chọn Nâng cao
 
 Nếu bạn cần kiểm soát nhiều hơn, Aspose.Words cho phép bạn điều chỉnh các thuộc tính bổ sung:

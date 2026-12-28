@@ -82,8 +82,6 @@ In this tutorial we’ll walk through the entire process—from creating the sha
 
 ---
 
-![Java code creating text box shape with shadow](https://example.com/images/shadow-textbox-java.png "Java code creating text box shape with shadow")
-
 *(Image alt text: “Java code creating text box shape with shadow” – includes primary keyword)*
 
 ## Step 1: Set Up Your Project and Import Dependencies

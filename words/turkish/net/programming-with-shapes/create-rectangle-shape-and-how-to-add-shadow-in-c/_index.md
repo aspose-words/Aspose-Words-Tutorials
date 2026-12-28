@@ -110,8 +110,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 *ShadowRectangle.docx* dosyasını Microsoft Word’de açtığınızda, 200 × 100 puanlık bir dikdörtgenin, koyu gri, hafif bulanık, %30 saydam bir gölgeyle üç puan sağa ve aşağı kaydırılmış olarak göründüğünü fark edeceksiniz. Etki ince ama düz tasarımlara derinlik katıyor.
 
-![create rectangle shape with shadow in Aspose.Words](https://example.com/placeholder-image.png "create rectangle shape with shadow in Aspose.Words")
-
 *Görsel alt metni:* **Aspose.Words'te gölgeli dikdörtgen şekli oluşturma** – resim, gölgeli dikdörtgenin bulunduğu son belgeyi gösterir.
 
 ## Yaygın varyasyonlar ve kenar durumları

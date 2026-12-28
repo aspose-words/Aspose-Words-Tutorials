@@ -80,8 +80,6 @@ Aspose.Words के अलावा कोई बाहरी लाइब्र
 
 ## Aspose.Words के साथ एक्सेसिबल PDF बनाना – अवलोकन
 
-![Diagram showing how to create accessible PDF from a DOCX file](https://example.com/images/create-accessible-pdf-diagram.png "Create accessible PDF workflow")
-
 ऊपर की छवि चार‑स्टेप वर्कफ़्लो को दर्शाती है जिसे हम लागू करेंगे। ध्यान दें कि **compliance level** दस्तावेज़ लोड करने और उसे सेव करने के बीच स्थित है—यह **how to set compliance** को सही ढंग से लागू करने का मुख्य बिंदु है।
 
 ## चरण 1: DOCX फ़ाइल लोड करें

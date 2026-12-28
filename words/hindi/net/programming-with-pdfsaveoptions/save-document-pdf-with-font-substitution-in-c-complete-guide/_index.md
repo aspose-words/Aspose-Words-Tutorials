@@ -50,8 +50,6 @@ url: /hi/net/programming-with-pdfsaveoptions/save-document-pdf-with-font-substit
 
 कोई बाहरी टूल नहीं, सिर्फ कुछ पंक्तियों का कोड और Aspose.Words लाइब्रेरी।
 
-![फ़ॉन्ट प्रतिस्थापन के साथ दस्तावेज़ PDF सहेजने की प्रक्रिया को दर्शाता आरेख](https://example.com/save-pdf-diagram.png "दस्तावेज़ PDF प्रवाह")
-
 ## पूर्वापेक्षाएँ
 
 * .NET 6.0 या बाद का (कोड .NET Framework 4.7+ पर भी काम करता है)।  

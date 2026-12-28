@@ -40,8 +40,6 @@ url: /zh-hant/java/document-converting/convert-docx-to-pdf-in-java-simple-low-co
 
 ---
 
-![Workflow diagram illustrating convert docx to pdf process](https://example.com/convert-docx-to-pdf-workflow.png "convert docx to pdf workflow")
-
 *上圖說明了從 DOCX 檔案到 PDF 輸出的單步轉換過程。*
 
 ## 第一步 – 設定 Aspose.Words 低程式碼函式庫

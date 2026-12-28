@@ -213,5 +213,3 @@ Abbiamo coperto **come esportare latex** da un documento Word mentre **converti 
 Pronto per la prossima sfida? Prova a combinare questa pipeline con un job CI/CD che monitori un repository Git per nuovi file `.docx`, li converta al volo e pubblichi il Markdown risultante su un generatore di siti statici. Scoprirai anche come **salvare documento come markdown** in vari ambienti (Docker, Azure Functions, ecc.).
 
 Se incontri problemi—come equazioni mancanti o dimensioni immagine inattese—riferisciti alla sezione consigli o lascia un commento qui sotto. Buona conversione! 
-
-![Diagramma che mostra il flusso di conversione da DOCX a Markdown con esportazione LaTeX – how to export latex](https://example.com/convert-flow.png "Diagramma che illustra come esportare latex durante la conversione da DOCX a Markdown")

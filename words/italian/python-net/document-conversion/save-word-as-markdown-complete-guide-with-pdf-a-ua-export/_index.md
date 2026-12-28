@@ -46,8 +46,6 @@ Quello che otterrai alla fine è un file `.md` pulito che rispecchia il `.docx` 
 
 Se hai tutto questo, immergiamoci.
 
-![Diagramma della pipeline di conversione – salva Word come markdown, poi converti in PDF/A‑UA](https://example.com/images/convert-pipeline.png "pipeline salva Word come markdown")
-
 ## Salva Word come Markdown – Passo‑per‑passo
 
 ### Carica DOCX in modalità Recupero

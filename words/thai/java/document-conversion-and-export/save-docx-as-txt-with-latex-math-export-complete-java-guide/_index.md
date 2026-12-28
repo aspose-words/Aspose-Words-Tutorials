@@ -168,8 +168,6 @@ public class DocxToTxtConverter {
 
 > **ผลลัพธ์:** `Math.txt` อยู่ในโฟลเดอร์เดียวกันและมีทั้งข้อความต้นฉบับและสมการที่จัดรูปแบบเป็น LaTeX
 
-![ไฟล์ txt ที่ได้หลังจากบันทึก docx เป็น txt พร้อมสมการ LaTeX](https://example.com/images/math-txt-output.png "ไฟล์ txt ที่ได้หลังจากบันทึก docx เป็น txt พร้อมสมการ LaTeX")
-
 *ข้อความแทนภาพ:* **ไฟล์ txt ที่ได้หลังจากบันทึก docx เป็น txt พร้อมสมการ LaTeX**
 
 ## คำถามทั่วไปและกรณีขอบ  

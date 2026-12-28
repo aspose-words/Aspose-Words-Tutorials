@@ -160,8 +160,6 @@ Son olarak belgeyi diske yazın. Dosya, gizli grup içerecek ve bunu Microsoft W
 
 Programı çalıştırdığınızda çıktı klasöründe `GroupedShapes.docx` oluşturulur. Dosyayı açtığınızda grup gizli olduğu için görünür şekil yoktur, ancak XML hâlâ dikdörtgen ve elipsi referans alır.
 
-![Özel şekiller Word örneği](https://example.com/images/custom-shapes-word.png "Özel şekiller Word örneği")
-
 *Ekran görüntüsü, gizli grup (yalnızca gizli metin etkinleştirildiğinde görünür) gösterir.*
 
 ## Yaygın varyasyonlar ve kenar durumları

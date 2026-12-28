@@ -228,8 +228,6 @@ Pokud se neobjeví žádná varování, vaše operace **save word as pdf** použ
 
 ## Vizuální shrnutí
 
-![Diagram pracovního postupu Uložení Wordu jako PDF](https://example.com/diagram.png "Uložení Wordu jako PDF workflow")
-
 *Text obrázku:* **save word as pdf** workflow zobrazující načítání, sběr varování a výstup PDF.
 
 ## Často kladené otázky a odpovědi

@@ -218,8 +218,6 @@ public class ShadowEffectDemo {
 
 ## Image Illustration
 
-![create rectangle shape in Java Word document](https://example.com/images/rectangle-shadow.png)
-
 *Alt text:* **create rectangle shape** εικονογράφηση που δείχνει ένα κυανό ορθογώνιο με γκρι σκιά σε έγγραφο Word.
 
 ---

@@ -170,8 +170,6 @@ Ora hai **salvato DOCX come TXT** per ogni file, e ogni file di testo contiene l
 
 ## Panoramica visiva
 
-![diagramma di come esportare latex](https://example.com/images/export-latex.png "come esportare latex")
-
 *Il diagramma mostra il flusso: Word → Aspose.Words → TxtSaveOptions (LaTeX) → output .txt.*
 
 ## Domande frequenti

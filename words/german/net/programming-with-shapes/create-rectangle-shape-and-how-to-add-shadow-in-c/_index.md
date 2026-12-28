@@ -111,8 +111,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 Wenn Sie *ShadowRectangle.docx* in Microsoft Word öffnen, sollten Sie ein 200 × 100‑Punkte‑Rechteck mit einem dunkelgrauen, leicht verwischten, zu 30 % transparenten Schatten sehen, der um drei Punkte nach rechts und unten versetzt ist. Der Effekt ist dezent, verleiht aber flachen Layouts Tiefe.
 
-![Rechteckform mit Schatten in Aspose.Words](https://example.com/placeholder-image.png "Rechteckform mit Schatten in Aspose.Words")
-
 *Bild‑Alt‑Text:* **Rechteckform mit Schatten in Aspose.Words** – das Bild zeigt das fertige Dokument mit dem schattierten Rechteck.
 
 ## Häufige Varianten und Sonderfälle

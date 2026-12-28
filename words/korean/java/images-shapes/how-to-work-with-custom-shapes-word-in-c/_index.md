@@ -160,8 +160,6 @@ class Program
 
 프로그램을 실행하면 출력 폴더에 `GroupedShapes.docx`가 생성됩니다. 파일을 열면 그룹이 숨겨져 있기 때문에 보이는 도형이 없지만, XML에는 사각형과 타원이 여전히 참조됩니다.
 
-![custom shapes word 예시](https://example.com/images/custom-shapes-word.png "custom shapes word 예시")
-
 *스크린샷은 숨은 텍스트가 활성화된 경우에만 보이는 숨겨진 그룹을 보여줍니다.*
 
 ## Common variations and edge cases

@@ -211,8 +211,6 @@ Chaque de ces extensions repose sur les mêmes concepts de base : **ajouter un
 
 ### Aperçu de l’image *(optionnel)*
 
-![Créer une forme rectangulaire avec ombre en Python](https://example.com/rectangle-shadow.png "Créer une forme rectangulaire avec ombre en Python")
-
 *La capture d’écran montre le rendu PDF final avec un rectangle bleu clair et une ombre extérieure subtile.*
 
 ---

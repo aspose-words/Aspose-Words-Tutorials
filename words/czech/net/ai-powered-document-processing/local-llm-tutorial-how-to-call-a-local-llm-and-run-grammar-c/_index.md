@@ -61,8 +61,6 @@ Projdeme každý řádek kódu, vysvětlíme, proč je každá část důležit�
 
 > **Co získáte:** kompletní spustitelný program, jasné vysvětlení každého kroku a tipy, jak škálovat řešení na větší dokumenty nebo různé poskytovatele LLM.
 
-![lokální LLM tutoriál diagram](https://example.com/local-llm-tutorial-diagram.png "Diagram znázorňující tok lokálního LLM tutoriálu")
-
 ## Požadavky
 
 - .NET 6.0 SDK nebo novější (můžete si jej stáhnout z webu Microsoftu)

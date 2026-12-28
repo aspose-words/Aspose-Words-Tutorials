@@ -237,8 +237,6 @@ public class PdfUaDemo {
 }
 ```
 
-![create pdf/ua compliant file example](https://example.com/images/pdfua-demo.png "create pdf/ua compliant file example")
-
 *上のスクリーンショットは、実行準備が整った完全なプログラムの IDE 表示です。*
 
 ### 期待される出力

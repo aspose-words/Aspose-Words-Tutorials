@@ -213,5 +213,3 @@ A partir de aquí podrías:
 Recuerda, hacer PDFs accesibles no es una tarea puntual; es un hábito que incorporarás en cada canal de exportación. Pruébalo, rompe algunos PDFs y observa cómo tu código se vuelve más inclusivo.
 
 *¡Feliz codificación y que tus PDFs sean amigables para todos!* 
-
-![convert docx to pdf using Aspose.Words Java example](https://example.com/images/convert-docx-to-pdf-java.png "convert docx to pdf example")

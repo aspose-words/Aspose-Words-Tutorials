@@ -141,8 +141,6 @@ foreach (var file in wordFiles)
 
 ## Vizuális áttekintés
 
-![convert word to pdf példadiagram](https://example.com/images/convert-word-to-pdf-diagram.png "Diagram, amely bemutatja a DOCX-től PDF-ig terjedő folyamatot az Aspose.Words használatával")
-
 *Alt text: “convert word to pdf példadiagram, amely bemutatja a betöltés‑feldolgozás‑mentés csővezetékét.”*
 
 ## Gyakori buktatók és hogyan kerüld elket

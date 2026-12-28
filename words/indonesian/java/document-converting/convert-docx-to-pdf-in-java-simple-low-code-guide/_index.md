@@ -41,8 +41,6 @@ Dalam tutorial ini kami akan membahas semua yang Anda perlukan untuk mengubah do
 
 ---
 
-![Diagram alur kerja yang menggambarkan proses mengonversi docx ke pdf](https://example.com/convert-docx-to-pdf-workflow.png "alur kerja mengonversi docx ke pdf")
-
 *Diagram di atas memvisualisasikan konversi satu‑langkah dari file DOCX ke output PDF.*
 
 ## Langkah 1 – Siapkan Pustaka Aspose.Words Low‑Code

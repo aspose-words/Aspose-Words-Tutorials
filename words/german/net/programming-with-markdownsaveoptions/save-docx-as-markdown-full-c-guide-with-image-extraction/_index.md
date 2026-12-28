@@ -132,8 +132,6 @@ document.Save("YOUR_DIRECTORY/WithResources.md", markdownSaveOptions);
 
 Sie können das Markdown in jedem Viewer öffnen (VS Code, GitHub oder ein Static‑Site‑Generator) und sollten die Original‑Bilder exakt an den Stellen sehen, an denen sie im Word‑Dokument standen.
 
-![Folder structure showing Resources folder with extracted images – save docx as markdown](https://example.com/placeholder.png "Folder structure for extracted images – save docx as markdown")
-
 *Bild‑Alt‑Text: „Folder structure for extracted images – save docx as markdown“ – erfüllt die Bild‑Alt‑An für das Haupt‑Keyword.*
 
 ## Vollständiges funktionierendes Beispiel (Copy‑Paste‑bereit)

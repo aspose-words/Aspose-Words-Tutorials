@@ -233,8 +233,6 @@ for filename in os.listdir(source_dir):
 
 ## Visual Overview
 
-![Convert docx to markdown flow diagram](https://example.com/convert-docx-to-md.png "convert docx to markdown")
-
 *Alt text:* *Diagram illustrating the process of converting a DOCX file to Markdown while exporting Word equations to LaTeX.*
 
 Изображение (заполнитель) показывает трёхшаговый конвейер: Load → Configure → Save. Это удобный справочник, когда вы объясняете процесс коллегам.

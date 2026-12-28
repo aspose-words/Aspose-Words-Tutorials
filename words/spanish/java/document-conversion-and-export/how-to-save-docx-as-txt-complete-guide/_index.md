@@ -248,6 +248,4 @@ Ahora dispones de una solución sólida y lista para producción sobre **cómo g
 
 ---
 
-![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
-
 *Texto alternativo de la imagen:* **Diagrama que muestra cómo guardar docx como txt usando Aspose.Words, resaltando cada paso desde la carga del documento hasta la exportación de matemáticas como MathML.**

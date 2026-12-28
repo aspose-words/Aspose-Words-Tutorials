@@ -184,5 +184,3 @@ Aspose.Words を使って DOCX から PDF を **保存する方法** を学び�
 次のステップに挑戦してみませんか？ `document.Save("output.html")` で HTML や EPUB へのエクスポートを試す、あるいは長期保存向けに PDF/A 準拠を実装するなど、同じ「ロード → オプション設定 → 保存」の流れがすべてのフォーマットで活きます。
 
 コーディングを楽しみながら、作成した PDF が常に意図した通りの見た目になることを願っています！
-
-![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")

@@ -212,5 +212,3 @@ Prochaines étapes ? Essayez de changer le format de sortie en PDF, explorez l
 Bon codage, et que vos documents restent toujours prêts !  
 
 ---
-
-![recover damaged docx using Aspose LoadOptions](https://example.com/images/recover-damaged-docx.png "recover damaged docx example")

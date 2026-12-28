@@ -57,7 +57,6 @@ Se sei a tuo agio con la sintassi di base di Java, sei pronto per partire.
 ---
 
 ## Diagramma del Flusso di Lavoro
-![Diagram showing build grammar checker java workflow – loading a Word document, passing text to a custom model provider, and reporting grammar issues](https://example.com/diagram-build-grammar-checker-java.png)
 
 ---
 

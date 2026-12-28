@@ -109,8 +109,6 @@ public class AddLeaderLinesDemo {
 
 De `saveAsPng`‑aanroep is optioneel maar handig om het visuele resultaat te verifiëren. Na het uitvoeren van het programma zou je een afbeelding moeten zien die lijkt op de onderstaande.
 
-![Add leader lines to pie chart](https://example.com/assets/pie-leader-lines.png "Add leader lines to pie chart – exploded slice with blue color and leader lines")
-
 *Figuur: Een taartdiagram waarbij de eerste partitie is geëxplodeerd, blauw gekleurd, en verbonden met zijn label door een leiderlijn.*
 
 ## Leiderslijnen aanpassen (geavanceerd)

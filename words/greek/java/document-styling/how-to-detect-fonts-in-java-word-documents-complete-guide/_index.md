@@ -131,8 +131,6 @@ Font substitution: Font 'Cambria Math' not found. Substituted with 'Times New Ro
 
 Αυτή είναι η **διαδικασία ανάγνωσης προειδοποιήσεων** σε δράση—κάθε γραμμή σας λέει το όνομα της αρχικής γραμματοσειράς και την εναλλακτική που χρησιμοποιήθηκε.
 
-![How to detect fonts output screenshot](https://example.com/images/font-warning-output.png "Console output showing how to detect fonts in Java")
-
 *Κείμενο alt εικόνας:* *Έξοδος κονσόλας που δείχνει πώς να εντοπίσετε γραμματοσειρές σε έγγραφα Java Word.*
 
 ---

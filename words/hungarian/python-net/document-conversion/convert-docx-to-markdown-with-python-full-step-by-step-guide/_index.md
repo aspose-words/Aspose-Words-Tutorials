@@ -48,8 +48,6 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül vezetünk vé
 
 Ennyi—nincs extra csomag, nincs bonyolult parancssori kapcsoló. Merüljünk bele.
 
-![Diagram a DOCX fájlból a Markdown és TXT kimenetek felé vezető folyamatról – docx konvertálás markdown munkafolyamat](https://example.com/convert-docx-workflow.png "docx konvertálás markdown munkafolyamat")
-
 ## 1. lépés: Aspose.Words for Python telepítése
 
 Először is szükséged van az Aspose.Words könyvtárra. Nyisd meg a terminált és futtasd:

@@ -111,8 +111,6 @@ doc.Save(@"C:\Temp\ShadowRectangle.docx");
 
 Saat Anda membuka *ShadowRectangle.docx* di Microsoft Word, Anda akan melihat persegi panjang 200 × 100 point dengan bayangan berwarna abu‑abu gelap, sedikit blur, transparansi 30 %, dan offset tiga point ke kanan serta ke bawah. Efeknya halus namun menambah kedalaman pada tata letak yang semula datar.
 
-![membuat bentuk persegi panjang dengan bayangan di Aspose.Words](https://example.com/placeholder-image.png "membuat bentuk persegi panjang dengan bayangan di Aspose.Words")
-
 *Teks alt gambar:* **membuat bentuk persegi panjang dengan bayangan di Aspose.Words** – gambar menunjukkan dokumen akhir dengan persegi panjang berbayangan.
 
 ## Variasi umum dan kasus tepi

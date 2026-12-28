@@ -144,8 +144,6 @@ Nếu bạn sử dụng thiết lập một trang‑một ảnh, Aspose sẽ t�
 
 Khi mở bất kỳ tệp nào trong số này, bạn sẽ thấy PNG sắc nét, không mất dữ liệu, khớp với định dạng Word gốc—bảng vẫn căn chỉnh, phông chữ hiển thị đúng, và hình ảnh giữ nguyên độ phân giải ban đầu.
 
-![cách lưu png ví dụ đầu ra](https://example.com/assets/png-output.png "cách lưu png ví dụ đầu ra")
-
 *Alt text: cách lưu png ví dụ đầu ra*
 
 ## Ví Dụ Hoàn Chỉnh

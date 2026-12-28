@@ -119,8 +119,6 @@ print(f"Document contains {paragraph_count} paragraphs after recovery.")
 
 ## ملخص بصري
 
-![Recover corrupted docx example](https://example.com/images/recover-corrupted-docx.png "Recover corrupted docx")
-
 *المخطط أعلاه يوضح التدفق: تثبيت → ضبط → تحميل → تحقق/حفظ.*
 
 ## الأخطاء الشائعة وكيفية تجنّبها

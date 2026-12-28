@@ -162,8 +162,6 @@ pdfOptions.setCustomTags("<customTag>My extra info</customTag>");
 
 ## Görsel Genel Bakış  
 
-![generate accessible pdf example](https://example.com/images/accessible-pdf.png "generate accessible pdf example")
-
 *Ekran görüntüsü, başarılı bir dönüşümden sonra Acrobat'taki Tags panelini gösterir.*
 
 ## Özet  

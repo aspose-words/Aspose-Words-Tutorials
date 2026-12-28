@@ -245,5 +245,3 @@ Agora você tem uma solução robusta, de ponta a ponta, para **save docx as mar
 Pronto para o próximo passo? Tente converter um lote de arquivos DOCX em um loop, ou experimente a flag `ExportImagesAsBase64` para incorporar imagens diretamente no Markdown – ambas estão a apenas algumas linhas de distância.  Se você achou este guia útil, sinta‑se à vontade para compartilhá‑lo, dar uma estrela ao repositório onde guarda seus trechos de código, ou deixar um comentário com suas próprias adaptações. Feliz codificação!
 
 ---
-
-![Workflow diagram showing save docx as markdown process](https://example.com/placeholder.png "save docx as markdown workflow")

@@ -258,5 +258,3 @@ Acabamos de **crear un callback de advertencia** que detecta de forma fiable **f
 ¿Tienes preguntas sobre algún caso límite—como manejar características OpenType o documentos DOCX cifrados? Deja un comentario abajo, ¡y feliz codificación!  
 
 ---
-
-![Create warning callback diagram](https://example.com/images/create-warning-callback.png "Create warning callback diagram")

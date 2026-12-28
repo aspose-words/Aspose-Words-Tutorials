@@ -231,8 +231,6 @@ Elk van deze onderwerpen bouwt voort op de basis die je net hebt gelegd, zodat j
 
 ---
 
-![Voorbeeld van PDF toegankelijk maken](https://example.com/images/make-pdf-accessible.png "PDF toegankelijk maken met Aspose.Words")
-
 *Afbeelding toont het structure‑tree‑paneel in Adobe Acrobat na het uitvoeren van het script.*
 
 ---

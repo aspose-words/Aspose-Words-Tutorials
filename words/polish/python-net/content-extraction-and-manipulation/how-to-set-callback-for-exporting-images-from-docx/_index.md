@@ -62,8 +62,6 @@ W tym tutorialu przeprowadzimy Cię przez kompletną, gotową do uruchomienia r
 
 ---
 
-![Diagram jak ustawić callback](https://example.com/images/how-to-set-callback.png "jak ustawić callback")
-
 ## Wymagania wstępne
 
 - Python 3.8+ (przykład używa f‑stringów, więc 3.6+ wystarczy).  

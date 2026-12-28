@@ -194,8 +194,6 @@ Abra `GroupedShapes.docx` en Microsoft Word:
 - Seleccionar cualquiera de las formas resaltará ambas, confirmando que pertenecen al mismo grupo.  
 - El grupo puede arrastrarse, redimensionarse o formatearse como un solo objeto.
 
-![Diagrama del rectángulo y la elipse agrupados dentro de un documento Word](https://example.com/grouped-shapes.png){: .center-image alt="Diagrama del rectángulo y la elipse agrupados dentro de un documento Word"}
-
 *La captura de pantalla ilustra las formas agrupadas finales.*
 
 ---

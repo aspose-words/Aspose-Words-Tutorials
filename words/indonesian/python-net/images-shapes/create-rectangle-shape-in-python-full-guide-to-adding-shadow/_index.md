@@ -121,8 +121,6 @@ print(f"PDF saved to {output_path}")
 
 ---
 
-![Create rectangle shape with shadow](https://example.com/images/rectangle-shadow.png){: .align-center alt="contoh membuat bentuk persegi panjang dengan bayangan"}
-
 *Gambar di atas menunjukkan output PDF akhir – persegi panjang biru‑muda dengan bayangan luar abu‑abu lembut, persis seperti yang kami konfigurasikan.*
 
 ## Pertanyaan Umum & Variasi

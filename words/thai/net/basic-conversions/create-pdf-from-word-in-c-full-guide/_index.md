@@ -43,8 +43,6 @@ url: /th/net/basic-conversions/create-pdf-from-word-in-c-full-guide/
 
 ไม่จำเป็นต้องใช้ไลบรารีอื่น
 
-![ตัวอย่างการสร้าง PDF จาก Word](https://example.com/images/create-pdf-from-word.png "สร้าง PDF จาก Word ด้วย Aspose.Words")
-
 ## ขั้นตอนที่ 1 – โหลดเอกสาร Word ต้นฉบับ
 
 ก่อนที่คุณจะ **แปลง docx เป็น pdf** คุณต้องโหลดไฟล์ Word เข้าสู่หน่วยความจำ. คลาส `Document` แทนเอกสาร `.docx` ทั้งหมดและให้คุณเข้าถึงเนื้อหา, สไตล์, และการจัดวางได้อย่างเต็มที่.

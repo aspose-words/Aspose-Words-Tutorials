@@ -245,8 +245,6 @@ Absolut. Lägg bara till `Password = "yourPassword"` i `LoadOptions` innan du sk
 
 ## Visuell översikt
 
-![Diagram som visar flödet för konfigurera dokumentladdningsalternativ](https://example.com/images/load-options-flow.png "Diagram som visar flödet för konfigurera dokumentladdningsalternativ")
-
 *Bilden illustrerar flödet: callback → LoadOptions → Document‑konstruktör → varningshantering.*
 
 ## Slutsats

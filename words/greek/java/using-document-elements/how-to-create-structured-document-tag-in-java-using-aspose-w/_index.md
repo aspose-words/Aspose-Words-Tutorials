@@ -151,8 +151,6 @@ System.out.println("Document saved to: " + outputPath);
 * Το κείμενο *Content inside the tag.* εμφανιζόμενο μέσα στον έλεγχο.
 * Τον έλεγχο επισημασμένο όταν ενεργοποιήσετε **Developer → Design Mode**.
 
-![Word document showing the inserted Structured Document Tag](https://example.com/images/sdt-screenshot.png){alt="Διάγραμμα που δείχνει μια plain‑text ετικέτα δομημένου εγγράφου σε αρχείο Word"}
-
 Αν ο έλεγχος λείπει, ελέγξτε ξανά ότι κάλεσατε `insertStructuredDocumentTag` **πριν** γράψετε οποιοδήποτε περιεχόμενο. Ο κέρσορας του builder πρέπει να βρίσκεται εντός της ετικέτας όταν προσθέτετε κείμενο.
 
 ## Πλήρες, εκτελέσιμο παράδειγμα

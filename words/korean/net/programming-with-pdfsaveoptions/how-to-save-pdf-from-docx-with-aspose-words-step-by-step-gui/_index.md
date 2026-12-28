@@ -184,5 +184,3 @@ class Program
 다음 도전에 준비가 되었나요? `document.Save("output.html")`와 같이 다른 형식(예: HTML, EPUB)으로 내보내거나 장기 보관을 위해 PDF/A 준수를 실험해 보세요. 로드 → 옵션 구성 → 저장이라는 동일한 원칙이 모든 경우에 적용됩니다.
 
 코딩을 즐기세요, 그리고 여러분의 PDF가 언제나 의도한 대로 정확히 표시되길 바랍니다! 
-
-![DOCX 파일이 로드되고 옵션이 적용되어 PDF가 생성되는 과정을 보여주는 다이어그램 – PDF 저장 방법](https://example.com/images/how-to-save-pdf-diagram.png "PDF 저장 방법 다이어그램")

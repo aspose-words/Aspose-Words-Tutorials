@@ -212,5 +212,3 @@ public class ConvertDocxToPdfAccessible {
 PDF를 접근성 있게 만드는 작업은 일회성이 아니라 모든 내보내기 파이프라인에 적용해야 할 습관입니다. 여러 번 시도해 보고, PDF를 깨뜨리면서 코드를 더욱 포괄적으로 만들세요.
 
 *행복한 코딩 되시고, 모든 사용자를 위한 친절한 PDF를 만들어 주세요!* 
-
-![Aspose.Words Java를 사용한 DOCX를 PDF로 변환 예시](https://example.com/images/convert-docx-to-pdf-java.png "DOCX를 PDF로 변환 예시")

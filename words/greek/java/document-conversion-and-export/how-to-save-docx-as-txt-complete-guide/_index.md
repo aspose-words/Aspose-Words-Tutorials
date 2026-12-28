@@ -249,6 +249,4 @@ class Program
 
 ---
 
-![How to save docx as txt diagram](https://example.com/placeholder.png "Diagram illustrating the flow of how to save docx as txt")
-
 *Image alt text:* **Διάγραμμα που δείχνει πώς να αποθηκεύσετε docx ως txt χρησιμοποιώντας το Aspose.Words, επισημαίνοντας κάθε βήμα από τη φόρτωση του εγγράφου μέχρι την εξαγωγή των μαθηματικών ως MathML.**

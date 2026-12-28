@@ -54,8 +54,6 @@ url: /hi/net/programming-with-shapes/draw-rectangle-word-add-shapes-in-word-with
 
 > **Pro tip:** Aspose.Words .NET 6, .NET 7, और .NET Framework 4.6+ के साथ काम करता है। अपने प्रोजेक्ट से मेल खाने वाला runtime चुनें।
 
-![draw rectangle word example](https://example.com/placeholder-image.png "draw rectangle word – grouped shapes in a Word file")
-
 ## draw rectangle word – दस्तावेज़ सेट अप करना
 
 draw rectangle word** करने से पहले हमें एक साफ़ कैनवास चाहिए। `Document` क्लास वही कैनवास है; `DocumentBuilder` हमारा ब्रश है।

@@ -238,5 +238,3 @@ Ha készen áll a következő lépésre, próbálja ki a következőket:
 * Front‑matter metaadatok hozzáadása statikus weboldalkészítők, például Hugo vagy Jekyll számára.
 
 Boldog kódolást, és legyen mindig rendezett a Markdown‑ja!
-
-![Diagram showing the flow from source document to Markdown with resources folder – Save Document as Markdown](https://example.com/placeholder-diagram.png "Save Document as Markdown flow diagram")

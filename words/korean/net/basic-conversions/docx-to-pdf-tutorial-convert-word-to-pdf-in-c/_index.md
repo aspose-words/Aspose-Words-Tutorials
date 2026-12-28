@@ -135,8 +135,6 @@ namespace DocxToPdfDemo
 
 You should see a faithful PDF representation of the original DOCX, preserving text formatting, images, and tables. This confirms that you’ve successfully **converted word to pdf**.
 
-![DOCX 파일에서 생성된 PDF 스크린샷 – docx to pdf tutorial](https://example.com/images/docx-to-pdf-output.png "docx to pdf tutorial 결과")
-
 *이미지 대체 텍스트:* **docx to pdf tutorial – PDF 출력 미리보기**
 
 ---

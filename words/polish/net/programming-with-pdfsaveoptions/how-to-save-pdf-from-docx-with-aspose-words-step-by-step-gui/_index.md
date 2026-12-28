@@ -185,5 +185,3 @@ Omówiliśmy **jak zapisać PDF** z pliku DOCX przy użyciu Aspose.Words, pokaza
 Gotowy na kolejne wyzwanie? Spróbuj eksportować do innych formatów (np. HTML, EPUB) przy użyciu `document.Save("output.html")` lub poeksperymentuj ze zgodnością PDF/A dla długoterminowego archiwizowania. Te same zasady — wczytaj, skonfiguruj opcje, zapisz — mają zastosowanie wszędzie.
 
 Miłego kodowania i niech Twoje PDF‑y zawsze wyglądają dokładnie tak, jak tego oczekujesz! 
-
-![Diagram illustrating how a DOCX file is loaded, options are applied, and a PDF is produced – how to save pdf](https://example.com/images/how-to-save-pdf-diagram.png "how to save pdf diagram")
