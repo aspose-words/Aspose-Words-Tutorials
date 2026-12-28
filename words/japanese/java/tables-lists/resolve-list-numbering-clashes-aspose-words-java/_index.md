@@ -121,20 +121,20 @@ Aspose.Words Javaの機能をマスターすることで、 `ImportFormatOptions
 
 ## FAQセクション
 
-1. **Aspose.Words for Java とは何ですか?**
-   - Java アプリケーションでプログラム的に Word 文書を作成および操作するための包括的なライブラリ。
+**Aspose.Words for Java とは何ですか?**  
+Java アプリケーションでプログラム的に Word 文書を作成および操作するための包括的なライブラリ。
 
-2. **ドキュメントを結合するときにリスト番号の衝突を処理するにはどうすればよいですか?**
-   - 使用 `ImportFormatOptions` と `KeepSourceNumbering` カスタム リスト番号を保持するか結合するかを指定するフラグ。
+**ドキュメントを結合するときにリスト番号の衝突を処理するにはどうすればよいですか?**  
+使用 `ImportFormatOptions` と `KeepSourceNumbering` カスタム リスト番号を保持するか結合するかを指定するフラグ。
 
-3. **Aspose.Words はブックマークなどの特定の場所にドキュメントを挿入できますか?**
-   - はい、使えます `NodeImporter` 必要な場所にコンテンツを正確に挿入するためのブックマーク参照も用意されています。
+**Aspose.Words はブックマークなどの特定の場所にドキュメントを挿入できますか?**  
+はい、使えます `NodeImporter` 必要な場所にコンテンツを正確に挿入するためのブックマーク参照も用意されています。
 
-4. **Aspose.Words for Java を使用する際によくある問題は何ですか?**
-   - 一般的な課題としては、大きなファイルの処理や、複雑な操作中のメモリの効率的な管理などが挙げられます。
+**Aspose.Words for Java を使用する際によくある問題は何ですか?**  
+一般的な課題としては、大きなファイルの処理や、複雑な操作中のメモリの効率的な管理などが挙げられます。
 
-5. **Aspose.Words Java に関するその他のリソースはどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/words/java/) 追加のサポートについてはコミュニティ フォーラムを参照してください。
+**Aspose.Words Java に関するその他のリソースはどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/words/java/) 追加のサポートについてはコミュニティ フォーラムを参照してください。
 
 ## リソース
 - **ドキュメント**： [Aspose.Words リファレンス](https://reference.aspose.com/words/java/)

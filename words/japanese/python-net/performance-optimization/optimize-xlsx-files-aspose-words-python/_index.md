@@ -156,16 +156,21 @@ Aspose.Words for Pythonを活用することで、XLSXドキュメントの処�
 これらの機能を大規模なアプリケーションやシステムに統合することで、データ処理の新たな可能性をさらに探求できます。
 
 ## FAQセクション
-1. **Aspose.Words for Python とは何ですか?**
-   - XLSX ファイル操作のサポートを含む、ドキュメント処理用の強力なライブラリです。
-2. **Aspose を使用して Excel ファイルを圧縮するにはどうすればよいですか?**
-   - 設定する `compression_level` に `MAXIMUM` あなたの `XlsxSaveOptions`。
-3. **ドキュメントの各セクションを個別のワークシートとして保存できますか?**
-   - はい、設定することで `section_mode` に `MULTIPLE_WORKSHEETS` で `XlsxSaveOptions`。
-4. **日付と時刻の形式の自動検出を有効にするにはどうすればいいですか?**
-   - 使用 `date_time_parsing_mode = AUTO` 保存オプションで。
-5. **Aspose.Words for Python に関するその他のリソースはどこで見つかりますか?**
-   - 訪問 [Asposeの公式ドキュメント](https://reference.aspose.com/words/python-net/) そして彼らの [ダウンロードページ](https://releases。aspose.com/words/python/).
+
+**Aspose.Words for Python とは何ですか?**  
+XLSX ファイル操作のサポートを含む、ドキュメント処理用の強力なライブラリです。
+
+**Aspose を使用して Excel ファイルを圧縮するにはどうすればよいですか?**  
+設定する `compression_level` に `MAXIMUM` あなたの `XlsxSaveOptions`。
+
+**ドキュメントの各セクションを個別のワークシートとして保存できますか?**  
+はい、設定することで `section_mode` に `MULTIPLE_WORKSHEETS` で `XlsxSaveOptions`。
+
+**日付と時刻の形式の自動検出を有効にするにはどうすればいいですか?**  
+使用 `date_time_parsing_mode = AUTO` 保存オプションで。
+
+**Aspose.Words for Python に関するその他のリソースはどこで見つかりますか?**  
+訪問 [Asposeの公式ドキュメント](https://reference.aspose.com/words/python-net/) そして彼らの [ダウンロードページ](https://releases。aspose.com/words/python/).
 
 ## リソース
 - **ドキュメント**： [Aspose Words ドキュメント](https://reference.aspose.com/words/python-net/)

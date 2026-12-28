@@ -145,16 +145,21 @@ Aspose.Words を使用する際に最適なパフォーマンスを確保する�
 ドキュメント処理機能を強化する準備はできていますか？今すぐこれらのソリューションを実装して、ワークフローを効率化しましょう。
 
 ## FAQセクション
-1. **Aspose.Words の無料試用ライセンスを入手するにはどうすればよいですか?**
-   - 訪問 [Aspose ウェブサイト](https://releases.aspose.com/words/python/) 一時ライセンスをダウンロードします。
-2. **Aspose.Words を他のプログラミング言語で使用できますか?**
-   - はい、Aspose は .NET、Java などのライブラリを提供しています。
-3. **マークダウン ファイルを読み込むときによくある問題は何ですか?**
-   - マークダウン構文が正しいことを確認してください。必要なオプションをすべて確認してください。 `MarkdownLoadOptions`。
-4. **Aspose.Words は大規模なドキュメント処理に適していますか?**
-   - そうです！膨大なドキュメント操作を効率的に処理できるように設計されています。
-5. **Aspose.Words の機能に関する詳細なドキュメントはどこで入手できますか?**
-   - 探索する [Aspose Words ドキュメント](https://reference.aspose.com/words/python-net/) 包括的なガイドとリファレンスについては、こちらをご覧ください。
+
+**Aspose.Words の無料試用ライセンスを入手するにはどうすればよいですか?**  
+訪問 [Aspose ウェブサイト](https://releases.aspose.com/words/python/) 一時ライセンスをダウンロードします。
+
+**Aspose.Words を他のプログラミング言語で使用できますか?**  
+はい、Aspose は .NET、Java などのライブラリを提供しています。
+
+**マークダウン ファイルを読み込むときによくある問題は何ですか?**  
+マークダウン構文が正しいことを確認してください。必要なオプションをすべて確認してください。 `MarkdownLoadOptions`。
+
+**Aspose.Words は大規模なドキュメント処理に適していますか?**  
+そうです！膨大なドキュメント操作を効率的に処理できるように設計されています。
+
+**Aspose.Words の機能に関する詳細なドキュメントはどこで入手できますか?**  
+探索する [Aspose Words ドキュメント](https://reference.aspose.com/words/python-net/) 包括的なガイドとリファレンスについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**： [Aspose Words Python リファレンス](https://reference.aspose.com/words/python-net/)

@@ -174,16 +174,20 @@ print(f"Subject Name: {subject_name}")
 
 ## FAQセクション
 
-1. **Aspose.Words for Python とは何ですか?**
-   - Python を使用してさまざまな形式の Word 文書を操作できるライブラリ。
-2. **Aspose.Words のライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Aspose 購入](https://purchase.aspose.com/buy) 購入または一時ライセンスを取得するには [一時ライセンス](https://purchase。aspose.com/temporary-license/).
-3. **このプロセスはあらゆる種類のデジタル署名を処理できますか?**
-   - DOCX ファイルの標準デジタル署名を処理します。特定の形式では追加の手順が必要になる場合があります。
-4. **署名の読み込み中にエラーが発生した場合はどうなりますか?**
-   - ドキュメント パスが正しいこと、およびファイルに有効なデジタル署名が含まれていることを確認します。
-5. **Aspose.Words for Python に関するその他のリソースはどこで見つかりますか?**
-   - チェックアウト [Aspose ドキュメント](https://reference.aspose.com/words/python-net/) または、サポートが必要な場合はフォーラムにアクセスしてください。
+**Aspose.Words for Python とは何ですか?**  
+Python を使用してさまざまな形式の Word 文書を操作できるライブラリ。
+
+**Aspose.Words のライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose 購入](https://purchase.aspose.com/buy) 購入または一時ライセンスを取得するには [一時ライセンス](https://purchase。aspose.com/temporary-license/).
+
+**このプロセスはあらゆる種類のデジタル署名を処理できますか?**  
+DOCX ファイルの標準デジタル署名を処理します。特定の形式では追加の手順が必要になる場合があります。
+
+**署名の読み込み中にエラーが発生した場合はどうなりますか?**  
+ドキュメント パスが正しいこと、およびファイルに有効なデジタル署名が含まれていることを確認します。
+
+**Aspose.Words for Python に関するその他のリソースはどこで見つかりますか?**  
+チェックアウト [Aspose ドキュメント](https://reference.aspose.com/words/python-net/) または、サポートが必要な場合はフォーラムにアクセスしてください。
 
 ## リソース
 - **ドキュメント**https://reference.aspose.com/words/python-net/
