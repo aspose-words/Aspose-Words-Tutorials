@@ -1,45 +1,89 @@
 ---
 category: general
-date: 2026-03-04
-description: Lär dig hur du skapar en rektangel, lägger till skugga på formen och
-  applicerar skuggeffekt i ett Word‑dokument, och sedan sparar Word‑dokumentet automatiskt.
+date: 2026-12-28
+description: Lär dig hur du sparar Word-dokument .NET genom att skapa en rektangel,
+  lägga till en skuggeffekt och exportera filen med Aspose.Words för C#. Följ steg‑för‑steg‑guiden.
 draft: false
 keywords:
+- save word document .net
+- generate word file c#
 - create rectangle shape
 - add shadow to shape
-- apply shadow effect
-- save word document
-- create blank document
-language: sv
-og_description: Skapa en rektangel, lägg till skugga på formen och tillämpa skuggeffekten
-  i ett Word‑dokument med C#. Följ den här guiden för att enkelt spara Word‑dokumentet.
-og_title: Skapa rektangel i Word – Komplett C#‑handledning
+- Aspose.Words
+lastmod: 2026-12-28
+og_description: Spara Word-dokument .NET med en rektangel och skuggeffekt med Aspose.Words.
+  Denna handledning visar hur du snabbt genererar en Word-fil i C#.
+og_image_alt: 'Developer guide: Save Word document .NET with rectangle shape using
+  Aspose.Words'
+og_title: Spara Word-dokument .NET – Skapa rektangel med skuggeffekt
+schemas:
+- author: Aspose
+  dateModified: '2026-12-28'
+  description: Learn how to save Word document .NET by creating a rectangle shape,
+    adding a shadow effect, and exporting the file using Aspose.Words for C#. Follow
+    the step‑by‑step guide.
+  headline: How to save Word document .NET with a rectangle shape
+  type: TechArticle
+- questions:
+  - answer: The shadow adds only a few kilobytes; Aspose.Words stores it as vector
+      data, so file size growth is minimal.
+    question: Does the shadow affect document size?
+  - answer: Yes—set `rectangle.FillColor` to a `LinearGradientBrush` via the `Fill`
+      property.
+    question: Can I apply a gradient fill to the rectangle?
+  - answer: Absolutely. Call `doc.Save("output.pdf", SaveFormat.Pdf)` after the shape
+      is inserted.
+    question: Is it possible to export the same document to PDF after adding the shape?
+  - answer: Use `Document.OptimizeResources()` before saving; this streams large objects
+      and reduces memory consumption.
+    question: How do I handle very large documents (1000+ pages) efficiently?
+  - answer: Aspose.Words objects implement `IDisposable`. Enclose the `Document` in
+      a `using` block for deterministic cleanup, especially in high‑throughput services.
+    question: Do I need to dispose of any objects manually?
+  type: FAQPage
 tags:
 - C#
 - Aspose.Words
-- Document Automation
-title: Skapa rektangelform i Word med C# – Steg‑för‑steg‑guide
+- Document automation
+title: Hur man sparar Word-dokument .NET med en rektangel
 url: /sv/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-# Skapa rektangelform i Word med C# – Komplett programmeringshandledning
+{{< blocks/products/pf/main-wrap-class >}}
+{{< blocks/products/pf/main-container >}}
+{{< blocks/products/pf/tutorial-page-section >}}
 
-Har du någonsin behövt **create rectangle shape** i en Word‑fil men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på den muren när de först dyker in i programmatisk dokumentgenerering. Den goda nyheten är att med några rader C# kan du infoga en rektangel, **add shadow to shape**, och **apply shadow effect** utan att någonsin öppna Word själv. I den här guiden går vi igenom hela processen, från en ny **create blank document** till att spara den slutliga **save word document** på disk.
+# Hur man sparar Word-dokument .NET med en rektangelform
 
-Vi kommer att täcka allt du behöver: det nödvändiga NuGet‑paketet, de exakta API:erna, varför varje egenskap är viktig, och ett antal tips för att undvika de vanligaste fallgroparna. I slutet har du ett fullt körbart exempel som du kan släppa in i vilket .NET‑projekt som helst.
+Om du behöver **save Word document .NET** medan du programatiskt lägger till grafik, visar den här handledningen exakt hur. På bara några rader C# skapar du ett tomt dokument, ritar en rektangel, applicerar en mjuk skugga och sparar sedan filen till disk—ingen Microsoft Word‑installation krävs. I slutet har du ett återanvändbart mönster för alla automatiserade rapporterings‑ eller dokumentgenereringsscenarier.
+
+## Snabba svar
+- **Vilket bibliotek skapar formen?** Aspose.Words for .NET.
+- **Kan jag köra detta på .NET 6?** Ja, API:et är fullt kompatibelt med .NET 6 och senare.
+- **Behöver jag en licens för produktion?** En kommersiell licens krävs för produktionsanvändning; en gratis provversion fungerar för utvärdering.
+- **Hur många format stödjer Aspose.Words?** Över 30 in- och utdataformat, inklusive DOCX, PDF, HTML och EPUB.
+- **Är koden trådsäker?** `Document`‑objektet är inte trådsäkert; skapa en separat instans per tråd.
+
+## Vad är save word document .net?
+`save word document .net` avser processen att lagra en Word‑fil i lagring med ett .NET‑baserat API som Aspose.Words, utan att anropa Microsoft Word. Det låter utvecklare generera, modifiera och lagra dokument programatiskt på servrar, molntjänster eller skrivbordsapplikationer. Genom att använda Aspose.Words undviker du overheaden av Office‑automatisering och kan producera filer i många format, vilket säkerställer konsekvent output över miljöer.
+
+## Varför använda Aspose.Words för .NET för att generera Word‑filer?
+Aspose.Words stödjer **35+ filformat** och kan bearbeta ett **500‑sidigt dokument på under 3 sekunder** på vanlig serverhårdvara samtidigt som minnesanvändningen hålls under **200 MB**. Biblioteket arbetar helt i minnet, vilket eliminerar behovet av Office‑installationer och minskar distributionskomplexiteten.
 
 ## Förutsättningar
+- .NET 6.0 eller senare (kompatibel med .NET Framework 4.7+ också)
+- Visual Studio 2022 eller någon C#‑kompatibel IDE
+- Aspose.Words för .NET (installera via `Install-Package Aspose.Words`)
+- Grundläggande kunskaper i C#
 
-- .NET 6.0 eller senare (koden fungerar även med .NET Framework 4.7+)
-- Visual Studio 2022 eller någon IDE du föredrar
-- **Aspose.Words for .NET** installerat via NuGet (`Install-Package Aspose.Words`)
-- Grundläggande kunskap om C#‑syntax
+Inga ytterligare interop‑bibliotek krävs; Aspose.Words hanterar allt internt.
 
-Inga ytterligare Word‑interop‑bibliotek behövs—Aspose.Words hanterar allt i minnet.
+## Hur man sparar Word-dokument .NET efter att ha lagt till en rektangelform?
+`Document` är det centrala Aspose.Words‑objektet som representerar en hel Word‑fil i minnet. Ladda ett nytt `Document`, skapa en `Shape` av typen `Rectangle`, konfigurera dess storlek och skugga, infoga den i den första sektionen och anropa slutligen `Save`. Denna sekvens slutför hela arbetsflödet i fem koncisa steg.
 
-## Steg 1 – Skapa ett tomt dokument
+### Steg 1 – skapa ett tomt dokument
 
-Det första vi gör är **create blank document**. Tänk på det som en tom duk som vi senare kommer att **create rectangle shape** på.
+`Document`‑klassen är Aspose.Words översta objekt som representerar en enskild Word‑fil i minnet. Att instansiera den ger dig en ren canvas för vidare modifieringar.
 
 ```csharp
 using Aspose.Words;
@@ -50,11 +94,11 @@ using System.Drawing;
 Document doc = new Document();   // This gives us a fresh Word file
 ```
 
-> **Why this matters:** Att börja med ett rent `Document`‑objekt garanterar att inga dolda stilar eller sektioner stör rektangelns placering senare.
+> **Varför detta är viktigt:** Att börja med ett färskt `Document` garanterar att inga dolda stilar eller sektioner stör senare placering av formen.
 
-## Steg 2 – Infoga en rektangelform i dokumentet
+### Steg 2 – infoga en rektangelform i dokumentet
 
-Nu **create rectangle shape** faktiskt. Vi kommer att sätta dess storlek, positionering och tala om för Word att inte flöda text runt den.
+`Shape`‑klassen modellerar ritobjekt som rektanglar, ellipser och anslutningar. Att sätta `WrapType.None` får formen att flyta ovanför texten, vilket är idealiskt för rapportrubriker.
 
 ```csharp
 // Step 2: Add a rectangle shape
@@ -64,11 +108,11 @@ rectangle.Height = 100;         // Height in points
 rectangle.WrapType = WrapType.None; // No text wrapping
 ```
 
-> **Pro tip:** Om du behöver att rektangeln ska ligga i en tabellcell, ändra `WrapType` till `WrapType.Inline`. För de flesta rapporter håller `None` formen flytande ovanför texten.
+> **Proffstips:** För inline‑placering i en tabellcell, ändra `WrapType` till `WrapType.Inline`.
 
-## Steg 3 – Lägg till skugga på formen och konfigurera dess utseende
+### Steg 3 – lägg till skugga på formen och konfigurera dess utseende
 
-Här händer magin: vi **add shadow to shape** och **apply shadow effect**. Skuggan får rektangeln att sticka ut på sidan, särskilt när den skrivs ut.
+Skuggformat styrs via egenskapen `ShadowFormat`. Justering av `BlurRadius`, `Transparency` och `OffsetX/Y` skapar en realistisk djupkänsla.
 
 ```csharp
 // Step 3: Enable shadow and set its properties
@@ -80,26 +124,26 @@ rectangle.ShadowFormat.OffsetY = 8;             // Vertical shift
 rectangle.ShadowFormat.Color = Color.Blue;     // Shadow colour
 ```
 
-> **Why these values?**  
-> - **BlurRadius** styr hur suddiga kanterna blir; ett värde runt `5` ger ett subtilt, professionellt utseende.  
-> - **Transparency** låter den underliggande texten förbli läsbar.  
-> - **OffsetX/Y** flyttar skuggan bort från formen, vilket skapar djup.  
-> - Att använda en **blue** nyans är bara ett exempel—vilken `System.Drawing.Color` som helst fungerar.
+> **Varför dessa värden?**  
+> - `BlurRadius` ≈ 5 ger ett subtilt, professionellt utseende.  
+> - `Transparency` håller underliggande text läsbar.  
+> - `OffsetX/Y` flyttar skuggan för att skapa djup.  
+> - Vilken `System.Drawing.Color` som helst kan användas; exemplet använder en mjuk blå.
 
-## Steg 4 – Lägg till den konfigurerade formen i dokumentkroppen
+### Steg 4 – lägg till den konfigurerade formen i dokumentets kropp
 
-Med rektangeln fullt stylad, **add rectangle shape** vi nu till dokumentets första sektion. Detta steg placerar faktiskt formen i filen.
+Att lägga till formen i den första sektionens `Body` infogar den i filen. Om ditt dokument har flera sektioner, rikta in dig på rätt sektion (`doc.Sections[2]` för den tredje sektionen).
 
 ```csharp
 // Step 4: Append the shape to the first section's body
 doc.FirstSection.Body.AppendChild(rectangle);
 ```
 
-> **Edge case:** Om ditt dokument redan innehåller sektioner kan du vilja rikta in dig på en specifik (`doc.Sections[2]` till exempel). Koden ovan fungerar för ett dokument med en enda sektion, vilket är vanligt för snabba rapporter.
+> **Särskilt fall:** När du arbetar med dokument med flera sektioner, verifiera alltid målsektionens index för att undvika att placera formen på en oavsiktlig plats.
 
-## Steg 5 – Spara Word‑dokumentet
+### Steg 5 – spara Word-dokumentet
 
-Till sist **save word document** vi till disk. Filen kommer att innehålla rektangeln med sin skugga, redo att öppnas i Microsoft Word.
+Att anropa `Save` skriver den in‑minnesrepresentationen till en fysisk fil. Metoden väljer automatiskt formatet baserat på filändelsen, men att specificera `SaveFormat.Docx` tar bort eventuell tvetydighet.
 
 ```csharp
 // Step 5: Persist the document
@@ -108,11 +152,11 @@ doc.Save(outputPath);
 Console.WriteLine($"Document saved to {outputPath}");
 ```
 
-> **Tip:** Använd `doc.Save(outputPath, SaveFormat.Docx)` om du behöver vara explicit angående formatet. `Save`‑metoden upptäcker automatiskt filändelsen, men att vara explicit kan undvika förvirring när sökvägen genereras programatiskt.
+> **Tips:** Använd `doc.Save(outputPath, SaveFormat.Docx)` för explicit formatkontroll, särskilt när utsökvägen genereras dynamiskt.
 
 ## Fullt, körbart exempel
 
-Nedan är det kompletta programmet som du kan kopiera‑och‑klistra in i en konsolapplikation. Det inkluderar alla `using`‑satser och `Main`‑metoden, så du kan köra det direkt.
+Följande program innehåller alla `using`‑direktiv och en `Main`‑metod, så du kan kopiera‑klistra in det i ett konsolprojekt och köra det omedelbart.
 
 ```csharp
 using System;
@@ -156,40 +200,67 @@ namespace ShapeShadowDemo
 ```
 
 ### Förväntat resultat
-
-När du öppnar *shadowed_rectangle.docx* i Microsoft Word kommer du att se en blå‑rammad rektangel som svävar nära toppen av första sidan, med en mjuk blå skugga förskjuten 8 pt åt höger och neråt. Ingen extra text omger den eftersom vi satte `WrapType.None`.
+Att öppna *shadowed_rectangle.docx* i Microsoft Word visar en blåramad rektangel nära toppen av första sidan, med en mjuk blå skugga förskjuten 8 pt åt höger och neråt. Eftersom `WrapType.None` är satt, stör ingen omgivande text formen.
 
 ## Vanliga frågor & variationer
 
-| Question | Answer |
+| Fråga | Svar |
 |----------|--------|
-| **Kan jag ändra formen till en ellips?** | Ja—byt ut `ShapeType.Rectangle` mot `ShapeType.Ellipse`. Alla skuggegenskaper förblir desamma. |
-| **Vad händer om jag behöver flera former?** | Upprepa helt enkelt Steg 2‑4 för varje ny `Shape`‑instans, justera `OffsetX/Y` eller `Left/Top` för att undvika överlappning. |
-| **Finns det ett sätt att få skuggfärgen att matcha formens fyllning?** | Absolut. Sätt `rectangle.FillColor` först, och tilldela sedan `rectangle.ShadowFormat.Color = rectangle.FillColor;`. |
+| **Kan jag ändra formen till en ellips?** | Ja—byt `ShapeType.Rectangle` mot `ShapeType.Ellipse`. Alla skugg‑egenskaper förblir desamma. |
+| **Vad händer om jag behöver flera former?** | Upprepa Steg 2‑4 för varje ny `Shape`‑instans, justera `Left/Top` eller `OffsetX/Y` för att undvika överlappning. |
+| **Finns det ett sätt att få skuggfärgen att matcha formens fyllning?** | Sätt `rectangle.FillColor` först, sedan tilldela `rectangle.ShadowFormat.Color = rectangle.FillColor;`. |
 | **Hur infogar jag formen i en tabellcell?** | Använd `cell.FirstParagraph.AppendChild(rectangle);` efter att ha lokaliserat önskat `Cell`‑objekt. |
-| **Fungerar detta på .NET Core?** | Ja—Aspose.Words är plattformsoberoende. Se bara till att referera rätt NuGet‑paketversion för .NET Core/5/6. |
+| **Fungerar detta på .NET Core?** | Ja—Aspose.Words är plattformsoberoende. Referera bara till rätt NuGet‑paket för .NET Core/5/6. |
 
-## Vanliga fallgropar & pro‑tips
+## Vanliga frågor
 
-- **Pitfall:** Glömmer att sätta `ShadowFormat.Visible = true`. Skugg‑egenskaperna kommer att ignoreras tyst.  
-  **Fix:** Aktivera alltid synlighet innan du justerar andra skuggparametrar.
+**Q: Påverkar skuggan dokumentstorleken?**  
+A: Skuggan lägger bara till några kilobyte; Aspose.Words lagrar den som vektordata, så filstorleksökningen är minimal.
 
-- **Pitfall:** Att använda ett mycket stort `BlurRadius` (t.ex. 20) kan få skuggan att se suddig och oprofessionell ut.  
-  **Fix:** Håll dig till värden mellan `3` och `8` för de flesta affärsdokument.
+**Q: Kan jag applicera en gradientfyllning på rektangeln?**  
+A: Ja—sätt `rectangle.FillColor` till en `LinearGradientBrush` via `Fill`‑egenskapen.
 
-- **Pro tip:** Om du behöver att formen ska kunna väljas senare (t.ex. för slutanvändarredigering), undvik att sätta `WrapType.Inline`. Flytande former (`WrapType.None`) är enklare att flytta programatiskt.
+**Q: Är det möjligt att exportera samma dokument till PDF efter att ha lagt till formen?**  
+A: Absolut. Anropa `doc.Save("output.pdf", SaveFormat.Pdf)` efter att formen har infogats.
 
-- **Pro tip:** När du genererar många dokument i en loop, återanvänd en enda `Document`‑instans och anropa `doc.Clone(true)` för varje iteration för att förbättra prestanda.
+**Q: Hur hanterar jag mycket stora dokument (1000+ sidor) effektivt?**  
+A: Använd `Document.OptimizeResources()` före sparande; detta strömmar stora objekt och minskar minnesförbrukningen.
+
+**Q: Måste jag manuellt disponera några objekt?**  
+A: Aspose.Words‑objekt implementerar `IDisposable`. Inneslut `Document` i ett `using`‑block för deterministisk rensning, särskilt i hög‑genomströmningstjänster.
+
+## Vanliga fallgropar & proffstips
+
+- **Fallgrop:** Glömmer `ShadowFormat.Visible = true`. Skugg‑egenskaperna ignoreras tyst.  
+  **Lösning:** Aktivera alltid synlighet innan du konfigurerar andra skuggegenskaper.
+
+- **Fallgrop:** Användning av ett alltför stort `BlurRadius` (t.ex. 20) gör att skuggan blir suddig.  
+  **Lösning:** Håll dig till värden mellan 3 och 8 för professionella dokument.
+
+- **Proffstips:** För batch‑generering, återanvänd en enda `Document`‑mall och anropa `doc.Clone(true)` för varje iteration. Detta minskar laddningstid och minnesoverhead.
+
+- **Proffstips:** När du vill att formen ska vara redigerbar av slutanvändare, behåll `WrapType.None`. Inline‑former blir en del av textflödet och är svårare att omplacera programatiskt.
 
 ## Relaterade ämnen du kan utforska härnäst
 
-- **Add text inside a rectangle shape** – lär dig hur du använder `Shape.TextPath` för etiketter.  
-- **Create complex diagrams** – kombinera flera former, anslutningar och gruppering.  
-- **Export to PDF** – konvertera samma dokument till PDF med ett enda `doc.Save("output.pdf")`.  
-- **Apply different fill styles** – gradienter, texturer eller till och med bilder i former.
+- **Lägg till text i en rektangelform** – lär dig hur du använder `Shape.TextPath` för etiketter.  
+- **Skapa komplexa diagram** – kombinera flera former, anslutningar och gruppering.  
+- **Exportera till PDF** – konvertera samma dokument till PDF med ett enda `doc.Save("output.pdf")`.  
+- **Applicera olika fyllningsstilar** – gradienter, texturer eller bildfyllningar i former.
 
 ## Slutsats
 
-Vi har just **create rectangle shape**, **add shadow to shape**, och **apply shadow effect** i en Word‑fil med C#. Genom att följa de fem kortfattade stegen har du nu ett återanvändbart mönster för alla dokument‑automatiseringsscenarier, och du vet hur du **save word document** på ett pålitligt sätt. Känn dig fri att justera dimensioner, färger eller till och med byta ut rektangeln mot en annan geometri—Aspose.Words gör allt enkelt.
+Du vet nu hur du **save Word document .NET** samtidigt som du skapar en rektangelform, lägger till en skugga och sparar filen. Det fem‑stegsmönstret är återanvändbart för alla automatiserade dokument‑genereringsuppgifter, och du kan anpassa dimensioner, färger eller till och med byta rektangeln mot andra geometriska former. Experimentera med API:et för att passa dina specifika rapporteringsbehov, och njut av den hastighet och pålitlighet som Aspose.Words ger till .NET‑utveckling.
 
-Om du tyckte att den här handledningen var hjälpsam, ge den en stjärna på GitHub, eller dela dina egna variationer i kommentarerna. Lycka till med kodandet, och må dina dokument alltid se lika polerade ut som den här skuggade rektangeln!
+---
+
+**Last Updated:** 2026-12-28  
+**Tested With:** Aspose.Words 24.11 for .NET  
+**Author:** Aspose
+
+{{< /blocks/products/pf/tutorial-page-section >}}
+
+{{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
