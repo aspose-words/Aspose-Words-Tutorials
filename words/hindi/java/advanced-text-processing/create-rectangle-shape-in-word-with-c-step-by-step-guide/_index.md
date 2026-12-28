@@ -51,10 +51,6 @@ title: Word दस्तावेज़ .NET को rectangle shape के स�
 url: /hi/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ .NET को आयताकार आकार के साथ कैसे सहेजें
 
 यदि आपको प्रोग्रामेटिक रूप से ग्राफ़िक्स जोड़ते हुए **save Word document .NET** करने की आवश्यकता है, तो यह ट्यूटोरियल आपको ठीक‑ठीक दिखाता है कि कैसे। केवल कुछ C# लाइनों में आप एक खाली दस्तावेज़ बनाएँगे, एक आयत बनायेंगे, एक सॉफ्ट शैडो लागू करेंगे, और फिर फ़ाइल को डिस्क पर सहेजेंगे—Microsoft Word की कोई स्थापना आवश्यक नहीं। अंत तक आपके पास किसी भी स्वचालित रिपोर्टिंग या दस्तावेज़‑जनरेशन परिदृश्य के लिए पुन: उपयोग योग्य पैटर्न होगा।
@@ -248,10 +244,3 @@ Microsoft Word में *shadowed_rectangle.docx* खोलने पर पह
 **Last Updated:** 2026-12-28  
 **Tested With:** Aspose.Words 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

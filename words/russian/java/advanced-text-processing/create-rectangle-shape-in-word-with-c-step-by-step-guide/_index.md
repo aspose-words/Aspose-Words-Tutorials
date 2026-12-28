@@ -50,10 +50,6 @@ title: Как сохранить документ Word в .NET с rectangle shap
 url: /ru/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить документ Word .NET с фигурой‑прямоугольником
 
 Если вам нужно **save Word document .NET** при программном добавлении графики, этот учебник покажет вам, как это сделать. Всего за несколько строк C# вы создадите пустой документ, нарисуете прямоугольник, примените мягкую тень и затем сохраните файл на диск — без необходимости установки Microsoft Word. В конце у вас будет переиспользуемый шаблон для любой автоматизированной отчётности или генерации документов.
@@ -258,10 +254,3 @@ You now know how to **save Word document .NET** while creating a rectangle shape
 **Последнее обновление:** 2026-12-28  
 **Тестировано с:** Aspose.Words 24.11 for .NET  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

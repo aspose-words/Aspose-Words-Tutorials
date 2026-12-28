@@ -51,10 +51,6 @@ title: Πώς να αποθηκεύσετε έγγραφο Word .NET με rectan
 url: /el/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε έγγραφο Word .NET με σχήμα ορθογωνίου
 
 Αν χρειάζεστε **save Word document .NET** ενώ προσθέτετε γραφικά προγραμματιστικά, αυτό το tutorial σας δείχνει ακριβώς πώς. Σε λίγες γραμμές C# θα δημιουργήσετε ένα κενό έγγραφο, θα σχεδιάσετε ένα ορθογώνιο, θα εφαρμόσετε μια απαλή σκιά και στη συνέχεια θα αποθηκεύσετε το αρχείο στο δίσκο — χωρίς να απαιτείται εγκατάσταση του Microsoft Word. Στο τέλος θα έχετε ένα επαναχρησιμοποιήσιμο πρότυπο για οποιοδήποτε αυτοματοποιημένο σενάριο αναφοράς ή δημιουργίας εγγράφων.
@@ -259,10 +255,3 @@ A: Τα αντικείμενα του Aspose.Words υλοποιούν το `IDis
 **Last Updated:** 2026-12-28  
 **Tested With:** Aspose.Words 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

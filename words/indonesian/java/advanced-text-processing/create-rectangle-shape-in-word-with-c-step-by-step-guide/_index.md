@@ -51,10 +51,6 @@ title: Cara menyimpan dokumen Word .NET dengan bentuk persegi panjang
 url: /id/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan dokumen Word .NET dengan bentuk persegi panjang
 
 Jika Anda perlu **save Word document .NET** sambil menambahkan grafik secara programatik, tutorial ini menunjukkan cara melakukannya secara tepat. Dalam beberapa baris C# saja Anda akan membuat dokumen kosong, menggambar persegi panjang, menerapkan bayangan lembut, dan kemudian menyimpan file ke disk—tanpa memerlukan instalasi Microsoft Word. Pada akhir tutorial Anda akan memiliki pola yang dapat digunakan kembali untuk skenario pelaporan otomatis atau pembuatan dokumen apa pun.
@@ -259,10 +255,3 @@ Anda sekarang tahu cara **save Word document .NET** sambil membuat bentuk perseg
 **Terakhir Diperbarui:** 2026-12-28  
 **Diuji Dengan:** Aspose.Words 24.11 for .NET  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: .NET Word 문서를 rectangle shape 로 저장하는 방법
 url: /ko/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 직사각형 모양을 사용하여 Word 문서 .NET 저장하는 방법
 
 프로그래밍으로 그래픽을 추가하면서 **save Word document .NET**이 필요하다면, 이 튜토리얼이 정확한 방법을 보여줍니다. 몇 줄의 C# 코드만으로 빈 문서를 만들고, 직사각형을 그린 뒤 부드러운 그림자를 적용하고 파일을 디스크에 저장합니다—Microsoft Word 설치가 필요 없습니다. 끝까지 진행하면 자동 보고서나 문서 생성 시나리오에 재사용 가능한 패턴을 얻게 됩니다.
@@ -257,10 +253,3 @@ A: Aspose.Words 객체는 `IDisposable`을 구현합니다. 특히 고처리량 
 **마지막 업데이트:** 2026-12-28  
 **테스트 환경:** Aspose.Words 24.11 for .NET  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

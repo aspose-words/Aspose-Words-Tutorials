@@ -49,10 +49,6 @@ title: .NET の Word ドキュメントを rectangle shape で保存する方法
 url: /ja/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメント .NET を矩形シェイプで保存する方法
 
 プログラムでグラフィックを追加しながら **save Word document .NET** が必要な場合、このチュートリアルで正確な手順を示します。数行の C# で空白のドキュメントを作成し、矩形を描画し、ソフトシャドウを適用し、ファイルをディスクに保存します—Microsoft Word のインストールは不要です。最後まで読むと、あらゆる自動レポートやドキュメント生成シナリオで再利用できるパターンが手に入ります。
@@ -257,10 +253,3 @@ A: Aspose.Words のオブジェクトは `IDisposable` を実装しています�
 **最終更新日:** 2026-12-28  
 **テスト環境:** Aspose.Words 24.11 for .NET  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

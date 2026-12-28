@@ -50,10 +50,6 @@ title: Jak uložit Word dokument .NET s rectangle shape
 url: /cs/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit dokument Word .NET s obdélníkovým tvarem
 
 Pokud potřebujete **save Word document .NET** a zároveň programově přidávat grafiku, tento tutoriál vám přesně ukáže, jak na to. Za pouhých několik řádků C# vytvoříte prázdný dokument, nakreslíte obdélník, aplikujete měkký stín a poté soubor uložíte na disk – není vyžadována instalace Microsoft Word. Na konci budete mít znovupoužitelný vzor pro jakýkoli scénář automatizovaného reportování nebo generování dokumentů.
@@ -258,10 +254,3 @@ Nyní víte, jak **save Word document .NET** při vytváření obdélníkového 
 **Poslední aktualizace:** 2026-12-28  
 **Testováno s:** Aspose.Words 24.11 for .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

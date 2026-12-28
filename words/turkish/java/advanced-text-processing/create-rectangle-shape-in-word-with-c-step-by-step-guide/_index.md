@@ -51,10 +51,6 @@ title: Word belgesini .NET ile rectangle shape kullanarak nasıl kaydedilir
 url: /tr/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word belgesini .NET ile bir dikdörtgen şekliyle kaydetme
 
 Eğer **Word belgesini .NET** programlı olarak grafik ekleyerek kaydetmeniz gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Sadece birkaç C# satırıyla boş bir belge oluşturacak, bir dikdörtgen çizecek, yumuşak bir gölge uygulayacak ve ardından dosyayı diske kaydedeceksiniz—Microsoft Word kurulumu gerekmez. Sonunda, otomatik raporlama veya belge‑oluşturma senaryoları için yeniden kullanılabilir bir desen elde edeceksiniz.
@@ -259,10 +255,3 @@ Artık **Word belgesini .NET** ile bir dikdörtgen şekli, gölge ekleyerek ve d
 **Son Güncelleme:** 2026-12-28  
 **Test Edilen Versiyon:** Aspose.Words 24.11 for .NET  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

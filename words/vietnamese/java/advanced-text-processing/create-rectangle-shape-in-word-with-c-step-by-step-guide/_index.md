@@ -49,10 +49,6 @@ title: Cách lưu tài liệu Word .NET với rectangle shape
 url: /vi/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu tài liệu Word .NET với hình chữ nhật
 
 Nếu bạn cần **save Word document .NET** trong khi lập trình thêm đồ họa, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Chỉ trong vài dòng C# bạn sẽ tạo một tài liệu trống, vẽ một hình chữ nhật, áp dụng bóng mềm, và sau đó lưu tệp vào đĩa—không cần cài đặt Microsoft Word. Khi kết thúc, bạn sẽ có một mẫu có thể tái sử dụng cho bất kỳ kịch bản báo cáo tự động hoặc tạo tài liệu nào.
@@ -257,10 +253,3 @@ Bây giờ bạn đã biết cách **save Word document .NET** trong khi tạo m
 **Cập nhật lần cuối:** 2026-12-28  
 **Kiểm tra với:** Aspose.Words 24.11 cho .NET  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

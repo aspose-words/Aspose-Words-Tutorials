@@ -49,10 +49,6 @@ title: كيفية حفظ مستند Word .NET مع شكل مستطيل
 url: /ar/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ مستند Word .NET مع شكل مستطيل
 
 إذا كنت بحاجة إلى **save Word document .NET** أثناء إضافة الرسومات برمجياً، فإن هذا البرنامج التعليمي يوضح لك بالضبط كيفية القيام بذلك. في بضع أسطر فقط من C# ستنشئ مستندًا فارغًا، ترسم مستطيلًا، تطبق ظلًا ناعمًا، ثم تحفظ الملف على القرص—دون الحاجة إلى تثبيت Microsoft Word. في النهاية ستحصل على نمط قابل لإعادة الاستخدام لأي سيناريو تقارير أو توليد مستندات تلقائي.
@@ -252,10 +248,3 @@ namespace ShapeShadowDemo
 **آخر تحديث:** 2026-12-28  
 **تم الاختبار مع:** Aspose.Words 24.11 for .NET  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

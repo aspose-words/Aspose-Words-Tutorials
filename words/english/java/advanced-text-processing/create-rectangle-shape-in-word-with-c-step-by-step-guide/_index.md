@@ -53,10 +53,6 @@ title: How to save Word document .NET with a rectangle shape
 url: /java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save Word document .NET with a rectangle shape
 
 If you need to **save Word document .NET** while programmatically adding graphics, this tutorial shows you exactly how. In just a few lines of C# you’ll create a blank document, draw a rectangle, apply a soft shadow, and then save the file to disk—no Microsoft Word installation required. By the end you’ll have a reusable pattern for any automated reporting or document‑generation scenario.
@@ -261,10 +257,3 @@ You now know how to **save Word document .NET** while creating a rectangle shape
 **Last Updated:** 2026-12-28  
 **Tested With:** Aspose.Words 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

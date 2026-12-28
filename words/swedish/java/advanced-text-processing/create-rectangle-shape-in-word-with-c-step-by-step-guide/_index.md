@@ -49,10 +49,6 @@ title: Hur man sparar Word-dokument .NET med en rektangel
 url: /sv/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar Word-dokument .NET med en rektangelform
 
 Om du behöver **save Word document .NET** medan du programatiskt lägger till grafik, visar den här handledningen exakt hur. På bara några rader C# skapar du ett tomt dokument, ritar en rektangel, applicerar en mjuk skugga och sparar sedan filen till disk—ingen Microsoft Word‑installation krävs. I slutet har du ett återanvändbart mönster för alla automatiserade rapporterings‑ eller dokumentgenereringsscenarier.
@@ -257,10 +253,3 @@ Du vet nu hur du **save Word document .NET** samtidigt som du skapar en rektange
 **Last Updated:** 2026-12-28  
 **Tested With:** Aspose.Words 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

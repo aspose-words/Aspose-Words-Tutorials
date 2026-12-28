@@ -51,10 +51,6 @@ title: Come salvare un documento Word .NET con una forma rettangolare
 url: /it/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare un documento Word .NET con una forma rettangolare
 
 Se hai bisogno di **salvare un documento Word .NET** aggiungendo grafiche in modo programmatico, questo tutorial ti mostra esattamente come fare. In poche righe di C# creerai un documento vuoto, disegnerai un rettangolo, applicherai un'ombra morbida e poi salverai il file su disco—senza la necessità di installare Microsoft Word. Alla fine avrai un modello riutilizzabile per qualsiasi scenario di reporting automatizzato o generazione di documenti.
@@ -259,10 +255,3 @@ Ora sai come **salvare un documento Word .NET** creando una forma rettangolare, 
 **Last Updated:** 2026-12-28  
 **Tested With:** Aspose.Words 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

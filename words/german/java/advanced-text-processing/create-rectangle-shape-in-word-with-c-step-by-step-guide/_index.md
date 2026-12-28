@@ -51,10 +51,6 @@ title: Wie man ein Word-Dokument in .NET mit einer rectangle shape speichert
 url: /de/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Word-Dokument .NET mit einer Rechteckform speichert
 
 Wenn Sie **Word-Dokument .NET speichern** müssen, während Sie programmgesteuert Grafiken hinzufügen, zeigt Ihnen dieses Tutorial genau, wie es geht. Mit nur wenigen Zeilen C# erstellen Sie ein leeres Dokument, zeichnen ein Rechteck, wenden einen weichen Schatten an und speichern die Datei dann auf dem Datenträger – ohne dass eine Microsoft Word‑Installation erforderlich ist. Am Ende haben Sie ein wiederverwendbares Muster für jede automatisierte Berichts‑ oder Dokumentgenerierungssituation.
@@ -259,10 +255,3 @@ Sie wissen jetzt, wie Sie **Word-Dokument .NET speichern** können, während Sie
 **Zuletzt aktualisiert:** 2026-12-28  
 **Getestet mit:** Aspose.Words 24.11 für .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

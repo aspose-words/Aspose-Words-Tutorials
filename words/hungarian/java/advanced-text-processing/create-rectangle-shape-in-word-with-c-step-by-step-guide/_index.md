@@ -51,10 +51,6 @@ title: Hogyan mentse el a Word-dokumentumot .NET-ben egy téglalap alakzattal
 url: /hu/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a Word dokumentumot .NET-ben egy téglalap alakzattal
 
 Ha **save Word document .NET**-t kell mentenie, miközben programozottan grafikai elemeket ad hozzá, ez a bemutató pontosan megmutatja, hogyan. Néhány C# sorral létrehoz egy üres dokumentumot, rajzol egy téglalapot, alkalmaz egy lágy árnyékot, majd elmenti a fájlt a lemezre – Microsoft Word telepítés nélkül. A végére egy újrahasználható mintát kap bármilyen automatizált jelentéskészítési vagy dokumentum‑generálási forgatókönyvhöz.
@@ -259,10 +255,3 @@ Most már tudja, hogyan **save Word document .NET** miközben egy téglalap alak
 **Legutóbb frissítve:** 2026-12-28  
 **Tesztelve:** Aspose.Words 24.11 for .NET  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

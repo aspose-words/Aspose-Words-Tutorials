@@ -50,10 +50,6 @@ title: Hoe een Word-document .NET opslaan met een rechthoekvorm
 url: /nl/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Word-document .NET opslaan met een rechthoekvorm
 
 Als je **save Word document .NET** moet terwijl je programmatisch grafische elementen toevoegt, laat deze tutorial je precies zien hoe. In slechts een paar regels C# maak je een leeg document, teken je een rechthoek, pas je een zachte schaduw toe, en sla je het bestand vervolgens op schijf op—geen Microsoft Word‑installatie vereist. Aan het einde heb je een herbruikbaar patroon voor elke geautomatiseerde rapportage‑ of documentgeneratiescenario.
@@ -258,10 +254,3 @@ Je weet nu hoe je **save Word document .NET** kunt uitvoeren terwijl je een rech
 **Laatst bijgewerkt:** 2026-12-28  
 **Getest met:** Aspose.Words 24.11 for .NET  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 如何在 .NET 中使用矩形形状保存 Word 文档
 url: /zh/java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中保存 Word 文档并添加矩形形状
 
 如果您需要在以编程方式添加图形的同时 **save Word document .NET**，本教程将准确展示操作方法。只需几行 C# 代码，您就可以创建一个空白文档，绘制矩形，应用柔和阴影，然后将文件保存到磁盘——无需安装 Microsoft Word。完成后，您将拥有一个可重复使用的模式，适用于任何自动化报告或文档生成场景。
@@ -256,10 +252,3 @@ A: Aspose.Words 对象实现了 `IDisposable`。在高吞吐服务中，建议�
 **最后更新：** 2026-12-28  
 **测试环境：** Aspose.Words 24.11 for .NET  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
