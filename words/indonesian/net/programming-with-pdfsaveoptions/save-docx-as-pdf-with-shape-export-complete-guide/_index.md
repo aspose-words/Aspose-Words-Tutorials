@@ -158,8 +158,6 @@ Buka PDF yang dihasilkan dan verifikasi bahwa semua bentuk mempertahankan posisi
 
 Berikut adalah screenshot skematis (placeholder) yang menunjukkan sebelum/ sesudah dokumen dengan kotak teks mengambang.
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *Gambar ini menggambarkan bagaimana bentuk tetap persis di tempat semula dalam file Word asli setelah konversi.*
 
 ## Kesimpulan

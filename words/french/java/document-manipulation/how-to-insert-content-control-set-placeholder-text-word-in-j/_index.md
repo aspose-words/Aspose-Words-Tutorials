@@ -174,8 +174,6 @@ Suivre ces directives garantit que chaque fois que vous **how to insert content 
 
 L'exécution du programme complet n'affiche aucune sortie console, mais le `output.docx` généré ressemble à ceci :
 
-![Document Word montrant un contrôle de contenu avec texte d'espace réservé](images/content-control-placeholder.png "Capture d'écran montrant comment insérer un contrôle de contenu dans un document Word")
-
 *Texte alternatif de l'image :* **Capture d'écran montrant comment insérer un contrôle de contenu dans un document Word** (contient le mot‑clé principal).
 
 L'espace réservé « Enter text here » apparaît en gris clair. Cliquer à l'intérieur de la zone vous permet de saisir du contenu réel, démontrant que le contrôle de contenu est fonctionnel.

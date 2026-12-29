@@ -220,4 +220,4 @@ VS Code, GitHub 프리뷰 또는 MathJax를 지원하는 any Markdown 뷰어�
 
 한 번 시도해 보고 옵션을 조정하여 Markdown 문서가 원본 Word 파일만큼 깔끔하게 보이도록 하세요. 질문이나 특이한 엣지 케이스가 있나요? 댓글을 남겨 주세요—행복한 코딩 되세요!  
 
-![how to embed images 예시](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

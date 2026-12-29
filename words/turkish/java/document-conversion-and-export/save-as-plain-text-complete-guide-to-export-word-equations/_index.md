@@ -197,8 +197,6 @@ Kesinlikle. Yükleme ve kaydetme mantığını `File[] files = new File("inputFo
 
 ## Görsel Genel Bakış
 
-![save as plain text workflow diagram](placeholder.png){alt="save as plain text workflow showing load, configure options, and save steps"}
-
 Diagram, az önce kodladığımız üç adımlı hattı gösterir: Yükle → Yapılandır → Kaydet.
 
 ## Sonuç

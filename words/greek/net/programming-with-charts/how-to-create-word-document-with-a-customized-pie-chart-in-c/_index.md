@@ -137,8 +137,6 @@ class Program
 
 Όταν ανοίξετε το `CustomPieChart.docx`, θα δείτε ένα γράφημα πίτας με τέσσερις φέτες, η καθεμία ετικετοποιημένη έξω από τη φέτα, συνδεδεμένη με γραμμές οδηγού, και εμφανίζοντας τόσο την τιμή όσο και το ποσοστό.
 
-![Screenshot of a Word document that contains a customized pie chart created with C#](image-placeholder.png)
-
 *Η εικόνα δείχνει το τελικό αποτέλεσμα του οδηγού **create word document**.*
 
 ## Κοινές παραλλαγές και ειδικές περιπτώσεις

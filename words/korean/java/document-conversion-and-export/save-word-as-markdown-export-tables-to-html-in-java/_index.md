@@ -242,8 +242,6 @@ Run it, open `TableExport.md`, and you’ll see your tables rendered as HTML ins
 
 프로그램을 실행하고 `TableExport.md` 를 열면 테이블이 Markdown 안에 HTML로 렌더링된 것을 확인할 수 있습니다. 순수 Markdown 테이블이 필요하면 `MarkdownExportAsHtml.TABLES` 를 `MarkdownExportAsHtml.NONE` 으로 교체하면 됩니다—이것이 **export tables markdown** 전환 방법입니다.
 
-![HTML 테이블이 포함된 Word를 Markdown으로 저장](placeholder-image.png "HTML 테이블이 포함된 Word를 Markdown으로 저장
-
 ## 다음에 배울 내용은?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

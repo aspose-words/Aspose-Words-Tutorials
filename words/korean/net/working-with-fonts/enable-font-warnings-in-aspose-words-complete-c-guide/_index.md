@@ -40,7 +40,6 @@ Aspose.Words에 대한 사전 경험은 필요 없으며, C# 및 .NET에 대한 
 
 ---
 
-![Enable font warnings diagram](placeholder-image.png "Enable font warnings diagram")
 *Alt text: 누락된 글꼴이 대체될 때 이벤트 흐름을 보여주는 글꼴 경고 다이어그램.*
 
 ## 단계 1: LoadOptions 설정 및 글꼴 경고 활성화

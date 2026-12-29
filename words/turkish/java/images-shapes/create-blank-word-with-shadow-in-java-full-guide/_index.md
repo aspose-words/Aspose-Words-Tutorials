@@ -39,8 +39,6 @@ Demo için ekstra Maven veya Gradle yapılandırması gerekmez; sadece Aspose JA
 
 ---
 
-![gölgeyle boş Word belgesi oluşturma örneği](image-placeholder.png){: .center alt="gölgeyle boş Word belgesi oluşturma örneği"}
-
 ## Boş Word oluşturma – Belgeyi Başlatma
 
 İlk adım, yepyeni, boş bir Word dosyası oluşturmak. Bunu, daha sonra şekiller, tablolar veya metin çizebileceğiniz temiz bir tuval olarak düşünün.

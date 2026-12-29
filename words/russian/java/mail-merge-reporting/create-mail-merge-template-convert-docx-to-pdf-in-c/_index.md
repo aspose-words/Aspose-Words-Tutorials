@@ -66,8 +66,6 @@ url: /ru/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pd
 
 И всё. Если у вас есть всё перечисленное, можно сразу переходить к реализации.
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="Диаграмма рабочего процесса создания шаблона слияния почты"}
-
 ## Шаг 1: Создать проект и установить LowCode
 
 Сначала создайте новый консольный проект:

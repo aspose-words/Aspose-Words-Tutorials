@@ -42,8 +42,6 @@ Het goede nieuws is dat je met een paar regels C# **docx naar txt** kunt **conve
 
 Als je hiermee vertrouwd bent, laten we beginnen.
 
-![Hoe een docx opslaan als txt voorbeeld](image-placeholder.png "Hoe een docx opslaan als txt")
-
 ## Stap 1: Installeer Aspose.Words
 
 Voeg eerst de bibliotheek toe aan je project:

@@ -48,8 +48,6 @@ To je vše—žádné další frameworky, žádné těžkopádné konvertory. Po
 
 Nyní můžeme začít psát kód.
 
-![Diagram znázorňující tok z DOCX → Aspose.Words → Markdown (jak exportovat markdown)](image-placeholder.png "diagram toku jak exportovat markdown")
-
 *Text alternativy obrázku: diagram toku jak exportovat markdown*
 
 ## Krok 1 – Načtení zdrojového dokumentu Word  

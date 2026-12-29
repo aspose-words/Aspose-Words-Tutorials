@@ -28,8 +28,6 @@ Potřebujete **uložit Word jako text** a přitom zachovat ty otravné matematic
 
 Představte si, že máte výzkumný článek v souboru `input.docx` plný objektů Office Math a chcete získat `equations.txt`, kde je každá rovnice reprezentována jako LaTeX. Tento tutoriál vám ukáže, jak **převést docx na txt**, **převést rovnice do LaTeXu** a nakonec **uložit word jako text** ve třech stručných krocích.
 
-![Diagram zobrazující tok konverze z DOCX na TXT s LaTeX rovnicemi](image-placeholder.png "workflow uložení word jako text")
-
 ## Co se naučíte
 
 - Jak načíst soubor DOCX, který obsahuje objekty Office Math.  

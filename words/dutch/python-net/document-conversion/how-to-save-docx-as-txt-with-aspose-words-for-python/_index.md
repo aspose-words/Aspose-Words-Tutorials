@@ -153,8 +153,6 @@ if __name__ == "__main__":
 
 Het uitvoeren van dit script genereert een `.txt`‑bestand dat de tekst van het originele document en LaTeX‑representaties van eventuele vergelijkingen bevat, waarmee het **how to convert docx to txt**‑doel wordt bereikt.
 
-![Schermafbeelding van codefragment voor het opslaan van docx als txt in Python](placeholder-image.png){: .img-fluid alt="Schermafbeelding van codefragment voor het opslaan van docx als txt in Python"}
-
 ## Conclusie
 
 Je weet nu hoe je **docx als txt kunt opslaan** met Aspose.Words voor Python, hoe je **word naar platte tekst kunt converteren**, en hoe je **vergelijkingen kunt exporteren naar latex** wanneer dat nodig is. Het volledige voorbeeld toont de aanbevolen aanpak voor het converteren van Word‑documenten naar platte‑tekst‑bestanden terwijl je wiskundige inhoud behoudt.

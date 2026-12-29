@@ -60,8 +60,6 @@ dotnet add package Aspose.Words
 
 Tutto qui—nessun binario aggiuntivo, nessun interop COM, solo un riferimento NuGet pulito.
 
-![convert word to pdf using Aspose.Words in C#](image-placeholder.png "convert word to pdf using Aspose.Words in C#")
-
 ---
 
 ## Implementazione Passo‑per‑Passo

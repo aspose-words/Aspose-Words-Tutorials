@@ -232,5 +232,3 @@ class Program
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองเชื่อม workflow นี้กับเครื่องมือสร้าง markdown เพื่อผลิตไฟล์ `.md` ที่รวมข้อความและ LaTeX ทั้งหมด — เหมาะสำหรับเอกสารที่เก็บบน Git หรือ static‑site generator หรือสำรวจ `PdfSaveOptions` ของ Aspose เพื่อให้ได้ไฟล์ PDF ควบคู่กับไฟล์ข้อความธรรมดา
 
 หากคุณเจออุปสรรคใด ๆ แสดงความคิดเห็นด้านล่างได้เลย ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับการแปลงสมการ Word เป็น LaTeX ที่สะอาดตา!
-
-![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")

@@ -135,8 +135,6 @@ Depois que o gráfico estiver totalmente configurado, você pode **gerar arquivo
 
 Ao abrir `CustomPieChart.docx`, você verá um gráfico de pizza com quatro fatias, cada uma rotulada fora da fatia, conectada por linhas de ligação e exibindo tanto o valor quanto a porcentagem.
 
-![Captura de tela de um documento Word que contém um gráfico de pizza personalizado criado com C#](image-placeholder.png)
-
 *A imagem mostra o resultado final do tutorial de **criar documento Word**.*
 
 ## Variações comuns e casos extremos

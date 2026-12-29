@@ -192,8 +192,6 @@ Bereit für den nächsten Schritt? Versuchen Sie, ein Wasserzeichen hinzuzufüge
 
 Wenn Sie auf ein Problem stoßen oder Ideen haben, wie Sie diesen Leitfaden erweitern möchten – vielleicht möchten Sie **document pdf python** mit Verschlüsselung oder digitalen Signaturen **speichern** – hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden und beim Erstellen barrierefreier PDFs!  
 
-![Beispiel docx als pdf – PDF‑Ausgabe mit schwebenden Formen als Inline‑Tags](placeholder-image.png "Beispiel docx als pdf")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

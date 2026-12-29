@@ -168,8 +168,6 @@ public class SignWord {
 
 **ผลลัพธ์ที่คาดหวัง:** หลังจากรัน, `SignedXAdES.docx` จะมีบรรทัดลายเซ็นที่มองเห็นได้ (หากเอกสารมี placeholder สำหรับลายเซ็น) และส่วนลายเซ็น XAdES‑EPES ที่ฝังอยู่. การเปิดไฟล์ใน Microsoft Word จะแสดงแบนเนอร์ **digital signature word** ที่บ่งบอกชื่อผู้ลงลายเซ็นและสถานะของใบรับรอง.
 
-![digital signature word example](placeholder-image.png){.align-center alt="digital signature word example"}
-
 ## คำถามทั่วไปและการแก้ไขปัญหา
 
 | Question | Answer |

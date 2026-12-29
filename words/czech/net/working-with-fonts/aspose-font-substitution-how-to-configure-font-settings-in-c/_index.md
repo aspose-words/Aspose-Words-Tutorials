@@ -236,5 +236,3 @@ S tímto vzorem můžete logovat chybějící písma pro shodu, upozorňovat už
 Šťastné programování a ať se vaše dokumenty vždy vykreslí s požadovaným typem písma!  
 
 ---  
-
-![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")

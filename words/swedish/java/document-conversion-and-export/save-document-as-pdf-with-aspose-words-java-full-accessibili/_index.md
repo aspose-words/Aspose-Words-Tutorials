@@ -261,8 +261,6 @@ Redo för nästa utmaning? Prova att lägga till anpassad metadata, bädda in ty
 
 Har du frågor om PDF/UA‑efterlevnad, licensiering eller hantering av andra Word‑element? Lämna en kommentar eller kolla Asposes officiella dokumentation — det finns en mängd exempel att utforska. Lycka till med kodandet, och njut av att skapa tillgängliga PDF‑filer!
 
-![spara dokument som pdf med Aspose.Words Java – exempel på tillgänglig PDF](placeholder-image.png "spara dokument som pdf med Aspose.Words Java")
-
 ## Related Tutorials
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/) → **Hur man sparar dokument som pdf med Aspose.Words för Java**

@@ -175,8 +175,6 @@ Redo för nästa steg? Prova att lägga till ett vattenmärke, bädda in egna te
 
 Om du stöter på problem eller har idéer för att utöka den här guiden — kanske du vill **spara dokument pdf python** med kryptering eller digitala signaturer — lämna en kommentar nedan. Lycka till med kodandet, och njut av att skapa tillgängliga PDF‑filer!  
 
-![exempel på att spara docx som pdf – PDF‑utdata som visar flytande former som inline‑taggar](placeholder-image.png "save docx as pdf example")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.

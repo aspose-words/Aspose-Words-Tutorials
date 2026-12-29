@@ -39,8 +39,6 @@ Si l'un de ces éléments vous est inconnu, ne vous inquiétez pas — chaque pr
 
 ---
 
-![flux de conversion docx to pdf tutorial](image-placeholder.png "Diagram illustrating a docx to pdf tutorial using LowCode")
-
 ## docx to pdf tutorial – Étape 1 : Définir les chemins de fichiers
 
 La première chose à faire est d'indiquer au convertisseur où trouver le DOCX source et où déposer le PDF résultant. Le codage en dur des chemins fonctionne pour une démonstration rapide, mais dans un projet réel vous lirez probablement ces chemins depuis un fichier de configuration ou un formulaire d'interface.

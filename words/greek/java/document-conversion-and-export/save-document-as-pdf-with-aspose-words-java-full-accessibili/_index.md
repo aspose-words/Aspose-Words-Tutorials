@@ -260,8 +260,6 @@ public class PdfUaHorizontalRule {
 
 Έχετε ερωτήσεις σχετικά με τη συμμόρφωση PDF/UA, τις άδειες ή τη διαχείριση άλλων στοιχείων του Word; Αφήστε ένα σχόλιο ή ελέγξτε την επίσημη τεκμηρίωση του Aspose — υπάρχει πληθώρα παραδειγμάτων προς εξερεύνηση. Καλή προγραμματιστική δουλειά και απολαύστε τη δημιουργία προσβάσιμων PDF!
 
-![αποθήκευση εγγράφου ως pdf χρησιμοποιώντας Aspose.Words Java – παράδειγμα προσβάσιμου PDF](placeholder-image.png "αποθήκευση εγγράφου ως pdf χρησιμοποιώντας Aspose.Words Java")
-
 ## Σχετικά Tutorials
 
 - [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

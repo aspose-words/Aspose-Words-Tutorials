@@ -28,8 +28,6 @@ Bu **Word'ü metin olarak kaydet** ve o sinir bozucu matematik formüllerini boz
 
 Düşünün ki elinizde `input.docx` içinde birçok Office Math nesnesi bulunan bir araştırma makalesi var ve her denklemin LaTeX olarak temsil edildiği `equations.txt` dosyasına ulaşmak istiyorsunuz. Bu öğreticide **docx'i txt'ye dönüştürmeyi**, **denklemleri LaTeX'e dönüştürmeyi** ve sonunda **Word'ü metin olarak kaydetmeyi** üç kısa adımda gösteriyoruz.
 
-![DOCX'ten TXT'ye LaTeX denklemleriyle dönüşüm akışını gösteren diyagram](image-placeholder.png "Word'ü metin olarak kaydet iş akışı")
-
 ## Öğrenecekleriniz
 
 - Office Math nesneleri içeren bir DOCX dosyasını nasıl yükleyeceğinizi.  

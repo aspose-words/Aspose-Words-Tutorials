@@ -194,5 +194,3 @@ Vous savez maintenant comment **créer un PDF accessible** à partir d’un fich
 Et après ? Essayez d’ajouter des **métadonnées** (titre, auteur, langue) au PDF, ou expérimentez les **signatures numériques** pour les secteurs très réglementés. Les mêmes principes s’appliquent — définissez les bonnes options, et Aspose fait le gros du travail.
 
 Si ce guide vous a été utile, partagez‑le, laissez un commentaire avec vos propres astuces, ou explorez les autres tutoriels Aspose.Words sur **saving Word as PDF**, **PDF/UA validation**, et **document automation**. Bon codage, et profitez de la création de documents réellement accessibles !  
-
-![Exemple de création de PDF accessible](image-placeholder.png "Exemple de création de PDF accessible")

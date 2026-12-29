@@ -197,8 +197,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 以下は、グループ化されたシェイプが Word ファイル内でどのように見えるかのモックアップです。  
 
-![Screenshot of grouped shapes in a Word document created with Aspose.Words](grouped_shapes_placeholder.png "group shapes in word")
-
 *画像の alt テキストにはアクセシビリティと SEO のための主要キーワードが含まれています。*
 
 ---

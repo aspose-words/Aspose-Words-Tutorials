@@ -251,8 +251,6 @@ Sentiti libero di modificare l'esempio, aggiungere logging, o incapsulare la log
 
 ---
 
-![Illustrazione del recupero di file Word danneggiato](image-placeholder.png "Recuperare file Word danneggiato – panoramica visiva")
-
 ---
 
 ## Cosa dovresti imparare dopo?

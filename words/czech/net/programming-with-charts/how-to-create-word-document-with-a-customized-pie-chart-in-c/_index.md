@@ -134,8 +134,6 @@ Po úplném nastavení grafu můžete **vygenerovat Word soubor** uložením ins
 
 Když otevřete `CustomPieChart.docx`, uvidíte koláčový graf se čtyřmi výsečemi, každou popsanou mimo výseč, propojenou vodicími čarami a zobrazující jak hodnotu, tak procento.
 
-![Snímek obrazovky Word dokumentu, který obsahuje přizpůsobený koláčový graf vytvořený v C#](image-placeholder.png)
-
 *Obrázek ukazuje konečný výsledek **vytvoření Word dokumentu** tutoriálu.*
 
 ## Běžné varianty a okrajové případy

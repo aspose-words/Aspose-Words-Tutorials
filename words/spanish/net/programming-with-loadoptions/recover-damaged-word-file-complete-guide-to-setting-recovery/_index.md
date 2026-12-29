@@ -248,8 +248,6 @@ Siéntete libre de ajustar el ejemplo, añadir registro o encapsular la lógica 
 
 ---
 
-![Ilustración de recuperación de archivo Word dañado](image-placeholder.png "Recuperar archivo Word dañado – visión general visual")
-
 ---
 
 ## ¿Qué deberías aprender a continuación?

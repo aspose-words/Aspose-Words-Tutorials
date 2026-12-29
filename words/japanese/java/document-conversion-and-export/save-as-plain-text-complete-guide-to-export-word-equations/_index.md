@@ -197,8 +197,6 @@ txtSaveOptions.setOfficeMathExportMode(OfficeMathExportMode.TEXT);
 
 ## Visual Overview
 
-![save as plain text workflow diagram](placeholder.png){alt="save as plain text workflow showing load, configure options, and save steps"}
-
 この図は、先ほどコード化した 3 ステップのパイプライン（Load → Configure → Save）を示しています。
 
 ## Conclusion

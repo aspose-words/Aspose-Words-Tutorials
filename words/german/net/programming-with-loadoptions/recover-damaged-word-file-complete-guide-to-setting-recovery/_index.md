@@ -251,8 +251,6 @@ Passen Sie das Beispiel gern an, fügen Sie Logging hinzu oder verpacken Sie die
 
 ---
 
-![Illustration zur Wiederherstellung beschädigter Word-Datei](image-placeholder.png "Beschädigte Word-Datei wiederherstellen – visuelle Übersicht")
-
 ---
 
 ## Was sollten Sie als Nächstes lernen?

@@ -40,8 +40,6 @@ No prior experience with Aspose.Words is required—just a basic familiarity wit
 
 ---
 
-![Enable font warnings diagram](placeholder-image.png "Enable font warnings diagram")
-
 *Alt text: enable font warnings diagram showing event flow when a missing font is substituted.*
 
 ## Step 1: Set Up LoadOptions and Enable Font Warnings

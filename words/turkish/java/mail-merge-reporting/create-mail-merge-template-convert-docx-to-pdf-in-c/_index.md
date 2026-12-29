@@ -66,8 +66,6 @@ We'll also sprinkle in the **convert docx to pdf** steps you need for a smooth *
 
 Bu kadar. Eğer bunlara sahipseniz, çözümün özüne doğrudan geçebiliriz.
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="Mail merge şablonu oluşturma iş akışı diyagramı"}
-
 ## Adım 1: Projeyi Kurma ve LowCode'u Yükleme
 
 İlk olarak, yeni bir konsol projesi oluşturun:

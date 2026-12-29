@@ -37,8 +37,6 @@ url: /zh/java/document-conversion-and-export/docx-to-pdf-tutorial-convert-word-t
 
 ---
 
-![docx to pdf 教程转换流程](image-placeholder.png "展示使用 LowCode 的 docx to pdf 教程的示意图")
-
 ## docx to pdf 教程 – 步骤 1：定义文件路径
 
 首先，您需要告诉转换器 DOCX 源文件的位置以及生成的 PDF 要保存到哪里。硬编码路径适用于快速演示，但在真实项目中，您可能会从配置文件或 UI 表单中读取这些路径。

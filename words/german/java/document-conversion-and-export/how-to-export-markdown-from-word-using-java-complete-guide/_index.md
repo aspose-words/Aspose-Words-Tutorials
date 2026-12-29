@@ -51,8 +51,6 @@ Das ist alles – keine zusätzlichen Frameworks, keine schweren Konverter. Wenn
 
 Jetzt können wir mit dem Schreiben von Code beginnen.
 
-![Diagramm, das den Ablauf von DOCX → Aspose.Words → Markdown (wie man Markdown exportiert) zeigt](image-placeholder.png "Diagramm zum Export von Markdown")
-
 *Bild‑Alt‑Text: Diagramm, das den Ablauf von DOCX → Aspose.Words → Markdown (wie man Markdown exportiert) zeigt*
 
 ## Schritt 1 – Laden des Quell‑Word‑Dokuments  

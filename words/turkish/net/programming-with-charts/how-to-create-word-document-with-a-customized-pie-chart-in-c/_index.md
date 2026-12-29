@@ -134,8 +134,6 @@ Grafik tamamen yapılandırıldıktan sonra, `Document` örneğini diske kaydede
 
 `CustomPieChart.docx` dosyasını açtığınızda, dört dilimli bir pasta grafiği göreceksiniz; her dilim dışarıda etiketlenmiş, lider çizgileriyle bağlanmış ve hem değer hem de yüzde gösteriyor.
 
-![C# ile oluşturulmuş özelleştirilmiş bir pasta grafiği içeren Word belgesinin ekran görüntüsü](image-placeholder.png)
-
 *Görsel, **create word document** öğreticisinin son sonucunu göstermektedir.*
 
 ## Yaygın varyasyonlar ve uç durumlar

@@ -225,5 +225,3 @@ Chúng ta vừa **create word document** từ đầu, học **how to add shape**
 Nếu bạn muốn tiến xa hơn, hãy thử thay hình chữ nhật bằng một hình ảnh tùy chỉnh, thử nghiệm các màu bóng khác nhau, hoặc tạo một báo cáo đầy đủ với nhiều section có shape. API Aspose.Words đủ linh hoạt để xử lý mọi thứ từ hoá đơn tới brochure marketing.
 
 Có câu hỏi về các loại shape khác hoặc cần hỗ trợ tích hợp vào dịch vụ ASP.NET Core? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ! 
-
-![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow

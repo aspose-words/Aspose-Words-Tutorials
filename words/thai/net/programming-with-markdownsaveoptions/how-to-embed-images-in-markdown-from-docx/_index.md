@@ -220,4 +220,4 @@ $$
 
 ลองใช้ ปรับแต่งตัวเลือก แล้วทำให้เอกสาร Markdown ของคุณดูเทียบเท่ากับไฟล์ Word ดั้งเดิม มีคำถามหรือกรณีขอบแปลก ๆ? แสดงความคิดเห็นได้เลย — Happy coding!  
 
-![วิธีฝังรูปภาพ ตัวอย่าง](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

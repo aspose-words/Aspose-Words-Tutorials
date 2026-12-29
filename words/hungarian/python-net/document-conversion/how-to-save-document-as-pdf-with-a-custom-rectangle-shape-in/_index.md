@@ -184,8 +184,6 @@ if __name__ == "__main__":
 
 A szkript futtatásával a `shadow_rectangle.pdf` jön létre, amely így néz ki:
 
-![Diagram a generált PDF‑ről, amely a téglalap alakzatot mutatja a save document as pdf után](placeholder-image.png)
-
 *A PDF egyetlen oldalt tartalmaz, amelyen egy fekete árnyékú téglalap középen helyezkedik el a dokumentumban.*
 
 ## Gyakori kérdések és szélhelyzetek

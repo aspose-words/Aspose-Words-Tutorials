@@ -197,8 +197,6 @@ Určitě. Zabalte načítací a ukládací logiku do smyčky `File[] files = new
 
 ## Vizualizace
 
-![uložit jako prostý text workflow diagram](placeholder.png){alt="uložit jako prostý text workflow ukazující kroky načtení, konfigurace možností a uložení"}
-
 Diagram ilustruje tříkrokový pipeline, který jsme právě naprogramovali: Načtení → Konfigurace → Uložení.
 
 ## Závěr

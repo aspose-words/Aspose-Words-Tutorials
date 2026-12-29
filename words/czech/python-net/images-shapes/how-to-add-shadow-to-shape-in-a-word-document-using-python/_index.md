@@ -115,8 +115,6 @@ print(f"Document saved to {output_path}")
 
 Když otevřete `output.docx`, uvidíte jednoduchý obdélník s jemným šedým stínem posunutým dolů a doprava. 30 % průhlednost stínu způsobí, že se tvar jeví jako nadzvednutý od stránky.
 
-![Add shadow to shape example](placeholder-image.png){: .align-center alt="Příklad přidání stínu k tvaru ve Word dokumentu vytvořeném pomocí Pythonu"}
-
 ## Kompletní, spustitelný skript
 
 Spojením všech částí získáte samostatný skript, který můžete okamžitě zkopírovat, vložit a spustit.

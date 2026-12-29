@@ -57,8 +57,6 @@ url: /hi/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 
 ---
 
-![How to set shadow on a shape using Aspose.Words](image-placeholder.png){alt="Aspose.Words का उपयोग करके शैप पर शैडो कैसे सेट करें"}
-
 ## आवश्यकताएँ
 
 इससे पहले कि हम आगे बढ़ें, सुनिश्चित करें कि आपके पास ये हैं:

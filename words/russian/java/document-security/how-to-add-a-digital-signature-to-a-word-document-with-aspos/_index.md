@@ -168,8 +168,6 @@ public class SignWord {
 
 **Ожидаемый результат:** После выполнения `SignedXAdES.docx` содержит видимую строку подписи (если в документе есть место‑заполнитель подписи) и встроенную часть подписи XAdES‑EPES. Открытие файла в Microsoft Word показывает баннер **digital signature word**, указывающий имя подписанта и статус сертификата.
 
-![digital signature word example](placeholder-image.png){.align-center alt="digital signature word example"}
-
 ## Часто задаваемые вопросы и устранение неполадок
 
 | Вопрос | Ответ |

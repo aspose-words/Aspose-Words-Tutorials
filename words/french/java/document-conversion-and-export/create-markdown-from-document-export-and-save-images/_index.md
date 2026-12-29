@@ -253,7 +253,6 @@ class Program
 
 Open `ExportedDoc.md` – the image reference will point to `md-resources/sample-image.png`, and the picture will display correctly in any Markdown viewer.
 
-![exemple de création de markdown à partir d’un document](placeholder.png "exemple de création de markdown à partir d’un document")
 [create markdown from document example](placeholder.png "create markdown from document example")
 
 ## Variantes fréquemment demandées

@@ -271,8 +271,6 @@ A: JVM 힙을 늘리세요(`-Xmx4g`) 또는 소스 문서를 섹션별로 나누
 
 행복한 코딩 되시고, 문서가 언제나 이식 가능하고 아름답게 렌더링되길 바랍니다!  
 
-![embed images as base64 example](placeholder-image.png)
-
 ---
 
 **마지막 업데이트:** 2026-12-05  

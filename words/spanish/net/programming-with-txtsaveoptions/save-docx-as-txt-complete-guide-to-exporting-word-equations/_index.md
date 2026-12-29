@@ -232,5 +232,3 @@ Hemos cubierto todo lo que necesitas para **guardar docx como txt** mientras **e
 ¿Listo para el próximo desafío? Intenta encadenar este flujo de trabajo con un generador markdown para producir un archivo `.md` completo que incluya tanto texto como LaTeX—perfecto para documentación respaldada por Git o generadores de sitios estáticos. O explora `PdfSaveOptions` de Aspose para obtener una versión PDF junto al archivo de texto plano.
 
 Si encuentras algún problema, deja un comentario abajo. ¡Feliz codificación y disfruta de la simplicidad de convertir ecuaciones de Word en LaTeX limpio! 
-
-![Ilustración de guardar un DOCX como TXT con ecuaciones LaTeX](placeholder-image.png "ejemplo de guardar docx como txt")

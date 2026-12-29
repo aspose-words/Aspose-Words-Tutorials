@@ -192,5 +192,3 @@ Du vet nu hur du **skapar tillgänglig pdf** från en Word‑fil med Aspose.Word
 Vad blir nästa steg? Prova att lägga till **metadata** (titel, författare, språk) i PDF‑filen, eller experimentera med **digitala signaturer** för branscher med hård efterlevnad. Samma principer gäller – sätt rätt alternativ, så sköter Aspose det tunga lyftet.
 
 Om du fann den här guiden hjälpsam, dela den, lämna en kommentar med dina egna tips, eller utforska de andra Aspose.Words‑handledningarna om **saving Word as PDF**, **PDF/UA validation**, och **document automation**. Lycka till med kodandet, och njut av att bygga riktigt tillgängliga dokument!  
-
-![Skapa tillgänglig pdf‑exempel](image-placeholder.png "Skapa tillgänglig pdf‑exempel")

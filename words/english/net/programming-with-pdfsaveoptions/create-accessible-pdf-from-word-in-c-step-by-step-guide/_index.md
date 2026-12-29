@@ -191,5 +191,3 @@ You now know how to **create accessible pdf** from a Word file using Aspose.Word
 What’s next? Try adding **metadata** (title, author, language) to the PDF, or experiment with **digital signatures** for compliance‑heavy industries. The same principles apply—set the right options, and Aspose does the heavy lifting.
 
 If you found this guide helpful, give it a share, drop a comment with your own tips, or explore the other Aspose.Words tutorials on **saving Word as PDF**, **PDF/UA validation**, and **document automation**. Happy coding, and enjoy building truly accessible documents!  
-
-![Create accessible pdf example](image-placeholder.png "Create accessible pdf example")

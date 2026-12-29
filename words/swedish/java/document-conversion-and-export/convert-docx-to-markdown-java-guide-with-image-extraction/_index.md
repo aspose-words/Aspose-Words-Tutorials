@@ -204,8 +204,6 @@ Den lilla förändringen låter dig **convert word markdown images** utan att r�
 
 ---
 
-![convert docx to markdown example](placeholder-image.png "convert docx to markdown")
-
 [konvertera docx till markdown exempel](placeholder-image.png "convert docx to markdown")
 
 [Image 1](markdown-resources/img_0.png)

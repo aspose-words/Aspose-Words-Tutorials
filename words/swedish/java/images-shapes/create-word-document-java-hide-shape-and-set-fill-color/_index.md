@@ -52,8 +52,6 @@ Handledningen förklarar också **how to hide shape** i en Word‑fil, **how to 
 
 ---
 
-![Skapa Word-dokument java – förhandsgranskning av dold form](image-placeholder.png){.align-center width=600 alt="Skapa Word-dokument java – förhandsgranskning av dold form"}
-
 ## Skapa Word-dokument java – initiera dokument och builder
 
 Det första steget är att skapa ett tomt Word‑dokument och en `DocumentBuilder` som låter dig lägga till innehåll. Initieringen av dessa objekt allokerar de interna strukturer som Aspose.Words behöver för att spåra sidor, stycken och former.

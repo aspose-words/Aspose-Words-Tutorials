@@ -276,8 +276,6 @@ Ahora tienes un ejemplo completo y ejecutable que **embed images as base64** mie
 
 ¡Feliz codificación, y que tu documentación siempre sea portable y hermosamente renderizada!  
 
-![ejemplo de incrustar imágenes como base64](placeholder-image.png)
-
 ---
 
 **Última actualización:** 2026-12-05  

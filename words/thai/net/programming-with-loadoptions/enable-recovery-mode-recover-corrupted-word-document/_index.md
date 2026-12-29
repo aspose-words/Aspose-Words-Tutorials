@@ -59,8 +59,6 @@ url: /th/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted
 
 แค่นั้นเอง ไม่ต้องเครื่องมือเพิ่มเติม ไม่ต้องแก้ไข XML ด้วยตนเอง เพียงไม่กี่บรรทัดของ C#
 
-![เปิดโหมดการกู้คืนใน Aspose.Words](image-url-placeholder.png)
-
 *ข้อความอธิบายภาพ: เปิดโหมดการกู้คืนใน Aspose.Words*
 
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.Words และตั้งค่าโปรเจกต์

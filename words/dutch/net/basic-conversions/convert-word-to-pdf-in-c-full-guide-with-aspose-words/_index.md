@@ -62,8 +62,6 @@ Dat is alles—geen extra binaries, geen COM‑interop, alleen een nette NuGet�
 
 ---
 
-![convert word to pdf met Aspose.Words in C#](image-placeholder.png "convert word to pdf met Aspose.Words in C#")
-
 ---
 
 ## Stapsgewijze implementatie

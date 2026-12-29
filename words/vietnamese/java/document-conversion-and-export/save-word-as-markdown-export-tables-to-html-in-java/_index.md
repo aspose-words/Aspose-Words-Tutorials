@@ -224,8 +224,6 @@ public class WordToMarkdownDemo {
 
 Chạy nó, mở `TableExport.md`, và bạn sẽ thấy các bảng được hiển thị dưới dạng HTML trong Markdown. Nếu cần bảng Markdown thuần, thay `MarkdownExportAsHtml.TABLES` bằng `MarkdownExportAsHtml.NONE`—đó là công tắc **export tables markdown**.
 
-![Save Word as Markdown with HTML tables](placeholder-image.png "Save Word as Markdown
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

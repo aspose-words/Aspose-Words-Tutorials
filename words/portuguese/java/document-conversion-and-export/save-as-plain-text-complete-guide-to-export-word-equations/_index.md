@@ -197,8 +197,6 @@ Com certeza. Envolva a lógica de carregamento e salvamento dentro de um loop `F
 
 ## Visão Geral Visual
 
-![save as plain text workflow diagram](placeholder.png){alt="fluxo de trabalho salvar como texto simples mostrando carregamento, configuração de opções e etapas de salvamento"}
-
 O diagrama ilustra o pipeline de três etapas que acabamos de codificar: Carregar → Configurar → Salvar.
 
 ## Conclusão

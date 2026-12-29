@@ -184,8 +184,6 @@ public class DocxToMarkdown {
 
 ---
 
-![將 docx 儲存為 markdown 範例](image-placeholder.png "Word 文件轉換為 Markdown 的示意圖")
-
 *圖片說明：將 docx 儲存為 markdown 範例 – 轉換過程的視覺呈現。*
 
 ## 結論

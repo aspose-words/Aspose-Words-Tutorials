@@ -58,8 +58,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, 
 
 ---
 
-![Cách đặt bóng đổ cho một shape bằng Aspose.Words](image-placeholder.png){alt="Cách đặt bóng đổ cho một shape bằng Aspose.Words"}
-
 ## Yêu Cầu Trước
 
 Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:

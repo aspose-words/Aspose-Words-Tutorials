@@ -160,8 +160,6 @@ Successfully saved DOCX as PDF: C:\MyFolder\FloatingShapes.pdf
 
 下面是一张示意截图（占位），展示了包含浮动文本框的文档在转换前后的对比。
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *该图片说明了形状在转换后仍然保持在原始 Word 文件中的准确位置。*
 
 ---

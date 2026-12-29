@@ -174,8 +174,6 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thêm watermark, nhúng phông c
 
 Nếu bạn gặp khó khăn hoặc có ý tưởng mở rộng hướng dẫn này—có thể bạn muốn **lưu tài liệu pdf python** với mã hóa hoặc chữ ký số—hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ, và tận hưởng việc tạo PDF khả dụng!  
 
-![save docx as pdf example – PDF output showing floating shapes as inline tags](placeholder-image.png "save docx as pdf example")
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

@@ -39,8 +39,6 @@ Er is geen extra Maven‑ of Gradle‑configuratie nodig voor de demo; plaats ge
 
 ---
 
-![create blank word document with shadow example](image-placeholder.png){: .center alt="create blank word document with shadow example"}
-
 ## Maak een leeg Word‑document – Initialiseren van het Document
 
 De eerste stap is het aanmaken van een splinternieuw, leeg Word‑bestand. Beschouw het als een schoon canvas waarop je later vormen, tabellen of tekst kunt tekenen.

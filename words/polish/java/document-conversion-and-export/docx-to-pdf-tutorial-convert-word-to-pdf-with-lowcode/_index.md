@@ -39,8 +39,6 @@ Jeśli którykolwiek z tych elementów jest Ci nieznany, nie martw się — każ
 
 ---
 
-![docx to pdf tutorial conversion flow](image-placeholder.png "Diagram illustrating a docx to pdf tutorial using LowCode")
-
 ## tutorial docx do pdf – Krok 1: Zdefiniuj ścieżki plików
 
 Pierwszą rzeczą, którą musisz zrobić, jest poinformowanie konwertera, gdzie znajduje się źródłowy DOCX i gdzie ma zapisać wynikowy PDF. Hard‑kodowanie ścieżek działa w szybkiej demonstracji, ale w prawdziwym projekcie prawdopodobnie odczytasz je z pliku konfiguracyjnego lub formularza UI.

@@ -171,8 +171,6 @@ Genom att följa dessa riktlinjer garanteras att varje gång du **hur man infoga
 
 Att köra hela programmet ger ingen konsolutskrift, men den genererade `output.docx` ser ut så här:
 
-![Word document showing a content control with placeholder text](images/content-control-placeholder.png "Screenshot showing how to insert content control in a Word document")
-
 *Bildens alt‑text:* **Screenshot showing how to insert content control in a Word document** (contains the primary keyword).
 
 Platshållaren “Enter text here” visas i ljusgrått. När du klickar i rutan kan du skriva in verkligt innehåll, vilket demonstrerar att innehållskontrollen fungerar.

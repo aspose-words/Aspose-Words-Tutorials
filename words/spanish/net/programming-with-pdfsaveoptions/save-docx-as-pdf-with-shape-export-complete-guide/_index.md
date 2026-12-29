@@ -164,8 +164,6 @@ Abre el PDF resultante y verifica que todas las formas mantengan sus posiciones 
 
 A continuación se muestra una captura de pantalla esquemática (marcador de posición) que muestra el antes/después de un documento con un cuadro de texto flotante.
 
-![ejemplo de guardar docx como pdf con formas flotantes](image-placeholder.png "ejemplo de guardar docx como pdf con formas flotantes")
-
 *La imagen ilustra cómo la forma permanece exactamente donde estaba en el archivo Word original después de la conversión.*
 
 ---

@@ -43,8 +43,6 @@ Nie wymagana jest wcześniejsza znajomość Aspose.Words — wystarczy podstawow
 
 ---  
 
-![diagram włączania ostrzeżeń o czcionkach pokazujący przepływ zdarzeń, gdy brakująca czcionka jest zastępowana](placeholder-image.png "Diagram włączania ostrzeżeń o czcionkach")  
-
 ## Krok 1: Skonfiguruj LoadOptions i włącz ostrzeżenia o czcionkach
 
 Pierwszą rzeczą, której potrzebujesz, jest obiekt `LoadOptions`. Ten kontener informuje Aspose.Words, jak traktować plik, który zamierzasz załadować. Przypisując nową instancję `FontSettings`, otwierasz drzwi do zdarzeń związanych z czcionkami.  

@@ -172,8 +172,6 @@ Tuân thủ các hướng dẫn này sẽ đảm bảo mỗi khi bạn **how to 
 
 Chạy toàn bộ chương trình sẽ không in ra bất kỳ đầu ra nào trên console, nhưng tệp `output.docx` được tạo sẽ trông như sau:
 
-![Tài liệu Word hiển thị một kiểm soát nội dung với văn bản placeholder](images/content-control-placeholder.png "Ảnh chụp màn hình cho thấy cách chèn kiểm soát nội dung trong tài liệu Word")
-
 *Văn bản alt hình ảnh:* **Screenshot showing how to insert content control in a Word document** (chứa từ khóa chính).
 
 Placeholder “Enter text here” xuất hiện màu xám nhạt. Nhấp vào bên trong hộp cho phép bạn nhập nội dung thực, chứng minh rằng kiểm soát nội dung hoạt động.

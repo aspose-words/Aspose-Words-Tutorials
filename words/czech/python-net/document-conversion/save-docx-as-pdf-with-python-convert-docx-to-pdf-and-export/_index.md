@@ -192,8 +192,6 @@ Jste připraveni na další krok? Zkuste přidat vodoznak, vložit vlastní font
 
 Pokud narazíte na problém nebo máte nápady, jak tento průvodce rozšířit — třeba chcete **save document pdf python** s šifrováním nebo digitálními podpisy — zanechte komentář níže. Šťastné kódování a užívejte si tvorbu přístupných PDF!  
 
-![ukázka uložení docx jako pdf – výstup PDF zobrazující plovoucí tvary jako inline tagy](placeholder-image.png "ukázka uložení docx jako pdf")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.

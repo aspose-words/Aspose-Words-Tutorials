@@ -201,7 +201,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 
 هذا التغيير الصغير يتيح لك **convert word markdown images** دون تعديل markdown المُولد—مثالي لخطوط أنابيب CI حيث يكون تخطيط المجلد ثابتًا.
 
-![مثال تحويل docx إلى markdown](placeholder-image.png "مثال تحويل docx إلى markdown")
 [مثال تحويل docx إلى markdown](placeholder-image.png "مثال تحويل docx إلى markdown")
 [الصورة 1](markdown-resources/img_0.png)
 

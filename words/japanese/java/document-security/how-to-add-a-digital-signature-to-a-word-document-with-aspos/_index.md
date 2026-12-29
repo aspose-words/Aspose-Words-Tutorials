@@ -168,8 +168,6 @@ public class SignWord {
 
 **Expected output:** 実行後、`SignedXAdES.docx` には（ドキュメントに署名プレースホルダーがある場合）可視的な署名行と埋め込まれた XAdES‑EPES 署名パートが含まれます。Microsoft Word でファイルを開くと、署名者名と証明書の状態を示す **digital signature word** バナーが表示されます。
 
-![digital signature word の例](placeholder-image.png){.align-center alt="digital signature word の例"}
-
 ## よくある質問とトラブルシューティング
 
 | 質問 | 回答 |

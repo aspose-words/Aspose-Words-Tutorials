@@ -36,8 +36,6 @@ url: /el/java/document-conversion-and-export/docx-to-pdf-tutorial-convert-word-t
 > - Πρόσβαση στο LowCode SDK (npm πακέτο `@lowcode/converter`)  
 > - Ένα δείγμα `input.docx` τοποθετημένο σε φάκελο που ελέγχετε  
 
-![Διάγραμμα που απεικονίζει ένα docx to pdf tutorial χρησιμοποιώντας το LowCode](image-placeholder.png "Διάγραμμα που απεικονίζει ένα docx to pdf tutorial χρησιμοποιώντας το LowCode")
-
 ## docx to pdf tutorial – Βήμα 1: Ορισμός διαδρομών αρχείων
 
 Το πρώτο που πρέπει να κάνετε είναι να πείτε στον μετατροπέα πού να βρει το αρχικό DOCX και πού να αποθηκεύσει το παραγόμενο PDF. Η σκληρή κωδικοποίηση (hard‑coding) των διαδρομών λειτουργεί για μια γρήγορη επίδειξη, αλλά σε ένα πραγματικό έργο πιθανότατα θα τις διαβάζετε από ένα αρχείο ρυθμίσεων ή μια φόρμα UI.

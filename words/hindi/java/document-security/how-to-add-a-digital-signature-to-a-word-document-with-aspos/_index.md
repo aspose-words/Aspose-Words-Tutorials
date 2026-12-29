@@ -168,8 +168,6 @@ public class SignWord {
 
 **Expected output:** निष्पादन के बाद, `SignedXAdES.docx` में एक दृश्यमान सिग्नेचर लाइन होती है (यदि दस्तावेज़ में सिग्नेचर प्लेसहोल्डर शामिल है) और एक एम्बेडेड XAdES‑EPES सिग्नेचर पार्ट। Microsoft Word में फ़ाइल खोलने पर एक **digital signature word** बैनर दिखता है जो साइनर का नाम और प्रमाणपत्र स्थिति दर्शाता है।
 
-![digital signature word example](placeholder-image.png){.align-center alt="digital signature word उदाहरण"}
-
 ## सामान्य प्रश्न और समस्या निवारण
 
 | प्रश्न | उत्तर |

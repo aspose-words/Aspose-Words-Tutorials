@@ -135,8 +135,6 @@ Sau khi biểu đồ đã được cấu hình đầy đủ, bạn có thể **t
 
 Khi mở `CustomPieChart.docx`, bạn sẽ thấy một biểu đồ tròn với bốn phần, mỗi phần có nhãn ở ngoài, được nối bằng đường dẫn, và hiển thị cả giá trị và phần trăm.
 
-![Screenshot of a Word document that contains a customized pie chart created with C#](image-placeholder.png)
-
 *Hình ảnh hiển thị kết quả cuối cùng của hướng dẫn **tạo tài liệu word**.*
 
 ## Các biến thể phổ biến và trường hợp đặc biệt

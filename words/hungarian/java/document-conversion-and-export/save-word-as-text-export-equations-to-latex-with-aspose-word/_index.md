@@ -31,8 +31,6 @@ Szükséged van arra, hogy **save Word as text** legyen, miközben a makacs mate
 
 Képzeld el, hogy van egy kutatási dolgozatod `input.docx` néven, amely tele van Office Math objektumokkal, és azt szeretnéd, hogy a végeredmény `equations.txt` legyen, ahol minden egyenlet LaTeX‑ként van ábrázolva. Ez a bemutató megmutatja, hogyan **convert docx to txt**, **convert equations to LaTeX**, és végül **save word as text** három tömör lépésben.
 
-![Diagram showing conversion flow from DOCX to TXT with LaTeX equations](image-placeholder.png "save word as text workflow")
-
 ## Mit fogsz megtanulni
 
 - Hogyan töltsünk be egy DOCX fájlt, amely Office Math objektumokat tartalmaz.  

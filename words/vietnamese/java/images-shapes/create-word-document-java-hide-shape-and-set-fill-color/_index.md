@@ -53,8 +53,6 @@ Hướng dẫn cũng giải thích **how to hide shape** trong tệp Word, **how
 
 ---
 
-![Create word document java – hidden shape preview](image-placeholder.png){.align-center width=600 alt="Tạo tài liệu Word bằng Java – xem trước hình dạng ẩn"}
-
 ## Tạo tài liệu Word bằng Java – khởi tạo tài liệu và builder
 
 Bước đầu tiên là tạo một tài liệu Word trống và một `DocumentBuilder` cho phép bạn thêm nội dung. Khởi tạo các đối tượng này sẽ cấp phát các cấu trúc nội bộ mà Aspose.Words cần để theo dõi các trang, đoạn văn và hình dạng.

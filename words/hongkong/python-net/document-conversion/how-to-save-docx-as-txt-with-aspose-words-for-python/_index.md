@@ -152,8 +152,6 @@ if __name__ == "__main__":
 
 執行此腳本會產生一個 `.txt` 檔案，內含原始文件的文字以及所有公式的 LaTeX 表示，達成 **how to convert docx to txt** 目標。
 
-![Screenshot of save docx as txt code snippet in Python](placeholder-image.png){: .img-fluid alt="顯示在 Python 中將 docx 儲存為 txt 程式碼片段的螢幕截圖"}
-
 ## 結論
 
 現在您已了解如何使用 Aspose.Words for Python **將 docx 儲存為 txt**、如何 **將 word 轉換為純文字**，以及在需要時 **將公式匯出為 latex**。完整範例示範了在保留數學內容的前提下，將 Word 文件轉換為純文字檔的建議做法。

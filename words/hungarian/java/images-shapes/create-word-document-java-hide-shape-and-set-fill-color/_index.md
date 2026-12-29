@@ -55,8 +55,6 @@ A bemutató emellett elmagyarázza, **hogyan kell elrejteni egy alakzatot** egy 
 
 ---
 
-![Word dokumentum létrehozása Java‑ban – rejtett alakzat előnézet](image-placeholder.png){.align-center width=600 alt="Word dokumentum létrehozása Java‑ban – rejtett alakzat előnézet"}
-
 ## Word dokumentum létrehozása Java‑ban – dokumentum és builder inicializálása
 
 Az első lépés egy üres Word‑dokumentum és egy `DocumentBuilder` létrehozása, amely lehetővé teszi a tartalom hozzáadását. Ezeknek az objektumoknak az inicializálása lefoglalja az Aspose.Words számára szükséges belső struktúrákat, amelyek a lapok, bekezdések és alakzatok nyomon követéséért felelnek.

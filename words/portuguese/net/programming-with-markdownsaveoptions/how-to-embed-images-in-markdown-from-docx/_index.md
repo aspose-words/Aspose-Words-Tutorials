@@ -221,4 +221,4 @@ Se você está pronto para avançar, considere:
 
 Experimente, ajuste as opções e deixe seus documentos Markdown tão refinados quanto os arquivos Word originais. Tem dúvidas ou um caso extremo curioso? Deixe um comentário—bom código!
 
-![exemplo de como incorporar imagens](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

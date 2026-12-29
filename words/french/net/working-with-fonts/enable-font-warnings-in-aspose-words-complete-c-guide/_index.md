@@ -43,8 +43,6 @@ Aucune expérience préalable avec Aspose.Words n'est requise — il suffit d'un
 
 ---
 
-![Diagramme d'activation des avertissements de police](placeholder-image.png "Diagramme d'activation des avertissements de police")
-
 *Texte alternatif : diagramme d'activation des avertissements de police montrant le flux d'événements lorsqu'une police manquante est substituée.*
 
 ## Étape 1 : Configurer LoadOptions et activer les avertissements de police

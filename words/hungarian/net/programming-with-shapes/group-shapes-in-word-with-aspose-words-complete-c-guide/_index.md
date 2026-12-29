@@ -197,8 +197,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Az alábbi egy makett arról, hogyan néznek ki a csoportosított formák a Word fájlban.
 
-![Képernyőkép a csoportosított formákról egy Aspose.Words‑kel létrehozott Word dokumentumban](grouped_shapes_placeholder.png "csoportosított formák a Wordben")
-
 *A kép alt szövege tartalmazza az elsődleges kulcsszót a hozzáférhetőség és SEO érdekében.*
 
 ---

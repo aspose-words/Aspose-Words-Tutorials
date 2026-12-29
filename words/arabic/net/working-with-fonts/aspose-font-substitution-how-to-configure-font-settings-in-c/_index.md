@@ -220,5 +220,3 @@ loadOptions.FontSettings.SubstitutionSettings.DefaultFontSubstitution = false;
 برمجة سعيدة، ولتظهر مستنداتك دائمًا بالخط المناسب!  
 
 ---  
-
-![مخطط يوضح Aspose.Words يقوم بتحميل مستند، يستدعي FontSettings، يُطلق رد نداء التحذير، ويُخرج معلومات الاستبدال](image-placeholder.png "سير عمل استبدال خطوط Aspose")

@@ -203,8 +203,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 
 ---
 
-![DOCXをMarkdownに変換する例](placeholder-image.png "DOCXをMarkdownに変換する例")
-
 [DOCXをMarkdownに変換する例](placeholder-image.png "DOCXをMarkdownに変換する例")
 
 [画像1](markdown-resources/img_0.png)

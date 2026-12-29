@@ -224,5 +224,3 @@ Mając ten wzorzec, możesz logować brakujące czcionki w celu zapewnienia zgod
 Miłego kodowania i niech Twoje dokumenty zawsze wyświetlają się z odpowiednią czcionką!  
 
 ---  
-
-![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")

@@ -170,7 +170,6 @@ doc.Save(outputPath);
 Otwórz wynikowy plik w Microsoft Word (tylko Windows). Powinieneś zobaczyć klikalny przycisk oznaczony „Click Me”. Kliknięcie wywoła domyślną akcję dla CommandButton – nic się nie stanie, dopóki nie podłączysz kodu VBA, ale kontrolka jest w pełni funkcjonalna.
 
 > **Oczekiwany wynik:** Plik .docx z jedną stroną, przyciskiem wyśrodkowanym w miejscu wstawienia, o wymiarach 120 × 30 pt, z napisem „Click Me”.  
-> ![Przycisk ActiveX wstawiony do dokumentu Word](placeholder-image.png)  
 > *Tekst alternatywny obrazu:* **Przycisk ActiveX wstawiony do dokumentu Word przy użyciu C#** (matches `og_image_alt`).
 
 ---

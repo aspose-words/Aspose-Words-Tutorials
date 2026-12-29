@@ -62,8 +62,6 @@ Thế là xong—không cần binary bổ sung, không cần COM interop, chỉ 
 
 ---
 
-![chuyển đổi word sang pdf bằng Aspose.Words trong C#](image-placeholder.png "chuyển đổi word sang pdf bằng Aspose.Words trong C#")
-
 ---
 
 ## Thực hiện từng bước

@@ -239,5 +239,3 @@ Ezzel a mintával naplózhatod a hiányzó betűtípusokat megfelelőségi célo
 Boldog kódolást, és legyenek a dokumentumaid mindig a megfelelő betűtípussal renderelve!  
 
 ---  
-
-![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")

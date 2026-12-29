@@ -116,8 +116,6 @@ print(f"Document saved to {output_path}")
 
 `output.docx` 를 열면 오른쪽 아래로 살짝 오프셋된 회색 그림자가 있는 단순 사각형이 보입니다. 그림자의 30 % 투명도 덕분에 도형이 페이지에서 살짝 떠 있는 듯한 효과를 줍니다.
 
-![Add shadow to shape example](placeholder-image.png){: .align-center alt="Python으로 만든 Word 문서에서 도형에 그림자 추가 예시"}
-
 ## Full, runnable script
 
 모든 부분을 합치면 바로 복사·붙여넣기·실행할 수 있는 독립형 스크립트가 됩니다.

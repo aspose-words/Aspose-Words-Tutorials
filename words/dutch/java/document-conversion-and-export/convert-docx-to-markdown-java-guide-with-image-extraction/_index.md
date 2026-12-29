@@ -205,7 +205,6 @@ Met die kleine wijziging kun je **convert word markdown images** uitvoeren zonde
 
 ---
 
-![convert docx naar markdown voorbeeld](placeholder-image.png "convert docx naar markdown")
 [convert docx naar markdown voorbeeld](placeholder-image.png "convert docx naar markdown")
 [Afbeelding 1](markdown-resources/img_0.png)
 

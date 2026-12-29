@@ -50,8 +50,6 @@ To wszystko — bez dodatkowych frameworków, bez ciężkich konwerterów. Jeśl
 
 Teraz możemy rozpocząć pisanie kodu.
 
-![Diagram przedstawiający przepływ od DOCX → Aspose.Words → Markdown (how to export markdown)](image-placeholder.png "Diagram przepływu how to export markdown")
-
 *Tekst alternatywny obrazu: diagram przepływu how to export markdown*
 
 ## Krok 1 – Załaduj źródłowy dokument Word  

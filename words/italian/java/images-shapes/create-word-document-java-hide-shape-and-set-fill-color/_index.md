@@ -54,8 +54,6 @@ Il tutorial spiega anche **come nascondere una forma** in un file Word, **come i
 
 ---
 
-![Crea documento Word java – anteprima forma nascosta](image-placeholder.png){.align-center width=600 alt="Crea documento Word java – anteprima forma nascosta"}
-
 ## Crea documento Word java – inizializza documento e builder
 
 Il primo passo è creare un documento Word vuoto e un `DocumentBuilder` che ti consenta di aggiungere contenuti. L’inizializzazione di questi oggetti alloca le strutture interne di Aspose.Words necessarie per tenere traccia di pagine, paragrafi e forme.

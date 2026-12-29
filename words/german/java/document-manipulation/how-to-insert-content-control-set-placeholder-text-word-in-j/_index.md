@@ -172,8 +172,6 @@ Wenn Sie diese Richtlinien befolgen, wird jedes Mal, wenn Sie **wie man ein Inha
 
 Das Ausführen des vollständigen Programms erzeugt keine Konsolenausgabe, aber das erzeugte `output.docx` sieht folgendermaßen aus:
 
-![Word-Dokument, das ein Inhaltssteuerelement mit Platzhaltertext zeigt](images/content-control-placeholder.png "Screenshot, der zeigt, wie man ein Inhaltssteuerelement in ein Word-Dokument einfügt")
-
 *Bild-Alt-Text:* **Screenshot, der zeigt, wie man ein Inhaltssteuerelement in ein Word-Dokument einfügt** (enthält das Haupt‑Keyword).
 
 Der Platzhalter „Enter text here“ erscheint in hellem Grau. Ein Klick in das Feld ermöglicht das Eingeben von echtem Inhalt und demonstriert, dass das Inhaltssteuerelement funktionsfähig ist.

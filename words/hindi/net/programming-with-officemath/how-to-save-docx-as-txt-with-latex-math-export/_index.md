@@ -42,8 +42,6 @@ url: /hi/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math
 
 यदि आप इन सबके साथ सहज हैं, तो चलिए शुरू करते हैं।
 
-![How to save docx as txt example](image-placeholder.png "How to save docx as txt")
-
 ## चरण 1: Aspose.Words इंस्टॉल करें
 
 सबसे पहले, लाइब्रेरी को अपने प्रोजेक्ट में जोड़ें:

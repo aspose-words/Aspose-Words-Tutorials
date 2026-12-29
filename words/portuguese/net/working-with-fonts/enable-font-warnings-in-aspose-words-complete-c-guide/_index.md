@@ -41,8 +41,6 @@ Não é necessário ter experiência prévia com Aspose.Words — basta familiar
 
 ---
 
-![diagrama de ativar avisos de fonte](placeholder-image.png "diagrama de ativar avisos de fonte")
-
 *Texto alternativo: diagrama de ativar avisos de fonte mostrando o fluxo de evento quando uma fonte ausente é substituída.*
 
 ## Etapa 1: Configurar LoadOptions e Ativar Avisos de Fonte

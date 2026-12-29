@@ -153,8 +153,6 @@ Successfully saved DOCX as PDF: C:\MyFolder\FloatingShapes.pdf
 
 Ниже схематичный скриншот (заполнитель), показывающий «до/после» документа с плавающим текстовым полем.
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *Изображение демонстрирует, как форма остаётся точно на том же месте в оригинальном файле Word после конвертации.*
 
 ## Итоги

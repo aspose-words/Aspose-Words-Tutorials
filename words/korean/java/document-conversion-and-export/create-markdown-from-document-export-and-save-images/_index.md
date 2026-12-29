@@ -245,7 +245,6 @@ class Program
 
 `ExportedDoc.md`를 열면 이미지 참조가 `md-resources/sample-image.png`를 가리키며, 모든 마크다운 뷰어에서 이미지가 올바르게 표시됩니다.
 
-![create markdown from document example](placeholder.png "create markdown from document example")
 [create markdown from document example](placeholder.png "create markdown from document example")
 
 ## 자주 묻는 질문

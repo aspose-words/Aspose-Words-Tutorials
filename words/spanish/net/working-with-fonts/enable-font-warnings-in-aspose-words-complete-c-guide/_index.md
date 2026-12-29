@@ -42,8 +42,6 @@ No se requiere experiencia previa con Aspose.Words, solo una familiaridad básic
 
 ---
 
-![texto alternativo: diagrama de advertencias de fuentes que muestra el flujo de eventos cuando se sustituye una fuente faltante.](placeholder-image.png "Diagrama de advertencias de fuentes")
-
 ## Paso 1: Configurar LoadOptions y habilitar advertencias de fuentes
 
 Lo primero que necesitas es un objeto `LoadOptions`. Este contenedor le indica a Aspose.Words cómo tratar el archivo que estás a punto de cargar. Al asignar una nueva instancia de `FontSettings` abres la puerta a eventos relacionados con fuentes.

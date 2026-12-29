@@ -52,8 +52,6 @@ url: /ar/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-co
 
 ---
 
-![إنشاء مستند Word باستخدام Java – معاينة الشكل المخفي](image-placeholder.png){.align-center width=600 alt="إنشاء مستند Word باستخدام Java – معاينة الشكل المخفي"}
-
 ## إنشاء مستند Word باستخدام Java – تهيئة المستند والباني
 
 الخطوة الأولى هي إنشاء مستند Word فارغ و`DocumentBuilder` يتيح لك إضافة المحتوى. تهيئة هذه الكائنات تخصّص البُنى الداخلية التي تحتاجها Aspose.Words لتتبع الصفحات والفقرات والأشكال.

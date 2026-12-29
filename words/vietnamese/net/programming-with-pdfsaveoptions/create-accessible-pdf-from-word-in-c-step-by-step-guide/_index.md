@@ -194,5 +194,3 @@ Bạn giờ đã biết cách **tạo pdf truy cập được** từ tệp Word 
 Tiếp theo? Hãy thử thêm **metadata** (tiêu đề, tác giả, ngôn ngữ) vào PDF, hoặc thử nghiệm **chữ ký số** cho các ngành công nghiệp yêu cầu tuân thủ cao. Nguyên tắc vẫn giống—đặt đúng tùy chọn, và Aspose sẽ thực hiện phần còn lại.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, để lại bình luận với các mẹo của bạn, hoặc khám phá các hướng dẫn khác của Aspose.Words về **saving Word as PDF**, **PDF/UA validation**, và **document automation**. Chúc lập trình vui vẻ, và tận hưởng việc xây dựng các tài liệu thực sự truy cập được!  
-
-![Ví dụ tạo pdf truy cập được](image-placeholder.png "Ví dụ tạo pdf truy cập được")

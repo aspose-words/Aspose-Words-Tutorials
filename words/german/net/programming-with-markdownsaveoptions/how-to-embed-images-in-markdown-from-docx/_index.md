@@ -221,4 +221,4 @@ Wenn Sie weitergehen möchten, denken Sie an:
 
 Probieren Sie es aus, passen Sie die Optionen an und lassen Sie Ihre Markdown‑Dokumente genauso poliert aussehen wie die Original‑Word‑Dateien. Fragen oder ein kniffliger Edge‑Case? Hinterlassen Sie einen Kommentar – happy coding!  
 
-![Beispiel für das Einbetten von Bildern](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

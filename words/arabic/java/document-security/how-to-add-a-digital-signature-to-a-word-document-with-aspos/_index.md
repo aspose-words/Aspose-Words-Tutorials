@@ -168,8 +168,6 @@ public class SignWord {
 
 **الناتج المتوقع:** بعد التنفيذ، يحتوي `SignedXAdES.docx` على سطر توقيع مرئي (إذا كان المستند يتضمن عنصر نائبة توقيع) وجزء توقيع XAdES‑EPES مدمج. فتح الملف في Microsoft Word يظهر شريط **digital signature word** يوضح اسم الموقع وحالة الشهادة.
 
-![digital signature word example](placeholder-image.png){.align-center alt="مثال على digital signature word"}
-
 ## الأسئلة الشائعة واستكشاف الأخطاء وإصلاحها
 
 | السؤال | الإجابة |

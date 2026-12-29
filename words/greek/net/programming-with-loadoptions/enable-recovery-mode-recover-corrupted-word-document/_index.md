@@ -61,8 +61,6 @@ url: /el/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted
 
 Αυτό είναι όλο. Χωρίς επιπλέον εργαλεία, χωρίς χειροκίνητη επεξεργασία XML. Μόνο λίγες γραμμές C#.
 
-![enable recovery mode in Aspose.Words](image-url-placeholder.png)
-
 *Image alt text: enable recovery mode in Aspose.Words*
 
 ## Βήμα 1: Εγκατάσταση Aspose.Words και ρύθμιση του έργου

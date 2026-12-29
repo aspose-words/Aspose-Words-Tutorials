@@ -49,8 +49,6 @@ Det är allt—inga extra ramverk, inga tunga konverterare. Om du redan har Mave
 
 Nu kan vi börja skriva kod.
 
-![Diagram som visar flödet från DOCX → Aspose.Words → Markdown (hur man exporterar markdown)](image-placeholder.png "hur man exporterar markdown flödesdiagram")
-
 *Bildens alt‑text: hur man exporterar markdown‑flödesdiagram*
 
 ## Steg 1 – Läs in käll‑Word‑dokumentet  

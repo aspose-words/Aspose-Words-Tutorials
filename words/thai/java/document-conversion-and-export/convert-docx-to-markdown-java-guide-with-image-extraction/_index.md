@@ -192,8 +192,6 @@ args.setDirectory("YOUR_DIRECTORY/assets/img");
 args.setFileName("docx_image_" + args.getIndex() + ".png");
 ```
 
-![ตัวอย่างการแปลง docx เป็น markdown](placeholder-image.png "ตัวอย่างการแปลง docx เป็น markdown")
-
 [ตัวอย่างการแปลง docx เป็น markdown](placeholder-image.png "ตัวอย่างการแปลง docx เป็น markdown")
 
 [รูปภาพ 1](markdown-resources/img_0.png)

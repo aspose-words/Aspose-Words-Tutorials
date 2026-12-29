@@ -171,7 +171,6 @@ doc.Save(outputPath);
 Buka file yang dihasilkan di Microsoft Word (hanya Windows). Anda akan melihat tombol yang dapat diklik dengan label “Click Me”. Mengkliknya akan memicu Action default untuk CommandButton—tidak ada yang terjadi kecuali Anda menambahkan kode VBA, tetapi kontrol tersebut sepenuhnya berfungsi.
 
 > **Output yang diharapkan:** File .docx dengan satu halaman, tombol terpusat pada titik penyisipan, berukuran 120 × 30 pt, bercaption “Click Me”.  
-> ![Tombol ActiveX yang disisipkan ke dalam dokumen Word](placeholder-image.png)  
 > *Teks alt gambar:* **Tombol ActiveX yang disisipkan ke dalam dokumen Word menggunakan C#** (matches `og_image_alt`).
 
 ---

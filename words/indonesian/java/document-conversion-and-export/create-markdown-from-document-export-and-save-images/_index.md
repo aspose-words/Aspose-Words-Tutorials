@@ -253,7 +253,6 @@ class Program
 
 Buka `ExportedDoc.md` – referensi gambar akan mengarah ke `md-resources/sample-image.png`, dan gambar akan ditampilkan dengan benar di penampil Markdown apa pun.
 
-![create markdown from document example](placeholder.png "create markdown from document example")
 [create markdown from document example](placeholder.png "create markdown from document example")
 
 ## Variasi yang sering ditanyakan

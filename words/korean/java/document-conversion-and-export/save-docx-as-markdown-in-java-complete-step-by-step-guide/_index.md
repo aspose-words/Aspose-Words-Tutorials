@@ -37,8 +37,6 @@ We’ll also cover how to **word를 markdown으로 변환** with high‑quality 
 
 That’s it. No external services, no cloud calls. Just pure Java code you can run locally.
 
-![docx를 markdown으로 저장 흐름도](image-placeholder.png "save docx as markdown 변환 파이프라인을 보여주는 다이어그램")
-
 ## docx를 markdown으로 저장 – 단계별 개요
 
 Below is the high‑level roadmap. Each section expands on a single responsibility, making the code easy to read and maintain.

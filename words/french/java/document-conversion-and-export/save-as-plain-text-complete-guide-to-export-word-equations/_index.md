@@ -198,8 +198,6 @@ Absolument. Enveloppez la logique de chargement et d’enregistrement dans une b
 
 ## Vue d’ensemble visuelle
 
-![save as plain text workflow diagram](placeholder.png){alt="diagramme du flux de travail enregistrer en texte brut montrant le chargement, la configuration des options et l’enregistrement"}
-
 Le diagramme illustre le pipeline en trois étapes que nous venons de coder : Chargement → Configuration → Enregistrement.
 
 ## Conclusion

@@ -28,8 +28,6 @@ Hai bisogno di **salvare Word come testo** mantenendo intatte quelle fastidiose 
 
 Immagina di avere un articolo di ricerca in `input.docx` pieno di oggetti Office Math, e di voler ottenere `equations.txt` dove ogni equazione è rappresentata in LaTeX. Questo tutorial ti mostra come **convertire docx in txt**, **convertire le equazioni in LaTeX**, e infine **salvare word come testo** in tre passaggi concisi.
 
-![Diagram showing conversion flow from DOCX to TXT with LaTeX equations](image-placeholder.png "save word as text workflow")
-
 ## Cosa Imparerai
 
 - Come caricare un file DOCX che contiene oggetti Office Math.  

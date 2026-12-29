@@ -230,8 +230,6 @@ Prova det med dina egna forskningsanteckningar, föreläsningsbilder eller tekni
 
 Har du feedback, berättelser om kantfall eller ett annat arbetsflöde? Lämna en kommentar nedan, så fortsätter vi samtalet. Lycka till med kodandet! 🚀
 
-![Screenshot of a markdown file showing LaTeX equations after saving docx as markdown](image-placeholder.png "save docx as markdown example")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.

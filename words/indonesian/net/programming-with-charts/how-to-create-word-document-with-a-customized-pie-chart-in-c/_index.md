@@ -135,8 +135,6 @@ Setelah diagram sepenuhnya dikonfigurasi, Anda dapat **menghasilkan file Word** 
 
 Saat Anda membuka `CustomPieChart.docx`, Anda akan melihat diagram pai dengan empat irisan, masing‑masing berlabel di luar irisan, terhubung oleh garis penghubung, dan menampilkan baik nilai maupun persentase.
 
-![Tangkapan layar dokumen Word yang berisi diagram pai yang disesuaikan dibuat dengan C#](image-placeholder.png)
-
 *Gambar ini menunjukkan hasil akhir dari tutorial **membuat dokumen Word**.*
 
 ## Variasi umum dan kasus tepi

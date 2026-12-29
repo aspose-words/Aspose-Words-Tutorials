@@ -43,8 +43,6 @@ Se você precisa **salvar Word como PDF** enquanto também converte o mesmo arqu
 
 O guia percorre cada importação necessária, configuração de opções e chamada de salvamento, para que você possa copiar‑colar um script funcional em seu projeto hoje.
 
-![Diagrama ilustrando como salvar Word como PDF usando Aspose.Words em Python](image-placeholder.png "Diagrama mostrando o fluxo de salvar Word como PDF")
-
 ## Pré-requisitos
 
 Antes de começar, certifique‑se de que você tem:

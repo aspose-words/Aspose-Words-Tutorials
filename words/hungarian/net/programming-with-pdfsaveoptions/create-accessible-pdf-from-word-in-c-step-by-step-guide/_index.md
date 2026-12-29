@@ -194,5 +194,3 @@ Most már tudja, hogyan **create accessible pdf** egy Word fájlból az Aspose.W
 Mi a következő lépés? Próbáljon meg **metadata**‑t (cím, szerző, nyelv) hozzáadni a PDF‑hez, vagy kísérletezzen **digitális aláírásokkal** a szigorú megfelelőséget igénylő iparágakban. Ugyanazok a elvek – állítsa be a megfelelő opciókat, és az Aspose elvégzi a nehéz munkát.
 
 Ha hasznosnak találta ezt az útmutatót, ossza meg, hagyjon megjegyzést saját tippekkel, vagy nézze meg a többi Aspose.Words tutorialt a **saving Word as PDF**, **PDF/UA validation**, és **document automation** témakörökben. Boldog kódolást, és élvezze a valóban hozzáférhető dokumentumok építését!  
-
-![Akadálymentes PDF példája](image-placeholder.png "Akadálymentes PDF példája")

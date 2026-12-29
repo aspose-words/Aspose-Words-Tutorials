@@ -82,8 +82,6 @@ url: /zh/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-
 
 > **专业提示：** 如果没有许可证，Aspose 提供 30 天免费试用，完全适用于开发和测试。
 
-![Diagram showing the flow of saving a Word document as a PDF using Aspose.Words – the primary keyword appears in the alt text](image-placeholder.png "save word as pdf example using Aspose.Words")
-
 ## 保存 Word 为 PDF – 步骤详解 Java 实现
 
 下面是完整、可运行的程序。每行代码都有注释，帮助你了解 *为什么* 要这么做，而不仅仅是 *做了什么*。

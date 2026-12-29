@@ -40,8 +40,6 @@ Aucune configuration Maven ou Gradle supplémentaire n’est requise pour la dé
 
 ---
 
-![exemple de création d'un document Word vierge avec ombre](image-placeholder.png){: .center alt="exemple de création d'un document Word vierge avec ombre"}
-
 ## Créer un document Word vierge – Initialisation du Document
 
 La première étape consiste à créer un tout nouveau fichier Word vide. Considérez-le comme une toile vierge sur laquelle vous pourrez ensuite dessiner des formes, des tableaux ou du texte.

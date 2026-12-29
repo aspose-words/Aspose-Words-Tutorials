@@ -51,8 +51,6 @@ C’est tout—pas de frameworks supplémentaires, pas de convertisseurs lourds.
 
 Nous pouvons maintenant commencer à écrire du code.
 
-![Diagramme montrant le flux de DOCX → Aspose.Words → Markdown (comment exporter du markdown)](image-placeholder.png "diagramme du flux d'exportation markdown")
-
 *Texte alternatif de l’image : diagramme du flux d'exportation markdown*
 
 ## Étape 1 – Charger le document Word source  

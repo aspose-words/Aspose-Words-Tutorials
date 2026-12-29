@@ -40,8 +40,6 @@ Eğer bunlardan herhangi biri size yabancı geliyorsa endişelenmeyin—her ön 
 
 ---
 
-![docx to pdf öğretici dönüşüm akışı](image-placeholder.png "LowCode kullanarak bir docx to pdf öğreticisini gösteren diyagram")
-
 ## docx to pdf öğreticisi – Adım 1: Dosya yollarını tanımlayın
 
 İlk yapmanız gereken, dönüştürücüye kaynak DOCX dosyasının nerede olduğunu ve ortaya çıkan PDF'in nereye bırakılacağını söylemektir. Yolları sabit kodlamak hızlı bir demo için işe yarar, ancak gerçek bir projede muhtemelen bunları bir yapılandırma dosyasından ya da bir UI formundan okursunuz.

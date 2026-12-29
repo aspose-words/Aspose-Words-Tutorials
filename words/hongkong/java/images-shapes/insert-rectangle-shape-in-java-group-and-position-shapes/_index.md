@@ -141,8 +141,6 @@ public class GroupedRectanglesDemo {
 
 當你在 Microsoft Word 中開啟 `GroupShape.docx` 時，會看到兩個並排的矩形，都被鎖定在一個淺灰色方框內。選取灰色方框會同時突顯兩個矩形——證明 **如何群組形狀** 確實有效。
 
-![在 Word 文件中的群組矩形](placeholder-image.png){: .center-image alt="插入矩形形狀範例，顯示兩個矩形在 Java 產生的 DOCX 檔案中被群組"}
-
 *圖片替代文字（SEO）：* **插入矩形形狀範例，顯示兩個矩形在 Java 產生的 DOCX 檔案中被群組**。
 
 ## 預期輸出

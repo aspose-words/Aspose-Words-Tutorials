@@ -186,8 +186,6 @@ Tyto nápady navazují na sekundární klíčová slova **convert word to markdo
 
 ---
 
-![save docx as markdown example](image-placeholder.png "Illustration of a Word document being converted to Markdown")
-
 *Alt text obrázku: save docx as markdown example – vizuální znázornění procesu konverze.*
 
 ## Závěr

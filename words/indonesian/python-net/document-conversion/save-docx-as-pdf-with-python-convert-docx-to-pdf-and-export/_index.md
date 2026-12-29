@@ -193,8 +193,6 @@ Siap untuk langkah berikutnya? Coba tambahkan watermark, sematkan font khusus, a
 
 Jika Anda menemui kendala atau memiliki ide untuk memperluas panduan ini—misalnya Anda ingin **menyimpan dokumen pdf python** dengan enkripsi atau tanda tangan digital—tinggalkan komentar di bawah. Selamat coding, dan nikmati membuat PDF yang dapat diakses!  
 
-![contoh menyimpan docx sebagai pdf – output PDF menampilkan bentuk mengambang sebagai tag inline](placeholder-image.png "save docx as pdf example")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.

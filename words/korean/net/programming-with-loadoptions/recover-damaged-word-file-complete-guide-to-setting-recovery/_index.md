@@ -247,8 +247,6 @@ A: `RecoveryMode.Fast`를 사용하고, 로드 후 `NodeType.Shape` 타입 노�
 
 ---
 
-![손상된 Word 파일 일러스트레이션](image-placeholder.png "손상된 Word 파일 – 시각적 개요")
-
 ---
 
 ## 다음에 배울 내용은?

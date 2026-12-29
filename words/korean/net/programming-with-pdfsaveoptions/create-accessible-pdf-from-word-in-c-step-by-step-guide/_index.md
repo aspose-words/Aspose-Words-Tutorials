@@ -192,5 +192,3 @@ PDF를 생성한 후:
 다음은? PDF에 **metadata**(제목, 저자, 언어)를 추가하거나, 컴플라이언스가 중요한 산업을 위해 **디지털 서명**을 실험해 보세요. 같은 원칙이 적용됩니다—올바른 옵션을 설정하면 Aspose가 무거운 작업을 수행합니다.
 
 이 가이드가 도움이 되었다면 공유하고, 여러분만의 팁을 댓글로 남기거나 **Word를 PDF로 저장**, **PDF/UA 검증**, **문서 자동화**에 관한 다른 Aspose.Words 튜토리얼을 살펴보세요. 즐거운 코딩 되시고, 진정으로 접근 가능한 문서를 만드는 즐거움을 누리세요!  
-
-![Create accessible pdf example](image-placeholder.png "Create accessible pdf example")

@@ -170,7 +170,6 @@ doc.Save(outputPath);
 Öppna den resulterande filen i Microsoft Word (endast Windows). Du bör se en klickbar knapp med etiketten “Click Me”. Att klicka på den triggar standardåtgärden för en CommandButton – inget händer om du inte kopplar VBA‑kod, men kontrollen är fullt funktionell.
 
 > **Förväntat resultat:** En .docx‑fil med en enda sida, en knapp centrerad vid infogningspunkten, storlek 120 × 30 pt, med rubriken “Click Me”.  
-> ![ActiveX button inserted into a Word document](placeholder-image.png)  
 > *Bildtext:* **ActiveX‑knapp infogad i ett Word‑dokument med C#** (matches `og_image_alt`).
 
 ---

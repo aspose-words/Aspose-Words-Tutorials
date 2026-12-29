@@ -144,8 +144,6 @@ Tot slot slaan we het document op schijf op. Het pad kan absoluut of relatief zi
 
 Wanneer je `GroupShape.docx` opent in Microsoft Word, zie je twee rechthoeken naast elkaar, beide vergrendeld binnen een lichtgrijze doos. Het selecteren van de grijze doos markeert beide rechthoeken tegelijk—bewijs dat **how to group shapes** echt werkt.
 
-![Gegroepeerde rechthoeken in een Word‑document](placeholder-image.png){: .center-image alt="Voorbeeld van insert rectangle shape met twee rechthoeken gegroepeerd in een door Java gegenereerd DOCX‑bestand"}
-
 *Afbeeldings‑alt‑tekst (SEO):* **insert rectangle shape example showing two rectangles grouped in a Java‑generated DOCX file**.
 
 ## Verwachte output

@@ -145,8 +145,6 @@ Abschließend schreiben wir das Dokument auf die Festplatte. Der Pfad kann absol
 
 Wenn Sie `GroupShape.docx` in Microsoft Word öffnen, sehen Sie zwei Rechtecke nebeneinander, beide in einem hellgrauen Kasten eingeschlossen. Das Auswählen des grauen Kastens hebt beide Rechtecke gleichzeitig hervor – ein Beweis dafür, dass **wie man Formen gruppiert** wirklich funktioniert.
 
-![Grouped rectangles in a Word document](placeholder-image.png){: .center-image alt="Beispiel für das Einfügen einer Rechteckform, das zwei gruppierte Rechtecke in einer Java‑generierten DOCX‑Datei zeigt"}
-
 *Bild‑Alt‑Text (SEO):* **Beispiel für das Einfügen einer Rechteckform, das zwei gruppierte Rechtecke in einer Java‑generierten DOCX‑Datei zeigt**.
 
 ## Erwartete Ausgabe

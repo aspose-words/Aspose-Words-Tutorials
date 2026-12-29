@@ -52,8 +52,6 @@ Hepsi bu—ekstra framework yok, ağır dönüştürücüler yok. Maven'ınız z
 
 Şimdi kod yazmaya başlayabiliriz.
 
-![DOCX → Aspose.Words → Markdown akışını gösteren diyagram (markdown nasıl dışa aktarılır)](image-placeholder.png "markdown nasıl dışa aktarılır akış diyagramı")
-
 *Görsel alt metni: markdown nasıl dışa aktarılır akış diyagramı*
 
 ## Adım 1 – Kaynak Word Belgesini Yükle  

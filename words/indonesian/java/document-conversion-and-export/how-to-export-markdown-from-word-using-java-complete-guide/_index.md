@@ -50,8 +50,6 @@ Itu saja—tanpa kerangka kerja tambahan, tanpa konverter berat. Jika Anda sudah
 
 Sekarang kita dapat mulai menulis kode.
 
-![Diagram yang menunjukkan alur dari DOCX → Aspose.Words → Markdown (cara mengekspor markdown)](image-placeholder.png "diagram alur cara mengekspor markdown")
-
 *Teks alt gambar: diagram alur cara mengekspor markdown*
 
 ## Langkah 1 – Muat Dokumen Word Sumber  

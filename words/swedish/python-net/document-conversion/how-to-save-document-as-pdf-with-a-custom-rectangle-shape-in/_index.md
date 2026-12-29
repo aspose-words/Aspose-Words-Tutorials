@@ -183,8 +183,6 @@ if __name__ == "__main__":
 
 När du kör detta skript skapas `shadow_rectangle.pdf` som ser ut så här:
 
-![Diagram av den genererade PDF‑filen som visar rektangelformen efter save document as pdf](placeholder-image.png)
-
 *PDF‑filen innehåller en enda sida med en svartskuggad rektangel centrerad i dokumentet.*
 
 ## Vanliga frågor och kantfall

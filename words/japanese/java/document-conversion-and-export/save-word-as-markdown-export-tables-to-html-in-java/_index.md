@@ -223,8 +223,6 @@ public class WordToMarkdownDemo {
 
 実行して `TableExport.md` を開くと、テーブルが Markdown 内に HTML としてレンダリングされているのが確認できます。純粋な Markdown テーブルが必要な場合は、`MarkdownExportAsHtml.TABLES` を `MarkdownExportAsHtml.NONE` に置き換えてください—これが **export tables markdown** の切り替えです。
 
-![Save Word as Markdown with HTML tables](placeholder-image.png "Save Word as Markdown
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。

@@ -66,8 +66,6 @@ Kami juga akan menyelipkan langkah **convert docx to pdf** yang Anda perlukan un
 
 Itu saja. Jika Anda sudah memiliki semua itu, kita dapat langsung masuk ke inti solusi.
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="Create mail merge template workflow diagram"}
-
 ## Langkah 1: Siapkan Proyek dan Instal LowCode
 
 First, spin up a new console project:

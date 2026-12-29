@@ -48,8 +48,6 @@ url: /zh-hant/java/document-conversion-and-export/how-to-export-markdown-from-wo
 
 現在我們可以開始撰寫程式碼。
 
-![說明從 DOCX → Aspose.Words → Markdown 流程的圖表 (how to export markdown)](image-placeholder.png "how to export markdown flow diagram")
-
 *圖片說明文字：how to export markdown flow diagram*
 
 ## 第一步 – 載入來源 Word 文件  

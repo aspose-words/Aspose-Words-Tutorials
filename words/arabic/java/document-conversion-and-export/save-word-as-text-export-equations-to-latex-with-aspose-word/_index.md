@@ -28,8 +28,6 @@ url: /ar/java/document-conversion-and-export/save-word-as-text-export-equations-
 
 تخيل أن لديك ورقة بحثية في `input.docx` مليئة بكائنات Office Math، وتريد الحصول على `equations.txt` حيث تُمثَّل كل معادلة بصيغة LaTeX. يوضح هذا الدرس كيفية **تحويل docx إلى txt**، **تحويل المعادلات إلى LaTeX**، وأخيرًا **حفظ word كنص** في ثلاث خطوات مختصرة.
 
-![مخطط يوضح تدفق التحويل من DOCX إلى TXT مع معادلات LaTeX](image-placeholder.png "سير عمل حفظ word كنص")
-
 ## ما ستتعلمه
 
 - كيفية تحميل ملف DOCX يحتوي على كائنات Office Math.  

@@ -58,8 +58,6 @@ In deze tutorial lopen we een compleet, uitvoerbaar voorbeeld door dat laat zien
 
 ---
 
-![How to set shadow on a shape using Aspose.Words](image-placeholder.png){alt="Hoe schaduw instellen op een vorm met Aspose.Words"}
-
 ## Vereisten
 
 Voordat we beginnen, zorg dat je het volgende hebt:

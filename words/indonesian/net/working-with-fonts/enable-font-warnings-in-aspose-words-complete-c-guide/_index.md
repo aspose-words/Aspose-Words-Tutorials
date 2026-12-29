@@ -41,8 +41,6 @@ Tidak diperlukan pengalaman sebelumnya dengan Aspose.Words—hanya pemahaman das
 
 ---
 
-![Diagram mengaktifkan peringatan font](placeholder-image.png "Diagram mengaktifkan peringatan font")
-
 *Teks alternatif: diagram mengaktifkan peringatan font yang menunjukkan alur peristiwa ketika font yang hilang digantikan.*
 
 ## Langkah 1: Siapkan LoadOptions dan Aktifkan Peringatan Font

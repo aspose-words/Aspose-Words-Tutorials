@@ -166,8 +166,6 @@ public class SignWord {
 
 **预期输出：** 执行后，`SignedXAdES.docx` 包含可见的签名行（如果文档中有签名占位符）以及嵌入的 XAdES‑EPES 签名部分。用 Microsoft Word 打开文件时，会显示 **digital signature word** 横幅，指示签署者姓名和证书状态。
 
-![digital signature word 示例](placeholder-image.png){.align-center alt="digital signature word 示例"}
-
 ## 常见问题与故障排除
 
 | 问题 | 答案 |

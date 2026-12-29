@@ -247,7 +247,6 @@ class Program
 
 Nyisd meg az `ExportedDoc.md`‑t – a képhivatkozás a `md-resources/sample-image.png`‑ra mutat, és a kép helyesen jelenik meg bármely Markdown nézőben.
 
-![markdown létrehozása dokumentumból példa](placeholder.png "markdown létrehozása dokumentumból példa")
 [markdown létrehozása dokumentumból példa](placeholder.png "markdown létrehozása dokumentumból példa")
 
 ## Gyakran feltett kérdések

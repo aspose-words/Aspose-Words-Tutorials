@@ -232,5 +232,3 @@ A: `txtSaveOptions.PreserveTableLayout = true;`와 `txtSaveOptions.PreserveSpace
 다음 도전 과제가 준비되셨나요? 이 워크플로우를 마크다운 생성기와 연결해 텍스트와 LaTeX가 모두 포함된 완전한 `.md` 파일을 만들어 보세요—Git 기반 문서화나 정적 사이트 생성기에 최적입니다. 혹은 Aspose의 `PdfSaveOptions`를 탐색해 평문 파일과 함께 PDF 버전을 생성해 보세요.
 
 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, Word 수식을 깔끔한 LaTeX로 변환하는 단순함을 만끽하시길 바랍니다! 
-
-![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")

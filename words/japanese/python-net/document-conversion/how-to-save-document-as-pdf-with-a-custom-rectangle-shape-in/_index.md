@@ -181,8 +181,6 @@ if __name__ == "__main__":
 
 このスクリプトを実行すると、`shadow_rectangle.pdf` が生成され、以下のようになります：
 
-![生成された PDF の図：save document as pdf 後の矩形シェイプを示す](placeholder-image.png)
-
 *PDF には、ドキュメントの中央に黒い影付き矩形が配置された単一ページが含まれます。*
 
 ## よくある質問とエッジケース

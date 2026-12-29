@@ -222,8 +222,6 @@ public class WordToMarkdownDemo {
 
 شغّله، افتح `TableExport.md`، وسترى جداولك مُعروضة كـ HTML داخل Markdown. إذا كنت تحتاج جداول Markdown صافية، استبدل `MarkdownExportAsHtml.TABLES` بـ `MarkdownExportAsHtml.NONE` — هذا هو مفتاح **export tables markdown**.
 
-![Save Word as Markdown with HTML tables](placeholder-image.png "Save Word as Markdown
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.

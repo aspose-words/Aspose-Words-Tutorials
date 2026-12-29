@@ -113,8 +113,6 @@ print(f"Document saved to {output_path}")
 
 當您開啟 `output.docx` 時，會看到一個普通的矩形，右下方有淡淡的灰色陰影。30% 的透明度使形狀看起來像是從頁面上抬起來的。
 
-![Add shadow to shape example](placeholder-image.png){: .align-center alt="使用 Python 建立的 Word 文件中為形狀添加陰影的範例"}
-
 ## 完整、可執行的腳本
 
 將所有步驟組合起來，即可得到一個可自行執行的腳本，您可以直接複製、貼上並立即執行。

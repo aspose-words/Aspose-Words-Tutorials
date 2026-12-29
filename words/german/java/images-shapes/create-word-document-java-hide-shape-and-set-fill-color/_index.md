@@ -54,8 +54,6 @@ Das Tutorial erklärt außerdem **wie man eine Form ausblendet** in einer Word�
 
 ---
 
-![Create word document java – hidden shape preview](image-placeholder.png){.align-center width=600 alt="Word‑Dokument mit Java erstellen – versteckte Form Vorschau"}
-
 ## Word‑Dokument mit Java erstellen – Dokument und Builder initialisieren
 
 Der erste Schritt besteht darin, ein leeres Word‑Dokument und einen `DocumentBuilder` zu erstellen, mit dem Sie Inhalte hinzufügen können. Das Initialisieren dieser Objekte reserviert die internen Strukturen, die Aspose.Words benötigt, um Seiten, Absätze und Formen zu verwalten.

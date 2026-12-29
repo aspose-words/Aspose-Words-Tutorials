@@ -232,5 +232,3 @@ We’ve covered everything you need to **save docx as txt** while **exporting eq
 Ready for the next challenge? Try chaining this workflow with a markdown generator to produce a full `.md` file that includes both text and LaTeX—perfect for Git‑backed documentation or static‑site generators. Or explore Aspose’s `PdfSaveOptions` to get a PDF version alongside the plain‑text file.
 
 If you hit any snags, drop a comment below. Happy coding, and enjoy the simplicity of turning Word equations into clean LaTeX! 
-
-![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")

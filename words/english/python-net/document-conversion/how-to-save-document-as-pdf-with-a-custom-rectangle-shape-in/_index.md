@@ -182,8 +182,6 @@ if __name__ == "__main__":
 
 Running this script produces `shadow_rectangle.pdf` that looks like this:
 
-![Diagram of the generated PDF showing the rectangle shape after save document as pdf](placeholder-image.png)
-
 *The PDF contains a single page with a black‑shadowed rectangle centered in the document.*
 
 ## Common questions and edge cases

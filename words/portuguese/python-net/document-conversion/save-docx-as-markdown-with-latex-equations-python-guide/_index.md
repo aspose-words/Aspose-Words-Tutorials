@@ -232,8 +232,6 @@ Experimente com suas próprias notas de pesquisa, slides de aula ou relatórios 
 
 Tem feedback, histórias de casos limites ou um fluxo de trabalho diferente? Deixe um comentário abaixo e vamos manter a conversa rolando. Boa codificação! 🚀
 
-![Captura de tela de um arquivo markdown mostrando equações LaTeX após salvar docx como markdown](image-placeholder.png "exemplo de salvar docx como markdown")
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui código completo e funcional com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.

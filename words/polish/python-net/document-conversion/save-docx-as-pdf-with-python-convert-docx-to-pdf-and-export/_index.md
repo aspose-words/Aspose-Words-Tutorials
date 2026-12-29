@@ -174,8 +174,6 @@ Gotowy na kolejny krok? Spróbuj dodać znak wodny, osadzić własne czcionki lu
 
 Jeśli napotkasz problem lub masz pomysły na rozszerzenie tego przewodnika — być może chcesz **zapisać dokument pdf python** z szyfrowaniem lub podpisami cyfrowymi — zostaw komentarz poniżej. Szczęśliwego kodowania i przyjemnego tworzenia dostępnych PDF‑ów!  
 
-![przykład zapisu docx jako pdf – wyjście PDF pokazujące pływające kształty jako znaczniki inline](placeholder-image.png "przykład zapisu docx jako pdf")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

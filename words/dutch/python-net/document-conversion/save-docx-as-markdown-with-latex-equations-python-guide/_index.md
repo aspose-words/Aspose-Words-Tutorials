@@ -232,8 +232,6 @@ Probeer het met je eigen onderzoeksnotities, college‑slides of technische rapp
 
 Heb je feedback, randgeval‑verhalen, of een andere workflow? Laat een reactie achter hieronder, en laten we het gesprek gaande houden. Veel plezier met coderen! 🚀
 
-![Schermafbeelding van een markdown‑bestand met LaTeX‑vergelijkingen na het opslaan van docx als markdown](image-placeholder.png "save docx as markdown voorbeeld")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

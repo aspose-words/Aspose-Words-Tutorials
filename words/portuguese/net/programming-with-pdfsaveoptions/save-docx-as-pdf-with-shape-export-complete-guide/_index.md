@@ -162,8 +162,6 @@ Abra o PDF resultante e verifique se todas as formas mantêm suas posições ori
 
 ## Referência Visual
 
-![exemplo de salvar docx como pdf com formas flutuantes](image-placeholder.png "exemplo de salvar docx como pdf com formas flutuantes")
-
 *A imagem ilustra como a forma permanece exatamente onde estava no arquivo Word original após a conversão.*
 
 ---

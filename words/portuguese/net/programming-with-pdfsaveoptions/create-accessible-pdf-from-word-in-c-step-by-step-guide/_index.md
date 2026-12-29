@@ -194,5 +194,3 @@ Agora você sabe como **criar pdf acessível** a partir de um arquivo Word usand
 Qual o próximo passo? Experimente adicionar **metadata** (título, autor, idioma) ao PDF, ou teste **assinaturas digitais** para indústrias com alta exigência de conformidade. Os mesmos princípios se aplicam — configure as opções corretas, e o Aspose faz o trabalho pesado.
 
 Se você achou este guia útil, compartilhe, deixe um comentário com suas próprias dicas, ou explore os outros tutoriais Aspose.Words sobre **saving Word as PDF**, **PDF/UA validation**, e **document automation**. Boa codificação e aproveite criar documentos realmente acessíveis!  
-
-![Exemplo de pdf acessível](image-placeholder.png "Exemplo de pdf acessível")

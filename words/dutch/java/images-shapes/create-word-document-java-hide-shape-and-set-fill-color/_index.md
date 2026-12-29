@@ -53,8 +53,6 @@ De tutorial legt ook uit **hoe je een vorm verbergt** in een Word‑bestand, **h
 
 ---
 
-![Create word document java – hidden shape preview](image-placeholder.png){.align-center width=600 alt="Create word document java – hidden shape preview"}
-
 ## Maak Word‑document Java – initialiseer document en builder
 
 De eerste stap is het maken van een leeg Word‑document en een `DocumentBuilder` waarmee je inhoud kunt toevoegen. Het initialiseren van deze objecten reserveert de interne structuren die Aspose.Words nodig heeft om pagina's, alinea's en vormen bij te houden.

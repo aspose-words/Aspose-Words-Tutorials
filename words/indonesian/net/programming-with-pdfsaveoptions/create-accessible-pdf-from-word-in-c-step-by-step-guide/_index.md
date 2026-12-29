@@ -194,5 +194,3 @@ Anda kini tahu cara **membuat pdf yang aksesibel** dari file Word menggunakan As
 Apa selanjutnya? Coba tambahkan **metadata** (judul, penulis, bahasa) ke PDF, atau bereksperimen dengan **tanda tangan digital** untuk industri yang sangat memerlukan kepatuhan. Prinsip yang sama berlaku—atur opsi yang tepat, dan Aspose melakukan pekerjaan berat.
 
 Jika panduan ini membantu, bagikan, tinggalkan komentar dengan tip Anda, atau jelajahi tutorial Aspose.Words lainnya tentang **menyimpan Word sebagai PDF**, **validasi PDF/UA**, dan **otomatisasi dokumen**. Selamat coding, dan nikmati membangun dokumen yang benar‑benar aksesibel!  
-
-![Create accessible pdf example](image-placeholder.png "Create accessible pdf example")

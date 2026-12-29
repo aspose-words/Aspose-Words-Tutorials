@@ -232,8 +232,6 @@ Kendi araştırma notlarınız, ders slaytlarınız veya teknik raporlarınızla
 
 Geri bildiriminiz, kenar durumlarıyla ilgili hikayeleriniz veya farklı bir iş akışınız mı var? Aşağıya bir yorum bırakın, sohbeti sürdürelim. Kodlamanın tadını çıkarın! 🚀
 
-![docx'i markdown olarak kaydettikten sonra LaTeX denklemlerini gösteren bir markdown dosyasının ekran görüntüsü](image-placeholder.png "save docx as markdown örneği")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.

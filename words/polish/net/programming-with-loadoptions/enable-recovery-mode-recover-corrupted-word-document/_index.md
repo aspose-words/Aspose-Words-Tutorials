@@ -59,8 +59,6 @@ W tym przewodniku przejdziemy krok po kroku przez **włączenie trybu odzyskiwan
 
 To wszystko. Żadnych dodatkowych narzędzi, żadnego ręcznego majstrowania XML. Tylko kilka linijek C#.
 
-![enable recovery mode in Aspose.Words](image-url-placeholder.png)
-
 *Image alt text: enable recovery mode in Aspose.Words*
 
 ## Krok 1: Zainstaluj Aspose.Words i skonfiguruj projekt

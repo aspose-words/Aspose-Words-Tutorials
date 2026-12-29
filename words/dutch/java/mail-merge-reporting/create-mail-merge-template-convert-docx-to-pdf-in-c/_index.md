@@ -65,8 +65,6 @@ We zullen ook de **convert docx to pdf** stappen toevoegen die je nodig hebt voo
 
 Dat is alles. Als je die hebt, kunnen we meteen naar de kern van de oplossing gaan.
 
-![Workflowdiagram voor het maken van een mail merge-sjabloon](image-placeholder.png){alt="Workflowdiagram voor het maken van een mail merge-sjabloon"}
-
 ## Stap 1: Het project opzetten en LowCode installeren
 
 Eerst, maak een nieuw console‑project aan:

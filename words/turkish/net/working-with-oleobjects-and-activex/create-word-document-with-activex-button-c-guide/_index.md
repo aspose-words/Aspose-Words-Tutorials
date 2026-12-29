@@ -170,7 +170,6 @@ doc.Save(outputPath);
 Oluşan dosyayı Microsoft Word'de (sadece Windows) açın. “Click Me” etiketiyle tıklanabilir bir düğme görmelisiniz. Üzerine tıklamak, CommandButton için varsayılan eylemi tetikler—VBA kodu eklemediğiniz sürece bir şey olmaz, ancak kontrol tamamen işlevseldir.
 
 > **Beklenen çıktı:** Tek sayfalı bir .docx dosyası, ekleme noktasında ortalanmış, 120 × 30 pt boyutunda, “Click Me” başlıklı bir düğme.  
-> ![ActiveX button inserted into a Word document](placeholder-image.png)  
 > *Resim alt metni:* **ActiveX button inserted into a Word document using C#** (matches `og_image_alt`).  
 
 ---

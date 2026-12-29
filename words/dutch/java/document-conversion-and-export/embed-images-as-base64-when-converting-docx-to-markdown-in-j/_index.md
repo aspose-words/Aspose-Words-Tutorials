@@ -278,8 +278,6 @@ Volgende stappen? Probeer deze conversie te koppelen aan een Gradle‑taak, of v
 
 Veel programmeerplezier, en moge je documentatie altijd draagbaar en prachtig weergegeven blijven!  
 
-![embed images as base64 example](placeholder-image.png)
-
 ---
 
 **Laatst bijgewerkt:** 2026-12-05  

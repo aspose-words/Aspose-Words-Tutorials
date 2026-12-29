@@ -279,8 +279,6 @@ Next steps? Try chaining this conversion into a Gradle task, or feed the generat
 
 Happy coding, and may your documentation always stay portable and beautifully rendered!  
 
-![embed images as base64 example](placeholder-image.png)
-
 ---
 
 **Last Updated:** 2026-12-05  

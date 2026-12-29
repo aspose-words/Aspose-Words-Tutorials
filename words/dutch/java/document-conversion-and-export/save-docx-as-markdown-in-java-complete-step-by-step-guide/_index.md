@@ -38,8 +38,6 @@ We behandelen ook hoe je **word naar markdown converteert** met hoogwaardige LaT
 
 Dat is alles. Geen externe services, geen cloud‑calls. Alleen pure Java‑code die je lokaal kunt uitvoeren.
 
-![Save docx as markdown flowchart](image-placeholder.png "Diagram dat de conversiepijplijn voor docx opslaan als markdown toont")
-
 ## Docx opslaan als markdown – Overzicht stap‑voor‑stap
 
 Hieronder staat de high‑level roadmap. Elke sectie behandelt één verantwoordelijkheid, waardoor de code makkelijk leesbaar en onderhoudbaar blijft.

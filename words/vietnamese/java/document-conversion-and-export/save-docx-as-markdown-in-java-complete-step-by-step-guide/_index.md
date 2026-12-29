@@ -38,8 +38,6 @@ Chúng tôi cũng sẽ hướng dẫn cách **chuyển đổi word sang markdown
 
 Chỉ vậy thôi. Không có dịch vụ bên ngoài, không có cuộc gọi đám mây. Chỉ là mã Java thuần túy mà bạn có thể chạy cục bộ.
 
-![Lưu docx thành markdown sơ đồ luồng](image-placeholder.png "Sơ đồ mô tả quy trình chuyển đổi để lưu docx thành markdown")
-
 ## Lưu docx thành markdown – Tổng quan từng bước
 
 Dưới đây là lộ trình cấp cao. Mỗi phần mở rộng một trách nhiệm duy nhất, giúp mã dễ đọc và bảo trì.

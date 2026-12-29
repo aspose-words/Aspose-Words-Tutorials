@@ -172,8 +172,6 @@ if __name__ == "__main__":
 
 如果你遇到問題或有延伸本指南的想法——例如想要 **save document pdf python** 並加入加密或數位簽章——歡迎在下方留言。祝編程愉快，盡情打造可存取的 PDF！  
 
-![save docx as pdf 範例 – 顯示浮動形狀為 inline tags 的 PDF 輸出](placeholder-image.png "save docx as pdf 範例")
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南密切相關的主題，建立在此處示範的技術之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。

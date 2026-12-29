@@ -65,8 +65,6 @@ url: /ko/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pd
 
 이것만 있으면 됩니다. 준비가 되셨다면 바로 솔루션의 핵심으로 들어갑시다.
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="메일 병합 템플릿 생성 워크플로우 다이어그램"}
-
 ## 1단계: 프로젝트 설정 및 LowCode 설치
 
 먼저, 새 콘솔 프로젝트를 생성합니다:

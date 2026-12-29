@@ -43,8 +43,6 @@ Kabar baiknya, dengan beberapa baris C# Anda dapat **mengonversi docx ke txt** d
 
 Jika Anda sudah nyaman dengan hal‑hal tersebut, mari kita mulai.
 
-![Contoh cara menyimpan docx sebagai txt](image-placeholder.png "Contoh cara menyimpan docx sebagai txt")
-
 ## Langkah 1: Instal Aspose.Words
 
 Pertama, tambahkan pustaka ke proyek Anda:

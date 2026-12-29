@@ -39,8 +39,6 @@ url: /th/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 
 ---
 
-![create blank word document with shadow example](image-placeholder.png){: .center alt="ตัวอย่างการสร้างเอกสาร Word ว่างพร้อมเงา"}
-
 ## สร้างไฟล์ Word ว่าง – การเริ่มต้น Document
 
 ขั้นตอนแรกคือการสร้างไฟล์ Word เปล่าใหม่ทั้งหมด คิดว่าเป็นผืนผ้าใบเปล่าที่คุณจะวาดรูปทรง ตาราง หรือข้อความต่อไป

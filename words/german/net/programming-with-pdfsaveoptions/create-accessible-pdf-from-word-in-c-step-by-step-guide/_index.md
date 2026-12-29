@@ -194,5 +194,3 @@ Sie wissen jetzt, wie Sie **ein barrierefreies PDF** aus einer Word‑Datei mit 
 Was kommt als Nächstes? Versuchen Sie, **Metadaten** (Titel, Autor, Sprache) zum PDF hinzuzufügen oder experimentieren Sie mit **digitalen Signaturen** für stark regulierte Branchen. Die gleichen Prinzipien gelten – setzen Sie die richtigen Optionen, und Aspose übernimmt die schwere Arbeit.
 
 Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn, hinterlassen Sie einen Kommentar mit Ihren eigenen Tipps oder stöbern Sie in den anderen Aspose.Words‑Tutorials zu **Word als PDF speichern**, **PDF/UA‑Validierung** und **Dokument‑Automatisierung**. Viel Spaß beim Coden und beim Erstellen wirklich barrierefreier Dokumente!  
-
-![Create accessible pdf example](image-placeholder.png "Create accessible pdf example")

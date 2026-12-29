@@ -39,8 +39,6 @@ Megmutatjuk, hogyan **konvertálja a Word‑ot markdownre** magas minőségű La
 
 Ennyi. Nincsenek külső szolgáltatások, nincs felhőhívás. Csak tiszta Java kód, amelyet helyben futtathat.
 
-![Docx mentése markdownként folyamatábra](image-placeholder.png "Diagram, amely a docx mentése markdownként konverziós csővezetékét mutatja")
-
 ## Docx mentése markdownként – Lépésről‑lépésre áttekintés
 
 Az alábbiakban a magas szintű ütemterv látható. Minden szakasz egyetlen feladatra fókuszál, így a kód könnyen olvasható és karbantartható.

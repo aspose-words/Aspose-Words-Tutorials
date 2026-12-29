@@ -57,8 +57,6 @@ dotnet add package Aspose.Words
 
 To je vše — žádné další binární soubory, žádné COM interop, jen čistý odkaz na NuGet.
 
-![převod wordu do pdf pomocí Aspose.Words v C#](image-placeholder.png "převod wordu do pdf pomocí Aspose.Words v C#")
-
 ---
 
 ## Implementace krok za krokem

@@ -186,8 +186,6 @@ Bu fikirler, ikincil anahtar kelimeler **Word'u markdown'a dönüştür** ve **j
 
 ---
 
-![docx'i markdown olarak kaydet örneği](image-placeholder.png "Word belgesinin Markdown'a dönüştürülmesinin illüstrasyonu")
-
 *Görsel alt metni: docx'i markdown olarak kaydet örneği – dönüşüm sürecinin görsel temsili.*
 
 ## Sonuç

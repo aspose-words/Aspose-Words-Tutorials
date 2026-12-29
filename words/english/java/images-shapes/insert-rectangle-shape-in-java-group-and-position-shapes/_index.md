@@ -143,8 +143,6 @@ Finally, we persist the document to disk. The path can be absolute or relative; 
 
 When you open `GroupShape.docx` in Microsoft Word, you’ll see two rectangles side‑by‑side, both locked inside a light‑gray box. Selecting the gray box will highlight both rectangles at once—proof that **how to group shapes** really works.
 
-![Grouped rectangles in a Word document](placeholder-image.png){: .center-image alt="Insert rectangle shape example showing two rectangles grouped in a Java‑generated DOCX file"}
-
 *Image alt text (SEO):* **insert rectangle shape example showing two rectangles grouped in a Java‑generated DOCX file**.
 
 ## Expected Output

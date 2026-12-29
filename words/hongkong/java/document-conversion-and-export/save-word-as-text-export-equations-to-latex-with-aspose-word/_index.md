@@ -28,8 +28,6 @@ url: /zh-hant/java/document-conversion-and-export/save-word-as-text-export-equat
 
 想像你有一篇研究論文 `input.docx`，裡面充滿 Office Math 物件，而你想得到 `equations.txt`，讓每個方程式都以 LaTeX 表示。本教學將示範如何 **convert docx to txt**、**convert equations to LaTeX**，最後 **save word as text**，共三個簡潔步驟。
 
-![顯示從 DOCX 轉換至 TXT 並包含 LaTeX 方程式之流程圖](image-placeholder.png "將 Word 另存為文字工作流程")
-
 ## 您將學習
 
 - 如何載入包含 Office Math 物件的 DOCX 檔案。  

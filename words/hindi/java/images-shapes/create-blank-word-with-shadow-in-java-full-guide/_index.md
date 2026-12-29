@@ -39,8 +39,6 @@ url: /hi/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 
 ---
 
-![create blank word document with shadow example](image-placeholder.png){: .center alt="शैडो के साथ खाली Word दस्तावेज़ बनाने का उदाहरण"}
-
 ## Create blank word – Initializing the Document
 
 पहला कदम है एक नई, खाली Word फ़ाइल बनाना। इसे आप एक साफ़ कैनवास की तरह समझ सकते हैं जहाँ बाद में आप आकार, तालिका या टेक्स्ट ड्रॉ कर सकते हैं।

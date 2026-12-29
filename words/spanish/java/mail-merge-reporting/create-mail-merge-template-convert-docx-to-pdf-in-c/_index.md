@@ -69,8 +69,6 @@ También incluiremos los pasos de **convert docx to pdf** que necesitas para una
 
 Eso es todo. Si tienes eso, podemos pasar directamente al núcleo de la solución.
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="Diagrama de flujo de creación de plantilla de combinación de correspondencia"}
-
 ## Paso 1: Configurar el proyecto e instalar LowCode
 
 Primero, crea un nuevo proyecto de consola:

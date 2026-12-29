@@ -28,8 +28,6 @@ url: /zh/java/document-conversion-and-export/save-word-as-text-export-equations-
 
 想象一下，你有一个名为 `input.docx` 的研究论文，里面充满了 Office Math 对象，你希望最终得到 `equations.txt`，其中每个公式都以 LaTeX 形式呈现。本文教程将向你展示如何 **将 docx 转换为 txt**、**将公式转换为 LaTeX**，以及最终 **将 word 保存为文本**，共三步完成。
 
-![显示从 DOCX 到 TXT 并带有 LaTeX 公式的转换流程图](image-placeholder.png "将 Word 保存为文本的工作流")
-
 ## 你将学到
 
 - 如何加载包含 Office Math 对象的 DOCX 文件。  

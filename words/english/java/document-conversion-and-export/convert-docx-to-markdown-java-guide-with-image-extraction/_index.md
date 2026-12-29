@@ -206,8 +206,6 @@ That tiny change lets you **convert word markdown images** without touching the 
 
 ---
 
-![convert docx to markdown example](placeholder-image.png "convert docx to markdown")
-
 [convert docx to markdown example](placeholder-image.png "convert docx to markdown")
 
 [Image 1](markdown-resources/img_0.png)

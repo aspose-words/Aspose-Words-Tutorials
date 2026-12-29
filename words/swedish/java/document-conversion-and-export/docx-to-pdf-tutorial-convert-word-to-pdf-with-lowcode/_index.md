@@ -35,8 +35,6 @@ I den här handledningen går vi igenom allt du behöver veta: den nödvändiga 
 > - Tillgång till LowCode SDK (npm‑paketet `@lowcode/converter`)  
 > - Ett exempel `input.docx` placerat i en mapp du kontrollerar  
 
-![docx to pdf tutorial conversion flow](image-placeholder.png "Diagram illustrating a docx to pdf tutorial using LowCode")
-
 ## docx till pdf handledning – Steg 1: Definiera filsökvägar
 
 Det första du måste göra är att berätta för konverteraren var den ska hitta käll‑DOCX‑filen och var den ska lägga den resulterande PDF‑filen. Att hårdkoda sökvägar fungerar för en snabb demo, men i ett riktigt projekt läser du dem troligen från en konfigurationsfil eller ett UI‑formulär.

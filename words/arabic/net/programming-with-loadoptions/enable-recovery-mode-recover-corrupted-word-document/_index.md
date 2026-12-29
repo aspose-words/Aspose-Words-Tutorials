@@ -59,8 +59,6 @@ url: /ar/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted
 
 هذا كل ما تحتاجه. لا أدوات إضافية، ولا تعديل يدوي للـ XML. فقط بضع أسطر من C#.
 
-![enable recovery mode in Aspose.Words](image-url-placeholder.png)
-
 *نص بديل للصورة: تمكين وضع الاسترداد في Aspose.Words*
 
 ## الخطوة 1: تثبيت Aspose.Words وإعداد المشروع

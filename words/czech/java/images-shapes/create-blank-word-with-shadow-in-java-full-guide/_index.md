@@ -39,8 +39,6 @@ V tomto tutoriálu projdeme přesně tím – jak vytvořit prázdný dokument W
 
 ---
 
-![vytvoření prázdného Word dokumentu se stínem příklad](image-placeholder.png){: .center alt="vytvoření prázdného Word dokumentu se stínem příklad"}
-
 ## Vytvoření prázdného Wordu – Inicializace dokumentu
 
 Prvním krokem je vytvořit zcela nový, prázdný soubor Word. Představte si ho jako čisté plátno, na které můžete později kreslit tvary, tabulky nebo text.

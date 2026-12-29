@@ -61,8 +61,6 @@ dotnet add package Aspose.Words
 
 ---
 
-![使用 Aspose.Words 在 C# 中將 Word 轉換為 PDF](image-placeholder.png "使用 Aspose.Words 在 C# 中將 Word 轉換為 PDF")
-
 ---
 
 ## 步驟說明實作

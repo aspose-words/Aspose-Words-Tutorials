@@ -174,8 +174,6 @@ Acabamos de cubrir **cómo guardar docx como pdf** con Python, demostramos el fl
 
 Si encuentras algún problema o tienes ideas para ampliar esta guía—quizá quieras **guardar documento pdf python** con cifrado o firmas digitales—deja un comentario abajo. ¡Feliz codificación y disfruta creando PDFs accesibles!  
 
-![ejemplo de guardar docx como pdf – salida PDF mostrando formas flotantes como etiquetas en línea](placeholder-image.png "ejemplo de guardar docx como pdf")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

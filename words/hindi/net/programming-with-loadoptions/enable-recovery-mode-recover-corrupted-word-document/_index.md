@@ -59,8 +59,6 @@ url: /hi/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted
 
 बस इतना ही। कोई अतिरिक्त टूल नहीं, कोई मैन्युअल XML छेड़छाड़ नहीं। सिर्फ कुछ पंक्तियों का C#।
 
-![Aspose.Words में रिकवरी मोड सक्षम करें](image-url-placeholder.png)
-
 *छवि वैकल्पिक पाठ: Aspose.Words में रिकवरी मोड सक्षम करें*
 
 ## Step 1: Install Aspose.Words and set up the project

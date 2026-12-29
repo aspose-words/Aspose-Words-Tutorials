@@ -261,8 +261,6 @@ Jste připraveni na další výzvu? Zkuste přidat vlastní metadata, vložit fo
 
 Máte otázky ohledně shody s PDF/UA, licencování nebo zpracování dalších Word elementů? Zanechte komentář nebo se podívejte do oficiální dokumentace Aspose – najdete tam spoustu příkladů. Šťastné programování a užívejte si tvorbu přístupných PDF!
 
-![save document as pdf using Aspose.Words Java – accessible PDF example](placeholder-image.png "save document as pdf using Aspose.Words Java")
-
 ## Související tutoriály
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

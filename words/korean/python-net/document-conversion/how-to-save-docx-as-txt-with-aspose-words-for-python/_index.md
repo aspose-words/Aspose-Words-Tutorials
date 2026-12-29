@@ -152,8 +152,6 @@ if __name__ == "__main__":
 
 이 스크립트를 실행하면 원본 문서의 텍스트와 모든 수식에 대한 LaTeX 표현을 포함한 `.txt` 파일이 생성되어 **docx를 txt로 변환하는 방법** 목표를 달성합니다.
 
-![Screenshot of save docx as txt code snippet in Python](placeholder-image.png){: .img-fluid alt="Python에서 docx를 txt로 저장하는 코드 스니펫 스크린샷"}
-
 ## 결론
 
 이제 Aspose.Words for Python을 사용하여 **docx를 txt로 저장**하는 방법, **word를 일반 텍스트로 변환**하는 방법, 그리고 필요할 때 **수식을 LaTeX로 내보내는** 방법을 알게 되었습니다. 완전한 예제는 수학 콘텐츠를 보존하면서 Word 문서를 일반 텍스트 파일로 변환하는 권장 방식을 보여줍니다.

@@ -67,8 +67,6 @@ Dodamy również kroki **convert docx to pdf**, które są potrzebne do płynneg
 
 To wszystko. Jeśli masz to wszystko, możemy od razu przejść do sedna rozwiązania.
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="Diagram przepływu tworzenia szablonu korespondencji seryjnej"}
-
 ## Krok 1: Skonfiguruj projekt i zainstaluj LowCode
 
 Najpierw utwórz nowy projekt konsolowy:

@@ -220,4 +220,4 @@ Pokud jste připraveni jít dál, zvažte:
 
 Vyzkoušejte to, upravte možnosti a nechte své Markdown dokumenty vypadat stejně uhlazeně jako původní Word soubory. Máte otázky nebo zvláštní okrajový případ? Zanechte komentář — šťastné kódování!  
 
-![příklad jak vkládat obrázky](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

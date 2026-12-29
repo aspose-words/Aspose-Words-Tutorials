@@ -54,8 +54,6 @@ El tutorial también explica **how to hide shape** en un archivo Word, **how to 
 
 ---
 
-![Create word document java – hidden shape preview](image-placeholder.png){.align-center width=600 alt="Create word document java – vista previa de forma oculta"}
-
 ## Create word document java – inicializar documento y builder
 
 El primer paso es crear un documento Word en blanco y un `DocumentBuilder` que te permite añadir contenido. Inicializar estos objetos asigna las estructuras internas que Aspose.Words necesita para rastrear páginas, párrafos y formas.

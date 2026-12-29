@@ -52,8 +52,6 @@ url: /ko/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-co
 
 ---
 
-![Create word document java – hidden shape preview](image-placeholder.png){.align-center width=600 alt="Create word document java – hidden shape preview"}
-
 ## Create word document java – initialize document and builder
 
 첫 번째 단계는 빈 Word 문서를 만들고, 내용을 추가할 수 있는 `DocumentBuilder`를 생성하는 것입니다. 이 객체들을 초기화하면 Aspose.Words가 페이지, 단락, 도형 등을 추적하기 위해 필요한 내부 구조가 할당됩니다.

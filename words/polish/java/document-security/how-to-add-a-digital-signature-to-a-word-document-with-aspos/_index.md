@@ -168,8 +168,6 @@ public class SignWord {
 
 **Oczekiwany wynik:** Po wykonaniu, `SignedXAdES.docx` zawiera widoczną linię podpisu (jeśli dokument zawiera miejsce na podpis) oraz osadzoną część podpisu XAdES‑EPES. Otwarcie pliku w Microsoft Word wyświetla baner **digital signature word** informujący o nazwisku podpisującego i statusie certyfikatu.
 
-![przykład podpisu cyfrowego w Word](placeholder-image.png){.align-center alt="przykład podpisu cyfrowego w Word"}
-
 ## Częste pytania i rozwiązywanie problemów
 
 | Pytanie | Odpowiedź |

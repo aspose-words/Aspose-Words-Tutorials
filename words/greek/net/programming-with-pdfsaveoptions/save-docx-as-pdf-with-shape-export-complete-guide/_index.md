@@ -154,8 +154,6 @@ Open the resulting PDF and verify that all shapes retain their original position
 
 Below is a schematic screenshot (placeholder) showing the before/after of a document with a floating text box.
 
-![παράδειγμα αποθήκευσης docx ως pdf με αιωρούμενα σχήματα](image-placeholder.png "παράδειγμα αποθήκευσης docx ως pdf με αιωρούμενα σχήματα")
-
 *Η εικόνα δείχνει πώς το σχήμα παραμένει ακριβώς στην ίδια θέση όπως στο αρχικό αρχείο Word μετά τη μετατροπή.*
 
 ## Συμπέρασμα

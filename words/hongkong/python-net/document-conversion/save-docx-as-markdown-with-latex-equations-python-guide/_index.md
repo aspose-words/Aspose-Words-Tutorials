@@ -230,8 +230,6 @@ python convert.py MathDocument.docx MathExport.md
 
 有任何回饋、特殊案例或其他工作流程嗎？在下方留言，我們一起討論。祝開發愉快！🚀
 
-![顯示 LaTeX 方程式的 markdown 檔案截圖（在將 docx 另存為 markdown 後）](image-placeholder.png "save docx as markdown 範例")
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。

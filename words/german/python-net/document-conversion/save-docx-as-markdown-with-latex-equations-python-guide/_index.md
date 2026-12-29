@@ -232,8 +232,6 @@ Probieren Sie es mit Ihren eigenen Forschungsnotizen, Vorlesungsfolien oder tech
 
 Haben Sie Feedback, Sonderfall‑Geschichten oder einen anderen Workflow? Hinterlassen Sie unten einen Kommentar, und wir halten die Diskussion am Laufen. Viel Spaß beim Coden! 🚀
 
-![Screenshot einer Markdown‑Datei, die LaTeX‑Gleichungen nach dem Speichern von docx als markdown zeigt](image-placeholder.png "save docx as markdown example")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

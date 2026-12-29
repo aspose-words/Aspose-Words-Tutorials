@@ -145,8 +145,6 @@ Végül a dokumentumot lemezre írjuk. Az útvonal lehet abszolút vagy relatív
 
 Amikor megnyitod a `GroupShape.docx`‑et a Microsoft Word‑ben, két egymás mellett elhelyezkedő rectangle‑t látsz, mindkettő egy világosszürke keretbe van zárva. A szürke keret kiválasztása egyszerre kiemeli mindkét rectangle‑t – bizonyíték arra, hogy a **hogyan csoportosítsuk az alakzatokat** valóban működik.
 
-![Grouped rectangles in a Word document](placeholder-image.png){: .center-image alt="Rectangle alakzatok példája, amely két rectangle‑t csoportosít egy Java‑val generált DOCX fájlban"}
-
 *Image alt text (SEO):* **rectangle alakzatok példája, amely két rectangle‑t csoportosít egy Java‑val generált DOCX fájlban**.
 
 ## Várt kimenet

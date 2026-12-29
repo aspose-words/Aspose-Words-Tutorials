@@ -257,8 +257,6 @@ public class PdfUaHorizontalRule {
 
 如果对 PDF/UA 合规、许可证或其他 Word 元素的处理有疑问，欢迎留言或查阅 Aspose 官方文档——那里有大量示例可供参考。祝编码愉快，尽情创建可访问的 PDF 吧！
 
-![使用 Aspose.Words Java 将文档保存为 PDF – 可访问 PDF 示例](placeholder-image.png "使用 Aspose.Words Java 将文档保存为 PDF – 可访问 PDF 示例")
-
 ## 相关教程
 
 - [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

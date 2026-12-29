@@ -247,8 +247,6 @@ We hebben zojuist behandeld hoe je **recover damaged word file** door expliciet 
 
 Voel je vrij om het voorbeeld aan te passen, logging toe te voegen, of de logica in een herbruikbare service te verpakken voor je grotere applicaties. Als je tegen problemen aanloopt, laat dan een reactie achter—happy coding!
 
-![Illustratie van beschadigd Word-bestand herstellen](image-placeholder.png "Recover damaged word file – visueel overzicht")
-
 ---
 
 ## Wat moet je hierna leren?

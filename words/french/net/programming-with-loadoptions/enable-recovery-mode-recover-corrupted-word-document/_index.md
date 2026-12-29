@@ -59,8 +59,6 @@ Dans ce guide, nous parcourrons les étapes exactes pour **activer le mode de r�
 
 C’est tout. Aucun outil supplémentaire, aucune manipulation XML manuelle. Juste quelques lignes de C#.
 
-![activer le mode de récupération dans Aspose.Words](image-url-placeholder.png)
-
 *Texte alternatif de l’image : activer le mode de récupération dans Aspose.Words*
 
 ## Étape 1 : Installer Aspose.Words et configurer le projet

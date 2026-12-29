@@ -171,7 +171,6 @@ doc.Save(outputPath);
 Öffnen Sie die resultierende Datei in Microsoft Word (nur Windows). Sie sollten einen anklickbaren Button mit der Aufschrift „Click Me“ sehen. Ein Klick löst die Standard‑Aktion eines CommandButton aus – es passiert nichts, solange Sie keinen VBA‑Code anhängen, aber das Steuerelement ist voll funktionsfähig.
 
 > **Erwartetes Ergebnis:** Eine .docx‑Datei mit einer einzelnen Seite, ein Button zentriert am Einfügepunkt, Größe 120 × 30 pt, Beschriftung „Click Me“.  
-> ![ActiveX‑Button in ein Word‑Dokument eingefügt](placeholder-image.png)  
 > *Bild‑Alt‑Text:* **ActiveX‑Button in ein Word‑Dokument eingefügt mit C#** (entspricht `og_image_alt`).
 
 ---

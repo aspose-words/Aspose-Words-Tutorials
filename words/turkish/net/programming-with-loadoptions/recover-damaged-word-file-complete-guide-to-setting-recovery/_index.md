@@ -250,8 +250,6 @@ C: `RecoveryMode.Fast` kullanın ve ardından `NodeType.Shape` tipindeki düğü
 
 ---
 
-![Bozuk word dosyasını kurtarma görseli](image-placeholder.png "Bozuk word dosyasını kurtarma – görsel özet")
-
 ---
 
 ## Sonra Ne Öğrenmelisiniz?

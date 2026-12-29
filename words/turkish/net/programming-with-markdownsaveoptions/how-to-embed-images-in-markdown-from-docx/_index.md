@@ -221,4 +221,4 @@ If you’re ready to go further, consider:
 
 Give it a try, tweak the options, and let your Markdown docs look as polished as the original Word files. Got questions or a quirky edge case? Drop a comment—happy coding!  
 
-![how to embed images örneği](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

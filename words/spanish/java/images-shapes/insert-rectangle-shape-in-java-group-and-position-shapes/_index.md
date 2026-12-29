@@ -145,8 +145,6 @@ Finalmente, persistimos el documento en disco. La ruta puede ser absoluta o rela
 
 Al abrir `GroupShape.docx` en Microsoft Word, verás dos rectángulos lado a lado, ambos encerrados dentro de un cuadro gris claro. Seleccionar el cuadro gris resaltará ambos rectángulos a la vez—prueba de que **cómo agrupar formas** realmente funciona.
 
-![Grouped rectangles in a Word document](placeholder-image.png){: .center-image alt="Insert rectangle shape example showing two rectangles grouped in a Java‑generated DOCX file"}
-
 *Texto alternativo de la imagen (SEO):* **insert rectangle shape example showing two rectangles grouped in a Java‑generated DOCX file**.
 
 ## Resultado esperado

@@ -200,8 +200,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Aşağıda, Word dosyası içinde gruplanmış şekillerin nasıl göründüğüne dair bir taslak yer alıyor.  
 
-![Aspose.Words ile oluşturulmuş bir Word belgesindeki gruplanmış şekillerin ekran görüntüsü](grouped_shapes_placeholder.png "Word'de şekilleri gruplama")
-
 *Görselin alt metni, erişilebilirlik ve SEO için anahtar kelimeyi içerir.*
 
 ---

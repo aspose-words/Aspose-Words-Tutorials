@@ -117,8 +117,6 @@ print(f"Document saved to {output_path}")
 
 Wanneer je `output.docx` opent, zie je een eenvoudige rechthoek met een subtiele grijze schaduw die naar rechtsonder is verschoven. De 30 % transparantie van de schaduw laat de vorm lijken alsof hij van de pagina wordt opgetild.
 
-![Voorbeeld van schaduw toevoegen aan vorm](placeholder-image.png){: .align-center alt="Voorbeeld van schaduw toevoegen aan vorm in een Word‑document gemaakt met Python"}
-
 ## Volledig, uitvoerbaar script
 
 Alle onderdelen samenvoegen levert een zelfstandige script op die je direct kunt kopiëren, plakken en uitvoeren.

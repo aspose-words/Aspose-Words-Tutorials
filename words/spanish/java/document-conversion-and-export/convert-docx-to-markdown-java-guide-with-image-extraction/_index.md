@@ -202,8 +202,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 
 Ese pequeño cambio te permite **convertir imágenes de word markdown** sin tocar el markdown generado—perfecto para pipelines CI donde la estructura de carpetas está bloqueada.
 
-![ejemplo de conversión de docx a markdown](placeholder-image.png "ejemplo de conversión de docx a markdown")
-
 [ejemplo de conversión de docx a markdown](placeholder-image.png "ejemplo de conversión de docx a markdown")
 
 [Imagen 1](markdown-resources/img_0.png)

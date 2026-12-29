@@ -199,7 +199,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 
 ---
 
-![转换 docx 为 markdown 示例](placeholder-image.png "转换 docx 为 markdown 示例")
 [转换 docx 为 markdown 示例](placeholder-image.png "转换 docx 为 markdown 示例")
 [图像 1](markdown-resources/img_0.png)
 

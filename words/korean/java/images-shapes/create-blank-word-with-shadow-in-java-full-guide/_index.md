@@ -38,8 +38,6 @@ url: /ko/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 
 ---
 
-![create blank word document with shadow example](image-placeholder.png){: .center alt="그림자가 있는 빈 Word 문서 예시"}
-
 ## 빈 Word 만들기 – 문서 초기화
 
 첫 번째 단계는 완전히 새로운 빈 Word 파일을 생성하는 것입니다. 이것은 나중에 도형, 표 또는 텍스트를 그릴 수 있는 새로운 캔버스와 같습니다.

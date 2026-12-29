@@ -186,8 +186,6 @@ Diese Ideen knüpfen an die sekundären Keywords **convert word to markdown** un
 
 ---
 
-![save docx as markdown example](image-placeholder.png "Illustration of a Word document being converted to Markdown")
-
 *Bild‑Alt‑Text: save docx as markdown example – visuelle Darstellung des Konvertierungsprozesses.*
 
 ## Fazit

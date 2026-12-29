@@ -115,8 +115,6 @@ print(f"Document saved to {output_path}")
 
 När du öppnar `output.docx` kommer du att se en enkel rektangel med en subtil grå skugga förskjuten mot nedre‑höger. Skuggans 30 % transparens får formen att framstå som om den lyfts från sidan.
 
-![Exempel på att lägga till skugga på en form](placeholder-image.png){: .align-center alt="Exempel på att lägga till skugga på en form i ett Word-dokument skapat med Python"}
-
 ## Fullständigt, körbart skript
 
 Genom att sätta ihop alla delar får du ett självständigt skript som du kan kopiera, klistra in och köra omedelbart.

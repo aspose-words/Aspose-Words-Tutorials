@@ -137,8 +137,6 @@ Nadat het diagram volledig is geconfigureerd, kun je een **Word‑bestand** **ge
 
 Wanneer je `CustomPieChart.docx` opent, zie je een taartdiagram met vier segmenten, elk gelabeld buiten het segment, verbonden door hulplijnen, en zowel waarde als percentage weergevend.
 
-![Schermafbeelding van een Word‑document dat een aangepast taartdiagram bevat gemaakt met C#](image-placeholder.png)
-
 *De afbeelding toont het eindresultaat van de **maak Word‑document**‑tutorial.*
 
 ## Veelvoorkomende variaties en randgevallen

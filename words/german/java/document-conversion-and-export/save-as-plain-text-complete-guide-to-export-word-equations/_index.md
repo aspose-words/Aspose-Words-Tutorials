@@ -198,8 +198,6 @@ Absolut. Verpacken Sie die Lade‑ und Speicherlogik in eine Schleife wie `File[
 
 ## Visuelle Übersicht
 
-![save as plain text workflow diagram](placeholder.png){alt="Workflow zum Speichern als Klartext, der Laden, Optionen konfigurieren und Speichern zeigt"}
-
 ## Fazit
 
 Sie wissen jetzt, wie Sie **als Klartext speichern** können, während Sie **docx zu txt konvertieren** und jede Gleichung intakt behalten. Der Schlüssel war die Konfiguration von `TxtSaveOptions` mit `OfficeMathExportMode.UNICODE`, wodurch Sie **export word equations** in einem sauberen, durchsuchbaren Format exportieren können. Mit dieser Grundlage können Sie leicht **word als txt speichern**, Ordner stapelweise verarbeiten oder den Exportmodus für verschiedene Umgebungen anpassen.

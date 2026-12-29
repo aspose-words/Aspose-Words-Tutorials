@@ -117,8 +117,6 @@ print(f"Document saved to {output_path}")
 
 Amikor megnyitod a `output.docx` fájlt, egy egyszerű téglalapot látsz, amelynek finom szürke árnyéka a jobb alsó irányba van eltolva. Az árnyék 30 %-os átlátszósága azt a benyomást kelti, mintha az alakzat a lapról kiemelkedne.
 
-![Add shadow to shape example](placeholder-image.png){: .align-center alt="Árnyék hozzáadása alakzathoz példa egy Python‑nal létrehozott Word dokumentumban"}
-
 ## Teljes, futtatható szkript
 
 Az összes részegység egyesítése egy önálló szkriptet eredményez, amelyet azonnal másolhatsz, beilleszthetsz és futtathatsz.

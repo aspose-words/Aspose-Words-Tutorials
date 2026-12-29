@@ -261,8 +261,6 @@ public class PdfUaHorizontalRule {
 
 هل لديك أسئلة حول امتثال PDF/UA، الترخيص، أو معالجة عناصر Word أخرى؟ اترك تعليقًا أو راجع وثائق Aspose الرسمية—هناك الكثير من الأمثلة للاستكشاف. برمجة سعيدة، واستمتع بإنشاء ملفات PDF متاحة! 
 
-![حفظ المستند كملف pdf باستخدام Aspose.Words Java – مثال PDF متاح](placeholder-image.png "حفظ المستند كملف pdf باستخدام Aspose.Words Java")
-
 ## دروس ذات صلة
 
 - [كيفية حفظ المستند كملف pdf باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

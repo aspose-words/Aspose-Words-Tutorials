@@ -43,8 +43,6 @@ url: /el/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math
 
 Αν νιώθετε άνετα με αυτά, ας ξεκινήσουμε.
 
-![Παράδειγμα αποθήκευσης docx ως txt](image-placeholder.png "Αποθήκευση docx ως txt")
-
 ## Βήμα 1: Εγκατάσταση Aspose.Words
 
 Πρώτα, προσθέστε τη βιβλιοθήκη στο πρόγραμμά σας:

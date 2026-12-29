@@ -133,8 +133,6 @@ class Program
 
 開啟 `CustomPieChart.docx` 後，您會看到一個包含四個切片的餅圖，每個切片的標籤皆位於外側，並以指引線連接，同時顯示數值與百分比。
 
-![使用 C# 建立的自訂餅圖之 Word 文件截圖](image-placeholder.png)
-
 *此圖片顯示 **create word document** 教學的最終結果。*
 
 ## 常見變體與邊緣情況

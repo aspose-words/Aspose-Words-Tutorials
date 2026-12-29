@@ -84,8 +84,6 @@ url: /hi/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-
 
 > **Pro tip:** यदि आपके पास लाइसेंस नहीं है, तो Aspose 30‑दिन का मुफ्त ट्रायल देता है जो विकास और परीक्षण के लिए पूरी तरह काम करता है।
 
-![Diagram showing the flow of saving a Word document as a PDF using Aspose.Words – the primary keyword appears in the alt text](image-placeholder.png "save word as pdf example using Aspose.Words")
-
 ## Word को PDF के रूप में सहेजें – चरण‑दर‑चरण Java कार्यान्वयन
 
 नीचे पूरा, चलाने‑योग्य प्रोग्राम दिया गया है। प्रत्येक पंक्ति पर टिप्पणी है ताकि आप देख सकें *क्यों* हम यह कर रहे हैं, न कि सिर्फ *क्या* कर रहे हैं।

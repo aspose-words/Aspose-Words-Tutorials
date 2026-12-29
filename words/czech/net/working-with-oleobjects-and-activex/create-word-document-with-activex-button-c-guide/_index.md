@@ -164,7 +164,6 @@ doc.Save(outputPath);
 Otevřete výsledný soubor v Microsoft Word (pouze Windows). Měli byste vidět klikatelné tlačítko označené „Click Me“. Kliknutí spustí výchozí akci pro CommandButton – nic se nestane, pokud nepřipojíte VBA kód, ale ovládací prvek je plně funkční.
 
 > **Očekávaný výstup:** Soubor .docx s jednou stránkou, tlačítkem uprostřed místa vložení, velikosti 120 × 30 pt, popiskem „Click Me“.  
-> > ![ActiveX tlačítko vložené do Word dokumentu](placeholder-image.png)  
 > > *Text alternativy obrázku:* **ActiveX tlačítko vložené do Word dokumentu pomocí C#** (matches `og_image_alt`).
 
 ## Krok 5: Okrajové případy, bezpečnost a osvědčené postupy

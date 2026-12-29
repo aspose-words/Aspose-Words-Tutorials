@@ -202,8 +202,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 A continuación tienes una maqueta de cómo se ven las formas agrupadas dentro del archivo Word.
 
-![Captura de pantalla de formas agrupadas en un documento Word creado con Aspose.Words](grouped_shapes_placeholder.png "agrupar formas en Word")
-
 *El texto alternativo de la imagen contiene la palabra clave principal para accesibilidad y SEO.*
 
 ---

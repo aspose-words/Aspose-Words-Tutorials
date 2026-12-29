@@ -260,8 +260,6 @@ Ready for the next challenge? Try adding custom metadata, embedding fonts, or ba
 
 Got questions about PDF/UA compliance, licensing, or handling other Word elements? Drop a comment or check Aspose’s official documentation—there’s a wealth of examples to explore. Happy coding, and enjoy creating accessible PDFs! 
 
-![save document as pdf using Aspose.Words Java – accessible PDF example](placeholder-image.png "save document as pdf using Aspose.Words Java")
-
 ## Related Tutorials
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

@@ -48,8 +48,6 @@ Word 문서에서 수동으로 복사·붙여넣기 없이 **Markdown을 내보�
 
 이제 코드를 작성할 수 있습니다.
 
-![DOCX → Aspose.Words → Markdown 흐름을 보여주는 다이어그램 (Markdown 내보내기 방법)](image-placeholder.png "Markdown 내보내기 흐름 다이어그램")
-
 *이미지 대체 텍스트: Markdown 내보내기 흐름 다이어그램*
 
 ## 1단계 – 원본 Word 문서 로드  

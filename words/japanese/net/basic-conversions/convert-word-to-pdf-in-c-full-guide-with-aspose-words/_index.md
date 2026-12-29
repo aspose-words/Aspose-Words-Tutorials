@@ -55,8 +55,6 @@ dotnet add package Aspose.Words
 
 以上です—追加のバイナリや COM 相互運用は不要で、クリーンな NuGet 参照だけです。
 
-![Aspose.Words を使用した C# での Word を PDF に変換](image-placeholder.png "Aspose.Words を使用した C# での Word を PDF に変換")
-
 ## ステップバイステップ実装
 
 以下では、プロセスを論理的なチャンクに分割します。各ステップには小さなコードスニペット、**why** が重要な理由の説明、そして実務で得たヒントが含まれます。

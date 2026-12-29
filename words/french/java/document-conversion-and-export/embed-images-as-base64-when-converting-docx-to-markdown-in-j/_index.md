@@ -280,8 +280,6 @@ Prochaines étapes ? Essayez d’enchaîner cette conversion dans une tâche G
 
 Bon codage, et que votre documentation reste toujours portable et magnifiquement rendue !  
 
-![exemple d’intégration d’images en base64](placeholder-image.png)
-
 ---
 
 **Dernière mise à jour :** 2026-12-05  

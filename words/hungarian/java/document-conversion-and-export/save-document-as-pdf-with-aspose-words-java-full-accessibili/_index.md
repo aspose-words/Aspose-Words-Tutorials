@@ -261,8 +261,6 @@ Készen állsz a következő kihívásra? Próbálj meg egyéni metaadatokat hoz
 
 Van kérdésed a PDF/UA megfelelőségről, a licencelésről vagy más Word elemek kezeléséről? Írj egy megjegyzést, vagy nézd meg az Aspose hivatalos dokumentációját – rengeteg példa vár felfedezésre. Boldog kódolást, és élvezd a hozzáférhető PDF‑ek létrehozását! 
 
-![dokumentum mentése PDF‑ként Aspose.Words Java használatával – hozzáférhető PDF példa](placeholder-image.png "dokumentum mentése PDF‑ként Aspose.Words Java használatával – hozzáférhető PDF példa")
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan mentheted a dokumentumot PDF‑ként Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

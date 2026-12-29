@@ -258,7 +258,6 @@ class Program
 
 `ExportedDoc.md` खोलें – छवि संदर्भ `md-resources/sample-image.png` की ओर इशारा करेगा, और चित्र किसी भी Markdown व्यूअर में सही ढंग से प्रदर्शित होगा।
 
-![डॉक्यूमेंट से markdown बनाना उदाहरण](placeholder.png "डॉक्यूमेंट से markdown बनाना उदाहरण")
 [डॉक्यूमेंट से markdown बनाना उदाहरण](placeholder.png "डॉक्यूमेंट से markdown बनाना उदाहरण")
 
 ## अक्सर पूछे जाने वाले प्रश्न

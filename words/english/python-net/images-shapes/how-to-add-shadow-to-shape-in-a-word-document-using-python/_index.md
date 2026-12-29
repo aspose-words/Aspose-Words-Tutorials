@@ -117,8 +117,6 @@ print(f"Document saved to {output_path}")
 
 When you open `output.docx`, you’ll see a plain rectangle with a subtle gray shadow offset to the bottom‑right. The shadow’s 30 % transparency makes the shape appear lifted off the page.
 
-![Add shadow to shape example](placeholder-image.png){: .align-center alt="Add shadow to shape example in a Word document created with Python"}
-
 ## Full, runnable script
 
 Putting all the pieces together gives you a self‑contained script you can copy, paste, and run immediately.

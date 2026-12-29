@@ -166,8 +166,6 @@ Otwórz wygenerowany PDF i sprawdź, czy wszystkie kształty zachowały pierwotn
 
 Poniżej schematyczny zrzut ekranu (placeholder) przedstawiający przed/po dokumentu z unoszącym się polem tekstowym.
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *Obraz ilustruje, jak kształt pozostaje dokładnie w tym samym miejscu w oryginalnym pliku Word po konwersji.*
 
 ---

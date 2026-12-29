@@ -58,8 +58,6 @@ url: /el/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 
 ---
 
-![Πώς να ορίσετε σκιά σε ένα σχήμα χρησιμοποιώντας το Aspose.Words](image-placeholder.png){alt="Πώς να ορίσετε σκιά σε ένα σχήμα χρησιμοποιώντας το Aspose.Words"}
-
 ## Προαπαιτούμενα
 
 | Απαίτηση | Λόγος |

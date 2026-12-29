@@ -43,8 +43,6 @@ Si necesitas **guardar Word como PDF** mientras también conviertes el mismo arc
 
 La guía recorre cada importación requerida, configuración de opciones y llamada de guardado, para que puedas copiar‑pegar un script funcional en tu proyecto hoy.
 
-![Diagrama que ilustra cómo guardar Word como PDF usando Aspose.Words en Python](image-placeholder.png "Diagrama que muestra el flujo de trabajo para guardar Word como PDF")
-
 ## Requisitos previos
 
 Antes de comenzar, asegúrate de tener:

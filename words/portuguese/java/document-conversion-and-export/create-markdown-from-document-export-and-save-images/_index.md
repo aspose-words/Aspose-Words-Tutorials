@@ -252,7 +252,6 @@ class Program
 
 Abra `ExportedDoc.md` — a referência da imagem apontará para `md-resources/sample-image.png`, e a imagem será exibida corretamente em qualquer visualizador de Markdown.
 
-![exemplo de criação de markdown a partir de documento](placeholder.png "exemplo de criação de markdown a partir de documento")
 [exemplo de criação de markdown a partir de documento](placeholder.png "exemplo de criação de markdown a partir de documento")
 
 ## Variações frequentemente perguntadas

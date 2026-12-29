@@ -246,8 +246,6 @@ Právě jsme probrali, jak **recover damaged word file** explicitním **set reco
 
 Neváhejte upravit ukázku, přidat logování nebo zabalit logiku do znovupoužitelné služby pro vaše větší aplikace. Pokud narazíte na problémy, zanechte komentář níže – šťastné kódování!
 
-![Ilustrace obnovení poškozeného souboru Word](image-placeholder.png "Obnovení poškozeného souboru Word – vizuální přehled")
-
 ---
 
 ## Co byste se měli naučit dál?

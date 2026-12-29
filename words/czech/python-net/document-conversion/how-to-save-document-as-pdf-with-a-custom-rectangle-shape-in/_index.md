@@ -182,8 +182,6 @@ if __name__ == "__main__":
 
 Spuštěním tohoto skriptu vznikne `shadow_rectangle.pdf`, který vypadá takto:
 
-![Diagram vygenerovaného PDF zobrazující obdélníkový tvar po uložení dokumentu jako PDF](placeholder-image.png)
-
 *PDF obsahuje jednu stránku s černě stínovaným obdélníkem uprostřed dokumentu.*
 
 ## Časté otázky a okrajové případy

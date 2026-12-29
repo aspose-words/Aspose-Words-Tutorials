@@ -198,8 +198,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 아래는 Word 파일 내부에서 그룹화된 도형이 어떻게 보이는지에 대한 모형입니다.  
 
-![Aspose.Words로 만든 Word 문서에서 그룹화된 도형의 스크린샷](grouped_shapes_placeholder.png "Word에서 도형 그룹화")
-
 *이미지의 alt 텍스트에는 접근성과 SEO를 위한 주요 키워드가 포함되어 있습니다.*
 
 ---

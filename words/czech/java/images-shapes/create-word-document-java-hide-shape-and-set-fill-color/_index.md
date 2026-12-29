@@ -53,8 +53,6 @@ Tutoriál také vysvětluje **jak skrýt tvar** v souboru Word, **jak vložit tv
 
 ---
 
-![Create word document java – hidden shape preview](image-placeholder.png){.align-center width=600 alt="Vytvořit Word dokument v Javě – náhled skrytého tvaru"}
-
 ## Vytvořit Word dokument v Javě – inicializace dokumentu a builderu
 
 Prvním krokem je vytvořit prázdný Word dokument a `DocumentBuilder`, který vám umožní přidávat obsah. Inicializace těchto objektů alokuje interní struktury, které Aspose.Words potřebuje ke sledování stránek, odstavců a tvarů.

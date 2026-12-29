@@ -234,5 +234,3 @@ loadOptions.FontSettings.SubstitutionSettings.DefaultFontSubstitution = false;
 祝程式開發順利，願你的文件永遠以正確的字體呈現！  
 
 ---  
-
-![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")

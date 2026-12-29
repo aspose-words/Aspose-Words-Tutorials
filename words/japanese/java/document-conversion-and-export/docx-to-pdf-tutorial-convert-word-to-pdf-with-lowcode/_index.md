@@ -38,8 +38,6 @@ url: /ja/java/document-conversion-and-export/docx-to-pdf-tutorial-convert-word-t
 
 ---
 
-![docx to pdf tutorial conversion flow](image-placeholder.png "Diagram illustrating a docx to pdf tutorial using LowCode")
-
 ## docx to pdf tutorial – Step 1: Define file paths
 
 最初にやるべきことは、コンバータにソースの DOCX がどこにあり、生成された PDF をどこに出力するかを伝えることです。デモ用ならハードコーディングでも構いませんが、実際のプロジェクトでは設定ファイルや UI フォームから取得するのが一般的です。

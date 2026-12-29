@@ -39,8 +39,6 @@ Als een van deze je onbekend voorkomt, maak je geen zorgen—elke voorwaarde wor
 
 ---
 
-![docx naar pdf tutorial conversiestroom](image-placeholder.png "Diagram dat een docx naar pdf tutorial met LowCode illustreert")
-
 ## docx naar pdf tutorial – Stap 1: Definieer bestandspaden
 
 Het eerste wat je moet doen is de converter vertellen waar het bron‑DOCX‑bestand te vinden is en waar de resulterende PDF moet worden opgeslagen. Hard‑coded paden werken voor een snelle demo, maar in een echt project lees je ze waarschijnlijk uit een configuratie‑bestand of een UI‑formulier.

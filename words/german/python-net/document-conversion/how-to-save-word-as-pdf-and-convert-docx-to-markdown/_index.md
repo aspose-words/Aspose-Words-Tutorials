@@ -44,8 +44,6 @@ Wenn Sie **Word als PDF speichern** und gleichzeitig dieselbe DOCX‑Datei in Ma
 
 Der Leitfaden führt Sie durch jeden erforderlichen Import, jede Optionskonfiguration und jeden Save‑Aufruf, sodass Sie noch heute ein funktionierendes Skript in Ihr Projekt kopieren‑und‑einfügen können.
 
-![Diagramm, das zeigt, wie man Word mit Aspose.Words in Python als PDF speichert](image-placeholder.png "Diagramm, das den Workflow zum Speichern von Word als PDF zeigt")
-
 ## Voraussetzungen
 
 Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:

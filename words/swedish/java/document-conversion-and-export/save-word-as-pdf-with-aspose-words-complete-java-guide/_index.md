@@ -83,8 +83,6 @@ Inga externa tjänster, inga kryptiska knep—bara ren Java‑kod som du kan lä
 
 > **Pro tip:** Om du inte har en licens erbjuder Aspose en 30‑dagars gratis provperiod som fungerar utmärkt för utveckling och testning.
 
-![Diagram som visar flödet för att spara ett Word‑dokument som PDF med Aspose.Words – det primära nyckelordet visas i alt‑texten](image-placeholder.png "exempel på att spara word som pdf med Aspose.Words")
-
 ## Spara Word som PDF – Steg‑för‑steg Java‑implementation
 
 Nedan är det kompletta, körbara programmet. Varje rad är kommenterad så att du kan se *varför* vi gör vad vi gör, inte bara *vad* vi gör.

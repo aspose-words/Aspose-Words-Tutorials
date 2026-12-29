@@ -28,8 +28,6 @@ url: /ko/java/document-conversion-and-export/save-word-as-text-export-equations-
 
 연구 논문이 `input.docx`에 Office Math 객체들로 가득 차 있고, 모든 수식이 LaTeX 형태로 표현된 `equations.txt`를 얻고 싶다고 상상해 보세요. 이 튜토리얼에서는 **convert docx to txt**, **convert equations to LaTeX**, 그리고 최종적으로 **save word as text**를 세 단계에 걸쳐 간결하게 수행하는 방법을 보여드립니다.
 
-![DOCX에서 TXT로 변환 흐름을 LaTeX 수식과 함께 보여주는 다이어그램](image-placeholder.png "Word를 텍스트로 저장 워크플로우")
-
 ## 배울 내용
 
 - Office Math 객체를 포함한 DOCX 파일을 로드하는 방법.  

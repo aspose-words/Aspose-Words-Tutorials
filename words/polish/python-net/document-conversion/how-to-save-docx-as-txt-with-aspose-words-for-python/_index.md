@@ -153,8 +153,6 @@ if __name__ == "__main__":
 
 Uruchomienie tego skryptu wygeneruje plik `.txt`, zawierający tekst oryginalnego dokumentu oraz reprezentacje LaTeX wszelkich równań, realizując cel **how to convert docx to txt**.
 
-![Screenshot of save docx as txt code snippet in Python](placeholder-image.png){: .img-fluid alt="Zrzut ekranu pokazujący fragment kodu zapisu docx jako txt w Pythonie"}
-
 ## Podsumowanie
 
 Teraz wiesz, jak **zapisać docx jako txt** przy użyciu Aspose.Words dla Pythona, jak **konwertować word do plain text** oraz jak **export equations to latex**, gdy jest to potrzebne. Pełny przykład demonstruje zalecaną metodę konwersji dokumentów Word do plików tekstowych przy zachowaniu treści matematycznej.

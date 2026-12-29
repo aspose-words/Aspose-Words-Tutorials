@@ -223,8 +223,6 @@ public class WordToMarkdownDemo {
 
 运行它，打开 `TableExport.md`，即可看到表格以 HTML 形式渲染在 Markdown 中。如果需要纯 Markdown 表格，只需将 `MarkdownExportAsHtml.TABLES` 替换为 `MarkdownExportAsHtml.NONE`——这就是 **export tables markdown** 的切换开关。
 
-![Save Word as Markdown with HTML tables](placeholder-image.png "Save Word as Markdown
-
 ## 接下来该学习什么？
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。

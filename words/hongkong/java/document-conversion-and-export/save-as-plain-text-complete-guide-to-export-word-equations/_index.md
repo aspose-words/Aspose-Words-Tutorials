@@ -195,8 +195,6 @@ txtSaveOptions.setOfficeMathExportMode(OfficeMathExportMode.TEXT);
 
 ## 視覺概覽
 
-![save as plain text workflow diagram](placeholder.png){alt="以純文字儲存工作流程圖示，顯示載入、設定選項及儲存步驟"}
-
 圖示說明了我們剛才編寫的三步驟管線：載入 → 設定 → 儲存。
 
 ## 結語

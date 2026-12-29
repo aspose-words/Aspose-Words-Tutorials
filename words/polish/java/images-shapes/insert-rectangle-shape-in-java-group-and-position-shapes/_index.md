@@ -155,8 +155,6 @@ Na koniec zapisujemy dokument na dysku. Ścieżka może być bezwzględna lub wz
 
 Kiedy otworzysz `GroupShape.docx` w Microsoft Word, zobaczysz dwa prostokąty obok siebie, oba zamknięte w jasnoszarej ramce. Zaznaczenie szarej ramki podświetli oba prostokąty jednocześnie — dowód, że **jak grupować kształty** naprawdę działa.
 
-![Grouped rectangles in a Word document](placeholder-image.png){: .center-image alt="Insert rectangle shape example showing two rectangles grouped in a Java‑generated DOCX file"}
-
 *Tekst alternatywny obrazu (SEO):* **przykład wstawiania prostokątnego kształtu pokazujący dwa prostokąty zgrupowane w pliku DOCX wygenerowanym w Javie**.
 
 ## Expected Output

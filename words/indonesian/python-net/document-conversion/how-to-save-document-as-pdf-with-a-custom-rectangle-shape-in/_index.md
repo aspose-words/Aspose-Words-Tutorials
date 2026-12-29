@@ -186,8 +186,6 @@ if __name__ == "__main__":
 
 Menjalankan skrip ini menghasilkan `shadow_rectangle.pdf` yang terlihat seperti ini:
 
-![Diagram PDF yang dihasilkan menampilkan bentuk persegi panjang setelah save document as pdf](placeholder-image.png)
-
 *PDF berisi satu halaman dengan persegi panjang berbayangan hitam yang terpusat di dokumen.*
 
 ## Pertanyaan umum dan kasus tepi

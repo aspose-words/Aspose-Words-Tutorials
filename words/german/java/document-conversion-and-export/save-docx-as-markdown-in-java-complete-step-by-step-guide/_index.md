@@ -39,8 +39,6 @@ Wir behandeln außerdem, wie man **word zu markdown** mit hochwertigen LaTeX‑G
 
 Das war's. Keine externen Dienste, keine Cloud‑Aufrufe. Nur reiner Java‑Code, den Sie lokal ausführen können.
 
-![Speichern von docx als markdown Flussdiagramm](image-placeholder.png "Diagramm, das die Konvertierungspipeline für das Speichern von docx als markdown zeigt")
-
 ## docx als markdown speichern – Schritt‑für‑Schritt‑Übersicht
 
 Unten ist die grobe Roadmap. Jeder Abschnitt erweitert eine einzelne Verantwortung, wodurch der Code leicht zu lesen und zu warten ist.

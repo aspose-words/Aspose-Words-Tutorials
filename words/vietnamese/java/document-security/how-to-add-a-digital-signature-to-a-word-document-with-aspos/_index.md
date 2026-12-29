@@ -168,8 +168,6 @@ public class SignWord {
 
 **Kết quả mong đợi:** Sau khi thực thi, `SignedXAdES.docx` chứa một dòng chữ ký hiển thị (nếu tài liệu có chỗ giữ chữ ký) và một phần chữ ký XAdES‑EPES được nhúng. Mở tệp trong Microsoft Word sẽ hiển thị một banner **digital signature word** cho biết tên người ký và trạng thái chứng chỉ.
 
-![ví dụ chữ ký số trong Word](placeholder-image.png){.align-center alt="ví dụ chữ ký số trong Word"}
-
 ## Các câu hỏi thường gặp và khắc phục sự cố
 
 | Câu hỏi | Trả lời |

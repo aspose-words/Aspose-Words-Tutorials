@@ -38,8 +38,6 @@ Omówimy także, jak **convert word to markdown** z wysokiej jakości równaniam
 
 To wszystko. Bez zewnętrznych usług, bez wywołań w chmurze. Po prostu czysty kod Java, który możesz uruchomić lokalnie.
 
-![Schemat zapisu docx jako markdown](image-placeholder.png "Diagram przedstawiający potok konwersji dla zapisu docx jako markdown")
-
 ## Zapisz docx jako markdown – Przegląd krok po kroku
 
 Poniżej znajduje się ogólny plan. Każda sekcja rozwija jedną odpowiedzialność, co sprawia, że kod jest łatwy do odczytania i utrzymania.

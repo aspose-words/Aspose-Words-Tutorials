@@ -249,7 +249,6 @@ class Program
 
 Mở `ExportedDoc.md` — tham chiếu hình ảnh sẽ trỏ tới `md-resources/sample-image.png`, và hình ảnh sẽ hiển thị đúng trong bất kỳ trình xem Markdown nào.
 
-![tạo markdown từ ví dụ tài liệu](placeholder.png "tạo markdown từ ví dụ tài liệu")
 [tạo markdown từ ví dụ tài liệu](placeholder.png "tạo markdown từ ví dụ tài liệu")
 
 ## Các biến thể thường gặp

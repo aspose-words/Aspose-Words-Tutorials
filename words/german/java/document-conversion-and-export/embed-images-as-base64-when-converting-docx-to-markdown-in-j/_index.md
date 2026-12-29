@@ -276,8 +276,6 @@ Nächste Schritte? Versuchen Sie, diese Konvertierung in einen Gradle‑Task zu 
 
 Viel Spaß beim Coden, und möge Ihre Dokumentation stets portabel und wunderschön gerendert bleiben!  
 
-![Beispiel für embed images as base64](placeholder-image.png)
-
 ---
 
 **Zuletzt aktualisiert:** 2026-12-05  

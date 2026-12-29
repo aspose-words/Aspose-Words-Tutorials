@@ -224,5 +224,3 @@ Với mẫu này, bạn có thể ghi lại các phông chữ bị thiếu để
 Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn hiển thị đúng phông chữ!  
 
 ---  
-
-![Sơ đồ cho thấy Aspose.Words tải một tài liệu, gọi FontSettings, kích hoạt một callback cảnh báo, và xuất thông tin thay thế](image-placeholder.png "aspose font substitution workflow")

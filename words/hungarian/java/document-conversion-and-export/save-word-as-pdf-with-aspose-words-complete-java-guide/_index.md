@@ -84,8 +84,6 @@ Nincs külső szolgáltatás, nincs rejtett trükk – csak tiszta Java kód, am
 
 > **Pro tipp:** Ha nincs licenced, az Aspose 30‑napos ingyenes próbaidőszakot kínál, amely tökéletes fejlesztéshez és teszteléshez.
 
-![Diagram showing the flow of saving a Word document as a PDF using Aspose.Words – the primary keyword appears in the alt text](image-placeholder.png "Word mentése PDF‑ként példa az Aspose.Words használatával")
-
 ## Word mentése PDF‑ként – Lépés‑ről‑lépésre Java megvalósítás
 
 Az alábbiakban a teljes, futtatható program látható. Minden sor meg van kommentálva, hogy lásd *miért* csináljuk, ne csak *mit* csinálunk.

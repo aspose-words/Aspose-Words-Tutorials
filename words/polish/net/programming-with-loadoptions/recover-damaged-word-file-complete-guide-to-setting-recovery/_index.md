@@ -248,8 +248,6 @@ Właśnie omówiliśmy, jak **odzyskać uszkodzony plik Word** poprzez jawne **u
 
 ---
 
-![Ilustracja odzyskiwania uszkodzonego pliku Word](image-placeholder.png "Odzyskiwanie uszkodzonego pliku Word – przegląd wizualny")
-
 ---
 
 ## Co powinieneś nauczyć się dalej?

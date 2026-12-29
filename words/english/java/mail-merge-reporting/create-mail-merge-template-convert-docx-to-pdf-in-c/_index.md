@@ -53,8 +53,6 @@ We'll also sprinkle in the **convert docx to pdf** steps you need for a smooth *
 
 That’s it. If you’ve got those, we can jump straight into the meat of the solution.
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="Create mail merge template workflow diagram"}
-
 ## Step 1: set up the project and install lowCode
 
 First, spin up a new console project:

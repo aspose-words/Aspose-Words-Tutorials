@@ -42,8 +42,6 @@ Hiç **docx'i nasıl kaydederim** dosyalarını düz metin olarak saklarken mate
 
 Eğer bunlara hâkimsen, hemen başlayalım.
 
-![How to save docx as txt example](image-placeholder.png "How to save docx as txt")
-
 ## Adım 1: Aspose.Words'ü Yükleyin
 
 İlk olarak, kütüphaneyi projenize ekleyin:

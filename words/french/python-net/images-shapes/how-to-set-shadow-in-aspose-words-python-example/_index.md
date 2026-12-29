@@ -58,8 +58,6 @@ Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui montre 
 
 ---
 
-![Comment définir une ombre sur une forme avec Aspose.Words](image-placeholder.png){alt="Comment définir une ombre sur une forme avec Aspose.Words"}
-
 ## Prérequis
 
 Avant de commencer, assurez‑vous d’avoir :

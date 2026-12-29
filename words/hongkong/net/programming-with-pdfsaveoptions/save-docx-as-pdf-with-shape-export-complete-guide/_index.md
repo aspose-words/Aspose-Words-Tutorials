@@ -150,8 +150,6 @@ Successfully saved DOCX as PDF: C:\MyFolder\FloatingShapes.pdf
 
 以下是一張示意截圖（佔位圖），展示含有浮動文字方塊的文件前後對照。
 
-![save docx as pdf 範例（含浮動圖形）](image-placeholder.png "save docx as pdf 範例（含浮動圖形）")
-
 *此圖說明圖形在轉換後仍精確保留於原始 Word 檔案中的位置。*
 
 ## 總結

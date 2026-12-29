@@ -278,8 +278,6 @@ Sonraki adımlar? Bu dönüşümü bir Gradle görevine bağlamayı deneyin veya
 
 Kodlamaktan keyif alın, ve dokümantasyonunuz her zaman taşınabilir ve güzel render edilmiş olsun!  
 
-![embed images as base64 example](placeholder-image.png)
-
 ---
 
 **Last Updated:** 2026-12-05  

@@ -198,8 +198,6 @@ Tentu saja. Bungkus logika pemuatan dan penyimpanan di dalam loop `File[] files 
 
 ## Visual Overview
 
-![save as plain text workflow diagram](placeholder.png){alt="diagram alur kerja save as plain text yang menunjukkan langkah load, configure options, dan save"}
-
 Diagram ini menggambarkan pipeline tiga langkah yang baru saja kita kodekan: Load → Configure → Save.
 
 ## Conclusion

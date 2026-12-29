@@ -59,8 +59,6 @@ In questa guida percorreremo i passaggi esatti per **abilitare la modalità di r
 
 È tutto. Nessuno strumento aggiuntivo, nessuna manipolazione manuale di XML. Solo poche righe di C#.
 
-![abilita la modalità di recupero in Aspose.Words](image-url-placeholder.png)
-
 *Testo alternativo immagine: abilita la modalità di recupero in Aspose.Words*
 
 ## Passo 1: Installa Aspose.Words e configura il progetto

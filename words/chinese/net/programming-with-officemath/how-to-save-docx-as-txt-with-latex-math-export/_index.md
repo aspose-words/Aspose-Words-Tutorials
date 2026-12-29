@@ -40,8 +40,6 @@ url: /zh/net/programming-with-officemath/how-to-save-docx-as-txt-with-latex-math
 
 如果你已经满足上述条件，下面开始吧。
 
-![如何将 docx 保存为 txt 示例](image-placeholder.png "如何将 docx 保存为 txt")
-
 ## 步骤 1：安装 Aspose.Words
 
 首先，将库添加到项目中：

@@ -52,8 +52,6 @@ url: /el/java/document-conversion-and-export/how-to-export-markdown-from-word-us
 
 Τώρα μπορούμε να αρχίσουμε να γράφουμε κώδικα.
 
-![Διάγραμμα που δείχνει τη ροή από DOCX → Aspose.Words → Markdown (πώς να εξάγετε markdown)](image-placeholder.png "διάγραμμα ροής πώς να εξάγετε markdown")
-
 *Κείμενο alt εικόνας: διάγραμμα ροής πώς να εξάγετε markdown*
 
 ## Βήμα 1 – Φόρτωση του Πηγαίου Εγγράφου Word  

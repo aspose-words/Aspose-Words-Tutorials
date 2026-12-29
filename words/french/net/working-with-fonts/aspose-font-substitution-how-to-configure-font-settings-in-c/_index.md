@@ -226,5 +226,3 @@ Grâce à ce modèle, vous pouvez consigner les polices manquantes pour la confo
 Bon codage, et que vos documents s’affichent toujours avec la bonne police !  
 
 ---  
-
-![Diagramme montrant Aspose.Words chargeant un document, invoquant FontSettings, déclenchant un rappel d’avertissement et affichant les informations de substitution](image-placeholder.png "flux de travail de substitution de police aspose")

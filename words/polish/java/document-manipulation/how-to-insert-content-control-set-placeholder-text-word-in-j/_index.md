@@ -171,8 +171,6 @@ Following these guidelines guarantees that each time you **how to insert content
 
 Running the full program prints no console output, but the generated `output.docx` looks like this:
 
-![Word document showing a content control with placeholder text](images/content-control-placeholder.png "Screenshot showing how to insert content control in a Word document")
-
 *Image alt text:* **Screenshot showing how to insert content control in a Word document** (contains the primary keyword).
 
 The placeholder “Enter text here” appears in light gray. Clicking inside the box lets you type real content, demonstrating that the content control is functional.

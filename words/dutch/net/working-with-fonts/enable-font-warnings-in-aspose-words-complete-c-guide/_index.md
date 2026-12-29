@@ -42,8 +42,6 @@ Ervaring met Aspose.Words is niet vereist—een basiskennis van C# en .NET is vo
 
 ---
 
-![Enable font warnings diagram](placeholder-image.png "Enable font warnings diagram")
-
 *Alt‑tekst: diagram van fontwaarschuwingen dat de gebeurtenis‑stroom toont wanneer een ontbrekend lettertype wordt vervangen.*
 
 ## Stap 1: LoadOptions instellen en Font Warnings inschakelen

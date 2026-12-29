@@ -246,8 +246,6 @@ A: 使用 `RecoveryMode.Fast`，并在加载后通过过滤移除 `NodeType.Shap
 
 ---
 
-![恢复损坏的 Word 文件示意图](image-placeholder.png "恢复损坏的 Word 文件 – 可视化概览")
-
 ---
 
 ## 接下来该学习什么？

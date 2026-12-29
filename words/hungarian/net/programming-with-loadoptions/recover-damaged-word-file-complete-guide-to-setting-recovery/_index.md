@@ -250,8 +250,6 @@ Nyugodtan módosítsd a mintát, adj hozzá naplózást, vagy csomagold a logik�
 
 ---
 
-![Sérült Word fájl illusztráció](image-placeholder.png "Sérült Word fájl – vizuális áttekintés")
-
 ---
 
 ## Mit érdemes legközelebb megtanulni?

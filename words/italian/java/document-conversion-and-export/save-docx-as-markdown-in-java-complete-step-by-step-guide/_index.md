@@ -39,8 +39,6 @@ Tratteremo anche come **convertire word in markdown** con equazioni LaTeX di alt
 
 Tutto qui. Nessun servizio esterno, nessuna chiamata al cloud. Solo puro codice Java che puoi eseguire in locale.
 
-![Save docx as markdown flowchart](image-placeholder.png "Diagramma del flusso di conversione per salvare docx come markdown")
-
 ## Salva docx come markdown – Panoramica passo‑passo
 
 Di seguito la roadmap ad alto livello. Ogni sezione approfondisce una singola responsabilità, rendendo il codice facile da leggere e mantenere.

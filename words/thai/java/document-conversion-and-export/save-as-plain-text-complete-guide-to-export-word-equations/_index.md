@@ -197,8 +197,6 @@ txtSaveOptions.setOfficeMathExportMode(OfficeMathExportMode.TEXT);
 
 ## ภาพรวมเชิงภาพ
 
-![save as plain text workflow diagram](placeholder.png){alt="workflow การบันทึกเป็นข้อความธรรมดาแสดงขั้นตอนโหลด, ตั้งค่าตัวเลือก, และบันทึก"}
-
 ไดอะแกรมแสดงกระบวนการสามขั้นตอนที่เราเขียนไว้: โหลด → ตั้งค่า → บันทึก
 
 ## สรุป

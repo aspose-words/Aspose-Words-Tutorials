@@ -173,8 +173,6 @@ public class ContentControlDemo {
 
 Η εκτέλεση του πλήρους προγράμματος δεν εμφανίζει έξοδο στην κονσόλα, αλλά το παραγόμενο `output.docx` φαίνεται ως εξής:
 
-![Word document showing a content control with placeholder text](images/content-control-placeholder.png "Screenshot showing how to insert content control in a Word document")
-
 *Image alt text:* **Screenshot showing how to insert content control in a Word document** (contains the primary keyword).
 
 Η υπόδειξη «Enter text here» εμφανίζεται σε ανοιχτό γκρι. Κάνοντας κλικ στο πλαίσιο μπορείτε να πληκτρολογήσετε πραγματικό περιεχόμενο, αποδεικνύοντας ότι ο έλεγχος περιεχομένου λειτουργεί.

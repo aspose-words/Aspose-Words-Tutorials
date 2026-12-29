@@ -170,7 +170,6 @@ doc.Save(outputPath);
 Mở tệp kết quả trong Microsoft Word (chỉ Windows). Bạn sẽ thấy một nút có thể nhấn mang nhãn “Click Me”. Khi nhấn, nó sẽ kích hoạt hành động mặc định cho CommandButton—không có gì xảy ra trừ khi bạn gắn mã VBA, nhưng điều khiển này hoàn toàn hoạt động.
 
 > **Kết quả mong đợi:** Một tệp .docx với một trang duy nhất, một nút được căn giữa tại điểm chèn, kích thước 120 × 30 pt, nhãn “Click Me”.  
-> ![ActiveX button inserted into a Word document](placeholder-image.png)  
 > *Văn bản thay thế hình ảnh:* **ActiveX button inserted into a Word document using C#** (matches `og_image_alt`).
 
 ---

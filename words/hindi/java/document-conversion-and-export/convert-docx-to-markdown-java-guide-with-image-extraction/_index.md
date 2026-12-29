@@ -201,8 +201,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 
 यह छोटा बदलाव आपको **word markdown इमेजेज़ को बदलने** की अनुमति देता है बिना जेनरेटेड markdown को छुए—CI पाइपलाइन के लिए परफेक्ट जहाँ फ़ोल्डर लेआउट लॉक्ड हो।
 
-![docx को markdown में बदलने का उदाहरण](placeholder-image.png "docx को markdown में बदलें")
-
 [docx को markdown में बदलने का उदाहरण](placeholder-image.png "docx को markdown में बदलें")
 
 [छवि 1](markdown-resources/img_0.png)

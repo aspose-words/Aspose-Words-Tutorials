@@ -41,8 +41,6 @@ url: /cs/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-
 
 Pokud potřebujete **uložit Word jako PDF** a zároveň převést stejný soubor DOCX na Markdown, tento tutoriál vám ukáže jedinečný, opakovatelný pracovní postup. Uvidíte, jak Aspose.Words pro Python dokáže zpracovat poškozené zdrojové soubory, exportovat rovnice jako LaTeX a poskytnout vám detailní kontrolu nad plovoucími tvary ve výstupu PDF.
 
-![Diagram ilustrující, jak uložit Word jako PDF pomocí Aspose.Words v Pythonu](image-placeholder.png "Diagram zobrazující workflow ukládání Word jako PDF")
-
 ## Požadavky
 
 Než začnete, ujistěte se, že máte:

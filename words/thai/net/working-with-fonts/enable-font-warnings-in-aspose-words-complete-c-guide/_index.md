@@ -40,8 +40,6 @@ url: /th/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-
 
 ---
 
-![Enable font warnings diagram](placeholder-image.png "Enable font warnings diagram")
-
 *ข้อความแทนภาพ: แผนภาพการเปิดใช้งานการแจ้งเตือนฟอนต์ แสดงการไหลของเหตุการณ์เมื่อฟอนต์ที่หายไปถูกแทนที่*
 
 ## ขั้นตอนที่ 1: ตั้งค่า LoadOptions และเปิดใช้งานการแจ้งเตือนฟอนต์

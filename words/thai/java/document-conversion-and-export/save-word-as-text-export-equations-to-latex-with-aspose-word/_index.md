@@ -28,8 +28,6 @@ url: /th/java/document-conversion-and-export/save-word-as-text-export-equations-
 
 ลองนึกว่าคุณมีเอกสารวิจัยในไฟล์ `input.docx` ที่เต็มไปด้วย Office Math objects และคุณต้องการให้ได้ไฟล์ `equations.txt` ที่ทุกสมการถูกแทนด้วย LaTeX บทแนะนำนี้จะแสดงวิธี **แปลง docx เป็น txt**, **แปลงสมการเป็น LaTeX**, และสุดท้าย **บันทึก word เป็นข้อความ** ในสามขั้นตอนสั้น ๆ
 
-![แผนภาพแสดงกระบวนการแปลงจาก DOCX ไปเป็น TXT พร้อมสมการ LaTeX](image-placeholder.png "กระบวนการบันทึก word เป็นข้อความ")
-
 ## สิ่งที่คุณจะได้เรียนรู้
 
 - วิธีโหลดไฟล์ DOCX ที่มี Office Math objects  

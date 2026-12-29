@@ -63,8 +63,6 @@ url: /zh/java/mail-merge-reporting/create-mail-merge-template-convert-docx-to-pd
 
 就这些。如果你已经准备好，就可以直接进入解决方案的核心部分。
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="创建邮件合并模板工作流图"}
-
 ## 第 1 步：创建项目并安装 LowCode
 
 首先，创建一个新的控制台项目：

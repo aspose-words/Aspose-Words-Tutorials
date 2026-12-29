@@ -40,8 +40,6 @@ Falls Ihnen das alles unbekannt vorkommt, keine Sorge — jede Voraussetzung
 
 ---
 
-![docx to pdf tutorial conversion flow](image-placeholder.png "Diagramm, das ein docx to pdf tutorial mit LowCode veranschaulicht")
-
 ## docx to pdf tutorial – Schritt 1: Dateipfade festlegen
 
 Als erstes müssen Sie dem Konverter mitteilen, wo die Quell‑DOCX zu finden ist und wohin das erzeugte PDF geschrieben werden soll. Das harte Kodieren von Pfaden funktioniert für eine schnelle Demo, aber in einem echten Projekt würden Sie sie wahrscheinlich aus einer Konfigurationsdatei oder einem UI‑Formular einlesen.

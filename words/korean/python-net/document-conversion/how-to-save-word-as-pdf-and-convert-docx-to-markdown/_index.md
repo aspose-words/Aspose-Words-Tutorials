@@ -42,8 +42,6 @@ If you need to **save Word as PDF** while also converting the same DOCX file to 
 
 이 가이드는 필요한 모든 import, 옵션 구성 및 저장 호출을 단계별로 안내하므로, 오늘 바로 프로젝트에 복사‑붙여넣기 할 수 있는 작동 스크립트를 얻을 수 있습니다.
 
-![Aspose.Words for Python을 사용하여 Word를 PDF로 저장하는 방법을 보여주는 다이어그램](image-placeholder.png "Word를 PDF로 저장하는 워크플로를 보여주는 다이어그램")
-
 ## 사전 요구 사항
 
 * Python 3.8+이 설치되어 있어야 합니다.

@@ -224,5 +224,3 @@ Gewapend met dit patroon kun je ontbrekende lettertypen loggen voor compliance, 
 Veel programmeerplezier, en moge je documenten altijd weergeven met het juiste lettertype!  
 
 ---  
-
-![Diagram dat Aspose.Words een document laadt, FontSettings aanroept, een waarschuwings‑callback triggert en substitutie‑informatie output geeft](image-placeholder.png "aspose font substitutie workflow")

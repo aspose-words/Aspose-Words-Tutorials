@@ -224,8 +224,6 @@ public class WordToMarkdownDemo {
 
 Spusťte jej, otevřete `TableExport.md` a uvidíte, že vaše tabulky jsou v Markdownu vykresleny jako HTML. Pokud potřebujete čisté Markdown tabulky, nahraďte `MarkdownExportAsHtml.TABLES` za `MarkdownExportAsHtml.NONE` – to je přepínač **export tables markdown**.
 
-![Uložte Word jako Markdown s HTML tabulkami](placeholder-image.png "Uložte Word jako Markdown
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.

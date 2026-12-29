@@ -161,8 +161,6 @@ Successfully saved DOCX as PDF: C:\MyFolder\FloatingShapes.pdf
 
 Nedan är en schematisk skärmdump (platshållare) som visar före/efter av ett dokument med en flytande textruta.
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *Bilden illustrerar hur formen förblir exakt där den var i original‑Word‑filen efter konvertering.*
 
 ## Sammanfattning

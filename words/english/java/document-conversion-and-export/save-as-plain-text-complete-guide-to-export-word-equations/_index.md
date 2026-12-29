@@ -197,8 +197,6 @@ Absolutely. Wrap the loading and saving logic inside a `File[] files = new File(
 
 ## Visual Overview
 
-![save as plain text workflow diagram](placeholder.png){alt="save as plain text workflow showing load, configure options, and save steps"}
-
 The diagram illustrates the three‑step pipeline we just coded: Load → Configure → Save.
 
 ## Conclusion

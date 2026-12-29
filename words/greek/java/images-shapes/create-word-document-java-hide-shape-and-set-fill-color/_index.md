@@ -54,8 +54,6 @@ url: /el/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-co
 
 ---
 
-![Create word document java – hidden shape preview](image-placeholder.png){.align-center width=600 alt="Δημιουργία εγγράφου Word java – προεπισκόπηση κρυφού σχήματος"}
-
 ## Δημιουργία εγγράφου Word java – αρχικοποίηση εγγράφου και builder
 
 Το πρώτο βήμα είναι η δημιουργία ενός κεντρικού εγγράφου Word και ενός `DocumentBuilder` που σας επιτρέπει να προσθέτετε περιεχόμενο. Η αρχικοποίηση αυτών των αντικειμένων διανέμει τις εσωτερικές δομές που χρειάζεται το Aspose.Words για την παρακολούθηση σελίδων, παραγράφων και σχημάτων.

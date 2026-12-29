@@ -38,8 +38,6 @@ Pokud některý z nich není známý, nebojte se – každá předpoklad je stru
 
 ---
 
-![tok konverze docx na pdf tutoriál](image-placeholder.png "Diagram znázorňující tutoriál konverze docx na pdf pomocí LowCode")
-
 ## docx to pdf tutoriál – Krok 1: Definujte cesty k souborům
 
 První věc, kterou musíte udělat, je říct konvertoru, kde najít zdrojový DOCX a kam uložit výsledné PDF. Hard‑coding cest funguje pro rychlou ukázku, ale ve skutečném projektu byste je pravděpodobně načítali z konfiguračního souboru nebo z UI formuláře.

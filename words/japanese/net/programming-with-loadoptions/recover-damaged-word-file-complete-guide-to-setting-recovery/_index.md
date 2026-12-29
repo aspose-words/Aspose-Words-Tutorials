@@ -246,8 +246,6 @@ A: `RecoveryMode.Fast` を使用し、ロード後に `NodeType.Shape` タイプ
 
 ---
 
-![破損した Word ファイルのイラスト](image-placeholder.png "破損した Word ファイル – ビジュアル概要")
-
 ---
 
 ## 次に学ぶべきことは？

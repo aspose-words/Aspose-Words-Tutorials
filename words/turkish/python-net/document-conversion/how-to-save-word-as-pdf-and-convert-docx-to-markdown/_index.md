@@ -44,8 +44,6 @@ Eğer **Word'ü PDF olarak kaydetmeniz** ve aynı DOCX dosyasını Markdown'a d�
 
 Kılavuz, gerekli tüm importları, seçenek yapılandırmalarını ve kaydetme çağrılarını adım adım gösterir, böylece çalışan bir betiği bugün projenize kopyalayıp yapıştırabilirsiniz.
 
-![Aspose.Words for Python kullanarak Word'ü PDF olarak kaydetmeyi gösteren diyagram](image-placeholder.png "Word'ü PDF olarak kaydetme iş akışını gösteren diyagram")
-
 ## Önkoşullar
 
 * Python 3.8+ yüklü.

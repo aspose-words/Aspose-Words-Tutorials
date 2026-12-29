@@ -58,8 +58,6 @@ Neste tutorial vamos percorrer um exemplo completo e executável que mostra **co
 
 ---
 
-![Como definir sombra em uma forma usando Aspose.Words](image-placeholder.png){alt="Como definir sombra em uma forma usando Aspose.Words"}
-
 ## Pré‑requisitos
 
 Antes de mergulharmos, certifique‑se de que você tem:

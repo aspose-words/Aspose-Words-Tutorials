@@ -226,5 +226,3 @@ Vi har precis **create word document** från grunden, lärt oss **how to add sha
 Om du är redo att gå vidare, prova att byta ut rektangeln mot en egen bild, experimentera med olika skuggfärger, eller generera en hel rapport med flera formade sektioner. Aspose.Words‑API:et är tillräckligt flexibelt för att hantera allt från fakturor till marknadsföringsbroschyrer.
 
 Har du frågor om andra formtyper eller behöver hjälp med att integrera detta i en ASP.NET Core‑tjänst? Lägg en kommentar nedan, och lycka till med kodandet! 
-
-![skapa word-dokument med rektangelform och skugga](placeholder-image.png "skapa word-dokument med rektangelform och skugga

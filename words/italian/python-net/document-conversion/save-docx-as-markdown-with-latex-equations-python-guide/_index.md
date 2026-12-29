@@ -230,8 +230,6 @@ Provalo con le tue note di ricerca, diapositive delle lezioni o rapporti tecnici
 
 Hai feedback, storie di casi particolari o un flusso di lavoro diverso? Lascia un commento qui sotto, e continuiamo la conversazione. Buon coding! 🚀
 
-![Screenshot di un file markdown che mostra equazioni LaTeX dopo aver salvato docx come markdown](image-placeholder.png "esempio di save docx as markdown")
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.

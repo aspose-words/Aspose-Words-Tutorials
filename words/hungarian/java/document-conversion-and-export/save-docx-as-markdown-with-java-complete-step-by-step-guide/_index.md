@@ -186,8 +186,6 @@ Ezek az ötletek visszautalnak a másodlagos kulcsszavakra, a **convert word to 
 
 ---
 
-![save docx as markdown example](image-placeholder.png "Word dokumentum konvertálása Markdownra – illusztráció")
-
 *Image alt text: save docx as markdown example – a konverziós folyamat vizuális ábrázolása.*
 
 ## Összegzés

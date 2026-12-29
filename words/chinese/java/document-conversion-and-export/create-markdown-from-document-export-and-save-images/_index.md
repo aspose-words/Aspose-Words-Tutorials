@@ -243,7 +243,6 @@ class Program
 
 打开 `ExportedDoc.md` —— 图像引用将指向 `md-resources/sample-image.png`，并且图片将在任何 Markdown 查看器中正确显示。
 
-![从文档创建 markdown 示例](placeholder.png "从文档创建 markdown 示例")
 [从文档创建 markdown 示例](placeholder.png "从文档创建 markdown 示例")
 
 ## 常见的提问变体

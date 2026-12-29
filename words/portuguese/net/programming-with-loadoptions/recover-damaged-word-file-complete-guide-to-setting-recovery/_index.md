@@ -251,8 +251,6 @@ Sinta‑se à vontade para ajustar o exemplo, adicionar logs ou encapsular a ló
 
 ---
 
-![Recover damaged word file illustration](image-placeholder.png "Recover damaged word file – visual overview")
-
 ---
 
 ## O que Você Deve Aprender a Seguir?

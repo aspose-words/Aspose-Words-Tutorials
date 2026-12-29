@@ -186,8 +186,6 @@ Deze ideeën sluiten aan bij de secundaire zoekwoorden **convert word to markdow
 
 ---
 
-![save docx as markdown example](image-placeholder.png "Illustration of a Word document being converted to Markdown")
-
 *Image alt text: save docx as markdown example – visual representation of the conversion process.*
 
 ## Conclusion

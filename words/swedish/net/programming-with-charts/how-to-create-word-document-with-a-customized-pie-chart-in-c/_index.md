@@ -134,8 +134,6 @@ När diagrammet är helt konfigurerat kan du **generera Word-fil** genom att spa
 
 När du öppnar `CustomPieChart.docx` kommer du att se ett cirkeldiagram med fyra segment, var och en etiketterad utanför segmentet, kopplad med ledarlinjer och som visar både värde och procentandel.
 
-![Skärmdump av ett Word-dokument som innehåller ett anpassat cirkeldiagram skapat med C#](image-placeholder.png)
-
 *Bilden visar det slutgiltiga resultatet av **skapa Word-dokument**-handledningen.*
 
 ## Vanliga variationer och kantfall

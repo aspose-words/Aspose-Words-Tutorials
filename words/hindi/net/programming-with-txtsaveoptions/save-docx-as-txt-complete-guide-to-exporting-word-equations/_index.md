@@ -235,5 +235,3 @@ A: `txtSaveOptions.PreserveTableLayout = true;` और `txtSaveOptions.PreserveS
 अगली चुनौती के लिए तैयार हैं? इस वर्कफ़्लो को एक markdown जेनरेटर के साथ जोड़ें ताकि एक पूर्ण `.md` फ़ाइल बन सके जिसमें टेक्स्ट और LaTeX दोनों हों—Git‑बैक्ड डॉक्यूमेंटेशन या स्टैटिक‑साइट जेनरेटर के लिए परफेक्ट। या Aspose के `PdfSaveOptions` को एक्सप्लोर करें ताकि plain‑text फ़ाइल के साथ एक PDF संस्करण भी मिल सके।
 
 यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें। Happy coding, और Word समीकरणों को साफ़ LaTeX में बदलने की सरलता का आनंद लें! 
-
-![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")

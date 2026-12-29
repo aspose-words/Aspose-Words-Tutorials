@@ -233,5 +233,3 @@ Probrali jsme vše, co potřebujete k **save docx as txt** a **exporting equatio
 Jste připraveni na další výzvu? Zkuste propojit tento workflow s generátorem markdownu a vytvořit kompletní `.md` soubor, který obsahuje jak text, tak LaTeX — ideální pro dokumentaci na Git‑u nebo statické generátory stránek. Nebo prozkoumejte `PdfSaveOptions` od Aspose, abyste získali PDF verzi vedle prostého textového souboru.
 
 Pokud narazíte na nějaké potíže, zanechte komentář níže. Šťastné kódování a užijte si jednoduchost převodu Word rovnic na čistý LaTeX! 
-
-![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")

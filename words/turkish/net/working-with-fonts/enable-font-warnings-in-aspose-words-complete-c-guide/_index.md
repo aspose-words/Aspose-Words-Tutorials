@@ -42,8 +42,6 @@ Aspose.Words ile ilgili önceden bir deneyime ihtiyacınız yok—sadece C# ve .
 
 ---
 
-![Enable font warnings diagram](placeholder-image.png "Enable font warnings diagram")
-
 *Alt metin: eksik bir yazı tipi değiştirildiğinde olay akışını gösteren “enable font warnings” diyagramı.*
 
 ## Adım 1: LoadOptions’u Ayarlayın ve Yazı Tipi Uyarılarını Etkinleştirin

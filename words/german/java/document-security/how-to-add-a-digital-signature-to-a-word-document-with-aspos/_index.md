@@ -168,8 +168,6 @@ public class SignWord {
 
 **Erwartete Ausgabe:** Nach der Ausführung enthält `SignedXAdES.docx` eine sichtbare Signaturzeile (wenn das Dokument einen Signatur‑Platzhalter enthält) und einen eingebetteten XAdES‑EPES‑Signaturteil. Öffnet man die Datei in Microsoft Word, wird ein **digital signature word**‑Banner angezeigt, der den Namen des Unterzeichners und den Zertifikatsstatus anzeigt.
 
-![Beispiel für digitale Signatur in Word](placeholder-image.png){.align-center alt="Beispiel für digitale Signatur in Word"}
-
 ## Häufige Fragen und Fehlersuche
 
 | Frage | Antwort |

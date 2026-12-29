@@ -60,8 +60,6 @@ Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan **engedélyezhet
 
 Ennyi. Nincs szükség extra eszközökre, manuális XML manipulációra sem. Csak néhány sor C#.
 
-![a helyreállítási mód engedélyezése az Aspose.Words-ban](image-url-placeholder.png)
-
 *Kép alternatív szövege: a helyreállítási mód engedélyezése az Aspose.Words-ban*
 
 ## 1. lépés: Az Aspose.Words telepítése és a projekt beállítása

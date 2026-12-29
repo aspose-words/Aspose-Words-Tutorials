@@ -165,8 +165,6 @@ Successfully saved DOCX as PDF: C:\MyFolder\FloatingShapes.pdf
 
 Unten sehen Sie ein schematisches Screenshot‑Beispiel (Platzhalter), das das Vorher/Nachher eines Dokuments mit einem schwebenden Textfeld zeigt.
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *Das Bild veranschaulicht, wie die Form nach der Konvertierung exakt an derselben Stelle bleibt wie in der ursprünglichen Word‑Datei.*
 
 ---

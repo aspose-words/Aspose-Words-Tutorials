@@ -57,8 +57,6 @@ dotnet add package Aspose.Words
 
 هذا كل شيء—بدون ملفات تنفيذية إضافية، بدون تفاعل COM، فقط مرجع NuGet نظيف.
 
-![convert word to pdf using Aspose.Words in C#](image-placeholder.png "convert word to pdf using Aspose.Words in C#")
-
 ---
 
 ## تنفيذ خطوة بخطوة

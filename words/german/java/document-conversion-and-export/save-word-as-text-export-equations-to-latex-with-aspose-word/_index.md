@@ -29,8 +29,6 @@ Möchten Sie **Word als Text speichern**, dabei aber die lästigen Formeln intak
 
 Stellen Sie sich vor, Sie haben ein Forschungspapier in `input.docx` voller Office‑Math‑Objekte und möchten am Ende `equations.txt` erhalten, in dem jede Gleichung als LaTeX dargestellt wird. Dieses Tutorial zeigt Ihnen, wie Sie **docx nach txt konvertieren**, **Gleichungen nach LaTeX konvertieren** und schließlich **Word als Text speichern** – in drei knappen Schritten.
 
-![Diagram showing conversion flow from DOCX to TXT with LaTeX equations](image-placeholder.png "save word as text workflow")
-
 ## Was Sie lernen werden
 
 - Wie man eine DOCX‑Datei lädt, die Office‑Math‑Objekte enthält.  

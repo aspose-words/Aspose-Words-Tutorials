@@ -231,8 +231,6 @@ Give it a try with your own research notes, lecture slides, or technical reports
 
 Got feedback, edge‑case stories, or a different workflow? Drop a comment below, and let’s keep the conversation rolling. Happy coding! 🚀
 
-![Screenshot of a markdown file showing LaTeX equations after saving docx as markdown](image-placeholder.png "save docx as markdown example")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

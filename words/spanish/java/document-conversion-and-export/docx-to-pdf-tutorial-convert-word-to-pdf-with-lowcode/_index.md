@@ -40,8 +40,6 @@ Si alguno de esos te suena desconocido, no te preocupes; cada requisito se expli
 
 ---
 
-![flujo de conversión de docx a pdf tutorial](image-placeholder.png "Diagrama que ilustra un tutorial de docx a pdf usando LowCode")
-
 ## tutorial de docx a pdf – Paso 1: Definir rutas de archivo
 
 Lo primero que debes hacer es indicarle al convertidor dónde encontrar el DOCX de origen y dónde colocar el PDF resultante. Codificar rutas de forma rígida funciona para una demostración rápida, pero en un proyecto real probablemente las leerías de un archivo de configuración o de un formulario UI.

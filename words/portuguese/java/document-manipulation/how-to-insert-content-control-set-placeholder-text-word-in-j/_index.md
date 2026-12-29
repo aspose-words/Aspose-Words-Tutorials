@@ -174,8 +174,6 @@ Seguir essas diretrizes garante que cada vez que você **como inserir controle d
 
 Executar o programa completo não gera saída no console, mas o `output.docx` gerado se parece com isto:
 
-![Documento Word mostrando um controle de conteúdo com texto de espaço reservado](images/content-control-placeholder.png "Captura de tela mostrando como inserir controle de conteúdo em um documento Word")
-
 *Texto alternativo da imagem:* **Captura de tela mostrando como inserir controle de conteúdo em um documento Word** (contém a palavra‑chave principal).
 
 O placeholder “Enter text here” aparece em cinza claro. Clicar dentro da caixa permite digitar conteúdo real, demonstrando que o controle de conteúdo está funcional.

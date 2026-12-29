@@ -168,8 +168,6 @@ public class SignWord {
 
 **Verwachte output:** Na uitvoering bevat `SignedXAdES.docx` een zichtbare handtekeningregel (als het document een handtekening‑placeholder bevat) en een ingebed XAdES‑EPES‑handtekeningonderdeel. Het openen van het bestand in Microsoft Word toont een **digital signature word**‑banner die de naam van de ondertekenaar en de certificaatstatus aangeeft.
 
-![voorbeeld van digitale handtekening woord](placeholder-image.png){.align-center alt="voorbeeld van digitale handtekening woord"}
-
 ## Veelgestelde vragen en probleemoplossing
 
 | Question | Answer |

@@ -246,8 +246,6 @@ Feel free to tweak the sample, add logging, or wrap the logic into a reusable se
 
 ---
 
-![ภาพประกอบการกู้ไฟล์ Word ที่เสีย](image-placeholder.png "การกู้ไฟล์ Word ที่เสีย – ภาพรวมเชิงภาพ")
-
 ---
 
 ## คุณควรเรียนรู้อะไรต่อไป?

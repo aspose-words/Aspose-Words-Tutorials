@@ -138,8 +138,6 @@ Une fois le graphique entièrement configuré, vous pouvez **générer un fichie
 
 Lorsque vous ouvrez `CustomPieChart.docx`, vous verrez un graphique circulaire avec quatre parts, chaque étiquette placée à l’extérieur de la part, reliée par des lignes de repère et affichant à la fois la valeur et le pourcentage.
 
-![Screenshot of a Word document that contains a customized pie chart created with C#](image-placeholder.png)
-
 *L’image montre le résultat final du tutoriel **create word document**.*
 
 ## Variantes courantes et cas limites

@@ -278,8 +278,6 @@ Nästa steg? Prova att kedja denna konvertering i en Gradle‑task, eller mata i
 
 Lycklig kodning, och må din dokumentation alltid förbli portabel och vackert renderad!  
 
-![embed images as base64 example](placeholder-image.png)
-
 ---
 
 **Senast uppdaterad:** 2026-12-05  

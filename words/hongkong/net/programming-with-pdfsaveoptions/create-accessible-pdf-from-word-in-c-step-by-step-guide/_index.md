@@ -192,5 +192,3 @@ pdfSaveOptions.FontEmbeddingMode = FontEmbeddingMode.EmbedAll;
 接下來可以做什麼？試著為 PDF 加入 **metadata**（標題、作者、語言），或嘗試 **digital signatures** 以符合高度合規的產業需求。原則相同——設定正確的選項，剩下的交給 Aspose 處理。
 
 如果您覺得本指南有幫助，請分享、留下您的技巧評論，或探索其他 Aspose.Words 教學，例如 **saving Word as PDF**、**PDF/UA validation** 與 **document automation**。祝程式開發愉快，並享受打造真正可存取文件的過程！  
-
-![建立可存取的 pdf 範例](image-placeholder.png "建立可存取的 pdf 範例")

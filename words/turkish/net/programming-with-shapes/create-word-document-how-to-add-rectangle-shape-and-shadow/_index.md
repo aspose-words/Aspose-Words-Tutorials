@@ -208,5 +208,3 @@ Sıfırdan **create word document** oluşturduk, **how to add shape** öğrettik
 Daha ileri gitmeye hazırsanız, dikdörtgeni özel bir görüntüyle değiştirin, farklı gölge renkleriyle deney yapın veya birden fazla şekilli bölümlerle tam bir rapor oluşturun. Aspose.Words API'si, faturadan pazarlama broşürlerine kadar her şeyi yönetebilecek kadar esnektir.
 
 Diğer şekil tipleri hakkında sorularınız mı var ya da bunu bir ASP.NET Core servisine entegre etme konusunda yardıma mı ihtiyacınız var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow

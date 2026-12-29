@@ -40,8 +40,6 @@ Předchozí zkušenost s Aspose.Words není vyžadována – stačí základní 
 
 ---
 
-![diagram povolení varování o písmu](placeholder-image.png "Diagram povolení varování o písmu")
-
 *Alt text: diagram povolení varování o písmu zobrazující tok událostí, když je chybějící písmo nahrazeno.*
 
 ## Krok 1: Nastavení LoadOptions a povolení varování o písmu

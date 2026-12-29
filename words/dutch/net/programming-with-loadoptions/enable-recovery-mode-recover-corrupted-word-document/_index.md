@@ -59,8 +59,6 @@ In deze gids lopen we stap voor stap door hoe je **herstelmodus inschakelt**, he
 
 Dat is alles. Geen extra tools, geen handmatig XML‑gedoe. Slechts een paar regels C#.
 
-![enable recovery mode in Aspose.Words](image-url-placeholder.png)
-
 *Afbeeldings‑alt‑tekst: herstelmodus inschakelen in Aspose.Words*
 
 ## Stap 1: Installeer Aspose.Words en zet het project op

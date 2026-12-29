@@ -44,8 +44,6 @@ Bonne nouvelle : avec quelques lignes de C# vous pouvez **convertir docx en tx
 
 Si vous êtes à l’aise avec ces éléments, plongeons‑y.
 
-![Comment enregistrer un docx en txt exemple](image-placeholder.png "Comment enregistrer un docx en txt")
-
 ## Étape 1 : Installer Aspose.Words
 
 Tout d’abord, ajoutez la bibliothèque à votre projet :

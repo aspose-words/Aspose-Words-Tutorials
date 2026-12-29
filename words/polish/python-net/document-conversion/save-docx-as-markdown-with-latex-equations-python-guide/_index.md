@@ -232,8 +232,6 @@ Wypróbuj to na własnych notatkach badawczych, slajdach wykładowych lub raport
 
 Masz uwagi, historie o przypadkach brzegowych lub inny przepływ pracy? Dodaj komentarz poniżej i kontynuujmy dyskusję. Szczęśliwego kodowania! 🚀
 
-![Zrzut ekranu pliku markdown pokazującego równania LaTeX po zapisaniu docx jako markdown](image-placeholder.png "przykład zapisu docx jako markdown")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

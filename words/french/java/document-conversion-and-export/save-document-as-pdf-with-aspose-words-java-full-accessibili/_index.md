@@ -261,8 +261,6 @@ Prêt pour le prochain défi ? Essayez d’ajouter des métadonnées personnal
 
 Des questions sur la conformité PDF/UA, les licences ou la gestion d’autres éléments Word ? Laissez un commentaire ou consultez la documentation officielle d’Aspose—il y a une multitude d’exemples à explorer. Bon codage, et profitez de la création de PDFs accessibles !
 
-![enregistrer le document au format pdf avec Aspose.Words Java – exemple de PDF accessible](placeholder-image.png "enregistrer le document au format pdf avec Aspose.Words Java")
-
 ## Tutoriels associés
 
 - [Comment enregistrer le document au format pdf avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

@@ -138,8 +138,6 @@ Nachdem das Diagramm vollständig konfiguriert ist, können Sie die **Word‑Dat
 
 Wenn Sie `CustomPieChart.docx` öffnen, sehen Sie ein Kreisdiagramm mit vier Segmenten, jedes außen beschriftet, verbunden durch Führungslinien und mit sowohl Wert als auch Prozentsatz angezeigt.
 
-![Screenshot eines Word‑Dokuments, das ein angepasstes Kreisdiagramm enthält, erstellt mit C#](image-placeholder.png)
-
 *Das Bild zeigt das Endergebnis des **create word document**‑Tutorials.*
 
 ## Häufige Varianten und Sonderfälle

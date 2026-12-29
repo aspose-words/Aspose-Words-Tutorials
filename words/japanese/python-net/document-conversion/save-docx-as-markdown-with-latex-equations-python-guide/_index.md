@@ -229,8 +229,6 @@ Give it a try with your own research notes, lecture slides, or technical reports
 
 Got feedback, edge‑case stories, or a different workflow? Drop a comment below, and let’s keep the conversation rolling. Happy coding! 🚀
 
-![Word の数式を LaTeX に変換して markdown に保存した例のスクリーンショット](image-placeholder.png "docx を markdown に保存した例")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

@@ -280,8 +280,6 @@ Langkah selanjutnya? Coba rangkaikan konversi ini ke dalam tugas Gradle, atau al
 
 Selamat coding, dan semoga dokumentasi Anda selalu tetap portabel dan ditampilkan dengan indah!  
 
-![embed images as base64 example](placeholder-image.png)
-
 ---
 
 **Terakhir Diperbarui:** 2026-12-05  

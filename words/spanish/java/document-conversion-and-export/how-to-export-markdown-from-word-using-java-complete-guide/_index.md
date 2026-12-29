@@ -50,8 +50,6 @@ Eso es todo—sin frameworks extra, sin convertidores pesados. Si ya tienes Mave
 
 Ahora podemos comenzar a escribir código.
 
-![Diagram showing the flow from DOCX → Aspose.Words → Markdown (how to export markdown)](image-placeholder.png "how to export markdown flow diagram")
-
 *Texto alternativo de la imagen: diagrama de flujo de cómo exportar markdown*
 
 ## Paso 1 – Cargar el documento Word de origen  

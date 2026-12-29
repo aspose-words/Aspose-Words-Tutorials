@@ -198,8 +198,6 @@ txtSaveOptions.setOfficeMathExportMode(OfficeMathExportMode.TEXT);
 
 ## दृश्य अवलोकन
 
-![save as plain text workflow diagram](placeholder.png){alt="सादे टेक्स्ट के रूप में सहेजने की कार्यप्रवाह दिखाता है, जिसमें लोड, विकल्प कॉन्फ़िगर, और सहेजना चरण शामिल हैं"}
-
 यह चित्र उन तीन‑चरणीय पाइपलाइन को दर्शाता है जिसे हमने अभी कोड किया: लोड → कॉन्फ़िगर → सहेजें।
 
 ## निष्कर्ष

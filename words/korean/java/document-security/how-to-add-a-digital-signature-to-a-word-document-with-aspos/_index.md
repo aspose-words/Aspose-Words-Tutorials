@@ -167,8 +167,6 @@ public class SignWord {
 
 **Expected output:** 실행 후 `SignedXAdES.docx`에는 눈에 보이는 서명 라인(문서에 서명 자리 표시자가 포함된 경우)과 삽입된 XAdES‑EPES 서명 파트가 포함됩니다. Microsoft Word에서 파일을 열면 서명자의 이름과 인증서 상태를 나타내는 **digital signature word** 배너가 표시됩니다.
 
-![디지털 서명 워드 예시](placeholder-image.png){.align-center alt="디지털 서명 워드 예시"}
-
 ## 일반적인 질문 및 문제 해결
 
 | 질문 | 답변 |

@@ -119,8 +119,6 @@ print(f"Document saved to {output_path}")
 
 Lorsque vous ouvrirez `output.docx`, vous verrez un simple rectangle avec une ombre grise subtile décalée vers le bas‑à‑droite. La transparence de 30 % de l’ombre fait paraître la forme comme soulevée de la page.
 
-![Add shadow to shape example](placeholder-image.png){: .align-center alt="Exemple d’ajout d’ombre à une forme dans un document Word créé avec Python"}
-
 ## Script complet et exécutable
 
 Assembler toutes les pièces donne un script autonome que vous pouvez copier, coller et exécuter immédiatement.

@@ -230,8 +230,6 @@ python convert.py MathDocument.docx MathExport.md
 
 有反馈、边缘案例或其他工作流？在下方留言，让我们继续讨论。祝编码愉快！🚀
 
-![Screenshot of a markdown file showing LaTeX equations after saving docx as markdown](image-placeholder.png "save docx as markdown example")
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于本篇演示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。

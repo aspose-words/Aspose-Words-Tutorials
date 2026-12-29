@@ -39,8 +39,6 @@ Ayrıca **word dosyasını markdown’a dönüştürmeyi** yüksek kaliteli LaTe
 
 Bu kadar. Harici hizmet yok, bulut çağrısı yok. Sadece yerel olarak çalıştırabileceğiniz saf Java kodu.
 
-![docx dosyasını markdown olarak kaydet akış diyagramı](image-placeholder.png "docx dosyasını markdown olarak kaydetme işlem hattını gösteren diyagram")
-
 ## docx dosyasını markdown olarak kaydet – Adım‑Adım Genel Bakış
 
 İşte yüksek seviyeli yol haritası. Her bölüm tek bir sorumluluğa odaklanır, böylece kod okunması ve bakımı kolay olur.

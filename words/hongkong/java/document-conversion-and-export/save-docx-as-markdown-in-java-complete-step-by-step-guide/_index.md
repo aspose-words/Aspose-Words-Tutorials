@@ -37,8 +37,6 @@ url: /zh-hant/java/document-conversion-and-export/save-docx-as-markdown-in-java-
 
 就這樣。沒有外部服務，亦無雲端呼叫。只要純粹的 Java 程式碼，您即可在本機執行。
 
-![Save docx as markdown flowchart](image-placeholder.png "Diagram showing the conversion pipeline for save docx as markdown")
-
 ## Save docx as markdown – 步驟概覽
 
 以下為高層次的路線圖。每個章節都聚焦於單一職責，使程式碼易於閱讀與維護。

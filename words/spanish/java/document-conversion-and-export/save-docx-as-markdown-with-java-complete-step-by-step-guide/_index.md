@@ -185,8 +185,6 @@ Estas ideas se relacionan con las palabras clave secundarias **convert word to m
 
 ---
 
-![save docx as markdown example](image-placeholder.png "Ilustración de un documento Word siendo convertido a Markdown")
-
 *Texto alternativo de la imagen: ejemplo de guardar docx como markdown – representación visual del proceso de conversión.*
 
 ## Conclusión

@@ -84,8 +84,6 @@ Không cần dịch vụ bên ngoài, không có thủ thuật khó hiểu—ch�
 
 > **Mẹo chuyên nghiệp:** Nếu bạn chưa có giấy phép, Aspose cung cấp bản dùng thử miễn phí 30 ngày, hoạt động hoàn hảo cho việc phát triển và thử nghiệm.
 
-![Sơ đồ mô tả quy trình lưu tài liệu Word dưới dạng PDF bằng Aspose.Words – từ khóa chính xuất hiện trong văn bản thay thế](image-placeholder.png "ví dụ lưu word dưới dạng pdf bằng Aspose.Words")
-
 ## Lưu Word dưới dạng PDF – Triển khai Java từng bước
 
 Dưới đây là chương trình hoàn chỉnh, có thể chạy được. Mỗi dòng đều có chú thích để bạn hiểu *tại sao* chúng ta làm như vậy, không chỉ *cái gì* chúng ta làm.

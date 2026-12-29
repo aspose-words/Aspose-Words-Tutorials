@@ -184,8 +184,6 @@ Bây giờ bạn đã có thể **save docx as markdown**, bạn có thể suy n
 
 Những ý tưởng này liên kết lại với các từ khóa phụ **convert word to markdown** và **java convert docx to markdown**, cho bạn thấy cách đoạn mã này phù hợp trong các quy trình làm việc lớn hơn.
 
-![save docx as markdown example](image-placeholder.png "Minh họa quá trình chuyển đổi tài liệu Word sang Markdown")
-
 *Văn bản thay thế hình ảnh: ví dụ lưu docx thành markdown – biểu diễn trực quan của quá trình chuyển đổi.*
 
 ## Kết luận

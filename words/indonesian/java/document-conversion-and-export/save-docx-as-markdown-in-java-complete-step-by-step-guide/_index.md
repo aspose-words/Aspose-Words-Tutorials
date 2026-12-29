@@ -39,8 +39,6 @@ Kami juga akan membahas cara **mengonversi word ke markdown** dengan persamaan L
 
 Itu saja. Tanpa layanan eksternal, tanpa panggilan ke cloud. Hanya kode Java murni yang dapat Anda jalankan secara lokal.
 
-![Save docx as markdown flowchart](image-placeholder.png "Diagram showing the conversion pipeline for save docx as markdown")
-
 ## Simpan docx sebagai markdown – Ikhtisar Langkah‑per‑Langkah
 
 Berikut adalah peta jalan tingkat tinggi. Setiap bagian memperluas satu tanggung jawab, sehingga kode mudah dibaca dan dipelihara.

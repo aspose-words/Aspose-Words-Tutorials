@@ -58,8 +58,6 @@ En este tutorial recorreremos un ejemplo completo y ejecutable que muestra **có
 
 ---
 
-![How to set shadow on a shape using Aspose.Words](image-placeholder.png){alt="Cómo establecer sombra en una forma usando Aspose.Words"}
-
 ## Requisitos previos
 
 Antes de comenzar, asegúrate de tener:

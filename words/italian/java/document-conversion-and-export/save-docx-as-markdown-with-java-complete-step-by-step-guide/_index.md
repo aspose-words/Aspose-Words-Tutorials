@@ -186,8 +186,6 @@ Queste idee ricollegano le parole chiave secondarie **convert word to markdown**
 
 ---
 
-![save docx as markdown example](image-placeholder.png "Illustration of a Word document being converted to Markdown")
-
 *Testo alternativo immagine: save docx as markdown example – rappresentazione visiva del processo di conversione.*
 
 ## Conclusione

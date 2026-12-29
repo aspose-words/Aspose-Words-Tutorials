@@ -83,8 +83,6 @@ V tomto tutoriálu projdeme praktickým příkladem, který **převádí docx na
 
 > **Pro tip:** Pokud nemáte licenci, Aspose nabízí 30‑denní bezplatnou zkušební verzi, která funguje perfektně pro vývoj a testování.
 
-![Diagram showing the flow of saving a Word document as a PDF using Aspose.Words – the primary keyword appears in the alt text](image-placeholder.png "save word as pdf example using Aspose.Words")
-
 ## Uložení Wordu jako PDF – Krok za krokem v Javě
 
 Níže je kompletní, spustitelný program. Každý řádek je okomentován, takže vidíte *proč* děláme to, co děláme, nejen *co* děláme.

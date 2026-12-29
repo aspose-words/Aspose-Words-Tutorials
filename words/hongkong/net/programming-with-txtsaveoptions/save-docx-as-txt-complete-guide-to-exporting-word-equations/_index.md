@@ -231,5 +231,3 @@ A: 設定 `txtSaveOptions.PreserveTableLayout = true;` 以及 `txtSaveOptions.Pr
 準備好接受下一個挑戰了嗎？試著將此工作流程與 markdown 產生器串接，產生包含文字與 LaTeX 的完整 `.md` 檔案——非常適合以 Git 為後端的文件或靜態網站產生器。或是探索 Aspose 的 `PdfSaveOptions`，同時取得 PDF 版本與純文字檔案。
 
 如果遇到任何問題，請在下方留言。祝開發愉快，盡情體驗將 Word 方程式轉換為乾淨 LaTeX 的簡便！
-
-![示意圖：將 DOCX 儲存為 TXT 並包含 LaTeX 方程式](placeholder-image.png "save docx as txt 範例")

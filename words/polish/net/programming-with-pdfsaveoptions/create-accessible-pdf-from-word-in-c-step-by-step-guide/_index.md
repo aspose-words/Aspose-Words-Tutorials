@@ -192,5 +192,3 @@ Teraz wiesz, jak **create accessible pdf** z pliku Word przy użyciu Aspose.Word
 Co dalej? Spróbuj dodać **metadata** (tytuł, autor, język) do PDF lub poeksperymentuj z **podpisami cyfrowymi** dla branż o wysokich wymaganiach zgodności. Te same zasady obowiązują — ustaw odpowiednie opcje, a Aspose wykona ciężką pracę.
 
 Jeśli ten przewodnik okazał się pomocny, udostępnij go, zostaw komentarz z własnymi wskazówkami lub zapoznaj się z innymi samouczkami Aspose.Words o **saving Word as PDF**, **PDF/UA validation** i **document automation**. Szczęśliwego kodowania i przyjemnego tworzenia naprawdę dostępnych dokumentów!  
-
-![Przykład tworzenia dostępnego pdf](image-placeholder.png "Przykład tworzenia dostępnego pdf")

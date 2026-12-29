@@ -38,8 +38,6 @@ Vi kommer också att gå igenom hur du **konverterar word till markdown** med h�
 
 Det är allt. Inga externa tjänster, inga molnanrop. Bara ren Java‑kod som du kan köra lokalt.
 
-![Save docx as markdown flowchart](image-placeholder.png "Diagram showing the conversion pipeline for save docx as markdown")
-
 ## Spara docx som markdown – Översikt steg‑för‑steg
 
 Nedan är den övergripande färdplanen. Varje avsnitt expanderar på ett enskilt ansvar, vilket gör koden lätt att läsa och underhålla.

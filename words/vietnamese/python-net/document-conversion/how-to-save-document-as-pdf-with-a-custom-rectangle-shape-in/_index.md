@@ -182,8 +182,6 @@ if __name__ == "__main__":
 
 Chạy script này sẽ tạo ra `shadow_rectangle.pdf` trông như sau:
 
-![Sơ đồ PDF đã tạo hiển thị hình chữ nhật sau khi save document as pdf](placeholder-image.png)
-
 *PDF chứa một trang duy nhất với một hình chữ nhật có bóng đen được đặt ở trung tâm tài liệu.*
 
 ## Các câu hỏi thường gặp và các trường hợp đặc biệt

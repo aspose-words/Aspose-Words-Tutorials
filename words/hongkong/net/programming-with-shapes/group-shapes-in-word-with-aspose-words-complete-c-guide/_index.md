@@ -196,8 +196,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 以下是群組形狀在 Word 檔案內的示意圖。  
 
-![使用 Aspose.Words 建立的 Word 文件中群組形狀的螢幕截圖](grouped_shapes_placeholder.png "在 Word 中群組形狀")
-
 *此圖片的 alt 文字包含主要關鍵字，以提升可及性與 SEO。*
 
 ---

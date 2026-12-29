@@ -234,5 +234,3 @@ A: Установите `txtSaveOptions.PreserveTableLayout = true;` и `txtSave
 Готовы к следующему вызову? Попробуйте связать этот рабочий процесс с генератором markdown, чтобы получить полноценный файл `.md`, включающий и текст, и LaTeX — идеально для документации, хранящейся в Git, или генераторов статических сайтов. Или изучите `PdfSaveOptions` от Aspose, чтобы получить PDF‑версию вместе с файлом простого текста.
 
 Если возникнут проблемы, оставьте комментарий ниже. Счастливого кодинга и наслаждайтесь простотой преобразования уравнений Word в чистый LaTeX! 
-
-![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")

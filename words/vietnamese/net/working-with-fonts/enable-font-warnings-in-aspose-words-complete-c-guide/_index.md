@@ -41,8 +41,6 @@ Không cần kinh nghiệm trước với Aspose.Words—chỉ cần quen thuộ
 
 ---
 
-![Sơ đồ cảnh báo phông chữ](placeholder-image.png "Sơ đồ cảnh báo phông chữ")
-
 *Alt text: sơ đồ cảnh báo phông chữ hiển thị luồng sự kiện khi một phông chữ thiếu được thay thế.*
 
 ## Bước 1: Thiết lập LoadOptions và Kích hoạt Cảnh báo Phông chữ

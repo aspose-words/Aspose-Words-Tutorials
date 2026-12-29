@@ -134,8 +134,6 @@ class Program
 
 打开 `CustomPieChart.docx` 时，您将看到一个包含四个切片的饼图，每个标签都位于切片外部，并通过引导线连接，同时显示数值和百分比。
 
-![Screenshot of a Word document that contains a customized pie chart created with C#](image-placeholder.png)
-
 *该图片展示了 **创建 Word 文档** 教程的最终效果。*
 
 ## 常见变体和边缘情况

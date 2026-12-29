@@ -145,8 +145,6 @@ Infine, persistiamo il documento su disco. Il percorso può essere assoluto o re
 
 Quando apri `GroupShape.docx` in Microsoft Word, vedrai due rettangoli affiancati, entrambi bloccati all’interno di una casella grigio‑chiaro. Selezionando la casella grigia verranno evidenziati entrambi i rettangoli contemporaneamente—la prova che **come raggruppare le forme** funziona davvero.
 
-![Grouped rectangles in a Word document](placeholder-image.png){: .center-image alt="Esempio di inserimento di forma rettangolare che mostra due rettangoli raggruppati in un file DOCX generato da Java"}
-
 *Testo alternativo dell’immagine (SEO):* **esempio di inserimento di forma rettangolare che mostra due rettangoli raggruppati in un file DOCX generato da Java**.
 
 ## Output Atteso

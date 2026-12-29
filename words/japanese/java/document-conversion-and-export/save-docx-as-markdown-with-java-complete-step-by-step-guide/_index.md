@@ -183,8 +183,6 @@ public class DocxToMarkdown {
 
 ---
 
-![docx を markdown として保存する例](image-placeholder.png "Word ドキュメントが Markdown に変換される様子のイラスト")
-
 *画像代替テキスト: docx を markdown として保存する例 – 変換プロセスの視覚的表現です。*
 
 ## 結論

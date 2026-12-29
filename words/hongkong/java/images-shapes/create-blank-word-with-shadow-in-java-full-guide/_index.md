@@ -37,8 +37,6 @@ url: /zh-hant/java/images-shapes/create-blank-word-with-shadow-in-java-full-guid
 
 ---
 
-![create blank word document with shadow example](image-placeholder.png){: .center alt="建立帶陰影的空白 Word 文件範例"}
-
 ## Create blank word – 初始化 Document
 
 第一步是建立一個全新的、空的 Word 檔案。把它想像成一張白紙，之後可以在上面繪製圖形、表格或文字。

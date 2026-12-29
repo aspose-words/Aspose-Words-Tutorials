@@ -250,8 +250,6 @@ A: Используйте `RecoveryMode.Fast` в сочетании с пост�
 
 ---
 
-![Recover damaged word file illustration](image-placeholder.png "Recover damaged word file – visual overview")
-
 ---
 
 ## Что вам стоит изучить дальше?

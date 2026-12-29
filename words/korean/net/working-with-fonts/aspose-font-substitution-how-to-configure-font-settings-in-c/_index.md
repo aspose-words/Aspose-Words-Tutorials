@@ -234,5 +234,3 @@ loadOptions.FontSettings.SubstitutionSettings.DefaultFontSubstitution = false;
 행복한 코딩 되시고, 문서가 언제나 올바른 글꼴로 렌더링되길 바랍니다!  
 
 ---  
-
-![Aspose.Words가 문서를 로드하고 FontSettings를 호출하며 경고 콜백을 트리거하고 대체 정보를 출력하는 흐름도](image-placeholder.png "aspose 글꼴 대체 워크플로우")

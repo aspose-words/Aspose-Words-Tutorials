@@ -82,8 +82,6 @@ No external services, no obscure tricks—just plain Java code you can drop into
 
 > **Pro tip:** If you don’t have a license, Aspose offers a 30‑day free trial that works perfectly for development and testing.
 
-![Diagram showing the flow of saving a Word document as a PDF using Aspose.Words – the primary keyword appears in the alt text](image-placeholder.png "save word as pdf example using Aspose.Words")
-
 ## Save Word as PDF – Step‑by‑Step Java Implementation
 
 Below is the complete, runnable program. Each line is commented so you can see *why* we do what we do, not just *what* we do.

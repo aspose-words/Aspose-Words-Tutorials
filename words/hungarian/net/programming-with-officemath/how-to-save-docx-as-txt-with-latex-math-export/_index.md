@@ -44,8 +44,6 @@ A jó hír, hogy néhány C# sorral **át tudod konvertálni a docx-et txt‑be*
 
 Ha ezekkel rendben vagy, vágjunk bele.
 
-![Hogyan mentse a docx-et txt példaként](image-placeholder.png "Hogyan mentse a docx-et txt")
-
 ## 1. lépés: Az Aspose.Words telepítése
 
 Először add hozzá a könyvtárat a projektedhez:

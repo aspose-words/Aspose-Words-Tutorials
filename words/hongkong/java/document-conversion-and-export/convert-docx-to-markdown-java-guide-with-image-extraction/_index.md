@@ -199,7 +199,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 
 這個小變更即可讓您 **convert word markdown images** 而不必修改產生的 markdown——對於資料夾結構固定的 CI pipeline 非常適合。
 
-![轉換 docx 為 markdown 範例](placeholder-image.png "轉換 docx 為 markdown")
 [轉換 docx 為 markdown 範例](placeholder-image.png "轉換 docx 為 markdown")
 [圖片 1](markdown-resources/img_0.png)
 

@@ -44,8 +44,6 @@ Nếu bạn cần **lưu Word thành PDF** đồng thời chuyển cùng một t
 
 Hướng dẫn sẽ đi qua mọi import cần thiết, cấu hình tùy chọn và lệnh lưu, để bạn có thể sao chép‑dán một script hoạt động vào dự án của mình ngay hôm nay.
 
-![Sơ đồ minh họa cách lưu Word thành PDF bằng Aspose.Words trong Python](image-placeholder.png "Sơ đồ cho quy trình lưu Word thành PDF")
-
 ## Yêu cầu trước
 
 * Python 3.8+ đã được cài đặt.

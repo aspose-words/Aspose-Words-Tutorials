@@ -137,8 +137,6 @@ Po pełnym skonfigurowaniu wykresu możesz **generować plik Word**, zapisując 
 
 Kiedy otworzysz `CustomPieChart.docx`, zobaczysz wykres kołowy z czterema segmentami, każdy oznaczony etykietą poza segmentem, połączoną linią prowadzącą i wyświetlającą zarówno wartość, jak i procent.
 
-![Zrzut ekranu dokumentu Word zawierającego dostosowany wykres kołowy utworzony w C#](image-placeholder.png)
-
 *Obraz przedstawia ostateczny wynik tutorialu **create word document**.*
 
 ## Common variations and edge cases

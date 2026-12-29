@@ -152,8 +152,6 @@ if __name__ == "__main__":
 
 このスクリプトを実行すると、元のドキュメントのテキストと数式の LaTeX 表現を含む `.txt` ファイルが生成され、**how to convert docx to txt** の目的が達成されます。
 
-![Screenshot of save docx as txt code snippet in Python](placeholder-image.png){: .img-fluid alt="Python で docx を txt に保存するコードスニペットのスクリーンショット"}
-
 ## 結論
 
 これで Aspose.Words for Python を使って **docx を txt に保存**する方法、**word をプレーンテキストに変換**する方法、そして必要に応じて **export equations to latex** する方法が分かりました。完全なサンプルは、数式を保持しながら Word 文書をプレーンテキストファイルに変換する推奨アプローチを示しています。

@@ -237,5 +237,3 @@ Com esse padrão, você pode registrar fontes ausentes para conformidade, alerta
 Feliz codificação, e que seus documentos sempre renderizem com a tipografia correta!  
 
 ---  
-
-![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")

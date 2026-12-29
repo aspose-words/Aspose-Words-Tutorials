@@ -42,8 +42,6 @@ Vorkenntnisse mit Aspose.Words sind nicht erforderlich – nur ein grundlegendes
 
 ---
 
-![Diagramm zur Aktivierung von Font-Warnungen](placeholder-image.png "Diagramm zur Aktivierung von Font-Warnungen")
-
 *Alt-Text: Diagramm zur Aktivierung von Font-Warnungen, das den Ereignisablauf zeigt, wenn eine fehlende Schriftart ersetzt wird.*
 
 ## Schritt 1: LoadOptions einrichten und Font-Warnungen aktivieren

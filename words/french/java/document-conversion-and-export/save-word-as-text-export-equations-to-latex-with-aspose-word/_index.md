@@ -30,8 +30,6 @@ Vous devez **enregistrer Word en texte** tout en conservant ces formules mathém
 
 Imaginez que vous avez un article de recherche dans `input.docx` rempli d’objets Office Math, et que vous souhaitez obtenir `equations.txt` où chaque équation est représentée en LaTeX. Ce tutoriel vous montre comment **convertir docx en txt**, **convertir les équations en LaTeX**, et enfin **enregistrer word en texte** en trois étapes concises.
 
-![Diagramme montrant le flux de conversion de DOCX vers TXT avec des équations LaTeX](image-placeholder.png "flux de travail d’enregistrement word en texte")
-
 ## Ce que vous allez apprendre
 
 - Comment charger un fichier DOCX contenant des objets Office Math.  

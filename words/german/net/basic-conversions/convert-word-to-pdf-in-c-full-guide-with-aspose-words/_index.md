@@ -55,8 +55,6 @@ Bevor wir loslegen, stellen Sie sicher, dass Sie Folgendes haben:
 dotnet add package Aspose.Words
 ```
 
-![convert word to pdf using Aspose.Words in C#](image-placeholder.png "convert word to pdf using Aspose.Words in C#")
-
 ## Schritt‑für‑Schritt‑Implementierung
 
 Im Folgenden zerlegen wir den Prozess in logische Abschnitte. Jeder Schritt enthält ein kleines Code‑Snippet, eine Erklärung, **warum** er wichtig ist, und einen Tipp aus der Praxis.

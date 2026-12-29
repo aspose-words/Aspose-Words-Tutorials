@@ -144,8 +144,6 @@ Cuối cùng, chúng ta ghi tài liệu ra đĩa. Đường dẫn có thể là 
 
 Khi bạn mở `GroupShape.docx` trong Microsoft Word, bạn sẽ thấy hai hình chữ nhật cạnh nhau, cả hai đều được khóa bên trong một hộp màu xám nhạt. Chọn hộp màu xám sẽ làm nổi bật cả hai hình chữ nhật cùng lúc—chứng minh rằng **how to group shapes** thực sự hoạt động.
 
-![Các hình chữ nhật được nhóm trong tài liệu Word](placeholder-image.png){: .center-image alt="Ví dụ chèn hình chữ nhật hiển thị hai hình chữ nhật được nhóm trong tệp DOCX được tạo bằng Java"}
-
 *Văn bản thay thế hình ảnh (SEO):* **insert rectangle shape example showing two rectangles grouped in a Java‑generated DOCX file**.
 
 ## Kết Quả Mong Đợi

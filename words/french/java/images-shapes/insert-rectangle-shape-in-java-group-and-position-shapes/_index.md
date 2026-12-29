@@ -146,8 +146,6 @@ Enfin, nous persistons le document sur le disque. Le chemin peut être absolu ou
 
 Lorsque vous ouvrez `GroupShape.docx` dans Microsoft Word, vous verrez deux rectangles côte à côte, tous deux enfermés dans une boîte gris clair. Sélectionner la boîte grise mettra en surbrillance les deux rectangles à la fois — preuve que **comment regrouper les formes** fonctionne réellement.
 
-![Rectangles groupés dans un document Word](placeholder-image.png){: .center-image alt="Exemple d’insertion de forme rectangulaire montrant deux rectangles groupés dans un fichier DOCX généré par Java"}
-
 *Texte alternatif de l’image (SEO) :* **exemple d’insertion de forme rectangulaire montrant deux rectangles groupés dans un fichier DOCX généré par Java**.
 
 ## Résultat attendu

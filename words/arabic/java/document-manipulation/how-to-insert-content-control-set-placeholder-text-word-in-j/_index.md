@@ -170,8 +170,6 @@ public class ContentControlDemo {
 
 تشغيل البرنامج الكامل لا يُظهر أي مخرجات في وحدة التحكم، لكن ملف `output.docx` المُولَّد يبدو هكذا:
 
-![Word document showing a content control with placeholder text](images/content-control-placeholder.png "Screenshot showing how to insert content control in a Word document")
-
 *نص بديل للصورة:* **لقطة شاشة تُظهر كيفية إدراج عنصر تحكم محتوى في مستند Word** (تحتوي على الكلمة المفتاحية الأساسية).
 
 النص النائب “Enter text here” يظهر بالرمادي الفاتح. النقر داخل المربع يتيح لك كتابة محتوى حقيقي، مما يُظهر أن عنصر التحكم يعمل بشكل صحيح.

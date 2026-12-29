@@ -261,8 +261,6 @@ Bereit für die nächste Herausforderung? Versuchen Sie, benutzerdefinierte Meta
 
 Haben Sie Fragen zu PDF/UA‑Konformität, Lizenzierung oder dem Umgang mit anderen Word‑Elementen? Hinterlassen Sie einen Kommentar oder prüfen Sie die offizielle Dokumentation von Aspose – es gibt eine Fülle von Beispielen zu entdecken. Viel Spaß beim Programmieren und beim Erstellen barrierefreier PDFs! 
 
-![Dokument als PDF speichern mit Aspose.Words Java – Beispiel für ein barrierefreies PDF](placeholder-image.png "Dokument als PDF speichern mit Aspose.Words Java – Beispiel für ein barrierefreies PDF")
-
 ## Verwandte Tutorials
 
 - [Wie man ein Dokument als PDF mit Aspose.Words für Java speichert](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

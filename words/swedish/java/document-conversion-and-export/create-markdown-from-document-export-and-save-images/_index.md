@@ -253,7 +253,6 @@ class Program
 
 Öppna `ExportedDoc.md` – bildreferensen kommer att peka på `md-resources/sample-image.png`, och bilden kommer att visas korrekt i alla Markdown‑visare.
 
-![create markdown from document example](placeholder.png "create markdown from document example")
 [create markdown from document example](placeholder.png "create markdown from document example")
 
 ## Vanliga varianter

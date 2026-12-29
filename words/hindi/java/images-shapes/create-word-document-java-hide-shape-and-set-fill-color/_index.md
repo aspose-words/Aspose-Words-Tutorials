@@ -54,8 +54,6 @@ url: /hi/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-co
 
 ---
 
-![Create word document java – छिपी हुई आकृति पूर्वावलोकन](image-placeholder.png){.align-center width=600 alt="Create word document java – छिपी हुई आकृति पूर्वावलोकन"}
-
 ## Create word document java – initialize document and builder
 
 पहला कदम एक खाली Word दस्तावेज़ और एक `DocumentBuilder` बनाना है जो आपको कंटेंट जोड़ने देता है। इन ऑब्जेक्ट्स को इनिशियलाइज़ करने से Aspose.Words को पेज, पैराग्राफ, और शैप्स को ट्रैक करने के लिए आवश्यक आंतरिक संरचनाएँ मिलती हैं।

@@ -253,7 +253,6 @@ class Program
 
 Open `ExportedDoc.md` — de afbeeldingsreferentie zal wijzen naar `md-resources/sample-image.png`, en de afbeelding zal correct worden weergegeven in elke Markdown‑viewer.
 
-![maak markdown van document voorbeeld](placeholder.png "maak markdown van document voorbeeld")
 [maak markdown van document voorbeeld](placeholder.png "maak markdown van document voorbeeld")
 
 ## Veelgestelde variaties

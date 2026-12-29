@@ -197,8 +197,6 @@ Absolut. Lägg in laddnings‑ och sparlogiken i en loop som `File[] files = new
 
 ## Visuell översikt
 
-![save as plain text workflow diagram](placeholder.png){alt="arbetsflöde för spara som ren text som visar laddning, konfiguration av alternativ och sparsteg"}
-
 Diagrammet illustrerar den tre‑stegs‑pipeline vi just kodade: Ladda → Konfigurera → Spara.
 
 ## Slutsats

@@ -57,8 +57,6 @@ V tomto tutoriálu projdeme kompletní, spustitelný příklad, který ukazuje *
 
 ---
 
-![Jak nastavit stín na tvar pomocí Aspose.Words](image-placeholder.png){alt="Jak nastavit stín na tvar pomocí Aspose.Words"}
-
 ## Požadavky
 
 Než se ponoříme, ujistěte se, že máte:

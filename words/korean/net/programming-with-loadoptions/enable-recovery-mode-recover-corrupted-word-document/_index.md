@@ -58,8 +58,6 @@ url: /ko/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted
 
 그게 전부입니다. 별도의 도구나 수동 XML 작업이 필요하지 않습니다. C# 몇 줄이면 충분합니다.
 
-![Aspose.Words에서 복구 모드 활성화](image-url-placeholder.png)
-
 *이미지 대체 텍스트: Aspose.Words에서 복구 모드 활성화*
 
 ## 단계 1: Aspose.Words 설치 및 프로젝트 설정

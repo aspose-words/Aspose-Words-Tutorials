@@ -234,5 +234,3 @@ Megmutattuk mindent, amire szükséged van a **save docx as txt** elvégzéséhe
 Készen állsz a következő kihívásra? Próbáld meg összekapcsolni ezt a munkafolyamatot egy markdown generátorral, hogy egy teljes `.md` fájlt hozz létre, amely mind a szöveget, mind a LaTeX‑et tartalmazza – tökéletes Git‑alapú dokumentációhoz vagy statikus weboldalgenerátorokhoz. Vagy fedezd fel az Aspose `PdfSaveOptions`‑át, hogy a plain‑text fájl mellett PDF verziót is kapj.
 
 Ha bármilyen problémába ütközöl, hagyj egy megjegyzést alább. Boldog kódolást, és élvezd a Word egyenletek tiszta LaTeX‑re alakításának egyszerűségét! 
-
-![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")

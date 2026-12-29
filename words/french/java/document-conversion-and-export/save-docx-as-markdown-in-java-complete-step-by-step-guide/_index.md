@@ -39,8 +39,6 @@ Nous couvrirons également comment **convertir word en markdown** avec des équa
 
 C’est tout. Aucun service externe, aucun appel cloud. Juste du code Java pur que vous pouvez exécuter localement.
 
-![Diagramme montrant le pipeline de conversion pour enregistrer un docx en markdown](image-placeholder.png "Diagramme montrant le pipeline de conversion pour enregistrer un docx en markdown")
-
 ## Enregistrer un docx en markdown – Vue d’ensemble étape par étape
 
 Voici la feuille de route de haut niveau. Chaque section développe une responsabilité unique, rendant le code facile à lire et à maintenir.

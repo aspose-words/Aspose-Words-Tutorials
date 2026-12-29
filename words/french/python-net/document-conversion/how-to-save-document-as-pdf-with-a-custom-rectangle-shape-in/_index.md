@@ -186,8 +186,6 @@ if __name__ == "__main__":
 
 L'exécution de ce script produit `shadow_rectangle.pdf` qui ressemble à ceci :
 
-![Diagramme du PDF généré montrant la forme du rectangle après save document as pdf](placeholder-image.png)
-
 *Le PDF contient une seule page avec un rectangle à ombre noire centré dans le document.*
 
 ## Questions fréquentes et cas particuliers

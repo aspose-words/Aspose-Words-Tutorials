@@ -186,8 +186,6 @@ Essas ideias se relacionam com as palavras‑chave secundárias **convert word t
 
 ---
 
-![exemplo de salvar docx como markdown](image-placeholder.png "Ilustração de um documento Word sendo convertido para Markdown")
-
 *Texto alternativo da imagem: exemplo de salvar docx como markdown – representação visual do processo de conversão.*
 
 ## Conclusão

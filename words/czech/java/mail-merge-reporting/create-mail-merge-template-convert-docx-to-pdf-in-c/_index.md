@@ -67,8 +67,6 @@ Také vám ukážeme kroky **convert docx to pdf**, které potřebujete pro plyn
 
 To je vše. Pokud máte tyto věci, můžeme rovnou přejít k podstatě řešení.
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="Diagram pracovního postupu vytvoření šablony hromadné korespondence"}
-
 ## Krok 1: Nastavení projektu a instalace LowCode
 
 Nejprve vytvořte nový konzolový projekt:

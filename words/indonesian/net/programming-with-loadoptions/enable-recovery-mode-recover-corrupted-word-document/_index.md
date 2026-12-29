@@ -59,8 +59,6 @@ Dalam panduan ini kami akan membahas langkah‑langkah tepat untuk **mengaktifka
 
 Itu saja. Tidak ada alat tambahan, tidak ada pengutak‑utakan XML manual. Hanya beberapa baris C#.
 
-![aktifkan mode pemulihan di Aspose.Words](image-url-placeholder.png)
-
 *​Teks alt gambar: aktifkan mode pemulihan di Aspose.Words*
 
 ## Langkah 1: Instal Aspose.Words dan siapkan proyek

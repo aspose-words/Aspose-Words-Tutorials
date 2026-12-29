@@ -58,8 +58,6 @@ In this tutorial we’ll walk through a complete, runnable example that shows **
 
 ---
 
-![Aspose.Words kullanarak bir şekle gölge ekleme](image-placeholder.png){alt="Aspose.Words kullanarak bir şekle gölge ekleme"}
-
 ## Önkoşullar
 
 İlerlemeye başlamadan önce şunların olduğundan emin olun:

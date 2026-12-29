@@ -196,8 +196,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Poniżej znajduje się makieta tego, jak zgrupowane kształty wyglądają w pliku Word.
 
-![Zrzut ekranu zgrupowanych kształtów w dokumencie Word utworzonym przy użyciu Aspose.Words](grouped_shapes_placeholder.png "grupowanie kształtów w Word")
-
 *Tekst alternatywny obrazu zawiera główne słowo kluczowe dla dostępności i SEO.*
 
 ## Częste pytania i przypadki brzegowe

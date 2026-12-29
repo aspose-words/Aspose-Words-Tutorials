@@ -251,7 +251,6 @@ class Program
 
 افتح `ExportedDoc.md` — ستشير إشارة الصورة إلى `md-resources/sample-image.png`، وستظهر الصورة بشكل صحيح في أي عارض Markdown.
 
-![إنشاء markdown من مثال المستند](placeholder.png "إنشاء markdown من مثال المستند")
 [إنشاء markdown من مثال المستند](placeholder.png "إنشاء markdown من مثال المستند")
 
 ## تنويعات شائعة الأسئلة

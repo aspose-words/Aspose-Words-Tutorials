@@ -221,4 +221,4 @@ Jeśli chcesz iść dalej, rozważ:
 
 Wypróbuj, dostosuj opcje i spraw, by Twoje dokumenty Markdown wyglądały tak samo dopracowanie jak oryginalne pliki Word. Masz pytania lub nietypowy przypadek? zostaw komentarz — miłego kodowania!  
 
-![przykład wstawiania obrazów](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

@@ -155,8 +155,6 @@ if __name__ == "__main__":
 
 A szkript futtatása egy `.txt` fájlt hoz létre, amely a eredeti dokumentum szövegét és az egyenletek LaTeX ábrázolását tartalmazza, ezáltal elérve a **how to convert docx to txt** célt.
 
-![Screenshot of save docx as txt code snippet in Python](placeholder-image.png){: .img-fluid alt="Screenshot showing save docx as txt code snippet in Python"}
-
 ## Következtetés
 
 Most már tudja, hogyan **mentse a docx fájlt txt‑ként** az Aspose.Words for Python segítségével, hogyan **konvertálja a Word dokumentumot egyszerű szöveggé**, és hogyan **exportálja az egyenleteket LaTeX‑be**, ha szükséges. A teljes példa bemutatja a javasolt megközelítést a Word dokumentumok egyszerű szövegfájlokká konvertálásához, miközben megőrzi a matematikai tartalmat.

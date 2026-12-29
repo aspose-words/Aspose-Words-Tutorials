@@ -186,8 +186,6 @@ public class DocxToMarkdown {
 
 ---
 
-![save docx as markdown example](image-placeholder.png "एक Word दस्तावेज़ को Markdown में परिवर्तित होते हुए की चित्रण")
-
 *Image alt text: save docx as markdown उदाहरण – रूपांतरण प्रक्रिया का दृश्य प्रतिनिधित्व।*
 
 ## Conclusion

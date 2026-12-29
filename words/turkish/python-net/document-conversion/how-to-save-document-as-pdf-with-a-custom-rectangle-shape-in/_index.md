@@ -183,8 +183,6 @@ if __name__ == "__main__":
 
 Bu scripti çalıştırdığınızda aşağıdaki gibi bir `shadow_rectangle.pdf` oluşturulur:
 
-![Kaydedilen PDF'te dikdörtgen şekli gösteren oluşturulan PDF diyagramı](placeholder-image.png)
-
 *PDF, belgede ortalanmış siyah gölgeli bir dikdörtgen içeren tek bir sayfa içerir.*
 
 ## Yaygın sorular ve uç durumlar

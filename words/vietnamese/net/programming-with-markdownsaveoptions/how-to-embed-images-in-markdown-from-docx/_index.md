@@ -221,4 +221,4 @@ Nếu bạn muốn tiến xa hơn, hãy cân nhắc:
 
 Hãy thử, tinh chỉnh các tùy chọn, và để tài liệu Markdown của bạn trông thật chuyên nghiệp như các tệp Word gốc. Có câu hỏi hay trường hợp đặc biệt nào? Hãy để lại bình luận—chúc lập trình vui!  
 
-![ví dụ cách chèn hình ảnh](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

@@ -118,8 +118,6 @@ print(f"Document saved to {output_path}")
 
 Wenn Sie `output.docx` öffnen, sehen Sie ein einfaches Rechteck mit einem dezenten grauen Schatten, der nach unten rechts versetzt ist. Die 30 %ige Transparenz lässt die Form scheinbar von der Seite abheben.
 
-![Add shadow to shape example](placeholder-image.png){: .align-center alt="Beispiel für Schatten zu Form in einem Word-Dokument, erstellt mit Python"}
-
 ## Vollständiges, ausführbares Skript
 
 Alle Bausteine zusammen ergeben ein eigenständiges Skript, das Sie kopieren, einfügen und sofort ausführen können.

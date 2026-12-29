@@ -202,8 +202,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 
 ---
 
-![esempio di conversione da docx a markdown](placeholder-image.png "esempio di conversione da docx a markdown")
-
 [esempio di conversione da docx a markdown](placeholder-image.png "esempio di conversione da docx a markdown")
 
 [Immagine 1](markdown-resources/img_0.png)

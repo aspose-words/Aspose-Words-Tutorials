@@ -152,8 +152,6 @@ if __name__ == "__main__":
 
 Spuštěním tohoto skriptu se vytvoří soubor `.txt`, který obsahuje text původního dokumentu a LaTeX reprezentace všech rovnic, čímž se dosáhne cíle **jak převést docx na txt**.
 
-![Snímek obrazovky kódu pro uložení docx jako txt v Pythonu](placeholder-image.png){: .img-fluid alt="Snímek obrazovky ukazující kód pro uložení docx jako txt v Pythonu"}
-
 ## Závěr
 
 Nyní víte, jak **uložit docx jako txt** pomocí Aspose.Words pro Python, jak **převést word na prostý text** a jak **exportovat rovnice do LaTeXu**, pokud je to potřeba. Kompletní příklad demonstruje doporučený přístup pro převod Word dokumentů na soubory prostého textu při zachování matematického obsahu.

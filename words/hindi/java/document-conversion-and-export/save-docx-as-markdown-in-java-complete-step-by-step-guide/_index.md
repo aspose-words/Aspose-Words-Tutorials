@@ -39,8 +39,6 @@ We’ll also cover how to **convert word to markdown** with high‑quality LaTeX
 
 That’s it. No external services, no cloud calls. Just pure Java code you can run locally.
 
-![Save docx as markdown flowchart](image-placeholder.png "डॉक्यूमेंट को markdown में बदलने की पाइपलाइन दिखाने वाला आरेख")
-
 ## Save docx as markdown – Step‑by‑Step Overview
 
 Below is the high‑level roadmap. Each section expands on a single responsibility, making the code easy to read and maintain.

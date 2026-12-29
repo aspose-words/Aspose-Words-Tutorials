@@ -168,8 +168,6 @@ public class SignWord {
 
 **Αναμενόμενη έξοδος:** Μετά την εκτέλεση, το `SignedXAdES.docx` περιέχει μια ορατή γραμμή υπογραφής (αν το έγγραφο περιλαμβάνει placeholder υπογραφής) και ένα ενσωματωμένο τμήμα υπογραφής XAdES‑EPES. Το άνοιγμα του αρχείου στο Microsoft Word εμφανίζει ένα banner **digital signature word** που δείχνει το όνομα του υπογράφοντα και την κατάσταση του πιστοποιητικού.
 
-![digital signature word example](placeholder-image.png){.align-center alt="παράδειγμα ψηφιακής υπογραφής word"}
-
 ## Συχνές ερωτήσεις και αντιμετώπιση προβλημάτων
 
 | Ερώτηση | Απάντηση |

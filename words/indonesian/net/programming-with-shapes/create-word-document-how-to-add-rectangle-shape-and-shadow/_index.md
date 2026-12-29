@@ -226,5 +226,3 @@ Kami baru saja **create word document** dari awal, mempelajari **how to add shap
 Jika Anda siap melangkah lebih jauh, coba ganti persegi panjang dengan gambar khusus, bereksperimen dengan warna bayangan yang berbeda, atau hasilkan laporan lengkap dengan banyak bagian berbentuk. API Aspose.Words cukup fleksibel untuk menangani segala hal mulai dari faktur hingga brosur pemasaran.
 
 Ada pertanyaan tentang tipe bentuk lain atau butuh bantuan mengintegrasikan ini ke layanan ASP.NET Core? Tinggalkan komentar di bawah, dan selamat coding! 
-
-![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow

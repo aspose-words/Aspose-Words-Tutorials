@@ -168,8 +168,6 @@ public class SignWord {
 
 **Salida esperada:** Después de la ejecución, `SignedXAdES.docx` contiene una línea de firma visible (si el documento incluye un marcador de posición de firma) y una parte de firma XAdES‑EPES incrustada. Al abrir el archivo en Microsoft Word se muestra un banner de **digital signature word** que indica el nombre del firmante y el estado del certificado.
 
-![digital signature word example](placeholder-image.png){.align-center alt="ejemplo de digital signature word"}
-
 ## Preguntas frecuentes y solución de problemas
 
 | Pregunta | Respuesta |

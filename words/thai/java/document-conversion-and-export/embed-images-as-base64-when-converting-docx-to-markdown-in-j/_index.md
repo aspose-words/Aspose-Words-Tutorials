@@ -270,8 +270,6 @@ A: เพิ่ม heap ของ JVM (`-Xmx4g`) หรือแยกเอก�
 
 Happy coding, and may your documentation always stay portable and beautifully rendered!  
 
-![ตัวอย่าง embed images as base64](placeholder-image.png)
-
 ---
 
 **อัปเดตล่าสุด:** 2026-12-05  

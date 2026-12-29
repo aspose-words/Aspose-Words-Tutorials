@@ -257,8 +257,6 @@ public class PdfUaHorizontalRule {
 
 對 PDF/UA 相容性、授權或處理其他 Word 元素有任何問題嗎？留下評論或查閱 Aspose 官方文件——裡面有豐富的範例可供參考。祝開發愉快，盡情打造可及性的 PDF！
 
-![使用 Aspose.Words Java 儲存文件為 PDF – 可及性 PDF 範例](placeholder-image.png "使用 Aspose.Words Java 儲存文件為 PDF – 可及性 PDF 範例")
-
 ## 相關教學
 
 - [如何使用 Aspose.Words for Java 儲存文件為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

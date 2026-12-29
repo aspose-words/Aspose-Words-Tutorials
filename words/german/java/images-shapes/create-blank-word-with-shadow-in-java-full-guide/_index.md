@@ -40,8 +40,6 @@ Für die Demo ist keine zusätzliche Maven‑ oder Gradle‑Konfiguration erford
 
 ---
 
-![create blank word document with shadow example](image-placeholder.png){: .center alt="Beispiel für ein leeres Word-Dokument mit Schatten"}
-
 ## Leeres Word‑Dokument erstellen – Initialisierung des Dokuments
 
 Der erste Schritt besteht darin, ein brandneues, leeres Word‑Dokument zu erzeugen. Betrachten Sie es als eine frische Leinwand, auf der Sie später Formen, Tabellen oder Text zeichnen können.

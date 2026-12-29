@@ -42,8 +42,6 @@ If you need to **save Word as PDF** while also converting the same DOCX file to 
 
 The guide walks through every required import, option configuration, and save call, so you can copy‑paste a working script into your project today.
 
-![Diagram illustrating how to save Word as PDF using Aspose.Words in Python](image-placeholder.png "Diagram showing the save Word as PDF workflow")
-
 ## Prerequisites
 
 Before you start, make sure you have:

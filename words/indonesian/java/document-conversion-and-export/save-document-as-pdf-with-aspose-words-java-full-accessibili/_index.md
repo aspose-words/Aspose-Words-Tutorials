@@ -259,8 +259,6 @@ Siap untuk tantangan berikutnya? Coba tambahkan metadata khusus, sematkan font, 
 
 Ada pertanyaan tentang kepatuhan PDF/UA, lisensi, atau penanganan elemen Word lainnya? Tinggalkan komentar atau periksa dokumentasi resmi Aspose—ada banyak contoh untuk dijelajahi. Selamat coding, dan nikmati membuat PDF yang dapat diakses!
 
-![simpan dokumen sebagai pdf menggunakan Aspose.Words Java – contoh PDF yang dapat diakses](placeholder-image.png "simpan dokumen sebagai pdf menggunakan Aspose.Words Java – contoh PDF yang dapat diakses")
-
 ## Tutorial Terkait
 
 - [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

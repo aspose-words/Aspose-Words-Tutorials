@@ -171,8 +171,6 @@ Ezeknek az irányelveknek a követése garantálja, hogy minden alkalommal, amik
 
 A teljes program futtatása nem ír ki semmit a konzolra, de a generált `output.docx` a következőképpen néz ki:
 
-![Word dokumentum, amely tartalomvezérlőt mutat helyőrző szöveggel](images/content-control-placeholder.png "Képernyőkép, amely bemutatja, hogyan szúrjunk be tartalomvezérlőt egy Word dokumentumban")
-
 *Kép alt szöveg:* **Képernyőkép, amely bemutatja, hogyan szúrjunk be tartalomvezérlőt egy Word dokumentumban** (tartalmazza a fő kulcsszót).
 
 A „Enter text here” helyőrző világosszürke színben jelenik meg. A dobozon belül kattintva valós tartalmat írhatsz, ezzel bizonyítva, hogy a tartalomvezérlő működőképes.

@@ -230,8 +230,6 @@ Essayez‑le avec vos propres notes de recherche, diapositives de cours ou rappo
 
 Des retours, des histoires de cas limites ou un flux de travail différent ? Laissez un commentaire ci‑dessous, et continuons la discussion. Bon codage ! 🚀
 
-![Capture d’écran d’un fichier markdown affichant des équations LaTeX après l’enregistrement du docx en markdown](image-placeholder.png "exemple d’enregistrement du docx en markdown")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

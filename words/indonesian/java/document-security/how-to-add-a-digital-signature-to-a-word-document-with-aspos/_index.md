@@ -169,8 +169,6 @@ public class SignWord {
 
 **Output yang diharapkan:** Setelah eksekusi, `SignedXAdES.docx` berisi baris tanda tangan yang terlihat (jika dokumen menyertakan placeholder tanda tangan) dan bagian tanda tangan XAdES‑EPES yang disematkan. Membuka file di Microsoft Word menampilkan banner **digital signature word** yang menunjukkan nama penandatangan dan status sertifikat.
 
-![digital signature word example](placeholder-image.png){.align-center alt="contoh kata tanda tangan digital"}
-
 ## Pertanyaan umum dan pemecahan masalah
 
 | Pertanyaan | Jawaban |

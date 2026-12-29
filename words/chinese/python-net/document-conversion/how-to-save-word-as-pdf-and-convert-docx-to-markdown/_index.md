@@ -42,8 +42,6 @@ url: /zh/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-
 
 本指南逐步演示每一步所需的导入、选项配置以及保存调用，您可以直接复制粘贴脚本到项目中使用。
 
-![展示如何使用 Aspose.Words for Python 将 Word 保存为 PDF 的流程图](image-placeholder.png "展示将 Word 保存为 PDF 的工作流")
-
 ## 前置条件
 
 在开始之前，请确保您已具备：

@@ -174,8 +174,6 @@ Seguir estas directrices garantiza que cada vez que **cómo insertar control de 
 
 Ejecutar el programa completo no genera salida en la consola, pero el `output.docx` generado se ve así:
 
-![Word document showing a content control with placeholder text](images/content-control-placeholder.png "Screenshot showing how to insert content control in a Word document")
-
 *Texto alternativo de la imagen:* **Captura de pantalla que muestra cómo insertar control de contenido en un documento Word** (contiene la palabra clave principal).
 
 El marcador de posición “Enter text here” aparece en gris claro. Al hacer clic dentro del cuadro puedes escribir contenido real, demostrando que el control de contenido funciona.

@@ -198,8 +198,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 下面是分组形状在 Word 文件中的示意图。  
 
-![使用 Aspose.Words 创建的 Word 文档中分组形状的截图](grouped_shapes_placeholder.png "在 Word 中对形状进行分组")
-
 *图片的 alt 文本包含了主要关键词，以提升可访问性和 SEO 效果。*
 
 ---

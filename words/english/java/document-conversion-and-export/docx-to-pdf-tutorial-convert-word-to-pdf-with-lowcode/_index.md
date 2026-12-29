@@ -36,8 +36,6 @@ If any of those sound unfamiliar, don’t worry—each prerequisite is explained
 
 ---
 
-![docx to pdf tutorial conversion flow](image-placeholder.png "Diagram illustrating a docx to pdf tutorial using LowCode")
-
 ## docx to pdf tutorial – Step 1: Define file paths
 
 The first thing you have to do is tell the converter where to find the source DOCX and where to drop the resulting PDF. Hard‑coding paths works for a quick demo, but in a real project you’d probably read them from a config file or a UI form.

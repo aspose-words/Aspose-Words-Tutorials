@@ -42,8 +42,6 @@ url: /hi/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-
 
 यदि आपको **Word को PDF के रूप में सहेजना** है और साथ ही उसी DOCX फ़ाइल को Markdown में बदलना है, तो यह ट्यूटोरियल आपको एकल, दोहराने योग्य वर्कफ़्लो दिखाता है। आप देखेंगे कि Aspose.Words for Python कैसे दूषित स्रोत फ़ाइलों को संभाल सकता है, समीकरणों को LaTeX के रूप में निर्यात करता है, और PDF आउटपुट में फ्लोटिंग शैप्स पर सूक्ष्म नियंत्रण प्रदान करता है।
 
-![Diagram illustrating how to save Word as PDF using Aspose.Words in Python](image-placeholder.png "Diagram showing the save Word as PDF workflow")
-
 ## पूर्वापेक्षाएँ
 
 * Python 3.8+ स्थापित हो।

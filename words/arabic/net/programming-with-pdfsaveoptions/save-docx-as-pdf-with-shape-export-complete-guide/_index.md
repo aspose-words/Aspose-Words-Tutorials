@@ -164,8 +164,6 @@ Successfully saved DOCX as PDF: C:\MyFolder\FloatingShapes.pdf
 
 أدناه لقطة شاشة تخطيطية (عنصر نائب) تُظهر قبل/بعد مستند يحتوي على صندوق نص عائم.
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *توضح الصورة كيف يبقى الشكل في الموضع نفسه تمامًا كما كان في ملف Word الأصلي بعد التحويل.*
 
 ---

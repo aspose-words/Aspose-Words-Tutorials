@@ -205,7 +205,6 @@ Ez a kis változtatás lehetővé teszi, hogy **convert word markdown images** a
 
 ---
 
-![docx konvertálás markdown példája](placeholder-image.png "docx konvertálás markdown")
 [docx konvertálás markdown példája](placeholder-image.png "docx konvertálás markdown")
 [Image 1](markdown-resources/img_0.png)
 

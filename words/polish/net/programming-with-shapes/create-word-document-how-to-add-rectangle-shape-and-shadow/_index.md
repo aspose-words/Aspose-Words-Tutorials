@@ -226,5 +226,3 @@ Właśnie **create word document** od podstaw, nauczyliśmy się **how to add sh
 Jeśli jesteś gotowy, aby pójść dalej, spróbuj zamienić prostokąt na własny obraz, eksperymentuj z różnymi kolorami cieni, lub wygeneruj cały raport z wieloma sekcjami kształtów. API Aspose.Words jest na tyle elastyczne, że poradzi sobie ze wszystkim, od faktur po broszury marketingowe.  
 
 Masz pytania dotyczące innych typów kształtów lub potrzebujesz pomocy przy integracji tego w usłudze ASP.NET Core? zostaw komentarz poniżej i powodzenia w kodowaniu! 
-
-![utwórz dokument word z kształtem prostokąta i cieniem](placeholder-image.png "utwórz dokument word z kształtem prostokąta i cieniem

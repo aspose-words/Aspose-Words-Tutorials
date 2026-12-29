@@ -145,8 +145,6 @@ Son olarak belgeyi diske kalıcı hâle getiriyoruz. Yol mutlak ya da göreceli 
 
 `GroupShape.docx` dosyasını Microsoft Word’de açtığınızda, yan yana iki dikdörtgeni, içinde açık gri bir kutu bulunan bir grup olarak göreceksiniz. Gri kutuyu seçtiğinizde iki dikdörtgen de aynı anda vurgulanır—**şekilleri gruplama** gerçekten çalışıyor demektir.
 
-![Grouped rectangles in a Word document](placeholder-image.png){: .center-image alt="Java‑oluşturulmuş DOCX dosyasında iki dikdörtgenin gruplandığını gösteren dikdörtgen şekil ekleme örneği"}
-
 *Görsel alt metni (SEO):* **Java‑oluşturulmuş DOCX dosyasında iki dikdörtgenin gruplandığını gösteren dikdörtgen şekil ekleme örneği**.
 
 ## Beklenen Çıktı

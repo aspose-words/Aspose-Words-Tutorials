@@ -35,8 +35,6 @@ Ebben a tutorialban mindent áttekintünk, amit tudnod kell: a szükséges beál
 > - Hozzáférés a LowCode SDK-hoz (npm csomag `@lowcode/converter`)  
 > - Egy minta `input.docx` egy általad irányított mappában  
 
-![docx to pdf tutorial konverziós folyamat](image-placeholder.png "Diagram, amely a LowCode használatával végzett docx to pdf tutorialt ábrázolja")
-
 ## docx to pdf tutorial – 1. lépés: Fájlútvonalak meghatározása
 
 Az első dolog, amit meg kell tenned, hogy megmondod a konverternek, hol találja a forrás DOCX-et, és hová helyezze a létrejött PDF-et. A hard‑coded útvonalak gyors demóhoz működnek, de egy valódi projektben valószínűleg egy konfigurációs fájlból vagy UI űrlapról olvasod őket.

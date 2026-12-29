@@ -198,8 +198,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Níže je náhled toho, jak seskupené tvary vypadají uvnitř souboru Word.
 
-![Snímek obrazovky seskupených tvarů v dokumentu Word vytvořeném pomocí Aspose.Words](grouped_shapes_placeholder.png "skupinovat tvary ve Wordu")
-
 *Alt text obrázku obsahuje hlavní klíčové slovo pro přístupnost a SEO.*
 
 ---

@@ -84,8 +84,6 @@ Nessun servizio esterno, nessun trucco oscuro—solo codice Java puro che puoi i
 
 > **Consiglio professionale:** Se non hai una licenza, Aspose offre una prova gratuita di 30 giorni che funziona perfettamente per sviluppo e test.
 
-![Diagramma che mostra il flusso di salvataggio di un documento Word come PDF usando Aspose.Words – la parola chiave principale appare nel testo alternativo](image-placeholder.png "esempio di salvataggio di word come pdf usando Aspose.Words")
-
 ## Salva Word come PDF – Implementazione Java Passo‑per‑Passo
 
 Di seguito il programma completo e eseguibile. Ogni riga è commentata così puoi vedere *perché* facciamo quello che facciamo, non solo *cosa* facciamo.

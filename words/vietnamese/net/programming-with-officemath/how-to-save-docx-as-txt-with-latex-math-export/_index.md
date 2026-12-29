@@ -42,8 +42,6 @@ Tin tốt là với một vài dòng C# bạn có thể **chuyển đổi docx s
 
 Nếu bạn đã sẵn sàng với những yêu cầu trên, hãy bắt đầu.
 
-![Ví dụ lưu docx thành txt](image-placeholder.png "How to save docx as txt")
-
 ## Bước 1: Cài đặt Aspose.Words
 
 Đầu tiên, thêm thư viện vào dự án của bạn:

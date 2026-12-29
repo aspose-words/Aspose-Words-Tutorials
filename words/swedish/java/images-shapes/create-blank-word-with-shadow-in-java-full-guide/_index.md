@@ -39,8 +39,6 @@ Ingen extra Maven‑ eller Gradle‑konfiguration krävs för demonstrationen; s
 
 ---
 
-![exempel på tomt Word-dokument med skugga](image-placeholder.png){: .center alt="exempel på tomt Word-dokument med skugga"}
-
 ## Skapa tomt Word‑dokument – Initiering av dokumentet
 
 Det första steget är att skapa en helt ny, tom Word‑fil. Tänk på den som en ren duk där du senare kan rita former, tabeller eller text.

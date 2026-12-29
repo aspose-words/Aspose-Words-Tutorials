@@ -39,8 +39,6 @@ Tidak diperlukan konfigurasi Maven atau Gradle tambahan untuk demo ini; cukup le
 
 ---
 
-![create blank word document with shadow example](image-placeholder.png){: .center alt="create blank word document with shadow example"}
-
 ## Create blank word – Menginisialisasi Dokumen
 
 Langkah pertama adalah membuat file Word kosong yang baru. Anggaplah ini sebagai kanvas bersih di mana Anda nanti dapat menggambar bentuk, tabel, atau teks.

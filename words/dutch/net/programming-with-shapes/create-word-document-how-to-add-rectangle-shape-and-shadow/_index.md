@@ -226,5 +226,3 @@ We hebben zojuist **create word document** vanaf nul gemaakt, geleerd **how to a
 Als je klaar bent om verder te gaan, probeer dan de rechthoek te vervangen door een aangepaste afbeelding, experimenteer met verschillende schaduwkleur­en, of genereer een volledig rapport met meerdere vorm‑secties. De Aspose.Words‑API is flexibel genoeg om alles aan te kunnen, van facturen tot marketingbrochures.
 
 Heb je vragen over andere vorm‑typen of heb je hulp nodig bij het integreren hiervan in een ASP.NET Core‑service? Laat een reactie achter hieronder, en happy coding! 
-
-![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow

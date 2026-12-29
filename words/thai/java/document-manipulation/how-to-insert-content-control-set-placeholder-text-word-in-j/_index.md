@@ -170,8 +170,6 @@ public class ContentControlDemo {
 
 การรันโปรแกรมเต็มจะไม่มีการพิมพ์ข้อความในคอนโซล แต่ไฟล์ `output.docx` ที่สร้างขึ้นจะมีลักษณะดังนี้:
 
-![เอกสาร Word แสดงคอนเทนต์คอนโทรลพร้อมข้อความตัวอย่าง](images/content-control-placeholder.png "ภาพหน้าจอแสดงวิธีแทรกคอนเทนต์คอนโทรลในเอกสาร Word")
-
 *ข้อความแทนภาพ:* **Screenshot showing how to insert content control in a Word document** (contains the primary keyword).
 
 ข้อความตัวอย่าง “Enter text here” ปรากฏเป็นสีเทาอ่อน การคลิกภายในกล่องจะทำให้คุณพิมพ์เนื้อหาจริงได้ แสดงให้เห็นว่าคอนเทนต์คอนโทรลทำงานได้

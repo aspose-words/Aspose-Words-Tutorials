@@ -164,8 +164,6 @@ Successfully saved DOCX as PDF: C:\MyFolder\FloatingShapes.pdf
 
 아래는 떠다니는 텍스트 상자가 포함된 문서의 변환 전·후를 보여주는 개념 스크린샷(플레이스홀더)입니다.
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *이미지는 변환 후에도 도형이 원본 Word 파일에 있던 정확한 위치에 유지되는 모습을 보여줍니다.*
 
 ---

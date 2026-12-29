@@ -221,4 +221,4 @@ $$
 
 جرّبه، عدّل الخيارات، ودع مستندات Markdown تبدو مصقولة كما هي ملفات Word الأصلية. لديك أسئلة أو حالة خاصة؟ اترك تعليقًا—برمجة سعيدة!  
 
-![مثال على كيفية تضمين الصور](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

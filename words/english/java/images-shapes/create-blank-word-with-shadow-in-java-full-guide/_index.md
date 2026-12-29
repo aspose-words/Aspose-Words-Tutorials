@@ -37,8 +37,6 @@ No extra Maven or Gradle config is required for the demo; just drop the Aspose J
 
 ---
 
-![create blank word document with shadow example](image-placeholder.png){: .center alt="create blank word document with shadow example"}
-
 ## Create blank word – Initializing the Document
 
 The first step is to spin up a brand‑new, empty Word file. Think of it as a fresh canvas where you can later draw shapes, tables, or text.

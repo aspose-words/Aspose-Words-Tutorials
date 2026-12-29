@@ -63,8 +63,6 @@ url: /zh-hant/java/mail-merge-reporting/create-mail-merge-template-convert-docx-
 
 就這樣。如果你已備妥上述條件，我們即可直接進入解決方案的核心。
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="建立郵件合併範本工作流程圖"}
-
 ## 步驟 1：設定專案並安裝 LowCode
 
 首先，建立一個新的主控台專案：

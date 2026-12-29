@@ -234,5 +234,3 @@ Kami telah membahas semua yang Anda perlukan untuk **menyimpan docx sebagai txt*
 Siap untuk tantangan berikutnya? Coba rangkaian alur kerja ini dengan generator markdown untuk menghasilkan file `.md` lengkap yang mencakup teks dan LaTeX—sempurna untuk dokumentasi berbasis Git atau generator situs statis. Atau jelajahi `PdfSaveOptions` dari Aspose untuk mendapatkan versi PDF bersamaan dengan file teks polos.
 
 Jika Anda menemui kendala, tinggalkan komentar di bawah. Selamat coding, dan nikmati kesederhanaan mengubah persamaan Word menjadi LaTeX yang bersih! 
-
-![Ilustrasi menyimpan DOCX sebagai TXT dengan persamaan LaTeX](placeholder-image.png "contoh menyimpan docx sebagai txt")

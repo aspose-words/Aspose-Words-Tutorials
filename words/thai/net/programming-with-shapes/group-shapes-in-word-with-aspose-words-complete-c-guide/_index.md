@@ -196,8 +196,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 ด้านล่างเป็นภาพจำลองของรูปร่างที่จัดกลุ่มอยู่ในไฟล์ Word  
 
-![ภาพหน้าจอของรูปร่างที่จัดกลุ่มในเอกสาร Word ที่สร้างด้วย Aspose.Words](grouped_shapes_placeholder.png "จัดกลุ่มรูปร่างใน Word")
-
 *ข้อความ alt ของภาพมีคีย์เวิร์ดหลักเพื่อการเข้าถึงและ SEO*
 
 ---

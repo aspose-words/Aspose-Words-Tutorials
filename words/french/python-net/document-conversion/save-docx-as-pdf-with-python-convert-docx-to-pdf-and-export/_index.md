@@ -175,8 +175,6 @@ Prêt pour l’étape suivante ? Essayez d’ajouter un filigrane, d’incorpo
 
 Si vous rencontrez un problème ou avez des idées pour étendre ce guide — peut‑être voulez‑vous **enregistrer document pdf python** avec chiffrement ou signatures numériques — laissez un commentaire ci‑dessous. Bon codage, et profitez de la création de PDF accessibles !  
 
-![exemple d’enregistrement docx en pdf – sortie PDF montrant les formes flottantes en balises inline](placeholder-image.png "save docx as pdf example")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

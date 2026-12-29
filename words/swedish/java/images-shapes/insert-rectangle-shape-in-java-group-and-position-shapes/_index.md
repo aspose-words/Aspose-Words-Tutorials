@@ -144,8 +144,6 @@ Till sist sparar vi dokumentet till disk. Sökvägen kan vara absolut eller rela
 
 När du öppnar `GroupShape.docx` i Microsoft Word ser du två rektanglar sida‑vid‑sida, båda låsta i en ljusgrå ruta. Att markera den grå rutan markerar båda rektanglarna samtidigt—bevis på att **hur man grupperar former** verkligen fungerar.
 
-![Grupperade rektanglar i ett Word‑dokument](placeholder-image.png){: .center-image alt="Exempel på infogad rektangelform som visar två rektanglar grupperade i en Java‑genererad DOCX‑fil"}
-
 *Bild‑alt‑text (SEO):* **exempel på infogad rektangelform som visar två rektanglar grupperade i en Java‑genererad DOCX‑fil**.
 
 ## Förväntat resultat

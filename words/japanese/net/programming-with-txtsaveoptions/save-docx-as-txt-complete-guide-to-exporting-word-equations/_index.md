@@ -230,5 +230,3 @@ A: `txtSaveOptions.PreserveTableLayout = true;` と `txtSaveOptions.PreserveSpac
 次のチャレンジは？このワークフローを Markdown ジェネレータと組み合わせて、テキストと LaTeX の両方を含む完全な `.md` ファイルを生成してみましょう。Git バックドのドキュメントや静的サイトジェネレータに最適です。また、`PdfSaveOptions` を使って PDF 版も同時に取得することも検討してください。
 
 問題が発生したら、遠慮なくコメントを残してください。コーディングを楽しみながら、Word の数式をきれいな LaTeX に変換するシンプルさを体感してください！
-
-![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")

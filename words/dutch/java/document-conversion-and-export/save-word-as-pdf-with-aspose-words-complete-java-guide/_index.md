@@ -83,8 +83,6 @@ Geen externe services, geen obscure trucjes — alleen platte Java‑code di
 
 > **Pro tip:** Als je geen licentie hebt, biedt Aspose een 30‑daagse gratis proefversie die perfect werkt voor ontwikkeling en testen.
 
-![Diagram dat de stroom van het opslaan van een Word‑document als PDF met Aspose.Words toont – het primaire zoekwoord verschijnt in de alt‑tekst](image-placeholder.png "voorbeeld van Word opslaan als PDF met Aspose.Words")
-
 ## Word opslaan als PDF – Stap‑voor‑stap Java‑implementatie
 
 Hieronder staat het volledige, uitvoerbare programma. Elke regel is becommentarieerd zodat je *waarom* we iets doen kunt zien, niet alleen *wat* we doen.

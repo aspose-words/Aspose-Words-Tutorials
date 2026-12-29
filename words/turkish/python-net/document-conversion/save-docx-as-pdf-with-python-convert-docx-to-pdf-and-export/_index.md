@@ -194,8 +194,6 @@ Bir sonraki adıma hazır mısınız? Bir filigran ekleyin, özel yazı tipleri 
 
 Bir sorunla karşılaşırsanız ya da bu rehberi genişletmek için fikirleriniz varsa—örneğin **save document pdf python** ile şifreleme ya da dijital imzalar eklemek—aşağıya yorum bırakın. İyi kodlamalar ve erişilebilir PDF’ler yaratmanın tadını çıkarın!  
 
-![save docx as pdf örneği – Yüzen şekillerin satır içi etiket olarak gösterildiği PDF çıktısı](placeholder-image.png "save docx as pdf örneği")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım kod örnekleri içerir.

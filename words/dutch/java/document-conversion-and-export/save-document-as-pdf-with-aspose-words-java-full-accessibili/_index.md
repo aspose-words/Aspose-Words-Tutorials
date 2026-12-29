@@ -262,8 +262,6 @@ Klaar voor de volgende uitdaging? Probeer aangepaste metadata toe te voegen, let
 
 Heb je vragen over PDF/UA‑naleving, licenties, of het omgaan met andere Word‑elementen? Laat een reactie achter of raadpleeg de officiële documentatie van Aspose — er is een schat aan voorbeelden om te verkennen. Veel programmeerplezier, en geniet van het maken van toegankelijke PDF's!
 
-![document opslaan als pdf met Aspose.Words Java – toegankelijk PDF‑voorbeeld](placeholder-image.png "document opslaan als pdf met Aspose.Words Java – toegankelijk PDF‑voorbeeld")
-
 ## Gerelateerde tutorials
 
 - [Hoe document opslaan als pdf met Aspose.Words voor Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

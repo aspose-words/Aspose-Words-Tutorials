@@ -185,8 +185,6 @@ if __name__ == "__main__":
 
 Das Ausführen dieses Skripts erzeugt `shadow_rectangle.pdf`, das folgendermaßen aussieht:
 
-![Diagramm des erzeugten PDFs, das die Rechteckform nach dem Speichern des Dokuments als PDF zeigt](placeholder-image.png)
-
 *Das PDF enthält eine einzelne Seite mit einem schwarz‑schattierten Rechteck, das in der Mitte des Dokuments zentriert ist.*
 
 ## Häufige Fragen und Sonderfälle

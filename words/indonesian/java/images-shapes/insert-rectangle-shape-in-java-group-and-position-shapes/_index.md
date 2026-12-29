@@ -145,8 +145,6 @@ Akhirnya, kami menyimpan dokumen ke disk. Path dapat berupa absolut atau relatif
 
 Saat Anda membuka `GroupShape.docx` di Microsoft Word, Anda akan melihat dua persegi panjang berdampingan, keduanya terkunci di dalam kotak abu‑abu muda. Memilih kotak abu‑abu tersebut akan menyorot kedua persegi panjang sekaligus—bukti bahwa **how to group shapes** memang berfungsi.
 
-![Persegi panjang yang dikelompokkan dalam dokumen Word](placeholder-image.png){: .center-image alt="Contoh insert rectangle shape yang menunjukkan dua persegi panjang dikelompokkan dalam file DOCX yang dihasilkan oleh Java"}
-
 *Teks alt gambar (SEO):* **insert rectangle shape example showing two rectangles grouped in a Java‑generated DOCX file**.
 
 ## Output yang Diharapkan

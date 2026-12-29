@@ -143,8 +143,6 @@ public class GroupedRectanglesDemo {
 
 `GroupShape.docx` 를 Microsoft Word에서 열면, 두 개의 사각형이 나란히 배치되고 연한 회색 상자 안에 고정된 모습을 볼 수 있습니다. 회색 상자를 선택하면 두 사각형이 동시에 강조 표시됩니다—**how to group shapes** 가 실제로 작동한다는 증거입니다.
 
-![Word 문서의 그룹화된 사각형](placeholder-image.png){: .center-image alt="Java‑생성 DOCX 파일에서 두 개의 사각형이 그룹화된 예시"}
-
 *Image alt text (SEO):* **Java‑생성 DOCX 파일에서 두 개의 사각형이 그룹화된 예시**.
 
 ## Expected Output

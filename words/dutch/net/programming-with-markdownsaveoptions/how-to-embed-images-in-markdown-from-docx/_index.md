@@ -221,4 +221,4 @@ Als je verder wilt gaan, overweeg dan:
 
 Probeer het, pas de opties aan, en laat je Markdown‑documenten er net zo gepolijst uitzien als de originele Word‑bestanden. Vragen of een eigen randgeval? Laat een reactie achter—happy coding!  
 
-![voorbeeld van hoe afbeeldingen in te sluiten](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

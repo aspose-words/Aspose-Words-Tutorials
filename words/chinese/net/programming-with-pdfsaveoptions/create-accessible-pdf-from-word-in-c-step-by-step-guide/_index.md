@@ -192,5 +192,3 @@ pdfSaveOptions.FontEmbeddingMode = FontEmbeddingMode.EmbedAll;
 接下来做什么？尝试向 PDF 添加 **metadata**（标题、作者、语言），或尝试 **digital signatures** 以满足合规性要求高的行业。原理相同——设置正确的选项，Aspose 完成繁重工作。
 
 如果您觉得本指南有帮助，请分享、留下您自己的技巧评论，或浏览其他 Aspose.Words 教程，如 **saving Word as PDF**、**PDF/UA validation** 和 **document automation**。祝编码愉快，享受构建真正可访问文档的过程！  
-
-![创建可访问的 PDF 示例](image-placeholder.png "创建可访问的 PDF 示例")

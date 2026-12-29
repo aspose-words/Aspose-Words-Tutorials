@@ -40,8 +40,6 @@ A demóhoz nincs szükség extra Maven vagy Gradle konfigurációra; csak helyez
 
 ---
 
-![üres Word dokumentum létrehozása árnyékkal példa](image-placeholder.png){: .center alt="üres Word dokumentum létrehozása árnyékkal példa"}
-
 ## Üres Word létrehozása – a Document inicializálása
 
 Az első lépés egy vadon új, üres Word fájl előállítása. Gondolj rá úgy, mint egy friss vászonra, amelyre később alakzatokat, táblázatokat vagy szöveget rajzolhatsz.

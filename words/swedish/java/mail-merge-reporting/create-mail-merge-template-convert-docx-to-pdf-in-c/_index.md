@@ -65,8 +65,6 @@ Vi kommer också att lägga in stegen för **convert docx to pdf** som du behöv
 
 Det är allt. Om du har detta kan vi hoppa rakt in i kärnan av lösningen.
 
-![Skapa mail merge‑mall arbetsflödesdiagram](image-placeholder.png){alt="Skapa mail merge‑mall arbetsflödesdiagram"}
-
 ## Steg 1: Ställ in projektet och installera LowCode
 
 Först, skapa ett nytt konsolprojekt:

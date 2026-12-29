@@ -28,8 +28,6 @@ Moet u **Word opslaan als tekst** terwijl die vervelende wiskundige formules int
 
 Stel u heeft een onderzoeksartikel in `input.docx` vol Office Math‑objecten, en u wilt eindigen met `equations.txt` waarin elke vergelijking wordt weergegeven als LaTeX. Deze tutorial laat u zien hoe u **docx naar txt converteert**, **vergelijkingen naar LaTeX converteert**, en uiteindelijk **word opslaat als tekst** in drie beknopte stappen.
 
-![Diagram dat de conversiestroom van DOCX naar TXT met LaTeX‑formules toont](image-placeholder.png "workflow voor word opslaan als tekst")
-
 ## Wat u zult leren
 
 - Hoe een DOCX‑bestand te laden dat Office Math‑objecten bevat.  

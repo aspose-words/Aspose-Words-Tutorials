@@ -263,8 +263,6 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm siêu dữ liệu tù
 
 Có câu hỏi về tuân thủ PDF/UA, giấy phép, hoặc cách xử lý các yếu tố Word khác? Để lại bình luận hoặc tham khảo tài liệu chính thức của Aspose — có rất nhiều ví dụ để khám phá. Chúc lập trình vui vẻ và tận hưởng việc tạo PDF có khả năng truy cập!
 
-![lưu tài liệu dưới dạng pdf bằng Aspose.Words Java – ví dụ PDF có khả năng truy cập](placeholder-image.png "lưu tài liệu dưới dạng pdf bằng Aspose.Words Java")
-
 ## Related Tutorials
 
 - [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

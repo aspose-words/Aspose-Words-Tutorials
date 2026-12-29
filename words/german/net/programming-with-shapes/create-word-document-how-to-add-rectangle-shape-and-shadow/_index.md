@@ -227,5 +227,3 @@ Wir haben gerade ein **create word document** von Grund auf erstellt, gelernt **
 Wenn Sie bereit sind, weiterzugehen, versuchen Sie, das Rechteck durch ein benutzerdefiniertes Bild zu ersetzen, experimentieren Sie mit verschiedenen Schattenfarben oder erzeugen Sie einen kompletten Bericht mit mehreren Shape‑Abschnitten. Die Aspose.Words‑API ist flexibel genug, um alles von Rechnungen bis hin zu Marketing‑Broschüren zu bewältigen.  
 
 Haben Sie Fragen zu anderen Shape‑Typen oder benötigen Hilfe bei der Integration in einen ASP.NET Core‑Dienst? Hinterlassen Sie unten einen Kommentar und viel Spaß beim Coden! 
-
-![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow

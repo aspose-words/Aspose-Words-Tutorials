@@ -39,8 +39,6 @@ Không cần cấu hình Maven hay Gradle nào thêm cho bản demo; chỉ cần
 
 ---
 
-![create blank word document with shadow example](image-placeholder.png){: .center alt="ví dụ tài liệu Word trống có bóng"}
-
 ## Tạo tài liệu Word trống – Khởi tạo Document
 
 Bước đầu tiên là tạo một tệp Word mới, hoàn toàn trống. Hãy nghĩ đây là một bức tranh trắng, nơi bạn có thể vẽ các hình dạng, bảng hoặc văn bản sau này.

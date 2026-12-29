@@ -173,8 +173,6 @@ Seguendo queste linee guida garantisci che ogni volta che **come inserire un con
 
 L'esecuzione del programma completo non stampa nulla sulla console, ma il `output.docx` generato appare così:
 
-![Word document showing a content control with placeholder text](images/content-control-placeholder.png "Screenshot showing how to insert content control in a Word document")
-
 *Testo alternativo dell'immagine:* **Screenshot che mostra come inserire un controllo contenuto in un documento Word** (contiene la parola chiave principale).
 
 Il segnaposto “Enter text here” appare in grigio chiaro. Cliccando all'interno della casella è possibile digitare contenuti reali, dimostrando che il controllo contenuto è funzionale.

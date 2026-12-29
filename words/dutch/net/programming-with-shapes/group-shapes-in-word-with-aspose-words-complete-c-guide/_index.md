@@ -201,8 +201,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Hieronder staat een mock‑up van hoe de gegroepeerde vormen eruitzien in het Word‑bestand.  
 
-![Screenshot of grouped shapes in a Word document created with Aspose.Words](grouped_shapes_placeholder.png "group shapes in word")
-
 *De alt‑tekst van de afbeelding bevat het primaire zoekwoord voor toegankelijkheid en SEO.*
 
 ---

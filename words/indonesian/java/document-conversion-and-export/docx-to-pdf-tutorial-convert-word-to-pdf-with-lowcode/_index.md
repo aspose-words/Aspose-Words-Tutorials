@@ -38,8 +38,6 @@ Jika ada yang terdengar tidak familiar, jangan khawatir—setiap prasyarat dijel
 
 ---
 
-![alur konversi tutorial docx ke pdf](image-placeholder.png "Diagram yang menggambarkan tutorial docx ke pdf menggunakan LowCode")
-
 ## tutorial docx ke pdf – Langkah 1: Tentukan jalur file
 
 Hal pertama yang harus Anda lakukan adalah memberi tahu konverter di mana menemukan DOCX sumber dan ke mana menaruh PDF yang dihasilkan. Menulis jalur secara hard‑code berfungsi untuk demo cepat, tetapi dalam proyek nyata Anda mungkin akan membacanya dari file konfigurasi atau formulir UI.

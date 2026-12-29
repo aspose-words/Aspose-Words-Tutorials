@@ -168,8 +168,6 @@ public class SignWord {
 
 **Várt kimenet:** A futtatás után a `SignedXAdES.docx` egy látható aláírás sort tartalmaz (ha a dokumentum aláíráshelyőrzőt tartalmaz) és egy beágyazott XAdES‑EPES aláírás részt. A fájl megnyitása a Microsoft Wordben egy **digital signature word** sávot mutat, amely jelzi az aláíró nevét és a tanúsítvány állapotát.
 
-![digitális aláírás word példa](placeholder-image.png){.align-center alt="digitális aláírás word példa"}
-
 ## Gyakori kérdések és hibaelhárítás
 
 | Kérdés | Válasz |

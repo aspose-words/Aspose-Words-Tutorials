@@ -82,8 +82,6 @@ Java 애플리케이션에서 **Word를 PDF로 저장**해야 하는데 어떤 �
 
 > **Pro tip:** 라이선스가 없으시다면 Aspose에서 제공하는 30일 무료 체험판을 사용하면 개발 및 테스트에 충분합니다.
 
-![Diagram showing the flow of saving a Word document as a PDF using Aspose.Words – the primary keyword appears in the alt text](image-placeholder.png "Aspose.Words를 사용해 Word 문서를 PDF로 저장하는 흐름 예시")
-
 ## Save Word as PDF – Step‑by‑Step Java Implementation
 
 아래는 완전한 실행 가능한 프로그램입니다. 각 줄마다 왜 해당 코드를 쓰는지 설명이 달려 있어 *무엇을* 하는지뿐 아니라 *왜* 하는지도 알 수 있습니다.

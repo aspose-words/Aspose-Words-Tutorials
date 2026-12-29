@@ -38,8 +38,6 @@ url: /th/java/document-conversion-and-export/docx-to-pdf-tutorial-convert-word-t
 
 ---
 
-![ขั้นตอนการแปลง docx เป็น pdf](image-placeholder.png "แผนภาพแสดงขั้นตอนการแปลง docx เป็น pdf ด้วย LowCode")
-
 ## docx to pdf tutorial – Step 1: Define file paths
 
 สิ่งแรกที่คุณต้องทำคือบอกให้ตัวแปลงรู้ว่าต้องหาไฟล์ DOCX ต้นฉบับจากที่ไหนและจะวางไฟล์ PDF ที่ได้ไว้ที่ไหน การกำหนดเส้นทางแบบฮาร์ดโค้ดอาจใช้ได้สำหรับการสาธิตอย่างรวดเร็ว แต่ในโครงการจริงคุณอาจอ่านค่าจากไฟล์ config หรือฟอร์ม UI

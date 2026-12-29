@@ -198,8 +198,6 @@ A `TxtSaveOptions` tervezés szerint eltávolítja a nem szöveges elemeket. Ha 
 
 ## Vizuális áttekintés
 
-![mentés egyszerű szövegként munkafolyamat diagram](placeholder.png){alt="mentés egyszerű szövegként munkafolyamat diagram, amely bemutatja a betöltés, beállítási opciók és mentés lépéseit"}
-
 ## Következtetés
 
 Most már tudod, hogyan **save as plain text**, miközben **convert docx to txt**-t végzel, és minden egyenletet érintetlenül hagysz. A kulcs a `TxtSaveOptions` `OfficeMathExportMode.UNICODE`-ra való beállítása volt, amely lehetővé teszi a **export word equations** tiszta, kereshető formátumban. Ezzel az alapokkal könnyedén **save word as txt**-t hajthatsz végre, mappákat kötegelt módon feldolgozhatsz, vagy finomhangolhatod az export módot különböző környezetekhez.

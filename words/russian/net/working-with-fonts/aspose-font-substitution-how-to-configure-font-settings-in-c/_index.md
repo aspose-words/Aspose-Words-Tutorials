@@ -224,5 +224,3 @@ loadOptions.FontSettings.SubstitutionSettings.DefaultFontSubstitution = false;
 Удачной разработки, и пусть ваши документы всегда отображаются правильным шрифтом!  
 
 ---  
-
-![Диаграмма, показывающая загрузку документа Aspose.Words, вызов FontSettings, срабатывание callback предупреждений и вывод информации о замене шрифтов](image-placeholder.png "рабочий процесс замены шрифтов Aspose")

@@ -184,8 +184,6 @@ Dessa idéer knyter tillbaka till de sekundära nyckelorden **convert word to ma
 
 ---
 
-![save docx as markdown example](image-placeholder.png "Illustration av ett Word‑dokument som konverteras till Markdown")
-
 *Bildtext: exempel på att spara docx som markdown – visuell representation av konverteringsprocessen.*
 
 ## Slutsats

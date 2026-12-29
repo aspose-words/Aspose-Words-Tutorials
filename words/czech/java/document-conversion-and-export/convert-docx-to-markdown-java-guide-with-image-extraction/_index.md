@@ -201,8 +201,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 
 Tato malá změna vám umožní **převést obrázky z Word markdown** bez úpravy vygenerovaného markdown – ideální pro CI pipeline, kde je struktura složek pevně daná.
 
-![příklad převodu docx na markdown](placeholder-image.png "příklad převodu docx na markdown")
-
 [příklad převodu docx na markdown](placeholder-image.png "příklad převodu docx na markdown")
 
 [Obrázek 1](markdown-resources/img_0.png)

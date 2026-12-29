@@ -185,8 +185,6 @@ if __name__ == "__main__":
 
 Uruchomienie tego skryptu generuje `shadow_rectangle.pdf`, który wygląda tak:
 
-![Diagram wygenerowanego PDF pokazujący kształt prostokąta po zapisaniu dokumentu jako pdf](placeholder-image.png)
-
 *PDF zawiera jedną stronę z czarnym prostokątem z cieniem, wyśrodkowanym w dokumencie.*
 
 ## Częste pytania i przypadki brzegowe

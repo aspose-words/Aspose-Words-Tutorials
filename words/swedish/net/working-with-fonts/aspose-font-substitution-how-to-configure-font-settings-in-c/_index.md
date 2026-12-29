@@ -225,5 +225,3 @@ Med detta mönster kan du logga saknade teckensnitt för efterlevnad, varna anv�
 Lycka till med kodningen, och må dina dokument alltid renderas med rätt teckensnitt!  
 
 ---  
-
-![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")

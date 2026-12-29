@@ -197,8 +197,6 @@ Oczywiście. Umieść logikę ładowania i zapisu wewnątrz pętli `File[] files
 
 ## Przegląd wizualny
 
-![save as plain text workflow diagram](placeholder.png){alt="przegląd przepływu zapisu jako zwykły tekst pokazujący kroki ładowania, konfigurowania opcji i zapisu"}
-
 Diagram ilustruje trzyetapowy potok, który właśnie zakodowaliśmy: Load → Configure → Save.
 
 ## Zakończenie

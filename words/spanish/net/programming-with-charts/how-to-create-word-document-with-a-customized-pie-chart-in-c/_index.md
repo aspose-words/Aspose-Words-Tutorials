@@ -137,8 +137,6 @@ Una vez que el gráfico está completamente configurado, puedes **generar un arc
 
 Cuando abras `CustomPieChart.docx`, verás un gráfico circular con cuatro porciones, cada una etiquetada fuera de la porción, conectada por líneas guía y mostrando tanto el valor como el porcentaje.
 
-![Captura de pantalla de un documento Word que contiene un gráfico circular personalizado creado con C#](image-placeholder.png)
-
 *La imagen muestra el resultado final del tutorial **create word document**.*
 
 ## Variaciones comunes y casos límite

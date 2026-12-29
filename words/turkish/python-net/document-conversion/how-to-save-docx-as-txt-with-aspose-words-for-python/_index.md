@@ -153,8 +153,6 @@ if __name__ == "__main__":
 
 Bu betiği çalıştırdığınızda, orijinal belgenin metnini ve denklemlerin LaTeX temsillerini içeren bir `.txt` dosyası elde edersiniz; böylece **docx'i txt'ye dönüştürme** hedefi gerçekleşir.
 
-![Screenshot of save docx as txt code snippet in Python](placeholder-image.png){: .img-fluid alt="Python'da docx'i txt olarak kaydetme kod snippet'inin ekran görüntüsü"}
-
 ## Sonuç
 
 Artık Aspose.Words for Python kullanarak **docx dosyasını txt olarak kaydetmeyi**, **word'ü düz metne dönüştürmeyi** ve gerektiğinde **denklemleri LaTeX'e dışa aktarmayı** biliyorsunuz. Tam örnek, matematiksel içeriği koruyarak Word belgelerini düz metin dosyalarına dönüştürmek için önerilen yaklaşımı göstermektedir.

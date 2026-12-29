@@ -168,8 +168,6 @@ public class SignWord {
 
 **Očekávaný výstup:** Po spuštění `SignedXAdES.docx` obsahuje viditelnou řádku podpisu (pokud dokument obsahuje místo pro podpis) a vloženou část podpisu XAdES‑EPES. Otevření souboru v Microsoft Word zobrazí banner **digital signature word**, který uvádí jméno podepisujícího a stav certifikátu.
 
-![příklad digitálního podpisu word](placeholder-image.png){.align-center alt="příklad digitálního podpisu word"}
-
 ## Časté otázky a řešení problémů
 
 | Otázka | Odpověď |

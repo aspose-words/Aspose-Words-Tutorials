@@ -278,8 +278,6 @@ Bước tiếp theo? Hãy thử nối chuyển đổi này vào một task Gradl
 
 Chúc lập trình vui vẻ, và hy vọng tài liệu của bạn luôn di động và được hiển thị đẹp mắt!  
 
-![embed images as base64 example](placeholder-image.png)
-
 ---
 
 **Last Updated:** 2026-12-05  

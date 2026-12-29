@@ -135,8 +135,6 @@ Miután a diagram teljesen be van állítva, **generálhatsz word fájlt** a `Do
 
 Amikor megnyitod a `CustomPieChart.docx` fájlt, egy négy szeletből álló kördiagramot látsz, ahol minden szelet címkéje a szelet kívül van, vezetővonalakkal összekötve, és mind az értéket, mind a százalékot megjelenítve.
 
-![Képernyőkép egy Word dokumentumról, amely testreszabott kördiagramot tartalmaz, C#-ban létrehozva](image-placeholder.png)
-
 *A kép a **word dokumentum létrehozása** bemutató végső eredményét mutatja.*
 
 ## Gyakori variációk és szélhelyzetek

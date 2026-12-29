@@ -46,8 +46,6 @@ Word ドキュメントから手動でコピー＆ペーストせずに **markdo
 
 これでコードを書き始められます。
 
-![DOCX → Aspose.Words → Markdown のフロー図 (how to export markdown)](image-placeholder.png "markdown エクスポート フロー図")
-
 *画像の代替テキスト: markdown エクスポート フロー図*
 
 ## ステップ 1 – ソース Word ドキュメントの読み込み  

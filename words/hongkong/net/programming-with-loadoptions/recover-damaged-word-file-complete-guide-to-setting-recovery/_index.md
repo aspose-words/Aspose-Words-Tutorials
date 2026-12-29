@@ -246,8 +246,6 @@ A: 結合 `RecoveryMode.Fast`，再於載入後使用過濾器移除 `NodeType.S
 
 ---
 
-![復原損壞的 word 檔案示意圖](image-placeholder.png "復原損壞的 word 檔案 – 視覺概覽")
-
 ---
 
 ## 接下來該學什麼？

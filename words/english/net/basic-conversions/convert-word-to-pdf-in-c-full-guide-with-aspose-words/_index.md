@@ -61,8 +61,6 @@ That’s it—no additional binaries, no COM interop, just a clean NuGet referen
 
 ---
 
-![convert word to pdf using Aspose.Words in C#](image-placeholder.png "convert word to pdf using Aspose.Words in C#")
-
 ---
 
 ## Step‑by‑Step Implementation

@@ -171,8 +171,6 @@ Dodržování těchto pokynů zaručuje, že pokaždé, když **how to insert co
 
 Spuštění celého programu nevytiskne žádný výstup do konzole, ale vygenerovaný `output.docx` vypadá takto:
 
-![Word dokument zobrazující content control s placeholder text](images/content-control-placeholder.png "Snímek obrazovky ukazující, jak vložit content control do dokumentu Word")
-
 *Text alternativy obrázku:* **Snímek obrazovky ukazující, jak vložit content control do dokumentu Word** (obsahuje hlavní klíčové slovo).
 
 Placeholder „Enter text here“ se zobrazí světle šedě. Kliknutím do pole můžete zadat skutečný obsah, což dokazuje, že content control funguje.

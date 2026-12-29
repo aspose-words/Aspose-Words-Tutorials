@@ -39,8 +39,6 @@ url: /ru/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 
 ---
 
-![create blank word document with shadow example](image-placeholder.png){: .center alt="пример создания пустого Word‑документа с тенью"}
-
 ## Создание пустого Word – инициализация Document
 
 Первый шаг – создать совершенно новый, пустой Word‑файл. Представьте его как чистый холст, на котором позже можно будет рисовать формы, таблицы или текст.

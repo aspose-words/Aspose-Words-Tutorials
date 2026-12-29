@@ -141,8 +141,6 @@ public class GroupedRectanglesDemo {
 
 当你在 Microsoft Word 中打开 `GroupShape.docx` 时，会看到两个并排的矩形，都被锁定在一个浅灰色框内。选中灰色框会一次性高亮两个矩形——这证明 **how to group shapes** 确实有效。
 
-![Word 文档中的分组矩形](placeholder-image.png){: .center-image alt="插入矩形形状示例，展示在 Java 生成的 DOCX 文件中分组的两个矩形"}
-
 *图片 alt 文本（SEO）：* **插入矩形形状示例，展示在 Java 生成的 DOCX 文件中分组的两个矩形**。
 
 ## 预期输出

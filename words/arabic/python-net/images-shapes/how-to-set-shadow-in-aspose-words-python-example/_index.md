@@ -56,8 +56,6 @@ url: /ar/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 
 ---
 
-![How to set shadow on a shape using Aspose.Words](image-placeholder.png){alt="كيفية تعيين الظل على شكل باستخدام Aspose.Words"}
-
 ## المتطلبات المسبقة
 
 قبل أن نبدأ، تأكد من وجود ما يلي:

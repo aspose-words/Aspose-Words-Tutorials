@@ -58,8 +58,6 @@ Dalam tutorial ini kami akan membahas contoh lengkap yang dapat dijalankan yang 
 
 ---
 
-![Cara mengatur bayangan pada bentuk menggunakan Aspose.Words](image-placeholder.png){alt="Cara mengatur bayangan pada bentuk menggunakan Aspose.Words"}
-
 ## Prerequisites
 
 Sebelum kita mulai, pastikan Anda memiliki:

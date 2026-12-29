@@ -261,8 +261,6 @@ Gotowy na kolejne wyzwanie? Spróbuj dodać własne metadane, osadzić czcionki 
 
 Masz pytania dotyczące zgodności z PDF/UA, licencjonowania lub obsługi innych elementów Worda? Zostaw komentarz lub sprawdź oficjalną dokumentację Aspose — znajdziesz tam mnóstwo przykładów do przestudiowania. Szczęśliwego kodowania i przyjemnego tworzenia dostępnych PDF‑ów! 
 
-![zapisz dokument jako pdf przy użyciu Aspose.Words Java – przykład dostępnego PDF](placeholder-image.png "zapisz dokument jako pdf przy użyciu Aspose.Words Java – przykład dostępnego PDF")
-
 ## Powiązane samouczki
 
 - [Jak zapisać dokument jako pdf przy użyciu Aspose.Words dla Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

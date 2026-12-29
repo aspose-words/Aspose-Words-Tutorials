@@ -59,8 +59,6 @@ V tomto průvodci projdeme přesné kroky k **povolení režimu obnovy**, načte
 
 To je vše. Žádné další nástroje, žádné ruční manipulace s XML. Pouze několik řádků C#.
 
-![enable recovery mode in Aspose.Words](image-url-placeholder.png)
-
 *Image alt text: povolení režimu obnovy v Aspose.Words*
 
 ## Krok 1: Instalace Aspose.Words a nastavení projektu

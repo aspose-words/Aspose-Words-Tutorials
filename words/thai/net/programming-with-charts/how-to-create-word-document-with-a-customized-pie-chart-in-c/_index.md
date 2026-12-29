@@ -135,8 +135,6 @@ class Program
 
 เมื่อคุณเปิด `CustomPieChart.docx`, คุณจะเห็นแผนภูมิวงกลมที่มีสี่ส่วน, แต่ละส่วนมีป้ายอยู่ด้านนอก, เชื่อมด้วยเส้นนำ, และแสดงทั้งค่าและเปอร์เซ็นต์
 
-![Screenshot of a Word document that contains a customized pie chart created with C#](image-placeholder.png)
-
 *ภาพนี้แสดงผลลัพธ์สุดท้ายของบทแนะนำ **create word document***  
 
 ## Common variations and edge cases

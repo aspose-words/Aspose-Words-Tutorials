@@ -57,8 +57,6 @@ url: /zh-hant/net/programming-with-loadoptions/enable-recovery-mode-recover-corr
 
 就這些。無需額外工具，也不需要手動編輯 XML。只要幾行 C# 程式碼。
 
-![啟用 Aspose.Words 復原模式](image-url-placeholder.png)
-
 *圖片說明：啟用 Aspose.Words 復原模式*
 
 ## 步驟 1：安裝 Aspose.Words 並建立專案

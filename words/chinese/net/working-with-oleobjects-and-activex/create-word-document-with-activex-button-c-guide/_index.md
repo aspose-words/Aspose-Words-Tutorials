@@ -167,7 +167,6 @@ doc.Save(outputPath);
 在 Microsoft Word（仅限 Windows）中打开生成的文件。你应该会看到一个标有 “Click Me” 的可点击按钮。点击后会触发 CommandButton 的默认动作——除非你附加 VBA 代码，否则不会有实际行为，但控件已完全可用。
 
 > **Expected output:** 一个包含单页的 .docx 文件，按钮居中于插入点，尺寸为 120 × 30 pt，标题为 “Click Me”。  
-> ![ActiveX button inserted into a Word document](placeholder-image.png)  
 > *Image alt text:* **ActiveX button inserted into a Word document using C#** (matches `og_image_alt`).
 
 ---

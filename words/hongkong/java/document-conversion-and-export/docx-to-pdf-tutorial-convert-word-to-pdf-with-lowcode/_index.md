@@ -37,8 +37,6 @@ url: /zh-hant/java/document-conversion-and-export/docx-to-pdf-tutorial-convert-w
 
 ---
 
-![docx to pdf tutorial conversion flow](image-placeholder.png "Diagram illustrating a docx to pdf tutorial using LowCode")
-
 ## docx to pdf 教學 – 步驟 1：定義檔案路徑
 
 首先，你必須告訴轉換器來源 DOCX 的位置以及要將產生的 PDF 放在哪裡。硬編碼路徑對於快速示範尚可，但在實際專案中，你可能會從設定檔或 UI 表單讀取這些路徑。

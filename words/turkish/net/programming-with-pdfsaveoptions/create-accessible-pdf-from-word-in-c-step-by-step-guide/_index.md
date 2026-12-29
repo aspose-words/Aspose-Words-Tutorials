@@ -252,5 +252,3 @@ Sırada ne var? PDF'ye **metadata** (başlık, yazar, dil) eklemeyi deneyin veya
 If you found this guide helpful, give it a share, drop a comment with your own tips, or explore the other Aspose.Words tutorials on **saving Word as PDF**, **PDF/UA validation**, and **document automation**. Happy coding, and enjoy building truly accessible documents!  
 
 Bu kılavuzu faydalı bulduysanız, paylaşın, kendi ipuçlarınızı yorum olarak bırakın veya **saving Word as PDF**, **PDF/UA validation** ve **document automation** konularındaki diğer Aspose.Words öğreticilerine göz atın. Kodlamaktan keyif alın ve gerçekten erişilebilir belgeler oluşturmaktan zevk alın!  
-
-![Erişilebilir pdf örneği](image-placeholder.png "Erişilebilir pdf örneği")

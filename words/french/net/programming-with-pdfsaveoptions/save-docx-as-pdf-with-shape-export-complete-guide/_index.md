@@ -166,8 +166,6 @@ Ouvrez le PDF résultant et vérifiez que toutes les formes conservent leurs pos
 
 Voici une capture d'écran schématique (espace réservé) montrant le avant/après d'un document avec une zone de texte flottante.
 
-![exemple de sauvegarde docx en pdf avec formes flottantes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *L'image illustre comment la forme reste exactement à l'endroit où elle était dans le fichier Word original après la conversion.*
 
 ---

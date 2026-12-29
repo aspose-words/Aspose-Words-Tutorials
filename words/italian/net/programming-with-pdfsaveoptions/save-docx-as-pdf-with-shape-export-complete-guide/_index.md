@@ -148,8 +148,6 @@ Apri il PDF risultante e verifica che tutte le forme mantengano le loro posizion
 
 ## Riferimento visivo
 
-![esempio di salvataggio docx come pdf con forme fluttuanti](image-placeholder.png "esempio di salvataggio docx come pdf con forme fluttuanti")
-
 *L'immagine illustra come la forma rimanga esattamente dove era nel file Word originale dopo la conversione.*
 
 ## Conclusione

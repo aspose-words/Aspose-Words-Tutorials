@@ -181,8 +181,6 @@ if __name__ == "__main__":
 
 运行此脚本会生成 `shadow_rectangle.pdf`，效果如下：
 
-![生成的 PDF 示例图，显示保存文档为 PDF 后的矩形形状](placeholder-image.png)
-
 *该 PDF 包含单页，页面中心有一个带黑色阴影的矩形。*
 
 ## 常见问题与边缘情况

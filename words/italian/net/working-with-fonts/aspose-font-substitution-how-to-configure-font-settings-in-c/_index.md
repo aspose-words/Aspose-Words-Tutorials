@@ -224,5 +224,3 @@ Con questo modello puoi registrare i font mancanti per la conformità, avvisare 
 Buona programmazione, e che i tuoi documenti vengano sempre visualizzati con il carattere corretto!  
 
 ---  
-
-![Diagramma che mostra Aspose.Words caricare un documento, invocare FontSettings, attivare un callback di avviso e visualizzare le informazioni di sostituzione](image-placeholder.png "flusso di lavoro della sostituzione dei font Aspose")

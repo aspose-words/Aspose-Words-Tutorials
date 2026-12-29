@@ -219,4 +219,4 @@ $$
 
 动手试一试，微调选项，让你的 Markdown 文档和原始 Word 文件一样精致。有什么问题或特殊情况，欢迎留言——祝编码愉快！
 
-![如何嵌入图片示例](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

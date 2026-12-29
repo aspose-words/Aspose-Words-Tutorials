@@ -50,8 +50,6 @@ url: /th/java/document-conversion-and-export/how-to-export-markdown-from-word-us
 
 ตอนนี้เราก็พร้อมเขียนโค้ดแล้ว
 
-![Diagram showing the flow from DOCX → Aspose.Words → Markdown (how to export markdown)](image-placeholder.png "how to export markdown flow diagram")
-
 *ข้อความแทนรูป: แผนภาพการส่งออก markdown*
 
 ## ขั้นตอนที่ 1 – โหลดเอกสาร Word ต้นฉบับ  

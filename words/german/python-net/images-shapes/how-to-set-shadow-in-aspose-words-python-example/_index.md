@@ -58,8 +58,6 @@ In diesem Tutorial führen wir Sie durch ein vollständiges, ausführbares Beisp
 
 ---
 
-![Wie man mit Aspose.Words einen Schatten auf einer Form setzt](image-placeholder.png){alt="Wie man mit Aspose.Words einen Schatten auf einer Form setzt"}
-
 ## Voraussetzungen
 
 Bevor wir starten, stellen Sie sicher, dass Sie Folgendes haben:

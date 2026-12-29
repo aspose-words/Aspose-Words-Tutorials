@@ -204,8 +204,6 @@ Essa pequena mudança permite que você **convert word markdown images** sem toc
 
 ---
 
-![exemplo de conversão de docx para markdown](placeholder-image.png "exemplo de conversão de docx para markdown")
-
 [exemplo de conversão de docx para markdown](placeholder-image.png "exemplo de conversão de docx para markdown")
 
 [Imagem 1](markdown-resources/img_0.png)

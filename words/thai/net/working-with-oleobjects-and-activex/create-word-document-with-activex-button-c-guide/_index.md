@@ -169,7 +169,6 @@ doc.Save(outputPath);
 เปิดไฟล์ที่ได้ใน Microsoft Word (เฉพาะ Windows) คุณควรเห็นปุ่มที่คลิกได้ชื่อ “Click Me” การคลิกจะเรียก Action เริ่มต้นของ CommandButton—จะไม่มีอะไรเกิดขึ้นหากคุณไม่ได้แนบโค้ด VBA, แต่คอนโทรลทำงานเต็มที่
 
 > **ผลลัพธ์ที่คาดหวัง:** ไฟล์ .docx หนึ่งหน้า มีปุ่มอยู่กึ่งกลางตำแหน่งแทรก ขนาด 120 × 30 pt มีคำบรรยาย “Click Me”.  
-> ![ActiveX button inserted into a Word document](placeholder-image.png)  
 > *ข้อความแทนภาพ:* **ActiveX button inserted into a Word document using C#** (matches `og_image_alt`).
 
 ---

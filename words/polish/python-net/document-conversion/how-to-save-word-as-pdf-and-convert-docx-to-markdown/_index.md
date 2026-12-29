@@ -45,8 +45,6 @@ Jeśli potrzebujesz **zapisać Word jako PDF** jednocześnie konwertując ten sa
 
 Przewodnik przechodzi przez wszystkie wymagane importy, konfigurację opcji i wywołanie zapisu, dzięki czemu możesz skopiować‑wkleić działający skrypt do swojego projektu już dziś.
 
-![Diagram ilustrujący, jak zapisać Word jako PDF przy użyciu Aspose.Words w Pythonie](image-placeholder.png "Diagram przedstawiający przepływ zapisywania Word jako PDF")
-
 ## Wymagania wstępne
 
 Zanim rozpoczniesz, upewnij się, że masz:

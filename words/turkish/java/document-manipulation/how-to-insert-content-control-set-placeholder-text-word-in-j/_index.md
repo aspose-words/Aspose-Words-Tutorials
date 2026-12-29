@@ -171,8 +171,6 @@ Bu yönergeleri izlemek, her **how to insert content control** yaptığınızda 
 
 Tam programı çalıştırmak konsola hiçbir çıktı vermez, ancak oluşturulan `output.docx` şu şekilde görünür:
 
-![Yer tutucu metin içeren bir içerik denetimi gösteren Word belgesi](images/content-control-placeholder.png "Word belgesinde içerik denetimi ekleme gösteren ekran görüntüsü")
-
 *Görsel alt metni:* **Word belgesinde içerik denetimi ekleme gösteren ekran görüntüsü** (birincil anahtar kelimeyi içerir).
 
 Yer tutucu “Enter text here” açık gri renkte görünür. Kutunun içine tıklamak gerçek içerik yazmanıza izin verir ve içerik denetiminin işlevsel olduğunu gösterir.

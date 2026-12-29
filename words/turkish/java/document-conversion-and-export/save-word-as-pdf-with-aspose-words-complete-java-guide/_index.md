@@ -84,8 +84,6 @@ Harici hizmetler yok, karmaşık hileler yok—herhangi bir Maven ya da Gradle p
 
 > **Pro ipucu:** Lisansınız yoksa, Aspose geliştirme ve test için mükemmel çalışan 30‑günlük ücretsiz deneme sunar.
 
-![Aspose.Words kullanarak bir Word belgesini PDF olarak kaydetme akışını gösteren diyagram – anahtar kelime alt metinde görünüyor](image-placeholder.png "Aspose.Words kullanarak word'ü pdf olarak kaydetme örneği")
-
 ## Word'ü PDF Olarak Kaydet – Adım‑Adım Java Uygulaması
 
 Aşağıda tam ve çalıştırılabilir program yer alıyor. Her satır yorumlanmış, böylece *ne* yaptığımızı değil, *neden* yaptığımızı görebileceksiniz.

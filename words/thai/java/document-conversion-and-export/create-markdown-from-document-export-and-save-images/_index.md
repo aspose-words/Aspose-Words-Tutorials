@@ -251,7 +251,6 @@ class Program
 
 เปิด `ExportedDoc.md` – การอ้างอิงรูปภาพจะชี้ไปที่ `md-resources/sample-image.png` และรูปจะปรากฏอย่างถูกต้องในโปรแกรมดู Markdown ใด ๆ
 
-![สร้าง markdown จากตัวอย่างเอกสาร](placeholder.png "สร้าง markdown จากตัวอย่างเอกสาร")
 [สร้าง markdown จากตัวอย่างเอกสาร](placeholder.png "สร้าง markdown จากตัวอย่างเอกสาร")
 
 ## ตัวแปรที่พบบ่อย

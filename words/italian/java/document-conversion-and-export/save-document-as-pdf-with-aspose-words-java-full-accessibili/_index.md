@@ -259,8 +259,6 @@ Pronto per la prossima sfida? Prova ad aggiungere metadati personalizzati, incor
 
 Hai domande sulla conformità PDF/UA, licenze o sulla gestione di altri elementi Word? Lascia un commento o consulta la documentazione ufficiale di Aspose — c'è una ricchezza di esempi da esplorare. Buon coding e divertiti a creare PDF accessibili! 
 
-![salva documento come pdf usando Aspose.Words Java – esempio di PDF accessibile](placeholder-image.png "salva documento come pdf usando Aspose.Words Java – esempio di PDF accessibile")
-
 ## Tutorial correlati
 
 - [Come salvare documento come pdf con Aspose.Words per Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

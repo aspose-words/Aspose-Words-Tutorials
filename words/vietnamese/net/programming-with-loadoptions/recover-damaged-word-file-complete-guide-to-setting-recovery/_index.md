@@ -250,8 +250,6 @@ Hãy thoải mái tùy chỉnh mẫu, thêm logging, hoặc gói logic thành m�
 
 ---
 
-![Minh họa khôi phục tệp Word bị hỏng](image-placeholder.png "Recover damaged word file – visual overview")
-
 ---
 
 ## Bạn Nên Học Gì Tiếp Theo?

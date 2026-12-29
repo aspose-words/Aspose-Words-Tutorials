@@ -57,8 +57,6 @@ url: /zh/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted
 
 就这些。无需额外工具，也不需要手动编辑 XML。只需几行 C# 代码。
 
-![在 Aspose.Words 中启用恢复模式](image-url-placeholder.png)
-
 *图片替代文字：在 Aspose.Words 中启用恢复模式*
 
 ## 步骤 1：安装 Aspose.Words 并设置项目

@@ -42,8 +42,6 @@ Non è necessaria alcuna esperienza pregressa con Aspose.Words—basta una conos
 
 ---
 
-![Diagramma di avvisi di carattere](placeholder-image.png "Diagramma di avvisi di carattere")
-
 *Testo alternativo: diagramma di avvisi di carattere che mostra il flusso dell'evento quando un carattere mancante viene sostituito.*
 
 ## Passo 1: Configura LoadOptions e abilita gli avvisi di carattere

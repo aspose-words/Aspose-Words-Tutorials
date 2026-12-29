@@ -235,5 +235,3 @@ We hebben alles behandeld wat je nodig hebt om **docx als txt op te slaan** terw
 Klaar voor de volgende uitdaging? Probeer deze workflow te combineren met een markdown‑generator om een volledig `.md`‑bestand te produceren dat zowel tekst als LaTeX bevat—perfect voor Git‑gebaseerde documentatie of static‑site generators. Of verken Aspose’s `PdfSaveOptions` om een PDF‑versie naast het platte‑tekstbestand te krijgen.
 
 Als je ergens tegenaan loopt, laat dan een reactie achter. Veel plezier met coderen, en geniet van de eenvoud om Word‑vergelijkingen om te zetten in nette LaTeX!
-
-![Illustratie van het opslaan van een DOCX als TXT met LaTeX‑vergelijkingen](placeholder-image.png "voorbeeld van docx opslaan als txt")

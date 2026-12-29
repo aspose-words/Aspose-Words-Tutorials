@@ -198,8 +198,6 @@ Chắc chắn rồi. Đặt logic tải và lưu vào trong vòng lặp `File[] 
 
 ## Tổng quan trực quan
 
-![lưu dưới dạng văn bản thuần quy trình](placeholder.png){alt="quy trình lưu dưới dạng văn bản thuần hiển thị các bước tải, cấu hình tùy chọn và lưu"}
-
 Sơ đồ minh họa ba bước pipeline mà chúng ta vừa viết mã: Tải → Cấu hình → Lưu.
 
 ## Kết luận

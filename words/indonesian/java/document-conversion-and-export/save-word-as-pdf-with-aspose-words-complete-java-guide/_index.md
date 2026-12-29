@@ -84,8 +84,6 @@ Tanpa layanan eksternal, tanpa trik tersembunyi—hanya kode Java biasa yang dap
 
 > **Pro tip:** Jika Anda tidak memiliki lisensi, Aspose menawarkan percobaan gratis selama 30 hari yang berfungsi sempurna untuk pengembangan dan pengujian.
 
-![Diagram yang menunjukkan alur menyimpan dokumen Word sebagai PDF menggunakan Aspose.Words – kata kunci utama muncul dalam teks alt](image-placeholder.png "contoh menyimpan word sebagai pdf menggunakan Aspose.Words")
-
 ## Simpan Word sebagai PDF – Implementasi Java Langkah‑per‑Langkah
 
 Berikut adalah program lengkap yang dapat dijalankan. Setiap baris diberi komentar sehingga Anda dapat melihat *mengapa* kami melakukan apa yang kami lakukan, bukan hanya *apa* yang kami lakukan.

@@ -38,8 +38,6 @@ url: /zh/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-
 
 ---
 
-![启用字体警告示意图](placeholder-image.png "启用字体警告示意图")
-
 *Alt text: 启用字体警告示意图，展示缺失字体被替换时的事件流。*
 
 ## 步骤 1：设置 LoadOptions 并启用字体警告

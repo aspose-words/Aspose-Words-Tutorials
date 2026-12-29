@@ -276,8 +276,6 @@ Další kroky? Zkuste propojit tuto konverzi do úlohy Gradle, nebo nasadit vyge
 
 Šťastné programování a ať je vaše dokumentace vždy přenosná a krásně vykreslená!  
 
-![embed images as base64 example](placeholder-image.png)
-
 ---
 
 **Poslední aktualizace:** 2026-12-05  

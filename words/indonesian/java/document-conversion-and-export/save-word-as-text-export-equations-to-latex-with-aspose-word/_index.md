@@ -29,8 +29,6 @@ Perlu **menyimpan Word sebagai teks** sambil mempertahankan rumus matematika yan
 
 Bayangkan Anda memiliki makalah penelitian dalam `input.docx` yang penuh dengan objek Office Math, dan Anda ingin menghasilkan `equations.txt` di mana setiap persamaan direpresentasikan sebagai LaTeX. Tutorial ini menunjukkan cara **mengonversi docx ke txt**, **mengonversi persamaan ke LaTeX**, dan akhirnya **menyimpan word sebagai teks** dalam tiga langkah singkat.
 
-![Diagram yang menunjukkan alur konversi dari DOCX ke TXT dengan persamaan LaTeX](image-placeholder.png "alur kerja simpan word sebagai teks")
-
 ## Apa yang Akan Anda Pelajari
 
 - Cara memuat file DOCX yang berisi objek Office Math.  

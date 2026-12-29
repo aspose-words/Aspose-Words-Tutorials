@@ -225,8 +225,6 @@ public class WordToMarkdownDemo {
 
 Futtasd, nyisd meg a `TableExport.md`‑t, és láthatod, hogy a táblázatok HTML‑ként jelennek meg a Markdown‑ban. Ha tisztán Markdown‑táblázatokat szeretnél, cseréld a `MarkdownExportAsHtml.TABLES`‑t `MarkdownExportAsHtml.NONE`‑ra – ez a **export tables markdown** kapcsoló.
 
-![Word mentése Markdown formátumba HTML táblázatokkal](placeholder-image.png "Word mentése Markdown formátumba
-
 ## Mit érdemes még tanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess saját projektjeidben.

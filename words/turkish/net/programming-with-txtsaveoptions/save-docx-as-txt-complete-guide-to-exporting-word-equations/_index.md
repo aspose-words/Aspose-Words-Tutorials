@@ -234,5 +234,3 @@ Aspose.Words kullanarak **docx'i txt olarak kaydet** ve **denklemleri LaTeX'e d�
 Bir sonraki meydan okumaya hazır mısınız? Bu iş akışını bir markdown üreticisiyle zincirleyerek hem metin hem de LaTeX içeren tam bir `.md` dosyası oluşturabilirsiniz—Git‑tabanlı dokümantasyon veya statik site jeneratörleri için mükemmel. Ya da yanına bir PDF sürümü eklemek için Aspose’un `PdfSaveOptions`'ını keşfedin.
 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın. İyi kodlamalar ve Word denklemlerini temiz LaTeX'e dönüştürmenin sadeliğinin tadını çıkarın! 
-
-![DOCX'i TXT olarak kaydetme ve LaTeX denklemleri](placeholder-image.png "docx'i txt örneği")

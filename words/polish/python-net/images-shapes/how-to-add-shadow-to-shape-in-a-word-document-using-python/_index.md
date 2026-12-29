@@ -119,8 +119,6 @@ print(f"Document saved to {output_path}")
 
 Gdy otworzysz `output.docx`, zobaczysz prosty prostokąt z subtelnym szarym cieniem przesuniętym w dół‑w prawo. Przezroczystość cienia wynosząca 30 % sprawia, że kształt wydaje się unosić nad stroną.
 
-![Add shadow to shape example](placeholder-image.png){: .align-center alt="Przykład dodania cienia do kształtu w dokumencie Word utworzonym przy użyciu Pythona"}
-
 ## Pełny, gotowy do uruchomienia skrypt
 
 Połączenie wszystkich elementów daje samodzielny skrypt, który możesz skopiować, wkleić i od razu uruchomić.

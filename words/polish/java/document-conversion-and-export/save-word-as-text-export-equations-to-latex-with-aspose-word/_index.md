@@ -30,8 +30,6 @@ Potrzebujesz **zapisz Word jako tekst**, zachowując przy tym te uciążliwe for
 
 Wyobraź sobie, że masz pracę badawczą w `input.docx` pełną obiektów Office Math i chcesz otrzymać `equations.txt`, w którym każde równanie jest przedstawione jako LaTeX. Ten samouczek pokaże Ci, jak **convert docx to txt**, **convert equations to LaTeX**, a na koniec **save word as text** w trzech zwięzłych krokach.
 
-![Diagram przedstawiający przepływ konwersji z DOCX do TXT z równaniami LaTeX](image-placeholder.png "przepływ pracy zapisu Word jako tekst")
-
 ## Czego się nauczysz
 
 - Jak załadować plik DOCX zawierający obiekty Office Math.  

@@ -40,8 +40,6 @@ url: /nl/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-
 
 Als je **Word wilt opslaan als PDF** terwijl je hetzelfde DOCX‑bestand naar Markdown converteert, laat deze tutorial je een enkele, herhaalbare workflow zien. Je ziet hoe Aspose.Words for Python corrupte bronbestanden kan verwerken, vergelijkingen kan exporteren als LaTeX, en je fijne controle geeft over zwevende vormen in de PDF‑output.
 
-![Diagram dat laat zien hoe Word opslaan als PDF met Aspose.Words in Python](image-placeholder.png "Diagram dat de workflow voor Word opslaan als PDF toont")
-
 ## Vereisten
 
 * Python 3.8+ geïnstalleerd.

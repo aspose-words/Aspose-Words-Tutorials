@@ -195,8 +195,6 @@ txtSaveOptions.setOfficeMathExportMode(OfficeMathExportMode.TEXT);
 
 ## 可视化概览
 
-![save as plain text workflow diagram](placeholder.png){alt="显示加载、配置选项和保存步骤的纯文本工作流图"}
-
 该图展示了我们刚才编写的三步管道：加载 → 配置 → 保存。
 
 ## 结论

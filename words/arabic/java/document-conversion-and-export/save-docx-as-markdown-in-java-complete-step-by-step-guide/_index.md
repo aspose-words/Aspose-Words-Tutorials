@@ -37,8 +37,6 @@ We’ll also cover how to **convert word to markdown** with high‑quality LaTeX
 
 That’s it. No external services, no cloud calls. Just pure Java code you can run locally.
 
-![حفظ docx كـ markdown مخطط تدفقي](image-placeholder.png "مخطط يوضح خط أنابيب التحويل لحفظ docx كـ markdown")
-
 ## Save docx as markdown – Step‑by‑Step Overview
 
 Below is the high‑level roadmap. Each section expands on a single responsibility, making the code easy to read and maintain.

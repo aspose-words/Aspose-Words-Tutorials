@@ -67,8 +67,6 @@ Nous ajouterons également les étapes **convert docx to pdf** nécessaires pour
 
 C’est tout. Si vous avez cela, nous pouvons passer directement au cœur de la solution.
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="Diagramme du flux de création de modèle de publipostage"}
-
 ## Étape 1 : Configurer le projet et installer LowCode
 
 Tout d'abord, créez un nouveau projet console :

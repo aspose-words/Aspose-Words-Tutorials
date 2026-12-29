@@ -50,8 +50,6 @@ The tutorial also explains **how to hide shape** in a Word file, **how to insert
 
 ---
 
-![Create word document java – hidden shape preview](image-placeholder.png){.align-center width=600 alt="Create word document java – 隠しシェイプ プレビュー"}
-
 ## Create word document java – initialize document and builder
 
 The first step is to create a blank Word document and a `DocumentBuilder` that lets you add content. Initializing these objects allocates the internal structures Aspose.Words needs to track pages, paragraphs, and shapes.

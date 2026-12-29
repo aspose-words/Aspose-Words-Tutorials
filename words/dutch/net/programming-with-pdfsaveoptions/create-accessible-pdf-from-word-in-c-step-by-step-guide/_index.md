@@ -191,5 +191,3 @@ Je weet nu hoe je een **toegankelijke pdf** maakt van een Word‑bestand met Asp
 Wat is de volgende stap? Probeer **metadata** (titel, auteur, taal) aan de PDF toe te voegen, of experimenteer met **digitale handtekeningen** voor sterk gereguleerde sectoren. Dezelfde principes gelden—stel de juiste opties in, en Aspose doet het zware werk.
 
 Als je deze gids nuttig vond, deel hem, laat een reactie achter met je eigen tips, of bekijk de andere Aspose.Words‑tutorials over **saving Word as PDF**, **PDF/UA validation**, en **document automation**. Veel programmeerplezier, en geniet van het bouwen van echt toegankelijke documenten!  
-
-![Create accessible pdf example](image-placeholder.png "Create accessible pdf example")

@@ -40,8 +40,6 @@ Nie jest wymagana dodatkowa konfiguracja Maven ani Gradle dla demonstracji; po p
 
 ---
 
-![create blank word document with shadow example](image-placeholder.png){: .center alt="przykład dokumentu Word z cieniem"}
-
 ## Create blank word – Initializing the Document
 
 Pierwszym krokiem jest utworzenie zupełnie nowego, pustego pliku Word. Pomyśl o tym jak o czystym płótnie, na którym później możesz rysować kształty, tabele lub tekst.

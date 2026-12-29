@@ -213,4 +213,4 @@ Si estás listo para ir más allá, considera:
 
 Pruébalo, ajusta las opciones y haz que tus documentos Markdown luzcan tan pulidos como los archivos Word originales. ¿Tienes preguntas o un caso límite curioso? Deja un comentario—¡feliz codificación!  
 
-![ejemplo de cómo incrustar imágenes](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

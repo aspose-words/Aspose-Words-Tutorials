@@ -200,8 +200,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Nedan är en mock‑up av hur de grupperade formerna ser ut i Word‑filen.  
 
-![Skärmdump av grupperade former i ett Word‑dokument skapat med Aspose.Words](grouped_shapes_placeholder.png "gruppera former i Word")
-
 *Alt‑texten i bilden innehåller huvudnyckelordet för tillgänglighet och SEO.*
 
 ---

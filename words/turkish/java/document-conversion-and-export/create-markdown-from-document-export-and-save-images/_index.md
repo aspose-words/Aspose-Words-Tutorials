@@ -248,7 +248,6 @@ class Program
 
 `ExportedDoc.md` dosyasını açın – görüntü referansı `md-resources/sample-image.png`'e işaret edecek ve resim herhangi bir Markdown görüntüleyicide doğru şekilde gösterilecektir.
 
-![belgeden markdown oluşturma örneği](placeholder.png "belgeden markdown oluşturma örneği")
 [belgeden markdown oluşturma örneği](placeholder.png "belgeden markdown oluşturma örneği")
 
 ## Sıkça sorulan sorular

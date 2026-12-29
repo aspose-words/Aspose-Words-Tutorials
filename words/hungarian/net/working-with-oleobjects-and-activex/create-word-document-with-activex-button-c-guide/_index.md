@@ -171,7 +171,6 @@ doc.Save(outputPath);
 Nyisd meg a létrehozott fájlt a Microsoft Wordben (csak Windows). Egy kattintható „Click Me” feliratú gombot kell látnod. A kattintás a CommandButton alapértelmezett műveletét indítja el – semmi sem történik, hacsak nem csatolsz VBA kódot, de a vezérlő teljesen működőképes.
 
 > **Várható kimenet:** Egy .docx fájl egyetlen oldallal, egy beillesztési pontnál középre helyezett gombbal, mérete 120 × 30 pt, felirata “Click Me”.  
-> ![ActiveX button inserted into a Word document](placeholder-image.png)  
 > *Kép alt szöveg:* **ActiveX gomb beillesztve egy Word dokumentumba C#-ban** (matches `og_image_alt`).
 
 ---

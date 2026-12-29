@@ -52,8 +52,6 @@ url: /hi/java/document-conversion-and-export/how-to-export-markdown-from-word-us
 
 अब हम कोड लिखना शुरू कर सकते हैं।
 
-![DOCX → Aspose.Words → Markdown (how to export markdown) का प्रवाह दिखाने वाला आरेख](image-placeholder.png "markdown निर्यात करने का प्रवाह आरेख")
-
 *Image alt text: markdown निर्यात करने का प्रवाह आरेख*
 
 ## Step 1 – Load the Source Word Document  

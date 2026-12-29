@@ -225,8 +225,6 @@ public class WordToMarkdownDemo {
 
 Jalankan, buka `TableExport.md`, dan Anda akan melihat tabel Anda dirender sebagai HTML di dalam Markdown. Jika Anda membutuhkan tabel Markdown murni, ganti `MarkdownExportAsHtml.TABLES` dengan `MarkdownExportAsHtml.NONE`—itulah saklar **export tables markdown**.
 
-![Simpan Word sebagai Markdown dengan tabel HTML](placeholder-image.png "Simpan Word sebagai Markdown
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

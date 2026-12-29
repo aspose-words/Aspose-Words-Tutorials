@@ -278,8 +278,6 @@ Kolejne kroki? Spróbuj połączyć tę konwersję w zadanie Gradle lub wprowadz
 
 Szczęśliwego kodowania i niech Twoja dokumentacja zawsze pozostaje przenośna i pięknie renderowana!  
 
-![embed images as base64 example](placeholder-image.png)
-
 ---
 
 **Ostatnia aktualizacja:** 2026-12-05  

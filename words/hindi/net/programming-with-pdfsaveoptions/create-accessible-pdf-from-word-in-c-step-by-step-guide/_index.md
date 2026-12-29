@@ -194,5 +194,3 @@ PDF जनरेट करने के बाद:
 अगला क्या? PDF में **metadata** (title, author, language) जोड़ें, या **digital signatures** के साथ प्रयोग करें यदि आप compliance‑heavy उद्योगों में काम कर रहे हैं। वही सिद्धांत लागू होते हैं—सही विकल्प सेट करें, और Aspose भारी काम संभाल लेगा।
 
 यदि यह गाइड आपके लिए उपयोगी रहा, तो इसे शेयर करें, अपने टिप्स के साथ कमेंट डालें, या **saving Word as PDF**, **PDF/UA validation**, और **document automation** पर अन्य Aspose.Words ट्यूटोरियल्स देखें। Happy coding, और वास्तव में एक्सेसिबल दस्तावेज़ बनाते रहें!  
-
-![Create accessible pdf example](image-placeholder.png "Create accessible pdf example")

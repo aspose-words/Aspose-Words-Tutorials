@@ -58,8 +58,6 @@ url: /ru/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 
 ---
 
-![How to set shadow on a shape using Aspose.Words](image-placeholder.png){alt="Как установить тень на объект с помощью Aspose.Words"}
-
 ## Необходимые условия
 
 Перед тем как начать, убедитесь, что у вас есть:

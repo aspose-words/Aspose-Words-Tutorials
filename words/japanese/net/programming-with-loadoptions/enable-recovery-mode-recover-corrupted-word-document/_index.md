@@ -57,8 +57,6 @@ url: /ja/net/programming-with-loadoptions/enable-recovery-mode-recover-corrupted
 
 以上です。余計なツールや手動の XML 操作は不要です。C# の数行だけです。
 
-![Aspose.Words のリカバリモードを有効化](image-url-placeholder.png)
-
 *画像の代替テキスト: Aspose.Words のリカバリモードを有効化*
 
 ## ステップ 1: Aspose.Words をインストールし、プロジェクトを設定する

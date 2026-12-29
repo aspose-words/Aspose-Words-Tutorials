@@ -226,5 +226,3 @@ Acabamos de **create word document** desde cero, aprendimos **how to add shape**
 Si estás listo para ir más allá, prueba a sustituir el rectángulo por una imagen personalizada, experimenta con diferentes colores de sombra, o genera un informe completo con múltiples secciones con formas. La API de Aspose.Words es lo suficientemente flexible como para manejar desde facturas hasta folletos de marketing.
 
 ¿Tienes preguntas sobre otros tipos de forma o necesitas ayuda para integrar esto en un servicio ASP.NET Core? ¡Deja un comentario abajo y feliz codificación! 
-
-![crear documento word con forma rectangular y sombra](placeholder-image.png "crear documento word con forma rectangular y sombra

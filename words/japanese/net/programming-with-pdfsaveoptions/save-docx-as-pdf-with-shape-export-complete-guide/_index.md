@@ -160,8 +160,6 @@ Open the resulting PDF and verify that all shapes retain their original position
 
 Below is a schematic screenshot (placeholder) showing the before/after of a document with a floating text box.
 
-![save docx as pdf の浮動形状例](image-placeholder.png "save docx as pdf の浮動形状例")
-
 *The image illustrates how the shape stays exactly where it was in the original Word file after conversion.*
 
 ---

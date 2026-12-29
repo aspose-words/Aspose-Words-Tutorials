@@ -168,8 +168,6 @@ public class SignWord {
 
 **Beklenen çıktı:** Çalıştırmadan sonra, `SignedXAdES.docx` görünür bir imza satırı (belge bir imza yer tutucusu içeriyorsa) ve gömülü bir XAdES‑EPES imza bölümü içerir. Dosyayı Microsoft Word'de açtığınızda, imzalayanın adı ve sertifika durumu gösteren bir **digital signature word** başlığı görünür.
 
-![digital signature word örneği](placeholder-image.png){.align-center alt="digital signature word örneği"}
-
 ## Yaygın sorular ve sorun giderme
 
 | Soru | Cevap |

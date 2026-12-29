@@ -166,8 +166,6 @@ Mở PDF đã tạo và xác nhận rằng tất cả các hình dạng vẫn gi
 
 Dưới đây là một ảnh sơ đồ (placeholder) minh họa trước/sau của một tài liệu có hộp văn bản nổi.
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *Hình ảnh cho thấy cách hình dạng vẫn ở đúng vị trí như trong file Word gốc sau khi chuyển đổi.*
 
 ---

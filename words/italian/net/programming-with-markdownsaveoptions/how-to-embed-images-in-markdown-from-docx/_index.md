@@ -221,4 +221,4 @@ Se sei pronto a fare di più, considera:
 
 Provalo, modifica le opzioni e lascia che i tuoi documenti Markdown siano lucidi quanto i file Word originali. Hai domande o un caso limite particolare? Lascia un commento—buon coding!  
 
-![how to embed images example](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

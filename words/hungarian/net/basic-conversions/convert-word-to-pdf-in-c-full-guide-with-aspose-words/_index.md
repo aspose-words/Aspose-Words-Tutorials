@@ -57,8 +57,6 @@ dotnet add package Aspose.Words
 
 Ennyi – nincs további bináris, nincs COM interop, csak egy tiszta NuGet hivatkozás.
 
-![convert word to pdf using Aspose.Words in C#](image-placeholder.png "convert word to pdf using Aspose.Words in C#")
-
 ## Lépésről‑lépésre megvalósítás
 
 Az alábbiakban a folyamatot logikai egységekre bontjuk. Minden lépés egy kis kódrészletet, egy magyarázatot arra, hogy **miért** fontos, és egy a valós használatból származó tippet tartalmaz.

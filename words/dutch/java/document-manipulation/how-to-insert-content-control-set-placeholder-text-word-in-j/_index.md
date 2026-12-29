@@ -171,8 +171,6 @@ Door deze richtlijnen te volgen, garandeer je dat elke keer dat je **een content
 
 Het uitvoeren van het volledige programma geeft geen console‑output, maar het gegenereerde `output.docx` ziet er als volgt uit:
 
-![Word document showing a content control with placeholder text](images/content-control-placeholder.png "Schermafbeelding die laat zien hoe een content control in een Word‑document in te voegen")
-
 *Afbeeldings‑alt‑tekst:* **Schermafbeelding die laat zien hoe een content control in een Word‑document in te voegen** (bevat het primaire zoekwoord).
 
 De placeholder “Enter text here” verschijnt in lichtgrijs. Klikken in het vak laat je echte inhoud typen, waarmee wordt aangetoond dat de content control functioneel is.

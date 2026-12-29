@@ -40,8 +40,6 @@ Non è necessaria alcuna configurazione Maven o Gradle aggiuntiva per la demo; b
 
 ---
 
-![esempio di documento Word vuoto con ombra](image-placeholder.png){: .center alt="esempio di documento Word vuoto con ombra"}
-
 ## Crea documento Word vuoto – Inizializzare il Document
 
 Il primo passo è creare un nuovo file Word vuoto. Pensalo come una tela fresca dove potrai successivamente disegnare forme, tabelle o testo.

@@ -59,8 +59,6 @@ Neste guia, percorreremos os passos exatos para **ativar o modo de recuperação
 
 É isso. Sem ferramentas extras, sem manipulação manual de XML. Apenas algumas linhas de C#.
 
-![ativar modo de recuperação no Aspose.Words](image-url-placeholder.png)
-
 *Texto alternativo da imagem: ativar modo de recuperação no Aspose.Words*
 
 ## Etapa 1: Instalar Aspose.Words e configurar o projeto

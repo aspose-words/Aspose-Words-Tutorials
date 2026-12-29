@@ -119,8 +119,6 @@ print(f"Document saved to {output_path}")
 
 Ao abrir `output.docx`, você verá um retângulo simples com uma sombra cinza sutil deslocada para a parte inferior‑direita. A transparência de 30 % da sombra faz a forma parecer elevada da página.
 
-![Add shadow to shape example](placeholder-image.png){: .align-center alt="Exemplo de adição de sombra a forma em um documento Word criado com Python"}
-
 ## Script completo e executável
 
 Juntando todas as peças, você obtém um script autônomo que pode copiar, colar e executar imediatamente.

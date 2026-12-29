@@ -67,8 +67,6 @@ Inseriremo anche i passaggi **convert docx to pdf** necessari per una pipeline d
 
 Questo è tutto. Se hai questi elementi, possiamo passare subito al cuore della soluzione.
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="Diagramma del flusso per creare un modello di stampa unione"}
-
 ## Passo 1: Configura il progetto e installa LowCode
 
 Per prima cosa, crea un nuovo progetto console:

@@ -235,5 +235,3 @@ Nous avons couvert tout ce qu’il faut pour **enregistrer un docx en txt** tout
 Prêt pour le prochain défi ? Essayez d’enchaîner ce flux avec un générateur markdown pour produire un fichier `.md` complet incluant texte et LaTeX—parfait pour une documentation versionnée sur Git ou des générateurs de sites statiques. Vous pouvez également explorer les `PdfSaveOptions` d’Aspose pour obtenir une version PDF en parallèle du fichier texte brut.
 
 Si vous rencontrez le moindre problème, laissez un commentaire ci‑dessous. Bon codage, et profitez de la simplicité de transformer les équations Word en LaTeX propre ! 
-
-![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")

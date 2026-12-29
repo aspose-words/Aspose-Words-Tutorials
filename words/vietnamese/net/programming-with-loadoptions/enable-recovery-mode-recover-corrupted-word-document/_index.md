@@ -59,8 +59,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua các bước **bật chế đ�
 
 Đó là tất cả. Không cần công cụ bổ sung, không cần can thiệp XML thủ công. Chỉ vài dòng C#.
 
-![bật chế độ khôi phục trong Aspose.Words](image-url-placeholder.png)
-
 *Văn bản thay thế ảnh: bật chế độ khôi phục trong Aspose.Words*
 
 ## Bước 1: Cài đặt Aspose.Words và thiết lập dự án

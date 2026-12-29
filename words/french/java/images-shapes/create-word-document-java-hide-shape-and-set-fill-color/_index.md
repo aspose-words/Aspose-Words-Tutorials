@@ -54,8 +54,6 @@ Le guide couvre chaque étape, de l'initialisation d'un objet `Document` à la v
 
 Le tutoriel explique également **how to hide shape** dans un fichier Word, **how to insert shape** avec des dimensions précises, et **set shape fill color** pour le style visuel.
 
-![Create word document java – aperçu de la forme masquée](image-placeholder.png){.align-center width=600 alt="Create word document java – aperçu de la forme masquée"}
-
 ## Créer un document Word Java – initialiser le document et le builder
 
 La première étape consiste à créer un document Word vierge et un `DocumentBuilder` qui vous permet d'ajouter du contenu. L'initialisation de ces objets alloue les structures internes dont Aspose.Words a besoin pour suivre les pages, les paragraphes et les formes.

@@ -191,8 +191,6 @@ Pronto para o próximo passo? Experimente adicionar uma marca d'água, incorpora
 
 Se encontrar algum obstáculo ou tiver ideias para expandir este guia — talvez você queira **save document pdf python** com criptografia ou assinaturas digitais — deixe um comentário abaixo. Feliz codificação e aproveite a criação de PDFs acessíveis!  
 
-![exemplo de salvar docx como pdf – saída PDF mostrando formas flutuantes como tags inline](placeholder-image.png "exemplo de salvar docx como pdf")
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

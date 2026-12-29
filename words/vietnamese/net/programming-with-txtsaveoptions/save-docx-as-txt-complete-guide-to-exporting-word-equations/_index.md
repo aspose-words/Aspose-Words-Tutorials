@@ -234,5 +234,3 @@ Chúng tôi đã trình bày mọi thứ bạn cần để **save docx as txt** 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử nối chuỗi quy trình này với một trình tạo markdown để tạo tệp `.md` đầy đủ bao gồm cả văn bản và LaTeX—hoàn hảo cho tài liệu dựa trên Git hoặc các trình tạo site tĩnh. Hoặc khám phá `PdfSaveOptions` của Aspose để có phiên bản PDF bên cạnh tệp văn bản thuần.
 
 Nếu bạn gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ, và tận hưởng sự đơn giản khi biến các công thức Word thành LaTeX sạch sẽ! 
-
-![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")

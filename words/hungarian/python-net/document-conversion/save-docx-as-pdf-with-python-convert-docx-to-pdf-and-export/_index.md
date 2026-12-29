@@ -178,8 +178,6 @@ Készen állsz a következő lépésre? Próbálj meg vízjelet hozzáadni, egye
 
 Ha elakadsz, vagy ötleteid vannak a tutorial bővítésére – például **save document pdf python** titkosítással vagy digitális aláírásokkal – írj egy megjegyzést alább. Boldog kódolást, és élvezd a hozzáférhető PDF‑ek létrehozását!  
 
-![save docx as pdf example – PDF output showing floating shapes as inline tags](placeholder-image.png "save docx as pdf example")
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

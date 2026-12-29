@@ -85,8 +85,6 @@ Bez zewnętrznych usług, bez niejasnych sztuczek — po prostu czysty kod Java,
 
 > **Pro tip:** Jeśli nie masz licencji, Aspose oferuje 30‑dniowy darmowy trial, który idealnie nadaje się do rozwoju i testów.
 
-![Diagram przedstawiający przepływ zapisywania dokumentu Word jako PDF przy użyciu Aspose.Words – główne słowo kluczowe pojawia się w tekście alternatywnym](image-placeholder.png "przykład zapisu word jako pdf przy użyciu Aspose.Words")
-
 ## Zapisz Word jako PDF – Implementacja Java krok po kroku
 
 Poniżej znajduje się kompletny, gotowy do uruchomienia program. Każda linia jest skomentowana, abyś mógł zobaczyć *dlaczego* robimy to, co robimy, a nie tylko *co* robimy.

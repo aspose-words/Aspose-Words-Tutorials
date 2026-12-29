@@ -135,8 +135,6 @@ Dopo che il grafico è completamente configurato, puoi **generate word file** sa
 
 Quando apri `CustomPieChart.docx`, vedrai un grafico a torta con quattro sezioni, ciascuna etichettata al di fuori della sezione, collegata da linee guida e che mostra sia il valore che la percentuale.
 
-![Screenshot di un documento Word che contiene un grafico a torta personalizzato creato con C#](image-placeholder.png)
-
 *L'immagine mostra il risultato finale del tutorial **create word document**.*
 
 ## Varianti comuni e casi limite

@@ -193,5 +193,3 @@ Ahora sabes cómo **crear pdf accesible** a partir de un archivo Word usando Asp
 ¿Qué sigue? Prueba añadiendo **metadata** (título, autor, idioma) al PDF, o experimenta con **firmas digitales** para industrias con alta normativa. Los mismos principios se aplican: configura las opciones correctas y Aspose hace el trabajo pesado.
 
 Si encontraste útil esta guía, compártela, deja un comentario con tus propios consejos, o explora los demás tutoriales de Aspose.Words sobre **guardar Word como PDF**, **validación PDF/UA**, y **automatización de documentos**. ¡Feliz codificación y disfruta creando documentos realmente accesibles!  
-
-![Ejemplo de pdf accesible](image-placeholder.png "Ejemplo de pdf accesible")

@@ -63,8 +63,6 @@ Word のマクロに何時間も手を費やさずに **メールマージテン
 
 それだけです。これらが揃ったら、すぐに本題に入れます。
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="メールマージテンプレート作成ワークフローダイアグラム"}
-
 ## ステップ 1: プロジェクトのセットアップと LowCode のインストール
 
 まず、新しいコンソールプロジェクトを作成します：

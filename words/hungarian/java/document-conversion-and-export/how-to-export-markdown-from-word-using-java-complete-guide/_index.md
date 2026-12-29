@@ -48,8 +48,6 @@ Ennyi—nincs extra keretrendszer, nincs nehéz konverter. Ha már van Maven‑e
 </dependency>
 ```
 
-![Diagram, amely bemutatja a DOCX → Aspose.Words → Markdown (hogyan exportáljunk markdown) folyamatot](image-placeholder.png "hogyan exportáljunk markdown folyamatábra")
-
 *Kép alternatív szövege: hogyan exportáljunk markdown folyamatábra*
 
 ## 1. lépés – A forrás Word dokumentum betöltése  

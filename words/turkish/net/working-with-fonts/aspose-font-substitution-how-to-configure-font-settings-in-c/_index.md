@@ -222,5 +222,3 @@ Bu desenle donanmış olarak, uyumluluk için eksik fontları kaydedebilir, bir 
 Kodlamaktan keyif alın, ve belgeleriniz her zaman doğru yazı tipiyle görüntülensin!  
 
 ---  
-
-![Aspose.Words'un bir belgeyi yüklediğini, FontSettings'i çağırdığını, bir uyarı geri çağrısını tetiklediğini ve değişim bilgilerini çıktıladığını gösteren diyagram](image-placeholder.png "aspose font substitution iş akışı")

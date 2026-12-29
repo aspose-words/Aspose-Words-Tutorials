@@ -168,8 +168,6 @@ Word の *コンテンツコントロール* は `StructuredDocumentTag`（SDT�
 
 プログラム全体を実行してもコンソール出力はありませんが、生成された `output.docx` は以下のようになります：
 
-![Word document showing a content control with placeholder text](images/content-control-placeholder.png "Screenshot showing how to insert content control in a Word document")
-
 画像の代替テキスト: **Word ドキュメントにコンテンツコントロールを挿入する方法** を示すスクリーンショット（主要キーワードを含む）
 
 プレースホルダー「Enter text here」は薄いグレーで表示されます。ボックス内をクリックすると実際のコンテンツを入力でき、コンテンツコントロールが機能していることが確認できます。

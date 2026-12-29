@@ -50,8 +50,6 @@ url: /zh/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-co
 
 ---
 
-![Create word document java – hidden shape preview](image-placeholder.png){.align-center width=600 alt="创建 Word 文档 Java – 隐藏形状预览"}
-
 ## 创建 Word 文档 Java – 初始化文档和构建器
 
 第一步是创建一个空白的 Word 文档以及一个允许您添加内容的 `DocumentBuilder`。初始化这些对象会分配 Aspose.Words 用于跟踪页面、段落和形状的内部结构。

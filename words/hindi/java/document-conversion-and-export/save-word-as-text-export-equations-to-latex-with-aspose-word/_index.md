@@ -31,8 +31,6 @@ url: /hi/java/document-conversion-and-export/save-word-as-text-export-equations-
 
 कल्पना करें कि आपके पास `input.docx` नामक एक शोध पत्र है जिसमें Office Math ऑब्जेक्ट्स भरपूर हैं, और आप `equations.txt` प्राप्त करना चाहते हैं जहाँ प्रत्येक समीकरण LaTeX के रूप में दर्शाया गया हो। यह ट्यूटोरियल आपको दिखाता है कि कैसे **convert docx to txt**, **convert equations to LaTeX**, और अंत में **save word as text** को तीन संक्षिप्त चरणों में किया जाए।
 
-![DOCX से TXT तक रूपांतरण प्रवाह को LaTeX समीकरणों के साथ दर्शाने वाला आरेख](image-placeholder.png "Word को टेक्स्ट के रूप में सहेजने की कार्यप्रवाह")
-
 ## आप क्या सीखेंगे
 
 - Office Math ऑब्जेक्ट्स वाले DOCX फ़ाइल को कैसे लोड करें।  

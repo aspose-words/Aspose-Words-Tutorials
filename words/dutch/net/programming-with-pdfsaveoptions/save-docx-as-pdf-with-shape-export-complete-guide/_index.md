@@ -165,8 +165,6 @@ Open de resulterende PDF en controleer of alle vormen hun oorspronkelijke positi
 
 Hieronder staat een schematische screenshot (placeholder) die het voor/na van een document met een zwevend tekstvak toont.
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *De afbeelding illustreert hoe de vorm precies op dezelfde plek blijft als in het originele Word‑bestand na conversie.*
 
 ---

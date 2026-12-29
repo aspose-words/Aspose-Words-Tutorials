@@ -115,8 +115,6 @@ print(f"Document saved to {output_path}")
 
 जब आप `output.docx` खोलेंगे, तो आपको एक साधारण rectangle दिखेगा जिसके नीचे‑दाएँ ओर हल्का ग्रे shadow होगा। shadow की 30 % transparency आकार को पृष्ठ से उठे हुए जैसा दिखाती है।
 
-![shape पर shadow जोड़ने का उदाहरण](placeholder-image.png){: .align-center alt="Python से निर्मित Word दस्तावेज़ में shape पर shadow जोड़ने का उदाहरण"}
-
 ## पूर्ण, runnable स्क्रिप्ट
 
 सभी हिस्सों को एक साथ जोड़ने से आपको एक self‑contained स्क्रिप्ट मिलती है जिसे आप तुरंत कॉपी, पेस्ट और चलाकर उपयोग कर सकते हैं।

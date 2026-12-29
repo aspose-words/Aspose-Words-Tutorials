@@ -230,8 +230,6 @@ Hãy thử với các ghi chú nghiên cứu, slide bài giảng, hoặc báo c�
 
 Có phản hồi, câu chuyện về trường hợp đặc biệt, hoặc quy trình khác? Để lại bình luận bên dưới, và chúng ta sẽ tiếp tục trao đổi. Chúc lập trình vui vẻ! 🚀
 
-![Screenshot of a markdown file showing LaTeX equations after saving docx as markdown](image-placeholder.png "save docx as markdown example")
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

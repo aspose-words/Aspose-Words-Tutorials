@@ -230,8 +230,6 @@ Cobalah dengan catatan riset, slide kuliah, atau laporan teknis Anda sendiri. Se
 
 Ada masukan, cerita kasus‑tepi, atau alur kerja berbeda? Tinggalkan komentar di bawah, dan mari teruskan diskusi. Selamat coding! 🚀
 
-![Screenshot of a markdown file showing LaTeX equations after saving docx as markdown](image-placeholder.png "save docx as markdown example")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.

@@ -198,8 +198,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Dưới đây là mô phỏng về cách các hình đã nhóm trông như thế nào trong tệp Word.  
 
-![Ảnh chụp màn hình các hình đã nhóm trong tài liệu Word được tạo bằng Aspose.Words](grouped_shapes_placeholder.png "nhóm các hình trong word")
-
 *Văn bản thay thế của hình ảnh chứa từ khóa chính để tăng khả năng truy cập và SEO.*
 
 ---

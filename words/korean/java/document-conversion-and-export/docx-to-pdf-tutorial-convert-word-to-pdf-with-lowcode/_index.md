@@ -38,8 +38,6 @@ url: /ko/java/document-conversion-and-export/docx-to-pdf-tutorial-convert-word-t
 
 ---
 
-![docx to pdf 튜토리얼 변환 흐름](image-placeholder.png "LowCode를 사용한 docx to pdf 튜토리얼을 보여주는 다이어그램")
-
 ## docx to pdf 튜토리얼 – 단계 1: 파일 경로 정의
 
 먼저 해야 할 일은 변환기에 원본 DOCX 파일이 어디에 있는지와 결과 PDF를 어디에 저장할지 알려주는 것입니다. 경로를 하드코딩하는 것은 빠른 데모에는 괜찮지만 실제 프로젝트에서는 보통 설정 파일이나 UI 폼에서 읽어옵니다.

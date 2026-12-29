@@ -53,8 +53,6 @@ Samouczek wyjaśnia również **how to hide shape** w pliku Word, **how to inser
 
 ---
 
-![Utwórz dokument Word java – podgląd ukrytego kształtu](image-placeholder.png){.align-center width=600 alt="Utwórz dokument Word java – podgląd ukrytego kształtu"}
-
 ## Create word document java – initialize document and builder
 
 Pierwszym krokiem jest utworzenie pustego dokumentu Word oraz `DocumentBuilder`, który umożliwia dodawanie treści. Inicjalizacja tych obiektów przydziela wewnętrzne struktury, których potrzebuje Aspose.Words do śledzenia stron, akapitów i kształtów.

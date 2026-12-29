@@ -164,8 +164,6 @@ Successfully saved DOCX as PDF: C:\MyFolder\FloatingShapes.pdf
 
 Below is a schematic screenshot (placeholder) showing the before/after of a document with a floating text box.
 
-![บันทึก docx เป็น pdf ตัวอย่างพร้อมรูปทรงลอย](image-placeholder.png "บันทึก docx เป็น pdf ตัวอย่างพร้อมรูปทรงลอย")
-
 *ภาพนี้แสดงให้เห็นว่ารูปทรงคงที่ตรงตำแหน่งเดิมในไฟล์ Word หลังการแปลง*
 
 ---

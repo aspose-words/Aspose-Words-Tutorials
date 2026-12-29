@@ -227,5 +227,3 @@ We’ve just **create word document** from scratch, learned **how to add shape**
 If you’re ready to take it further, try swapping the rectangle for a custom image, experiment with different shadow colors, or generate a whole report with multiple shaped sections. The Aspose.Words API is flexible enough to handle everything from invoices to marketing brochures.
 
 Got questions about other shape types or need help integrating this into an ASP.NET Core service? Drop a comment below, and happy coding! 
-
-![create word document with rectangle shape and shadow](placeholder-image.png "create word document with rectangle shape and shadow

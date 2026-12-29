@@ -153,8 +153,6 @@ if __name__ == "__main__":
 
 Menjalankan skrip ini menghasilkan file `.txt` yang berisi teks dokumen asli dan representasi LaTeX dari semua persamaan, mencapai tujuan **how to convert docx to txt**.
 
-![Tangkapan layar potongan kode save docx as txt dalam Python](placeholder-image.png){: .img-fluid alt="Tangkapan layar potongan kode save docx as txt dalam Python"}
-
 ## Kesimpulan
 
 Anda kini tahu cara **save docx as txt** menggunakan Aspose.Words untuk Python, cara **convert word to plain text**, dan cara **export equations to latex** bila diperlukan. Contoh lengkap ini menunjukkan pendekatan yang direkomendasikan untuk mengonversi dokumen Word ke file teks biasa sambil mempertahankan konten matematika.

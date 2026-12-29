@@ -40,8 +40,6 @@ Nenhuma configuração extra de Maven ou Gradle é necessária para a demonstra�
 
 ---
 
-![exemplo de documento Word em branco com sombra](image-placeholder.png){: .center alt="exemplo de documento Word em branco com sombra"}
-
 ## Criar documento Word em branco – Inicializando o Document
 
 O primeiro passo é criar um novo arquivo Word vazio. Pense nele como uma tela limpa onde você poderá desenhar formas, tabelas ou texto posteriormente.

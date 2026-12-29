@@ -166,8 +166,6 @@ Nyisd meg a létrehozott PDF‑et, és ellenőrizd, hogy az összes alakzat megt
 
 Az alábbi vázlatos képernyőkép (helyőrző) a lebegő szövegdobozos dokumentum előtte/utána állapotát mutatja.
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *A kép azt illusztrálja, hogy az alakzat pontosan ott marad, ahol az eredeti Word‑fájlban volt a konverzió után.*
 
 ---

@@ -84,8 +84,6 @@ Pas de services externes, pas d'astuces obscures—juste du code Java pur que vo
 
 > **Astuce :** Si vous n’avez pas de licence, Aspose propose un essai gratuit de 30 jours qui fonctionne parfaitement pour le développement et les tests.
 
-![Diagramme montrant le flux d’enregistrement d’un document Word en PDF avec Aspose.Words – le mot‑clé principal apparaît dans le texte alternatif](image-placeholder.png "exemple d’enregistrement de Word en PDF avec Aspose.Words")
-
 ## Enregistrer Word en PDF – Implémentation Java étape par étape
 
 Voici le programme complet et exécutable. Chaque ligne est commentée afin que vous puissiez voir *pourquoi* nous faisons ce que nous faisons, et pas seulement *quoi* nous faisons.

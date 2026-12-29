@@ -44,8 +44,6 @@ Jika Anda perlu **menyimpan Word sebagai PDF** sekaligus mengonversi file DOCX y
 
 Panduan ini meliputi setiap impor yang diperlukan, konfigurasi opsi, dan pemanggilan penyimpanan, sehingga Anda dapat menyalin‑tempel skrip yang berfungsi ke dalam proyek Anda hari ini.
 
-![Diagram yang menggambarkan cara menyimpan Word sebagai PDF menggunakan Aspose.Words di Python](image-placeholder.png "Diagram yang menunjukkan alur kerja menyimpan Word sebagai PDF")
-
 ## Prasyarat
 
 Sebelum memulai, pastikan Anda memiliki:

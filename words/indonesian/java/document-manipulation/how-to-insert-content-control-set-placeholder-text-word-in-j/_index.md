@@ -172,8 +172,6 @@ Mengikuti pedoman ini menjamin bahwa setiap kali Anda **how to insert content co
 
 Menjalankan program lengkap tidak mencetak output ke konsol, tetapi `output.docx` yang dihasilkan akan terlihat seperti ini:
 
-![Dokumen Word yang menampilkan content control dengan teks placeholder](images/content-control-placeholder.png "Tangkapan layar yang menunjukkan cara menyisipkan content control dalam dokumen Word")
-
 *Teks alt gambar:* **Tangkapan layar yang menunjukkan cara menyisipkan content control dalam dokumen Word** (mengandung kata kunci utama).
 
 Placeholder “Enter text here” muncul dalam warna abu‑abu muda. Mengklik di dalam kotak memungkinkan Anda mengetik konten nyata, menunjukkan bahwa content control berfungsi.

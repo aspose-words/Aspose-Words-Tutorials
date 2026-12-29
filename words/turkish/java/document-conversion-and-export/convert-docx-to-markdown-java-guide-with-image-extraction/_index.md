@@ -204,8 +204,6 @@ That tiny change lets you **convert word markdown images** without touching the 
 
 ---
 
-![docx'i markdown'a dönüştürme örneği](placeholder-image.png "docx'i markdown'a dönüştürme")
-
 [docx'i markdown'a dönüştürme örneği](placeholder-image.png "docx'i markdown'a dönüştürme")
 
 [Image 1](markdown-resources/img_0.png)

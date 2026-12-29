@@ -66,8 +66,6 @@ Também vamos incluir as etapas de **convert docx to pdf** que você precisa par
 
 É só isso. Se você tem esses itens, podemos ir direto ao ponto da solução.
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="Diagrama de fluxo para criar modelo de mala direta"}
-
 ## Etapa 1: Configurar o Projeto e Instalar LowCode
 
 Primeiro, crie um novo projeto console:

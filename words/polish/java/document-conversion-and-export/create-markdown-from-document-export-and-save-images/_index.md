@@ -265,7 +265,6 @@ class Program
 
 Otwórz `ExportedDoc.md` – odwołanie do obrazu wskaże na `md-resources/sample-image.png`, a obraz wyświetli się poprawnie w każdym podglądzie Markdown.
 
-![przykład tworzenia markdown z dokumentu](placeholder.png "przykład tworzenia markdown z dokumentu")
 [przykład tworzenia markdown z dokumentu](placeholder.png "przykład tworzenia markdown z dokumentu")
 
 ## Często zadawane warianty

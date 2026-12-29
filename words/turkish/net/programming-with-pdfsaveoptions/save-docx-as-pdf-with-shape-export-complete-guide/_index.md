@@ -166,8 +166,6 @@ Oluşturulan PDF'yi açın ve tüm şekillerin orijinal konumlarını koruduğun
 
 Below is a schematic screenshot (placeholder) showing the before/after of a document with a floating text box.
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *The image illustrates how the shape stays exactly where it was in the original Word file after conversion.*  
 *Görsel, dönüşüm sonrasında şeklin orijinal Word dosyasındaki tam konumunda kaldığını gösterir.*
 

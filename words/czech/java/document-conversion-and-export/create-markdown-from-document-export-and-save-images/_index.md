@@ -250,7 +250,6 @@ class Program
 📂 Images saved in: md-resources/
 ```
 
-![vytvořit markdown z dokumentu příklad](placeholder.png "vytvořit markdown z dokumentu příklad")
 [vytvořit markdown z dokumentu příklad](placeholder.png "vytvořit markdown z dokumentu příklad")
 
 ## Často kladené varianty

@@ -118,8 +118,6 @@ print(f"Document saved to {output_path}")
 
 `output.docx` dosyasını açtığınızda, alt‑sağ köşeye hafifçe kaydırılmış ince gri bir gölgeye sahip sade bir dikdörtgen göreceksiniz. Gölgenin %30 şeffaflığı, şeklin sayfadan yükselmiş gibi görünmesini sağlar.
 
-![Add shadow to shape example](placeholder-image.png){: .align-center alt="Python ile oluşturulmuş bir Word belgesinde şekle gölge ekleme örneği"}
-
 ## Tam, çalıştırılabilir betik
 
 Tüm parçaları bir araya getirdiğinizde, hemen kopyalayıp yapıştırıp çalıştırabileceğiniz bağımsız bir betik elde edersiniz.

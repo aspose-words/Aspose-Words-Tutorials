@@ -53,8 +53,6 @@ url: /ru/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-co
 
 ---
 
-![Создание Word документа Java – предварительный просмотр скрытой фигуры](image-placeholder.png){.align-center width=600 alt="Создание Word документа Java – предварительный просмотр скрытой фигуры"}
-
 ## Создание Word документа Java – инициализация документа и builder'а
 
 Первый шаг — создать пустой Word документ и `DocumentBuilder`, который позволяет добавлять содержимое. Инициализация этих объектов выделяет внутренние структуры, необходимые Aspose.Words для отслеживания страниц, абзацев и фигур.

@@ -58,8 +58,6 @@ Ebben az oktatóanyagban egy teljes, futtatható példán keresztül mutatjuk be
 
 ---
 
-![How to set shadow on a shape using Aspose.Words](image-placeholder.png){alt="Hogyan állítsunk árnyékot egy alakzatra az Aspose.Words használatával"}
-
 ## Előfeltételek
 
 Mielőtt belevágnánk, győződj meg róla, hogy a következőkkel rendelkezel:

@@ -58,8 +58,6 @@ W tym samouczku przejdziemy przez kompletny, gotowy do uruchomienia przykład, k
 
 ---
 
-![How to set shadow on a shape using Aspose.Words](image-placeholder.png){alt="Jak ustawić cień na kształcie przy użyciu Aspose.Words"}
-
 ## Wymagania wstępne
 
 Zanim zanurzymy się w szczegóły, upewnij się, że masz:

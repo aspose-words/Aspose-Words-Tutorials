@@ -192,5 +192,3 @@ Nyní víte, jak **vytvořit přístupné pdf** ze souboru Word pomocí Aspose.W
 Co dál? Zkuste přidat **metadata** (název, autor, jazyk) do PDF, nebo experimentovat s **digitálními podpisy** pro odvětví s přísnými požadavky na soulad. Principy jsou stejné — nastavte správné možnosti a Aspose udělá těžkou práci.
 
 Pokud se vám tento průvodce hodil, sdílejte ho, zanechte komentář s vlastními tipy nebo prozkoumejte další Aspose.Words tutoriály o **saving Word as PDF**, **PDF/UA validation** a **document automation**. Šťastné kódování a užívejte si tvorbu skutečně přístupných dokumentů!  
-
-![Create accessible pdf example](image-placeholder.png "Create accessible pdf example")

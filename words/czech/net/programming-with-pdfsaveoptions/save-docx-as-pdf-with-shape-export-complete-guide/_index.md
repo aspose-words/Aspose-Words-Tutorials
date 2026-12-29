@@ -164,8 +164,6 @@ Otevřete výsledné PDF a ověřte, že všechny tvary zachovávají své půvo
 
 Níže je schematický snímek obrazovky (placeholder) ukazující před/po dokumentu s plovoucím textovým polem.
 
-![save docx as pdf example with floating shapes](image-placeholder.png "save docx as pdf example with floating shapes")
-
 *Obrázek ukazuje, jak tvar zůstává přesně na stejném místě v původním Word souboru po konverzi.*
 
 ---

@@ -191,8 +191,6 @@ Pronto per il passo successivo? Prova ad aggiungere una filigrana, incorporare f
 
 Se incontri difficoltà o hai idee per ampliare questa guida—magari vuoi **salvare documento pdf python** con crittografia o firme digitali—lascia un commento qui sotto. Buona programmazione e divertiti a creare PDF accessibili!  
 
-![salva docx come pdf esempio – output PDF che mostra forme fluttuanti come tag inline](placeholder-image.png "salva docx come pdf esempio")
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API ed esplorare approcci alternativi nei tuoi progetti.

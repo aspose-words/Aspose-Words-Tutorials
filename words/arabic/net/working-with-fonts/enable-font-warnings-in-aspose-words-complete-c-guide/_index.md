@@ -40,7 +40,6 @@ url: /ar/net/working-with-fonts/enable-font-warnings-in-aspose-words-complete-c-
 
 ---
 
-![Enable font warnings diagram](placeholder-image.png "Enable font warnings diagram")
 *نص بديل: مخطط تمكين تحذيرات الخطوط يوضح تدفق الحدث عند استبدال خط مفقود.*
 
 ## الخطوة 1: إعداد LoadOptions وتمكين تحذيرات الخطوط

@@ -28,8 +28,6 @@ Behöver du **spara Word som text** samtidigt som du behåller de irriterande ma
 
 Föreställ dig att du har ett forskningspapper i `input.docx` fullt av Office Math‑objekt, och du vill sluta med `equations.txt` där varje ekvation representeras som LaTeX. Denna handledning visar dig hur du **konverterar docx till txt**, **konverterar ekvationer till LaTeX**, och slutligen **sparar word som text** i tre koncisa steg.
 
-![Diagram som visar konverteringsflöde från DOCX till TXT med LaTeX‑ekvationer](image-placeholder.png "arbetsflöde för att spara word som text")
-
 ## Vad du kommer att lära dig
 
 - Hur du laddar en DOCX‑fil som innehåller Office Math‑objekt.  

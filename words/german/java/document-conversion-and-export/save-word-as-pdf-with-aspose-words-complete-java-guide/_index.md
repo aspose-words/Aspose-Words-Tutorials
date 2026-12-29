@@ -84,8 +84,6 @@ Keine externen Dienste, keine obskuren Tricks – nur reiner Java‑Code, den Si
 
 > **Pro‑Tipp:** Wenn Sie keine Lizenz haben, bietet Aspose eine 30‑tägige kostenlose Testversion an, die sich perfekt für Entwicklung und Tests eignet.
 
-![Diagramm, das den Ablauf des Speicherns eines Word‑Dokuments als PDF mit Aspose.Words zeigt – das Haupt‑Keyword erscheint im Alt‑Text](image-placeholder.png "Beispiel für Word als PDF speichern mit Aspose.Words")
-
 ## Word als PDF speichern – Schritt‑für‑Schritt Java‑Implementierung
 
 Unten finden Sie das vollständige, ausführbare Programm. Jede Zeile ist kommentiert, damit Sie sehen können *warum* wir etwas tun, nicht nur *was* wir tun.

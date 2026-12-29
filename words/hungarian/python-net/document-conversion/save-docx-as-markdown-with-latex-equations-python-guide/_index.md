@@ -232,8 +232,6 @@ Próbáld ki a saját kutatási jegyzeteiddel, előadás anyagaiddal vagy techni
 
 Van visszajelzésed, szélsőséges esetekkel kapcsolatos történeted, vagy más munkafolyamatod? Írj egy megjegyzést alul, és tartsuk a beszélgetést életben. Boldog kódolást! 🚀
 
-![Screenshot of a markdown file showing LaTeX equations after saving docx as markdown](image-placeholder.png "save docx as markdown example")
-
 ## Mit tanulj meg legközelebb?
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.

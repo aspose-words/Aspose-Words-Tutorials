@@ -197,8 +197,6 @@ Zeker. Plaats de laad‑ en opslaalogica in een `File[] files = new File("inputF
 
 ## Visueel overzicht
 
-![save as plain text workflow diagram](placeholder.png){alt="workflow voor opslaan als platte tekst, toont laden, opties configureren en opslaan"}
-
 Het diagram illustreert de drie‑stappen‑pijplijn die we net hebben gecodeerd: Laden → Configureren → Opslaan.
 
 ## Conclusie

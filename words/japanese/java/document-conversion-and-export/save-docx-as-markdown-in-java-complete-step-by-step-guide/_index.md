@@ -40,8 +40,6 @@ We’ll also cover how to **convert word to markdown** with high‑quality LaTeX
 
 以上です。外部サービスやクラウド呼び出しは不要です。ローカルで実行できる純粋なJavaコードだけです。
 
-![docxをmarkdownとして保存するフローチャート](image-placeholder.png "docxをmarkdownとして保存する変換パイプラインを示す図")
-
 ## docxをmarkdownとして保存 – ステップバイステップ概要
 
 以下はハイレベルなロードマップです。各セクションは単一の責務に展開され、コードが読みやすく保守しやすくなります。

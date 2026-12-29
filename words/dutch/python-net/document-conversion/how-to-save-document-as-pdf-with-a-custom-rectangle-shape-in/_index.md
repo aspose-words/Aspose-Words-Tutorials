@@ -183,8 +183,6 @@ if __name__ == "__main__":
 
 Het uitvoeren van dit script produceert `shadow_rectangle.pdf` die er als volgt uitziet:
 
-![Diagram van de gegenereerde PDF die de rechthoekvorm toont na het opslaan van het document als pdf](placeholder-image.png)
-
 *De PDF bevat één pagina met een zwart‑schaduwde rechthoek gecentreerd in het document.*
 
 ## Veelgestelde vragen en randgevallen

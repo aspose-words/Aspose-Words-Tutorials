@@ -261,8 +261,6 @@ Acabamos de demostrar cómo **guardar documento como pdf** con Aspose.Words para
 
 ¿Tienes preguntas sobre el cumplimiento PDF/UA, licencias o el manejo de otros elementos de Word? Deja un comentario o consulta la documentación oficial de Aspose—hay una gran cantidad de ejemplos para explorar. ¡Feliz codificación y disfruta creando PDFs accesibles! 
 
-![guardar documento como pdf usando Aspose.Words Java – ejemplo de PDF accesible](placeholder-image.png "guardar documento como pdf usando Aspose.Words Java – ejemplo de PDF accesible")
-
 ## Tutoriales relacionados
 
 - [Cómo guardar documento como pdf con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

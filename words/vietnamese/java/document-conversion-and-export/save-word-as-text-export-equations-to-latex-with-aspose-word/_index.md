@@ -30,8 +30,6 @@ Cần **lưu Word dưới dạng văn bản** trong khi vẫn giữ nguyên các
 
 Hãy tưởng tượng bạn có một bài báo nghiên cứu trong `input.docx` đầy các đối tượng Office Math, và bạn muốn có được `equations.txt` trong đó mọi công thức đều được biểu diễn dưới dạng LaTeX. Hướng dẫn này sẽ chỉ cho bạn cách **chuyển đổi docx sang txt**, **chuyển đổi công thức sang LaTeX**, và cuối cùng **lưu word dưới dạng văn bản** trong ba bước ngắn gọn.
 
-![Sơ đồ mô tả luồng chuyển đổi từ DOCX sang TXT với các công thức LaTeX](image-placeholder.png "luồng công việc lưu word dưới dạng văn bản")
-
 ## Những gì bạn sẽ học
 
 - Cách tải tệp DOCX chứa các đối tượng Office Math.  

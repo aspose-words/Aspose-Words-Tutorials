@@ -43,8 +43,6 @@ Nem szükséges előzetes tapasztalat az Aspose.Words‑szal – elegendő a C# 
 
 ---
 
-![Betűtípus figyelmeztetések diagramja](placeholder-image.png "Betűtípus figyelmeztetések diagramja")
-
 *Alt szöveg: betűtípus figyelmeztetések diagramja, amely a hiányzó betűtípus helyettesítésekor bekövetkező eseményáramlást mutatja.*
 
 ## 1. lépés: LoadOptions beállítása és Betűtípus Figyelmeztetések Engedélyezése

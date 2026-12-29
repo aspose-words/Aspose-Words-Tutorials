@@ -66,8 +66,6 @@ Bele fogjuk szőni a szükséges **convert docx to pdf** lépéseket is, hogy eg
 
 Ennyi. Ha ezek megvannak, egyenesen a megoldás lényegébe ugorhatunk.
 
-![Create mail merge template workflow diagram](image-placeholder.png){alt="Mail merge sablon munkafolyamat diagram"}
-
 ## 1. lépés: Projekt beállítása és LowCode telepítése
 
 First, spin up a new console project:

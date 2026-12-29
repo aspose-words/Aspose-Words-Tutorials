@@ -184,8 +184,6 @@ These ideas tie back to the secondary keywords **convert word to markdown** and 
 
 ---
 
-![save docx as markdown example](image-placeholder.png "Illustration of a Word document being converted to Markdown")
-
 *Image alt text: save docx as markdown example – visual representation of the conversion process.*
 
 ## Conclusion

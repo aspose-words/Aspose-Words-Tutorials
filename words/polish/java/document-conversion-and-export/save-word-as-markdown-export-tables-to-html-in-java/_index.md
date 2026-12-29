@@ -225,8 +225,6 @@ public class WordToMarkdownDemo {
 
 Uruchom go, otwórz `TableExport.md` i zobacz, że Twoje tabele są renderowane jako HTML wewnątrz Markdownu. Jeśli potrzebujesz czystych tabel Markdown, zamień `MarkdownExportAsHtml.TABLES` na `MarkdownExportAsHtml.NONE` — to przełącznik **export tables markdown**.
 
-![Save Word as Markdown with HTML tables](placeholder-image.png "Save Word as Markdown
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.

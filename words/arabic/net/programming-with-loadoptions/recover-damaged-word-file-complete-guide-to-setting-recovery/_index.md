@@ -248,8 +248,6 @@ class RecoverWordFileDemo
 
 ---
 
-![Recover damaged word file illustration](image-placeholder.png "Recover damaged word file – visual overview")
-
 ---
 
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟

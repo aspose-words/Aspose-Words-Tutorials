@@ -249,7 +249,6 @@ class Program
 
 `ExportedDoc.md` を開くと、画像参照が `md-resources/sample-image.png` を指しており、任意の Markdown ビューアで正しく表示されます。
 
-![ドキュメントから markdown を作成する例](placeholder.png "ドキュメントから markdown を作成する例")
 [ドキュメントから markdown を作成する例](placeholder.png "ドキュメントから markdown を作成する例")
 
 ## よくあるバリエーション

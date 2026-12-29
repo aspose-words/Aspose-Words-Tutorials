@@ -48,8 +48,6 @@ Chỉ vậy—không cần framework bổ sung, không cần bộ chuyển đổ
 
 Bây giờ chúng ta có thể bắt đầu viết mã.
 
-![Sơ đồ mô tả luồng từ DOCX → Aspose.Words → Markdown (cách xuất markdown)](image-placeholder.png "sơ đồ luồng cách xuất markdown")
-
 *Văn bản thay thế hình ảnh: sơ đồ luồng cách xuất markdown*
 
 ## Bước 1 – Tải tài liệu Word nguồn  

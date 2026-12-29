@@ -41,8 +41,6 @@ Ingen tidigare erfarenhet av Aspose.Words krävs—bara en grundläggande förtr
 
 ---
 
-![Aktivera teckensnittsvarningar diagram](placeholder-image.png "Aktivera teckensnittsvarningar diagram")
-
 *Alt text: diagram för aktivera teckensnittsvarningar som visar händelseflödet när ett saknat teckensnitt ersätts.*
 
 ## Steg 1: Ställ in LoadOptions och aktivera teckensnittsvarningar

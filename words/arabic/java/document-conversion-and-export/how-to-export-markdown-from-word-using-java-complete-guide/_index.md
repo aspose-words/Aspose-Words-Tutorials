@@ -50,8 +50,6 @@ url: /ar/java/document-conversion-and-export/how-to-export-markdown-from-word-us
 
 الآن يمكننا البدء بكتابة الشفرة.
 
-![مخطط يوضح التدفق من DOCX → Aspose.Words → Markdown (كيفية تصدير markdown)](image-placeholder.png "مخطط تدفق كيفية تصدير markdown")
-
 *نص بديل للصورة: مخطط تدفق كيفية تصدير markdown*
 
 ## الخطوة 1 – تحميل مستند Word المصدر  

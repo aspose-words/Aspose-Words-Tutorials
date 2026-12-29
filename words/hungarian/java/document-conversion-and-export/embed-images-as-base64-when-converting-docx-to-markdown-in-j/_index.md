@@ -276,8 +276,6 @@ Mi a következő lépés? Próbáld meg ezt a konvertálást egy Gradle feladatb
 
 Boldog kódolást, és legyen a dokumentációd mindig hordozható és gyönyörűen megjelenített!  
 
-![képek beágyazása base64 példája](placeholder-image.png)
-
 ---
 
 **Utoljára frissítve:** 2026-12-05  

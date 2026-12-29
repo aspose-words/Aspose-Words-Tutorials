@@ -239,8 +239,6 @@ Feel free to tweak the sample, add logging, or wrap the logic into a reusable se
 
 ---
 
-![Recover damaged word file illustration](image-placeholder.png "Recover damaged word file – visual overview")
-
 ---
 
 ## What Should You Learn Next?

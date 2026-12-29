@@ -154,8 +154,6 @@ if __name__ == "__main__":
 
 Das Ausführen dieses Skripts erzeugt eine `.txt`‑Datei, die den Text des Originaldokuments und LaTeX‑Darstellungen aller Gleichungen enthält und damit das Ziel **how to convert docx to txt** erreicht.
 
-![Screenshot of save docx as txt code snippet in Python](placeholder-image.png){: .img-fluid alt="Screenshot des Codeausschnitts zum Speichern von docx als txt in Python"}
-
 ## Fazit
 
 Sie wissen jetzt, wie man **docx als txt speichert** mit Aspose.Words für Python, wie man **Word in Klartext konvertiert** und wie man **Gleichungen nach LaTeX exportiert**, wenn nötig. Das vollständige Beispiel zeigt den empfohlenen Ansatz, Word‑Dokumente in Klartext‑Dateien zu konvertieren und dabei mathematischen Inhalt zu erhalten.

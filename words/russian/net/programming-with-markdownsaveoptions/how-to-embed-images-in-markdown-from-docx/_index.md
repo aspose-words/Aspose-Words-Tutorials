@@ -210,4 +210,4 @@ $$
 
 Попробуйте, настройте параметры, и пусть ваши документы Markdown выглядят так же безупречно, как оригинальные файлы Word. Есть вопросы или необычный граничный случай? Оставьте комментарий — happy coding!  
 
-![пример как вставлять изображения](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

@@ -197,8 +197,6 @@ Assolutamente. Avvolgi la logica di caricamento e salvataggio dentro un ciclo `F
 
 ## Visual Overview
 
-![save as plain text workflow diagram](placeholder.png){alt="save as plain text workflow showing load, configure options, and save steps"}
-
 Il diagramma illustra la pipeline a tre passaggi che abbiamo appena codificato: Load → Configure → Save.
 
 ## Conclusion

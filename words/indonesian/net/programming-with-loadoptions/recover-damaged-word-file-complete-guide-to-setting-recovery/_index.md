@@ -249,8 +249,6 @@ Silakan modifikasi contoh, tambahkan logging, atau bungkus logika ke dalam layan
 
 ---
 
-![Ilustrasi memulihkan file word yang rusak](image-placeholder.png "Recover damaged word file – visual overview")
-
 ---
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?

@@ -226,5 +226,3 @@ Právě jsme **create word document** od začátku, naučili se **how to add sha
 Pokud jste připraveni jít dál, zkuste nahradit obdélník vlastním obrázkem, experimentujte s různými barvami stínů, nebo vygenerujte celý report s více sekcemi obsahujícími tvary. Aspose.Words API je dostatečně flexibilní na to, aby zvládlo vše od faktur po marketingové brožury.  
 
 Máte otázky ohledně jiných typů tvarů nebo potřebujete pomoc s integrací do služby ASP.NET Core? Zanechte komentář níže a šťastné kódování! 
-
-![vytvořit word dokument s obdélníkovým tvarem a stínem](placeholder-image.png "vytvořit word dokument s obdélníkovým tvarem a stínem

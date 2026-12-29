@@ -42,8 +42,6 @@ DOCX 파일을 수학 수식은 읽을 수 있는 상태로 **plain‑text** 로
 
 위 내용에 익숙하다면, 시작해봅시다.
 
-![DOCX를 TXT로 저장하는 예시](image-placeholder.png "DOCX를 TXT로 저장하는 예시")
-
 ## 단계 1: Aspose.Words 설치
 
 먼저, 라이브러리를 프로젝트에 추가합니다:

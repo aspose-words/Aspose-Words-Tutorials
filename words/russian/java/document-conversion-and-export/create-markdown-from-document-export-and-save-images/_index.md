@@ -252,7 +252,6 @@ class Program
 
 Откройте `ExportedDoc.md` — ссылка на изображение будет указывать на `md-resources/sample-image.png`, и картинка отобразится корректно в любом просмотрщике Markdown.
 
-![пример создания markdown из документа](placeholder.png "пример создания markdown из документа")
 [пример создания markdown из документа](placeholder.png "пример создания markdown из документа")
 
 ## Часто задаваемые варианты

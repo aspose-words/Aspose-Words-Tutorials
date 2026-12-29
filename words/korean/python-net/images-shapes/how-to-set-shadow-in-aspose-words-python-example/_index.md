@@ -56,8 +56,6 @@ Word 도형에 **그림자를 설정하는 방법**을 문서를 직접 열지 �
 
 ---
 
-![How to set shadow on a shape using Aspose.Words](image-placeholder.png){alt="Aspose.Words를 사용해 도형에 그림자 설정하기"}
-
 ## 사전 요구 사항
 
 본격적으로 시작하기 전에 다음이 준비되어 있는지 확인하세요:

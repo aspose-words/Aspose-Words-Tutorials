@@ -201,8 +201,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 नीचे एक मॉक‑अप दिया गया है कि ग्रुपेड शैप्स Word फ़ाइल के अंदर कैसे दिखते हैं।  
 
-![Screenshot of grouped shapes in a Word document created with Aspose.Words](grouped_shapes_placeholder.png "group shapes in word")
-
 *इमेज का alt टेक्स्ट एक्सेसिबिलिटी और SEO के लिए प्राइमरी कीवर्ड रखता है।*
 
 ---

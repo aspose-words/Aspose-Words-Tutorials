@@ -251,8 +251,6 @@ N'hésitez pas à modifier l'exemple, ajouter des journaux, ou encapsuler la log
 
 ---
 
-![Illustration de récupération de fichier Word endommagé](image-placeholder.png "Récupérer un fichier Word endommagé – aperçu visuel")
-
 ---
 
 ## Que devriez‑vous apprendre ensuite ?

@@ -50,8 +50,6 @@ url: /zh/java/document-conversion-and-export/how-to-export-markdown-from-word-us
 
 现在我们可以开始编写代码了。
 
-![展示从 DOCX → Aspose.Words → Markdown 流程的图示（how to export markdown）](image-placeholder.png "how to export markdown 流程图")
-
 *图片说明：how to export markdown 流程图*
 
 ## 第 1 步 – 加载源 Word 文档  

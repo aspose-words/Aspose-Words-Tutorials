@@ -231,5 +231,3 @@ A: 设置 `txtSaveOptions.PreserveTableLayout = true;` 和 `txtSaveOptions.Prese
 准备好接受下一个挑战了吗？尝试将此工作流与 markdown 生成器链式结合，生成包含文本和 LaTeX 的完整 `.md` 文件——非常适合基于 Git 的文档或静态站点生成器。或者探索 Aspose 的 `PdfSaveOptions`，同时获取 PDF 版本和纯文本文件。
 
 如果遇到任何问题，请在下方留言。祝编码愉快，尽情享受将 Word 公式转换为干净 LaTeX 的简便吧！
-
-![保存 DOCX 为 TXT 并带有 LaTeX 公式的示意图](placeholder-image.png "save docx as txt 示例")

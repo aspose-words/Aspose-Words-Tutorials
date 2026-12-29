@@ -38,8 +38,6 @@ url: /zh-hant/net/working-with-fonts/enable-font-warnings-in-aspose-words-comple
 
 ---
 
-![啟用字型警告圖示說明缺少字型被替換時的事件流程](placeholder-image.png "啟用字型警告圖示")
-
 *替代文字：顯示缺少字型被替換時事件流程的啟用字型警告圖示。*
 
 ## 步驟 1：設定 LoadOptions 並啟用字型警告

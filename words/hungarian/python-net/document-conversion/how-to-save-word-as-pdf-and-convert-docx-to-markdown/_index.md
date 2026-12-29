@@ -44,8 +44,6 @@ Ha **Word dokumentumot PDF‑ként** szeretne menteni, miközben ugyanazt a DOCX
 
 Az útmutató lépésről lépésre bemutatja a szükséges importálásokat, opciókonfigurációkat és mentési hívásokat, így még ma be tud másolni egy működő szkriptet a projektjébe.
 
-![Diagram illustrating how to save Word as PDF using Aspose.Words in Python](image-placeholder.png "Diagram showing the save Word as PDF workflow")
-
 ## Előfeltételek
 
 Mielőtt elkezdené, győződjön meg arról, hogy rendelkezik:

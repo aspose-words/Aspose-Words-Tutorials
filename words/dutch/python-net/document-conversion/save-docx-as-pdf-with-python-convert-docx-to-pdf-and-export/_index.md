@@ -192,8 +192,6 @@ Klaar voor de volgende stap? Probeer een watermerk toe te voegen, aangepaste let
 
 Als je tegen een probleem aanloopt of ideeën hebt om deze gids uit te breiden — misschien wil je **document pdf python opslaan** met encryptie of digitale handtekeningen — laat dan een reactie achter. Veel plezier met coderen, en geniet van het maken van toegankelijke PDF's!  
 
-![save docx als pdf voorbeeld – PDF-uitvoer met zwevende vormen als inline‑tags](placeholder-image.png "save docx als pdf voorbeeld")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

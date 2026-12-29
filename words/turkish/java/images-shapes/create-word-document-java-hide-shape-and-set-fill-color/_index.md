@@ -53,8 +53,6 @@ The tutorial also explains **how to hide shape** in a Word file, **how to insert
 
 ---
 
-![Java ile Word belgesi oluştur – gizli şekil önizlemesi](image-placeholder.png){.align-center width=600 alt="Java ile Word belgesi oluştur – gizli şekil önizlemesi"}
-
 ## Java ile Word belgesi oluştur – belge ve builder'ı başlatma
 
 The first step is to create a blank Word document and a `DocumentBuilder` that lets you add content. Initializing these objects allocates the internal structures Aspose.Words needs to track pages, paragraphs, and shapes.

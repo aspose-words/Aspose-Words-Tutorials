@@ -58,8 +58,6 @@ In this guide we’ll walk through the exact steps to **enable recovery mode**, 
 
 That’s it. No extra tools, no manual XML fiddling. Just a few lines of C#.
 
-![enable recovery mode in Aspose.Words](image-url-placeholder.png)
-
 *Image alt text: enable recovery mode in Aspose.Words*
 
 ## Step 1: Install Aspose.Words and set up the project

@@ -236,5 +236,3 @@ Armed with this pattern you can log missing fonts for compliance, alert users in
 Happy coding, and may your documents always render with the right typeface!  
 
 ---  
-
-![Diagram showing Aspose.Words loading a document, invoking FontSettings, triggering a warning callback, and outputting substitution info](image-placeholder.png "aspose font substitution workflow")

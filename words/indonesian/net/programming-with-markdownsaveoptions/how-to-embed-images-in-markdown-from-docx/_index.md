@@ -221,4 +221,4 @@ Jika Anda siap melangkah lebih jauh, pertimbangkan:
 
 Cobalah, sesuaikan opsi, dan biarkan dokumen Markdown Anda tampak semenarik dokumen Word aslinya. Ada pertanyaan atau kasus tepi yang unik? Tinggalkan komentar—selamat coding!  
 
-![how to embed images example](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

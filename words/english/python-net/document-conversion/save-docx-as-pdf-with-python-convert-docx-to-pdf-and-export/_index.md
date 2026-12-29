@@ -191,8 +191,6 @@ Ready for the next step? Try adding a watermark, embedding custom fonts, or batc
 
 If you hit a snag or have ideas for extending this guide—maybe you want to **save document pdf python** with encryption or digital signatures—drop a comment below. Happy coding, and enjoy creating accessible PDFs!  
 
-![save docx as pdf example – PDF output showing floating shapes as inline tags](placeholder-image.png "save docx as pdf example")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

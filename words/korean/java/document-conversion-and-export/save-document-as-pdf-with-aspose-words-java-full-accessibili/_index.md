@@ -257,8 +257,6 @@ public class PdfUaHorizontalRule {
 
 PDF/UA 준수, 라이선스, 기타 Word 요소 처리에 대한 질문이 있나요? 댓글을 남기거나 Aspose 공식 문서를 확인하세요—다양한 예제가 준비되어 있습니다. 즐거운 코딩 되시고, 접근 가능한 PDF 만들기를 즐기세요! 
 
-![Aspose.Words Java를 사용하여 문서를 PDF로 저장 – 접근 가능한 PDF 예시](placeholder-image.png "Aspose.Words Java를 사용하여 문서를 PDF로 저장 – 접근 가능한 PDF 예시")
-
 ## Related Tutorials
 
 - [Aspose.Words for Java로 문서를 PDF로 저장하는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

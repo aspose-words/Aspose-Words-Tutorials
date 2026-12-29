@@ -59,8 +59,6 @@ I den här guiden går vi igenom de exakta stegen för att **aktivera återstäl
 
 Det är allt. Inga extra verktyg, ingen manuell XML‑klurning. Bara några rader C#.
 
-![aktivera återställningsläge i Aspose.Words](image-url-placeholder.png)
-
 *Bildtext: aktivera återställningsläge i Aspose.Words*
 
 ## Steg 1: Installera Aspose.Words och konfigurera projektet

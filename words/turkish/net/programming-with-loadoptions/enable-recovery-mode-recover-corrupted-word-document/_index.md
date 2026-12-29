@@ -59,8 +59,6 @@ Bu rehberde **kurtarma modunu etkinleştirme**, bozuk dosyayı yükleme ve kulla
 
 Hepsi bu. Başka bir araç, manuel XML düzenlemesi yok. Sadece birkaç satır C#.
 
-![Aspose.Words'ta kurtarma modunu etkinleştirme](image-url-placeholder.png)
-
 *Image alt text: Aspose.Words'ta kurtarma modunu etkinleştirme*
 
 ## Adım 1: Aspose.Words'u kurun ve projeyi ayarlayın

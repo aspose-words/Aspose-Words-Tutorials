@@ -225,8 +225,6 @@ public class WordToMarkdownDemo {
 
 Çalıştırın, `TableExport.md` dosyasını açın; tablolar Markdown içinde HTML olarak render edilecek. Saf Markdown tablolarına ihtiyacınız olursa, `MarkdownExportAsHtml.TABLES` yerine `MarkdownExportAsHtml.NONE` kullanın — bu da **export tables markdown** geçişidir.
 
-![Save Word as Markdown with HTML tables](placeholder-image.png "Save Word as Markdown
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ek API özelliklerini keşfetmenize yardımcı olacak tam çalışan kod örnekleri içerir.

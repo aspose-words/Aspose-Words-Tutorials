@@ -276,8 +276,6 @@ Passi successivi? Prova a concatenare questa conversione in un task Gradle, o a 
 
 Happy coding, and may your documentation always stay portable and beautifully rendered!  
 
-![incorpora immagini come base64 esempio](placeholder-image.png)
-
 ---
 
 **Ultimo aggiornamento:** 2026-12-05  

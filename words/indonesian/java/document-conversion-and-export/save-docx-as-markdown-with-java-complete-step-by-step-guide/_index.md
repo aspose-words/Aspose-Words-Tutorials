@@ -186,8 +186,6 @@ Ide‑ide ini kembali ke kata kunci sekunder **convert word to markdown** dan **
 
 ---
 
-![contoh menyimpan docx sebagai markdown](image-placeholder.png "Ilustrasi dokumen Word yang dikonversi menjadi Markdown")
-
 *Teks alt gambar: contoh menyimpan docx sebagai markdown – representasi visual proses konversi.*
 
 ## Kesimpulan

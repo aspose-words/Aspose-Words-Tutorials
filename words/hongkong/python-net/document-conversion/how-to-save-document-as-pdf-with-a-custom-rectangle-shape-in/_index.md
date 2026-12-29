@@ -181,8 +181,6 @@ if __name__ == "__main__":
 
 執行此腳本會產生 `shadow_rectangle.pdf`，其外觀如下：
 
-![生成的 PDF 圖示，顯示在 save document as pdf 後的矩形形狀](placeholder-image.png)
-
 *此 PDF 只有單一頁面，中心有一個帶黑色陰影的矩形。*
 
 ## 常見問題與邊緣情況

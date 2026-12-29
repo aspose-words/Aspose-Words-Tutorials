@@ -184,8 +184,6 @@ public class DocxToMarkdown {
 
 Эти идеи связаны с вторичными ключевыми словами **convert word to markdown** и **java convert docx to markdown**, показывая, как фрагмент кода вписывается в более крупные рабочие процессы.
 
-![пример сохранения docx как markdown](image-placeholder.png "Иллюстрация процесса конвертации документа Word в Markdown")
-
 *Текст alt изображения: пример сохранения docx как markdown – визуальное представление процесса конвертации.*
 
 ## Заключение

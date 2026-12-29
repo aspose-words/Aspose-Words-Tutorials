@@ -221,4 +221,4 @@ Om du är redo att gå vidare, överväg:
 
 Prova det, justera alternativen, och låt dina Markdown‑dokument se lika polerade ut som de ursprungliga Word‑filerna. Har du frågor eller ett udda kantfall? Lämna en kommentar—lycklig kodning!  
 
-![how to embed images example](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

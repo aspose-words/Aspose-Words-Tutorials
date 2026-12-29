@@ -53,8 +53,6 @@ Tutorial ini juga menjelaskan **how to hide shape** dalam file Word, **how to in
 
 ---
 
-![Buat dokumen word java – pratinjau bentuk tersembunyi](image-placeholder.png){.align-center width=600 alt="Buat dokumen word java – pratinjau bentuk tersembunyi"}
-
 ## Buat dokumen word java – inisialisasi dokumen dan builder
 
 Langkah pertama adalah membuat dokumen Word kosong dan `DocumentBuilder` yang memungkinkan Anda menambahkan konten. Menginisialisasi objek-objek ini mengalokasikan struktur internal yang dibutuhkan Aspose.Words untuk melacak halaman, paragraf, dan bentuk.

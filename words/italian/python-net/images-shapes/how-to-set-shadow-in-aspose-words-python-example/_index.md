@@ -58,8 +58,6 @@ In questo tutorial percorreremo un esempio completo e eseguibile che mostra **co
 
 ---
 
-![Come impostare l'ombra su una forma usando Aspose.Words](image-placeholder.png){alt="Come impostare l'ombra su una forma usando Aspose.Words"}
-
 ## Prerequisiti
 
 Prima di immergerci, assicurati di avere:

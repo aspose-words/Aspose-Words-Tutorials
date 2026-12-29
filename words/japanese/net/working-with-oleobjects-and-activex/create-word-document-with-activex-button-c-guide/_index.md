@@ -167,7 +167,6 @@ doc.Save(outputPath);
 生成されたファイルを Microsoft Word（Windows のみ）で開きます。 “Click Me” とラベル付けされたクリック可能なボタンが表示されるはずです。ボタンをクリックすると CommandButton のデフォルトアクションがトリガーされますが、VBA コードを添付しない限り何も起こりません。ただしコントロール自体は完全に機能します。
 
 > **Expected output:** 1 ページだけの .docx ファイルで、挿入ポイントにセンタリングされた 120 × 30 pt のボタンが配置され、キャプションは “Click Me”。  
-> ![ActiveX button inserted into a Word document](placeholder-image.png)  
 > *Image alt text:* **ActiveX button inserted into a Word document using C#** (matches `og_image_alt`).
 
 ---

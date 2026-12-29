@@ -116,8 +116,6 @@ print(f"Document saved to {output_path}")
 
 Khi bạn mở `output.docx`, bạn sẽ thấy một hình chữ nhật đơn giản với bóng xám nhẹ lệch về phía dưới‑phải. Độ trong suốt 30 % của bóng khiến hình dạng trông như được nâng lên khỏi trang.
 
-![Add shadow to shape example](placeholder-image.png){: .align-center alt="Ví dụ thêm bóng cho hình dạng trong tài liệu Word được tạo bằng Python"}
-
 ## Đoạn mã đầy đủ, có thể chạy
 
 Kết hợp tất cả các phần lại với nhau sẽ cho bạn một đoạn mã tự chứa mà bạn có thể sao chép, dán và chạy ngay lập tức.

@@ -52,8 +52,6 @@ url: /th/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-co
 
 ---
 
-![Create word document java – hidden shape preview](image-placeholder.png){.align-center width=600 alt="Create word document java – hidden shape preview"}
-
 ## Create word document java – initialize document and builder
 
 ขั้นตอนแรกคือการสร้างเอกสาร Word เปล่าและ `DocumentBuilder` ที่ช่วยให้คุณเพิ่มเนื้อหา การเริ่มต้นอ็อบเจ็กต์เหล่านี้จะจัดสรรโครงสร้างภายในที่ Aspose.Words ต้องการเพื่อจัดการหน้า, ย่อหน้า, และรูปร่าง

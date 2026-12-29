@@ -45,8 +45,6 @@ Si vous devez **enregistrer Word en PDF** tout en convertissant le même fichier
 
 Le guide parcourt chaque importation requise, configuration d'options et appel de sauvegarde, afin que vous puissiez copier‑coller un script fonctionnel dans votre projet dès aujourd'hui.
 
-![Diagramme illustrant comment enregistrer Word en PDF avec Aspose.Words en Python](image-placeholder.png "Diagramme montrant le flux de travail d'enregistrement de Word en PDF")
-
 ## Prérequis
 
 * Python 3.8+ installé.

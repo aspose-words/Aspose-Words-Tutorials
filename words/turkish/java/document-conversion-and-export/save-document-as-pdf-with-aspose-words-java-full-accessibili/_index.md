@@ -259,8 +259,6 @@ Bir sonraki zorluğa hazır mısınız? Özel meta veriler eklemeyi, yazı tiple
 
 PDF/UA uyumluluğu, lisanslama veya diğer Word öğeleriyle ilgili sorularınız mı var? Yorum bırakın veya Aspose'un resmi dokümantasyonuna göz atın—keşfedilecek çok sayıda örnek var. Kodlamaktan keyif alın ve erişilebilir PDF'ler oluşturmanın tadını çıkarın!
 
-![Aspose.Words Java kullanarak belgeyi pdf olarak kaydet – erişilebilir PDF örneği](placeholder-image.png "Aspose.Words Java kullanarak belgeyi pdf olarak kaydet – erişilebilir PDF örneği")
-
 ## İlgili Öğreticiler
 
 - [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)

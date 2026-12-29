@@ -198,8 +198,6 @@ Absolutamente. Envuelve la lógica de carga y guardado dentro de un bucle `File[
 
 ## Visión General Visual
 
-![save as plain text workflow diagram](placeholder.png){alt="save as plain text workflow showing load, configure options, and save steps"}
-
 El diagrama ilustra la tubería de tres pasos que acabamos de codificar: Cargar → Configurar → Guardar.
 
 ## Conclusión

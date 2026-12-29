@@ -43,8 +43,6 @@ url: /ar/python/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-
 
 الدليل يمر عبر كل الاستيرادات المطلوبة، وتكوين الخيارات، واستدعاء الحفظ، بحيث يمكنك نسخ ولصق سكريبت يعمل في مشروعك اليوم.
 
-![مخطط يوضح كيفية حفظ Word كـ PDF باستخدام Aspose.Words في Python](image-placeholder.png "مخطط يوضح سير عمل حفظ Word كـ PDF")
-
 ## المتطلبات المسبقة
 
 * Python 3.8+ مثبت.

@@ -56,8 +56,6 @@ url: /th/python/images-shapes/how-to-set-shadow-in-aspose-words-python-example/
 
 ---
 
-![วิธีตั้งเงาบนรูปทรงโดยใช้ Aspose.Words](image-placeholder.png){alt="วิธีตั้งเงาบนรูปทรงโดยใช้ Aspose.Words"}
-
 ## ข้อกำหนดเบื้องต้น
 
 ก่อนที่เราจะลงมือทำ, โปรดตรวจสอบว่าคุณมี:

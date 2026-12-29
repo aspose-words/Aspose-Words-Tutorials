@@ -202,8 +202,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Berikut adalah contoh tampilan bentuk yang dikelompokkan di dalam file Word.  
 
-![Screenshot of grouped shapes in a Word document created with Aspose.Words](grouped_shapes_placeholder.png "group shapes in word")
-
 *Alt teks gambar berisi kata kunci utama untuk aksesibilitas dan SEO.*
 
 ---

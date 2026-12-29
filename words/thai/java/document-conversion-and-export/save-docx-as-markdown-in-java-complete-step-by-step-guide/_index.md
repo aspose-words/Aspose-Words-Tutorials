@@ -37,8 +37,6 @@ url: /th/java/document-conversion-and-export/save-docx-as-markdown-in-java-compl
 
 เท่านี้เอง ไม่ต้องใช้บริการภายนอก ไม่ต้องเรียกคลาวด์ เพียงโค้ด Java ธรรมดาที่คุณสามารถรันได้บนเครื่อง
 
-![Save docx as markdown flowchart](image-placeholder.png "Diagram showing the conversion pipeline for save docx as markdown")
-
 ## บันทึก docx เป็น markdown – ภาพรวมขั้นตอน
 
 ด้านล่างเป็นแผนภาพระดับสูง แต่ละส่วนขยายจากความรับผิดชอบเดียว ทำให้โค้ดอ่านง่ายและบำรุงรักษาได้

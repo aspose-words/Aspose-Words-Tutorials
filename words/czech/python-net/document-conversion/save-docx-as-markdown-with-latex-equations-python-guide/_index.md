@@ -232,8 +232,6 @@ Vyzkoušejte to s vlastními výzkumnými poznámkami, přednáškovými slidemi
 
 Máte zpětnou vazbu, příběhy o okrajových případech nebo jiný pracovní postup? Zanechte komentář níže a pojďme konverzaci udržet v chodu. Šťastné kódování! 🚀
 
-![Snímek obrazovky markdown souboru zobrazujícího LaTeX rovnice po uložení docx jako markdown](image-placeholder.png "příklad uložení docx jako markdown")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

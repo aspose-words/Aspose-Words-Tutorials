@@ -168,8 +168,6 @@ Word 中的 *content control* 由 `StructuredDocumentTag`（SDT）表示。下�
 
 运行完整程序后不会在控制台输出任何信息，但生成的 `output.docx` 如下所示：
 
-![Word document showing a content control with placeholder text](images/content-control-placeholder.png "Screenshot showing how to insert content control in a Word document")
-
 *图片替代文字:* **展示在 Word 文档中插入内容控件的截图**（包含主要关键词）。
 
 占位符 “Enter text here” 以浅灰色显示。点击框内即可输入真实内容，证明内容控件已正常工作。

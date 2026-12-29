@@ -233,5 +233,3 @@ class Program
 هل أنت مستعد للتحدي التالي؟ جرّب ربط هذه العملية بمولد markdown لإنشاء ملف `.md` كامل يتضمن النص وLaTeX—مثالي لتوثيق مدعوم بـ Git أو مولّدات مواقع ثابتة. أو استكشف `PdfSaveOptions` من Aspose للحصول على نسخة PDF إلى جانب الملف النصي.
 
 إذا واجهتك أي صعوبات، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع ببساطة تحويل معادلات Word إلى LaTeX نظيف! 
-
-![Illustration of saving a DOCX as TXT with LaTeX equations](placeholder-image.png "save docx as txt example")

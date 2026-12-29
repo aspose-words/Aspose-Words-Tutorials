@@ -39,8 +39,6 @@ Nếu bất kỳ mục nào trên nghe lạ, đừng lo—mỗi yêu cầu sẽ 
 
 ---
 
-![luồng chuyển đổi docx sang pdf tutorial](image-placeholder.png "Sơ đồ minh họa một docx to pdf tutorial sử dụng LowCode")
-
 ## docx to pdf tutorial – Bước 1: Xác định đường dẫn tệp
 
 Điều đầu tiên bạn phải làm là cho trình chuyển đổi biết nơi tìm tệp DOCX nguồn và nơi lưu PDF kết quả. Việc hard‑coding đường dẫn hoạt động cho một demo nhanh, nhưng trong dự án thực tế bạn có thể sẽ đọc chúng từ file cấu hình hoặc form giao diện người dùng.

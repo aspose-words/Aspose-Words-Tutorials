@@ -52,8 +52,6 @@ Dat is alles – geen extra frameworks, geen zware converters. Als je al Mav
 
 Nu kunnen we beginnen met coderen.
 
-![Diagram showing the flow from DOCX → Aspose.Words → Markdown (how to export markdown)](image-placeholder.png "how to export markdown flow diagram")
-
 *Afbeeldings‑alt‑tekst: hoe markdown export flow diagram*
 
 ## Stap 1 – Laad het bron‑Word‑document  

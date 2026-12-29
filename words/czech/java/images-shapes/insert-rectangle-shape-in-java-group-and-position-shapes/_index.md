@@ -144,8 +144,6 @@ Nakonec dokument uložíme na disk. Cesta může být absolutní nebo relativní
 
 Když otevřete `GroupShape.docx` v Microsoft Word, uvidíte dva obdélníky vedle sebe, oba uzamčené uvnitř světle šedého rámečku. Výběrem šedého rámečku zvýrazníte oba obdélníky najednou — důkaz, že **how to group shapes** opravdu funguje.
 
-![Grouped rectangles in a Word document](placeholder-image.png){: .center-image alt="Příklad vložení obdélníkového tvaru ukazující dva obdélníky seskupené v Java‑generovaném souboru DOCX"}
-
 *Text alt obrázku (SEO):* **insert rectangle shape example showing two rectangles grouped in a Java‑generated DOCX file**.
 
 ## Očekávaný výstup

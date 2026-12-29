@@ -39,8 +39,6 @@ url: /ar/java/images-shapes/create-blank-word-with-shadow-in-java-full-guide/
 
 ---
 
-![create blank word document with shadow example](image-placeholder.png){: .center alt="مثال على إنشاء مستند Word فارغ مع ظل"}
-
 ## إنشاء مستند Word فارغ – تهيئة الـ Document
 
 الخطوة الأولى هي إنشاء ملف Word جديد وفارغ تماماً. فكر فيه كقماش نظيف يمكنك لاحقاً رسم الأشكال أو الجداول أو النصوص عليه.

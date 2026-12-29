@@ -135,8 +135,6 @@ After the chart is fully configured, you can **generate word file** by saving th
 
 When you open `CustomPieChart.docx`, you will see a pie chart with four slices, each labeled outside the slice, connected by leader lines, and displaying both value and percentage.
 
-![Screenshot of a Word document that contains a customized pie chart created with C#](image-placeholder.png)
-
 *The image shows the final result of the **create word document** tutorial.*
 
 ## Common variations and edge cases

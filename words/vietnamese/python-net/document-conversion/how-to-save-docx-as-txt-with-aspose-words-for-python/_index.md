@@ -152,8 +152,6 @@ if __name__ == "__main__":
 
 Chạy script này sẽ tạo ra một tệp `.txt` chứa văn bản gốc của tài liệu và các biểu diễn LaTeX của bất kỳ phương trình nào, đạt được mục tiêu **cách chuyển đổi docx sang txt**.
 
-![Screenshot of save docx as txt code snippet in Python](placeholder-image.png){: .img-fluid alt="Ảnh chụp màn hình đoạn mã lưu docx thành txt trong Python"}
-
 ## Kết luận
 
 Bây giờ bạn đã biết cách **lưu docx thành txt** bằng Aspose.Words cho Python, cách **chuyển đổi word sang văn bản thuần**, và cách **xuất phương trình sang latex** khi cần. Ví dụ hoàn chỉnh minh họa cách tiếp cận được khuyến nghị để chuyển đổi tài liệu Word sang tệp văn bản thuần trong khi giữ lại nội dung toán học.

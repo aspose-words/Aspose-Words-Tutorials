@@ -215,4 +215,4 @@ Ha készen állsz a továbblépésre, fontold meg:
 
 Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a Markdown dokumentumaid olyan kifinomultak legyenek, mint az eredeti Word fájlok. Van kérdésed vagy egy szokatlan szélhelyzet? Írj egy megjegyzést — jó kódolást!  
 
-![hogyan ágyazzunk be képeket példa](placeholder-image.png)   <!-- alt text includes primary keyword -->
+   <!-- alt text includes primary keyword -->

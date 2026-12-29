@@ -119,8 +119,6 @@ print(f"Document saved to {output_path}")
 
 Saat Anda membuka `output.docx`, Anda akan melihat persegi panjang polos dengan bayangan abu‑abu halus yang bergeser ke kanan‑bawah. Transparansi bayangan 30 % membuat bentuk tampak terangkat dari halaman.
 
-![Add shadow to shape example](placeholder-image.png){: .align-center alt="Contoh menambahkan bayangan pada bentuk dalam dokumen Word yang dibuat dengan Python"}
-
 ## Skrip lengkap yang dapat dijalankan
 
 Menggabungkan semua bagian menghasilkan skrip mandiri yang dapat Anda salin, tempel, dan jalankan segera.

@@ -61,8 +61,6 @@ dotnet add package Aspose.Words
 
 ---
 
-![convert word to pdf using Aspose.Words in C#](image-placeholder.png "convert word to pdf using Aspose.Words in C#")
-
 ---
 
 ## Implementação passo a passo
