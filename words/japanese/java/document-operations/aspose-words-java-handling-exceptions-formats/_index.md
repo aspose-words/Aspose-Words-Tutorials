@@ -30,22 +30,6 @@ Word 文書の **デジタル署名を検証** しながら、破損したファ
 コードに入る前に、開発環境が整っていることを確認しましょう。
 
 ## よくある質問
-
-**Q: Aspose.Words はパスワード保護（暗号化）された Word ファイルをサポートしていますか？**  
-A: はい。適切なパスワードでドキュメントをロードするか、`LoadOptions` で復号パラメータを指定します。
-
-**Q: ドキュメント全体をロードせずにデジタル署名を検証できますか？**  
-A: `FileFormatUtil.detectFileFormat` メソッドは署名検出に必要なヘッダー情報だけを読み取るため、軽量です。
-
-**Q: 多数のファイルに対して暗号化検出をバッチ処理する方法は？**  
-A: ファイルをループし、各ファイルで `detectFileFormat` を呼び出し、`info.isEncrypted()` を記録すればスケーラブルに処理できます。
-
-**Q: Aspose.Words が抽出できる画像形式は？**  
-A: PNG、JPEG、BMP、GIF、TIFF、EMF が `shape.getImageData().getImageType()` を通じてサポートされています。
-
-**Q: 各 Aspose 製品ごとに別々のライセンスが必要ですか？**  
-A: はい。Words、PDF、Cells など、各ライブラリはそれぞれ専用のライセンスファイルが必要です。
-
 - **デジタル署名はどうやって検証しますか？** `FileFormatUtil.detectFileFormat(...).hasDigitalSignature()` を使用します。  
 - **破損したファイルを示す例外はどれですか？** `FileCorruptedException`。  
 - **Aspose.Words は HTML のエンコーディングを検出できますか？** はい、`FileFormatUtil.detectFileFormat` で可能です。  
@@ -232,6 +216,23 @@ for (Shape shape : (Iterable<Shape>) shapes) {
 - 不要な try/catch のオーバーヘッドを避けるため、対象を絞った例外処理を使用。  
 - 頻繁に処理するファイルタイプについては `FileFormatInfo` の結果をキャッシュ。  
 - 大容量ファイルを扱う際は `Document` オブジェクトを速やかに解放し、メモリを確保。
+
+## よくある質問
+
+**Q: Aspose.Words はパスワード保護（暗号化）された Word ファイルをサポートしていますか？**  
+A: はい。適切なパスワードでドキュメントをロードするか、`LoadOptions` で復号パラメータを指定します。
+
+**Q: ドキュメント全体をロードせずにデジタル署名を検証できますか？**  
+A: `FileFormatUtil.detectFileFormat` メソッドは署名検出に必要なヘッダー情報だけを読み取るため、軽量です。
+
+**Q: 多数のファイルに対して暗号化検出をバッチ処理する方法は？**  
+A: ファイルをループし、各ファイルで `detectFileFormat` を呼び出し、`info.isEncrypted()` を記録すればスケーラブルに処理できます。
+
+**Q: Aspose.Words が抽出できる画像形式は？**  
+A: PNG、JPEG、BMP、GIF、TIFF、EMF が `shape.getImageData().getImageType()` を通じてサポートされています。
+
+**Q: 各 Aspose 製品ごとに別々のライセンスが必要ですか？**  
+A: はい。Words、PDF、Cells など、各ライブラリはそれぞれ専用のライセンスファイルが必要です。
 
 ## 参考資料
 
