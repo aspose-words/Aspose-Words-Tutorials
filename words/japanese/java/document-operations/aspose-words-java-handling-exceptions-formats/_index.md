@@ -29,7 +29,7 @@ Word 文書の **デジタル署名を検証** しながら、破損したファ
 
 コードに入る前に、開発環境が整っていることを確認しましょう。
 
-## よくある質問
+## クイック回答
 - **デジタル署名はどうやって検証しますか？** `FileFormatUtil.detectFileFormat(...).hasDigitalSignature()` を使用します。  
 - **破損したファイルを示す例外はどれですか？** `FileCorruptedException`。  
 - **Aspose.Words は HTML のエンコーディングを検出できますか？** はい、`FileFormatUtil.detectFileFormat` で可能です。  

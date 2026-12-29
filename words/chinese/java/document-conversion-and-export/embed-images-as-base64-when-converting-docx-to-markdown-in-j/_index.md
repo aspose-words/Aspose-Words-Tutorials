@@ -77,7 +77,7 @@ url: /zh/java/document-conversion-and-export/embed-images-as-base64-when-convert
 
 > **先决条件：** Java 17（或任何近期的 LTS 版本），Maven 或 Gradle，以及 Aspose.Words for Java 许可证（免费试用可用于测试）。
 
-## 常见问题快速解答
+## 快速答案
 - **我可以在不使用额外文件的情况下嵌入图像吗？** 是的——将 `ExportImagesAsBase64` 设置为 `true`，每张图片都会变成 data URI。
 - **公式会是图像还是 LaTeX？** LaTeX。将 `OfficeMathExportMode` 设置为 `LATEX` 可获得原始的 `$…$` 块。
 - **这也适用于 .doc 文件吗？** 当然。Aspose.Words 对 `.doc` 和 `.docx` 采用相同的处理方式。
