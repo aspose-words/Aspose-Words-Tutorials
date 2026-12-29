@@ -155,19 +155,19 @@ Azzal, hogy elsajátította a `MarkdownLoadOptions` Az Aspose.Words Java-ban kö
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a nem támogatott Markdown-funkciókat Wordbe konvertáláskor?**
-V1: Használja a `MarkdownLoadOptions` beállításokat a konverziók finomhangolásához, de vegye figyelembe, hogy egyes funkciók manuális módosítást igényelhetnek a konvertálás után.
+**Hogyan kezelhetem a nem támogatott Markdown-funkciókat Wordbe konvertáláskor?**  
+Használja a `MarkdownLoadOptions` beállításokat a konverziók finomhangolásához, de vegye figyelembe, hogy egyes funkciók manuális módosítást igényelhetnek a konvertálás után.
 
-**2. kérdés: Automatizálhatom a dokumentumok konvertálását termelési környezetben?**
-A2: Igen, az Aspose.Words támogatja az automatizálást, és integrálható a CI/CD folyamatokba a zökkenőmentes dokumentumkezelés érdekében.
+**Automatizálhatom a dokumentumok konvertálását termelési környezetben?**  
+Igen, az Aspose.Words támogatja az automatizálást, és integrálható a CI/CD folyamatokba a zökkenőmentes dokumentumkezelés érdekében.
 
-**3. kérdés: Mi van, ha a Markdownom összetett beágyazott listákat vagy táblázatokat tartalmaz?**
-A3: Az Aspose.Words a legtöbb Markdown funkciót jól kezeli, de a kimenetet manuálisan kell ellenőrizni a pontosság biztosítása érdekében.
+**Mi van, ha a Markdownom összetett beágyazott listákat vagy táblázatokat tartalmaz?**  
+Az Aspose.Words a legtöbb Markdown funkciót jól kezeli, de a kimenetet manuálisan kell ellenőrizni a pontosság biztosítása érdekében.
 
-**4. kérdés: Van-e korlátozás az Aspose.Words által egyidejűleg feldolgozható fájlok számára?**
+**Van-e korlátozás az Aspose.Words által egyidejűleg feldolgozható fájlok számára?**  
 4. válasz: Bár nincs szigorú fájlszám-korlát, a teljesítmény a rendszer erőforrásaitól függ. Szükség esetén érdemes lehet nagy kötegeket egymás után feldolgozni.
 
-**5. kérdés: Hogyan oldhatom meg a licencelési problémákat a fejlesztés során?**
+**Hogyan oldhatom meg a licencelési problémákat a fejlesztés során?**  
 5. válasz: Győződjön meg arról, hogy a licencfájlra helyesen hivatkoznak a kódban, és fontolja meg ideiglenes vagy próbalicenc igénylését az Aspose-tól a teljes funkciók eléréséhez.
 
 ## Erőforrás

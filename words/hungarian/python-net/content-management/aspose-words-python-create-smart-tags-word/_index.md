@@ -209,19 +209,19 @@ A következő lépések közé tartozik az Aspose.Words fejlettebb funkcióinak 
 
 ## GYIK szekció
 
-**1. kérdés: Mi a célja az intelligens címkéknek a Wordben?**  
+**Mi a célja az intelligens címkéknek a Wordben?**  
 Az intelligens címkék automatikusan felismerik és feldolgozzák a meghatározott adattípusokat, ezáltal javítva a dokumentumok funkcionalitását.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a sok intelligens címkét tartalmazó nagyméretű dokumentumokat?**  
+**Hogyan kezelhetem hatékonyan a sok intelligens címkét tartalmazó nagyméretű dokumentumokat?**  
 Használja a kötegelt feldolgozást és optimalizálja az XML tulajdonságok használatát az erőforrások hatékony kezelése érdekében.
 
-**3. kérdés: Módosíthatom a meglévő intelligens címkéket az Aspose.Words for Python segítségével?**  
+**Módosíthatom a meglévő intelligens címkéket az Aspose.Words for Python segítségével?**  
 Igen, a bemutatott módon hozzáférhet és frissítheti a meglévő intelligens címkék tulajdonságait.
 
-**4. kérdés: Melyek a dokumentumok integritásának megőrzésére vonatkozó legjobb gyakorlatok az intelligens címkék módosításakor?**  
+**Melyek a dokumentumok integritásának megőrzésére vonatkozó legjobb gyakorlatok az intelligens címkék módosításakor?**  
 tömeges módosítások elvégzése előtt mindig készítsen biztonsági másolatot a dokumentumairól az adatbiztonság érdekében.
 
-**5. kérdés: Hogyan oldhatom meg az intelligens címkék létrehozásával kapcsolatos problémákat az Aspose.Words programban?**  
+**Hogyan oldhatom meg az intelligens címkék létrehozásával kapcsolatos problémákat az Aspose.Words programban?**  
 Gondoskodjon az XML-tulajdonságok megfelelő konfigurációjáról, és ellenőrizze, hogy minden előfeltétel teljesül-e.
 
 ## Erőforrás

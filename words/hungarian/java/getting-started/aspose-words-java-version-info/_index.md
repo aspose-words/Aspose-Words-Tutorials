@@ -135,20 +135,20 @@ Következő lépésként érdemes lehet az Aspose.Words további funkcióit is m
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Words programot Java-hoz Maven használatával?**
-A1: Adja hozzá az „Aspose.Words beállítása” részben megadott függőségi kódrészletet a `pom.xml` fájl.
+**Hogyan telepíthetem az Aspose.Words programot Java-hoz Maven használatával?**  
+Adja hozzá az „Aspose.Words beállítása” részben megadott függőségi kódrészletet a `pom.xml` fájl.
 
-**2. kérdés: Használhatom az Aspose.Words-öt licenc nélkül?**
+**Használhatom az Aspose.Words-öt licenc nélkül?**  
 2. válasz: Igen, az Aspose.Words használható korlátozásokkal. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes vagy megvásárolni egy licencet.
 
-**3. kérdés: Mi az Aspose.Words legújabb verziója Java-hoz?**
-A3: Ellenőrzés [Az Aspose letöltési oldala](https://releases.aspose.com/words/java/) a legújabb kiadáshoz.
+**Mi az Aspose.Words legújabb verziója Java-hoz?**  
+Ellenőrzés [Az Aspose letöltési oldala](https://releases.aspose.com/words/java/) a legújabb kiadáshoz.
 
-**4. kérdés: Hogyan jeleníthetek meg más metaadatokat az alkalmazásomról az Aspose.Words használatával?**
-A4: Fedezd fel a `BuildVersionInfo` osztály és annak metódusai további információk szükség szerinti lekéréséhez.
+**Hogyan jeleníthetek meg más metaadatokat az alkalmazásomról az Aspose.Words használatával?**  
+Fedezd fel a `BuildVersionInfo` osztály és annak metódusai további információk szükség szerinti lekéréséhez.
 
-**5. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Words Gradle-lel történő beállításakor?**
-A5: Győződjön meg róla, hogy `build.gradle` fájl tartalmazza a megfelelő implementációs sort, és ellenőrizze, hogy a projekt függőségei megfelelően vannak-e szinkronizálva.
+**Milyen gyakori problémák merülnek fel az Aspose.Words Gradle-lel történő beállításakor?**  
+Győződjön meg róla, hogy `build.gradle` fájl tartalmazza a megfelelő implementációs sort, és ellenőrizze, hogy a projekt függőségei megfelelően vannak-e szinkronizálva.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Words Java-hoz](https://reference.aspose.com/words/java/)

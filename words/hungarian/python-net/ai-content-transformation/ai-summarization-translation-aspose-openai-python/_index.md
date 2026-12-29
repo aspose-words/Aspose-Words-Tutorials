@@ -193,17 +193,17 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Próbáld k
 
 ## GYIK szekció
 
-**1. kérdés: Szükségem van fizetős előfizetésre az Aspose.Words-höz?**  
+**Szükségem van fizetős előfizetésre az Aspose.Words-höz?**  
 Ingyenes próbaverzió érhető el, de a hosszú távú használathoz licenc vásárlása szükséges. Ideiglenes licenceket is beszerezhet.
 
-**2. kérdés: Mi történik, ha az API-kulcsom veszélybe kerül?**  
+**Mi történik, ha az API-kulcsom veszélybe kerül?**  
 Azonnal vonja vissza a régi kulcsot, és generáljon egy újat a szolgáltató irányítópultján keresztül.
 
-**3. kérdés: Összefoglalhatok egyszerre kettőnél több dokumentumot?**  
+**Összefoglalhatok egyszerre kettőnél több dokumentumot?**  
 Igen, a `summarize` A metódus dokumentumobjektumok tömbjét támogatja több dokumentum összefoglalásához.
 
-**4. kérdés: Hogyan kezeljem a fordítás során előforduló hibákat?**  
+**Hogyan kezeljem a fordítás során előforduló hibákat?**  
 Implementálj try-except blokkokat a kódod köré a kivételek hatékony elkapásához és kezeléséhez.
 
-**5. kérdés: Lehetséges-e tovább testreszabni az összefoglaló hosszát?**  
+**Lehetséges-e tovább testreszabni az összefoglaló hosszát?**  
 Igen, állítsa be a `summary_length` paraméter `SummarizeOptions` a kimeneti hossz pontosabb szabályozása érdekében.

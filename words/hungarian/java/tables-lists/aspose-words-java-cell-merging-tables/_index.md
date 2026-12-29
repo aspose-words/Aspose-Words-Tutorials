@@ -182,11 +182,12 @@ A táblázatokban lévő cellák egyesítése az Aspose.Words for Java segítsé
 - Fedezzen fel további funkciókat, mint például a táblázatstílusok vagy a képbeszúrás, hogy még jobban gazdagítsa dokumentumait.
 
 ## GYIK szekció
-**1. kérdés: Egyesíthetek kettőnél több cellát függőlegesen?**
-V1: Igen, folytatom a beállítást `CellMerge.PREVIOUS` minden olyan cellához, amelyet bele szeretne foglalni a függőleges egyesítésbe.
 
-**2. kérdés: Hogyan kezeljem az egyesített cellákat dokumentum PDF-be konvertálásakor?**
-A2: Az Aspose.Words egységesen kezeli a formázást a különböző formátumokban. Konvertálás előtt győződjön meg arról, hogy az egyesítések helyesen vannak beállítva.
+**Egyesíthetek kettőnél több cellát függőlegesen?**  
+Igen, folytatom a beállítást `CellMerge.PREVIOUS` minden olyan cellához, amelyet bele szeretne foglalni a függőleges egyesítésbe.
 
-**3. kérdés: Vannak-e korlátozások a képeket vagy összetett tartalmat tartalmazó cellák egyesítésére?**
-A3: Az alapvető szövegek zökkenőmentesen működnek, de ügyeljen arra, hogy az összetett elemek megtartsák formátumukat az egyesítési folyamat során.
+**Hogyan kezeljem az egyesített cellákat dokumentum PDF-be konvertálásakor?**  
+Az Aspose.Words egységesen kezeli a formázást a különböző formátumokban. Konvertálás előtt győződjön meg arról, hogy az egyesítések helyesen vannak beállítva.
+
+**Vannak-e korlátozások a képeket vagy összetett tartalmat tartalmazó cellák egyesítésére?**  
+Az alapvető szövegek zökkenőmentesen működnek, de ügyeljen arra, hogy az összetett elemek megtartsák formátumukat az egyesítési folyamat során.

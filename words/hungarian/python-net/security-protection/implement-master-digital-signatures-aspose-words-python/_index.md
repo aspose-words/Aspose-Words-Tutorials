@@ -306,20 +306,20 @@ Következő lépésként érdemes lehet megfontolni a fejlettebb funkciók felt�
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Words-öt?**
-V1: Igen, egy [ingyenes próba](https://releases.aspose.com/words/python/) elérhető. Hosszabb idejű használathoz licencet kell vásárolnia.
+**Ingyenesen használhatom az Aspose.Words-öt?**  
+Igen, egy [ingyenes próba](https://releases.aspose.com/words/python/) elérhető. Hosszabb idejű használathoz licencet kell vásárolnia.
 
-**2. kérdés: Hogyan kezeljem a nagyméretű dokumentumokat digitális aláírás esetén?**
-A2: Optimalizálás kisebb darabokban történő feldolgozással vagy hatékony adatfolyam-kezelési technikák alkalmazásával a memória hatékony kezelése érdekében.
+**Hogyan kezeljem a nagyméretű dokumentumokat digitális aláírás esetén?**  
+Optimalizálás kisebb darabokban történő feldolgozással vagy hatékony adatfolyam-kezelési technikák alkalmazásával a memória hatékony kezelése érdekében.
 
-**3. kérdés: Milyen előnyei vannak az XML-DSig szabványoknak?**
-A3: Az XML-DSig interoperabilitást és megfelelést biztosít az iparági szabványoknak megfelelő digitális aláírási protokolloknak, növelve a dokumentumok biztonságát és hitelességét.
+**Milyen előnyei vannak az XML-DSig szabványoknak?**  
+Az XML-DSig interoperabilitást és megfelelést biztosít az iparági szabványoknak megfelelő digitális aláírási protokolloknak, növelve a dokumentumok biztonságát és hitelességét.
 
-**4. kérdés: Aláírhatok több dokumentumot egyszerre?**
-V4: Igen, a kötegelt feldolgozás megvalósítható több dokumentum hatékony kezelésére ciklusok vagy párhuzamos feldolgozási stratégiák használatával.
+**Aláírhatok több dokumentumot egyszerre?**  
+Igen, a kötegelt feldolgozás megvalósítható több dokumentum hatékony kezelésére ciklusok vagy párhuzamos feldolgozási stratégiák használatával.
 
-**5. kérdés: Mi van, ha a tanúsítványjelszavam helytelen egy dokumentum aláírásakor?**
-V5: Győződjön meg jelszava pontosságáról. A helytelen jelszavak megakadályozzák a sikeres aláírás-kérelmezést. Szükség esetén ellenőrizze a tanúsítványkibocsátójánál.
+**Mi van, ha a tanúsítványjelszavam helytelen egy dokumentum aláírásakor?**  
+Győződjön meg jelszava pontosságáról. A helytelen jelszavak megakadályozzák a sikeres aláírás-kérelmezést. Szükség esetén ellenőrizze a tanúsítványkibocsátójánál.
 
 ## Erőforrás
 

@@ -120,20 +120,21 @@ Ebben az oktatóanyagban áttekintettük, hogyan telepítheted és állíthatod 
 Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-**1. kérdés: Hogyan ellenőrizhetem, hogy az Aspose.Words megfelelően van-e telepítve?**
-A: Futtasson egy egyszerű szkriptet a fenti lépések segítségével. Ha kinyomtatja a verzióinformációkat, a telepítés sikeres volt.
 
-**2. kérdés: Mit tegyek, ha a Python környezetem nem ismeri fel a `aspose.words` telepítés után?**
-A: Győződjön meg arról, hogy a virtuális környezet aktiválva van, és próbálja meg újratelepíteni a `pip install aspose-words`.
+**Hogyan ellenőrizhetem, hogy az Aspose.Words megfelelően van-e telepítve?**  
+Futtasson egy egyszerű szkriptet a fenti lépések segítségével. Ha kinyomtatja a verzióinformációkat, a telepítés sikeres volt.
 
-**3. kérdés: Használhatom az Aspose.Words-öt kereskedelmi célokra?**
-V: Igen, vásárolhat licencet kereskedelmi célú felhasználásra. Lásd a [vásárlási oldal](https://purchase.aspose.com/buy) a részletekért.
+**Mit tegyek, ha a Python környezetem nem ismeri fel a `aspose.words` telepítés után?**  
+Győződjön meg arról, hogy a virtuális környezet aktiválva van, és próbálja meg újratelepíteni a `pip install aspose-words`.
 
-**4. kérdés: Vannak-e ismert problémák az Aspose.Words egyes verzióival kapcsolatban?**
-A: A verzióspecifikus problémákkal kapcsolatos frissítésekért tekintse meg a hivatalos kiadási megjegyzéseket vagy fórumokat.
+**Használhatom az Aspose.Words-öt kereskedelmi célokra?**  
+Igen, vásárolhat licencet kereskedelmi célú felhasználásra. Lásd a [vásárlási oldal](https://purchase.aspose.com/buy) a részletekért.
 
-**5. kérdés: Hogyan frissíthetem az Aspose.Words-öt egy újabb verzióra?**
-V: Használat `pip install --upgrade aspose-words` a parancssorban a legújabb verzióra való frissítéshez.
+**Vannak-e ismert problémák az Aspose.Words egyes verzióival kapcsolatban?**  
+A verzióspecifikus problémákkal kapcsolatos frissítésekért tekintse meg a hivatalos kiadási megjegyzéseket vagy fórumokat.
+
+**Hogyan frissíthetem az Aspose.Words-öt egy újabb verzióra?**  
+Használat `pip install --upgrade aspose-words` a parancssorban a legújabb verzióra való frissítéshez.
 
 ## Erőforrás
 További olvasmányokért és támogatásért tekintse meg ezeket a forrásokat:

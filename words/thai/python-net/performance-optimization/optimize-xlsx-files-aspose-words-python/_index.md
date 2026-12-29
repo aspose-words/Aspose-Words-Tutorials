@@ -156,16 +156,21 @@ doc.save(file_name=YOUR_OUTPUT_DIRECTORY + 'DateTimeParsingModeOutput.xlsx', sav
 สำรวจเพิ่มเติมโดยบูรณาการคุณลักษณะเหล่านี้เข้ากับแอปพลิเคชันหรือระบบที่ใหญ่ขึ้นเพื่อปลดล็อกความเป็นไปได้ใหม่ๆ ในการประมวลผลข้อมูล
 
 ## ส่วนคำถามที่พบบ่อย
-1. **Aspose.Words สำหรับ Python คืออะไร?**
-   - ไลบรารีอันทรงพลังสำหรับการประมวลผลเอกสารซึ่งรวมถึงการรองรับการจัดการไฟล์ XLSX
-2. **ฉันจะบีบอัดไฟล์ Excel โดยใช้ Aspose ได้อย่างไร**
-   - ตั้งค่า `compression_level` ถึง `MAXIMUM` ในของคุณ `XlsxSaveOptions`-
-3. **ฉันสามารถบันทึกแต่ละส่วนของเอกสารเป็นเวิร์กชีตแยกกันได้หรือไม่**
-   - ใช่ โดยการตั้งค่า `section_mode` ถึง `MULTIPLE_WORKSHEETS` ใน `XlsxSaveOptions`-
-4. **ฉันจะเปิดใช้งานการตรวจจับรูปแบบวันที่และเวลาอัตโนมัติได้อย่างไร**
-   - ใช้ `date_time_parsing_mode = AUTO` ในตัวเลือกการบันทึกของคุณ
-5. **ฉันสามารถหาทรัพยากรเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ Python ได้ที่ไหน**
-   - เยี่ยม [เอกสารประกอบอย่างเป็นทางการของ Aspose](https://reference.aspose.com/words/python-net/) และพวกเขา [หน้าดาวน์โหลด](https://releases-aspose.com/words/python/).
+
+**Aspose.Words สำหรับ Python คืออะไร?**  
+ไลบรารีอันทรงพลังสำหรับการประมวลผลเอกสารซึ่งรวมถึงการรองรับการจัดการไฟล์ XLSX
+
+**ฉันจะบีบอัดไฟล์ Excel โดยใช้ Aspose ได้อย่างไร**  
+ตั้งค่า `compression_level` ถึง `MAXIMUM` ในของคุณ `XlsxSaveOptions`-
+
+**ฉันสามารถบันทึกแต่ละส่วนของเอกสารเป็นเวิร์กชีตแยกกันได้หรือไม่**  
+ใช่ โดยการตั้งค่า `section_mode` ถึง `MULTIPLE_WORKSHEETS` ใน `XlsxSaveOptions`-
+
+**ฉันจะเปิดใช้งานการตรวจจับรูปแบบวันที่และเวลาอัตโนมัติได้อย่างไร**  
+ใช้ `date_time_parsing_mode = AUTO` ในตัวเลือกการบันทึกของคุณ
+
+**ฉันสามารถหาทรัพยากรเพิ่มเติมเกี่ยวกับ Aspose.Words สำหรับ Python ได้ที่ไหน**  
+เยี่ยม [เอกสารประกอบอย่างเป็นทางการของ Aspose](https://reference.aspose.com/words/python-net/) และพวกเขา [หน้าดาวน์โหลด](https://releases-aspose.com/words/python/).
 
 ## ทรัพยากร
 - **เอกสารประกอบ**- [เอกสารประกอบคำศัพท์ Aspose](https://reference.aspose.com/words/python-net/)

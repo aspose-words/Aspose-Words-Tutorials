@@ -197,14 +197,14 @@ Készen állsz a megoldások bevezetésére? Látogass el az erőforrások rész
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Words Java-hoz?**
-A1: Az Aspose.Words for Java egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Word dokumentumokkal, olyan funkciókat kínálva, mint a renderelés, a konvertálás és a manipuláció.
+**Mi az Aspose.Words Java-hoz?**  
+Az Aspose.Words for Java egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Word dokumentumokkal, olyan funkciókat kínálva, mint a renderelés, a konvertálás és a manipuláció.
 
-**2. kérdés: Hogyan jeleníthetem meg a dokumentumnak csak bizonyos oldalait?**
-A2: Megadhatja az oldalindexeket a híváskor `renderToSize` vagy `renderToScale` mód.
+**Hogyan jeleníthetem meg a dokumentumnak csak bizonyos oldalait?**  
+Megadhatja az oldalindexeket a híváskor `renderToSize` vagy `renderToScale` mód.
 
-**3. kérdés: Beállíthatom a képminőséget renderelés közben?**
-V3: Igen, olyan renderelési tippek beállításával, mint a szöveg élsimítása és nagy felbontású méretek használata.
+**Beállíthatom a képminőséget renderelés közben?**  
+Igen, olyan renderelési tippek beállításával, mint a szöveg élsimítása és nagy felbontású méretek használata.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel a dokumentumok renderelésekor?**
+**Milyen gyakori problémák merülnek fel a dokumentumok renderelésekor?**  
 4. válasz: Gyakori problémák lehetnek a helytelen dokumentumútvonalak, a nem megfelelő jogosultságok vagy a memóriakorlátok. Győződjön meg arról, hogy a környezete megfelelően van konfigurálva az optimális teljesítmény érdekében.

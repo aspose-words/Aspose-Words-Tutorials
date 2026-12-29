@@ -149,20 +149,20 @@ Fedezze fel az Aspose.Words fejlettebb funkcióit, vagy fontolja meg az alkalmaz
 
 ## GYIK szekció
 
-**1. kérdés: Mi a mért licencelés?**
-A1: A mért licencelés lehetővé teszi az Aspose.Words fogyasztásának és kreditfelhasználásának nyomon követését, ami hatékony erőforrás-gazdálkodást tesz lehetővé.
+**Mi a mért licencelés?**  
+A mért licencelés lehetővé teszi az Aspose.Words fogyasztásának és kreditfelhasználásának nyomon követését, ami hatékony erőforrás-gazdálkodást tesz lehetővé.
 
-**2. kérdés: Hogyan szerezhetek ideiglenes engedélyt értékelésre?**
-A2: Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+**Hogyan szerezhetek ideiglenes engedélyt értékelésre?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
 
-**3. kérdés: Integrálhatom a mért licencelést más Python könyvtárakkal?**
-A3: Igen, az Aspose.Words zökkenőmentesen integrálható különféle Python ökoszisztémákkal.
+**Integrálhatom a mért licencelést más Python könyvtárakkal?**  
+Igen, az Aspose.Words zökkenőmentesen integrálható különféle Python ökoszisztémákkal.
 
-**4. kérdés: Milyen előnyei vannak a mért licencelés használatának?**
-A4: Segít a költségek kezelésében azáltal, hogy valós idejű betekintést nyújt a dokumentumfeldolgozás használatába.
+**Milyen előnyei vannak a mért licencelés használatának?**  
+Segít a költségek kezelésében azáltal, hogy valós idejű betekintést nyújt a dokumentumfeldolgozás használatába.
 
-**5. kérdés: Vannak-e korlátozások a mért licencelésre vonatkozóan?**
-V5: A használati adatok nem valós időben kerülnek elküldésre, ezért a frissítésekben némi késés előfordulhat.
+**Vannak-e korlátozások a mért licencelésre vonatkozóan?**  
+A használati adatok nem valós időben kerülnek elküldésre, ezért a frissítésekben némi késés előfordulhat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Words Pythonhoz készült dokumentáció](https://reference.aspose.com/words/python-net/)
