@@ -150,9 +150,9 @@ url: /th/java/document-conversion-and-export/convert-docx-to-markdown-with-aspos
 
 อย่าลังเลที่จะฝากคอมเมนต์หากคุณเจอกรณีขอบหรือค้นพบทางลัดที่ฉลาด ขอให้เขียนโค้ดอย่างสนุกสนานและเพลิดเพลินกับการเปลี่ยน Word ให้เป็น Markdown ที่สะอาดและเหมาะกับการควบคุมเวอร์ชัน!
 
-**Last Updated:** 2026-12-11  
-**Tested With:** Aspose.Words 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-12-11  
+**ทดสอบด้วย:** Aspose.Words 24.11 for .NET  
+**ผู้เขียน:** Aspose  
 
 ---
 

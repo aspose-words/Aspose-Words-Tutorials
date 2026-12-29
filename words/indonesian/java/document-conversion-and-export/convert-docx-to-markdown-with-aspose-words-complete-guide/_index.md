@@ -152,7 +152,7 @@ Integrasikan konversi ini ke dalam pipeline CI sehingga setiap pull request seca
 
 Silakan tinggalkan komentar jika Anda menemukan kasus tepi atau menemukan pintasan cerdas. Selamat coding, dan nikmati mengubah Word menjadi Markdown yang bersih dan ramah version‑control!
 
-**Last Updated:** 2026-12-11  
+**Terakhir Diperbarui:** 2026-12-11  
 **Diuji Dengan:** Aspose.Words 24.11 for .NET  
 **Penulis:** Aspose  
 
