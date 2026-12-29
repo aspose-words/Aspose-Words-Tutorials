@@ -199,8 +199,6 @@ Evet. Aspose.Words çapraz platformdur; aynı kod .NET Core, .NET 5+ ve .NET
 
 ## Görsel Sonuç
 
-*Görsel alt metni, SEO'yu karşılamak için ikincil anahtar kelime **add shadow word** içerir.*
-
 ---
 
 ## Sonuç

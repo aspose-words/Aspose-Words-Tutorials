@@ -135,8 +135,6 @@ Khi mở `ShadowShape.docx` trong Microsoft Word hoặc LibreOffice, bạn sẽ 
 
 ![create word document java with rectangle shape](/images/shadow-rectangle.png "create word document java – rectangle with shadow")
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính, đáp ứng quy tắc SEO.*
-
 ## Câu hỏi thường gặp & Các trường hợp đặc biệt
 
 ### Nếu tôi cần một hình dạng khác thì sao?

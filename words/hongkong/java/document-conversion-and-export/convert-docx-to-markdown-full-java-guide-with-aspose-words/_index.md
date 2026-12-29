@@ -139,8 +139,6 @@ doc.save("YOUR_DIRECTORY/output.md", mdOptions);
 
 [將 docx 轉換為 markdown 圖示](convert-docx-to-markdown.png "顯示從 DOCX 到 Markdown 的轉換流程圖")
 
-*圖片 alt 文字包含主要關鍵字以符合 SEO 需求。*
-
 ## 如何驗證輸出並處理常見邊緣情況
 轉換完成後，請在 Markdown 預覽器中快速檢查產生的 `.md` 檔案。留意是否有遺失圖片、方程式格式錯誤或排版問題，並確認檔案在目標環境中正確渲染。
 

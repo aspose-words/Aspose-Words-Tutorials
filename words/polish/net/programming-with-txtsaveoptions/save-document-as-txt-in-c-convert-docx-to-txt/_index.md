@@ -41,7 +41,7 @@ To wszystko. Bez dodatkowych pakietów NuGet, bez skomplikowanego COM interop, p
 
 ## Implementacja krok po kroku
 
-Poniżej dzielimy proces na trzy logiczne fazy. Każda faza ma własny nagłówek H2, a główne słowo kluczowe **save document as txt** pojawia się już w pierwszym nagłówku, aby spełnić wymagania SEO.
+Poniżej dzielimy proces na trzy logiczne fazy.
 
 ### How to Save Document as TXT – Load the Source DOCX
 

@@ -133,8 +133,6 @@ Ora disponi di un modo pulito per **recuperare i font mancanti** in modo program
 
 ## Passo 6 – Supporto visivo
 
-Di seguito è mostrato uno screenshot dell’output della console (il testo alternativo include la parola chiave principale per la SEO).
-
 ![Iterate document warnings console output showing missing fonts and their substitutes](/images/iterate-document-warnings.png)
 
 *Testo alternativo:* *esempio di iterazione degli avvisi del documento che mostra i nomi dei font mancanti e i dettagli delle sostituzioni.*

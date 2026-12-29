@@ -143,8 +143,6 @@ Il documento risultante appare così:
 
 ![Documento Word con un grafico a ciambella formattato](images/doughnut-chart.png "create doughnut chart – output Word formattato")
 
-*Il testo alternativo dell'immagine contiene la parola chiave principale **create doughnut chart** per accessibilità e SEO.*
-
 ## Inserisci grafico a torta prima di convertirlo in ciambella
 
 Aspose.Words non fornisce un metodo diretto “insert doughnut chart”. Invece, **insert pie chart** e poi modifichi le sue proprietà. Questo approccio a due passaggi ti dà il pieno controllo sulle serie di dati, l'esplosione delle fette e la dimensione del buco. Se ti serve un grafico a torta puro altrove, basta omettere la chiamata `setHoleSize`.

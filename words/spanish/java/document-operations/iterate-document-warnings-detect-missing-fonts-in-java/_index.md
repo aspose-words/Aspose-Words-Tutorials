@@ -133,8 +133,6 @@ Ahora dispones de una forma limpia de **obtener información de fuentes faltante
 
 ## Paso 6 – Ayuda visual
 
-A continuación se muestra una captura de pantalla de la salida de la consola (el texto alternativo incluye la palabra clave principal para SEO).
-
 ![Iterate document warnings salida de consola que muestra fuentes faltantes y sus sustitutos](/images/iterate-document-warnings.png)
 
 *Texto alternativo:* *ejemplo de iterate document warnings que muestra nombres de fuentes faltantes y detalles de sustitución.*

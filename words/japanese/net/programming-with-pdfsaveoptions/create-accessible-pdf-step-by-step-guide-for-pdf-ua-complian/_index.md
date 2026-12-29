@@ -79,7 +79,7 @@ doc.Save("YOUR_DIRECTORY/UA.pdf", pdfSaveOptions);
 
 ## ビジュアル概要
 
-以下は変換パイプラインの概略図です。代替テキストは SEO フレンドリーになるよう主要キーワードを使用しています。
+以下は変換パイプラインの概略図です。
 
 ![Create accessible PDF conversion flow diagram – shows loading Word, setting compliance, and saving PDF/UA](/images/create-accessible-pdf-flow.png)
 

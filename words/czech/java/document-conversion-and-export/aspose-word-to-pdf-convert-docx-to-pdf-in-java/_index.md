@@ -239,8 +239,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 
 Níže je snímek obrazovky vygenerovaného PDF (plovoucí tvar vykreslený jako inline text).  
 
-*Alt text obrázku obsahuje hlavní klíčové slovo, což splňuje SEO požadavky.*
-
 ## Často kladené otázky
 
 **Q: Potřebuji licenci Aspose.Words pro vývoj?**  

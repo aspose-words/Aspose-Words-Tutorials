@@ -154,8 +154,6 @@ public class PieChartExample {
 
 ![Screenshot of a Word document containing a pie chart with percentage labels](/images/pie-chart-percent.png){.center width=600px alt="顯示如何在 Word 中插入圓餅圖並加上百分比標籤的螢幕截圖"}
 
-*Alt 文字已包含主要關鍵字，兼顧 SEO 與可及性。*
-
 ---
 
 ## 常見問題與特殊情境處理

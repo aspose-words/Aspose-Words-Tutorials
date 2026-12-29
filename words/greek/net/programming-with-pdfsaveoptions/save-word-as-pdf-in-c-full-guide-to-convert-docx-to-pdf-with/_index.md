@@ -45,7 +45,7 @@ url: /el/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to
 
 ## Υλοποίηση Βήμα‑βήμα
 
-Below we break the process into three logical steps. Each step is wrapped in its own H2 header—notice the primary keyword appears in the first header, satisfying SEO requirements.
+Below we break the process into three logical steps.
 
 ### Βήμα 1 – Φόρτωση του Πηγαίου Εγγράφου DOCX
 

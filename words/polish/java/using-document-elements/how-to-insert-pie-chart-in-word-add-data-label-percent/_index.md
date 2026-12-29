@@ -144,8 +144,6 @@ Below is a screenshot of the generated Word file. Notice how each slice displays
 
 ![Zrzut ekranu dokumentu Word zawierającego wykres kołowy z etykietami procentowymi](/images/pie-chart-percent.png){.center width=600px alt="Zrzut ekranu pokazujący, jak wstawić wykres kołowy w Word z etykietami procentowymi"}
 
-*Tekst alternatywny zawiera główne słowo kluczowe, spełniając zarówno wymagania SEO, jak i dostępności.*
-
 ## Częste pytania i obsługa przypadków brzegowych
 
 | Question | Answer |

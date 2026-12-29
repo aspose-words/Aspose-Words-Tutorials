@@ -199,8 +199,6 @@ rectangleShape.FillColor = Color.LightBlue;
 
 ## विज़ुअल परिणाम
 
-*इमेज़ अल्ट टेक्स्ट में द्वितीयक कीवर्ड **add shadow word** शामिल है ताकि SEO संतुष्ट हो सके।*
-
 ---
 
 ## निष्कर्ष

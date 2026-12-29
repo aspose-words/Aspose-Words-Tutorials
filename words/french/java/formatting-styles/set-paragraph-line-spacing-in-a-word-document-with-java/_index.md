@@ -84,8 +84,6 @@ Ajoutez la dépendance Aspose.Words à votre `pom.xml` :
 
 ## Définir l’interligne d’un paragraphe avec Aspose.Words
 
-Cet en‑tête H2 contient le mot‑clé principal, répondant ainsi à l’exigence SEO.
-
 ### Étape 1 : Charger le document Word
 
 Tout d’abord, créez une instance `Document` qui pointe vers votre fichier source.

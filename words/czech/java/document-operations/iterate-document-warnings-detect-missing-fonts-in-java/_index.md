@@ -133,8 +133,6 @@ Nyní máte čistý způsob, jak **získat informace o chybějících fontech** 
 
 ## Krok 6 – Vizuální pomůcka
 
-Níže je snímek obrazovky výstupu v konzoli (alternativní text obsahuje hlavní klíčové slovo pro SEO).
-
 ![Procházení varování dokumentu v konzoli zobrazující chybějící fonty a jejich náhrady](/images/iterate-document-warnings.png)
 
 *Alt text:* *příklad procházení varování dokumentu zobrazující názvy chybějících fontů a podrobnosti o náhradách.*

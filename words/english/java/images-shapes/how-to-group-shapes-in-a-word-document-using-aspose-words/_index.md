@@ -84,7 +84,7 @@ You can add Aspose.Words via Maven:
 
 ## How to group shapes with Aspose.Words
 
-The following sections walk through each operation required to **how to group shapes**. The primary H2 header contains the primary keyword, satisfying SEO rules.
+The following sections walk through each operation required to **how to group shapes**.
 
 ### Step 1: Create a new document and a `DocumentBuilder`
 

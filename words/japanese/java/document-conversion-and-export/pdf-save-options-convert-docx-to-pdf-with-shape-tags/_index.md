@@ -54,7 +54,7 @@ The good news? With a few lines of Java code you can tell Aspose.Words to treat 
 
 ## 手順実装
 
-以下では、ソリューションを 4 つの論理的ステップに分解します。各ステップは H2 見出しで囲まれており、そのうちの 1 つは主要キーワード **pdf save options** を含んで SEO に対応しています。
+以下では、ソリューションを 4 つの論理的ステップに分解します。
 
 ### 1️⃣ ソース DOCX ドキュメントの読み込み
 

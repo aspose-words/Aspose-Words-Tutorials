@@ -141,8 +141,6 @@ public class DoughnutChartDemo {
 
 ![Tài liệu Word với biểu đồ bánh donut đã định dạng](images/doughnut-chart.png "tạo biểu đồ bánh donut – đầu ra Word đã định dạng")
 
-*Văn bản thay thế của hình ảnh chứa từ khóa chính **create doughnut chart** để tăng khả năng truy cập và SEO.*
-
 ## Chèn biểu đồ bánh tròn trước khi chuyển thành donut
 
 Aspose.Words không cung cấp phương thức “insert doughnut chart” trực tiếp. Thay vào đó, bạn **insert pie chart** và sau đó chỉnh sửa các thuộc tính của nó. Cách tiếp cận hai bước này cho phép bạn kiểm soát toàn bộ series dữ liệu, việc nổ lát, và kích thước lỗ. Nếu bạn cần một biểu đồ bánh tròn thuần túy ở nơi khác, chỉ cần bỏ qua lệnh `setHoleSize`.

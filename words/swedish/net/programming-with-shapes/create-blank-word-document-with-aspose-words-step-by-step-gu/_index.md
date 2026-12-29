@@ -194,8 +194,6 @@ Du kan lägga till formen direkt i ett `Run` eller i en `Story`. För mer exakt 
 
 ## Visuellt resultat
 
-*Bildens alt‑text innehåller det sekundära nyckelordet **add shadow word** för att uppfylla SEO.*
-
 ---
 
 ## Slutsats

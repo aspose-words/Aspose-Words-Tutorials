@@ -60,7 +60,7 @@ Başlamadan önce, şunların olduğundan emin olun:
 
 ## Adım‑Adım Uygulama
 
-Aşağıda çözümü dört mantıksal adıma bölüyoruz. Her adım bir H2 başlığı içinde yer alıyor – bunlardan biri bile birincil anahtar kelime **pdf save options**'i içeriyor, SEO'yu karşılamak için.
+Aşağıda çözümü dört mantıksal adıma bölüyoruz.
 
 ### 1️⃣ Kaynak DOCX Belgesini Yükle
 

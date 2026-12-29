@@ -144,8 +144,6 @@ At this point the conversion is complete. If you open `output.md` you’ll see:
 
 [convert docx to markdown diagram](convert-docx-to-markdown.png "Diagram showing the conversion flow from DOCX to Markdown")
 
-*Image alt text includes the primary keyword to satisfy SEO.*
-
 ## How to verify the output and handle common edge cases
 After conversion, perform a quick sanity check by opening the generated `.md` file in a Markdown previewer. Look for missing images, malformed equations, or formatting issues, and confirm that the file renders correctly in your target environment.
 

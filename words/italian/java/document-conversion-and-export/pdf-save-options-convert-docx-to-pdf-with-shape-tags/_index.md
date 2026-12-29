@@ -60,7 +60,7 @@ Prima di immergerci, assicurati di avere:
 
 ## Implementazione Passo‑per‑Passo
 
-Di seguito suddividiamo la soluzione in quattro passaggi logici. Ogni passaggio è racchiuso in un'intestazione H2 – uno di essi contiene anche la parola chiave principale **pdf save options** per soddisfare la SEO.
+Di seguito suddividiamo la soluzione in quattro passaggi logici.
 
 ### 1️⃣ Carica il Documento DOCX di Origine
 

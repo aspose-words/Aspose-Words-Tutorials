@@ -198,7 +198,7 @@ A: Check the console for exceptions, verify that the source `.docx` actually con
 
 ## Image Illustration
 
-Below is a schematic of the conversion pipeline. The alt text includes the primary keyword for SEO.
+Below is a schematic of the conversion pipeline.
 
 ![Save document as txt conversion flow diagram – shows loading DOCX, setting TXT options, and writing to TXT file](/images/save-doc-as-txt-flow.png)
 

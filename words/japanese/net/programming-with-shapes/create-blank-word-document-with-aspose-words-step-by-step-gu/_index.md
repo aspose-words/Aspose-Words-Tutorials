@@ -191,8 +191,6 @@ rectangleShape.FillColor = Color.LightBlue;
 
 ## ビジュアル結果
 
-*画像の alt テキストには二次キーワード **add shadow word** が含まれ、SEO 対策になっています。*
-
 ---
 
 ## 結論

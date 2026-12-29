@@ -143,8 +143,6 @@ A keletkezett dokumentum így néz ki:
 
 ![Word dokumentum formázott doughnut chart-tal](images/doughnut-chart.png "create doughnut chart – formázott Word kimenet")
 
-*The image alt text contains the primary keyword **create doughnut chart** for accessibility and SEO.*
-
 ## Pie chart beszúrása a fánkká alakítás előtt
 
 Az Aspose.Words nem biztosít közvetlen “insert doughnut chart” metódust. Ehelyett **insert pie chart**-ot használsz, majd módosítod a tulajdonságait. Ez a kétlépéses megközelítés teljes kontrollt ad az adat sorok, szelet robbantás és lyuk mérete felett. Ha máshol tiszta pie chart-ra van szükséged, egyszerűen hagyd ki a `setHoleSize` hívást.

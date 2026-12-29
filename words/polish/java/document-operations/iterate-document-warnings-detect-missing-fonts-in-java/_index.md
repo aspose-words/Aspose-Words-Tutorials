@@ -132,8 +132,6 @@ Teraz masz czysty sposób na **pobranie brakujących czcionek** programistycznie
 
 ## Krok 6 – Pomoc wizualna
 
-Poniżej zrzut ekranu z wynikiem w konsoli (tekst alternatywny zawiera główne słowo kluczowe dla SEO).
-
 ![Iterate document warnings console output showing missing fonts and their substitutes](/images/iterate-document-warnings.png)
 
 *Alt text:* *przykład iterowania ostrzeżeń dokumentu wyświetlający nazwy brakujących czcionek i szczegóły zamienników.*

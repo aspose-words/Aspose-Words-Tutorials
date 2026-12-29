@@ -157,8 +157,6 @@ Níže je snímek obrazovky vygenerovaného souboru Word. Všimněte si, že ka�
 
 ![Snímek obrazovky dokumentu Word obsahujícího koláčový graf s popisky procent](/images/pie-chart-percent.png){.center width=600px alt="Snímek obrazovky ukazující, jak vložit koláčový graf do Wordu s popisky procent"}
 
-*Alt text obsahuje primární klíčové slovo, což splňuje jak SEO, tak přístupnost.*
-
 ---
 
 ## Časté otázky a řešení okrajových případů

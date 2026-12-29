@@ -81,8 +81,6 @@ url: /th/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-wi
 
 ## ตั้งค่าการเว้นบรรทัดของย่อหน้าด้วย Aspose.Words
 
-หัวข้อ H2 นี้มีคีย์เวิร์ดหลัก, ตรงตามข้อกำหนด SEO
-
 ### ขั้นตอน 1: โหลดเอกสาร Word
 
 ก่อนอื่น, สร้างอินสแตนซ์ `Document` ที่ชี้ไปยังไฟล์ต้นฉบับของคุณ

@@ -52,8 +52,6 @@ url: /zh-hant/java/document-conversion-and-export/save-docx-as-markdown-step-by-
 
 ![Save docx as markdown example](/images/save-docx-as-markdown.png "Illustration of a Word document being saved as markdown")
 
-（圖片替代文字包含主要關鍵字以利 SEO。）
-
 ---
 
 ## 步驟 1：載入 Word 文件（將 Word 轉換為 markdown）

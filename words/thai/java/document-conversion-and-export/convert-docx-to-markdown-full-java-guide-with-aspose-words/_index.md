@@ -138,8 +138,6 @@ doc.save("YOUR_DIRECTORY/output.md", mdOptions);
 
 [convert docx to markdown diagram](convert-docx-to-markdown.png "Diagram showing the conversion flow from DOCX to Markdown")
 
-*ข้อความ alt ของรูปภาพรวมถึงคีย์เวิร์ดหลักเพื่อให้สอดคล้องกับ SEO.*
-
 ## วิธีตรวจสอบผลลัพธ์และจัดการกับกรณีขอบที่พบบ่อย
 หลังจากการแปลง, ทำการตรวจสอบอย่างรวดเร็วโดยเปิดไฟล์ `.md` ที่สร้างขึ้นใน Markdown previewer. ตรวจสอบรูปภาพที่หายไป, สมการที่ผิดรูป, หรือปัญหาการจัดรูปแบบ, และยืนยันว่าไฟล์แสดงผลอย่างถูกต้องในสภาพแวดล้อมเป้าหมายของคุณ.
 

@@ -198,8 +198,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 下面是分组形状在 Word 文件中的示意图。  
 
-*图片的 alt 文本包含了主要关键词，以提升可访问性和 SEO 效果。*
-
 ---
 
 ## 常见问题与边缘情况

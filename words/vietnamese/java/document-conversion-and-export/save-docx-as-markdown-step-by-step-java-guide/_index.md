@@ -54,8 +54,6 @@ Vậy là xong. Thư viện sẽ thực hiện phần nặng: phân tích cấu 
 
 ![Save docx as markdown example](/images/save-docx-as-markdown.png "Illustration of a Word document being saved as markdown")
 
-*(Văn bản alt của hình ảnh bao gồm từ khóa chính cho SEO.)*
-
 ---
 
 ## Bước 1: Tải tài liệu Word (Chuyển Word sang markdown)

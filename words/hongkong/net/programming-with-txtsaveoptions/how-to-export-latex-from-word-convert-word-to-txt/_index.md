@@ -181,8 +181,6 @@ class Program
 
 將檔案儲存為 `Program.cs`，執行 `dotnet run -- input.docx output.txt`，即可得到一個 **convert Word to TXT** 工具，同時 **extracts LaTeX from Word**。
 
-*圖片的 alt 文字包含主要關鍵字以利 SEO。*
-
 ## 常見問題
 
 **Q: 可以直接匯出為 `.tex` 檔案嗎？**  

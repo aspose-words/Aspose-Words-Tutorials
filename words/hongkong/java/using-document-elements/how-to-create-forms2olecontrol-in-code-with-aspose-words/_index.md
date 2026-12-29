@@ -164,8 +164,6 @@ doc.Save("ActiveXButton.docx");
 
 ![插入 ActiveX 命令按鈕的 Word 文件](/images/activeX-button.png "顯示透過程式碼插入新建 ActiveX 命令按鈕的 Word 文件截圖")
 
-*此圖片的 alt 文字包含主要關鍵字，以提升可及性與 SEO。*
-
 ## 了解 ActiveX Forms2OleControl 類別
 
 `Forms2OleControl` 類別封裝了 Word 用於 ActiveX 元素的低階 OLE 基礎設施。它繼承自 `Shape`，因此您亦可對其套用一般圖形的格式設定（例如邊框、旋轉）如有需要。

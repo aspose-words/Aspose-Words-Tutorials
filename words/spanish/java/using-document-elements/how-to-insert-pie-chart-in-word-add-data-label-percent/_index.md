@@ -159,8 +159,6 @@ A continuación hay una captura de pantalla del archivo Word generado. Observa c
 
 ![Captura de pantalla de un documento Word que contiene un gráfico circular con etiquetas de porcentaje](/images/pie-chart-percent.png){.center width=600px alt="Captura de pantalla que muestra cómo insertar un gráfico circular en Word con etiquetas de porcentaje"}
 
-*El texto alternativo incluye la palabra clave principal, cumpliendo tanto con SEO como con accesibilidad.*
-
 ---
 
 ## Preguntas frecuentes y manejo de casos límite

@@ -129,8 +129,6 @@ Substituted with: Liberation Sans
 
 ## 步驟 6 – 視覺說明
 
-以下是主控台輸出的螢幕截圖（alt 文字已包含主要關鍵字以利 SEO）。
-
 ![Iterate document warnings console output showing missing fonts and their substitutes](/images/iterate-document-warnings.png)
 
 *Alt text:* *iterate document warnings 範例顯示缺少的字型名稱與替代細節。*

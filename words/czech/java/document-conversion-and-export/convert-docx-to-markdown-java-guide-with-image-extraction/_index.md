@@ -205,8 +205,6 @@ Tato malá změna vám umožní **převést obrázky z Word markdown** bez úpra
 
 [Obrázek 1](markdown-resources/img_0.png)
 
-*Alt text obrázku obsahuje primární klíčové slovo pro splnění SEO požadavků.*
-
 ## Časté otázky a úskalí
 - **Potřebuji licenci pro spuštění tohoto kódu?**  
   Aspose.Words nabízí bezplatný evaluační režim, který přidává vodoznak na první stránku. Pro produkci zakupte licenci a před načtením dokumentu zavolejte `License license = new License(); license.setLicense("Aspose.Words.lic");`.

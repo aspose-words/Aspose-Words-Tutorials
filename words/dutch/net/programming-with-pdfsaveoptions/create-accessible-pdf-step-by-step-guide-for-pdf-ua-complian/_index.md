@@ -80,7 +80,7 @@ Nadat deze regel is uitgevoerd, controleer `UA.pdf` met een validator zoals de *
 
 ## Visueel Overzicht
 
-Hieronder staat een schematisch overzicht van de conversiepijplijn. De alt‑tekst gebruikt ons primaire trefwoord om SEO‑vriendelijk te blijven.
+Hieronder staat een schematisch overzicht van de conversiepijplijn.
 
 ![Diagram van de conversie‑stroom voor toegankelijke PDF – toont het laden van Word, het instellen van compliance en het opslaan van PDF/UA](/images/create-accessible-pdf-flow.png)
 

@@ -141,8 +141,6 @@ public class DoughnutChartDemo {
 
 ![เอกสาร Word พร้อมแผนภูมโดนัทที่จัดรูปแบบแล้ว](images/doughnut-chart.png "create doughnut chart – formatted Word output")
 
-*ข้อความ alt ของรูปภาพมีคีย์เวิร์ดหลัก **create doughnut chart** เพื่อการเข้าถึงและ SEO*
-
 ## แทรกแผนภูมพายก่อนแปลงเป็นโดนัท
 
 Aspose.Words ไม่ได้มีเมธอด “insert doughnut chart” โดยตรง แต่คุณต้อง **insert pie chart** แล้วจึงแก้ไขคุณสมบัติต่าง ๆ วิธีการสองขั้นตอนนี้ให้คุณควบคุม series ของข้อมูล, การ explode ของส่วน, และขนาดรูได้อย่างเต็มที่ หากคุณต้องการแผนภูมพายบริสุทธิ์ในที่อื่น เพียงละเว้นการเรียก `setHoleSize`

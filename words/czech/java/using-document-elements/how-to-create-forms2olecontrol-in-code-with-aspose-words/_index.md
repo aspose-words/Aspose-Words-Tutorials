@@ -167,8 +167,6 @@ Otevřete `ActiveXButton.docx` v Microsoft Word. Měli byste vidět tlačítko s
 
 ![Word dokument s vloženým ActiveX tlačítkem příkazu](/images/activeX-button.png "Snímek obrazovky Word dokumentu zobrazující nově vytvořené ActiveX tlačítko příkazu vložené pomocí kódu")
 
-*Alt text obrázku obsahuje hlavní klíčové slovo pro přístupnost a SEO.*
-
 ---
 
 ## Pochopení třídy ActiveX Forms2OleControl

@@ -166,8 +166,6 @@ Open `ActiveXButton.docx` in Microsoft Word. You should see a button labeled “
 
 ![Word document with an inserted ActiveX command button](/images/activeX-button.png "Screenshot of a Word document showing a newly created ActiveX command button inserted via code")
 
-*The image alt text contains the primary keyword for accessibility and SEO.*
-
 ---
 
 ## Understanding the ActiveX Forms2OleControl class

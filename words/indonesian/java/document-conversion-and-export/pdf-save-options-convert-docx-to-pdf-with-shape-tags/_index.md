@@ -60,7 +60,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 ## Implementasi Langkah‑per‑Langkah
 
-Di bawah ini kami membagi solusi menjadi empat langkah logis. Setiap langkah dibungkus dalam header H2 – salah satunya bahkan memuat kata kunci utama **pdf save options** untuk kepentingan SEO.
+Di bawah ini kami membagi solusi menjadi empat langkah logis.
 
 ### 1️⃣ Muat Dokumen DOCX Sumber
 

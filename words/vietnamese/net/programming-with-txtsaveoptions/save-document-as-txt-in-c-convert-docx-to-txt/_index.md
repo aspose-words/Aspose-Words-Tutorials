@@ -40,7 +40,7 @@ Chỉ vậy thôi. Không cần gói NuGet bổ sung, không cần COM interop p
 
 ## Triển khai từng bước
 
-Dưới đây chúng tôi chia quá trình thành ba giai đoạn logic. Mỗi giai đoạn có tiêu đề H2 riêng, và từ khóa chính **save document as txt** xuất hiện ngay trong tiêu đề đầu tiên để đáp ứng SEO.
+Dưới đây chúng tôi chia quá trình thành ba giai đoạn logic.
 
 ### Cách lưu tài liệu dưới dạng TXT – Tải DOCX nguồn
 

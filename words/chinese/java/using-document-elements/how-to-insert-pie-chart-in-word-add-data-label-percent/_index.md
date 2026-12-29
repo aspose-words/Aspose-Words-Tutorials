@@ -154,8 +154,6 @@ public class PieChartExample {
 
 ![包含 pie chart 百分比标签的 Word 文档截图](/images/pie-chart-percent.png){.center width=600px alt="展示如何在 Word 中插入带百分比标签的 pie chart 的截图"}
 
-*alt 文本包含主要关键词，兼顾 SEO 与可访问性。*
-
 ---
 
 ## 常见问题与边缘情况处理

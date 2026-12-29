@@ -79,7 +79,7 @@ Dopo l'esecuzione di questa riga, controlla `UA.pdf` con un validatore come il *
 
 ## Panoramica Visiva
 
-Di seguito è riportato uno schema del flusso di conversione. Il testo alternativo utilizza la nostra parola chiave principale per rimanere SEO‑friendly.
+Di seguito è riportato uno schema del flusso di conversione.
 
 ![Diagramma di flusso della conversione PDF accessibile – mostra il caricamento di Word, l'impostazione della conformità e il salvataggio di PDF/UA](/images/create-accessible-pdf-flow.png)
 

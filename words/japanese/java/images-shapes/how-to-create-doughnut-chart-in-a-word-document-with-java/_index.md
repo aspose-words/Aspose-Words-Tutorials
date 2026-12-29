@@ -139,8 +139,6 @@ public class DoughnutChartDemo {
 
 ![Word document with a formatted doughnut chart](images/doughnut-chart.png "create doughnut chart – formatted Word output")
 
-*画像の alt テキストにはアクセシビリティと SEO のために主要キーワード **create doughnut chart** が含まれています。*
-
 ## ドーナツに変換する前に円グラフを挿入する
 
 Aspose.Words には直接「ドーナツチャートを挿入」するメソッドはありません。代わりに **円グラフを挿入**し、そのプロパティを変更します。この 2 ステップ方式により、データ系列、スライスの爆発、穴のサイズを完全にコントロールできます。純粋な円グラフが必要な場合は、`setHoleSize` の呼び出しを省略してください。

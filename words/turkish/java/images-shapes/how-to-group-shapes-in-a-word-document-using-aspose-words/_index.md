@@ -82,7 +82,7 @@ Aspose.Words'ı Maven aracılığıyla ekleyebilirsiniz:
 
 ## Aspose.Words ile şekilleri nasıl gruplandırılır
 
-Aşağıdaki bölümler, **how to group shapes** için gerekli her işlemi adım adım gösterir. Birincil H2 başlığı, birincil anahtar kelimeyi içerir ve SEO kurallarını karşılar.
+Aşağıdaki bölümler, **how to group shapes** için gerekli her işlemi adım adım gösterir.
 
 ### Adım 1: Yeni bir belge ve bir `DocumentBuilder` oluşturun
 

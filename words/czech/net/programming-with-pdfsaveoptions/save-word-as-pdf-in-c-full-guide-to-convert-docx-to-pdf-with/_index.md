@@ -44,7 +44,7 @@ To je vše – žádné další NuGet balíčky, žádná COM interop, jen čist
   
 ## Krok‑za‑krokem implementace
 
-Níže rozdělíme proces do tří logických kroků. Každý krok je zabalený do vlastního H2 nadpisu – všimněte si, že primární klíčové slovo se objevuje v prvním nadpisu, čímž splňuje SEO požadavky.
+Níže rozdělíme proces do tří logických kroků.
 
 ### Krok 1 – Načtení zdrojového DOCX dokumentu
 

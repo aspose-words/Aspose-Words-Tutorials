@@ -41,7 +41,7 @@ Nel tutorial percorreremo un esempio completo, pronto‑da‑eseguire, che mostr
 
 ## Implementazione passo‑a‑passo
 
-Di seguito suddividiamo il processo in tre fasi logiche. Ogni fase ha il proprio heading H2, e la parola chiave principale **save document as txt** appare proprio nel primo heading per soddisfare la SEO.
+Di seguito suddividiamo il processo in tre fasi logiche.
 
 ### Come salvare documento come TXT – Carica il DOCX sorgente
 

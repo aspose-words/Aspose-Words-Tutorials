@@ -194,8 +194,6 @@ Anda dapat menambahkan shape langsung ke `Run` atau ke `Story`. Untuk penempatan
 
 ## Hasil Visual
 
-*Teks alt gambar mencakup kata kunci sekunder **add shadow word** untuk memenuhi kebutuhan SEO.*
-
 ---
 
 ## Kesimpulan

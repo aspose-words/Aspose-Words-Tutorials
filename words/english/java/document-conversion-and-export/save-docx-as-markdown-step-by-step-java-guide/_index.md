@@ -52,8 +52,6 @@ That’s it. The library does the heavy lifting: it parses the Word structure, c
 
 ![Save docx as markdown example](/images/save-docx-as-markdown.png "Illustration of a Word document being saved as markdown")
 
-*(Image alt text includes the primary keyword for SEO.)*
-
 ---
 
 ## Step 1: Load the Word Document (Convert Word to markdown)

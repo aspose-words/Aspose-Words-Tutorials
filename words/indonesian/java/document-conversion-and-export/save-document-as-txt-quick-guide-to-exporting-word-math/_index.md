@@ -199,7 +199,7 @@ A: Periksa konsol untuk pengecualian, pastikan bahwa `.docx` sumber memang beris
 
 ## Ilustrasi Gambar
 
-Berikut skema alur konversi. Teks alt mencakup kata kunci utama untuk SEO.
+Berikut skema alur konversi.
 
 ![Diagram alur konversi simpan dokumen sebagai txt – menunjukkan pemuatan DOCX, pengaturan opsi TXT, dan penulisan ke file TXT](/images/save-doc-as-txt-flow.png)
 

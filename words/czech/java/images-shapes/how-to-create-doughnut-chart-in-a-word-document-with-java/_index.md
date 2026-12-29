@@ -143,8 +143,6 @@ Výsledný dokument vypadá takto:
 
 ![Word dokument s naformátovaným donutovým grafem](images/doughnut-chart.png "vytvořit donutový graf – naformátovaný výstup Word")
 
-*Alt text obrázku obsahuje primární klíčové slovo **create doughnut chart** pro přístupnost a SEO.*
-
 ## Vložení koláčového grafu před převodem na donut
 
 Aspose.Words neposkytuje přímou metodu „vložit donutový graf“. Místo toho **vložíte koláčový graf** a následně upravíte jeho vlastnosti. Tento dvoukrokový přístup vám dává plnou kontrolu nad datovými řadami, výbuchem výsečů a velikostí díry. Pokud jinde potřebujete čistý koláčový graf, jednoduše vynechte volání `setHoleSize`.

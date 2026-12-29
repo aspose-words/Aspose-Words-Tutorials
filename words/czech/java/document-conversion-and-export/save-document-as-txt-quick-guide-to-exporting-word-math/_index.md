@@ -200,7 +200,7 @@ A: Zkontrolujte konzoli na výjimky, ověřte, že zdrojový `.docx` skutečně 
 
 ## Ilustrace
 
-Níže je schéma konverzního potrubí. Alt text obsahuje hlavní klíčové slovo pro SEO.
+Níže je schéma konverzního potrubí.
 
 ![Diagram toku konverze uložení dokumentu jako txt – ukazuje načítání DOCX, nastavení TXT možností a zápis do souboru TXT](/images/save-doc-as-txt-flow.png)
 

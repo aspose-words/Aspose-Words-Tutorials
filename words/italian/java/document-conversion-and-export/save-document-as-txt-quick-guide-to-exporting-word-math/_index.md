@@ -199,7 +199,7 @@ A: Controlla la console per eccezioni, verifica che il `.docx` sorgente contenga
 
 ## Illustrazione immagine
 
-Di seguito è presente uno schema del flusso di conversione. Il testo alternativo include la parola chiave principale per la SEO.
+Di seguito è presente uno schema del flusso di conversione.
 
 ![Save document as txt conversion flow diagram – shows loading DOCX, setting TXT options, and writing to TXT file](/images/save-doc-as-txt-flow.png)
 

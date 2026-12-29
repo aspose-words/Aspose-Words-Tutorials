@@ -82,8 +82,6 @@ Přidejte závislost Aspose.Words do vašeho `pom.xml`:
 
 ## Nastavení řádkování odstavce pomocí Aspose.Words
 
-Tento nadpis H2 obsahuje hlavní klíčové slovo, splňující požadavek SEO.
-
 ### Krok 1: Načtení Word dokumentu
 
 Nejprve vytvořte instanci `Document`, která ukazuje na váš zdrojový soubor.

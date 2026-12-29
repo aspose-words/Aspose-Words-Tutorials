@@ -139,8 +139,6 @@ public class DoughnutChartDemo {
 
 ![带有格式化 doughnut chart 的 Word 文档](images/doughnut-chart.png "create doughnut chart – 格式化的 Word 输出")
 
-*图片 alt 文本包含主要关键词 **create doughnut chart**，以提升可访问性和 SEO。*
-
 ## 在转换为 doughnut 之前插入饼图
 
 Aspose.Words 并未提供直接的 “插入 doughnut chart” 方法。相反，您需要 **插入饼图**，随后修改其属性。这种两步法让您能够完全控制数据系列、切片爆炸和孔径大小。如果您在其他地方只需要纯饼图，只需省略 `setHoleSize` 调用。

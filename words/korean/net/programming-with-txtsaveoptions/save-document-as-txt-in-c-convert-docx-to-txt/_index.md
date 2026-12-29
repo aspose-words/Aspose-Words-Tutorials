@@ -39,7 +39,7 @@ Word 파일이 원본인데 **save document as txt**가 필요했던 적 있나�
 
 ## 단계별 구현
 
-아래에서는 프로세스를 세 개의 논리적 단계로 나눕니다. 각 단계마다 H2 헤딩을 사용하고, 주요 키워드 **save document as txt**가 첫 번째 헤딩에 포함되어 SEO 요구를 충족합니다.
+아래에서는 프로세스를 세 개의 논리적 단계로 나눕니다.
 
 ### How to Save Document as TXT – Load the Source DOCX
 

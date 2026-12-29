@@ -57,7 +57,7 @@ Before we dive in, make sure you have:
 
 ## 步骤实现
 
-Below we break the solution into four logical steps. Each step is wrapped in an H2 header – one of them even carries the primary keyword **pdf save options** to satisfy SEO.
+Below we break the solution into four logical steps.
 
 ### 1️⃣ 加载源 DOCX 文档
 

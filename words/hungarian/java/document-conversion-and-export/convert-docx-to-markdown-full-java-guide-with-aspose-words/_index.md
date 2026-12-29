@@ -140,8 +140,6 @@ Ekkor a konverzió befejeződött. Ha megnyitod a `output.md` fájlt, a követke
 
 [docx markdown konverziós diagram](convert-docx-to-markdown.png "Diagram a DOCX‑ról Markdown‑ra konverziós folyamatról")
 
-*A kép alt szövege tartalmazza az elsődleges kulcsszót a SEO érdekében.*
-
 ## Hogyan ellenőrizzük a kimenetet és kezeljük a gyakori szélsőséges eseteket
 A konverzió után végezz gyors ellenőrzést a generált `.md` fájl egy Markdown előnézőben való megnyitásával. Keresd a hiányzó képeket, hibás egyenleteket vagy formázási problémákat, és erősítsd meg, hogy a fájl helyesen jelenik meg a célkörnyezetben.
 

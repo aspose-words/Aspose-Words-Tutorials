@@ -138,8 +138,6 @@ Shape जोड़ना इतना सरल है जितना `insertSh
 
 ![create word document java with rectangle shape](/images/shadow-rectangle.png "create word document java – rectangle with shadow")
 
-*Image alt text includes the primary keyword, satisfying the SEO rule.*
-
 ## आम सवाल और एज केस
 
 ### अगर मुझे अलग शेप चाहिए तो क्या होगा?

@@ -196,8 +196,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 以下是群組形狀在 Word 檔案內的示意圖。  
 
-*此圖片的 alt 文字包含主要關鍵字，以提升可及性與 SEO。*
-
 ---
 
 ## 常見問題與邊緣情況

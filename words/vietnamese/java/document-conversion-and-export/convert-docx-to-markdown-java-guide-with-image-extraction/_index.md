@@ -210,8 +210,6 @@ Thay đổi nhỏ đó cho phép bạn **convert word markdown images** mà khô
 
 [Image 1](markdown-resources/img_0.png)
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính để đáp ứng yêu cầu SEO.*
-
 ## Câu hỏi thường gặp & các vấn đề thường gặp
 
 - **Tôi có cần giấy phép để chạy mã này không?**  

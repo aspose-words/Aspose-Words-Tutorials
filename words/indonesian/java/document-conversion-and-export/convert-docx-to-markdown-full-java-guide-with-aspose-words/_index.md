@@ -141,8 +141,6 @@ Pada titik ini konversi selesai. Jika Anda membuka `output.md` Anda akan melihat
 
 [convert docx to markdown diagram](convert-docx-to-markdown.png "Diagram showing the conversion flow from DOCX to Markdown")
 
-*Teks alt gambar mencakup kata kunci utama untuk memenuhi SEO.*
-
 ## Cara memverifikasi output dan menangani kasus tepi umum
 Setelah konversi, lakukan pemeriksaan cepat dengan membuka file `.md` yang dihasilkan di previewer Markdown. Cari gambar yang hilang, persamaan yang rusak, atau masalah pemformatan, dan pastikan file tersebut dirender dengan benar di lingkungan target Anda.
 

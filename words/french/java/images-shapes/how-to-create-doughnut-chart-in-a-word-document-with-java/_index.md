@@ -143,8 +143,6 @@ Le document résultant ressemble à ceci:
 
 ![Word document with a formatted doughnut chart](images/doughnut-chart.png "create doughnut chart – formatted Word output")
 
-*Le texte alternatif de l’image contient le mot‑clé principal **create doughnut chart** pour l’accessibilité et le SEO.*
-
 ## Insérer un diagramme circulaire avant de le convertir en anneau
 
 Aspose.Words ne propose pas de méthode directe « insérer un diagramme en anneau ». À la place, vous **insérez un diagramme circulaire** puis modifiez ses propriétés. Cette approche en deux étapes vous donne un contrôle complet sur les séries de données, l’explosion des tranches et la taille du trou. Si vous avez besoin d’un diagramme circulaire pur ailleurs, il suffit d’omettre l’appel `setHoleSize`.

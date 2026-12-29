@@ -164,8 +164,6 @@ doc.Save("ActiveXButton.docx");
 
 ![Word 文档中插入的 ActiveX 命令按钮](/images/activeX-button.png "显示通过代码插入的全新 ActiveX 命令按钮的 Word 文档截图")
 
-*图片的 alt 文本包含主要关键词，以提升可访问性和 SEO。*
-
 ---
 
 ## 理解 ActiveX Forms2OleControl 类

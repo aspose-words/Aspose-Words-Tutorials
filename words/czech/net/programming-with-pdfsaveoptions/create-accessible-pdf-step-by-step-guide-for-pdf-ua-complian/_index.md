@@ -79,7 +79,7 @@ Po spuštění tohoto řádku zkontrolujte `UA.pdf` pomocí validátoru, jako je
 
 ## Přehled vizuální
 
-Níže je schéma převodního potrubí. Alt text používá naše hlavní klíčové slovo, aby byl SEO‑přátelský.
+Níže je schéma převodního potrubí.
 
 ![Diagram toku konverze vytvoření přístupného PDF – ukazuje načítání Word, nastavení shody a ukládání PDF/UA](/images/create-accessible-pdf-flow.png)
 

@@ -140,8 +140,6 @@ In questo punto la conversione è completa. Se apri `output.md` vedrai:
 ![diagramma conversione docx in markdown](convert-docx-to-markdown.png "Diagramma che mostra il flusso di conversione da DOCX a Markdown")
 [diagramma conversione docx in markdown](convert-docx-to-markdown.png "Diagramma che mostra il flusso di conversione da DOCX a Markdown")
 
-*Il testo alternativo dell'immagine include la parola chiave principale per soddisfare la SEO.*
-
 ## Come verificare l'output e gestire i casi limite comuni
 Dopo la conversione, esegui un rapido controllo di sanità aprendo il file `.md` generato in un visualizzatore Markdown. Cerca immagini mancanti, equazioni malformate o problemi di formattazione, e conferma che il file venga renderizzato correttamente nel tuo ambiente di destinazione.
 

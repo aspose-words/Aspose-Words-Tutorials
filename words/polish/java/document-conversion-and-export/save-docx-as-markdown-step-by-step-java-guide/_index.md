@@ -54,8 +54,6 @@ To wszystko. Biblioteka wykonuje ciężką pracę: parsuje strukturę Worda, kon
 
 ![Przykład zapisu docx jako markdown](/images/save-docx-as-markdown.png "Ilustracja dokumentu Word zapisywanego jako markdown")
 
-*(Tekst alternatywny obrazu zawiera główne słowo kluczowe dla SEO.)*
-
 ## Krok 1: Załaduj dokument Word (Konwertuj Word na markdown)
 
 Najpierw musimy wczytać plik `.docx` do pamięci. Aspose.Words używa klasy `Document` w tym celu.

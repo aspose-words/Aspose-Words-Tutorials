@@ -42,7 +42,7 @@ That’s it—no extra NuGet packages, no COM interop, just a clean C# console a
 
 ## Step‑by‑Step Implementation
 
-Below we break the process into three logical steps. Each step is wrapped in its own H2 header—notice the primary keyword appears in the first header, satisfying SEO requirements.
+Below we break the process into three logical steps.
 
 ### Step 1 – Load the Source DOCX Document
 

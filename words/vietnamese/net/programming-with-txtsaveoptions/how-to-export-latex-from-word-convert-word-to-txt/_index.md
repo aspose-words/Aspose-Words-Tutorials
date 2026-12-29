@@ -181,8 +181,6 @@ class Program
 
 Lưu tệp dưới tên `Program.cs`, chạy `dotnet run -- input.docx output.txt`, và bạn sẽ có một tiện ích **chuyển Word sang TXT** đồng thời **trích xuất LaTeX từ Word**.
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính cho SEO.*
-
 ## Câu hỏi thường gặp
 
 **Q: Tôi có thể xuất trực tiếp ra tệp `.tex` không?**  

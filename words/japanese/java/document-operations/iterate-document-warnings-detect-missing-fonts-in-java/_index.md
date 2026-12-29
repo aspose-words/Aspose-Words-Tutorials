@@ -129,8 +129,6 @@ Substituted with: Liberation Sans
 
 ## Step 6 – ビジュアルエイド
 
-以下はコンソール出力のスクリーンショットです（SEO 用に主要キーワードを含む alt テキスト）。
-
 ![Iterate document warnings console output showing missing fonts and their substitutes](/images/iterate-document-warnings.png)
 
 *Alt text:* *iterate document warnings example displaying missing font names and substitution details.*

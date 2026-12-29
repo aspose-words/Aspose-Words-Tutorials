@@ -83,7 +83,7 @@ Aspose.Words můžete přidat pomocí Maven:
 
 ## Jak seskupit tvary pomocí Aspose.Words
 
-Následující sekce vás provede každou operací potřebnou k **jak seskupit tvary**. Primární nadpis H2 obsahuje hlavní klíčové slovo, což splňuje SEO pravidla.
+Následující sekce vás provede každou operací potřebnou k **jak seskupit tvary**.
 
 ### Krok 1: Vytvořit nový dokument a `DocumentBuilder`
 

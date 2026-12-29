@@ -139,8 +139,6 @@ doc.save("YOUR_DIRECTORY/output.md", mdOptions);
 
 [将 docx 转换为 markdown 示意图](convert-docx-to-markdown.png "展示 DOCX 到 Markdown 转换流程的示意图")
 
-*图片的 alt 文本包含主要关键词以满足 SEO 需求。*
-
 ## 如何验证输出并处理常见边缘情况
 转换后，通过在 Markdown 预览器中打开生成的 `.md` 文件进行快速检查。查找缺失的图像、错误的公式或格式问题，并确认文件在目标环境中能够正确渲染。
 

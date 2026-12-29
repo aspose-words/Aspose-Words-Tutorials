@@ -198,8 +198,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Dưới đây là mô phỏng về cách các hình đã nhóm trông như thế nào trong tệp Word.  
 
-*Văn bản thay thế của hình ảnh chứa từ khóa chính để tăng khả năng truy cập và SEO.*
-
 ---
 
 ## Câu Hỏi Thường Gặp & Các Trường Hợp Đặc Biệt

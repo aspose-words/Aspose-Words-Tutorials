@@ -134,8 +134,6 @@ public class ShadowEffectDemo {
 
 ![create word document java with rectangle shape](/images/shadow-rectangle.png "create word document java – rectangle with shadow")
 
-*이미지 alt 텍스트에 주요 키워드가 포함되어 SEO 규칙을 만족합니다.*
-
 ## 일반 질문 및 엣지 케이스
 
 ### 다른 모양이 필요하면 어떻게 하나요?

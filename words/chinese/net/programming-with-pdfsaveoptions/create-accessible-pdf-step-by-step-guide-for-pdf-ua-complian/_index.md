@@ -80,7 +80,7 @@ doc.Save("YOUR_DIRECTORY/UA.pdf", pdfSaveOptions);
 
 ## 可视化概览
 
-下面是一张转换流程的示意图。alt 文本使用我们的主要关键词，以保持 SEO 友好。
+下面是一张转换流程的示意图。
 
 ![Create accessible PDF conversion flow diagram – shows loading Word, setting compliance, and saving PDF/UA](/images/create-accessible-pdf-flow.png)
 

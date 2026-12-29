@@ -141,8 +141,6 @@ doc.save("YOUR_DIRECTORY/output.md", mdOptions);
 
 [diagramme de conversion docx en markdown](convert-docx-to-markdown.png "Diagramme montrant le flux de conversion de DOCX en Markdown")
 
-*Le texte alternatif de l’image inclut le mot‑clé principal pour satisfaire le SEO.*
-
 ## Comment vérifier la sortie et gérer les cas limites courants
 Après la conversion, effectuez une vérification rapide en ouvrant le fichier `.md` généré dans un visualiseur Markdown. Recherchez les images manquantes, les équations mal formées ou les problèmes de formatage, et confirmez que le fichier s’affiche correctement dans votre environnement cible.
 

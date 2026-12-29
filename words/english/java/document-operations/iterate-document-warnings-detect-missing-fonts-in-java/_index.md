@@ -131,8 +131,6 @@ Now you have a clean way to **retrieve missing font** data programmatically, whi
 
 ## Step 6 – Visual Aid
 
-Below is a screenshot of the console output (alt text includes the primary keyword for SEO).
-
 ![Iterate document warnings console output showing missing fonts and their substitutes](/images/iterate-document-warnings.png)
 
 *Alt text:* *iterate document warnings example displaying missing font names and substitution details.*

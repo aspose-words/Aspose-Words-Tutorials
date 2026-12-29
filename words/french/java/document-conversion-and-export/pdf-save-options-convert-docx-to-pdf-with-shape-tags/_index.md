@@ -62,7 +62,7 @@ Avant de commencer, assurez‑vous d’avoir :
 
 ## Implémentation étape par étape
 
-Ci‑dessous, nous décomposons la solution en quatre étapes logiques. Chaque étape est présentée sous un en‑tête H2 – l’une d’elles comporte même le mot‑clé principal **pdf save options** pour le SEO.
+Ci‑dessous, nous décomposons la solution en quatre étapes logiques.
 
 ### 1️⃣ Charger le document DOCX source
 

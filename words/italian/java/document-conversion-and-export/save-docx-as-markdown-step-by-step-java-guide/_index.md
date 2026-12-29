@@ -54,8 +54,6 @@ Tutto qui. La libreria si occupa del lavoro pesante: analizza la struttura di Wo
 
 ![Esempio di salvataggio di docx come markdown](/images/save-docx-as-markdown.png "Illustrazione di un documento Word salvato come markdown")
 
-*(Il testo alternativo dell'immagine include la parola chiave principale per SEO.)*
-
 ---
 
 ## Passo 1: Carica il documento Word (Converti Word in markdown)

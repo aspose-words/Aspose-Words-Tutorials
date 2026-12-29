@@ -54,8 +54,6 @@ Dat is alles. De bibliotheek doet het zware werk: hij parseert de Word‑structu
 
 ![Save docx as markdown example](/images/save-docx-as-markdown.png "Illustration of a Word document being saved as markdown")
 
-*(Alt‑tekst van de afbeelding bevat het primaire trefwoord voor SEO.)*
-
 ## Stap 1: Laad het Word‑document (Word naar markdown converteren)
 
 Eerst moeten we het `.docx`‑bestand in het geheugen laden. Aspose.Words gebruikt hiervoor de `Document`‑klasse.

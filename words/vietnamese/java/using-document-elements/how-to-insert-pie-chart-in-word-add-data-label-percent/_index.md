@@ -158,8 +158,6 @@ Dưới đây là ảnh chụp màn hình của tệp Word đã tạo. Lưu ý m
 
 ![Ảnh chụp màn hình tài liệu Word chứa biểu đồ tròn với nhãn phần trăm](/images/pie-chart-percent.png){.center width=600px alt="Ảnh chụp màn hình cho thấy cách chèn biểu đồ tròn trong Word với nhãn phần trăm"}
 
-*Văn bản thay thế bao gồm từ khóa chính, đáp ứng cả SEO và khả năng truy cập.*
-
 ---
 
 ## Câu hỏi thường gặp & xử lý các trường hợp đặc biệt

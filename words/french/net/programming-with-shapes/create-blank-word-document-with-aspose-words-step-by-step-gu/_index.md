@@ -194,8 +194,6 @@ Vous pouvez ajouter la forme directement à un `Run` ou à un `Story`. Pour un p
 
 ## Résultat visuel
 
-*Le texte alternatif de l’image inclut le mot‑clé secondaire **add shadow word** pour répondre aux exigences SEO.*
-
 ---
 
 ## Conclusion

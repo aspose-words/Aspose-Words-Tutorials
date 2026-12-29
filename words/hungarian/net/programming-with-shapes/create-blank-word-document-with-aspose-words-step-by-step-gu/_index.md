@@ -195,8 +195,6 @@ Az alakzatot közvetlenül egy `Run`‑hoz vagy egy `Story`‑hoz is hozzáadhat
 
 ## Vizuális eredmény
 
-*Az alt szöveg tartalmazza a másodlagos kulcsszót **add shadow word** a SEO érdekében.*
-
 ---
 
 ## Összegzés

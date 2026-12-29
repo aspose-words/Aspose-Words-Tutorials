@@ -140,8 +140,6 @@ V tomto bodě je konverze dokončena. Pokud otevřete `output.md`, uvidíte:
 ![convert docx to markdown diagram](convert-docx-to-markdown.png "Diagram showing the conversion flow from DOCX to Markdown")
 [convert docx to markdown diagram](convert-docx-to-markdown.png "Diagram showing the conversion flow from DOCX to Markdown")
 
-*Alt text obrázku obsahuje hlavní klíčové slovo pro SEO.*
-
 ## Jak ověřit výstup a řešit běžné okrajové případy
 Po konverzi proveďte rychlou kontrolu otevřením vygenerovaného souboru `.md` v Markdown prohlížeči. Hledejte chybějící obrázky, poškozené rovnice nebo problémy s formátováním a potvrďte, že soubor se v cílovém prostředí vykresluje správně.
 

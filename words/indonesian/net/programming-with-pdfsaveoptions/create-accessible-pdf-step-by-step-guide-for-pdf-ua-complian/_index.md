@@ -81,7 +81,7 @@ Setelah baris ini dijalankan, periksa `UA.pdf` dengan validator seperti **PDF/UA
 
 ## Gambaran Visual
 
-Di bawah ini adalah skema alur konversi. Teks alt menggunakan kata kunci utama kami agar SEO‑friendly.
+Di bawah ini adalah skema alur konversi.
 
 ![Create accessible PDF conversion flow diagram – shows loading Word, setting compliance, and saving PDF/UA](/images/create-accessible-pdf-flow.png)
 

@@ -165,8 +165,6 @@ doc.Save("ActiveXButton.docx");
 
 ![เอกสาร Word ที่มีปุ่ม ActiveX command button แทรกอยู่](/images/activeX-button.png "ภาพหน้าจอของเอกสาร Word ที่แสดงปุ่ม ActiveX command button ที่สร้างใหม่โดยโค้ด")
 
-*ข้อความ alt ของรูปภาพมีคีย์เวิร์ดหลักเพื่อการเข้าถึงและ SEO.*
-
 ---
 
 ## Understanding the ActiveX Forms2OleControl class

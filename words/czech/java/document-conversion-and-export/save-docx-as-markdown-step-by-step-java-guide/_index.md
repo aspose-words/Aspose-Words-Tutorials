@@ -54,8 +54,6 @@ A to je vše. Knihovna udělá těžkou práci: parsuje strukturu Wordu, převá
 
 ![Příklad uložení docx jako markdown](/images/save-docx-as-markdown.png "Ilustrace dokumentu Word ukládaného jako markdown")
 
-*(Alt text obrázku obsahuje primární klíčové slovo pro SEO.)*
-
 ---
 
 ## Krok 1: Načtení Word dokumentu (Convert Word to markdown)

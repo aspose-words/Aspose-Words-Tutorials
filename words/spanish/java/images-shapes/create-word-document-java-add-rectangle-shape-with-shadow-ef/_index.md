@@ -136,8 +136,6 @@ Al abrir `ShadowShape.docx` en Microsoft Word o LibreOffice, verás un rectángu
 
 ![create word document java with rectangle shape](/images/shadow-rectangle.png "create word document java – rectangle with shadow")
 
-*El texto alternativo de la imagen incluye la palabra clave principal, cumpliendo la regla SEO.*
-
 ## Preguntas comunes y casos límite
 
 ### ¿Qué pasa si necesito una forma diferente?

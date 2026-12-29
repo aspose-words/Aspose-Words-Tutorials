@@ -59,7 +59,7 @@ Než se pustíme dál, ujistěte se, že máte:
 
 ## Krok‑za‑krokem implementace
 
-Níže rozdělíme řešení do čtyř logických kroků. Každý krok je zabalen v H2 nadpisu – jeden z nich dokonce obsahuje primární klíčové slovo **pdf save options**, aby vyhověl SEO.
+Níže rozdělíme řešení do čtyř logických kroků.
 
 ### 1️⃣ Načtení zdrojového DOCX dokumentu
 

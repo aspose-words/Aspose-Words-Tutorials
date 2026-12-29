@@ -85,7 +85,7 @@ Anda dapat menambahkan Aspose.Words melalui Maven:
 
 ## Cara mengelompokkan bentuk dengan Aspose.Words
 
-Bagian-bagian berikut menjelaskan setiap operasi yang diperlukan untuk **how to group shapes**. Header H2 utama berisi kata kunci utama, memenuhi aturan SEO.
+Bagian-bagian berikut menjelaskan setiap operasi yang diperlukan untuk **how to group shapes**.
 
 ### Langkah 1: Buat dokumen baru dan `DocumentBuilder`
 

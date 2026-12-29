@@ -144,8 +144,6 @@ Az alábbi képernyőkép a generált Word fájlt mutatja. Figyeld meg, hogy min
 
 ![Képernyőkép egy Word dokumentumról, amely kördiagramot százalékcímkékkel tartalmaz](/images/pie-chart-percent.png){.center width=600px alt="Képernyőkép, amely bemutatja, hogyan szúrjunk be kördiagramot Word-be százalékcímkékkel"}
 
-*Az alt szöveg tartalmazza az elsődleges kulcsszót, ezzel kielégítve mind az SEO‑t, mind a hozzáférhetőséget.*
-
 ## Gyakori kérdések és szél‑eset kezelése
 
 | Question | Answer |

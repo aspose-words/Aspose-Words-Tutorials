@@ -139,8 +139,6 @@ doc.save("YOUR_DIRECTORY/output.md", mdOptions);
 
 [docx を markdown に変換する図](convert-docx-to-markdown.png "DOCX から Markdown への変換フローを示す図")
 
-*画像の alt テキストには SEO 対策として主要キーワードが含まれています。*
-
 ## 出力の検証と一般的なエッジケースの対処方法
 変換後、生成された `.md` ファイルを Markdown プレビューアで開き、簡単なサニティチェックを行います。画像の欠落、数式の破損、書式の問題がないか確認し、対象環境で正しくレンダリングされることを確認してください。
 

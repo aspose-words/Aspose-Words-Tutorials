@@ -60,7 +60,7 @@ Voordat we beginnen, zorg ervoor dat je het volgende hebt:
 
 ## Stapsgewijze implementatie
 
-Hieronder splitsen we de oplossing op in vier logische stappen. Elke stap staat onder een H2‑kop – één van hen bevat zelfs het primaire trefwoord **pdf save options** om aan SEO‑eisen te voldoen.
+Hieronder splitsen we de oplossing op in vier logische stappen.
 
 ### 1️⃣ Laad het bron‑DOCX‑document
 

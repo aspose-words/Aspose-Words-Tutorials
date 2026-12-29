@@ -78,7 +78,7 @@ doc.Save("YOUR_DIRECTORY/UA.pdf", pdfSaveOptions);
 
 ## 視覺概覽
 
-以下為轉換流程的示意圖。替代文字使用我們的主要關鍵字，以保持 SEO 友好。
+以下為轉換流程的示意圖。
 
 ![建立可存取的 PDF 轉換流程圖 – 顯示載入 Word、設定合規性與儲存 PDF/UA](/images/create-accessible-pdf-flow.png)
 

@@ -82,7 +82,7 @@ Après l’exécution de cette ligne, vérifiez `UA.pdf` avec un validateur tel 
 
 ## Vue d’ensemble visuelle
 
-Voici un schéma du pipeline de conversion. Le texte alternatif utilise notre mot‑clé principal pour rester SEO‑friendly.
+Voici un schéma du pipeline de conversion.
 
 ![Créer un diagramme de flux de conversion PDF accessible – montre le chargement du Word, la définition de la conformité et l’enregistrement du PDF/UA](/images/create-accessible-pdf-flow.png)
 

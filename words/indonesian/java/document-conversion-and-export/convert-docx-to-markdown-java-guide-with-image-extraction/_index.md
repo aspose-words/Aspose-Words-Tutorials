@@ -209,8 +209,6 @@ Perubahan kecil ini memungkinkan Anda **convert word markdown images** tanpa men
 
 [Image 1](markdown-resources/img_0.png)
 
-*Teks alt gambar mencakup kata kunci utama untuk memenuhi persyaratan SEO.*
-
 ## Pertanyaan umum & hal-hal yang perlu diwaspadai
 
 - **Apakah saya memerlukan lisensi untuk menjalankan kode ini?**  

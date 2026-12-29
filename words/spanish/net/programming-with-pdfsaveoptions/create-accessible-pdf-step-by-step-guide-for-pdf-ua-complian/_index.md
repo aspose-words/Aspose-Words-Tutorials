@@ -81,7 +81,7 @@ Después de ejecutar esta línea, verifica `UA.pdf` con un validador como el **P
 
 ## Visión general visual
 
-A continuación se muestra un esquema del flujo de conversión. El texto alternativo utiliza nuestra palabra clave principal para mantenerse SEO‑friendly.
+A continuación se muestra un esquema del flujo de conversión.
 
 ![Create accessible PDF conversion flow diagram – shows loading Word, setting compliance, and saving PDF/UA](/images/create-accessible-pdf-flow.png)
 

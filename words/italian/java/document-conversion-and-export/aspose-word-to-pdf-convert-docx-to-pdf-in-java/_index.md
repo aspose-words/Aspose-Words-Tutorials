@@ -247,8 +247,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 
 Di seguito è uno screenshot del PDF generato (forma fluttuante resa come testo inline).  
 
-*Il testo alt dell'immagine contiene la parola chiave principale, soddisfacendo i requisiti SEO.*
-
 ## Domande frequenti
 
 **Q: È necessaria una licenza Aspose.Words per lo sviluppo?**  

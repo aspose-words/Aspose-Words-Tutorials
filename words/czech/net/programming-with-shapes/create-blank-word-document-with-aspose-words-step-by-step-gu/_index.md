@@ -194,8 +194,6 @@ Můžete přidat tvar přímo do `Run` nebo do `Story`. Pro přesnější umíst
 
 ## Vizuální výsledek
 
-*Alt text obrázku obsahuje sekundární klíčové slovo **add shadow word** pro SEO.*
-
 ---
 
 ## Závěr

@@ -60,7 +60,7 @@ Zanim zaczniemy, upewnij się, że masz:
 
 ## Implementacja krok po kroku
 
-Poniżej dzielimy rozwiązanie na cztery logiczne kroki. Każdy krok jest otoczony nagłówkiem H2 – jeden z nich nawet zawiera główne słowo kluczowe **pdf save options**, aby spełnić wymagania SEO.
+Poniżej dzielimy rozwiązanie na cztery logiczne kroki.
 
 ### 1️⃣ Wczytaj źródłowy dokument DOCX
 

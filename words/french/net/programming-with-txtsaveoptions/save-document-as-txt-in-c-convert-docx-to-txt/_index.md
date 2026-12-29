@@ -41,7 +41,7 @@ C’est tout. Aucun package NuGet supplémentaire, aucune interop COM compliqué
 
 ## Implémentation étape par étape
 
-Nous décomposons le processus en trois phases logiques. Chaque phase possède son propre titre H2, et le mot‑clé principal **save document as txt** apparaît dès le premier titre pour répondre aux exigences SEO.
+Nous décomposons le processus en trois phases logiques.
 
 ### How to Save Document as TXT – Load the Source DOCX
 

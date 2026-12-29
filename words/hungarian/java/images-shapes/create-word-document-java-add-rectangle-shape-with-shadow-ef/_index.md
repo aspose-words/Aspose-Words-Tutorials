@@ -135,8 +135,6 @@ Amikor megnyitod a `ShadowShape.docx` fájlt a Microsoft Wordben vagy a LibreOff
 
 ![create word document java téglalap alakzattal](/images/shadow-rectangle.png "create word document java – téglalap árnyékkal")
 
-*Az alt‑szöveg tartalmazza az elsődleges kulcsszót, ezzel teljesítve az SEO‑szabályt.*
-
 ## Gyakori kérdések és speciális esetek
 
 ### Mi van, ha másik alakzatra van szükségem?

@@ -206,8 +206,6 @@ Cette petite modification vous permet de **convertir les images markdown de Word
 [exemple de conversion docx en markdown](placeholder-image.png "exemple de conversion docx en markdown")
 [Image 1](markdown-resources/img_0.png)
 
-*Le texte alternatif de l'image inclut le mot‑clé principal pour satisfaire les exigences SEO.*
-
 ## Questions fréquentes & pièges
 
 - **Ai‑je besoin d'une licence pour exécuter ce code ?**  

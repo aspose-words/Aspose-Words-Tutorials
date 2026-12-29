@@ -82,8 +82,6 @@ Dodaj zależność Aspose.Words do swojego `pom.xml`:
 
 ## Ustawienie odstępu wiersza akapitu przy użyciu Aspose.Words
 
-Ten nagłówek H2 zawiera główne słowo kluczowe, spełniając wymóg SEO.
-
 ### Krok 1: Wczytaj dokument Word
 
 Najpierw utwórz instancję `Document`, która wskazuje na Twój plik źródłowy.

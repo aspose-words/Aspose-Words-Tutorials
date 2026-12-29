@@ -135,8 +135,6 @@ Když otevřete `ShadowShape.docx` v Microsoft Word nebo LibreOffice, uvidíte j
 
 ![create word document java with rectangle shape](/images/shadow-rectangle.png "create word document java – rectangle with shadow")
 
-*Alt text obrázku obsahuje primární klíčové slovo, čímž splňuje SEO pravidlo.*
-
 ## Často kladené otázky a okrajové případy
 
 ### Co když potřebuji jiný tvar?

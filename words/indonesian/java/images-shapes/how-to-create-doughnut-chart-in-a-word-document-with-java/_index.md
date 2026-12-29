@@ -143,8 +143,6 @@ Dokumen yang dihasilkan terlihat seperti ini:
 
 ![Dokumen Word dengan diagram donat yang diformat](images/doughnut-chart.png "buat diagram donat – output Word yang diformat")
 
-*Teks alt gambar berisi kata kunci utama **create doughnut chart** untuk aksesibilitas dan SEO.*
-
 ## Sisipkan diagram pai sebelum mengonversi menjadi donat
 
 Aspose.Words tidak menyediakan metode “insert doughnut chart” secara langsung. Sebagai gantinya, Anda **insert pie chart** dan kemudian mengubah propertinya. Pendekatan dua langkah ini memberi Anda kontrol penuh atas seri data, ledakan irisan, dan ukuran lubang. Jika Anda membutuhkan diagram pai murni di tempat lain, cukup hapus pemanggilan `setHoleSize`.

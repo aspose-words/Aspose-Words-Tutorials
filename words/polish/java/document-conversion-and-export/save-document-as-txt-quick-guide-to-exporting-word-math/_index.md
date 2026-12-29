@@ -199,7 +199,7 @@ A: Sprawdź konsolę pod kątem wyjątków, zweryfikuj, czy źródłowy `.docx` 
 
 ## Ilustracja obrazu
 
-Poniżej schemat przepływu konwersji. Tekst alternatywny zawiera główne słowo kluczowe dla SEO.
+Poniżej schemat przepływu konwersji.
 
 ![Schemat przepływu konwersji zapisu dokumentu jako txt – pokazuje ładowanie DOCX, ustawianie opcji TXT i zapisywanie do pliku TXT](/images/save-doc-as-txt-flow.png)
 

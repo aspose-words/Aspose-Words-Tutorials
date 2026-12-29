@@ -83,8 +83,6 @@ Tambahkan dependensi Aspose.Words ke `pom.xml` Anda:
 
 ## Atur jarak baris paragraf dengan Aspose.Words
 
-Header H2 ini berisi kata kunci utama, memenuhi persyaratan SEO.
-
 ### Langkah 1: Muat dokumen Word
 
 Pertama, buat instance `Document` yang menunjuk ke file sumber Anda.

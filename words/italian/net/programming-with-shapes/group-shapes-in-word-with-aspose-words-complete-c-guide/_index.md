@@ -201,8 +201,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Di seguito trovi un mock‑up di come appaiono le forme raggruppate all'interno del file Word.  
 
-*Il testo alternativo dell'immagine contiene la parola chiave principale per accessibilità e SEO.*
-
 ---
 
 ## Domande frequenti e casi particolari

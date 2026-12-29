@@ -196,8 +196,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Poniżej znajduje się makieta tego, jak zgrupowane kształty wyglądają w pliku Word.
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe dla dostępności i SEO.*
-
 ## Częste pytania i przypadki brzegowe
 
 ### Co jeśli potrzebuję więcej niż dwóch kształtów?

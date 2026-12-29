@@ -167,8 +167,6 @@ Abra `ActiveXButton.docx` en Microsoft Word. Debería ver un botón etiquetado �
 
 ![Documento Word con un botón ActiveX insertado](/images/activeX-button.png "Captura de pantalla de un documento Word que muestra un botón ActiveX recién creado insertado mediante código")
 
-*El texto alternativo de la imagen contiene la palabra clave principal para accesibilidad y SEO.*
-
 ---
 
 ## Entendiendo la clase ActiveX Forms2OleControl

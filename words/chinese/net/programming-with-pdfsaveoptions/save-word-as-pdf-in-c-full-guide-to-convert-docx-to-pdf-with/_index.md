@@ -42,7 +42,7 @@ url: /zh/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to
 
 ## 步骤实现
 
-下面我们将过程拆分为三个逻辑步骤。每个步骤都有自己的 H2 标题——请注意，主要关键词出现在第一个标题中，满足 SEO 要求。
+下面我们将过程拆分为三个逻辑步骤。
 
 ### 步骤 1 – 加载源 DOCX 文档
 

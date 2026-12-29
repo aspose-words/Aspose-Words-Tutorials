@@ -206,8 +206,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 
 [Immagine 1](markdown-resources/img_0.png)
 
-*Il testo alt dell'immagine include la parola chiave principale per soddisfare i requisiti SEO.*
-
 ## Domande comuni e insidie
 
 - **Ho bisogno di una licenza per eseguire questo codice?**  

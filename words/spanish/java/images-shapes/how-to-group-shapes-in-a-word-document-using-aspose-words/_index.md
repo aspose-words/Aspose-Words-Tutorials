@@ -85,7 +85,7 @@ Puedes añadir Aspose.Words mediante Maven:
 
 ## Cómo agrupar formas con Aspose.Words
 
-Las siguientes secciones describen cada operación necesaria para **cómo agrupar formas**. El encabezado H2 principal contiene la palabra clave principal, cumpliendo con las reglas SEO.
+Las siguientes secciones describen cada operación necesaria para **cómo agrupar formas**.
 
 ### Paso 1: Crear un nuevo documento y un `DocumentBuilder`
 

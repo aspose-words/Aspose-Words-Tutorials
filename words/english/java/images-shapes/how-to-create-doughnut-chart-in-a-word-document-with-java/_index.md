@@ -142,8 +142,6 @@ The resulting document looks like this:
 
 ![Word document with a formatted doughnut chart](images/doughnut-chart.png "create doughnut chart – formatted Word output")
 
-*The image alt text contains the primary keyword **create doughnut chart** for accessibility and SEO.*
-
 ## Insert pie chart before converting to doughnut
 
 Aspose.Words does not provide a direct “insert doughnut chart” method. Instead, you **insert pie chart** and then modify its properties. This two‑step approach gives you full control over data series, slice explosion, and hole size. If you need a pure pie chart elsewhere, simply omit the `setHoleSize` call.

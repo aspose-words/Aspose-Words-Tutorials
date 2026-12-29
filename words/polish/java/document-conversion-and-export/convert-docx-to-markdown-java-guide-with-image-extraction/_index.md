@@ -208,8 +208,6 @@ Ta mała zmiana pozwala **konwertować obrazy markdown z Worda** bez modyfikacji
 
 [Image 1](markdown-resources/img_0.png)
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe, aby spełnić wymagania SEO.*
-
 ## Częste pytania i pułapki
 
 - **Czy potrzebuję licencji, aby uruchomić ten kod?**  

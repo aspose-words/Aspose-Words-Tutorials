@@ -180,8 +180,6 @@ class Program
 
 ファイル名を `Program.cs` として保存し、`dotnet run -- input.docx output.txt` を実行すれば、**Word を TXT に変換** しつつ **Word から LaTeX を抽出** するユーティリティが完成します。
 
-*画像の alt テキストは SEO 用の主要キーワードを含んでいます。*
-
 ## よくある質問
 
 **Q: `.tex` ファイルに直接エクスポートできますか？**  

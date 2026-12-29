@@ -141,8 +141,6 @@ Tại thời điểm này quá trình chuyển đổi đã hoàn tất. Nếu b�
 
 [sơ đồ chuyển đổi docx sang markdown](convert-docx-to-markdown.png "Sơ đồ hiển thị luồng chuyển đổi từ DOCX sang Markdown")
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính để đáp ứng SEO.*
-
 ## Cách kiểm tra đầu ra và xử lý các trường hợp đặc biệt thường gặp
 Sau khi chuyển đổi, thực hiện một kiểm tra nhanh bằng cách mở tệp `.md` đã tạo trong một trình xem trước Markdown. Tìm các hình ảnh bị thiếu, phương trình bị lỗi hoặc vấn đề định dạng, và xác nhận rằng tệp hiển thị đúng trong môi trường mục tiêu của bạn.
 

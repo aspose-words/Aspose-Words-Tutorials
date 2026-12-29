@@ -133,8 +133,6 @@ Nu heb je een nette manier om **ontbrekende lettertype‑gegevens** programmatis
 
 ## Stap 6 – Visuele hulp
 
-Hieronder zie je een screenshot van de console‑output (alt‑tekst bevat het primaire trefwoord voor SEO).
-
 ![Iterate document warnings console output showing missing fonts and their substitutes](/images/iterate-document-warnings.png)
 
 *Alt‑tekst:* *voorbeeld van documentwaarschuwingen die ontbrekende lettertypen en vervangingsdetails weergeven.*

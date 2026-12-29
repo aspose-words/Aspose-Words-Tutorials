@@ -60,7 +60,7 @@ Antes de sumergirnos, asegúrate de tener:
 
 ## Implementación paso a paso
 
-A continuación dividimos la solución en cuatro pasos lógicos. Cada paso está envuelto en un encabezado H2 – uno de ellos incluso lleva la palabra clave principal **pdf save options** para satisfacer el SEO.
+A continuación dividimos la solución en cuatro pasos lógicos.
 
 ### 1️⃣ Cargar el documento DOCX de origen
 

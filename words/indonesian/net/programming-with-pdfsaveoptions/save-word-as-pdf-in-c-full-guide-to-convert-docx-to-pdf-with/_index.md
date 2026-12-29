@@ -45,7 +45,7 @@ Itu saja—tidak ada paket NuGet tambahan, tidak ada interop COM, hanya aplikasi
 
 ## Implementasi Langkah‑per‑Langkah
 
-Di bawah ini kami membagi proses menjadi tiga langkah logis. Setiap langkah dibungkus dalam header H2‑nya masing‑masing—perhatikan kata kunci utama muncul di header pertama, memenuhi persyaratan SEO.
+Di bawah ini kami membagi proses menjadi tiga langkah logis.
 
 ### Langkah 1 – Muat Dokumen DOCX Sumber
 

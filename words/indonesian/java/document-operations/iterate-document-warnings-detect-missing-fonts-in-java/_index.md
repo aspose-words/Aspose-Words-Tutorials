@@ -132,8 +132,6 @@ Sekarang Anda memiliki cara bersih untuk **retrieve missing font** secara progra
 
 ## Langkah 6 – Bantuan Visual
 
-Berikut adalah tangkapan layar output konsol (teks alt mencakup kata kunci utama untuk SEO).
-
 ![Output konsol iterate document warnings yang menampilkan font yang hilang dan substitusinya](/images/iterate-document-warnings.png)
 
 *Alt text:* *contoh iterate document warnings yang menampilkan nama font yang hilang dan detail substitusinya.*

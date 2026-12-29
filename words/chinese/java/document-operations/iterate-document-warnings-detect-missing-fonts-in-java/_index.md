@@ -129,8 +129,6 @@ Substituted with: Liberation Sans
 
 ## 第六步 – 可视化帮助
 
-下面是控制台输出的截图（alt 文本已包含主要关键词以利 SEO）。
-
 ![迭代文档警告控制台输出显示缺失的字体及其替代品](/images/iterate-document-warnings.png)
 
 *Alt text:* *迭代文档警告示例，显示缺失的字体名称和替代细节。*

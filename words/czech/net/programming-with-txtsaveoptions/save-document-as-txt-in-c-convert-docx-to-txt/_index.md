@@ -39,7 +39,7 @@ To je vše. Žádné další NuGet balíčky, žádné složité COM interop, je
 
 ## Krok‑za‑krokem implementace
 
-Níže rozdělíme proces do tří logických fází. Každá fáze má vlastní nadpis H2 a hlavní klíčové slovo **save document as txt** se objevuje hned v prvním nadpisu pro SEO.
+Níže rozdělíme proces do tří logických fází.
 
 ### Jak uložit dokument jako TXT – Načtení zdrojového DOCX
 

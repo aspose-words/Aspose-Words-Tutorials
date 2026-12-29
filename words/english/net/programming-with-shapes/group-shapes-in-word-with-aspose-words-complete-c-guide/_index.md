@@ -200,8 +200,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Below is a mock‑up of what the grouped shapes look like inside the Word file.  
 
-*The image’s alt text contains the primary keyword for accessibility and SEO.*
-
 ---
 
 ## Common Questions & Edge Cases

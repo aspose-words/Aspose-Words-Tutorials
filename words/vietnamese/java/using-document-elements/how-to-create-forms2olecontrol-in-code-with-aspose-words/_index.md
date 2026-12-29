@@ -166,8 +166,6 @@ Mở `ActiveXButton.docx` trong Microsoft Word. Bạn sẽ thấy một nút có
 
 ![Tài liệu Word với nút ActiveX command button được chèn](/images/activeX-button.png "Screenshot of a Word document showing a newly created ActiveX command button inserted via code")
 
-*Văn bản alt của hình ảnh chứa từ khóa chính để hỗ trợ truy cập và SEO.*
-
 ---
 
 ## Understanding the ActiveX Forms2OleControl class

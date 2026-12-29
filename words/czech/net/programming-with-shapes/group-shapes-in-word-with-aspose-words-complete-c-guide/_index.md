@@ -198,8 +198,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Níže je náhled toho, jak seskupené tvary vypadají uvnitř souboru Word.
 
-*Alt text obrázku obsahuje hlavní klíčové slovo pro přístupnost a SEO.*
-
 ---
 
 ## Časté otázky a okrajové případy

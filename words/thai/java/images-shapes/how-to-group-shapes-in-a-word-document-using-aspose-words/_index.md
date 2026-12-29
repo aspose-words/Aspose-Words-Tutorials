@@ -82,7 +82,7 @@ url: /th/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-
 
 ## วิธีการจัดกลุ่มรูปร่างด้วย Aspose.Words
 
-ส่วนต่อไปนี้จะอธิบายขั้นตอนการทำงานแต่ละอย่างที่จำเป็นสำหรับ **how to group shapes**. ส่วนหัว H2 หลักมีคีย์เวิร์ดหลักเพื่อให้สอดคล้องกับกฎ SEO
+ส่วนต่อไปนี้จะอธิบายขั้นตอนการทำงานแต่ละอย่างที่จำเป็นสำหรับ **how to group shapes**.
 
 ### ขั้นตอนที่ 1: สร้างเอกสารใหม่และ `DocumentBuilder`
 

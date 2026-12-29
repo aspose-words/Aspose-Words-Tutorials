@@ -45,7 +45,7 @@ C’est tout — aucune dépendance NuGet supplémentaire, aucune interop COM,
   
 ## Implémentation étape par étape
 
-Nous décomposons le processus en trois étapes logiques. Chaque étape est encapsulée dans son propre titre H2 — notez que le mot‑clé principal apparaît dans le premier titre, répondant aux exigences SEO.
+Nous décomposons le processus en trois étapes logiques.
 
 ### Étape 1 – Charger le document DOCX source
 

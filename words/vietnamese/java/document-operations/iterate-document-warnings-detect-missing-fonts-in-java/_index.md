@@ -131,8 +131,6 @@ Bây giờ bạn có một cách sạch sẽ để **retrieve missing font** d�
 
 ## Bước 6 – Hình ảnh hỗ trợ
 
-Dưới đây là ảnh chụp màn hình của đầu ra console (văn bản thay thế alt bao gồm từ khóa chính cho SEO).
-
 ![Đầu ra console của iterate document warnings hiển thị các phông chữ thiếu và các phông thay thế](/images/iterate-document-warnings.png)
 
 *Alt text:* *ví dụ iterate document warnings hiển thị tên phông chữ thiếu và chi tiết thay thế.*

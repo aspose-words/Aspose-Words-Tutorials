@@ -37,7 +37,7 @@ url: /zh-hant/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-conv
 
 ## 步驟實作
 
-以下我們將流程分為三個邏輯階段。每個階段都有自己的 H2 標題，且主要關鍵字 **save document as txt** 出現在第一個標題中，以符合 SEO。
+以下我們將流程分為三個邏輯階段。
 
 ### 如何將文件另存為 TXT – 載入來源 DOCX
 

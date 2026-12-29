@@ -86,7 +86,7 @@ Vous pouvez ajouter Aspose.Words via Maven :
 
 ## Comment regrouper des formes avec Aspose.Words
 
-Les sections suivantes détaillent chaque opération nécessaire pour **regrouper des formes**. L’en‑tête H2 principal contient le mot‑clé principal, respectant les règles SEO.
+Les sections suivantes détaillent chaque opération nécessaire pour **regrouper des formes**.
 
 ### Étape 1 : Créer un nouveau document et un `DocumentBuilder`
 

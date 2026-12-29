@@ -190,8 +190,6 @@ rectangleShape.FillColor = Color.LightBlue;
 
 ## 視覺結果
 
-*圖片替代文字包含次要關鍵字 **add shadow word**，以符合 SEO 需求。*
-
 ---
 
 ## 結論

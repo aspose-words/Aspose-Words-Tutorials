@@ -154,8 +154,6 @@ Below is a screenshot of the generated Word file. Notice how each slice displays
 
 ![Screenshot of a Word document containing a pie chart with percentage labels](/images/pie-chart-percent.png){.center width=600px alt="ภาพหน้าจอแสดงวิธีแทรกแผนภูมิวงกลมใน Word พร้อมป้ายเปอร์เซ็นต์"}
 
-*The alt text includes the primary keyword, satisfying both SEO and accessibility.*
-
 ---
 
 ## Common questions & edge‑case handling

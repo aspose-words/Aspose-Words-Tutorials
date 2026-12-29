@@ -39,7 +39,7 @@ That’s it. No extra NuGet packages, no fiddly COM interop, just pure C#.
 
 ## Step‑by‑Step Implementation
 
-Below we break the process into three logical phases. Each phase gets its own H2 heading, and the primary keyword **save document as txt** appears right in the first heading to satisfy SEO.
+Below we break the process into three logical phases.
 
 ### How to Save Document as TXT – Load the Source DOCX
 

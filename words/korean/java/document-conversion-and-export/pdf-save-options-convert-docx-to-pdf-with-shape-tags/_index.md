@@ -58,7 +58,7 @@ url: /ko/java/document-conversion-and-export/pdf-save-options-convert-docx-to-pd
 
 ## 단계별 구현
 
-아래에서는 솔루션을 네 개의 논리적 단계로 나눕니다. 각 단계는 H2 헤더로 감싸여 있으며, 그 중 하나는 주요 키워드 **pdf save options**를 포함하여 SEO 요구를 만족합니다.
+아래에서는 솔루션을 네 개의 논리적 단계로 나눕니다.
 
 ### 1️⃣ 소스 DOCX 문서 로드
 

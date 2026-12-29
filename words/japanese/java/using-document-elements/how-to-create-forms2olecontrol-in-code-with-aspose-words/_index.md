@@ -164,8 +164,6 @@ doc.Save("ActiveXButton.docx");
 
 ![ActiveX コマンドボタンが挿入された Word ドキュメント](/images/activeX-button.png "コードで新しく作成された ActiveX コマンドボタンが挿入された Word ドキュメントのスクリーンショット")
 
-*画像の alt テキストはアクセシビリティと SEO のために主要キーワードを含んでいます。*
-
 ---
 
 ## Understanding the ActiveX Forms2OleControl class

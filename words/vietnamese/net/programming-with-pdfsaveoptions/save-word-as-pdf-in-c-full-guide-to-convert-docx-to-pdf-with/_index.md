@@ -45,7 +45,7 @@ Chỉ vậy—không cần gói NuGet bổ sung, không cần COM interop, chỉ
 
 ## Triển khai từng bước
 
-Dưới đây chúng tôi chia quy trình thành ba bước logic. Mỗi bước được đặt trong tiêu đề H2 riêng—lưu ý từ khóa chính xuất hiện trong tiêu đề đầu tiên, đáp ứng yêu cầu SEO.
+Dưới đây chúng tôi chia quy trình thành ba bước logic.
 
 ### Bước 1 – Tải tài liệu DOCX nguồn
 

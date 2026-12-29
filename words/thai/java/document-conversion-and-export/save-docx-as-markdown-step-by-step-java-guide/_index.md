@@ -52,8 +52,6 @@ url: /th/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-
 
 ![ตัวอย่างการบันทึก docx เป็น markdown](/images/save-docx-as-markdown.png "ภาพประกอบของเอกสาร Word ที่ถูกบันทึกเป็น markdown")
 
-*(ข้อความ alt ของภาพรวมถึงคีย์เวิร์ดหลักสำหรับ SEO.)*
-
 ## ขั้นตอนที่ 1: โหลดเอกสาร Word (Convert Word to markdown)
 
 ก่อนอื่น เราต้องโหลดไฟล์ `.docx` เข้าสู่หน่วยความจำ. Aspose.Words ใช้คลาส `Document` เพื่อจุดประสงค์นี้.

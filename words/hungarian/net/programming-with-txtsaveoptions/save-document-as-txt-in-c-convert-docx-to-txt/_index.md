@@ -41,7 +41,7 @@ Ennyi. Nincs extra NuGet csomag, nincs bonyolult COM interop, csak tiszta C#.
 
 ## Lépésről‑lépésre megvalósítás
 
-Alább a folyamatot három logikai fázisra bontjuk. Minden fázis saját H2 címet kap, és az első címen már megjelenik az elsődleges kulcsszó **save document as txt**, hogy megfeleljen az SEO‑nak.
+Alább a folyamatot három logikai fázisra bontjuk.
 
 ### Hogyan mentse a dokumentumot TXT‑ként – Töltse be a forrás DOCX‑et
 

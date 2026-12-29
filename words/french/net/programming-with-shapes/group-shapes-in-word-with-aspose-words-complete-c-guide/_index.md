@@ -202,8 +202,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Voici une maquette de ce à quoi ressemblent les formes groupées dans le fichier Word.  
 
-*Le texte alternatif de l’image contient le mot‑clé principal pour l’accessibilité et le SEO.*
-
 ---
 
 ## Questions fréquentes & cas particuliers

@@ -165,9 +165,6 @@ Nyisd meg a `ActiveXButton.docx` fájlt a Microsoft Wordben. Egy „CommandButto
 
 ![Word dokumentum beillesztett ActiveX parancsgombbal](/images/activeX-button.png "Screenshot of a Word document showing a newly created ActiveX command button inserted via code")
 
-*The image alt text contains the primary keyword for accessibility and SEO.*  
-*A kép alt szövege tartalmazza az elsődleges kulcsszót a hozzáférhetőség és SEO érdekében.*
-
 ---
 
 ## Az ActiveX Forms2OleControl osztály megértése

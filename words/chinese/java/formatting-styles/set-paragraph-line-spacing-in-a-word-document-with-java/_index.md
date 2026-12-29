@@ -79,8 +79,6 @@ url: /zh/java/formatting-styles/set-paragraph-line-spacing-in-a-word-document-wi
 
 ## 使用 Aspose.Words 设置段落行距
 
-此 H2 标题包含主要关键词，满足 SEO 要求。
-
 ### 步骤 1：加载 Word 文档
 
 首先，创建指向源文件的 `Document` 实例。

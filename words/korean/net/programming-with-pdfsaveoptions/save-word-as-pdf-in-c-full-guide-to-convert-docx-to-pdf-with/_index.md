@@ -42,7 +42,7 @@ url: /ko/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to
   
 ## 단계별 구현
 
-아래에서는 전체 과정을 세 개의 논리적 단계로 나눕니다. 각 단계는 자체 H2 헤더로 구분되어 있으며, 주요 키워드가 첫 번째 헤더에 포함되어 SEO 요구 사항을 만족합니다.
+아래에서는 전체 과정을 세 개의 논리적 단계로 나눕니다.
 
 ### 단계 1 – 원본 DOCX 문서 로드
 

@@ -170,8 +170,6 @@ Below is a screenshot of the generated Word file. Notice how each slice displays
 
 ![円グラフにパーセンテージラベルが付いた Word 文書のスクリーンショット](/images/pie-chart-percent.png){.center width=600px alt="Word に円グラフを挿入し、パーセンテージラベルを表示する方法のスクリーンショット"}
 
-*Alt テキストには主要キーワードが含まれており、SEO とアクセシビリティの両方を満たしています。*
-
 ## よくある質問とエッジケースの対処
 
 | Question | Answer |

@@ -81,7 +81,7 @@ After this line runs, check `UA.pdf` with a validator like the **PDF/UA Checker*
 
 ## Visual Overview
 
-Below is a schematic of the conversion pipeline. The alt text uses our primary keyword to stay SEO‑friendly.
+Below is a schematic of the conversion pipeline.
 
 ![Create accessible PDF conversion flow diagram – shows loading Word, setting compliance, and saving PDF/UA](/images/create-accessible-pdf-flow.png)
 

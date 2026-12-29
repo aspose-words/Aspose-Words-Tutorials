@@ -54,8 +54,6 @@ Itu saja. Perpustakaan melakukan pekerjaan berat: ia mengurai struktur Word, men
 
 ![Contoh menyimpan docx sebagai markdown](/images/save-docx-as-markdown.png "Ilustrasi dokumen Word yang disimpan sebagai markdown")
 
-*(Teks alt gambar mencakup kata kunci utama untuk SEO.)*
-
 ## Langkah 1: Muat Dokumen Word (Convert Word to markdown)
 
 Pertama, kita perlu memuat `.docx` ke memori. Aspose.Words menggunakan kelas `Document` untuk tujuan ini.

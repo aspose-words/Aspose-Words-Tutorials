@@ -79,7 +79,7 @@ url: /zh-hant/java/images-shapes/how-to-group-shapes-in-a-word-document-using-as
 
 ## 使用 Aspose.Words 分組形狀的方法
 
-以下各節將逐步說明完成 **how to group shapes** 所需的每個操作。主要的 H2 標題包含主要關鍵字，以符合 SEO 規則。
+以下各節將逐步說明完成 **how to group shapes** 所需的每個操作。
 
 ### 步驟 1：建立新文件與 `DocumentBuilder`
 

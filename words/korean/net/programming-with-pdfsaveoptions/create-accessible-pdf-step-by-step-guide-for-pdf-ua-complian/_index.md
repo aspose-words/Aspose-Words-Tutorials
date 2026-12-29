@@ -81,7 +81,7 @@ doc.Save("YOUR_DIRECTORY/UA.pdf", pdfSaveOptions);
 
 ## 시각적 개요
 
-아래는 변환 파이프라인의 개략도입니다. alt 텍스트는 주요 키워드를 사용해 SEO 친화적으로 유지했습니다.
+아래는 변환 파이프라인의 개략도입니다.
 
 ![Create accessible PDF conversion flow diagram – shows loading Word, setting compliance, and saving PDF/UA](/images/create-accessible-pdf-flow.png)
 

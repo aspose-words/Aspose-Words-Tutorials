@@ -196,8 +196,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 
 [รูปภาพ 1](markdown-resources/img_0.png)
 
-*ข้อความ alt ของรูปภาพรวมคีย์เวิร์ดหลักเพื่อให้เป็นไปตามข้อกำหนด SEO.*
-
 ## คำถามทั่วไป & ข้อควรระวัง
 - **ฉันต้องมีใบอนุญาตเพื่อรันโค้ดนี้หรือไม่?**  
   Aspose.Words มีโหมดประเมินผลฟรีที่เพิ่มลายน้ำบนหน้าแรก. สำหรับการใช้งานจริง, ซื้อใบอนุญาตและเรียก `License license = new License(); license.setLicense("Aspose.Words.lic");` ก่อนโหลดเอกสาร.

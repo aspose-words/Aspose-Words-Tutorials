@@ -45,7 +45,7 @@ Eso es todo—sin paquetes NuGet adicionales, sin interop COM, solo una aplicaci
 
 ## Implementación paso a paso
 
-A continuación dividimos el proceso en tres pasos lógicos. Cada paso está envuelto en su propio encabezado H2—observa que la palabra clave principal aparece en el primer encabezado, cumpliendo con los requisitos de SEO.
+A continuación dividimos el proceso en tres pasos lógicos.
 
 ### Paso 1 – Cargar el documento DOCX fuente
 

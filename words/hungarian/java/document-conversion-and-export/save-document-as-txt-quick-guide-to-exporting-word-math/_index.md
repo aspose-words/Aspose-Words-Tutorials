@@ -199,7 +199,7 @@ A: Ellenőrizd a konzolt a kivételekért, győződj meg arról, hogy a forrás 
 
 ## Képes illusztráció
 
-Az alábbiakban egy vázlat látható a konverziós csővezetékhez. Az alt szöveg tartalmazza az elsődleges kulcsszót a SEO‑hoz.
+Az alábbiakban egy vázlat látható a konverziós csővezetékhez.
 
 ![Save document as txt conversion flow diagram – shows loading DOCX, setting TXT options, and writing to TXT file](/images/save-doc-as-txt-flow.png)
 

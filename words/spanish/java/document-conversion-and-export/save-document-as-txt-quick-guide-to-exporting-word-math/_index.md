@@ -199,7 +199,7 @@ A: Revisa la consola en busca de excepciones, verifica que el `.docx` fuente rea
 
 ## Ilustración de imagen
 
-A continuación hay un esquema del pipeline de conversión. El texto alternativo incluye la palabra clave principal para SEO.
+A continuación hay un esquema del pipeline de conversión.
 
 ![Diagrama de flujo de conversión de guardar documento como txt – muestra la carga de DOCX, la configuración de opciones TXT y la escritura del archivo TXT](/images/save-doc-as-txt-flow.png)
 

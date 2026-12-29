@@ -84,8 +84,6 @@ Aggiungi la dipendenza Aspose.Words al tuo `pom.xml`:
 
 ## Impostare l'interlinea dei paragrafi con Aspose.Words
 
-Questo titolo H2 contiene la parola chiave principale, soddisfacendo il requisito SEO.
-
 ### Passo 1: Caricare il documento Word
 
 Per prima cosa, crea un'istanza `Document` che punti al tuo file sorgente.

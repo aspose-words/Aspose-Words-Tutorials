@@ -44,7 +44,7 @@ Questo è tutto—nessun pacchetto NuGet aggiuntivo, nessun interop COM, solo un
 
 ## Implementazione passo‑passo
 
-Di seguito suddividiamo il processo in tre passaggi logici. Ogni passaggio è racchiuso nel proprio header H2—nota che la parola chiave principale appare nel primo header, soddisfacendo i requisiti SEO.
+Di seguito suddividiamo il processo in tre passaggi logici.
 
 ### Passo 1 – Carica il documento DOCX sorgente
 

@@ -58,7 +58,7 @@ Before we dive in, make sure you have:
 
 ## Step‑by‑Step Implementation
 
-Below we break the solution into four logical steps. Each step is wrapped in an H2 header – one of them even carries the primary keyword **pdf save options** to satisfy SEO.
+Below we break the solution into four logical steps.
 
 ### 1️⃣ Load the Source DOCX Document
 

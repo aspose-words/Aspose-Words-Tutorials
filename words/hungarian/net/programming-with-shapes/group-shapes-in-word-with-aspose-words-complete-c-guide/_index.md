@@ -197,8 +197,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Az alábbi egy makett arról, hogyan néznek ki a csoportosított formák a Word fájlban.
 
-*A kép alt szövege tartalmazza az elsődleges kulcsszót a hozzáférhetőség és SEO érdekében.*
-
 ---
 
 ## Gyakori kérdések és szélhelyzetek

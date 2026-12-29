@@ -143,8 +143,6 @@ Wynikowy dokument wygląda następująco:
 
 ![Dokument Word z sformatowanym wykresem pierścieniowym](images/doughnut-chart.png "create doughnut chart – sformatowany wynik w Wordzie")
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe **create doughnut chart** dla dostępności i SEO.*
-
 ## Wstaw wykres kołowy przed konwersją na wykres pierścieniowy
 
 Aspose.Words nie udostępnia bezpośredniej metody „insert doughnut chart”. Zamiast tego **insert pie chart** i następnie modyfikujesz jego właściwości. To dwustopniowe podejście daje pełną kontrolę nad seriami danych, eksplozją segmentów i rozmiarem otworu. Jeśli potrzebujesz czystego wykresu kołowego w innym miejscu, po prostu pomiń wywołanie `setHoleSize`.

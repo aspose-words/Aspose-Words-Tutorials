@@ -210,8 +210,6 @@ That tiny change lets you **convert word markdown images** without touching the 
 
 [Image 1](markdown-resources/img_0.png)
 
-*Image alt text includes the primary keyword to satisfy SEO requirements.*
-
 ## Common questions & gotchas
 
 - **Do I need a license to run this code?**  

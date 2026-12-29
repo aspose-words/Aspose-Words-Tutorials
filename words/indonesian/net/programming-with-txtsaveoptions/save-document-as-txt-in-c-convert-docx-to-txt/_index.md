@@ -41,7 +41,7 @@ Itu saja. Tidak ada paket NuGet tambahan, tidak ada interop COM yang rumit, hany
 
 ## Implementasi Langkah‑per‑Langkah
 
-Di bawah ini kami membagi proses menjadi tiga fase logis. Setiap fase memiliki heading H2 sendiri, dan kata kunci utama **save document as txt** muncul tepat di heading pertama untuk memenuhi SEO.
+Di bawah ini kami membagi proses menjadi tiga fase logis.
 
 ### Cara Menyimpan Dokumen sebagai TXT – Muat DOCX Sumber
 

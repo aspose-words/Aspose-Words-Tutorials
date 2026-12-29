@@ -52,8 +52,6 @@ url: /zh/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-
 
 ![将 docx 保存为 markdown 示例](/images/save-docx-as-markdown.png "Word 文档保存为 markdown 的示意图")
 
-*(图片 alt 文本已包含主要关键词，以提升 SEO。)*
-
 ---
 
 ## 步骤 1：加载 Word 文档（将 Word 转换为 markdown）

@@ -199,7 +199,7 @@ A: Controleer de console op uitzonderingen, verifieer dat de bron‑`.docx` daad
 
 ## Afbeeldingsillustratie
 
-Hieronder staat een schema van de conversiepijplijn. De alt‑tekst bevat het primaire trefwoord voor SEO.
+Hieronder staat een schema van de conversiepijplijn.
 
 ![Save document as txt conversion flow diagram – shows loading DOCX, setting TXT options, and writing to TXT file](/images/save-doc-as-txt-flow.png)
 

@@ -84,8 +84,6 @@ Thêm phụ thuộc Aspose.Words vào `pom.xml` của bạn:
 
 ## Đặt khoảng cách dòng cho đoạn văn bằng Aspose.Words
 
-Tiêu đề H2 này chứa từ khóa chính, đáp ứng yêu cầu SEO.
-
 ### Bước 1: Tải tài liệu Word
 
 Đầu tiên, tạo một thể hiện `Document` trỏ tới tệp nguồn của bạn.

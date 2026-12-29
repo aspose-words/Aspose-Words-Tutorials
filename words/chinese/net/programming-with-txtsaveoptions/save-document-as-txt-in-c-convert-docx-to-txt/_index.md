@@ -37,7 +37,7 @@ url: /zh/net/programming-with-txtsaveoptions/save-document-as-txt-in-c-convert-d
 
 ## 步骤实现
 
-下面我们将过程分为三个逻辑阶段。每个阶段都有自己的 H2 标题，且主要关键词 **save document as txt** 出现在第一个标题中，以满足 SEO 要求。
+下面我们将过程分为三个逻辑阶段。
 
 ### 如何将文档保存为 TXT – 加载源 DOCX
 

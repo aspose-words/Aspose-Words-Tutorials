@@ -158,8 +158,6 @@ Di bawah ini adalah tangkapan layar file Word yang dihasilkan. Perhatikan bagaim
 
 ![Tangkapan layar dokumen Word yang berisi diagram pai dengan label persentase](/images/pie-chart-percent.png){.center width=600px alt="Tangkapan layar yang menunjukkan cara menyisipkan diagram pai di Word dengan label persentase"}
 
-*Teks alt mencakup kata kunci utama, memenuhi kebutuhan SEO dan aksesibilitas.*
-
 ---
 
 ## Pertanyaan umum & penanganan kasus tepi

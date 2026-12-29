@@ -86,7 +86,7 @@ Bạn có thể thêm Aspose.Words qua Maven:
 
 ## Cách nhóm các hình dạng với Aspose.Words
 
-Các phần sau sẽ hướng dẫn từng thao tác cần thiết để **cách nhóm các hình dạng**. Tiêu đề H2 chính chứa từ khóa chính, đáp ứng các quy tắc SEO.
+Các phần sau sẽ hướng dẫn từng thao tác cần thiết để **cách nhóm các hình dạng**.
 
 ### Bước 1: Tạo tài liệu mới và một `DocumentBuilder`
 

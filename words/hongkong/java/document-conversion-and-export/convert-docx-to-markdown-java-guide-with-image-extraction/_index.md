@@ -202,8 +202,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 [轉換 docx 為 markdown 範例](placeholder-image.png "轉換 docx 為 markdown")
 [圖片 1](markdown-resources/img_0.png)
 
-*圖片的 alt 文字包含主要關鍵字，以符合 SEO 要求。*
-
 ## 常見問題與注意事項
 
 - **執行此程式碼需要授權嗎？**  

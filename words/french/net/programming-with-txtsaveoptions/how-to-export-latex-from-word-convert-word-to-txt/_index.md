@@ -181,8 +181,6 @@ class Program
 
 Enregistrez le fichier sous `Program.cs`, exécutez `dotnet run -- input.docx output.txt`, et vous disposerez d’un utilitaire **convertir Word en TXT** qui **extrait également le LaTeX de Word**.
 
-*Le texte alternatif de l'image inclut le mot‑clé principal pour le SEO.*
-
 ## Questions fréquentes
 
 **Q : Puis‑je exporter directement vers un fichier `.tex` ?**  

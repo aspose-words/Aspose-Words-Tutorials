@@ -54,8 +54,6 @@ url: /hi/java/document-conversion-and-export/save-docx-as-markdown-step-by-step-
 
 ![Save docx as markdown example](/images/save-docx-as-markdown.png "Word दस्तावेज़ को markdown में सेव करने का चित्रण")
 
-*(Image alt text includes the primary keyword for SEO.)*
-
 ---
 
 ## Step 1: Load the Word Document (Convert Word to markdown)

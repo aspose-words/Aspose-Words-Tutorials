@@ -202,7 +202,7 @@ R : Vérifiez la console pour les exceptions, assurez‑vous que le `.docx` so
 
 ## Illustration
 
-Voici un schéma du pipeline de conversion. Le texte alternatif inclut le mot‑clé principal pour le SEO.
+Voici un schéma du pipeline de conversion.
 
 ![Save document as txt conversion flow diagram – shows loading DOCX, setting TXT options, and writing to TXT file](/images/save-doc-as-txt-flow.png)
 

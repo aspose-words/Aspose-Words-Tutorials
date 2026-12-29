@@ -82,8 +82,6 @@ Add the Aspose.Words dependency to your `pom.xml`:
 
 ## Set paragraph line spacing with Aspose.Words
 
-This H2 header contains the primary keyword, fulfilling the SEO requirement.
-
 ### Step 1: Load the Word document
 
 First, create a `Document` instance that points to your source file.

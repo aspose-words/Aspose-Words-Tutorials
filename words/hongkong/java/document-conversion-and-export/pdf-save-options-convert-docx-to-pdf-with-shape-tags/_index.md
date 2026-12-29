@@ -58,7 +58,7 @@ url: /zh-hant/java/document-conversion-and-export/pdf-save-options-convert-docx-
 
 ## 步驟實作
 
-以下我們將解決方案分為四個邏輯步驟。每個步驟皆以 H2 標題包住，其中一個甚至包含主要關鍵字 **pdf save options**，以符合 SEO 需求。
+以下我們將解決方案分為四個邏輯步驟。
 
 ### 1️⃣ 載入來源 DOCX 文件
 

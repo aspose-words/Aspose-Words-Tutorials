@@ -80,7 +80,7 @@ Sau khi dòng này chạy, kiểm tra `UA.pdf` bằng một công cụ kiểm tr
 
 ## Tổng quan trực quan
 
-Dưới đây là sơ đồ của quy trình chuyển đổi. Văn bản thay thế sử dụng từ khóa chính của chúng tôi để thân thiện với SEO.
+Dưới đây là sơ đồ của quy trình chuyển đổi.
 
 ![Sơ đồ luồng chuyển đổi tạo PDF truy cập được – hiển thị việc tải Word, thiết lập tuân thủ và lưu PDF/UA](/images/create-accessible-pdf-flow.png)
 

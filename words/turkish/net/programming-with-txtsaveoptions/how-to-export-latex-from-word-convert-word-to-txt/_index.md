@@ -181,8 +181,6 @@ class Program
 
 Dosyayı `Program.cs` olarak kaydedin, `dotnet run -- input.docx output.txt` komutunu çalıştırın ve **Word'ü TXT'ye dönüştürme** aracının yanı sıra **Word'den LaTeX çıkarma** işlevini de elde edin.
 
-*Görsel alt metni SEO için birincil anahtar kelimeyi içerir.*
-
 ## Sık Sorulan Sorular
 
 **S: Doğrudan bir `.tex` dosyasına dışa aktarabilir miyim?**  

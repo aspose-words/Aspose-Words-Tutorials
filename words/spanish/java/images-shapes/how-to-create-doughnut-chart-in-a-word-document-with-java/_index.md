@@ -143,8 +143,6 @@ El documento resultante se ve así:
 
 ![Documento Word con un gráfico de dona formateado](images/doughnut-chart.png "crear gráfico de dona – salida Word formateada")
 
-*El texto alternativo de la imagen contiene la palabra clave principal **create doughnut chart** para accesibilidad y SEO.*
-
 ## Insertar gráfico de pastel antes de convertir a dona
 
 Aspose.Words no proporciona un método directo de “insertar gráfico de dona”. En su lugar, **insertas un gráfico de pastel** y luego modificas sus propiedades. Este enfoque de dos pasos te brinda control total sobre las series de datos, la explosión de porciones y el tamaño del agujero. Si necesitas un gráfico de pastel puro en otro lugar, simplemente omite la llamada a `setHoleSize`.

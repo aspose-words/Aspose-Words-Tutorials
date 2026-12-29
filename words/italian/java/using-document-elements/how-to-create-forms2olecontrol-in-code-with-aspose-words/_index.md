@@ -165,8 +165,6 @@ Apri `ActiveXButton.docx` in Microsoft Word. Dovresti vedere un pulsante etichet
 
 ![Documento Word con un pulsante ActiveX inserito](/images/activeX-button.png "Screenshot di un documento Word che mostra un nuovo pulsante ActiveX inserito tramite codice")
 
-*Il testo alternativo dell'immagine contiene la parola chiave principale per l'accessibilità e la SEO.*
-
 ---
 
 ## Comprendere la classe ActiveX Forms2OleControl

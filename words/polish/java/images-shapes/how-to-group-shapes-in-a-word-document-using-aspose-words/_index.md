@@ -84,7 +84,7 @@ Możesz dodać Aspose.Words za pomocą Maven:
 
 ## Jak grupować kształty przy użyciu Aspose.Words
 
-Poniższe sekcje przeprowadzają przez każde działanie wymagane do **jak grupować kształty**. Główny nagłówek H2 zawiera główne słowo kluczowe, spełniając wymogi SEO.
+Poniższe sekcje przeprowadzają przez każde działanie wymagane do **jak grupować kształty**.
 
 ### Krok 1: Utwórz nowy dokument i `DocumentBuilder`
 

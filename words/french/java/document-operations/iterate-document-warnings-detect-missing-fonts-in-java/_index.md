@@ -135,8 +135,6 @@ Vous disposez ainsi d’un moyen propre de **retrieve missing font** de façon p
 
 ## Étape 6 – Aide visuelle
 
-Voici une capture d’écran de la sortie console (le texte alternatif inclut le mot‑clé principal pour le SEO).
-
 ![Iterate document warnings console output showing missing fonts and their substitutes](/images/iterate-document-warnings.png)
 
 *Texte alternatif :* *exemple d’itération des avertissements de document affichant les noms des polices manquantes et les détails de substitution.*

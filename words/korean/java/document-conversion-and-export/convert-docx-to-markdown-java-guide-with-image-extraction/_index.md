@@ -207,8 +207,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 
 [Image 1](markdown-resources/img_0.png)
 
-*이미지 대체 텍스트는 SEO 요구 사항을 충족하기 위해 주요 키워드를 포함합니다.*
-
 ## 일반적인 질문 및 주의 사항
 
 - **이 코드를 실행하려면 라이선스가 필요합니까?**  

@@ -248,8 +248,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 
 以下是生成的 PDF 截图（浮动形状呈现为内联文本）。  
 
-*图片的 alt 文本包含主要关键词，满足 SEO 要求。*
-
 ## 常见问题
 
 **Q: 开发是否需要 Aspose.Words 许可证？**  

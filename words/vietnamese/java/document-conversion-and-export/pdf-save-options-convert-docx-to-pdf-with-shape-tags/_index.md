@@ -60,7 +60,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 ## Thực hiện từng bước
 
-Dưới đây chúng tôi chia giải pháp thành bốn bước logic. Mỗi bước được đặt trong một tiêu đề H2 – một trong số chúng còn chứa từ khóa chính **pdf save options** để tối ưu SEO.
+Dưới đây chúng tôi chia giải pháp thành bốn bước logic.
 
 ### 1️⃣ Tải tài liệu DOCX nguồn
 

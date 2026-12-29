@@ -133,8 +133,6 @@ public class ShadowEffectDemo {
 
 ![create word document java with rectangle shape](/images/shadow-rectangle.png "create word document java – rectangle with shadow")
 
-*圖片的 alt 文字包含主要關鍵字，符合 SEO 規則。*
-
 ## 常見問題與邊緣情況
 
 ### 如果需要其他形狀呢？

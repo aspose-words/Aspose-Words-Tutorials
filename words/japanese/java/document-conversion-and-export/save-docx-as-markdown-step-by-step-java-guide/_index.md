@@ -51,8 +51,6 @@ Word 文書に Office Math の数式が含まれていて、静的サイトジ�
 
 ![Save docx as markdown example](/images/save-docx-as-markdown.png "Illustration of a Word document being saved as markdown")
 
-*(Image alt text includes the primary keyword for SEO.)*
-
 ---
 
 ## Step 1: Load the Word Document (Convert Word to markdown)

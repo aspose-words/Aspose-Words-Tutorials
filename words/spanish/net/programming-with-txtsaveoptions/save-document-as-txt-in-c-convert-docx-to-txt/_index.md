@@ -41,7 +41,7 @@ Eso es todo. Sin paquetes NuGet adicionales, sin complicaciones de interop COM, 
 
 ## Implementación paso a paso
 
-A continuación dividimos el proceso en tres fases lógicas. Cada fase tiene su propio encabezado H2, y la palabra clave principal **save document as txt** aparece justo en el primer encabezado para cumplir con SEO.
+A continuación dividimos el proceso en tres fases lógicas.
 
 ### Cómo guardar documento como TXT – Cargar el DOCX de origen
 

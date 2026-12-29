@@ -206,8 +206,6 @@ Ese pequeño cambio te permite **convertir imágenes de word markdown** sin toca
 
 [Imagen 1](markdown-resources/img_0.png)
 
-*El texto alternativo de la imagen incluye la palabra clave principal para cumplir con los requisitos de SEO.*
-
 ## Preguntas comunes y trampas
 
 - **¿Necesito una licencia para ejecutar este código?**  

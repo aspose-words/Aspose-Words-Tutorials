@@ -165,8 +165,6 @@ Buka `ActiveXButton.docx` di Microsoft Word. Anda akan melihat tombol berlabel â
 
 ![Dokumen Word dengan tombol perintah ActiveX yang disisipkan](/images/activeX-button.png "Tangkapan layar dokumen Word yang menampilkan tombol ActiveX baru yang disisipkan melalui kode")
 
-*Teks alt gambar berisi kata kunci utama untuk aksesibilitas dan SEO.*
-
 ---
 
 ## Memahami kelas ActiveX Forms2OleControl

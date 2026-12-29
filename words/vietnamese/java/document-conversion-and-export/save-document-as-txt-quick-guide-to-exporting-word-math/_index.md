@@ -198,7 +198,7 @@ Các cờ bổ sung này là tùy chọn, nhưng chúng có thể tạo ra sự 
 
 ## Hình minh họa
 
-Dưới đây là sơ đồ quy trình chuyển đổi. Văn bản thay thế (alt) bao gồm từ khóa chính cho SEO.
+Dưới đây là sơ đồ quy trình chuyển đổi.
 
 ![Lưu tài liệu dưới dạng txt – sơ đồ luồng chuyển đổi – hiển thị quá trình tải DOCX, thiết lập tùy chọn TXT và ghi ra tệp TXT](/images/save-doc-as-txt-flow.png)
 

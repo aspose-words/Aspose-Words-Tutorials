@@ -159,8 +159,6 @@ Ci-dessous, une capture d'écran du fichier Word généré. Remarquez comment ch
 
 ![Capture d'écran d'un document Word contenant un pie chart avec des étiquettes de pourcentage](/images/pie-chart-percent.png){.center width=600px alt="Capture d'écran montrant comment insérer un pie chart dans Word avec des étiquettes de pourcentage"}
 
-*Le texte alternatif inclut le mot‑clé principal, satisfaisant à la fois le SEO et l'accessibilité.*
-
 ---
 
 ## Questions fréquentes & gestion des cas particuliers

@@ -202,8 +202,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 A continuación tienes una maqueta de cómo se ven las formas agrupadas dentro del archivo Word.
 
-*El texto alternativo de la imagen contiene la palabra clave principal para accesibilidad y SEO.*
-
 ---
 
 ## Preguntas frecuentes y casos límite

@@ -58,7 +58,7 @@ The good news? With a few lines of Java code you can tell Aspose.Words to treat 
 
 ## Пошаговая реализация
 
-Below we break the solution into four logical steps. Each step is wrapped in an H2 header – one of them even carries the primary keyword **pdf save options** to satisfy SEO.
+Below we break the solution into four logical steps.
 
 ### 1️⃣ Load the Source DOCX Document
 

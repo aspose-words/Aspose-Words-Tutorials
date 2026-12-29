@@ -141,8 +141,6 @@ Bu noktada dönüşüm tamamlanmıştır. `output.md` dosyasını açarsanız ş
 
 [convert docx to markdown diagram](convert-docx-to-markdown.png "Diagram showing the conversion flow from DOCX to Markdown")
 
-*Görüntü alt metni, SEO'yu karşılamak için birincil anahtar kelimeyi içerir.*
-
 ## Çıktıyı nasıl doğrular ve yaygın kenar durumlarını nasıl ele alırsınız
 Dönüşümden sonra, oluşturulan `.md` dosyasını bir Markdown ön izleyicide açarak hızlı bir mantık kontrolü yapın. Eksik görüntüler, hatalı denklemler veya biçimlendirme sorunları için bakın ve dosyanın hedef ortamınızda doğru render edildiğini doğrulayın.
 

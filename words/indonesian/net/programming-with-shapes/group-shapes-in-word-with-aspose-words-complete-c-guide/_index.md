@@ -202,8 +202,6 @@ document.Save("YOUR_DIRECTORY/GroupShape.docx");
 
 Berikut adalah contoh tampilan bentuk yang dikelompokkan di dalam file Word.  
 
-*Alt teks gambar berisi kata kunci utama untuk aksesibilitas dan SEO.*
-
 ---
 
 ## Pertanyaan Umum & Kasus Tepi

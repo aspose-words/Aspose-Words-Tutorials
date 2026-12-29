@@ -54,8 +54,6 @@ C’est tout. La bibliothèque fait le gros du travail : elle analyse la struc
 
 ![Exemple d'enregistrement de docx en markdown](/images/save-docx-as-markdown.png "Illustration d'un document Word enregistré en markdown")
 
-*(Le texte alternatif de l’image inclut le mot‑clé principal pour le SEO.)*
-
 ---
 
 ## Étape 1 : Charger le document Word (Convertir Word en markdown)

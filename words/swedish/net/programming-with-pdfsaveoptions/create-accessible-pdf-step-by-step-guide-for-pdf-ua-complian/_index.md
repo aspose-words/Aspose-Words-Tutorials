@@ -81,7 +81,7 @@ Efter att den här raden har körts, kontrollera `UA.pdf` med en validerare som 
 
 ## Visuell Översikt
 
-Nedan är ett schema över konverteringspipeline. Alt‑texten använder vårt primära nyckelord för att vara SEO‑vänlig.
+Nedan är ett schema över konverteringspipeline.
 
 ![Create accessible PDF conversion flow diagram – shows loading Word, setting compliance, and saving PDF/UA](/images/create-accessible-pdf-flow.png)
 

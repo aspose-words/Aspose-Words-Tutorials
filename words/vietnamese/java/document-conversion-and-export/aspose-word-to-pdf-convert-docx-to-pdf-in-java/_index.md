@@ -247,8 +247,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 
 Dưới đây là ảnh chụp màn hình của PDF đã tạo (hình dạng nổi được hiển thị như văn bản nội tuyến).  
 
-*Văn bản alt của hình ảnh chứa từ khóa chính, đáp ứng yêu cầu SEO.*
-
 ## Câu hỏi thường gặp
 
 **Q: Bạn có cần giấy phép Aspose.Words cho việc phát triển không?**  

@@ -84,8 +84,6 @@ Añade la dependencia de Aspose.Words a tu `pom.xml`:
 
 ## Establecer el interlineado de párrafo con Aspose.Words
 
-Este encabezado H2 contiene la palabra clave principal, cumpliendo con el requisito SEO.
-
 ### Paso 1: Cargar el documento Word
 
 Primero, crea una instancia de `Document` que apunte a tu archivo fuente.

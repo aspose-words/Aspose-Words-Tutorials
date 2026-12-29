@@ -165,8 +165,6 @@ Otwórz `ActiveXButton.docx` w programie Microsoft Word. Powinieneś zobaczyć p
 
 ![Dokument Word z wstawionym przyciskiem ActiveX](/images/activeX-button.png "Zrzut ekranu dokumentu Word pokazujący nowo utworzony przycisk ActiveX wstawiony przy pomocy kodu")
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe dla dostępności i SEO.*
-
 ---
 
 ## Zrozumienie klasy ActiveX Forms2OleControl

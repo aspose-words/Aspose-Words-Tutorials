@@ -156,8 +156,6 @@ Below is a screenshot of the generated Word file. Notice how each slice displays
 
 ![Screenshot of a Word document containing a pie chart with percentage labels](/images/pie-chart-percent.png){.center width=600px alt="파이 차트에 백분율 레이블이 포함된 Word 문서 스크린샷"}
 
-*The alt text includes the primary keyword, satisfying both SEO and accessibility.*
-
 ---
 
 ## Common questions & edge‑case handling

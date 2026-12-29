@@ -45,7 +45,7 @@ To wszystko – bez dodatkowych pakietów NuGet, bez COM interop, po prostu czys
 
 ## Implementacja krok po kroku
 
-Poniżej dzielimy proces na trzy logiczne kroki. Każdy krok ma własny nagłówek H2 – zauważ, że główne słowo kluczowe pojawia się w pierwszym nagłówku, spełniając wymagania SEO.
+Poniżej dzielimy proces na trzy logiczne kroki.
 
 ### Krok 1 – Załaduj źródłowy dokument DOCX
 

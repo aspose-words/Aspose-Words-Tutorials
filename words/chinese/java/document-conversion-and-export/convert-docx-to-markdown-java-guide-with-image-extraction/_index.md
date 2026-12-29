@@ -202,8 +202,6 @@ args.setFileName("docx_image_" + args.getIndex() + ".png");
 [转换 docx 为 markdown 示例](placeholder-image.png "转换 docx 为 markdown 示例")
 [图像 1](markdown-resources/img_0.png)
 
-*图像 alt 文本包含主要关键词，以满足 SEO 要求。*
-
 ## 常见问题与注意事项
 - **我需要许可证才能运行此代码吗？**  
   Aspose.Words 提供免费评估模式，会在首页添加水印。生产环境请购买许可证，并在加载文档前调用 `License license = new License(); license.setLicense("Aspose.Words.lic");`。

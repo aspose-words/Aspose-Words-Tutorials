@@ -247,8 +247,6 @@ byte[] pdfBytes = pdfStream.toByteArray();
 
 Di bawah ini adalah tangkapan layar PDF yang dihasilkan (bentuk mengambang ditampilkan sebagai teks inline).  
 
-*Teks alt gambar mengandung kata kunci utama, memenuhi persyaratan SEO.*
-
 ## Pertanyaan yang sering diajukan
 
 **Q: Apakah saya memerlukan lisensi Aspose.Words untuk pengembangan?**  
