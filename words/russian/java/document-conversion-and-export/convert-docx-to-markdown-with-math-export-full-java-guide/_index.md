@@ -252,9 +252,9 @@ You now have a complete, production‑ready recipe for converting DOCX to markdo
 
 ---
 
-**Last Updated:** 2026-11-15  
-**Tested With:** Aspose.Words for Java 23.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-11-15  
+**Тестировано с:** Aspose.Words for Java 23.10  
+**Автор:** Aspose
 
 ## Связанные учебники
 

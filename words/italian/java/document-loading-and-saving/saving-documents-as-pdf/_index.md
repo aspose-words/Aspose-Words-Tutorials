@@ -189,6 +189,6 @@ Per migliorare la qualità delle immagini, abilita l'interpolazione impostando `
 
 ---
 
-**Last Updated:** 2025-12-24  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2025-12-24  
+**Testato con:** Aspose.Words for Java 24.12  
+**Autore:** Aspose  

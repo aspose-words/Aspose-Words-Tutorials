@@ -265,9 +265,9 @@ Lycka till med kodandet, och lämna gärna en kommentar om du stöter på några
 
 ---
 
-**Last updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-07  
+**Testad med:** Aspose.Words for Java 23.9  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

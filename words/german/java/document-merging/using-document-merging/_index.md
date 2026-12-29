@@ -209,6 +209,6 @@ Aspose.Words für Java befähigt Java‑Entwickler, **mehrere DOCX-Dateien** mü
 
 ---
 
-**Last Updated:** 2026-02-11  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-11  
+**Getestet mit:** Aspose.Words 24.12 for Java  
+**Autor:** Aspose  

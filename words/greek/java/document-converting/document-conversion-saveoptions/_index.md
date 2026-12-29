@@ -153,6 +153,6 @@ doc.save("HtmlSaveOptions.Doc2EpubSaveOptions.epub", saveOptions);
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-02-19  
+**Δοκιμή με:** Aspose.Words 24.12 for Java  
+**Συγγραφέας:** Aspose  

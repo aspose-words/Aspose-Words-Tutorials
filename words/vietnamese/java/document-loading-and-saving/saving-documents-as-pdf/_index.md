@@ -186,6 +186,6 @@ Bạn có thể cập nhật thuộc tính "Last Printed" trong PDF bằng cách
 
 ---
 
-**Last Updated:** 2025-12-24  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-24  
+**Kiểm tra với:** Aspose.Words for Java 24.12  
+**Tác giả:** Aspose  

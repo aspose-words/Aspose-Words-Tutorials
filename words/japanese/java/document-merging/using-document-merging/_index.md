@@ -207,6 +207,6 @@ Aspose.Words for Java empowers Java developers with the ability to **merge multi
 
 ---
 
-**Last Updated:** 2026-02-11  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-02-11  
+**テスト環境:** Aspose.Words 24.12 for Java  
+**作者:** Aspose  

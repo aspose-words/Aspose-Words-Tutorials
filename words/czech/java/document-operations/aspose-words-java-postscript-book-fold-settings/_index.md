@@ -215,6 +215,6 @@ A: Nastavení se aplikuje na každou sekci; ujistěte se, že každá sekce má 
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-06  
+**Testováno s:** Aspose.Words 25.3 for Java  
+**Autor:** Aspose  

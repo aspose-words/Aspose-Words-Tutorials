@@ -142,6 +142,6 @@ Laden Sie jedes Dokument in ein `Document`‑Objekt und verwenden Sie die Method
 
 Ja, rufen Sie einfach `doc.save("output.html")` auf und Aspose.Words wird **save word as html** ausführen, wobei Stile und Bilder erhalten bleiben.
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-19  
+**Getestet mit:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

@@ -132,6 +132,6 @@ Vi har gått igenom allt du behöver för att **ta bort sidfötter från Word**�
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-01-06  
+**Testad med:** Aspose.Words for Java 24.12  
+**Författare:** Aspose  

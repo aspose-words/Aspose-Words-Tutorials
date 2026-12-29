@@ -342,6 +342,6 @@ builder.writeln("This is the 3rd paragraph.");
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-01-01  
+**تم الاختبار مع:** Aspose.Words for Java 24.12  
+**المؤلف:** Aspose  

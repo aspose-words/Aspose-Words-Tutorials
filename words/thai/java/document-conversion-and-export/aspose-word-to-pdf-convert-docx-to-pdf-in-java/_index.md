@@ -282,9 +282,9 @@ From here you can explore:
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-02  
+**ทดสอบด้วย:** Aspose.Words for Java 24.12  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

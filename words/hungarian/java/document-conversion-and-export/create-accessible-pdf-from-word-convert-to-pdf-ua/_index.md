@@ -276,9 +276,9 @@ A következő lépések, amelyeket érdemes felfedezni, magukban foglalják a **
 
 Boldog kódolást, és nyugodtan hagyjon megjegyzést, ha bármilyen széljegyet talál!
 
-**Last updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-07  
+**Tesztelve:** Aspose.Words for Java 23.9  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

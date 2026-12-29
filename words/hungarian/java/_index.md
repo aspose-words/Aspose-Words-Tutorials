@@ -156,6 +156,6 @@ Kezdje el ma átfogó útmutató-gyűjteményünk felfedezését, és alakítsa 
 
 ---
 
-**Last Updated:** 2025-11-26  
-**Tested With:** Aspose.Words for Java 24.11 (latest)  
-**Author:** Aspose
+**Utoljára frissítve:** 2025-11-26  
+**Tesztelve:** Aspose.Words for Java 24.11 (latest)  
+**Szerző:** Aspose

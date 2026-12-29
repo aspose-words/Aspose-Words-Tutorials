@@ -209,6 +209,6 @@ Aspose.Words for Java Java डेवलपर्स को **कई DOCX फ़�
 
 ---
 
-**Last Updated:** 2026-02-11  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-11  
+**परीक्षित संस्करण:** Aspose.Words 24.12 for Java  
+**लेखक:** Aspose  

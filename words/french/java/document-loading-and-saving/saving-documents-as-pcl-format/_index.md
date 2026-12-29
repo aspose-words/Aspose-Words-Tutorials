@@ -119,6 +119,6 @@ Dans ce tutoriel, nous avons exploré comment **save word as pcl** en utilisant 
 
 ---
 
-**Last Updated:** 2025-12-22  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2025-12-22  
+**Testé avec :** Aspose.Words for Java 24.12 (latest)  
+**Auteur :** Aspose  

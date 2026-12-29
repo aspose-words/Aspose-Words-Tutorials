@@ -175,6 +175,6 @@ A10: Aspose.Words 25.x mendukung Java 8 hingga Java 21.
 
 ---
 
-**Last Updated:** 2026-02-11  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-11  
+**Diuji Dengan:** Aspose.Words 25.3 for Java  
+**Penulis:** Aspose  

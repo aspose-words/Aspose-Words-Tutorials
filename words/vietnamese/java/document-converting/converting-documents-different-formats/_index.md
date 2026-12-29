@@ -128,6 +128,6 @@ Cả hai đều sử dụng cùng một phương thức `save`; sự khác biệ
 
 ---
 
-**Last Updated:** 2026-02-24  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-02-24  
+**Kiểm tra với:** Aspose.Words for Java 24.11  
+**Tác giả:** Aspose

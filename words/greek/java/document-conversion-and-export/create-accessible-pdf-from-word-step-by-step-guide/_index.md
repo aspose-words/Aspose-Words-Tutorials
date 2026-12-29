@@ -238,7 +238,7 @@ doc.Save(outputPath, opt);
 
 ---
 
-**Last updated:** 2026-12-17  
+**Τελευταία ενημέρωση:** 2026-12-17  
 **Δοκιμασμένο με:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
 **Συγγραφέας:** Aspose
 

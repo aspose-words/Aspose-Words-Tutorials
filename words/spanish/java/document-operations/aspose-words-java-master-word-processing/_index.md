@@ -181,6 +181,6 @@ Ahora tienes una base sólida para **how to load word** documentos usando Aspose
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose
+**Última actualización:** 2026-02-06  
+**Probado con:** Aspose.Words for Java 25.3  
+**Autor:** Aspose

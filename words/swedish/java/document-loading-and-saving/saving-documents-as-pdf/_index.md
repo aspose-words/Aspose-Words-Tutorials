@@ -189,6 +189,6 @@ För att förbättra bildkvaliteten, aktivera bildinterpolation genom att sätta
 
 ---
 
-**Last Updated:** 2025-12-24  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-12-24  
+**Testad med:** Aspose.Words for Java 24.12  
+**Författare:** Aspose  

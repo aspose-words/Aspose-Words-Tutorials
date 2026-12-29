@@ -234,6 +234,6 @@ A: Plaats Aspose.Words‑aanroepen in try‑catch‑blokken, log de details van 
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2025-12-10  
+**Getest met:** Aspose.Words for Java 25.3  
+**Auteur:** Aspose  

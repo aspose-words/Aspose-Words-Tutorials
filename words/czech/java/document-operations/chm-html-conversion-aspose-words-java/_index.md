@@ -163,6 +163,6 @@ Jste připraveni převést? Implementujte toto řešení ve svém dalším proje
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-02-09  
+**Testováno s:** Aspose.Words 25.3 for Java  
+**Autor:** Aspose

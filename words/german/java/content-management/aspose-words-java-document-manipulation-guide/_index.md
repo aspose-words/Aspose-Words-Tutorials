@@ -259,6 +259,6 @@ A: Load the document with `new Document("file.doc")`, call `setPageColor`, and s
 
 ---
 
-**Last Updated:** 2025-11-26  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2025-11-26  
+**Getestet mit:** Aspose.Words for Java 25.3  
+**Autor:** Aspose  

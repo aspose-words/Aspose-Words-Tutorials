@@ -142,6 +142,6 @@ Für zusätzliche Ressourcen und ausführliche Dokumentation zu Aspose.Words fü
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words for Java latest stable release  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-01-01  
+**Getestet mit:** Aspose.Words for Java latest stable release  
+**Autor:** Aspose  

@@ -287,9 +287,9 @@ Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu g
 
 ---
 
-**Last updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-07  
+**Kiểm tra với:** Aspose.Words for Java 23.9  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

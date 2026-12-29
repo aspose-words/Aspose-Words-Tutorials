@@ -296,9 +296,9 @@ Látogassa meg az Aspose.Words dokumentációt és a hivatalos API‑referenciá
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-12-22  
+**Tesztelve:** Aspose.Words 25.3 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

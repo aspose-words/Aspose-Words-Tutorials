@@ -105,6 +105,6 @@ Bạn đã biết **cách lưu html** tài liệu với bố cục cố định 
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-27  
+**Kiểm tra với:** Aspose.Words for Java 24.12  
+**Tác giả:** Aspose  

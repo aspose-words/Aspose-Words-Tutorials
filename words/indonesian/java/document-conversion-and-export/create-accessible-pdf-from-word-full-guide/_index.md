@@ -226,9 +226,9 @@ Selamat coding, dan nikmati membangun PDF yang benar‑benar inklusif!
 
 ---
 
-**Last updated:** 2026-12-11  
-**Tested with:** Aspose.Words for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-12-11  
+**Diuji Dengan:** Aspose.Words for Java 24.11  
+**Penulis:** Aspose  
 
 ```java
 import com.aspose.words.*;

@@ -269,9 +269,9 @@ Nyní máte kompletní sadu nástrojů pro **jak změnit okraje** v buňkách ta
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-17  
+**Testováno s:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

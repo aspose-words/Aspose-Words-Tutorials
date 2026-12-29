@@ -272,9 +272,9 @@ Next steps? Try chaining this conversion with a static‑site generator like MkD
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested with:** Aspose.Words 23.12 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-12  
+**Test Edilen Versiyon:** Aspose.Words 23.12 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

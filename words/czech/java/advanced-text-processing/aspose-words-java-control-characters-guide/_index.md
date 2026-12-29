@@ -295,9 +295,9 @@ A: Navštivte dokumentaci Aspose.Words a oficiální referenci API pro další �
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-12-22  
+**Testováno s:** Aspose.Words 25.3 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

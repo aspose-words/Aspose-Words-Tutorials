@@ -179,6 +179,6 @@ public void setImagesFolder() throws Exception
 
 ---
 
-**Last Updated:** 2026-02-24  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-02-24  
+**测试环境：** Aspose.Words for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  

@@ -114,6 +114,6 @@ A: Aspose.Words for Java มีการอัปเดตเป็นประ�
 
 ---
 
-**Last Updated:** 2025-12-22  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2025-12-22  
+**ทดสอบด้วย:** Aspose.Words for Java 24.12  
+**ผู้เขียน:** Aspose  

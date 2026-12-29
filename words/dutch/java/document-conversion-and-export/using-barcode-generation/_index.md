@@ -103,6 +103,6 @@ Voor uitgebreide documentatie en meer code‑voorbeelden, bezoek de [Aspose.Word
 
 ---
 
-**Last Updated:** 2025-12-11  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2025-12-11  
+**Getest met:** Aspose.Words for Java 24.12 (latest)  
+**Auteur:** Aspose  

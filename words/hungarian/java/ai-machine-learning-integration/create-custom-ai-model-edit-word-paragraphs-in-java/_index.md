@@ -274,9 +274,9 @@ Megmutattuk, hogyan **create custom AI model**‑t építhetsz az Aspose.Words�
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-12-22  
+**Tesztelve:** Aspose.Words for Java 23.9  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

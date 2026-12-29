@@ -134,6 +134,6 @@ Mindezt áttekintettük, ami szükséges a **láblécek eltávolításához Word
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-01-06  
+**Tesztelve:** Aspose.Words for Java 24.12  
+**Szerző:** Aspose  

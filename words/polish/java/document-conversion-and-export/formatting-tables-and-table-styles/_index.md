@@ -269,9 +269,9 @@ Masz teraz kompletny zestaw narzędzi do **zmiany obramowań** w komórkach tabe
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-17  
+**Testowano z:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

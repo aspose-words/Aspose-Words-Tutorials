@@ -236,6 +236,6 @@ A: Aspose.Words 호출을 try‑catch 블록으로 감싸고, 예외 세부 정�
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**마지막 업데이트:** 2025-12-10  
+**테스트 환경:** Aspose.Words for Java 25.3  
+**작성자:** Aspose  

@@ -139,6 +139,6 @@ Aspose.Words for Java의 기능에 대해 더 알아보려면 [API documentation
 
 ---
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**마지막 업데이트:** 2025-12-19  
+**테스트 환경:** Aspose.Words for Java 24.12 (latest)  
+**작성자:** Aspose  

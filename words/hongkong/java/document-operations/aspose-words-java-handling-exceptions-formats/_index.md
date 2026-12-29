@@ -245,6 +245,6 @@ A: 需要。每個 Aspose 函式庫（Words、PDF、Cells 等）都有自己的�
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-02-06  
+**測試環境：** Aspose.Words 25.3 for Java  
+**作者：** Aspose  

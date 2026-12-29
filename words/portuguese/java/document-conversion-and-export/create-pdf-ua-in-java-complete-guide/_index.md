@@ -170,9 +170,9 @@ You now have a complete, reusable snippet that lets you **convert word to pdf** 
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-10-17  
+**Testado com:** Aspose.Words for Java 24.11  
+**Autor:** Aspose  
 
 ```java
         // Step 2: Create PDF save options and enable PDF/UA compliance

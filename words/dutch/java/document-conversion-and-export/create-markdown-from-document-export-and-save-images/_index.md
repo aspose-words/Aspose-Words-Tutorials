@@ -302,9 +302,9 @@ Heb je meer vragen of een randgeval ontdekt dat we niet hebben behandeld? Laat e
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Words 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-12  
+**Getest met:** Aspose.Words 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

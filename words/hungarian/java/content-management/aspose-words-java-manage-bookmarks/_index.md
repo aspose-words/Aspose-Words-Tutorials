@@ -314,9 +314,9 @@ A: Az Aspose.Words for Java támogatja a Java 8‑tól Java 17‑ig terjedő
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested with:** Aspose.Words for Java 25.3  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-28  
+**Tesztelve:** Aspose.Words for Java 25.3  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

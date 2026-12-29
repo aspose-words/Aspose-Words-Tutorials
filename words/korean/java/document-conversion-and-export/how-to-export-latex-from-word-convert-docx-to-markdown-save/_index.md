@@ -304,9 +304,9 @@ A: Not natively; PDFs don’t understand LaTeX. You’d have to render the equat
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-23  
+**테스트 환경:** Aspose.Words 24.12 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

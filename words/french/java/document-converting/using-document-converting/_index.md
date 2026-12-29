@@ -142,6 +142,6 @@ Vous pouvez charger chaque document dans un objet `Document` et utiliser la mét
 
 Oui, il suffit d’appeler `doc.save("output.html")` et Aspose.Words **save word as html** tout en préservant les styles et les images.
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-19  
+**Testé avec :** Aspose.Words for Java 24.12  
+**Auteur :** Aspose  

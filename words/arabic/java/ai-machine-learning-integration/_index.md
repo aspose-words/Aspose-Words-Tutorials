@@ -165,9 +165,9 @@ Learn how to create a Java grammar checker using Aspose.Words and AI models to d
 **س: هل أحتاج إلى إعادة تدريب النماذج للغة المتخصصة بالمجال؟**  
 **ج:** بالنسبة لمعظم الحالات، تعمل النماذج المدربة مسبقًا جيدًا. إذا كنت تحتاج إلى دقة أعلى، فكر في تحسين نموذج على مجموعة بياناتك الخاصة ثم استدعائه عبر نفس الـ API.
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-12-22  
+**تم الاختبار مع:** Aspose.Words for Java 24.12  
+**المؤلف:** Aspose  
 
 ```xml
 <dependency>

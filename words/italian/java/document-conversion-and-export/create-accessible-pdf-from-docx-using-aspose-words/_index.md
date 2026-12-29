@@ -208,9 +208,9 @@ Ora sai come **salvare Word come PDF** garantendo che il PDF sia completamente a
 
 ---
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-17  
+**Testato con:** Aspose.Words for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

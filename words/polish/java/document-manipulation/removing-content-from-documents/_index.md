@@ -132,6 +132,6 @@ Omówiliśmy wszystko, co potrzebne, aby **usunąć stopki z dokumentów Word** 
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-01-06  
+**Testowano z:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

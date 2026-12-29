@@ -164,6 +164,6 @@ Odwiedź [stronę zakupu Aspose](https://purchase.aspose.com/buy) aby zobaczyć 
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-02-09  
+**Testowano z:** Aspose.Words 25.3 for Java  
+**Autor:** Aspose

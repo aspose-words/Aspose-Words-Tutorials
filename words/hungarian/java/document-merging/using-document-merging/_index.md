@@ -209,6 +209,6 @@ Az Aspose.Words for Java felhatalmazza a Java fejlesztőket, hogy **több DOCX f
 
 ---
 
-**Last Updated:** 2026-02-11  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-11  
+**Tesztelve:** Aspose.Words 24.12 for Java  
+**Szerző:** Aspose  

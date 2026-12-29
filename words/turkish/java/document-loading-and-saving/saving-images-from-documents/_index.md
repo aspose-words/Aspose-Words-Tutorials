@@ -233,6 +233,6 @@ Artık **sayfayı jpeg olarak kaydet**, görselleri çıkart, görsel parlaklı�
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2025-12-27  
+**Test Edilen Versiyon:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose  

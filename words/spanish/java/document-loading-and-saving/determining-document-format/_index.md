@@ -232,6 +232,6 @@ Al usar **detect document format java** con Aspose.Words, obtienes una forma fia
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Última actualización:** 2026-02-22  
+**Probado con:** Aspose.Words for Java 24.12 (latest)  
+**Autor:** Aspose  

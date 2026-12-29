@@ -233,6 +233,6 @@ Du har nu en komplett verktygslåda för **saving page as jpeg**, extrahering av
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-12-27  
+**Testad med:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose  

@@ -231,6 +231,6 @@ A: Zabalte volání Aspose.Words do try‑catch bloků, zaznamenejte podrobnosti
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Poslední aktualizace:** 2025-12-10  
+**Testováno s:** Aspose.Words for Java 25.3  
+**Autor:** Aspose  

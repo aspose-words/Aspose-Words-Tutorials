@@ -233,6 +233,6 @@ Agora você tem um conjunto completo de ferramentas para **saving page as jpeg**
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2025-12-27  
+**Testado com:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

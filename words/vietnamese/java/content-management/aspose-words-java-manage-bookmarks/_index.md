@@ -313,9 +313,9 @@ A: Aspose.Words for Java hỗ trợ Java 8 đến Java 17, bao gồm tất c
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested with:** Aspose.Words for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-28  
+**Kiểm tra với:** Aspose.Words for Java 25.3  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

@@ -153,6 +153,6 @@ Du har nu lärt dig hur du **create epub from docx** med Aspose.Words for Java, 
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-19  
+**Testad med:** Aspose.Words 24.12 for Java  
+**Författare:** Aspose  

@@ -170,9 +170,9 @@ Ora disponi di uno snippet completo e riutilizzabile che ti permette di **conver
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-17  
+**Testato con:** Aspose.Words for Java 24.11  
+**Autore:** Aspose  
 
 ```java
         // Step 2: Create PDF save options and enable PDF/UA compliance

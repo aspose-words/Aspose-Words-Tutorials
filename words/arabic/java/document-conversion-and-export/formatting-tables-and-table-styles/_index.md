@@ -268,9 +268,9 @@ doc.save("BuildTableWithStyle.docx");
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-17  
+**تم الاختبار مع:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

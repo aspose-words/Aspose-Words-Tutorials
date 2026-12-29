@@ -302,9 +302,9 @@ Heb je meer vragen over **document opslaan als markdown** of heb je hulp nodig b
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-02  
+**Getest met:** Aspose.Words for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -111,6 +111,6 @@ Aspose.Words for Java 使开发者能够以最小的工作量创建复杂的文�
 
 ---
 
-**Last Updated:** 2025-11-26  
-**Tested With:** Aspose.Words for Java 24.11 (latest)  
-**Author:** Aspose
+**最后更新：** 2025-11-26  
+**测试环境：** Aspose.Words for Java 24.11 (latest)  
+**作者：** Aspose

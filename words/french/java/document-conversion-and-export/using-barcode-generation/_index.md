@@ -108,6 +108,6 @@ Pour une documentation complète et davantage d’exemples de code, consultez la
 
 ---
 
-**Last Updated:** 2025-12-11  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2025-12-11  
+**Testé avec :** Aspose.Words for Java 24.12 (latest)  
+**Auteur :** Aspose  

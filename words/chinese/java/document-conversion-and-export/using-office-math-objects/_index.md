@@ -128,6 +128,6 @@ A: 您可以从官方站点下载最新版本： [Download Aspose.Words for Java
 
 ---
 
-**Last Updated:** 2025-12-15  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2025-12-15  
+**测试环境：** Aspose.Words for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  

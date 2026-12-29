@@ -144,6 +144,6 @@ Ja, anropa helt enkelt `doc.save("output.html")` så kommer Aspose.Words att **s
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-19  
+**Testad med:** Aspose.Words for Java 24.12  
+**Författare:** Aspose  

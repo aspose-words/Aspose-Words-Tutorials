@@ -234,9 +234,9 @@ A: Set `setExportImagesAsBase64(true)` in `MarkdownSaveOptions` to embed images 
 **Q: What version of Aspose.Words is required for LaTeX export?**  
 A: LaTeX export for Office Math has been supported since version 22.9; the latest 24.x release includes performance improvements.
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.Words for Java 24.10  
-**Author:** Aspose.Words
+**Terakhir Diperbarui:** 2026-12-17  
+**Diuji Dengan:** Aspose.Words for Java 24.10  
+**Penulis:** Aspose.Words
 
 ## Tutorial Terkait
 

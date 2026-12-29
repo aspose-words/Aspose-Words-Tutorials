@@ -113,6 +113,6 @@ A: Aspose.Words for Java는 최신 JDK 릴리스를 지원하도록 정기적으
 
 ---
 
-**Last Updated:** 2025-12-22  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2025-12-22  
+**테스트 환경:** Aspose.Words for Java 24.12  
+**작성자:** Aspose  

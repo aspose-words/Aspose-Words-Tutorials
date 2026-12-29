@@ -134,6 +134,6 @@ Aspose.Words for Java を使用した複数の Word ファイルの結合は、�
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2026-01-01  
+**テスト環境:** Aspose.Words for Java 24.12  
+**作者:** Aspose  

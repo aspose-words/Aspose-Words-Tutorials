@@ -263,9 +263,9 @@ A: The library processes documents in a streaming fashion, allowing conversion o
 
 Счастливого кодинга, и не стесняйтесь оставить комментарий, если столкнётесь с какими‑либо особенностями!
 
-**Last updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-07  
+**Тестировано с:** Aspose.Words for Java 23.9  
+**Автор:** Aspose
 
 ## Связанные руководства
 

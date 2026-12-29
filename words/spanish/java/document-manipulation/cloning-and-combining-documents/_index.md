@@ -135,6 +135,6 @@ Combining multiple Word files with Aspose.Words for Java is straightforward once
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-01-01  
+**Probado con:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

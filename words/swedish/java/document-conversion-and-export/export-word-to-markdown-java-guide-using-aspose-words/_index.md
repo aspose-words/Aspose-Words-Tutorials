@@ -281,9 +281,9 @@ Om du stött på några märkligheter eller har ett användningsfall vi inte tä
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-17  
+**Testad med:** Aspose.Words 24.12 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -115,6 +115,6 @@ Rozpocznij już dziś eksplorację naszej obszernej kolekcji samouczków i przek
 
 ---
 
-**Last Updated:** 2025-11-26  
-**Tested With:** Aspose.Words for Java 24.11 (latest)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2025-11-26  
+**Testowano z:** Aspose.Words for Java 24.11 (latest)  
+**Autor:** Aspose

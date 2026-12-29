@@ -110,6 +110,6 @@ doc.save("output.pdf");
 
 ---
 
-**Last Updated:** 2026-02-24  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-02-24  
+**تم الاختبار مع:** Aspose.Words for Java 24.11  
+**المؤلف:** Aspose

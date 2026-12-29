@@ -152,6 +152,6 @@ Aspose.Words 会自动保留大多数格式，但仍需对代表性样本进行�
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-02-19  
+**测试环境：** Aspose.Words 24.12 for Java  
+**作者：** Aspose  

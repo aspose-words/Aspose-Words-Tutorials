@@ -203,9 +203,9 @@ doc.save("resolved.docx");
 
 ---
 
-**Last Updated:** 2026-11-15  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-11-15  
+**Δοκιμή με:** Aspose.Words for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

@@ -98,6 +98,6 @@ Nyní jste viděli, jak jednoduché je **convert HTML to DOCX** s Aspose.Words f
 
 ---
 
-**Last Updated:** 2025-12-16  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2025-12-16  
+**Testováno s:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

@@ -219,9 +219,9 @@ A: เปิดใช้งาน `pdfOptions.setMemoryOptimization(true)` แ�
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-07  
+**ทดสอบด้วย:** Aspose.Words for Java 23.12  
+**ผู้เขียน:** Aspose  
 
 ```java
 LoadOptions loadOptions = new LoadOptions();

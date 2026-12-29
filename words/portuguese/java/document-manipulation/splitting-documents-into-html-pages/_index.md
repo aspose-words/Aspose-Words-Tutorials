@@ -182,6 +182,6 @@ Neste guia abrangente, demonstramos como **converter Word para HTML** e dividir 
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-01-06  
+**Testado com:** Aspose.Words for Java 24.12 (latest)  
+**Autor:** Aspose

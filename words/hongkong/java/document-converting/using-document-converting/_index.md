@@ -140,6 +140,6 @@ Aspose.Words 完美支援雲端應用（Azure、AWS、Google Cloud）。您可�
 
 可以，只需呼叫 `doc.save("output.html")`，Aspose.Words 即會 **save word as html**，同時保留樣式與影像。
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2026-02-19  
+**測試環境：** Aspose.Words for Java 24.12  
+**作者：** Aspose  

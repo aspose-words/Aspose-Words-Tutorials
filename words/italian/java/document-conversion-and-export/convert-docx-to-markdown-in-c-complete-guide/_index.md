@@ -234,9 +234,9 @@ A: The example was tested with Aspose.Words 22.12 and later. The API has been 
 
 ---
 
-**Last Updated:** 2026-12-11  
-**Tested With:** Aspose.Words 22.12 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-11  
+**Testato con:** Aspose.Words 22.12 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

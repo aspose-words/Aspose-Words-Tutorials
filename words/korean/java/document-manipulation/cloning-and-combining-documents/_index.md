@@ -134,6 +134,6 @@ Aspose.Words for Java를 사용한 여러 Word 파일 결합은 복제, 교체 �
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-01-01  
+**테스트 환경:** Aspose.Words for Java 24.12  
+**작성자:** Aspose  

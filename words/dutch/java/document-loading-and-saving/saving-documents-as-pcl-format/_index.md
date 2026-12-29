@@ -120,6 +120,6 @@ In deze tutorial hebben we onderzocht hoe je **save word as pcl** kunt uitvoeren
 
 ---
 
-**Last Updated:** 2025-12-22  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2025-12-22  
+**Getest met:** Aspose.Words for Java 24.12 (latest)  
+**Auteur:** Aspose  

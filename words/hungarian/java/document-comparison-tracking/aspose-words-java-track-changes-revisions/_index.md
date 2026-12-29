@@ -265,9 +265,9 @@ Vágjon bele az Aspose.Words Java‑val való munkába még ma, és használja k
 
 ---
 
-**Last Updated:** 2026-11-02  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-11-02  
+**Tesztelve:** Aspose.Words 25.3 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

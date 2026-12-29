@@ -238,6 +238,6 @@ R: Envolva las llamadas a Aspose.Words en bloques try‑catch, registre los deta
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose
+**Última actualización:** 2025-12-10  
+**Probado con:** Aspose.Words for Java 25.3  
+**Autor:** Aspose

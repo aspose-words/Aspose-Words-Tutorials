@@ -285,9 +285,9 @@ Kolejne kroki, które możesz rozważyć, to dodanie **document tags** w Wordzie
 
 Miłego kodowania i zachęcamy do pozostawienia komentarza, jeśli napotkasz jakiekolwiek nietypowe przypadki!
 
-**Last updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-07  
+**Testowano z:** Aspose.Words for Java 23.9  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

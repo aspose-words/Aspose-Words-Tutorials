@@ -273,9 +273,9 @@ public class LlmDemo {
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**آخر تحديث:** 2026-12-22  
+**تم الاختبار مع:** Aspose.Words for Java 23.9  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

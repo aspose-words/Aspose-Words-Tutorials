@@ -276,9 +276,9 @@ A: 可以。Aspose.Words for Java 与平台无关，只要有兼容的 JDK 即�
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested with:** Aspose.Words for Java 24.10  
-**Author:** Aspose
+**最后更新：** 2026-10-23  
+**测试环境：** Aspose.Words for Java 24.10  
+**作者：** Aspose
 
 ## 相关教程
 

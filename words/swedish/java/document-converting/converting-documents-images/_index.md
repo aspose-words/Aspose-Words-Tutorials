@@ -140,6 +140,6 @@ Utforska mer om funktionerna i Aspose.Words for Java i deras [API-dokumentation]
 
 ---
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-12-19  
+**Testad med:** Aspose.Words for Java 24.12 (latest)  
+**Författare:** Aspose  

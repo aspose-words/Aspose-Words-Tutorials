@@ -268,6 +268,6 @@ public class SetBackgroundShape {
 **H: Cách tốt nhất để lập trình thay đổi nền của một tệp .doc hiện có là gì?**  
 Đ: Tải tài liệu bằng `new Document("file.doc")`, gọi `setPageColor`, và lưu lại dưới dạng `.doc` hoặc `.docx`.
 
-**Last Updated:** 2025-11-26  
-**Tested With:** Aspose.Words cho Java 25.3  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-11-26  
+**Kiểm tra với:** Aspose.Words cho Java 25.3  
+**Tác giả:** Aspose  

@@ -232,9 +232,9 @@ namespace DocxToMarkdownDemo
 
 ---
 
-**Last Updated:** 2026-12-11  
-**Tested With:** Aspose.Words 22.12 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-11  
+**Test Edilen Versiyon:** Aspose.Words 22.12 for .NET  
+**Yazar:** Aspose
 
 ## Related Tutorials
 

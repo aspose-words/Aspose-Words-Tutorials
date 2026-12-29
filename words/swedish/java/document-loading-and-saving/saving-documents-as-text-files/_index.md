@@ -179,6 +179,6 @@ Stöder API:et att spara direkt till en ström istället för en fil? Ja, du kan
 
 ---
 
-**Last Updated:** 2025-12-24  
-**Tested With:** Aspose.Words for Java 24.12 (senaste)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-12-24  
+**Testad med:** Aspose.Words for Java 24.12 (senaste)  
+**Författare:** Aspose  

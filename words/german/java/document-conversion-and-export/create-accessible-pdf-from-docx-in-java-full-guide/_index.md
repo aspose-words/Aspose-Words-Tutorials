@@ -272,9 +272,9 @@ A: Wenn `PdfCompliance.PDF_UA_2` gesetzt ist, erstellt Aspose.Words einen konfor
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-12  
+**Getestet mit:** Aspose.Words for Java 23.9  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

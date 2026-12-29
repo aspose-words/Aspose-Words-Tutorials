@@ -217,9 +217,9 @@ Give it a spin, tweak the options, and let your PDFs look exactly how you need t
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.12  
-**Author:** Aspose  
+**最終更新日:** 2026-10-07  
+**テスト環境:** Aspose.Words for Java 23.12  
+**作者:** Aspose  
 
 ```java
 LoadOptions loadOptions = new LoadOptions();

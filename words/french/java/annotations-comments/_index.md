@@ -198,9 +198,9 @@ R : Traitez les commentaires par lots, évitez de charger le document entier �
 
 ---
 
-**Last Updated:** 2026-11-15  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-11-15  
+**Testé avec :** Aspose.Words for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

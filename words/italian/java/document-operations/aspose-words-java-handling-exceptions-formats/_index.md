@@ -246,6 +246,6 @@ A: Sì, ogni libreria Aspose (Words, PDF, Cells, ecc.) richiede il proprio file 
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-02-06  
+**Testato con:** Aspose.Words 25.3 for Java  
+**Autore:** Aspose  

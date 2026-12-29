@@ -287,7 +287,7 @@ Selamat coding, dan silakan tinggalkan komentar jika Anda menemukan kasus khusus
 
 **Terakhir diperbarui:** 2026-10-07  
 **Diuji dengan:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -251,9 +251,9 @@ Anda kini memiliki resep lengkap yang siap produksi untuk mengonversi DOCX ke ma
 
 ---
 
-**Last Updated:** 2026-11-15  
-**Tested With:** Aspose.Words for Java 23.10  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-11-15  
+**Diuji Dengan:** Aspose.Words for Java 23.10  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

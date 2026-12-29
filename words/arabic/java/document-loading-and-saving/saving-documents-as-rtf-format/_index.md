@@ -107,6 +107,6 @@ doc.save("Your Directory Path" + "WorkingWithRtfSaveOptions.SavingImagesAsWmf.rt
 
 ---
 
-**Last Updated:** 2025-12-24  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2025-12-24  
+**تم الاختبار مع:** Aspose.Words for Java 24.12  
+**المؤلف:** Aspose  

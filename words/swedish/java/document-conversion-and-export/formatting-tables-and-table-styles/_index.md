@@ -269,9 +269,9 @@ Du har nu en komplett verktygslåda för **hur man ändrar kanter** i tabellcell
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-17  
+**Testad med:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -208,6 +208,6 @@ Aspose.Words for Java는 Java 개발자가 **여러 DOCX 파일을** 손쉽게 �
 
 ---
 
-**Last Updated:** 2026-02-11  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-11  
+**테스트 환경:** Aspose.Words 24.12 for Java  
+**작성자:** Aspose  

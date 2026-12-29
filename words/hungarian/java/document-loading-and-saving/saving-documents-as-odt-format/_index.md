@@ -114,6 +114,6 @@ Most már rendelkezik egy teljes, termelés‑kész módszerrel a **save as odt 
 
 ---
 
-**Last Updated:** 2025-12-22  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2025-12-22  
+**Tesztelve:** Aspose.Words for Java 24.12  
+**Szerző:** Aspose  

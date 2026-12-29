@@ -270,9 +270,9 @@ Apakah Anda membangun generator dokumentasi, pipeline situs statis, atau hanya p
 
 Langkah selanjutnya? Coba rangkaikan konversi ini dengan generator situs statis seperti MkDocs, atau bereksperimen dengan pengaturan `OfficeMathExportMode` yang berbeda untuk melihat bagaimana masing‑masing dirender di penampil pilihan Anda. Jika Anda menemui kendala, tinggalkan komentar di bawah—selamat coding!  
 
-**Last Updated:** 2026-10-12  
-**Tested with:** Aspose.Words 23.12 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-10-12  
+**Diuji Dengan:** Aspose.Words 23.12 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

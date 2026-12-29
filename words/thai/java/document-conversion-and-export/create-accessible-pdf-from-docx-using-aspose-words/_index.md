@@ -202,9 +202,9 @@ public class PdfShapeTagging {
 
 ---
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-17  
+**ทดสอบด้วย:** Aspose.Words for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -280,9 +280,9 @@ Als je tegen vreemde problemen aanloopt of een use‑case hebt die we niet hebbe
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-17  
+**Getest met:** Aspose.Words 24.12 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

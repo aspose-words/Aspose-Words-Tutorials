@@ -266,9 +266,9 @@ Genom att följa stegen ovan vet du nu hur du **create QR code Java**‑bilder o
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Words for Java 24.12, Aspose.BarCode for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-23  
+**Testad med:** Aspose.Words for Java 24.12, Aspose.BarCode for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

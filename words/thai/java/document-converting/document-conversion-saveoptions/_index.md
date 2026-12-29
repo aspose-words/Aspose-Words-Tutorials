@@ -150,6 +150,6 @@ Aspose.Words จะรักษาการจัดรูปแบบส่ว�
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-19  
+**ทดสอบด้วย:** Aspose.Words 24.12 for Java  
+**ผู้เขียน:** Aspose  

@@ -125,6 +125,6 @@ Aspose.Words for Java поддерживает широкий спектр фо�
 
 ---
 
-**Last Updated:** 2026-02-24  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-02-24  
+**Тестировано с:** Aspose.Words for Java 24.11  
+**Автор:** Aspose

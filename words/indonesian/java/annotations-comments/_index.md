@@ -201,9 +201,9 @@ A: Proses komentar secara batch, hindari memuat seluruh dokumen berulang kali, d
 
 ---
 
-**Last Updated:** 2026-11-15  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-11-15  
+**Diuji Dengan:** Aspose.Words for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

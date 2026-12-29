@@ -200,6 +200,6 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 
 ---
 
-**Last Updated:** 2025-12-14  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2025-12-14  
+**Testato con:** Aspose.Words for Java 24.12 (latest)  
+**Autore:** Aspose  

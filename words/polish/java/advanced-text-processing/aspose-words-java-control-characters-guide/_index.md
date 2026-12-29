@@ -295,9 +295,9 @@ Visit the Aspose.Words documentation and the official API reference for addition
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-12-22  
+**Testowano z:** Aspose.Words 25.3 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

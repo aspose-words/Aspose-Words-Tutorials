@@ -285,9 +285,9 @@ A: 추가 스니펫은 Aspose.Words 문서와 공식 API 레퍼런스를 참조�
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-12-22  
+**테스트 환경:** Aspose.Words 25.3 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

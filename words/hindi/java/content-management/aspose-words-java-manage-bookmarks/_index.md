@@ -312,9 +312,9 @@ A: Yes. Pass the password to the `Document` constructor: `new Document(path, new
 **Q: कौन से Java संस्करण आधिकारिक रूप से समर्थित हैं?**  
 A: Aspose.Words for Java supports Java 8 through Java 17, including all LTS releases.
 
-**Last Updated:** 2026-10-28  
-**Tested with:** Aspose.Words for Java 25.3  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-10-28  
+**परीक्षित संस्करण:** Aspose.Words for Java 25.3  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

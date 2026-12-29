@@ -123,6 +123,6 @@ Puede explorar la referencia completa de la API y tutoriales adicionales en el s
 
 ---
 
-**Last Updated:** 2025-12-20  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última actualización:** 2025-12-20  
+**Probado con:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

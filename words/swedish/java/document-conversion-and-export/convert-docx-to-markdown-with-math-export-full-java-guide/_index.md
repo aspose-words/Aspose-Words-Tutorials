@@ -250,9 +250,9 @@ Du har nu ett komplett, produktionsklart recept för att konvertera DOCX till ma
 
 ---
 
-**Last Updated:** 2026-11-15  
-**Tested With:** Aspose.Words for Java 23.10  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-11-15  
+**Testad med:** Aspose.Words for Java 23.10  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

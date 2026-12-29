@@ -262,9 +262,9 @@ Embark on your journey with Aspose.Words Java today, and harness the full potent
 
 ---
 
-**Last Updated:** 2026-11-02  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-11-02  
+**Testowano z:** Aspose.Words 25.3 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

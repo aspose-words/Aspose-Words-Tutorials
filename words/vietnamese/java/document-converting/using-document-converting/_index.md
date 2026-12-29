@@ -142,6 +142,6 @@ Bạn có thể tải mỗi tài liệu vào một đối tượng `Document` v�
 
 Có, chỉ cần gọi `doc.save("output.html")` và Aspose.Words sẽ **save word as html** đồng thời bảo tồn các kiểu dáng và hình ảnh.
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-19  
+**Kiểm tra với:** Aspose.Words for Java 24.12  
+**Tác giả:** Aspose  

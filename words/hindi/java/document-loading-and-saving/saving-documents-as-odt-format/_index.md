@@ -114,6 +114,6 @@ doc.save("Your Directory Path" + "WorkingWithOdtSaveOptions.MeasureUnit.odt", sa
 
 ---
 
-**Last Updated:** 2025-12-22  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2025-12-22  
+**परीक्षित संस्करण:** Aspose.Words for Java 24.12  
+**लेखक:** Aspose  

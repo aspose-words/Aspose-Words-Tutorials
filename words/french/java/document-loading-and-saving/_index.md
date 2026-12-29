@@ -352,6 +352,6 @@ Apprenez à charger des fichiers Markdown en Java avec Aspose.Words, incluant le
 **Q:** Existe‑t‑il une méthode simple pour **load docx java** les fichiers contenant des macros ?  
 **A:** Oui – définissez `LoadOptions.setLoadFormat(LoadFormat.DOCX)` et activez `LoadOptions.setPassword()` si le fichier est protégé.
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose
+**Dernière mise à jour :** 2025-12-19  
+**Testé avec :** Aspose.Words for Java 24.12 (latest)  
+**Auteur :** Aspose

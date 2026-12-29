@@ -269,6 +269,6 @@ A: `new Document("file.doc")` से फ़ाइल लोड करें, `se
 
 ---
 
-**Last Updated:** 2025-11-26  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2025-11-26  
+**परीक्षित संस्करण:** Aspose.Words for Java 25.3  
+**लेखक:** Aspose  

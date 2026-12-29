@@ -280,9 +280,9 @@ Kodlamaktan keyif alın, ve dokümantasyonunuz her zaman taşınabilir ve güzel
 
 ---
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-05  
+**Test Edilen Versiyon:** Aspose.Words 24.12 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

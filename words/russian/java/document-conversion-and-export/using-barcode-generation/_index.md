@@ -98,6 +98,6 @@ doc.save("WorkingWithBarcodeGenerator.GenerateACustomBarCodeImage.pdf");
 
 ---
 
-**Last Updated:** 2025-12-11  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2025-12-11  
+**Тестировано с:** Aspose.Words for Java 24.12 (latest)  
+**Автор:** Aspose  

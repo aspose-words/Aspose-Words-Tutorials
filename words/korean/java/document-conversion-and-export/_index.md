@@ -573,6 +573,6 @@ A: 예, 프로덕션 배포에는 상용 라이선스가 필요합니다; 평가
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2025-12-10  
+**테스트 환경:** Aspose.Words for Java 24.12  
+**작성자:** Aspose  

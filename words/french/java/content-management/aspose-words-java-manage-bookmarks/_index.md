@@ -311,9 +311,9 @@ R : Aspose.Words pour Java prend en charge Java 8 à Java 17, y compris to
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested with:** Aspose.Words for Java 25.3  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-28  
+**Testé avec :** Aspose.Words for Java 25.3  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

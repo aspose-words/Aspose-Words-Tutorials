@@ -313,9 +313,9 @@ A: Το Aspose.Words for Java υποστηρίζει Java 8 έως Java 17, 
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested with:** Aspose.Words for Java 25.3  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-28  
+**Δοκιμή με:** Aspose.Words for Java 25.3  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

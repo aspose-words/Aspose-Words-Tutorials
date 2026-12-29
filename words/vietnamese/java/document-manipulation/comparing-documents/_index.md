@@ -142,6 +142,6 @@ Mặc dù Aspose.Words cho Java cung cấp khả năng so sánh tài liệu rộ
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words for Java latest stable release  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-01-01  
+**Kiểm tra với:** Aspose.Words for Java latest stable release  
+**Tác giả:** Aspose  

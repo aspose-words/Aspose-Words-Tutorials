@@ -217,9 +217,9 @@ public class DocxToPdfWithShapes {
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.12  
-**Author:** Aspose  
+**最后更新：** 2026-10-07  
+**测试环境：** Aspose.Words for Java 23.12  
+**作者：** Aspose  
 
 ```java
 LoadOptions loadOptions = new LoadOptions();

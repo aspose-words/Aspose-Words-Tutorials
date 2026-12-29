@@ -213,6 +213,6 @@ A: Iterate through the comment collection, extract properties (author, text, dat
 
 ---
 
-**Last Updated:** 2025-11-25 → **Cập nhật lần cuối:** 2025-11-25  
-**Tested With:** Aspose.Words for Java 25.3 → **Kiểm thử với:** Aspose.Words for Java 25.3  
-**Author:** Aspose → **Tác giả:** Aspose  
+**Cập nhật lần cuối:** 2025-11-25 → **Cập nhật lần cuối:** 2025-11-25  
+**Kiểm tra với:** Aspose.Words for Java 25.3 → **Kiểm thử với:** Aspose.Words for Java 25.3  
+**Tác giả:** Aspose → **Tác giả:** Aspose  

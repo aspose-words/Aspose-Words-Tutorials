@@ -203,9 +203,9 @@ A: Engedélyezze a `Document.optimizeResources()`-t, újrahasználja a `Document
 
 ---
 
-**Last updated:** 2026-10-28  
-**Tested with:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-28  
+**Tesztelve:** Aspose.Words for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

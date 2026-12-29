@@ -342,6 +342,6 @@ Jawaban‑jawaban ini mencakup skenario paling umum saat bekerja dengan `Documen
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-01-01  
+**Diuji Dengan:** Aspose.Words for Java 24.12  
+**Penulis:** Aspose  

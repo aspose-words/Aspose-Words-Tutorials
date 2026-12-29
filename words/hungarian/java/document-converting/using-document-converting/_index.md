@@ -142,6 +142,6 @@ Betöltheti minden dokumentumot egy `Document` objektumba, és az `appendDocumen
 
 Igen, egyszerűen hívja meg a `doc.save("output.html")` metódust, és az Aspose.Words **save word as html** funkcióval megőrzi a stílusokat és képeket.
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-19  
+**Tesztelve:** Aspose.Words for Java 24.12  
+**Szerző:** Aspose  

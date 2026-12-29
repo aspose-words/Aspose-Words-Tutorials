@@ -133,6 +133,6 @@ Aspose.Words for Java kullanarak **Word belgelerinden altbilgileri kaldırma**, 
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-01-06  
+**Test Edilen Versiyon:** Aspose.Words for Java 24.12  
+**Yazar:** Aspose  

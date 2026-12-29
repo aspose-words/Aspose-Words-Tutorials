@@ -233,9 +233,9 @@ doc.Save(outputPath, opt);
 
 هل لديك أسئلة حول حالات حافة، الترخيص، أو دمج ذلك في خدمة ASP.NET Core؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
 
-**Last updated:** 2026-12-17  
-**Tested with:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
-**Author:** Aspose
+**آخر تحديث:** 2026-12-17  
+**تم الاختبار مع:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

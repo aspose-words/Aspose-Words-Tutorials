@@ -162,6 +162,6 @@ CHM（Compiled HTML Help）是用於說明文件的二進位容器，而 HTML �
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**最後更新：** 2026-02-09  
+**測試環境：** Aspose.Words 25.3 for Java  
+**作者：** Aspose

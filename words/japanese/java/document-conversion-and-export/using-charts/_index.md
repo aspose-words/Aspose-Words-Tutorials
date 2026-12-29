@@ -168,6 +168,6 @@ Aspose.Words for Java を使用した **縦棒グラフ** の作成方法を網�
 
 ---
 
-**Last Updated:** 2025-12-13  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**最終更新日:** 2025-12-13  
+**テスト環境:** Aspose.Words for Java 24.12 (latest)  
+**作者:** Aspose  

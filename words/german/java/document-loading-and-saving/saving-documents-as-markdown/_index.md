@@ -180,6 +180,6 @@ In diesem Leitfaden haben wir alles behandelt, was Sie benötigen, um **Word in 
 
 ---
 
-**Last Updated:** 2026-02-24  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-24  
+**Getestet mit:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

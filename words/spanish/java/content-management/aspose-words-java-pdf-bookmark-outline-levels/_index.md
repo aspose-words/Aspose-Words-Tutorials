@@ -247,9 +247,9 @@ R: Sí, puedes usar Aspose.PDF para Java para editar, agregar o eliminar marcado
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-10-02  
+**Probado con:** Aspose.Words 25.3 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

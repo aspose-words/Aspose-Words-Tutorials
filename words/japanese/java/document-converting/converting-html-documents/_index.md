@@ -97,6 +97,6 @@ A: 詳細は [documentation](https://reference.aspose.com/words/java/) をご覧
 
 ---
 
-**Last Updated:** 2025-12-16  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2025-12-16  
+**テスト環境:** Aspose.Words for Java 24.12  
+**作者:** Aspose  

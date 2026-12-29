@@ -233,6 +233,6 @@ Utilizzando **detect document format java** con Aspose.Words, ottieni un metodo 
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-02-22  
+**Testato con:** Aspose.Words for Java 24.12 (latest)  
+**Autore:** Aspose  

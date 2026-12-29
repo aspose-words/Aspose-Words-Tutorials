@@ -168,9 +168,9 @@ public class PdfUaGenerator {
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose  
+**آخر تحديث:** 2026-10-17  
+**تم الاختبار مع:** Aspose.Words for Java 24.11  
+**المؤلف:** Aspose  
 
 ```java
         // Step 2: Create PDF save options and enable PDF/UA compliance

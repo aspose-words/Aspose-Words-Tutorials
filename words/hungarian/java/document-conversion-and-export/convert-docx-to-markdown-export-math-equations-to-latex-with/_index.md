@@ -304,9 +304,9 @@ Van még kérdésed a **dokumentum mentéséről markdownként** vagy segítség
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-02  
+**Tesztelve:** Aspose.Words for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

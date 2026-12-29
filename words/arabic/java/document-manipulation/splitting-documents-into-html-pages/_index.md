@@ -181,6 +181,6 @@ private void saveTableOfContents(ArrayList<Topic> topics) throws Exception
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose
+**آخر تحديث:** 2026-01-06  
+**تم الاختبار مع:** Aspose.Words for Java 24.12 (latest)  
+**المؤلف:** Aspose

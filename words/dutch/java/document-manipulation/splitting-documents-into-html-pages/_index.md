@@ -182,6 +182,6 @@ In deze uitgebreide gids hebben we laten zien hoe je **Word naar HTML** kunt **c
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-01-06  
+**Getest met:** Aspose.Words for Java 24.12 (latest)  
+**Auteur:** Aspose  

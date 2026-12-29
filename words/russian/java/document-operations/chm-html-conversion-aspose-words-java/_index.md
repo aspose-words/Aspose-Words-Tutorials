@@ -164,6 +164,6 @@ doc.save("YOUR_OUTPUT_DIRECTORY/ExChmLoadOptions.OriginalFileName.html");
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-02-09  
+**Тестировано с:** Aspose.Words 25.3 for Java  
+**Автор:** Aspose

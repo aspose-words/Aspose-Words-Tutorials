@@ -219,6 +219,6 @@ public void documentTextDirection() throws Exception {
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2025-12-27  
+**Δοκιμή με:** Aspose.Words for Java 24.12  
+**Συγγραφέας:** Aspose  

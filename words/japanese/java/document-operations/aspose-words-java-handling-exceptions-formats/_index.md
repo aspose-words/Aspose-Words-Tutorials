@@ -245,6 +245,6 @@ A: はい。Words、PDF、Cells など、各ライブラリはそれぞれ専用
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-02-06  
+**テスト環境:** Aspose.Words 25.3 for Java  
+**作者:** Aspose  

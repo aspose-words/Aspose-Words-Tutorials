@@ -141,6 +141,6 @@ Aspose.Words for Java は広範な比較機能を提供していますが、具�
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words for Java latest stable release  
-**Author:** Aspose  
+**最終更新日:** 2026-01-01  
+**テスト環境:** Aspose.Words for Java latest stable release  
+**作者:** Aspose  

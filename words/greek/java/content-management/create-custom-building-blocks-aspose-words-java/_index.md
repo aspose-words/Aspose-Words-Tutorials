@@ -229,6 +229,6 @@ public class ManageBuildingBlocks {
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2025-12-10  
+**Δοκιμή με:** Aspose.Words for Java 25.3  
+**Συγγραφέας:** Aspose

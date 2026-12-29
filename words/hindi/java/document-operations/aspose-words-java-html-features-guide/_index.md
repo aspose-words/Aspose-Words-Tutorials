@@ -301,6 +301,6 @@ A: यदि आप एक साथ कई दस्तावेज़ लो�
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-06  
+**परीक्षित संस्करण:** Aspose.Words for Java 25.3  
+**लेखक:** Aspose  

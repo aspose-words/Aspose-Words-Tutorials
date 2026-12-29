@@ -134,6 +134,6 @@ Nous avons couvert tout ce qu’il faut savoir pour **supprimer les pieds de pag
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-01-06  
+**Testé avec :** Aspose.Words for Java 24.12  
+**Auteur :** Aspose  

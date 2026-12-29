@@ -205,9 +205,9 @@ Du vet nu hur du **save word as pdf** samtidigt som du säkerställer att PDF‑
 
 ---
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-17  
+**Testad med:** Aspose.Words for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -219,9 +219,9 @@ Pruébalo, ajusta las opciones, y haz que tus PDFs se vean exactamente como los 
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.12  
-**Author:** Aspose  
+**Última actualización:** 2026-10-07  
+**Probado con:** Aspose.Words for Java 23.12  
+**Autor:** Aspose  
 
 ```java
 LoadOptions loadOptions = new LoadOptions();

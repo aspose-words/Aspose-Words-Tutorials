@@ -235,9 +235,9 @@ doc.Save(outputPath, opt);
 
 對於邊緣案例、授權或將此整合至 ASP.NET Core 服務有任何疑問？請在下方留言，祝開發順利！
 
-**Last updated:** 2026-12-17  
-**Tested with:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-12-17  
+**測試環境：** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
+**作者：** Aspose
 
 ## 相關教學
 

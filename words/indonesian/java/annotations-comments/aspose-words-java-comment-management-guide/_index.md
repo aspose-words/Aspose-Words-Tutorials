@@ -203,6 +203,6 @@ J: Iterasi melalui koleksi komentar, ekstrak properti (penulis, teks, tanggal) d
 
 ---
 
-**Last Updated:** 2025-11-25  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2025-11-25  
+**Diuji Dengan:** Aspose.Words for Java 25.3  
+**Penulis:** Aspose  

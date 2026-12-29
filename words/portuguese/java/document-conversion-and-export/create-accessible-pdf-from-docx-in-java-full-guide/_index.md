@@ -274,9 +274,9 @@ A: Quando `PdfCompliance.PDF_UA_2` está definido, o Aspose.Words cria uma árvo
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Última atualização:** 2026-10-12  
+**Testado com:** Aspose.Words for Java 23.9  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

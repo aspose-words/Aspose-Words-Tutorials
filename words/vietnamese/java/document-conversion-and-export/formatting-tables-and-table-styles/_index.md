@@ -269,9 +269,9 @@ Bạn đã có một bộ công cụ hoàn chỉnh để **thay đổi viền** 
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-17  
+**Kiểm tra với:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

@@ -246,9 +246,9 @@ A: Ja, du kan använda Aspose.PDF för Java för att redigera, lägga till eller
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-02  
+**Testad med:** Aspose.Words 25.3 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

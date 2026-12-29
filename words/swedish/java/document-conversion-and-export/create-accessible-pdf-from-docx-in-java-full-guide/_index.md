@@ -272,9 +272,9 @@ A: När `PdfCompliance.PDF_UA_2` är satt, skapar Aspose.Words ett kompatibelt s
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-12  
+**Testad med:** Aspose.Words for Java 23.9  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

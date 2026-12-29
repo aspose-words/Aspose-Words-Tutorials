@@ -227,6 +227,6 @@ A: ห่อการเรียก Aspose.Words ด้วยบล็อก tr
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2025-12-10  
+**ทดสอบด้วย:** Aspose.Words for Java 25.3  
+**ผู้เขียน:** Aspose  

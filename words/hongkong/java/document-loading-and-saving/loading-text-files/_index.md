@@ -220,6 +220,6 @@ public void documentTextDirection() throws Exception {
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2025-12-27  
+**測試環境：** Aspose.Words for Java 24.12  
+**作者：** Aspose  

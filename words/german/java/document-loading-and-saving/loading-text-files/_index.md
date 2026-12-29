@@ -231,6 +231,6 @@ Sie verfügen nun über ein vollständiges Toolkit, um **txt‑Dateien zu laden*
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2025-12-27  
+**Getestet mit:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

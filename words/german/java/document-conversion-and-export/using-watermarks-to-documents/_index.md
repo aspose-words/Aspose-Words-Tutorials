@@ -148,6 +148,6 @@ A: Ja. Durchlaufen Sie `doc.getSections()` und fügen Sie das Wasserzeichen nur 
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-02-19  
+**Getestet mit:** Aspose.Words for Java 24.12 (latest)  
+**Autor:** Aspose

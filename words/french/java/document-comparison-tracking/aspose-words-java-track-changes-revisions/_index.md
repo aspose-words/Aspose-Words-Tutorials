@@ -265,9 +265,9 @@ Entamez dès aujourd’hui votre aventure avec Aspose.Words Java et exploitez to
 
 ---
 
-**Last Updated:** 2026-11-02  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-11-02  
+**Testé avec :** Aspose.Words 25.3 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

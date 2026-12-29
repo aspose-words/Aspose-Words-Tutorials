@@ -226,9 +226,9 @@ public class AccessiblePdfDemo {
 
 ---
 
-**Last updated:** 2026-12-11  
-**Tested with:** Aspose.Words for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-12-11  
+**Тестировано с:** Aspose.Words for Java 24.11  
+**Автор:** Aspose  
 
 ```java
 import com.aspose.words.*;

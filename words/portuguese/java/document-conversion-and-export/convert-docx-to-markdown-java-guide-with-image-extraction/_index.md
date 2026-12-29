@@ -252,9 +252,9 @@ Experimente, ajuste os nomes das pastas para combinar com a configuração do se
 
 ---
 
-**Last updated:** 2026-10-12  
-**Tested with:** Aspose.Words 23.12 (Java)  
-**Author:** Aspose
+**Última atualização:** 2026-10-12  
+**Testado com:** Aspose.Words 23.12 (Java)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

@@ -269,9 +269,9 @@ You now have a complete toolbox for **how to change borders** in table cells, ap
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-17  
+**Тестировано с:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

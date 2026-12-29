@@ -131,6 +131,6 @@ doc.save("Your Directory Path" + "RemoveContent.RemoveToc.doc");
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2026-01-06  
+**測試環境：** Aspose.Words for Java 24.12  
+**作者：** Aspose  

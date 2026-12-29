@@ -342,6 +342,6 @@ Deze antwoorden behandelen de meest voorkomende scenario's bij het werken met As
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-01-01  
+**Getest met:** Aspose.Words for Java 24.12  
+**Auteur:** Aspose  

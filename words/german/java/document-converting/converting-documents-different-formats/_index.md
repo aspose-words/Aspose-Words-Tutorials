@@ -127,6 +127,6 @@ Setzen Sie `HtmlSaveOptions` mit `ExportCssClassNames = true`, bevor Sie `save` 
 
 ---
 
-**Last Updated:** 2026-02-24  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-02-24  
+**Getestet mit:** Aspose.Words for Java 24.11  
+**Autor:** Aspose

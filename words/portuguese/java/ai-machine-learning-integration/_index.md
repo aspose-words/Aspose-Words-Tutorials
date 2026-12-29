@@ -169,9 +169,9 @@ A: Para a maioria dos casos de uso, modelos pré‑treinados funcionam bem. Se p
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2026-12-22  
+**Testado com:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  
 
 ```xml
 <dependency>

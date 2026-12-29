@@ -272,9 +272,9 @@ Artık **hücre kenarlıklarını değiştirme**, *ilk sütun stilini* uygulama 
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-17  
+**Test Edilen Versiyon:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

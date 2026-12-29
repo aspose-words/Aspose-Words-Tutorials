@@ -107,6 +107,6 @@ UTF‑8 텍스트 인식을 비활성화하려면 `RtfLoadOptions`를 구성할 
 
 ---
 
-**Last Updated:** 2025-12-20  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2025-12-20  
+**테스트 환경:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**작성자:** Aspose  

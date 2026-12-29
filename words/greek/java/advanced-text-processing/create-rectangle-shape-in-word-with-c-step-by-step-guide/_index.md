@@ -252,6 +252,6 @@ A: Τα αντικείμενα του Aspose.Words υλοποιούν το `IDis
 
 ---
 
-**Last Updated:** 2026-12-28  
-**Tested With:** Aspose.Words 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-28  
+**Δοκιμή με:** Aspose.Words 24.11 for .NET  
+**Συγγραφέας:** Aspose

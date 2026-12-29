@@ -209,6 +209,6 @@ Aspose.Words voor Java stelt Java‑ontwikkelaars in staat om **meerdere DOCX-be
 
 ---
 
-**Last Updated:** 2026-02-11  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-11  
+**Getest met:** Aspose.Words 24.12 for Java  
+**Auteur:** Aspose  

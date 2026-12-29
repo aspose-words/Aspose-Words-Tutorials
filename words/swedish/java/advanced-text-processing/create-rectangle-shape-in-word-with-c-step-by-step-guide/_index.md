@@ -250,6 +250,6 @@ Du vet nu hur du **save Word document .NET** samtidigt som du skapar en rektange
 
 ---
 
-**Last Updated:** 2026-12-28  
-**Tested With:** Aspose.Words 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-28  
+**Testad med:** Aspose.Words 24.11 for .NET  
+**Författare:** Aspose

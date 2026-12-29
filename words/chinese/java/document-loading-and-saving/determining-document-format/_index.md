@@ -231,6 +231,6 @@ A: 检测完成后，您可以调用 `Document.save` 并指定目标格式，对
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**最后更新：** 2026-02-22  
+**测试环境：** Aspose.Words for Java 24.12 (latest)  
+**作者：** Aspose  

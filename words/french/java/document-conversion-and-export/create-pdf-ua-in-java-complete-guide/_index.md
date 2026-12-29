@@ -170,9 +170,9 @@ Vous disposez maintenant d'un extrait complet et réutilisable qui vous permet d
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-10-17  
+**Testé avec :** Aspose.Words for Java 24.11  
+**Auteur :** Aspose  
 
 ```java
         // Step 2: Create PDF save options and enable PDF/UA compliance

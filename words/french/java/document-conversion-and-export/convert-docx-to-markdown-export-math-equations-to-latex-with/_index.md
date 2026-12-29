@@ -302,9 +302,9 @@ Vous avez d'autres questions sur **save document as markdown** ou besoin d'aide 
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-02  
+**Testé avec :** Aspose.Words for Java 24.12  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

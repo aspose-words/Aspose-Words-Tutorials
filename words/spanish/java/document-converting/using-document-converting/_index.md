@@ -142,6 +142,6 @@ Puede cargar cada documento en un objeto `Document` y usar el método `appendDoc
 
 Sí, simplemente llame a `doc.save("output.html")` y Aspose.Words **save word as html** mientras preserva los estilos y las imágenes.
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-02-19  
+**Probado con:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

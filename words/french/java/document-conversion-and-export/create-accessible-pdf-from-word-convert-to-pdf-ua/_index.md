@@ -287,9 +287,9 @@ Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez des
 
 ---
 
-**Last updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-07  
+**Testé avec :** Aspose.Words for Java 23.9  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

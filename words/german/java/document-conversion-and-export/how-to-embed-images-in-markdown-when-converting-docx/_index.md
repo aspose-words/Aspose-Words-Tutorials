@@ -272,9 +272,9 @@ A: Ja. Aspose.Words for Java ist plattformunabhängig und läuft überall dort, 
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested with:** Aspose.Words for Java 24.10  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-23  
+**Getestet mit:** Aspose.Words for Java 24.10  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

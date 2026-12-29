@@ -283,9 +283,9 @@ Cobalah mengubah `setExportFloatingShapesAsInlineTag(false)` untuk melihat peril
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-02  
+**Diuji Dengan:** Aspose.Words for Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

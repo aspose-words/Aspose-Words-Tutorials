@@ -258,6 +258,6 @@ A: Sau khi trích xuất, bạn có thể lưu `Document` dưới dạng DOCX, P
 **Q: Aspose.Words có hỗ trợ trích xuất nội dung từ các file lớn (hàng trăm MB) không?**  
 A: Có, nhưng nên sử dụng `LoadOptions` với `LoadFormat` và `MemoryOptimization` để giảm tiêu thụ bộ nhớ.
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words cho Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-01-01  
+**Kiểm tra với:** Aspose.Words cho Java 24.12  
+**Tác giả:** Aspose  

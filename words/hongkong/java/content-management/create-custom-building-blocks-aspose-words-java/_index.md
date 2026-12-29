@@ -230,6 +230,6 @@ A: 將 Aspose.Words 的呼叫包在 try‑catch 區塊中，記錄例外資訊�
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose
+**最後更新：** 2025-12-10  
+**測試環境：** Aspose.Words for Java 25.3  
+**作者：** Aspose

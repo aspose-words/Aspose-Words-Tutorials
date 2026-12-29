@@ -154,9 +154,9 @@ A: Loop door de directory met een `foreach`‑lus, laad elk bestand in een `Docu
 **Q: Is een licentie vereist voor productiegebruik?**  
 A: Een commerciële licentie is vereist voor productie‑implementaties; een gratis tijdelijke licentie is beschikbaar voor evaluatie.
 
-**Last updated:** 2026-10-12  
-**Tested with:** Aspose.Words 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-10-12  
+**Getest met:** Aspose.Words 24.11 for .NET  
+**Auteur:** Aspose  
 
 ```csharp
 using Aspose.Words;

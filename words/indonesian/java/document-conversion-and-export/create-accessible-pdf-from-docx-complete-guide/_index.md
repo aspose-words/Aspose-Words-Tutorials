@@ -212,9 +212,9 @@ Selamat coding, dan semoga semua PDF Anda sepenuhnya dapat diakses!
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Words 24.10 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-07  
+**Diuji Dengan:** Aspose.Words 24.10 for Java  
+**Penulis:** Aspose
 
 ```java
 LoadOptions loadOpts = new LoadOptions();

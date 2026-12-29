@@ -144,6 +144,6 @@ weight: 11
 
 ---
 
-**Last Updated:** 2025-11-26  
-**Tested With:** Aspose.Words for Java 24.11 (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2025-11-26  
+**Δοκιμή με:** Aspose.Words for Java 24.11 (latest)  
+**Συγγραφέας:** Aspose

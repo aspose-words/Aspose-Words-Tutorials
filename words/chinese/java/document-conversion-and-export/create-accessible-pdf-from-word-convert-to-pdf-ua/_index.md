@@ -285,9 +285,9 @@ A: 该库采用流式处理方式，典型的 8 GB RAM 服务器上可转换�
 
 ---
 
-**Last updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**最后更新：** 2026-10-07  
+**测试环境：** Aspose.Words for Java 23.9  
+**作者：** Aspose
 
 ## 相关教程
 

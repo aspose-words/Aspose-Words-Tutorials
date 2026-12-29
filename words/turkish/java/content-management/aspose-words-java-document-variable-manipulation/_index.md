@@ -235,9 +235,9 @@ A: Evet – değişken manipülasyonunu toplu işleme ve uygun bellek yönetimiy
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-10-02  
+**Test Edilen Versiyon:** Aspose.Words for Java 25.3  
+**Yazar:** Aspose  
 **Related Resources:** [Aspose.Words Java Referansı](https://reference.aspose.com/words/java/) | [Ücretsiz Deneme İndir](https://releases.aspose.com/words/java/)
 
 ## İlgili Öğreticiler

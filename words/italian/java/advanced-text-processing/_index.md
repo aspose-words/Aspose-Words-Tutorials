@@ -203,9 +203,9 @@ A: Abilita `Document.optimizeResources()`, riutilizza le istanze `DocumentBuilde
 
 ---
 
-**Last updated:** 2026-10-28  
-**Tested with:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-28  
+**Testato con:** Aspose.Words for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

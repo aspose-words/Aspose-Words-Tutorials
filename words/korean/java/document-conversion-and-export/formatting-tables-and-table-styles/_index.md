@@ -267,9 +267,9 @@ A: 공식 [Aspose.Words API 문서](https://reference.aspose.com/words/java/)에
 
 --- 
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-17  
+**테스트 환경:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

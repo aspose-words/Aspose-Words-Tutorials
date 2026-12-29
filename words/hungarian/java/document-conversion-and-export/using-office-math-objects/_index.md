@@ -130,6 +130,6 @@ A: A legújabb kiadást a hivatalos oldalról töltheti le: [Download Aspose.Wor
 
 ---
 
-**Last Updated:** 2025-12-15  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2025-12-15  
+**Tesztelve:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose  

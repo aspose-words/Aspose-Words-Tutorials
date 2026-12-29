@@ -239,6 +239,6 @@ A: सभी संसाधनों को सीधे ई‑मेल बॉ
 
 ---
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2025-12-19  
+**परीक्षित संस्करण:** Aspose.Words for Java 24.12  
+**लेखक:** Aspose  

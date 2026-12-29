@@ -342,6 +342,6 @@ Ezek a válaszok lefedik a leggyakoribb szituációkat az Aspose.Words for Java 
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-01-01  
+**Tesztelve:** Aspose.Words for Java 24.12  
+**Szerző:** Aspose  

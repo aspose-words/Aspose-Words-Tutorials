@@ -154,6 +154,6 @@ public void doNotSavePictureBullet() throws Exception {
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-22  
+**Test Edilen Versiyon:** Aspose.Words for Java 24.12  
+**Yazar:** Aspose  

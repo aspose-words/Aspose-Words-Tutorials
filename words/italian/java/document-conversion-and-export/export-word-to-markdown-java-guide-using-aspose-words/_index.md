@@ -281,9 +281,9 @@ Se hai incontrato qualche difficoltà o hai un caso d'uso che non abbiamo copert
 
 ---
 
-**Last Updated:** 2026-10-17  
+**Ultimo aggiornamento:** 2026-10-17  
 **Testato con:** Aspose.Words 24.12 per Java  
-**Author:** Aspose
+**Autore:** Aspose
 
 ## Tutorial correlati
 

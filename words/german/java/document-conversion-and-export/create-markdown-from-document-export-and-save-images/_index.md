@@ -302,9 +302,9 @@ Haben Sie weitere Fragen oder haben Sie einen Sonderfall entdeckt, den wir nicht
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Words 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-12  
+**Getestet mit:** Aspose.Words 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

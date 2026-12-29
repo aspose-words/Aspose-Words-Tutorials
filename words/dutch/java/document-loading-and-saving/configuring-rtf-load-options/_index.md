@@ -129,6 +129,6 @@ Je weet nu **hoe je RTF**‑documenten opslaat met Aspose.Words voor Java, hoe j
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words 24.11 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-22  
+**Getest met:** Aspose.Words 24.11 for Java  
+**Auteur:** Aspose  

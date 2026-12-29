@@ -261,9 +261,9 @@ A: Ja, eine kommerzielle Lizenz entfernt Evaluations‑Limits; eine kostenlose T
 
 [Bild 0](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAA...)
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words 24.12 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-17  
+**Getestet mit:** Aspose.Words 24.12 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

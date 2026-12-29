@@ -270,9 +270,9 @@ A: `PdfCompliance.PDF_UA_2` を設定すると、Aspose.Words は準拠した構
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**最終更新日:** 2026-10-12  
+**テスト環境:** Aspose.Words for Java 23.9  
+**作者:** Aspose
 
 ## Related Tutorials
 

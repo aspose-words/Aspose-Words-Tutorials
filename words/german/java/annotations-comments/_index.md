@@ -203,9 +203,9 @@ A: Verarbeiten Sie Kommentare in Batches, vermeiden Sie wiederholtes Laden des g
 
 ---
 
-**Last Updated:** 2026-11-15  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-11-15  
+**Getestet mit:** Aspose.Words for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

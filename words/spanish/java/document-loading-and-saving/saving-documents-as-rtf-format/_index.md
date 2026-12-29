@@ -108,6 +108,6 @@ Ahora dispone de un método completo y listo para producción para **convertir W
 
 ---
 
-**Last Updated:** 2025-12-24  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2025-12-24  
+**Probado con:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

@@ -232,6 +232,6 @@ Aspose.Words와 함께 **detect document format java**를 사용하면 워드 �
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-22  
+**테스트 환경:** Aspose.Words for Java 24.12 (latest)  
+**작성자:** Aspose  

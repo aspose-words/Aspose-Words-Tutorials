@@ -242,9 +242,9 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 
 ---
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.Words 24.9 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-12-05  
+**테스트 환경:** Aspose.Words 24.9 for .NET  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

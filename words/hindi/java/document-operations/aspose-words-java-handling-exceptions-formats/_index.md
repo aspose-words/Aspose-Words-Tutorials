@@ -246,6 +246,6 @@ A: हाँ, प्रत्येक Aspose लाइब्रेरी (Words
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-06  
+**परीक्षित संस्करण:** Aspose.Words 25.3 for Java  
+**लेखक:** Aspose  

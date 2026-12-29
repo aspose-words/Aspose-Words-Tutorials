@@ -235,9 +235,9 @@ Da qui puoi sperimentare ulteriori miglioramenti di accessibilità—incorporare
 
 Hai domande su casi particolari, licenze o sull'integrazione in un servizio ASP.NET Core? Lascia un commento qui sotto, e buona programmazione!
 
-**Last updated:** 2026-12-17  
-**Tested with:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-17  
+**Testato con:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

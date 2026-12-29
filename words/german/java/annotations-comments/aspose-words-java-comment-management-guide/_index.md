@@ -203,6 +203,6 @@ A: Durchlaufen Sie die Kommentar‑Sammlung, extrahieren Sie Eigenschaften (Auto
 
 ---
 
-**Last Updated:** 2025-11-25  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2025-11-25  
+**Getestet mit:** Aspose.Words for Java 25.3  
+**Autor:** Aspose  

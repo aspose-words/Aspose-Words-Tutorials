@@ -116,6 +116,6 @@ Bây giờ bạn đã có một hướng dẫn toàn diện, từ đầu đến 
 
 ---
 
-**Last Updated:** 2026-02-24  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Cập nhật lần cuối:** 2026-02-24  
+**Kiểm tra với:** Aspose.Words for Java 24.12 (latest at time of writing)  
 **Tác giả:** Aspose  

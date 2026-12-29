@@ -140,6 +140,6 @@ Jelajahi lebih lanjut tentang kemampuan Aspose.Words for Java di [API documentat
 
 ---
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2025-12-19  
+**Diuji Dengan:** Aspose.Words for Java 24.12 (latest)  
+**Penulis:** Aspose  

@@ -180,6 +180,6 @@ A: มี รุ่นทดลองฟรี 30‑วัน ที่สาม
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-01-06  
+**ทดสอบด้วย:** Aspose.Words for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose  

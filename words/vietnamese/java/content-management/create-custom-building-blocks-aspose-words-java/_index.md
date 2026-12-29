@@ -232,6 +232,6 @@ A: Bao bọc các lời gọi Aspose.Words trong khối try‑catch, ghi lại c
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-10  
+**Kiểm tra với:** Aspose.Words for Java 25.3  
+**Tác giả:** Aspose  

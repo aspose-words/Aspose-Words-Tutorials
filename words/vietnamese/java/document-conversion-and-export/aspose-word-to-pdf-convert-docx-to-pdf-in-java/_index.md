@@ -283,9 +283,9 @@ Thử nghiệm bật/tắt `setExportFloatingShapesAsInlineTag(false)` để xem
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-02  
+**Kiểm tra với:** Aspose.Words for Java 24.12  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

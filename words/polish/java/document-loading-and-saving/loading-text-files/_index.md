@@ -224,6 +224,6 @@ Masz teraz kompletny zestaw narzędzi do **load txt files**, **detect lists**, *
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2025-12-27  
+**Testowano z:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

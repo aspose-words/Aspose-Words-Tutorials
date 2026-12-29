@@ -251,9 +251,9 @@ Give it a spin, tweak the folder names to match your static‑site setup, and le
 
 ---
 
-**Last updated:** 2026-10-12  
-**Tested with:** Aspose.Words 23.12 (Java)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-12  
+**Getestet mit:** Aspose.Words 23.12 (Java)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

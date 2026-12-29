@@ -215,9 +215,9 @@ A: Xử lý tài liệu theo từng phần (ví dụ, mỗi chương) và sử d
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-07  
+**Kiểm tra với:** Aspose.Words 25.3 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

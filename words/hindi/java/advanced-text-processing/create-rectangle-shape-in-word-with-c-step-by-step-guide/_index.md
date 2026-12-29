@@ -241,6 +241,6 @@ Microsoft Word में *shadowed_rectangle.docx* खोलने पर पह
 
 ---
 
-**Last Updated:** 2026-12-28  
-**Tested With:** Aspose.Words 24.11 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-12-28  
+**परीक्षित संस्करण:** Aspose.Words 24.11 for .NET  
+**लेखक:** Aspose

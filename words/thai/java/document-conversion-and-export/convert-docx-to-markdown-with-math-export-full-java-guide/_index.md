@@ -249,9 +249,9 @@ A: แน่นอน. `ResourceSavingCallback` ให้คุณควบค�
 
 ---
 
-**Last Updated:** 2026-11-15  
-**Tested With:** Aspose.Words for Java 23.10  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-11-15  
+**ทดสอบด้วย:** Aspose.Words for Java 23.10  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

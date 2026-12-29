@@ -272,9 +272,9 @@ Prossimi passi? Prova a concatenare questa conversione con un generatore di siti
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested with:** Aspose.Words 23.12 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-12  
+**Testato con:** Aspose.Words 23.12 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

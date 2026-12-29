@@ -138,6 +138,6 @@ A: 它會自動保留大多數版面特徵。對於較為棘手的情況，可�
 
 ---
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**最後更新：** 2025-12-19  
+**測試環境：** Aspose.Words for Java 24.12 (latest)  
+**作者：** Aspose  

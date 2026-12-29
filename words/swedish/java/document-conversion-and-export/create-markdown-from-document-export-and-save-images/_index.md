@@ -302,9 +302,9 @@ Har du fler frågor eller upptäckt ett hörnfall vi inte täckte? Lämna en kom
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Words 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-12  
+**Testad med:** Aspose.Words 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -107,6 +107,6 @@ A: 能。使用包含密碼的 `LoadOptions` 物件載入文件，之後即可�
 
 ---
 
-**Last Updated:** 2025-12-24  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2025-12-24  
+**測試環境：** Aspose.Words for Java 24.12  
+**作者：** Aspose  

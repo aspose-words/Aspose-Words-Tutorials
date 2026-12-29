@@ -263,9 +263,9 @@ R: Use a API de streaming (`PdfSaveOptions.setUsePdfA1a(true)` e passe um `Outpu
 **P: O PDF gerado manterá toda a formatação original?**  
 R: Sim, Aspose.Words preserva fontes, tabelas, cabeçalhos/rodapés e estilos personalizados enquanto adiciona as tags de acessibilidade necessárias.
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-10-17  
+**Testado com:** Aspose.Words for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

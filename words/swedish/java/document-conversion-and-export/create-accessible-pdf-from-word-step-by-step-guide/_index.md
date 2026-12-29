@@ -237,9 +237,9 @@ Har du frågor om edge‑cases, licenser eller hur du integrerar detta i en ASP.
 
 ---
 
-**Last updated:** 2026-12-17  
-**Tested with:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-17  
+**Testad med:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

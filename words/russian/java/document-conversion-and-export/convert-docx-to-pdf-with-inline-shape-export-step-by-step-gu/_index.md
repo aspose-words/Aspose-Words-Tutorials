@@ -219,9 +219,9 @@ A: Включите `pdfOptions.setMemoryOptimization(true)` и рассмотр
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-10-07  
+**Тестировано с:** Aspose.Words for Java 23.12  
+**Автор:** Aspose  
 
 ```java
 LoadOptions loadOptions = new LoadOptions();

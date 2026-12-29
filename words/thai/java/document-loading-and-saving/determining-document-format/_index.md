@@ -232,6 +232,6 @@ A: หลังจากตรวจจับแล้ว คุณสามา�
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-22  
+**ทดสอบด้วย:** Aspose.Words for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose  

@@ -280,6 +280,6 @@ doc.updatePageLayout();
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**最後更新：** 2026-01-14  
+**測試環境：** Aspose.Words for Java 25.3  
+**作者：** Aspose  

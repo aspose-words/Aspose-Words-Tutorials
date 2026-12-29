@@ -300,6 +300,6 @@ A: The callback implementation should be thread‑safe if you plan to load docum
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-06  
+**Testad med:** Aspose.Words for Java 25.3  
+**Författare:** Aspose  

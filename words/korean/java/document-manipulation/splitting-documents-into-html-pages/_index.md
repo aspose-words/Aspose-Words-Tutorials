@@ -180,6 +180,6 @@ A: 예, Aspose 웹사이트에서 30일 무료 체험판을 받아 모든 기능
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-01-06  
+**테스트 환경:** Aspose.Words for Java 24.12 (latest)  
+**작성자:** Aspose  

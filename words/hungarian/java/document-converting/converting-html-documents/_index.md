@@ -98,6 +98,6 @@ Most már láttad, milyen egyszerű **convert HTML to DOCX** az Aspose.Words for
 
 ---
 
-**Last Updated:** 2025-12-16  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2025-12-16  
+**Tesztelve:** Aspose.Words for Java 24.12  
+**Szerző:** Aspose  

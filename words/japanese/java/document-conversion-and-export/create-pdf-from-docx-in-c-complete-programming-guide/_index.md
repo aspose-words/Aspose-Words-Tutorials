@@ -157,9 +157,9 @@ A: 本番デプロイには商用ライセンスが必要です。評価用の�
 
 ---
 
-**Last updated:** 2026-10-12  
-**Tested with:** Aspose.Words 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-10-12  
+**テスト環境:** Aspose.Words 24.11 for .NET  
+**作者:** Aspose  
 
 ```csharp
 using Aspose.Words;

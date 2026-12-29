@@ -213,9 +213,9 @@ class Program
 
 ---
 
-**Last Updated:** 2026-12-17  
-**Tested with:** Aspose.Words 23.12 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-12-17  
+**تم الاختبار مع:** Aspose.Words 23.12 for .NET  
+**المؤلف:** Aspose  
 
 ## الأسئلة المتكررة
 

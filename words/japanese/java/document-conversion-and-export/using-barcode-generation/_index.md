@@ -103,6 +103,6 @@ doc.save("WorkingWithBarcodeGenerator.GenerateACustomBarCodeImage.pdf");
 
 包括的なドキュメントとコード例は、[Aspose.Words for Java API reference](https://reference.aspose.com/words/java/) をご覧ください。
 
-**Last Updated:** 2025-12-11  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**最終更新日:** 2025-12-11  
+**テスト環境:** Aspose.Words for Java 24.12 (latest)  
+**作者:** Aspose  

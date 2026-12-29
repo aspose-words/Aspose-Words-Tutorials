@@ -251,6 +251,6 @@ Agora você sabe como **salvar documento Word .NET** enquanto cria uma forma ret
 
 ---
 
-**Last Updated:** 2026-12-28  
-**Tested With:** Aspose.Words 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-12-28  
+**Testado com:** Aspose.Words 24.11 for .NET  
+**Autor:** Aspose

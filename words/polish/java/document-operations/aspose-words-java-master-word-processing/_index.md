@@ -183,6 +183,6 @@ Masz teraz solidne podstawy do **how to load word** dokumentów przy użyciu Asp
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-02-06  
+**Testowano z:** Aspose.Words for Java 25.3  
+**Autor:** Aspose

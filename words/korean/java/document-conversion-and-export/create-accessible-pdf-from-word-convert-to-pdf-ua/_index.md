@@ -285,9 +285,9 @@ Happy coding, and feel free to leave a comment if you run into any edge cases!
 
 ---
 
-**Last updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-07  
+**테스트 환경:** Aspose.Words for Java 23.9  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

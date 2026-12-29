@@ -280,9 +280,9 @@ Chúc lập trình vui vẻ, và hy vọng tài liệu của bạn luôn di đ�
 
 ---
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-05  
+**Kiểm tra với:** Aspose.Words 24.12 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

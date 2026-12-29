@@ -234,6 +234,6 @@ Most már rendelkezik egy teljes eszköztárral a **saving page as jpeg**, képe
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2025-12-27  
+**Tesztelve:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose  

@@ -233,6 +233,6 @@ Anda kini memiliki kotak alat lengkap untuk **saving page as jpeg**, mengekstrak
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2025-12-27  
+**Diuji Dengan:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose  

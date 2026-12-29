@@ -238,9 +238,9 @@ doc.Save(outputPath, opt);
 
 Des questions sur des cas particuliers, la licence, ou l’intégration de cela dans un service ASP.NET Core ? Laissez un commentaire ci‑dessous, et bon codage !
 
-**Last updated:** 2026-12-17  
-**Tested with:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-12-17  
+**Testé avec :** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

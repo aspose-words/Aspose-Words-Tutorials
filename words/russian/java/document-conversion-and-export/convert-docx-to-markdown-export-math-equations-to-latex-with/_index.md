@@ -302,9 +302,9 @@ java -cp ".:aspose-words-24.9.jar" MarkdownMathExport input.docx output.md
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-02  
+**Тестировано с:** Aspose.Words for Java 24.12  
+**Автор:** Aspose
 
 ## Связанные руководства
 

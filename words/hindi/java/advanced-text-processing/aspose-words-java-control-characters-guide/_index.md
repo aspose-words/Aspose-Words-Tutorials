@@ -290,9 +290,9 @@ A: अधिक स्निपेट्स के लिए Aspose.Words दस
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-12-22  
+**परीक्षित संस्करण:** Aspose.Words 25.3 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

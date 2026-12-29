@@ -158,9 +158,9 @@ A: Igen, kereskedelmi licenc szükséges a termelési környezetekhez; ingyenes 
 
 ---
 
-**Last updated:** 2026-10-12  
-**Tested with:** Aspose.Words 24.11 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-10-12  
+**Tesztelve:** Aspose.Words 24.11 for .NET  
+**Szerző:** Aspose  
 
 ```csharp
 using Aspose.Words;

@@ -169,9 +169,9 @@ A: För de flesta användningsfall fungerar förtränade modeller bra. Om du beh
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-12-22  
+**Testad med:** Aspose.Words for Java 24.12  
+**Författare:** Aspose  
 
 ```xml
 <dependency>

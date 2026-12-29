@@ -213,9 +213,9 @@ Viel Spaß beim Coden, und mögen all Ihre PDFs vollständig barrierefrei sein!
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Words 24.10 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-07  
+**Getestet mit:** Aspose.Words 24.10 for Java  
+**Autor:** Aspose
 
 ```java
 LoadOptions loadOpts = new LoadOptions();

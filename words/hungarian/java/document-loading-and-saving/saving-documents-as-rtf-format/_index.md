@@ -109,6 +109,6 @@ Most már rendelkezik egy teljes, termelés‑kész módszerrel a **Word RTF‑b
 
 ---
 
-**Last Updated:** 2025-12-24  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2025-12-24  
+**Tesztelve:** Aspose.Words for Java 24.12  
+**Szerző:** Aspose  

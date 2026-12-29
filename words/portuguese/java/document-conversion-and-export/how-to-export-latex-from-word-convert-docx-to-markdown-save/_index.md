@@ -304,9 +304,9 @@ A: Não nativamente; PDFs não entendem LaTeX. Você teria que renderizar as equ
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-10-23  
+**Testado com:** Aspose.Words 24.12 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

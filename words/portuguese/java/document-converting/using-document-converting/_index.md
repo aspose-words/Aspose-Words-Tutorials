@@ -137,6 +137,6 @@ Você pode carregar cada documento em um objeto `Document` e usar o método `app
 ### Q5: Posso converter um DOCX diretamente para HTML sem etapas intermediárias?
 Sim, basta chamar `doc.save("output.html")` e o Aspose.Words **save word as html** preservando estilos e imagens.
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2026-02-19  
+**Testado com:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

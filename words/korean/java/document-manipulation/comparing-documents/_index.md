@@ -142,6 +142,6 @@ Aspose.Words for Java에 대한 추가 자료와 심층 문서는 [Aspose.Words 
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words for Java latest stable release  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-01-01  
+**테스트 환경:** Aspose.Words for Java latest stable release  
+**작성자:** Aspose  

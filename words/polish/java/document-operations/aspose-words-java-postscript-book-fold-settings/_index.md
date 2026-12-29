@@ -213,6 +213,6 @@ A: Skorzystaj z dokumentacji Aspose.Words oraz forów społecznościowych, gdzie
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-02-06  
+**Testowano z:** Aspose.Words 25.3 for Java  
+**Autor:** Aspose  

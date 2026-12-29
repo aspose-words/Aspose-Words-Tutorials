@@ -171,6 +171,6 @@ public class ConvertRTFToDOCX {
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-02-14  
+**Тестировано с:** Aspose.Words 25.3 for Java  
+**Автор:** Aspose

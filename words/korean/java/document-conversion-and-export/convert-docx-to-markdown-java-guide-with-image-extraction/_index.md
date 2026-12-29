@@ -249,9 +249,9 @@ A: 20.12 이후 모든 버전이 마크다운 내보내기와 `IResourceSavingCa
 
 ---
 
-**Last updated:** 2026-10-12  
-**Tested with:** Aspose.Words 23.12 (Java)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-12  
+**테스트 환경:** Aspose.Words 23.12 (Java)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

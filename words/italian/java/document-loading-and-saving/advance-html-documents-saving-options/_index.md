@@ -237,6 +237,6 @@ A: Gli stessi concetti esistono nell'API .NET, sebbene i nomi dei metodi possano
 **Q: Quale opzione dovrei scegliere per un HTML adatto alle email?**  
 A: Usare `SaveFormat.MHTML` con `exportCidUrlsForMhtmlResources` per incorporare tutte le risorse direttamente nel corpo dell'email.
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2025-12-19  
+**Testato con:** Aspose.Words for Java 24.12  
+**Autore:** Aspose  

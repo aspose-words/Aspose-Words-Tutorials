@@ -226,9 +226,9 @@ Bon codage, et profitez de la création de PDFs réellement inclusifs !
 
 ---
 
-**Last updated:** 2026-12-11  
-**Tested with:** Aspose.Words for Java 24.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-12-11  
+**Testé avec :** Aspose.Words for Java 24.11  
+**Auteur :** Aspose  
 
 ```java
 import com.aspose.words.*;

@@ -251,9 +251,9 @@ A: 단일 `PdfSaveOptions` 인스턴스를 재사용하고, 저장 전에 `docum
 **Q: 생성된 PDF가 실제로 PDF/UA‑2 준수인가요?**  
 A: `PdfCompliance.PDF_UA_2`를 설정하면 Aspose.Words가 준수 구조 트리와 이미지 태그를 생성합니다; Acrobat의 *Full Check*를 최종 확인하면 준수를 확인할 수 있습니다.
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-12  
+**테스트 환경:** Aspose.Words for Java 23.9  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 - [Aspose Words 완전 Java 가이드로 Docx를 PDF로 저장](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)

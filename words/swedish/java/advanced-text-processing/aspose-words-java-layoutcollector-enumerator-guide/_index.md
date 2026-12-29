@@ -287,6 +287,6 @@ Genom att behärska **starta om sidnumrering**, `LayoutCollector` och `LayoutEnu
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-01-14  
+**Testad med:** Aspose.Words for Java 25.3  
+**Författare:** Aspose  

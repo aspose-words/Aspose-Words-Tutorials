@@ -131,6 +131,6 @@ Aspose.Words for Java を使用して **Word ドキュメントからフッタ�
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2026-01-06  
+**テスト環境:** Aspose.Words for Java 24.12  
+**作者:** Aspose  

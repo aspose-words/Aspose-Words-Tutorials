@@ -164,6 +164,6 @@ Bezoek de [aankooppagina van Aspose](https://purchase.aspose.com/buy) voor licen
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-02-09  
+**Getest met:** Aspose.Words 25.3 for Java  
+**Auteur:** Aspose

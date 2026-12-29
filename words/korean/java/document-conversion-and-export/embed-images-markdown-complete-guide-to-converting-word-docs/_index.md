@@ -258,9 +258,9 @@ A: 예, 상용 라이선스를 구매하면 평가 제한이 해제됩니다; �
 
 [이미지 0](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAA...)
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words 24.12 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-17  
+**테스트 환경:** Aspose.Words 24.12 for .NET  
+**작성자:** Aspose
 
 ## Related Tutorials
 

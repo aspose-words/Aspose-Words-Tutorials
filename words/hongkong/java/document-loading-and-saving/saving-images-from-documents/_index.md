@@ -231,6 +231,6 @@ private static class HandlePageSavingCallback implements IPageSavingCallback {
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2025-12-27  
+**測試環境：** Aspose.Words for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  

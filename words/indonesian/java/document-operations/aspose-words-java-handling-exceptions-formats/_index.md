@@ -246,6 +246,6 @@ A: Ya, setiap perpustakaan Aspose (Words, PDF, Cells, dll.) memerlukan file lise
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-06  
+**Diuji Dengan:** Aspose.Words 25.3 for Java  
+**Penulis:** Aspose  

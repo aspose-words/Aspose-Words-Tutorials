@@ -252,6 +252,6 @@ Ora sai come **salvare un documento Word .NET** creando una forma rettangolare, 
 
 ---
 
-**Last Updated:** 2026-12-28  
-**Tested With:** Aspose.Words 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-28  
+**Testato con:** Aspose.Words 24.11 for .NET  
+**Autore:** Aspose

@@ -238,9 +238,9 @@ Tem dúvidas sobre casos extremos, licenciamento ou integração em um serviço 
 
 ---
 
-**Last updated:** 2026-12-17  
-**Tested with:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-12-17  
+**Testado com:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

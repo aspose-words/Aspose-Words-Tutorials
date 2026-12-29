@@ -203,9 +203,9 @@ A: Elabora i commenti in batch, evita di caricare ripetutamente l'intero documen
 
 ---
 
-**Last Updated:** 2026-11-15  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-11-15  
+**Testato con:** Aspose.Words for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

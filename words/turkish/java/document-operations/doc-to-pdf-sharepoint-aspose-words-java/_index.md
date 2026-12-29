@@ -209,6 +209,6 @@ C: PDF'in meta verilerinde görünen anahtar‑değer çiftlerini eklemek için 
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-02-14  
+**Test Edilen Versiyon:** Aspose.Words 25.3 for Java  
+**Yazar:** Aspose

@@ -247,9 +247,9 @@ A: Да, вы можете использовать Aspose.PDF for Java для �
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-02  
+**Тестировано с:** Aspose.Words 25.3 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

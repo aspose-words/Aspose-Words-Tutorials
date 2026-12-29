@@ -171,6 +171,6 @@ Quando lavori con documenti di grandi dimensioni, considera questi consigli per 
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-02-14  
+**Testato con:** Aspose.Words 25.3 for Java  
+**Autore:** Aspose

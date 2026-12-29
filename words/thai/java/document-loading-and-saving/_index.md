@@ -144,6 +144,6 @@ Aspose.Words for Java ทำให้การ **บันทึกภาพจ�
 **Q:** มีวิธีง่าย ๆ เพื่อ **load docx java** ไฟล์ที่มีแมโครหรือไม่?  
 **A:** มี — ตั้งค่า `LoadOptions.setLoadFormat(LoadFormat.DOCX)` และเปิดใช้งาน `LoadOptions.setPassword()` หากไฟล์ถูกป้องกัน
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2025-12-19  
+**ทดสอบด้วย:** Aspose.Words for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose

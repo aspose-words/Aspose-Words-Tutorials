@@ -280,9 +280,9 @@ Nếu bạn gặp bất kỳ vấn đề nào hoặc có trường hợp sử d�
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-17  
+**Kiểm tra với:** Aspose.Words 24.12 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

@@ -252,9 +252,9 @@ Probeer het, pas de mapnamen aan op jouw static‑site‑opzet, en laat de markd
 
 ---
 
-**Last updated:** 2026-10-12  
-**Tested with:** Aspose.Words 23.12 (Java)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-12  
+**Getest met:** Aspose.Words 23.12 (Java)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

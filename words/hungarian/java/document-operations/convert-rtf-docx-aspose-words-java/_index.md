@@ -174,6 +174,6 @@ Nagy dokumentumokkal dolgozva vegye figyelembe ezeket a tippeket a teljesítmén
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-02-14  
+**Tesztelve:** Aspose.Words 25.3 for Java  
+**Szerző:** Aspose

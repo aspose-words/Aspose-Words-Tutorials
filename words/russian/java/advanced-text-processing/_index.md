@@ -203,9 +203,9 @@ for (String file : files) {
 
 ---
 
-**Last updated:** 2026-10-28  
-**Tested with:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-28  
+**Тестировано с:** Aspose.Words for Java 24.11  
+**Автор:** Aspose
 
 ## Связанные руководства
 

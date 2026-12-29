@@ -130,6 +130,6 @@ A: Anda dapat mengunduh rilis terbaru dari situs resmi: [Download Aspose.Words f
 
 ---
 
-**Last Updated:** 2025-12-15  
-**Tested With:** Aspose.Words untuk Java 24.12 (terbaru pada saat penulisan)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2025-12-15  
+**Diuji Dengan:** Aspose.Words untuk Java 24.12 (terbaru pada saat penulisan)  
+**Penulis:** Aspose  

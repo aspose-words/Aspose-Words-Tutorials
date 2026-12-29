@@ -97,6 +97,6 @@ A: 您可以參考 [documentation](https://reference.aspose.com/words/java/) 取
 
 ---
 
-**Last Updated:** 2025-12-16  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2025-12-16  
+**測試環境：** Aspose.Words for Java 24.12  
+**作者：** Aspose  

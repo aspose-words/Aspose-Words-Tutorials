@@ -147,6 +147,6 @@ A: 예. `doc.getSections()` 를 순회하면서 원하는 섹션에만 워터마
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-02-19  
+**테스트 환경:** Aspose.Words for Java 24.12 (latest)  
+**작성자:** Aspose

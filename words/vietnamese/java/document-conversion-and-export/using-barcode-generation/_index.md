@@ -105,6 +105,6 @@ Có, Aspose.Words cho Java yêu cầu một giấy phép hợp lệ cho việc s
 
 ---
 
-**Last Updated:** 2025-12-11  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-11  
+**Kiểm tra với:** Aspose.Words for Java 24.12 (latest)  
+**Tác giả:** Aspose  

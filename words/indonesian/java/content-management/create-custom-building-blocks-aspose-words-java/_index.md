@@ -233,6 +233,6 @@ A: Bungkus panggilan Aspose.Words dalam blok try‑catch, catat detail pengecual
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2025-12-10  
+**Diuji Dengan:** Aspose.Words for Java 25.3  
+**Penulis:** Aspose  

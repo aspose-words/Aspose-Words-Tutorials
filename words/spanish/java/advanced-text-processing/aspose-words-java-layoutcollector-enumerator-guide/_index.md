@@ -308,6 +308,6 @@ Al dominar **reiniciar la numeración de páginas**, `LayoutCollector` y `Layout
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Última actualización:** 2026-01-14  
+**Probado con:** Aspose.Words for Java 25.3  
+**Autor:** Aspose  

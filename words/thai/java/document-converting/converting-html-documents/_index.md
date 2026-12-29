@@ -97,6 +97,6 @@ A: คุณสามารถสำรวจเพิ่มเติมได�
 
 ---
 
-**Last Updated:** 2025-12-16  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2025-12-16  
+**ทดสอบด้วย:** Aspose.Words for Java 24.12  
+**ผู้เขียน:** Aspose  

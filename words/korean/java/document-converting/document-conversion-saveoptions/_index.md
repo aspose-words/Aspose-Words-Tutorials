@@ -150,6 +150,6 @@ Aspose.Words는 대부분의 서식을 자동으로 보존하지만, 항상 대�
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-19  
+**테스트 환경:** Aspose.Words 24.12 for Java  
+**작성자:** Aspose  

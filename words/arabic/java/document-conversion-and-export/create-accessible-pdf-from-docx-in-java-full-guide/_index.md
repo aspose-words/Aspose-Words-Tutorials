@@ -273,9 +273,9 @@ A: When `PdfCompliance.PDF_UA_2` is set, Aspose.Words creates a compliant struct
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-12  
+**تم الاختبار مع:** Aspose.Words for Java 23.9  
+**المؤلف:** Aspose
 
 ## Related Tutorials
 

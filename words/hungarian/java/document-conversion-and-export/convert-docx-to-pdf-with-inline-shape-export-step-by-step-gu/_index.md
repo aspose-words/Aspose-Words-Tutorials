@@ -219,9 +219,9 @@ Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a PDF‑ek pontosan
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-10-07  
+**Tesztelve:** Aspose.Words for Java 23.12  
+**Szerző:** Aspose  
 
 ```java
 LoadOptions loadOptions = new LoadOptions();

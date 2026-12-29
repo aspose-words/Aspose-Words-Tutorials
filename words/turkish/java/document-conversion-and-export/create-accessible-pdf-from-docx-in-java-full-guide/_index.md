@@ -256,9 +256,9 @@ Sonraki adımda, özel yazı tipleriyle **save word as pdf** keşfetmek ya da **
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-12  
+**Test Edilen Versiyon:** Aspose.Words for Java 23.9  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

@@ -189,6 +189,6 @@ Aby poprawić jakość obrazu, włącz interpolację obrazów, ustawiając `setI
 
 ---
 
-**Last Updated:** 2025-12-24  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2025-12-24  
+**Testowano z:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

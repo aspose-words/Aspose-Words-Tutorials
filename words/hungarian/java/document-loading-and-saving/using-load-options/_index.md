@@ -240,6 +240,6 @@ V: Teljesen – engedélyezd a `loadOptions.setConvertMetafilesToPng(true)`-val.
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2025-12-27  
+**Tesztelve:** Aspose.Words for Java 24.11  
+**Szerző:** Aspose  

@@ -313,9 +313,9 @@ A: Aspose.Words for Java supports Java 8 through Java 17, including all LTS 
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested with:** Aspose.Words for Java 25.3  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-28  
+**Getestet mit:** Aspose.Words for Java 25.3  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

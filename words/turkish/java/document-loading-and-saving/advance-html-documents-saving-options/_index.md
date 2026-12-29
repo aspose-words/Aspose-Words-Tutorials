@@ -238,6 +238,6 @@ C: Aynı kavramlar .NET API'sinde de mevcuttur, ancak metod isimleri biraz farkl
 **S: E‑posta dostu HTML için hangi seçeneği tercih etmeliyim?**  
 C: Tüm kaynakları doğrudan e‑posta gövdesine gömmek için `SaveFormat.MHTML` ve `exportCidUrlsForMhtmlResources` kullanın.
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2025-12-19  
+**Test Edilen Versiyon:** Aspose.Words for Java 24.12  
+**Yazar:** Aspose  

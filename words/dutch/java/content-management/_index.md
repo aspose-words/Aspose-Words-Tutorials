@@ -163,9 +163,9 @@ A: Laad elk document, pas stijlen, kop‑ en voetteksten en pagina‑instellinge
 **V: Heb ik een betaalde licentie nodig voor productiegebruik?**  
 A: Een tijdelijke licentie is voldoende voor evaluatie, maar een volledige commerciële licentie is vereist voor productie‑implementaties.
 
-**Last updated:** 2026-10-28  
-**Tested with:** Aspose.Words for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-28  
+**Getest met:** Aspose.Words for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

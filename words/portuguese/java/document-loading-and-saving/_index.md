@@ -173,6 +173,6 @@ As configurações de documentos são a chave para entregar documentos adaptados
 **Q:** Existe um método simples para **load docx java** arquivos que contêm macros?  
 **A:** Sim — defina `LoadOptions.setLoadFormat(LoadFormat.DOCX)` e habilite `LoadOptions.setPassword()` se o arquivo estiver protegido.
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose
+**Última atualização:** 2025-12-19  
+**Testado com:** Aspose.Words for Java 24.12 (latest)  
+**Autor:** Aspose

@@ -263,9 +263,9 @@ A: Sử dụng API streaming (`PdfSaveOptions.setUsePdfA1a(true)` và truyền m
 **Q: PDF được tạo sẽ giữ nguyên mọi định dạng gốc không?**  
 A: Có, Aspose.Words giữ nguyên phông chữ, bảng, đầu/trang chân, và kiểu tùy chỉnh trong khi thêm các thẻ truy cập cần thiết.  
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-17  
+**Kiểm tra với:** Aspose.Words for Java 24.11  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

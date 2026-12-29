@@ -239,9 +239,9 @@ Có câu hỏi nào về các trường hợp đặc biệt, giấy phép, hoặ
 
 ---
 
-**Last updated:** 2026-12-17  
-**Tested with:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-17  
+**Kiểm tra với:** Aspose.Words 24.11 for .NET, Aspose.PDF 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

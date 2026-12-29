@@ -248,9 +248,9 @@ doc.save(getArtifactsDir() + "BookmarksOutlineLevelCollection.BookmarkLevels.pdf
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-02  
+**Δοκιμή με:** Aspose.Words 25.3 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά μαθήματα
 

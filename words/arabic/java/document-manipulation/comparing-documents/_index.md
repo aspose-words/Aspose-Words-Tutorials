@@ -142,6 +142,6 @@ builderA.getDocument().compare(builderB.getDocument(), "author", new Date(), com
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Words for Java latest stable release  
-**Author:** Aspose
+**آخر تحديث:** 2026-01-01  
+**تم الاختبار مع:** Aspose.Words for Java latest stable release  
+**المؤلف:** Aspose

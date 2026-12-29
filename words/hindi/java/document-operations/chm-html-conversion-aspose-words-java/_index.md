@@ -169,6 +169,6 @@ CHM (Compiled HTML Help) फ़ाइलें हेल्प डॉक्य�
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-02-09  
+**परीक्षित संस्करण:** Aspose.Words 25.3 for Java  
+**लेखक:** Aspose

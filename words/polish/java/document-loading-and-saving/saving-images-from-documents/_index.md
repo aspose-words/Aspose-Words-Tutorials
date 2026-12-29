@@ -233,6 +233,6 @@ Masz teraz kompletny zestaw narzędzi do **saving page as jpeg**, wyodrębniania
 
 ---
 
-**Last Updated:** 2025-12-27  
+**Ostatnia aktualizacja:** 2025-12-27  
 **Testowane z:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Autor:** Aspose  

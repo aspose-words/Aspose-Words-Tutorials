@@ -217,6 +217,6 @@ Sử dụng `PdfSaveOptions.setCustomProperties()` để thêm các cặp khóa�
 
 ---
 
-**Last Updated:** **Cập nhật lần cuối:** 2026-02-14  
-**Tested With:** **Kiểm tra với:** Aspose.Words 25.3 for Java  
-**Author:** **Tác giả:** Aspose
+**Cập nhật lần cuối:** **Cập nhật lần cuối:** 2026-02-14  
+**Kiểm tra với:** **Kiểm tra với:** Aspose.Words 25.3 for Java  
+**Tác giả:** **Tác giả:** Aspose

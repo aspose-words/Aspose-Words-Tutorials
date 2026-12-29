@@ -233,6 +233,6 @@ A: After detection, you can call `Document.save` with the desired output format 
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-22  
+**Test Edilen Versiyon:** Aspose.Words for Java 24.12 (latest)  
+**Yazar:** Aspose  

@@ -204,9 +204,9 @@ Most már tudja, hogyan **convert docx to pdf**, **export word to pdf**, és **s
 
 ---
 
-**Last Updated:** 2026-12-17  
-**Tested with:** Aspose.Words 23.12 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-12-17  
+**Tesztelve:** Aspose.Words 23.12 for .NET  
+**Szerző:** Aspose  
 
 ## Gyakran ismételt kérdések
 

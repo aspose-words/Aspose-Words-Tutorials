@@ -266,9 +266,9 @@ Bằng cách làm theo các bước trên, bạn đã biết cách **tạo hình
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Words for Java 24.12, Aspose.BarCode for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-23  
+**Kiểm tra với:** Aspose.Words for Java 24.12, Aspose.BarCode for Java 24.12  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

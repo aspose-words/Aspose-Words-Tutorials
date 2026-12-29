@@ -232,6 +232,6 @@ A: После определения вы можете вызвать `Document.
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-02-22  
+**Тестировано с:** Aspose.Words for Java 24.12 (latest)  
+**Автор:** Aspose  

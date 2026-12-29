@@ -263,9 +263,9 @@ public class RevisionHandler {
 
 ---
 
-**Last Updated:** 2026-11-02  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-11-02  
+**Δοκιμή με:** Aspose.Words 25.3 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά μαθήματα
 

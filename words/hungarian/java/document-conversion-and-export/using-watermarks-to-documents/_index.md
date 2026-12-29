@@ -148,6 +148,6 @@ Válasz: Igen. Iteráljon a `doc.getSections()`-en, és csak a kívánt szakaszo
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-02-19  
+**Tesztelve:** Aspose.Words for Java 24.12 (latest)  
+**Szerző:** Aspose

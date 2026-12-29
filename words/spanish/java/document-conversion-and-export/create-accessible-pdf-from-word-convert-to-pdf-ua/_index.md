@@ -263,9 +263,9 @@ Los siguientes pasos que podría explorar incluyen agregar **etiquetas de docume
 
 ¡Feliz codificación, y siéntase libre de dejar un comentario si encuentra algún caso extremo!
 
-**Last updated:** 2026-10-07  
-**Tested with:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Última actualización:** 2026-10-07  
+**Probado con:** Aspose.Words for Java 23.9  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

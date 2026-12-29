@@ -231,6 +231,6 @@ A: Wrap Aspose.Words calls in try‑catch blocks, log the exception details, and
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2025-12-10  
+**परीक्षित संस्करण:** Aspose.Words for Java 25.3  
+**लेखक:** Aspose  

@@ -217,9 +217,9 @@ A: Verarbeiten Sie das Dokument in Abschnitten (z. B. pro Kapitel) und nutzen 
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-07  
+**Getestet mit:** Aspose.Words 25.3 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -198,6 +198,6 @@ A: Yes, Aspose.Words for Java supports SmartArt shapes, allowing you to work wit
 
 ---
 
-**Last Updated:** 2025-12-14  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2025-12-14  
+**ทดสอบด้วย:** Aspose.Words for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose  

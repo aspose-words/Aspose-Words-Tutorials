@@ -166,6 +166,6 @@ Besök [Asposes köpsida](https://purchase.aspose.com/buy) för licensalternativ
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-02-09  
+**Testad med:** Aspose.Words 25.3 for Java  
+**Författare:** Aspose

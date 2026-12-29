@@ -126,6 +126,6 @@ Aspose.Words for Java는 DOCX, PDF, HTML 등 다양한 문서 형식을 지원�
 
 ---
 
-**Last Updated:** 2026-02-24  
-**Tested With:** Aspose.Words for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-02-24  
+**테스트 환경:** Aspose.Words for Java 24.11  
+**작성자:** Aspose

@@ -132,6 +132,6 @@ Kami telah membahas semua yang Anda perlukan untuk **menghapus footer dari Word*
 
 ---
 
-**Last Updated:** 2026-01-06  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-01-06  
+**Diuji Dengan:** Aspose.Words for Java 24.12  
+**Penulis:** Aspose

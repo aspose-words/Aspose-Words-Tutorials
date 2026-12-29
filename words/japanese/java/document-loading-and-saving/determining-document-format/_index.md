@@ -237,6 +237,6 @@ A: 検出後に `Document.save` を使用して、サポート対象の任意の
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**最終更新日:** 2026-02-22  
+**テスト環境:** Aspose.Words for Java 24.12 (latest)  
+**作者:** Aspose  

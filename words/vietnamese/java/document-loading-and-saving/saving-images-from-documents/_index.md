@@ -233,6 +233,6 @@ Bạn đã có một bộ công cụ hoàn chỉnh để **save page as jpeg**, 
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-27  
+**Kiểm tra với:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose  

@@ -378,6 +378,6 @@ A: Có, cần giấy phép thương mại cho các triển khai sản xuất; c�
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-10  
+**Kiểm tra với:** Aspose.Words for Java 24.12  
+**Tác giả:** Aspose  

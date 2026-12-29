@@ -397,6 +397,6 @@ A: Apply a TableStyle via the `Table.setStyleIdentifier` method or use the built
 **Q: จำเป็นต้องมีใบอนุญาตสำหรับการใช้งานเชิงพาณิชย์หรือไม่?**  
 A: Yes, a commercial license is required for production deployments; a free trial is available for evaluation.
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2025-12-10  
+**ทดสอบด้วย:** Aspose.Words for Java 24.12  
+**ผู้เขียน:** Aspose  

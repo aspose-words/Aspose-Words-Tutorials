@@ -233,6 +233,6 @@ Aspose.Words के साथ **detect document format java** का उपय�
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-22  
+**परीक्षित संस्करण:** Aspose.Words for Java 24.12 (latest)  
+**लेखक:** Aspose  

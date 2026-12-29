@@ -217,6 +217,6 @@ Aspose.Words 是一個強大的函式庫，用於在 Java 應用程式中建立�
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-02-06  
+**測試環境：** Aspose.Words 25.3 for Java  
+**作者：** Aspose  

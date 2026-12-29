@@ -233,6 +233,6 @@ Nyní máte kompletní sadu nástrojů pro **ukládání stránky jako jpeg**, e
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2025-12-27  
+**Testováno s:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

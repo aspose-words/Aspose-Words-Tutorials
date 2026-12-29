@@ -170,6 +170,6 @@ We hebben alles behandeld wat je nodig hebt om **create column chart** visualisa
 
 ---
 
-**Last Updated:** 2025-12-13  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2025-12-13  
+**Getest met:** Aspose.Words for Java 24.12 (latest)  
+**Auteur:** Aspose  

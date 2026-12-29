@@ -200,6 +200,6 @@ A: Igen, az Aspose.Words for Java támogatja a SmartArt alakzatokat, lehetővé 
 
 ---
 
-**Last Updated:** 2025-12-14  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2025-12-14  
+**Tesztelve:** Aspose.Words for Java 24.12 (latest)  
+**Szerző:** Aspose  

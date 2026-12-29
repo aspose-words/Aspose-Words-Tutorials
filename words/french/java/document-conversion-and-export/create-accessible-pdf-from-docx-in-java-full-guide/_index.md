@@ -275,9 +275,9 @@ A : Lorsque `PdfCompliance.PDF_UA_2` est défini, Aspose.Words crée un arbre de
 
 ---
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-12  
+**Testé avec :** Aspose.Words for Java 23.9  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

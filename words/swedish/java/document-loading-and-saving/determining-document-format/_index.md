@@ -232,6 +232,6 @@ Genom att använda **detect document format java** med Aspose.Words får du ett 
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-22  
+**Testad med:** Aspose.Words for Java 24.12 (latest)  
+**Författare:** Aspose  

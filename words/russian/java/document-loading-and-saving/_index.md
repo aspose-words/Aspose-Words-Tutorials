@@ -137,6 +137,6 @@ Aspose.Words for Java упрощает **save images from Word** докумен�
 **Q:** Существует ли простой способ **load docx java** файлов, содержащих макросы?  
 **A:** Да — установите `LoadOptions.setLoadFormat(LoadFormat.DOCX)` и включите `LoadOptions.setPassword()`, если файл защищён.
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.Words for Java 24.12 (latest)  
-**Author:** Aspose
+**Последнее обновление:** 2025-12-19  
+**Тестировано с:** Aspose.Words for Java 24.12 (latest)  
+**Автор:** Aspose

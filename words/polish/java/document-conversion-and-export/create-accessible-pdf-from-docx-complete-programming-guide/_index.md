@@ -214,9 +214,9 @@ You now know how to **convert docx to pdf**, **export word to pdf**, and **save 
 
 ---
 
-**Last Updated:** 2026-12-17  
-**Tested with:** Aspose.Words 23.12 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-12-17  
+**Testowano z:** Aspose.Words 23.12 for .NET  
+**Autor:** Aspose  
 
 ## Najczęściej zadawane pytania
 

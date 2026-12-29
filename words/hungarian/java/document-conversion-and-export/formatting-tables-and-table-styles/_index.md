@@ -271,9 +271,9 @@ Most már rendelkezik egy teljes eszköztárral a **cellaszegélyek módosítás
 
 ---
 
-**Last Updated:** 2026-10-17  
-**Tested With:** Aspose.Words for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-17  
+**Tesztelve:** Aspose.Words for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

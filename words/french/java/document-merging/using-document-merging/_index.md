@@ -209,6 +209,6 @@ Aspose.Words pour Java donne aux développeurs Java la capacité de **fusionner 
 
 ---
 
-**Last Updated:** 2026-02-11  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-11  
+**Testé avec :** Aspose.Words 24.12 for Java  
+**Auteur :** Aspose  

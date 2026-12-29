@@ -275,9 +275,9 @@ Kami telah menunjukkan cara **create custom AI model** dengan Aspose.Words, meng
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Words for Java 23.9  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-22  
+**Diuji Dengan:** Aspose.Words for Java 23.9  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

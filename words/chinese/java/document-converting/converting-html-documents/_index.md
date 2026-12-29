@@ -97,6 +97,6 @@ doc.save("Output.docx");
 
 ---
 
-**Last Updated:** 2025-12-16  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**最后更新：** 2025-12-16  
+**测试环境：** Aspose.Words for Java 24.12  
+**作者：** Aspose  

@@ -326,6 +326,6 @@ A: `LayoutCollector` มีให้ใช้ตั้งแต่รุ่น�
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-01-14  
+**ทดสอบด้วย:** Aspose.Words for Java 25.3  
+**ผู้เขียน:** Aspose  

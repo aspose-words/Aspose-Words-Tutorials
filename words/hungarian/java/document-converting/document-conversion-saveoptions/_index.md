@@ -154,6 +154,6 @@ Most már megtanulta, hogyan **create epub from docx** az Aspose.Words for Java 
 
 ---
 
-**Last Updated:** 2026-02-19  
-**Tested With:** Aspose.Words 24.12 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-19  
+**Tesztelve:** Aspose.Words 24.12 for Java  
+**Szerző:** Aspose  

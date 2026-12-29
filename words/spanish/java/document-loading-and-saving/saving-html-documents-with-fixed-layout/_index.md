@@ -105,6 +105,6 @@ Ahora sabe **cómo guardar html** documentos con un diseño fijo usando Aspose.W
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2025-12-27  
+**Probado con:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

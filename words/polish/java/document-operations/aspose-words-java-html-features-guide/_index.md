@@ -301,6 +301,6 @@ A: Implementacja callbacku powinna być bezpieczna wątkowo, jeśli planujesz r�
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Words for Java 25.3  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-02-06  
+**Testowano z:** Aspose.Words for Java 25.3  
+**Autor:** Aspose  

@@ -215,6 +215,6 @@ Você agora tem um conjunto completo de ferramentas para **carregar arquivos txt
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2025-12-27  
+**Testado com:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

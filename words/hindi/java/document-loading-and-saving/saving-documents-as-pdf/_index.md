@@ -189,6 +189,6 @@ doc.save("output.pdf", saveOptions);
 
 ---
 
-**Last Updated:** 2025-12-24  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2025-12-24  
+**परीक्षित संस्करण:** Aspose.Words for Java 24.12  
+**लेखक:** Aspose  

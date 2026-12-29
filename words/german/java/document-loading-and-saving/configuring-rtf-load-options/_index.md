@@ -129,6 +129,6 @@ Sie wissen jetzt **wie man RTF**‑Dokumente mit Aspose.Words für Java speicher
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.Words 24.11 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-22  
+**Getestet mit:** Aspose.Words 24.11 for Java  
+**Autor:** Aspose  

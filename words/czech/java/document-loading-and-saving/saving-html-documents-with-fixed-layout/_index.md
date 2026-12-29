@@ -105,6 +105,6 @@ Nyní víte **jak uložit html** dokumenty s pevnou rozlohou pomocí Aspose.Word
 
 ---
 
-**Last Updated:** 2025-12-27  
-**Tested With:** Aspose.Words for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2025-12-27  
+**Testováno s:** Aspose.Words for Java 24.12  
+**Autor:** Aspose  

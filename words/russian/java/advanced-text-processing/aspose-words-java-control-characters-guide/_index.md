@@ -287,9 +287,9 @@ builder.write("Text at end of column 1." + ControlChar.COLUMN_BREAK + "Text at b
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.Words 25.3 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-12-22  
+**Тестировано с:** Aspose.Words 25.3 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 
