@@ -1,0 +1,7 @@
+Title: How to create a blank Word document and manipulate shapes with Java
+Slug: how-to-create-a-blank-word-document-and-manipulate-shapes-wi
+Category: images-shapes
+ProcessedDate: 2026-12-31T22:25:03.557735
+SourceRepo: AI Search API
+Keywords: create blank word document, how to hide shapes, how to group shapes
+PRNumber: 1268
