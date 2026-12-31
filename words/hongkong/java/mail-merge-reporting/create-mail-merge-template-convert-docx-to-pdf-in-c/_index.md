@@ -215,6 +215,48 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 將上述步驟整合起來，以下是一個最小化的 `Program.cs`，示範從範本建立到批次 PDF 產生的完整工作流程：
 
+```csharp
+using System;
+using System.IO;
+using LowCode.Converter;
+using LowCode.MailMerger;
+
+class Program
+{
+    static void Main()
+    {
+        // 1️⃣ Paths – adjust once
+        string baseDir = @"YOUR_DIRECTORY";
+        string template = Path.Combine(baseDir, "Template.docx");
+        string data = Path.Combine(baseDir, "Data.csv");
+        string merged = Path.Combine(baseDir, "MergedResult.docx");
+        string mergedPdf = Path.Combine(baseDir, "MergedResult.pdf");
+
+        // 2️⃣ Mail merge
+        try
+        {
+            MailMerger.merge(template, data, merged);
+            Console.WriteLine($"✅ Merged DOCX at {merged}");
+        }
+        catch (Exception ex)
+        {
+            Console.Error.WriteLine($"❌ Merge failed: {ex.Message}");
+        }
+
+        // 3️⃣ Convert to PDF
+        try
+        {
+            Converter.convert(merged, mergedPdf);
+            Console.WriteLine($"✅ Final PDF ready at {mergedPdf}");
+        }
+        catch (ConversionException ex)
+        {
+            Console.Error.WriteLine($"❌ PDF conversion failed: {ex.Message}");
+        }
+    }
+}
+```
+
 ## 相關教學
 
 - [建立可存取的 PDF – PDF/UA 合規步驟指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

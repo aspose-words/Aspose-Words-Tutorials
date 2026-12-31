@@ -215,6 +215,48 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 全体の流れを示す最小限の `Program.cs` を以下に示します。テンプレート作成からバッチ PDF 生成までを網羅しています：
 
+```csharp
+using System;
+using System.IO;
+using LowCode.Converter;
+using LowCode.MailMerger;
+
+class Program
+{
+    static void Main()
+    {
+        // 1️⃣ Paths – adjust once
+        string baseDir = @"YOUR_DIRECTORY";
+        string template = Path.Combine(baseDir, "Template.docx");
+        string data = Path.Combine(baseDir, "Data.csv");
+        string merged = Path.Combine(baseDir, "MergedResult.docx");
+        string mergedPdf = Path.Combine(baseDir, "MergedResult.pdf");
+
+        // 2️⃣ Mail merge
+        try
+        {
+            MailMerger.merge(template, data, merged);
+            Console.WriteLine($"✅ Merged DOCX at {merged}");
+        }
+        catch (Exception ex)
+        {
+            Console.Error.WriteLine($"❌ Merge failed: {ex.Message}");
+        }
+
+        // 3️⃣ Convert to PDF
+        try
+        {
+            Converter.convert(merged, mergedPdf);
+            Console.WriteLine($"✅ Final PDF ready at {mergedPdf}");
+        }
+        catch (ConversionException ex)
+        {
+            Console.Error.WriteLine($"❌ PDF conversion failed: {ex.Message}");
+        }
+    }
+}
+```
+
 ## 関連チュートリアル
 
 - [アクセシブル PDF の作成 – PDF/UA コンプライアンス向けステップバイステップガイド](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
