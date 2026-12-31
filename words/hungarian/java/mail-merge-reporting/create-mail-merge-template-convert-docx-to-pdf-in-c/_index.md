@@ -241,6 +241,23 @@ class Program
             MailMerger.merge(template, data, merged);
             Console.WriteLine($"✅ Merged DOCX at {merged}");
         }
+        catch (Exception ex)
+        {
+            Console.Error.WriteLine($"❌ Merge failed: {ex.Message}");
+        }
+
+        // 3️⃣ Convert to PDF
+        try
+        {
+            Converter.convert(merged, mergedPdf);
+            Console.WriteLine($"✅ Final PDF ready at {mergedPdf}");
+        }
+        catch (ConversionException ex)
+        {
+            Console.Error.WriteLine($"❌ PDF conversion failed: {ex.Message}");
+        }
+    }
+}
 ```
 
 ## Kapcsolódó útmutatók

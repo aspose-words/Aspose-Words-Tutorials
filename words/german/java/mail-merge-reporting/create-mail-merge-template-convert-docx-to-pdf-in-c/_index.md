@@ -219,6 +219,48 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 Alles zusammengefügt, hier ein minimales `Program.cs`, das den gesamten Workflow von der Vorlagenerstellung bis zur Stapel‑PDF‑Generierung demonstriert:
 
+```csharp
+using System;
+using System.IO;
+using LowCode.Converter;
+using LowCode.MailMerger;
+
+class Program
+{
+    static void Main()
+    {
+        // 1️⃣ Paths – adjust once
+        string baseDir = @"YOUR_DIRECTORY";
+        string template = Path.Combine(baseDir, "Template.docx");
+        string data = Path.Combine(baseDir, "Data.csv");
+        string merged = Path.Combine(baseDir, "MergedResult.docx");
+        string mergedPdf = Path.Combine(baseDir, "MergedResult.pdf");
+
+        // 2️⃣ Mail merge
+        try
+        {
+            MailMerger.merge(template, data, merged);
+            Console.WriteLine($"✅ Merged DOCX at {merged}");
+        }
+        catch (Exception ex)
+        {
+            Console.Error.WriteLine($"❌ Merge failed: {ex.Message}");
+        }
+
+        // 3️⃣ Convert to PDF
+        try
+        {
+            Converter.convert(merged, mergedPdf);
+            Console.WriteLine($"✅ Final PDF ready at {mergedPdf}");
+        }
+        catch (ConversionException ex)
+        {
+            Console.Error.WriteLine($"❌ PDF conversion failed: {ex.Message}");
+        }
+    }
+}
+```
+
 ## Verwandte Tutorials
 
 - [Barrierefreies PDF erstellen – Schritt‑für‑Schritt‑Anleitung für PDF/UA‑Konformität](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
