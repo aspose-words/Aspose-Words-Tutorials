@@ -223,6 +223,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [สร้างเอกสาร Word พร้อมส่วนหัวและส่วนท้ายโดยใช้ Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [สร้างเอกสาร Word พร้อมตารางโดยใช้ Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [สร้างเอกสาร Word ใหม่](/words/th/net/add-content-using-documentbuilder/create-new-document/)
+- [สร้างเอกสาร Word พร้อมส่วนหัวและส่วนท้ายโดยใช้ Aspose.Words](/words/th/net/header-footer-formatting/create-header-footer/)
+- [สร้างเอกสาร Word พร้อมตารางโดยใช้ Aspose.Words](/words/th/net/add-content-using-document-builder/build-table/)

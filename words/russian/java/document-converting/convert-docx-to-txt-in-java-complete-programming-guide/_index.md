@@ -255,5 +255,5 @@ Happy coding!
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как создать файл простого текста с помощью Aspose.Words для Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Как конвертировать DOCX в PNG в Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Как создать файл простого текста с помощью Aspose.Words для Java](/words/ru/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Как конвертировать DOCX в PNG в Java – Aspose.Words](/words/ru/java/document-converting/converting-documents-images/)

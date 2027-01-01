@@ -224,6 +224,6 @@ Hãy tự do thử nghiệm các loại SDT khác nhau, cài đặt khóa, và k
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Create New Word Document](/words/vi/net/add-content-using-documentbuilder/create-new-document/)
+- [Insert Text Input Form Field In Word Document](/words/vi/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Create Word Document with Aspose.Words for .NET](/words/vi/net/add-content-using-documentbuilder/insert-paragraph/)

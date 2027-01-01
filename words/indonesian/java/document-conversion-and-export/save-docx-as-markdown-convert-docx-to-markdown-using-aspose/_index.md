@@ -206,5 +206,5 @@ Jika semuanya terhubung dengan benar, Anda akan melihat pesan konfirmasi dan fil
 
 ## Tutorial Terkait
 
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/id/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/id/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

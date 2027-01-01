@@ -233,6 +233,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [إنشاء مستند Word مع الترويسة والتذييل باستخدام Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/add-content-using-document-builder/insert-paragraph/)
+- [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/ar/net/add-content-using-document-builder/build-table/)
+- [إنشاء مستند Word مع الترويسة والتذييل باستخدام Aspose.Words](/words/ar/net/header-footer-formatting/create-header-footer/)

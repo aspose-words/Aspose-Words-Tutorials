@@ -305,6 +305,6 @@ Redo för nästa steg? Prova att lägga till egna språktaggar, experimentera me
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [How to save document as pdf with Aspose.Words for Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/sv/java/document-converting/using-document-converting/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/sv/java/)

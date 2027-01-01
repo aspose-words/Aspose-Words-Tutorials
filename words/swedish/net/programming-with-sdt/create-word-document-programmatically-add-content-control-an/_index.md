@@ -224,6 +224,6 @@ Känn dig fri att experimentera med olika taggtyper, styling och data‑bindning
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Create New Word Document](/words/sv/net/add-content-using-documentbuilder/create-new-document/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/sv/net/header-footer-formatting/create-header-footer/)
+- [Create a Word Document with Table Using Aspose.Words](/words/sv/net/add-content-using-document-builder/build-table/)

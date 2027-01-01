@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: C# में Aspose.Words के साथ किसी आकार पर छाया प्रभाव लागू करें। सीखें
   कि कैसे आकार में छाया जोड़ें, छाया की पारदर्शिता बदलें, और जल्दी से छाया का रंग
   सेट करें।
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

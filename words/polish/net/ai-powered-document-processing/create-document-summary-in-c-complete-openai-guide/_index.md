@@ -297,6 +297,6 @@ W katalogu `SummaryOutput` znajdziesz:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz dokument jako TXT – Kompletny przewodnik C# do konwersji DOCX na zwykły tekst](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Zapisz dokument jako Txt – Eksportuj równania Word do LaTeX w C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Zapisz dokument jako TXT – Kompletny przewodnik C# do konwersji DOCX na zwykły tekst](/words/pl/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Zapisz dokument jako Txt – Eksportuj równania Word do LaTeX w C#](/words/pl/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Utwórz nowy dokument Word](/words/pl/net/add-content-using-documentbuilder/create-new-document/)

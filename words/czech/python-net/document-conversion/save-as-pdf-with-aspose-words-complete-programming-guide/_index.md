@@ -248,6 +248,6 @@ Spuštěním skriptu vzniknou tři soubory:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat LaTeX z Wordu: převod DOCX na Markdown a uložení jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Jak uložit dokument jako PDF pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Uložení docx jako PDF pomocí Aspose.Words – Kompletní průvodce pro C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Jak exportovat LaTeX z Wordu: převod DOCX na Markdown a uložení jako PDF](/words/cs/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Jak uložit dokument jako PDF pomocí Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Uložení docx jako PDF pomocí Aspose.Words – Kompletní průvodce pro C#](/words/cs/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

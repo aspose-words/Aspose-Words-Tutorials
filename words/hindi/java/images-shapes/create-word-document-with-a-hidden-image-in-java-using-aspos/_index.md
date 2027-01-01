@@ -172,6 +172,6 @@ Word शब्दावली में, चित्र और ड्रॉइ�
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Aspose.Words का उपयोग करके वर्ड दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [वर्ड दस्तावेज़ में फ्लोटिंग इमेज डालें](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
-- [जावा में वर्ड दस्तावेज़ बनाएं – शैडो इफ़ेक्ट के साथ आयताकार आकार जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words का उपयोग करके वर्ड दस्तावेज़ में इनलाइन इमेज डालें](/words/hi/net/add-content-using-document-builder/insert-inline-image/)
+- [वर्ड दस्तावेज़ में फ्लोटिंग इमेज डालें](/words/hi/net/add-content-using-documentbuilder/insert-floating-image/)
+- [जावा में वर्ड दस्तावेज़ बनाएं – शैडो इफ़ेक्ट के साथ आयताकार आकार जोड़ें](/words/hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

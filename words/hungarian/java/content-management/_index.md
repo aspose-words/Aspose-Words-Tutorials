@@ -163,5 +163,5 @@ A: Az ideiglenes licenc elegendő értékeléshez, de a termelési környezethez
 ## Kapcsolódó oktatóanyagok
 
 - [Aspose Words Java PDF könyvjelző vázlat szintek](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Üres Word dokumentum létrehozása Java-ban az Aspose Words használatával](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Üres Word dokumentum létrehozása Java-ban az Aspose Words használatával
 - [hiperhivatkozások kinyerése Word Java – Mesteri hiperhivatkozás-kezelés az Aspose.Words-szal](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

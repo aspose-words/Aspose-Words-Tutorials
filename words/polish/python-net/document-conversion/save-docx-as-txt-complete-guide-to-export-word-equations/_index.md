@@ -236,4 +236,4 @@ Masz pytania dotyczące szczególnych przypadków lub potrzebujesz pomocy przy i
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Zapisz dokument jako TXT – Kompletny przewodnik C# do konwersji DOCX na czysty tekst](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Zapisz dokument jako TXT – Kompletny przewodnik C# do konwersji DOCX na czysty tekst](/words/pl/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

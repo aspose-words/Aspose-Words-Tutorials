@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: تعيين نص العنصر النائب في عنصر تحكم محتوى Word باستخدام C#. تعلّم كيفية
   إنشاء علامة مخصصة، وإدراج عنصر تحكم نص عادي، وإضافة العنصر النائب إلى العلامة باستخدام
   Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -227,6 +227,6 @@ namespace WordPlaceholderDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word برمجيًا – إضافة عنصر تحكم محتوى وعنصر نائب](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [إنشاء مستند Word برمجيًا – إضافة عنصر تحكم محتوى وعنصر نائب](/words/ar/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [تعيين نص العنصر النائب في Aspose.Words – دليل C# كامل](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [إنشاء مستند Word جديد وإدراج عنصر تحكم محتوى في C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [إنشاء مستند Word جديد وإدراج عنصر تحكم محتوى في C#](/words/ar/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

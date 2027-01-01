@@ -263,5 +263,5 @@ Probieren Sie es aus, passen Sie den Logger an und lassen Sie Ihre Anwendungen l
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erfassung von Schriftart‑Substitutions‑Warnungen in Java mit Aspose.Words – Vollständige Anleitung](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Verwendung von Dokument‑Optionen und -Einstellungen in Aspose.Words für Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Erfassung von Schriftart‑Substitutions‑Warnungen in Java mit Aspose.Words – Vollständige Anleitung](/words/de/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Verwendung von Dokument‑Optionen und -Einstellungen in Aspose.Words für Java](/words/de/java/document-manipulation/using-document-options-and-settings/)

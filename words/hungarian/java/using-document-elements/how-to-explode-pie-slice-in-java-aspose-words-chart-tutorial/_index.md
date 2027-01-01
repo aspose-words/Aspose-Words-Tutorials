@@ -239,6 +239,6 @@ public class PieChartDemo {
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java segítségével](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hogyan töltsünk be Word dokumentumokat az Aspose.Words Java-val: Átfogó útmutató](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Hogyan hozzunk létre űrlapmezőket és adjunk tartalmat a DocumentBuilderrel az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java segítségével](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Hogyan töltsünk be Word dokumentumokat az Aspose.Words Java-val: Átfogó útmutató](/words/hu/java/document-operations/aspose-words-java-master-word-processing/)
+- [Hogyan hozzunk létre űrlapmezőket és adjunk tartalmat a DocumentBuilderrel az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)

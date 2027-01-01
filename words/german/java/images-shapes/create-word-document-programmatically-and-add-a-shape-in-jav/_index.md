@@ -203,6 +203,6 @@ Viel Spaß beim Programmieren und beim Automatisieren Ihrer Word‑Dokumente!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält komplette funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein leeres Word‑Dokument mit Aspose.Words für Java erstellt](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-- [Wie man eine Form in einem Word‑Dokument mit Java ausblendet](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Word‑Dokument mit Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Wie man ein leeres Word‑Dokument mit Aspose.Words für Java erstellt](/words/de/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Wie man eine Form in einem Word‑Dokument mit Java ausblendet](/words/de/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Word‑Dokument mit Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

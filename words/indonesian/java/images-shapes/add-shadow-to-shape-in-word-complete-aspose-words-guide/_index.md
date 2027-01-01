@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Tambahkan bayangan ke bentuk di Word menggunakan Aspose.Words. Pelajari
   cara mengubah warna bayangan di Word, mengatur offset, blur, dan opasitas hanya
   dalam beberapa baris.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

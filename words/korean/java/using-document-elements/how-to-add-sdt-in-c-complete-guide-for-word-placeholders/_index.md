@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Aspose.Words를 사용하여 SDT를 빠르게 추가하는 방법. 워드 플레이스홀더를 만들고 .docx 파일에 일반 텍스트
   컨트롤을 삽입하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ Happy coding, and feel free to experiment with different SDT types to suit your 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words for Java에서 DocumentBuilder를 사용하여 폼 필드를 만들고 콘텐츠 추가하는 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java를 사용하여 읽기 전용 문서에서 편집 가능한 범위 만들기](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Aspose.Words for Java로 Word 북마크 추가 – 삽입, 업데이트, 삭제](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Aspose.Words for Java에서 DocumentBuilder를 사용하여 폼 필드를 만들고 콘텐츠 추가하는 방법](/words/ko/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java를 사용하여 읽기 전용 문서에서 편집 가능한 범위 만들기](/words/ko/java/security-protection/editable-ranges-aspose-words-java/)
+- [Aspose.Words for Java로 Word 북마크 추가 – 삽입, 업데이트, 삭제](/words/ko/java/content-management/aspose-words-java-manage-bookmarks/)

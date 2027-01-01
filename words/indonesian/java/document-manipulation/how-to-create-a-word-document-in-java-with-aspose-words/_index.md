@@ -238,6 +238,6 @@ Dengan menguasai blok bangunan ini Anda dapat mengotomatiskan hampir semua alur 
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Optimalkan Konversi Dokumen ke Teks dengan Aspose.Words Java: Menguasai Efisiensi dan Kinerja](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
-- [Sisipkan Formulir Input Teks dalam Dokumen Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Optimalkan Konversi Dokumen ke Teks dengan Aspose.Words Java: Menguasai Efisiensi dan Kinerja](/words/id/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
+- [Sisipkan Formulir Input Teks dalam Dokumen Word](/words/id/net/add-content-using-documentbuilder/insert-text-input-form-field/)

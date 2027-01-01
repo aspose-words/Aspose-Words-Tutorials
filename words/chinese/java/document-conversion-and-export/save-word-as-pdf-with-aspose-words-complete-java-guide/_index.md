@@ -241,6 +241,6 @@ public class PdfFloatingShapeTagDemo {
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源均附有完整可运行的代码示例和逐步说明。
 
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/zh/java/document-converting/using-document-converting/)
+- [How to save document as pdf with Aspose.Words for Java](/words/zh/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Convert Word to PDF with Aspose.Words for Java](/words/zh/java/document-converting/exporting-documents-to-pdf/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: C#'ta DocumentBuilder kullanarak şekil ekleyin ve bir DOCX dosyasında
   gruplanmış şekiller oluşturun. Tam kodlu bu adım adım Aspose.Words rehberini izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -250,6 +250,6 @@ Artık **DocumentBuilder kullanarak şekil ekleme** konusunda, C# ile bir Word b
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımları keşfedebilirsiniz.
 
-- [Aspose.Words DocumentBuilder ile C#'ta şekil ekleme ve birden çok şekli gruplama](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Aspose.Words for .NET ile Word Belgesine Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words for .NET ile DocumentBuilder Kullanarak İçerik Ekleme](/words/english/net/add-content-using-document-builder/)
+- [Aspose.Words DocumentBuilder ile C#'ta şekil ekleme ve birden çok şekli gruplama](/words/tr/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Aspose.Words for .NET ile Word Belgesine Grup Şekli Oluşturma](/words/tr/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET ile DocumentBuilder Kullanarak İçerik Ekleme](/words/tr/net/add-content-using-document-builder/)

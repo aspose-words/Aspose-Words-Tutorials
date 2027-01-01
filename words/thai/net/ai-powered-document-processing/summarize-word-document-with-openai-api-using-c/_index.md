@@ -254,5 +254,5 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณเอง
 
-- [วิธีสรุปเอกสาร Word ด้วยผู้ให้บริการ AI ใน C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-- [สรุปเอกสาร Word ใน C# – คู่มือขั้นตอนโดยใช้ AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [วิธีสรุปเอกสาร Word ด้วยผู้ให้บริการ AI ใน C#](/words/th/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [สรุปเอกสาร Word ใน C# – คู่มือขั้นตอนโดยใช้ AI](/words/th/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

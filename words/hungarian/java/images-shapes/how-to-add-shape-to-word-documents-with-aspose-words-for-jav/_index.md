@@ -220,6 +220,6 @@ Boldog kódolást, és élvezze a programozott Word-manipuláció nyújtotta rug
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API-funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Word dokumentum programozott létrehozása, alakzat hozzáadása és elrejtése Java-ban az Aspose.Words használatával](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [Hogyan rejtsünk el alakzatot Word dokumentumban Java használatával](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Üres .docx Word dokumentum létrehozása és rejtett téglalap alakzat hozzáadása az Aspose.Words segítségével](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Word dokumentum programozott létrehozása, alakzat hozzáadása és elrejtése Java-ban az Aspose.Words használatával](/words/hu/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Hogyan rejtsünk el alakzatot Word dokumentumban Java használatával](/words/hu/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- Üres .docx Word dokumentum létrehozása és rejtett téglalap alakzat hozzáadása az Aspose.Words segítségével

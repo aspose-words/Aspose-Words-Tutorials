@@ -266,6 +266,6 @@ A: UI ของ Word สามารถสร้าง PDF ที่เข้า
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/th/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Create Accessible PDF from Word – Complete Guide](/words/th/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/th/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

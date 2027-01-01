@@ -290,6 +290,6 @@ Om du byter `options.Model` till `SummarizationModel.Google` får du ett liknand
 
 De följande tutorialerna täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Word-dokument – Sök och ersätt text](/words/english/net/find-and-replace-text/)
-- [Områden – Hämta text i Word-dokument](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Kopiera bokmärkt text i Word-dokument](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Word-dokument – Sök och ersätt text](/words/sv/net/find-and-replace-text/)
+- [Områden – Hämta text i Word-dokument](/words/sv/net/programming-with-ranges/ranges-get-text/)
+- [Kopiera bokmärkt text i Word-dokument](/words/sv/net/programming-with-bookmarks/copy-bookmarked-text/)

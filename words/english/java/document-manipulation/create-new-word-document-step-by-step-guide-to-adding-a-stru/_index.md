@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Create new word document with a plain‑text Structured Document Tag. Learn
   how to create control in Word using Aspose.Words in minutes.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -206,6 +206,6 @@ If you found this guide useful, consider exploring related topics such as *how t
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Create New Word Document](/words/net/add-content-using-documentbuilder/create-new-document/)
+- [Create Word Document with Aspose.Words for .NET](/words/net/add-content-using-document-builder/insert-paragraph/)
+- [Create a Word Document with Table Using Aspose.Words](/words/net/add-content-using-document-builder/build-table/)

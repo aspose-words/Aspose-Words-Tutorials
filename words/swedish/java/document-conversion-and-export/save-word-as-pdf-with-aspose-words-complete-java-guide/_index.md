@@ -241,6 +241,6 @@ Kör
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-- [Hur man sparar dokument som PDF med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Konvertera Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
+- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/sv/java/document-converting/using-document-converting/)
+- [Hur man sparar dokument som PDF med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Konvertera Word till PDF med Aspose.Words för Java](/words/sv/java/document-converting/exporting-documents-to-pdf/)

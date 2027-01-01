@@ -243,5 +243,5 @@ Masz teraz solidne pojęcie o **Aspose Font Warning Handler** i o tym, jak
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Przechwytywanie ostrzeżeń o zamianie czcionek w Javie z Aspose.Words – Kompletny przewodnik](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Mistrzowskie ładowanie dokumentów z Aspose.Words dla Pythona](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
+- [Przechwytywanie ostrzeżeń o zamianie czcionek w Javie z Aspose.Words – Kompletny przewodnik](/words/pl/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Mistrzowskie ładowanie dokumentów z Aspose.Words dla Pythona](/words/pl/python-net/document-operations/mastering-aspose-words-document-loading-python/)

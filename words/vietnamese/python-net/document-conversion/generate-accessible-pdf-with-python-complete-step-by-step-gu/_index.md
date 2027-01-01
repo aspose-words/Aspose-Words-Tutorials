@@ -271,6 +271,6 @@ Chúc bạn lập trình vui vẻ và tạo ra những PDF mà mọi người đ
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tối ưu hoá dấu trang PDF bằng Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Xử lý PDF nâng cao với Aspose.Words for Python: Hướng dẫn toàn diện](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Tối ưu hoá dấu trang PDF bằng Aspose.Words for Python](/words/vi/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Xử lý PDF nâng cao với Aspose.Words for Python: Hướng dẫn toàn diện](/words/vi/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python Pdf Manipulation](/words/vi/python-net/document-operations/aspose-words-python-pdf-manipulation/)

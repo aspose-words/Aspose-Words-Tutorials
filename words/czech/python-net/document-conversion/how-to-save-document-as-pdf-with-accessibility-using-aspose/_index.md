@@ -196,6 +196,6 @@ Implementujte tyto kroky ve svých projektech, aby každé PDF, které publikuje
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Generate Accessible PDF with Python – Complete Step‑by‑Step Guide](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-- [How to export Word to PDF and generate an accessible PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-- [Create PDF from Word Document in Python – Step‑by‑Step Guide](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
+- [Generate Accessible PDF with Python – Complete Step‑by‑Step Guide](/words/cs/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
+- [How to export Word to PDF and generate an accessible PDF/UA](/words/cs/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
+- [Create PDF from Word Document in Python – Step‑by‑Step Guide](/words/cs/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)

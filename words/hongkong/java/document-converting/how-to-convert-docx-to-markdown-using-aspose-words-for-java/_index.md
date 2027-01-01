@@ -205,6 +205,6 @@ A: The library follows CommonMark 0.29, which is compatible with most static‑s
 
 以下教學與本指南所示技術緊密相關，並提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，或在自己的專案中探索其他實作方式。
 
-- [將 docx 轉換為 markdown – 使用 Aspose.Words 匯出數學方程式為 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [將 DOCX 轉換為 Markdown 並匯出數學方程式 – 完整 Java 指南](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [使用 Aspose.Words for Java 將 Word 轉換為 Markdown](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [將 docx 轉換為 markdown – 使用 Aspose.Words 匯出數學方程式為 LaTeX](/words/zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [將 DOCX 轉換為 Markdown 並匯出數學方程式 – 完整 Java 指南](/words/zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [使用 Aspose.Words for Java 將 Word 轉換為 Markdown](/words/zh-hant/java/document-loading-and-saving/saving-documents-as-markdown/)

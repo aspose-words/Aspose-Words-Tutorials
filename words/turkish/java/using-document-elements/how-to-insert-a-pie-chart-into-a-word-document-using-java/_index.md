@@ -253,6 +253,6 @@ Renklerle, dilim sıralamalarıyla ya da PDF’ye dışa aktarmayla denemeler ya
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım adım açıklamalar ve çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımları keşfedebilirsiniz.
 
-- [Aspose.Words for Java ile sütun grafiği oluşturma](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word Belgesinde Grafik Eksenini Gizleme](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [.NET için Aspose.Words kullanarak Word’te Çizgi Grafiği Oluşturma](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [Aspose.Words for Java ile sütun grafiği oluşturma](/words/tr/java/document-conversion-and-export/using-charts/)
+- [Word Belgesinde Grafik Eksenini Gizleme](/words/tr/net/programming-with-charts/hide-chart-axis/)
+- [.NET için Aspose.Words kullanarak Word’te Çizgi Grafiği Oluşturma](/words/tr/net/working-with-charts/create-chart-using-shape/)

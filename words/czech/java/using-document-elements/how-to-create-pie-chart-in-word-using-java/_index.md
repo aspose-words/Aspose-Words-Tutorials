@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Jak vytvořit koláčový graf ve Wordu pomocí Javy. Postupujte podle tohoto
   krok‑za‑krokem průvodce pro vložení a formátování koláčového grafu pomocí Aspose.Words,
   včetně vystřelení výseč.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -189,6 +189,6 @@ If the chart is missing or the slice is not exploded, double‑check that you ar
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [How to create pie chart in Word and save docx as PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
-- [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/cs/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [How to create pie chart in Word and save docx as PDF](/words/cs/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
+- [How to insert a pie chart into a Word document using Java](/words/cs/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)

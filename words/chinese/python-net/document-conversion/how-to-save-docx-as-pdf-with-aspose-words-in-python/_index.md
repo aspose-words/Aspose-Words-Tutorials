@@ -202,6 +202,6 @@ Word 页数与 PDF 页数不匹配通常表明浮动形状的导出出现问题�
 
 以下教程涵盖了与本指南紧密相关的主题，帮助您在本教程的技术基础上进一步扩展。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索在项目中的替代实现方式。
 
-- [使用 Aspose.Words 将 docx 保存为 pdf – 完整 Java 指南](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [使用 Aspose.Words 将 docx 保存为 pdf – 完整 C# 指南](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [如何使用 Aspose.Words for Java 将文档保存为 pdf](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [使用 Aspose.Words 将 docx 保存为 pdf – 完整 Java 指南](/words/zh/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [使用 Aspose.Words 将 docx 保存为 pdf – 完整 C# 指南](/words/zh/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [如何使用 Aspose.Words for Java 将文档保存为 pdf](/words/zh/java/document-loading-and-saving/saving-documents-as-pdf/)

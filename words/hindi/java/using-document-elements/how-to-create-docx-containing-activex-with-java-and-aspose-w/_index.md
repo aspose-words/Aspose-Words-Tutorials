@@ -241,6 +241,6 @@ public class ActiveXDocxCreator {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Aspose.Words for Java में OLE ऑब्जेक्ट्स और ActiveX कंट्रोल्स का उपयोग]( /words/english/java/using-document-elements/using-ole-objects-and-activex/ )
-- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना]( /words/english/java/document-manipulation/adding-content-using-documentbuilder/ )
-- [Aspose.Words के साथ Word में आयताकार आकार बनाना – चरण‑दर‑चरण गाइड]( /words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/ )
+- [Aspose.Words for Java में OLE ऑब्जेक्ट्स और ActiveX कंट्रोल्स का उपयोग](/words/hi/java/using-document-elements/using-ole-objects-and-activex/ )
+- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/ )
+- [Aspose.Words के साथ Word में आयताकार आकार बनाना – चरण‑दर‑चरण गाइड](/words/hi/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/ )

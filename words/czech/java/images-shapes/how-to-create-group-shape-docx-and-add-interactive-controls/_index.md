@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Naučte se, jak vytvořit skupinový tvar v docx, vložit ActiveX příkazové
   tlačítko a načíst Markdown do dokumentu Word s kompletním příkladem v C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -292,5 +292,5 @@ Tyto rozšíření vám umožní vytvořit plně automatizované dokumentové pi
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Group Shape v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Vytvořit markdown z Wordu – kompletní C# průvodce](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [Vytvořit Group Shape v dokumentu Word pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/add-group-shape/)
+- [Vytvořit markdown z Wordu – kompletní C# průvodce](/words/cs/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

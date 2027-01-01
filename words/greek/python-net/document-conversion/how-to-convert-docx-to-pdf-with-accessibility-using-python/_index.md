@@ -169,6 +169,6 @@ Converted 'YOUR_DIRECTORY/sample.docx' to accessible PDF at 'YOUR_DIRECTORY/ua_c
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [αποθήκευση docx ως pdf με Python – μετατροπή docx σε pdf και εξαγωγή σχημάτων](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [Μετατροπή docx σε pdf – Πλήρης Οδηγός για Προσβάσιμα PDFs](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [Μετατροπή DOCX σε PDF – Δημιουργία Προσβάσιμου PDF (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [αποθήκευση docx ως pdf με Python – μετατροπή docx σε pdf και εξαγωγή σχημάτων](/words/el/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [Μετατροπή docx σε pdf – Πλήρης Οδηγός για Προσβάσιμα PDFs](/words/el/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [Μετατροπή DOCX σε PDF – Δημιουργία Προσβάσιμου PDF (PDF/UA)](/words/el/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

@@ -247,6 +247,6 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิด ซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/th/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/th/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/th/python-net/document-operations/aspose-words-markdown-load-options-python/)

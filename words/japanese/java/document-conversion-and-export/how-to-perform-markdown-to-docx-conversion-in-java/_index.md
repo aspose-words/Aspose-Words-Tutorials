@@ -295,6 +295,6 @@ Conversion succeeded: /path/to/YOUR_DIRECTORY/result.docx
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [WordからLaTeXをエクスポートする方法: DOCXをMarkdownに変換してPDFとして保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [DOCX変換時にMarkdownに画像を埋め込む方法](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [docxをmarkdownに変換 – Aspose.Wordsで数式をLaTeXにエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [WordからLaTeXをエクスポートする方法: DOCXをMarkdownに変換してPDFとして保存](/words/ja/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [DOCX変換時にMarkdownに画像を埋め込む方法](/words/ja/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [docxをmarkdownに変換 – Aspose.Wordsで数式をLaTeXにエクスポート](/words/ja/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

@@ -233,5 +233,5 @@ Aspose.Words for Python via .NET работает на .NET Core, который
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Учебник Word в PDF: Конвертация DOCX в PDF с Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Как экспортировать LaTeX из Word: Конвертация DOCX в Markdown и сохранение как PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Учебник Word в PDF: Конвертация DOCX в PDF с Aspose.Words](/words/ru/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Как экспортировать LaTeX из Word: Конвертация DOCX в Markdown и сохранение как PDF](/words/ru/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

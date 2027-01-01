@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: สร้าง PDF ที่เข้าถึงได้จากไฟล์ DOCX อย่างรวดเร็ว เรียนรู้วิธีแปลง docx
   เป็น pdf, ส่งออก word เป็น pdf, และบันทึกเอกสารเป็น pdf ที่สอดคล้องกับมาตรฐาน PDF/UA‑1
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

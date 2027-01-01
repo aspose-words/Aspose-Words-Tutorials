@@ -263,6 +263,6 @@ Gizli şekiller Word’de varsayılan olarak **yazdırılmaz**, bu da filigranla
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Rendering Shapes in Aspose.Words for Java](/words/english/java/rendering-documents/rendering-shapes/)
+- [Using Document Shapes in Aspose.Words for Java](/words/tr/java/document-conversion-and-export/using-document-shapes/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Rendering Shapes in Aspose.Words for Java](/words/tr/java/rendering-documents/rendering-shapes/)

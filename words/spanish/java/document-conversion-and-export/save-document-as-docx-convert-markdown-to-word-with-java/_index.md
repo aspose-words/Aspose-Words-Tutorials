@@ -213,6 +213,6 @@ Siéntete libre de experimentar: cambia el `SaveFormat` a PDF, ajusta los márge
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo cargar HTML y guardar como DOCX usando Aspose.Words para Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Cómo cargar HTML y guardar como DOCX usando Aspose.Words para Java](/words/es/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/es/java/document-converting/converting-documents-images/)
+- [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/es/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

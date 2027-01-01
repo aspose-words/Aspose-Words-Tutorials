@@ -211,6 +211,6 @@ Bu uzantıların her biri, *add custom dash*, *change footnote line* ve *set par
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Set Footnote And End Note Position](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Set Footnote And End Note Position](/words/tr/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/tr/java/document-loading-and-saving/using-load-options/)

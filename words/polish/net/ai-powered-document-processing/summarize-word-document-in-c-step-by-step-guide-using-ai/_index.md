@@ -282,6 +282,6 @@ Stosując ten przewodnik, teraz wiesz, jak efektywnie **podsumować dokumenty Wo
 
 Ponieważ następujące tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Ładowanie z kodowaniem w dokumencie Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Ładowanie zaszyfrowanego dokumentu Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Użycie folderu tymczasowego w dokumencie Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Ładowanie z kodowaniem w dokumencie Word](/words/pl/net/programming-with-loadoptions/load-with-encoding/)
+- [Ładowanie zaszyfrowanego dokumentu Word](/words/pl/net/programming-with-loadoptions/load-encrypted-document/)
+- [Użycie folderu tymczasowego w dokumencie Word](/words/pl/net/programming-with-loadoptions/use-temp-folder/)

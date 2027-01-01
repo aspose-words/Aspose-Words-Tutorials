@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Crea un nuevo documento de Word con una etiqueta de documento estructurado
   de texto plano. Aprende cómo crear un control en Word usando Aspose.Words en minutos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -208,6 +208,6 @@ Si este guía te resultó útil, considera explorar temas relacionados como *có
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Create New Word Document](/words/es/net/add-content-using-documentbuilder/create-new-document/)
+- [Create Word Document with Aspose.Words for .NET](/words/es/net/add-content-using-document-builder/insert-paragraph/)
+- [Create a Word Document with Table Using Aspose.Words](/words/es/net/add-content-using-document-builder/build-table/)

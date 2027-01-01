@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Insert pie chart into a Word document using Aspose.Words. Learn how to
   add chart, explode slice, and show percentages in just a few steps.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,6 +221,6 @@ Happy coding, and may your documents always be as clear as a perfectly sliced pi
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/net/working-with-charts/insert-column-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/net/working-with-charts/insert-area-chart/)
+- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/net/working-with-charts/insert-scatter-chart/)

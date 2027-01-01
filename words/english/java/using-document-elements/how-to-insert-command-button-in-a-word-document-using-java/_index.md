@@ -213,6 +213,6 @@ You now know how to **insert command button** into a Word document using Java, h
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Insert Combo Box Form Field in Word Document](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [Insert Check Box Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Insert Combo Box Form Field in Word Document](/words/net/working-with-form-fields/insert-form-fields/)
+- [Insert Check Box Form Field In Word Document](/words/net/add-content-using-documentbuilder/insert-check-box-form-field/)

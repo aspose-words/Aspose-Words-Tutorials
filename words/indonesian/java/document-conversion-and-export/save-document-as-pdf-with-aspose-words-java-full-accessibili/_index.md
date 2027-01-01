@@ -261,6 +261,6 @@ Ada pertanyaan tentang kepatuhan PDF/UA, lisensi, atau penanganan elemen Word la
 
 ## Tutorial Terkait
 
-- [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Mengonversi DOCX ke PDF di Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/id/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Mengonversi DOCX ke PDF di Java](/words/id/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

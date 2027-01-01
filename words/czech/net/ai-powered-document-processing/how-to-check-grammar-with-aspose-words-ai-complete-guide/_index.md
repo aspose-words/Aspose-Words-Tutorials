@@ -246,5 +246,5 @@ Co dál? Zkuste vyměnit endpoint za větší model, experimentujte s velikostmi
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními krok za krokem, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak integrovat AI s Aspose.Words pro Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Jak integrovat AI s Aspose.Words pro Java – AI & ML](/words/cs/java/ai-machine-learning-integration/)
+- [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/loading-and-saving-html-documents/)

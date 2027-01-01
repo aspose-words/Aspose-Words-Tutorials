@@ -234,6 +234,6 @@ Translated file saved as: C:\Projects\TranslateDemo\output_fr.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μεταφράσετε DOCX σε Γαλλικά και να αυτοματοποιήσετε τη μετάφραση εγγράφων](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Δημιουργία κενού εγγράφου Word και μετάφραση του σε Γαλλικά](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [Πώς να μεταφράσετε docx σε Γαλλικά με AI σε C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Πώς να μεταφράσετε DOCX σε Γαλλικά και να αυτοματοποιήσετε τη μετάφραση εγγράφων](/words/el/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Δημιουργία κενού εγγράφου Word και μετάφραση του σε Γαλλικά](/words/el/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [Πώς να μεταφράσετε docx σε Γαλλικά με AI σε C#](/words/el/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

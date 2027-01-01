@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Készíts PNG-t Wordből gyorsan C#-val. Tanulja meg, hogyan konvertálja
   a Word dokumentumot PNG-re, exportálja a PNG oldalakat, és mentse a DOCX-et PNG-ként
   az Aspose.Words segítségével.
-draft: false
 keywords:
 - create png from word
 - convert word to png

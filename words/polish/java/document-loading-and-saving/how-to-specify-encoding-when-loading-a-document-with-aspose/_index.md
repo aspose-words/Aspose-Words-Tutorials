@@ -265,6 +265,6 @@ Szczęśliwego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Convert RTF Text with UTF-8 Encoding in Java Using Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Recover Corrupted DOCX Word Document Using Aspose.Words LoadOptions – Java Guide](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [How to Convert RTF Text with UTF-8 Encoding in Java Using Aspose.Words](/words/pl/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [How to set options in Aspose.Words for Java – complete guide](/words/pl/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Recover Corrupted DOCX Word Document Using Aspose.Words LoadOptions – Java Guide](/words/pl/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

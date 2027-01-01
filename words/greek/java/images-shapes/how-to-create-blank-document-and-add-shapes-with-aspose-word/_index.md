@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Δημιουργήστε ένα κενό έγγραφο και εισάγετε σχήμα ορθογωνίου, έλλειψη
   και ομαδοποιήστε πολλαπλά σχήματα σε C# χρησιμοποιώντας το Aspose.Words. Μάθετε
   πώς να εισάγετε σχήματα και πώς να δημιουργήσετε ομάδα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -181,6 +181,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Εισαγωγή σχημάτων σε έγγραφα Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Δημιουργία κενού εγγράφου Word με Aspose.Words – Οδηγός βήμα‑βήμα](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-shapes/add-group-shape/)
+- [Εισαγωγή σχημάτων σε έγγραφα Word χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-shapes/insert-shape/)
+- [Δημιουργία κενού εγγράφου Word με Aspose.Words – Οδηγός βήμα‑βήμα](/words/el/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

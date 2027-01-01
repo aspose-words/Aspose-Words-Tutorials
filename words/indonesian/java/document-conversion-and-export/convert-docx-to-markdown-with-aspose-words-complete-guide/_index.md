@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Konversi docx ke markdown dengan cepat. Pelajari cara menyimpan Word
   sebagai markdown, mengekspor persamaan ke LaTeX, dan mempertahankan format dengan
   Aspose.Words.
-draft: false
 keywords:
 - convert docx to markdown
 - save word as markdown

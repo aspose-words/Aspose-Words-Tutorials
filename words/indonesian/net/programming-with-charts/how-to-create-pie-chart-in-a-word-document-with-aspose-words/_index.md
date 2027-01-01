@@ -282,6 +282,6 @@ Selamat membuat diagram!
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/id/net/working-with-charts/insert-column-chart/)
+- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/id/net/working-with-charts/insert-scatter-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/id/net/working-with-charts/insert-area-chart/)

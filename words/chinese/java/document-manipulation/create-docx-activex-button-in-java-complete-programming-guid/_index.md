@@ -235,6 +235,6 @@ public class ActiveXButtonDemo {
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [如何使用 Aspose.Words for Java 加载 HTML 并保存为 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/english/java/)
+- [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [如何使用 Aspose.Words for Java 加载 HTML 并保存为 DOCX](/words/zh/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/zh/java/)

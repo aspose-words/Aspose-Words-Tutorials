@@ -182,5 +182,5 @@ public class PieChartDemo {
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [How to insert a pie chart into a Word document using Java](/words/ja/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/ja/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)

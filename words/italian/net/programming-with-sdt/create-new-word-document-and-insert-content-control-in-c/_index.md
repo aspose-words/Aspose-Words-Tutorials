@@ -222,6 +222,6 @@ Sentiti libero di sperimentare con diversi tipi di SDT, impostazioni di blocco e
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea nuovo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Inserisci campo modulo di input testo in documento Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Crea documento Word con Aspose.Words per .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Crea nuovo documento Word](/words/it/net/add-content-using-documentbuilder/create-new-document/)
+- [Inserisci campo modulo di input testo in documento Word](/words/it/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Crea documento Word con Aspose.Words per .NET](/words/it/net/add-content-using-documentbuilder/insert-paragraph/)

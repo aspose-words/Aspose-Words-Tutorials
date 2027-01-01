@@ -189,6 +189,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi docx sang markdown – Xuất công thức toán học sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Chuyển đổi DOCX sang Markdown với xuất toán học – Hướng dẫn Java đầy đủ](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [Lưu docx thành markdown với Aspose.Words – Hướng dẫn hoàn chỉnh](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
+- [Chuyển đổi docx sang markdown – Xuất công thức toán học sang LaTeX với Aspose.Words](/words/vi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Chuyển đổi DOCX sang Markdown với xuất toán học – Hướng dẫn Java đầy đủ](/words/vi/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [Lưu docx thành markdown với Aspose.Words – Hướng dẫn hoàn chỉnh](/words/vi/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)

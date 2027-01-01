@@ -253,5 +253,5 @@ preview(txt_path)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή docx σε markdown – Εξαγωγή Εξισώσεων Μαθηματικών σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Πώς να Εξάγετε LaTeX από Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Μετατροπή docx σε markdown – Εξαγωγή Εξισώσεων Μαθηματικών σε LaTeX με Aspose.Words](/words/el/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Πώς να Εξάγετε LaTeX από Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/el/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

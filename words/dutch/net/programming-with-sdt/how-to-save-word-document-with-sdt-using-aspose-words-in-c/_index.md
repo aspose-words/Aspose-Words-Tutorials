@@ -229,5 +229,5 @@ Je weet nu **how to save word document with sdt** te gebruiken met Aspose.Words 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word opslaan als PDF met Aspose.Words – Complete C# Gids](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Inline afbeelding invoegen in Word-document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Word opslaan als PDF met Aspose.Words – Complete C# Gids](/words/nl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Inline afbeelding invoegen in Word-document met Aspose.Words](/words/nl/net/add-content-using-document-builder/insert-inline-image/)

@@ -210,4 +210,4 @@ Give it a try in your own project—no more mysterious garbled text, just clear,
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

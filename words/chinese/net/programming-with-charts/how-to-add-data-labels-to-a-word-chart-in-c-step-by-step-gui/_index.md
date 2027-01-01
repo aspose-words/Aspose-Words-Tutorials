@@ -232,6 +232,6 @@ chart.Title.Font.Size = 14;
 
 以下教程与本指南紧密相关，进一步深化所示技术。每篇资源均包含完整可运行的代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [自定义图表数据标签](/words/english/net/programming-with-charts/chart-data-label/)
-- [在图表中设置数据标签的默认选项](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-- [自定义图表中的单个数据点](/words/english/net/programming-with-charts/single-chart-data-point/)
+- [自定义图表数据标签](/words/zh/net/programming-with-charts/chart-data-label/)
+- [在图表中设置数据标签的默认选项](/words/zh/net/programming-with-charts/default-options-for-data-labels/)
+- [自定义图表中的单个数据点](/words/zh/net/programming-with-charts/single-chart-data-point/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Create blank Word document using C# and set placeholder text, then save
   document as docx. Learn to insert plain text control and add placeholder name.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -230,6 +230,6 @@ Feel free to experiment with other control types, combine multiple placeholders,
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Insert Text Input Form Field In Word Document](/words/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Create a Word Document with Table Using Aspose.Words](/words/net/add-content-using-document-builder/build-table/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/net/header-footer-formatting/create-header-footer/)

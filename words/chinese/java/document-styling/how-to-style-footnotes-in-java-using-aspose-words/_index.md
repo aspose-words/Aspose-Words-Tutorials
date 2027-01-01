@@ -232,6 +232,6 @@ public class FootnoteStyler {
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式：
 
-- [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [如何在表格中更改单元格边框 – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
-- [如何添加水印 – 使用 Aspose.Words for Java 进行文档转换和导出](/words/english/java/document-conversion-and-export/)
+- [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/zh/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [如何在表格中更改单元格边框 – Aspose.Words for Java](/words/zh/java/document-conversion-and-export/formatting-tables-and-table-styles/)
+- [如何添加水印 – 使用 Aspose.Words for Java 进行文档转换和导出](/words/zh/java/document-conversion-and-export/)

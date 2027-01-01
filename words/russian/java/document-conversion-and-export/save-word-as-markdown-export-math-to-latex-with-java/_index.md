@@ -208,6 +208,6 @@ public class MathToLatexMarkdown {
 
 ## Похожие руководства
 
-- [Как экспортировать LaTeX из Word: преобразовать DOCX в Markdown и сохранить как PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Преобразовать docx в markdown – экспортировать математические уравнения в LaTeX с помощью Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Как конвертировать Word в PDF с помощью Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Как экспортировать LaTeX из Word: преобразовать DOCX в Markdown и сохранить как PDF](/words/ru/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Преобразовать docx в markdown – экспортировать математические уравнения в LaTeX с помощью Aspose.Words](/words/ru/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Как конвертировать Word в PDF с помощью Aspose.Words for Java](/words/ru/java/document-converting/using-document-converting/)

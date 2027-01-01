@@ -243,6 +243,6 @@ Silakan bereksperimen dengan pengaturan opsional, mengintegrasikan pendaftaran f
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Simpan Word sebagai Markdown – Panduan Lengkap untuk Mengonversi DOCX ke Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [Simpan word sebagai markdown – Ekspor Math ke LaTeX dengan Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [simpan docx sebagai markdown – Ekspor Word Math ke LaTeX dengan Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [Simpan Word sebagai Markdown – Panduan Lengkap untuk Mengonversi DOCX ke Markdown](/words/id/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [Simpan word sebagai markdown – Ekspor Math ke LaTeX dengan Java](/words/id/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [simpan docx sebagai markdown – Ekspor Word Math ke LaTeX dengan Aspose.Words](/words/id/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

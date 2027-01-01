@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: C# का उपयोग करके खाली Word दस्तावेज़ बनाएं और प्लेसहोल्डर टेक्स्ट सेट
   करें, फिर दस्तावेज़ को docx के रूप में सहेजें। प्लेन टेक्स्ट कंट्रोल डालना सीखें
   और प्लेसहोल्डर नाम जोड़ें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -232,6 +232,6 @@ namespace WordSdtExample
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Insert Text Input Form Field In Word Document](/words/hi/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Create a Word Document with Table Using Aspose.Words](/words/hi/net/add-content-using-document-builder/build-table/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/hi/net/header-footer-formatting/create-header-footer/)

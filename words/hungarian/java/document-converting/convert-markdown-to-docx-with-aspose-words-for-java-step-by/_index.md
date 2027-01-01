@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Markdown konvertálása DOCX formátumba az Aspose.Words for Java használatával.
   Tanulja meg, hogyan importálja a markdownot egy Word dokumentumba, kezelje a formázást,
   és mentse DOCX formátumban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -254,5 +254,5 @@ Minden ilyen kiterjesztés az **importálás** ugyanazon alapvető koncepciójá
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [docx konvertálása markdown‑ra – Matematikai egyenletek exportálása LaTeX‑be Aspose.Words‑szal](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Docx fájl konvertálása Markdown‑ra](/words/english/net/basic-conversions/docx-to-markdown/)
+- [docx konvertálása markdown‑ra – Matematikai egyenletek exportálása LaTeX‑be Aspose.Words‑szal](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Docx fájl konvertálása Markdown‑ra](/words/hu/net/basic-conversions/docx-to-markdown/)

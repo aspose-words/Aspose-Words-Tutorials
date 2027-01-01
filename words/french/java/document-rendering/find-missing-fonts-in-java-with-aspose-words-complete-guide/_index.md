@@ -190,6 +190,6 @@ Bon codage, et que vos documents s’affichent toujours avec les polices que vou
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Utiliser les polices dans Aspose.Words pour Java](/words/english/java/using-document-elements/using-fonts/)
-- [Capturer les avertissements de substitution de police en Java avec Aspose.Words – Guide complet](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Comment détecter les polices dans Aspose.Words – Gérer les avertissements & les paramètres](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Utiliser les polices dans Aspose.Words pour Java](/words/fr/java/using-document-elements/using-fonts/)
+- [Capturer les avertissements de substitution de police en Java avec Aspose.Words – Guide complet](/words/fr/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Comment détecter les polices dans Aspose.Words – Gérer les avertissements & les paramètres](/words/fr/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

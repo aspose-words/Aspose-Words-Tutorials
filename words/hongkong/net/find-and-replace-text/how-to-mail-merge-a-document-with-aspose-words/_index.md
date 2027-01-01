@@ -248,6 +248,6 @@ All operations completed successfully.
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [How to replace placeholders in docx files with Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [How to Merge Multiple DOCX Files Using Aspose.Words for Java](/words/english/java/document-merging/using-document-merging/)
+- [How to replace placeholders in docx files with Aspose.Words](/words/zh-hant/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide](/words/zh-hant/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [How to Merge Multiple DOCX Files Using Aspose.Words for Java](/words/zh-hant/java/document-merging/using-document-merging/)

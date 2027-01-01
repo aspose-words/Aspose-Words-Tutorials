@@ -245,6 +245,6 @@ Happy coding, and may your documents stay intact!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [破損した DOCX の復元と Word を Markdown に変換](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Aspose.Words で破損した docx を復元 – リカバリーモードとロードオプションの設定](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/ja/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [破損した DOCX の復元と Word を Markdown に変換](/words/ja/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Aspose.Words で破損した docx を復元 – リカバリーモードとロードオプションの設定](/words/ja/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

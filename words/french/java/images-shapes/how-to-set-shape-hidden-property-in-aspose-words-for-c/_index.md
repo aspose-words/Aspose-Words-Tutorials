@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Apprenez comment définir la propriété « cachée » d’une forme dans Aspose.Words
   pour C#. Ce guide montre comment insérer une image et masquer la forme afin qu’elle
   n’apparaisse jamais dans l’interface utilisateur ou la sortie imprimée.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -195,6 +195,6 @@ N’hésitez pas à expérimenter avec différents formats d’image, mises en p
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/fr/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/fr/net/working-with-shapes/add-group-shape/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/fr/net/add-content-using-document-builder/insert-inline-image/)

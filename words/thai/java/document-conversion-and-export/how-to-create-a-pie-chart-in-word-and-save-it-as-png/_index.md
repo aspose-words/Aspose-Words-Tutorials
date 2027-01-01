@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: เรียนรู้วิธีสร้างแผนภูมิวงกลมใน Word, เพิ่มชุดข้อมูล, และบันทึกแผนภูมิเป็น
   PNG ด้วย Java. ปฏิบัติตามคู่มือขั้นตอนต่อขั้นตอนเพื่อผลลัพธ์ที่รวดเร็ว.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -167,6 +167,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโครงการของคุณเอง
 
-- [วิธีสร้างแผนภูมิคอลัมน์โดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [สร้างแผนภูมิกระจายใน Word โดยใช้ Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [แทรกแผนภูมิคอลัมน์ใน Word โดยใช้ Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [วิธีสร้างแผนภูมิคอลัมน์โดยใช้ Aspose.Words for Java](/words/th/java/document-conversion-and-export/using-charts/)
+- [สร้างแผนภูมิกระจายใน Word โดยใช้ Aspose.Words for .NET](/words/th/net/working-with-charts/insert-scatter-chart/)
+- [แทรกแผนภูมิคอลัมน์ใน Word โดยใช้ Aspose.Words for .NET](/words/th/net/working-with-charts/insert-column-chart/)

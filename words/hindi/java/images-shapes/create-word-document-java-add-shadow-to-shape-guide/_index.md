@@ -195,6 +195,6 @@ public class ShadowEffectDemo {
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/hi/java/document-operations/aspose-words-java-master-word-processing/)
+- [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/hi/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

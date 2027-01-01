@@ -238,6 +238,6 @@ Osvojením si těchto stavebních bloků můžete automatizovat prakticky jakýk
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Optimalizovat převod dokumentu na text s Aspose.Words Java: Ovládání efektivity a výkonu](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
-- [Vložit textové vstupní pole formuláře do Word dokumentu](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Optimalizovat převod dokumentu na text s Aspose.Words Java: Ovládání efektivity a výkonu](/words/cs/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
+- [Vložit textové vstupní pole formuláře do Word dokumentu](/words/cs/net/add-content-using-documentbuilder/insert-text-input-form-field/)

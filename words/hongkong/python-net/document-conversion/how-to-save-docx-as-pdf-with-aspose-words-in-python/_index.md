@@ -201,6 +201,6 @@ Word 頁數與 PDF 頁數不符通常表示浮動形狀匯出不正確，需調�
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [使用 Aspose.Words 將 docx 另存為 pdf – 完整 Java 指南](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [使用 Aspose.Words 將 docx 另存為 pdf – 完整 C# 指南](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [如何使用 Aspose.Words for Java 將文件另存為 pdf](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [使用 Aspose.Words 將 docx 另存為 pdf – 完整 Java 指南](/words/zh-hant/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [使用 Aspose.Words 將 docx 另存為 pdf – 完整 C# 指南](/words/zh-hant/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [如何使用 Aspose.Words for Java 將文件另存為 pdf](/words/zh-hant/java/document-loading-and-saving/saving-documents-as-pdf/)

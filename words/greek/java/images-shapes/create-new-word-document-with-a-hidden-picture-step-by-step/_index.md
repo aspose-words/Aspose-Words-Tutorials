@@ -176,6 +176,6 @@ anotherShape.setHidden(true);
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία σχήματος ορθογωνίου στο Word με Java – Πλήρης Οδηγός](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Προσθήκη σκιάς σε σχήμα στο Word – Πλήρης Οδηγός Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Δημιουργία σχήματος ορθογωνίου στο Word με Java – Πλήρης Οδηγός](/words/el/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- Προσθήκη σκιάς σε σχήμα στο Word – Πλήρης Οδηγός Aspose.Words
+- [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/el/java/document-manipulation/adding-content-using-documentbuilder/)

@@ -261,6 +261,6 @@ public class WordToMarkdown {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [วิธีการ Export Markdown ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [แปลง docx เป็น markdown – Export สมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [ฝังรูปภาพใน markdown – คู่มือเต็มสำหรับการแปลงเอกสาร Word](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- [วิธีการ Export Markdown ด้วย Aspose.Words for Java](/words/th/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [แปลง docx เป็น markdown – Export สมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/th/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- ฝังรูปภาพใน markdown – คู่มือเต็มสำหรับการแปลงเอกสาร Word

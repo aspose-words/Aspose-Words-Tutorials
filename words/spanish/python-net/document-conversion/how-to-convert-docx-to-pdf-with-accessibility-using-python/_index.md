@@ -167,6 +167,6 @@ A continuación, podrías explorar **convertir Word a PDF accesible** para otros
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [guardar docx como pdf con Python – convertir docx a pdf y exportar formas](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [Convertir docx a pdf – Guía completa para PDFs accesibles](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [Convertir DOCX a PDF – Generar PDF accesible (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [guardar docx como pdf con Python – convertir docx a pdf y exportar formas](/words/es/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [Convertir docx a pdf – Guía completa para PDFs accesibles](/words/es/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [Convertir DOCX a PDF – Generar PDF accesible (PDF/UA)](/words/es/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

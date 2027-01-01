@@ -227,4 +227,4 @@ Boa codificação, e que seu markdown permaneça sempre limpo e rico em imagens!
 
 ## O que você deve aprender a seguir?
 
-- [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [How to Embed Images in Markdown When Converting DOCX](/words/pt/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

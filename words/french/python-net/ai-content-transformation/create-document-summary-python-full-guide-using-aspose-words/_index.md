@@ -305,6 +305,6 @@ Les prochaines étapes que vous pourriez explorer
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Maîtriser les options de chargement Markdown d’Aspose.Words en Python pour un traitement de documents amélioré](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Comment gérer les variables de document avec Aspose.Words en Python : guide complet](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [Débloquez la puissance de l’automatisation de documents : créer des fichiers DOCX sécurisés et conformes avec Aspose.Words en Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Maîtriser les options de chargement Markdown d’Aspose.Words en Python pour un traitement de documents amélioré](/words/fr/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Comment gérer les variables de document avec Aspose.Words en Python : guide complet](/words/fr/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Débloquez la puissance de l’automatisation de documents : créer des fichiers DOCX sécurisés et conformes avec Aspose.Words en Python](/words/fr/python-net/security-protection/aspose-words-python-docx-security/)

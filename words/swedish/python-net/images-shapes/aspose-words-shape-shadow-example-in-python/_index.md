@@ -227,6 +227,6 @@ Känn dig fri att experimentera med olika oskärpnivåer, förskjutningar och f�
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till skugga på form i Python – Komplett Aspose.Words‑handledning](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Hur man ställer in skugga på en form i Aspose.Words för Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [Hur man sparar PNG och lägger till skugga på form med Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [Lägg till skugga på form i Python – Komplett Aspose.Words‑handledning](/words/sv/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Hur man ställer in skugga på en form i Aspose.Words för Python](/words/sv/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [Hur man sparar PNG och lägger till skugga på form med Aspose.Words](/words/sv/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)

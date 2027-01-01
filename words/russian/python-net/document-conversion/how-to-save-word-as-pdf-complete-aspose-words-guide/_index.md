@@ -242,6 +242,6 @@ for filename in os.listdir(source_folder):
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранить документ в PDF с Aspose.Words для Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Сохранить Word в PDF с Aspose.Words — Полное руководство C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Сохранить docx в PDF с Aspose.Words — Полное руководство C#](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Как сохранить документ в PDF с Aspose.Words для Java](/words/ru/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Сохранить Word в PDF с Aspose.Words — Полное руководство C#](/words/ru/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Сохранить docx в PDF с Aspose.Words — Полное руководство C#](/words/ru/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

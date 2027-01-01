@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: كيفية إنشاء مخطط دائري في Word باستخدام Java. اتبع هذا الدليل خطوة بخطوة
   لإدراج وتنسيق مخطط دائري باستخدام Aspose.Words، بما في ذلك تفجير القطاعات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -187,6 +187,6 @@ System.out.println("Document saved to: " + outputPath);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [How to create pie chart in Word and save docx as PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
-- [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/ar/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [How to create pie chart in Word and save docx as PDF](/words/ar/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
+- [How to insert a pie chart into a Word document using Java](/words/ar/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)

@@ -228,6 +228,6 @@ Bạn có thể tự do thử nghiệm với kích thước, dữ liệu series 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo biểu đồ cột bằng Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Chèn biểu đồ khu vực vào tài liệu Word](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Cách tạo biểu đồ cột bằng Aspose.Words for Java](/words/vi/java/document-conversion-and-export/using-charts/)
+- [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/vi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Chèn biểu đồ khu vực vào tài liệu Word](/words/vi/net/programming-with-charts/insert-area-chart/)

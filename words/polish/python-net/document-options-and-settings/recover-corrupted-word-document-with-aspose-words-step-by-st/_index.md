@@ -198,5 +198,5 @@ Kolejne kroki, które możesz rozważyć:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/pl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/pl/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

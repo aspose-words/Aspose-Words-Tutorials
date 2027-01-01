@@ -194,6 +194,6 @@ public class PieChartInWord {
 
 Следующие учебные материалы охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [How to create column chart using Aspose.Words for Java](/words/ru/java/document-conversion-and-export/using-charts/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/ru/java/document-converting/using-document-converting/)

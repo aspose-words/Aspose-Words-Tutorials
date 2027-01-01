@@ -318,6 +318,6 @@ doc.save(YOUR_OUTPUT_DIRECTORY + "RemovedBookmarks.docx");
 
 ## Связанные руководства
 
-- [Добавить элемент управления содержимым в документ Word с помощью Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Добавить элемент управления содержимым в документ Word с помощью Aspose Words
 - [Извлечение гиперссылок Word Java — Управление гиперссылками с Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)

@@ -233,6 +233,6 @@ A: PDF/UA‑1 준수를 사용할 경우, Aspose는 소스 Word 파일에 대체
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Words for Python을 사용한 고급 PDF 조작: 종합 가이드](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose.Words for Python을 사용한 PDF 북마크 최적화](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [PDF 로딩 최적화 (Python Aspose Words 이미지 건너뛰기)](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Aspose.Words for Python을 사용한 고급 PDF 조작: 종합 가이드](/words/ko/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose.Words for Python을 사용한 PDF 북마크 최적화](/words/ko/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [PDF 로딩 최적화 (Python Aspose Words 이미지 건너뛰기)](/words/ko/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)

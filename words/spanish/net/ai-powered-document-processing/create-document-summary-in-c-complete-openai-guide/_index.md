@@ -299,6 +299,6 @@ Dentro de `SummaryOutput` encontrarás:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye código completo y ejemplos paso a paso para que domines funciones adicionales de la API y explores enfoques alternativos en tus propios proyectos.
 
-- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/es/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/es/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Create New Word Document](/words/es/net/add-content-using-documentbuilder/create-new-document/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Vytvořte přístupný PDF v Javě pomocí krok‑za‑krokem kódu. Naučte se,
   jak označit PDF pro přístupnost a povolit označování PDF pomocí PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility
@@ -209,6 +209,6 @@ Pokud některá z těchto položek chybí, zkontrolujte znovu výše uvedené kr
 
 ## Související tutoriály
 
-- [Vytvořit přístupné PDF z Wordu – převod na PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Vytvořit přístupné PDF z DOCX – kompletní průvodce](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Jak uložit dokument jako PDF pomocí Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Vytvořit přístupné PDF z Wordu – převod na PDF/UA](/words/cs/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Vytvořit přístupné PDF z DOCX – kompletní průvodce](/words/cs/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Jak uložit dokument jako PDF pomocí Aspose.Words for Java](/words/cs/java/document-loading-and-saving/saving-documents-as-pdf/)

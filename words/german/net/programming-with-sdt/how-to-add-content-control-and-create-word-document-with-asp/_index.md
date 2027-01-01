@@ -271,6 +271,6 @@ Diese Muster zeigen, dass **das Hinzufügen von Inhaltssteuerelementen** nur der
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Inhalt mit Document Builder in Aspose.Words für .NET hinzufügen](/words/english/net/add-content-using-document-builder/)
-- [Inhalt an Word‑Dokumenten mit Aspose.Words anhängen und voranstellen](/words/english/net/document-sections/append-section-content/)
-- [Neuen Abschnitt zu Word‑Dokument hinzufügen | Aspose.Words für .NET](/words/english/net/document-sections/add-section/)
+- [Inhalt mit Document Builder in Aspose.Words für .NET hinzufügen](/words/de/net/add-content-using-document-builder/)
+- [Inhalt an Word‑Dokumenten mit Aspose.Words anhängen und voranstellen](/words/de/net/document-sections/append-section-content/)
+- [Neuen Abschnitt zu Word‑Dokument hinzufügen | Aspose.Words für .NET](/words/de/net/document-sections/add-section/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: C# kullanarak boş bir Word belgesi oluşturmayı ve yer tutucu içeren bir
   düz metin içerik denetimi (SDT) eklemeyi öğrenin. Adım adım kod içerir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -186,6 +186,6 @@ Bu öğreticide **boş bir Word belgesi** oluşturma, **düz metin içerik denet
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Create new Word document and insert content control in C#](/words/tr/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Create word document programmatically – add content control and placeholder](/words/tr/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [How to Add Content Control and Create Word Document with Aspose – Complete](/words/tr/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

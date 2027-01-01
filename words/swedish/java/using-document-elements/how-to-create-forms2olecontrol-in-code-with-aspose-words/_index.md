@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Lär dig hur du skapar forms2olecontrol i kod med Aspose.Words DocumentBuilder.
   Denna steg‑för‑steg‑guide täcker infogning av ActiveX‑kommandoknapp, användning
   av setOleClassName och storleksinställning.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -278,6 +278,6 @@ Du vet nu hur du **create forms2olecontrol in code** med Aspose.Words, från att
 
 De följande tutorialerna behandlar närliggande ämnen som bygger på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur du skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Skapa rektangel‑form i Word med Aspose.Words – steg‑för‑steg‑guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Hur du skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/add-group-shape/)
+- [Skapa rektangel‑form i Word med Aspose.Words – steg‑för‑steg‑guide](/words/sv/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

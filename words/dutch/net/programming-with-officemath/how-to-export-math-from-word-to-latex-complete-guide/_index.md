@@ -249,4 +249,4 @@ Probeer het, pas de opties aan, en laat de code het zware werk doen. Veel progra
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Document opslaan als Txt – Export Word Math naar LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Document opslaan als Txt – Export Word Math naar LaTeX in C#](/words/nl/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

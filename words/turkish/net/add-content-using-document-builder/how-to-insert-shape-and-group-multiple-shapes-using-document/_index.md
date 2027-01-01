@@ -209,6 +209,6 @@ Farklı şekil tipleri, renkler ve grup dönüşümleriyle denemeler yapmaktan �
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [How to group shapes in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/tr/net/working-with-shapes/insert-shape/)
+- How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words
+- [How to group shapes in a Word document using Aspose.Words](/words/tr/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

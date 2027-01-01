@@ -238,6 +238,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for .NET を使用して Word 文書にグループ シェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words を使用してヘッダーとフッター付きの Word 文書を作成する](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Aspose.Words を使用して Word 文書にインライン画像を挿入する](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Aspose.Words for .NET を使用して Word 文書にグループ シェイプを作成する](/words/ja/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words を使用してヘッダーとフッター付きの Word 文書を作成する](/words/ja/net/header-footer-formatting/create-header-footer/)
+- [Aspose.Words を使用して Word 文書にインライン画像を挿入する](/words/ja/net/add-content-using-document-builder/insert-inline-image/)

@@ -142,6 +142,6 @@ doc.Save(@"C:\Temp\EmployeeForm.docx");
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for .NET の Document Builder を使用したコンテンツの追加](/words/english/net/add-content-using-document-builder/)
-- [Aspose.Words for .NET を使用して Word ドキュメントにコンボ ボックス フィールドを追加](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Aspose.Words for .NET を使用して Word ドキュメントにチェック ボックス フィールドを追加](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Aspose.Words for .NET の Document Builder を使用したコンテンツの追加](/words/ja/net/add-content-using-document-builder/)
+- [Aspose.Words for .NET を使用して Word ドキュメントにコンボ ボックス フィールドを追加](/words/ja/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Aspose.Words for .NET を使用して Word ドキュメントにチェック ボックス フィールドを追加](/words/ja/net/add-content-using-documentbuilder/insert-check-box/)

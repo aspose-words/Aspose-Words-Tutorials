@@ -194,6 +194,6 @@ Boldog kódolást, és élvezze a zökkenőmentes PDF eredményeket!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan mentse el a docx-et pdf-ként az Aspose.Words használatával Pythonban](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [Word mentése PDF-ként C#‑ban – Teljes útmutató a DOCX PDF‑re konvertálásához alakzat exportálással](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Docx mentése pdf‑ként és hiányzó betűtípusok felismerése az Aspose.Words használatával](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [Hogyan mentse el a docx-et pdf-ként az Aspose.Words használatával Pythonban](/words/hu/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [Word mentése PDF-ként C#‑ban – Teljes útmutató a DOCX PDF‑re konvertálásához alakzat exportálással](/words/hu/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Docx mentése pdf‑ként és hiányzó betűtípusok felismerése az Aspose.Words használatával](/words/hu/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

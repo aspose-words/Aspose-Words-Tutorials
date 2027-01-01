@@ -178,5 +178,5 @@ Sau khi thực thi, bạn sẽ thấy ba tệp mới—`output.md`, `output.txt`
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/vi/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/vi/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

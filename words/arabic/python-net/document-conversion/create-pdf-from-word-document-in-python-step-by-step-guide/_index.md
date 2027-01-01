@@ -243,6 +243,6 @@ doc.custom_document_properties.add("ProjectID", "12345")
 
 ### الخطوات التالية والمواضيع ذات الصلة
 
-- [تحويل ملف Word إلى PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [كيفية تحويل Word إلى PDF باستخدام Aspose.Words للـ Java](/words/english/java/document-converting/using-document-converting/)
-- [إنشاء PDF قابل للوصول من Word – دليل شامل](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [تحويل ملف Word إلى PDF](/words/ar/net/basic-conversions/docx-to-pdf/)
+- [كيفية تحويل Word إلى PDF باستخدام Aspose.Words للـ Java](/words/ar/java/document-converting/using-document-converting/)
+- [إنشاء PDF قابل للوصول من Word – دليل شامل](/words/ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

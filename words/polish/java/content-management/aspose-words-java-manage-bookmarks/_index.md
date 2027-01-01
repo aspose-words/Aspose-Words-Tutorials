@@ -319,6 +319,6 @@ Here are some real‑world scenarios where **add bookmarks word** shines:
 
 ## Powiązane samouczki
 
-- [Dodaj kontrolkę treści w dokumencie Word przy użyciu Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Dodaj kontrolkę treści w dokumencie Word przy użyciu Aspose Words
 - [wyodrębnij hiperłącza word java – Mistrz zarządzania hiperłączami z Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)

@@ -196,6 +196,6 @@ Feel free to experiment with the parameters and integrate this technique into yo
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [빈 워드 문서 만들기 및 도형에 그림자 추가 – 전체 Python 가이드](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [Python을 사용하여 Word 도형에 그림자 추가 방법](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [Python으로 Word 도형에 그림자 추가 – 완전 가이드](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [빈 워드 문서 만들기 및 도형에 그림자 추가 – 전체 Python 가이드](/words/ko/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Python을 사용하여 Word 도형에 그림자 추가 방법](/words/ko/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [Python으로 Word 도형에 그림자 추가 – 완전 가이드](/words/ko/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

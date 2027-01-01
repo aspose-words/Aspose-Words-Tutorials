@@ -207,6 +207,6 @@ A: ตั้งค่า `pdf_opts.export_floating_shapes_as_inline_tag = False`
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง
 
-- [สร้าง PDF จาก Word – คู่มือ Python ฉบับสมบูรณ์ด้วย Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [บทแนะนำ Word to PDF: แปลง DOCX เป็น PDF ด้วย Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [บันทึก Word เป็น PDF ด้วย Aspose.Words – คู่มือ Java ทีละขั้นตอน](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [สร้าง PDF จาก Word – คู่มือ Python ฉบับสมบูรณ์ด้วย Aspose.Words](/words/th/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [บทแนะนำ Word to PDF: แปลง DOCX เป็น PDF ด้วย Aspose.Words](/words/th/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [บันทึก Word เป็น PDF ด้วย Aspose.Words – คู่มือ Java ทีละขั้นตอน](/words/th/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

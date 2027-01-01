@@ -209,6 +209,6 @@ document.Save("RadialChartGraduations.docx");
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [在 Word 文档中插入面积图 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [使用 Aspose.Words for .NET 在 Word 中插入柱状图](/words/english/net/working-with-charts/insert-column-chart/)
-- [使用 Aspose.Words for .NET 创建 Word 散点图](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [在 Word 文档中插入面积图 | Aspose.Words for .NET](/words/zh/net/working-with-charts/insert-area-chart/)
+- [使用 Aspose.Words for .NET 在 Word 中插入柱状图](/words/zh/net/working-with-charts/insert-column-chart/)
+- [使用 Aspose.Words for .NET 创建 Word 散点图](/words/zh/net/working-with-charts/insert-scatter-chart/)

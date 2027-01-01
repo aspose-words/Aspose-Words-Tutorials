@@ -240,6 +240,6 @@ Feel free to experiment with the optional settings, integrate font registration,
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Save Word as Markdown – Complete Guide to Convert DOCX to Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [Save word as markdown – Export Math to LaTeX with Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [save docx as markdown – Export Word Math to LaTeX with Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [Save Word as Markdown – Complete Guide to Convert DOCX to Markdown](/words/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [Save word as markdown – Export Math to LaTeX with Java](/words/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [save docx as markdown – Export Word Math to LaTeX with Aspose.Words](/words/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

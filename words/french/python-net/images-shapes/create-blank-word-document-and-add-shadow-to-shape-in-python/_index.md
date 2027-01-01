@@ -196,6 +196,6 @@ N’hésitez pas à expérimenter avec les paramètres et à intégrer cette tec
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un document Word vierge et ajouter une ombre à une forme – Guide complet Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [Comment ajouter une ombre à une forme Word avec Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [Ajouter une ombre à une forme dans Word avec Python – Guide complet](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [Créer un document Word vierge et ajouter une ombre à une forme – Guide complet Python](/words/fr/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Comment ajouter une ombre à une forme Word avec Python](/words/fr/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [Ajouter une ombre à une forme dans Word avec Python – Guide complet](/words/fr/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

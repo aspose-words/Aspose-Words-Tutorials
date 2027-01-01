@@ -235,6 +235,6 @@ Tem um arquivo complicado que ainda não abre? Deixe um comentário, compartilhe
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Recuperar DOCX Corrompido – Abrir e Carregar Documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recuperar DOCX Corrompido & Converter Word para Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Converter DOCX para XAML de Formato Fixo em Python usando Aspose.Words: Um Guia Abrangente](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Recuperar DOCX Corrompido – Abrir e Carregar Documento Word](/words/pt/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recuperar DOCX Corrompido & Converter Word para Markdown](/words/pt/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Converter DOCX para XAML de Formato Fixo em Python usando Aspose.Words: Um Guia Abrangente](/words/pt/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)

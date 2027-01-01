@@ -208,6 +208,6 @@ Viel Spaß beim Programmieren, und mögen Ihre Klartext‑Konvertierungen für i
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Dokument als TXT speichern – Schnellleitfaden zum Exportieren von Word‑Mathematik](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [docx zu Markdown konvertieren – Mathe‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Wie man LaTeX aus Word exportiert: DOCX zu Markdown konvertieren & als PDF speichern](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Dokument als TXT speichern – Schnellleitfaden zum Exportieren von Word‑Mathematik](/words/de/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [docx zu Markdown konvertieren – Mathe‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/de/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Wie man LaTeX aus Word exportiert: DOCX zu Markdown konvertieren & als PDF speichern](/words/de/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

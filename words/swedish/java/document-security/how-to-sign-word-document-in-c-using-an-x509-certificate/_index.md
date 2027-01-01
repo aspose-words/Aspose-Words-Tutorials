@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Lär dig hur du signerar Word-dokument med en digital signatur för kontraktsfiler.
   Denna guide täcker hur du laddar ett x509‑certifikat från en PFX och skapar signaturen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -213,6 +213,6 @@ Känn dig fri att anpassa koden till din egen projektstruktur, och lycka till me
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Upptäck digital signatur i Word-dokument](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Åtkomst och verifiera signatur i Word-dokument](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Signera befintlig signaturlinje i Word-dokument](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Upptäck digital signatur i Word-dokument](/words/sv/net/programming-with-fileformat/detect-document-signatures/)
+- [Åtkomst och verifiera signatur i Word-dokument](/words/sv/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Signera befintlig signaturlinje i Word-dokument](/words/sv/net/programming-with-digital-signatures/signing-existing-signature-line/)

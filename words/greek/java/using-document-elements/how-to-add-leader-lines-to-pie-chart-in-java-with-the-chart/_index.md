@@ -203,6 +203,6 @@ public class AddLeaderLinesDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Add Date Time Values To Axis Of A Chart](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Add Date Time Values To Axis Of A Chart](/words/el/net/programming-with-charts/date-time-values-to-axis/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/el/net/working-with-charts/insert-column-chart/)

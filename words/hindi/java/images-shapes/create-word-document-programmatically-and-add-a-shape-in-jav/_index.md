@@ -200,6 +200,6 @@ Happy coding, and enjoy automating your Word documents!
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकते हैं।
 
-- [Aspose.Words for Java के साथ खाली Word दस्तावेज़ कैसे बनाएं](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-- [Java का उपयोग करके Word दस्तावेज़ में shape कैसे छुपाएँ](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Word दस्तावेज़ Java – Rectangle shape को शैडो इफ़ेक्ट के साथ जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java के साथ खाली Word दस्तावेज़ कैसे बनाएं](/words/hi/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Java का उपयोग करके Word दस्तावेज़ में shape कैसे छुपाएँ](/words/hi/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Word दस्तावेज़ Java – Rectangle shape को शैडो इफ़ेक्ट के साथ जोड़ें](/words/hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

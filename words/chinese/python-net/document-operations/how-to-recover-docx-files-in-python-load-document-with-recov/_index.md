@@ -205,6 +205,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [how to recover docx – C# guide for corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/zh/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/zh/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [how to recover docx – C# guide for corrupted Word files](/words/zh/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)

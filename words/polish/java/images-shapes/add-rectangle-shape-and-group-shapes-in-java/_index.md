@@ -231,6 +231,6 @@ Od tego miejsca możesz eksplorować:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wstaw kształt prostokąta w Javie – grupowanie i pozycjonowanie kształtów](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
-- [Jak tworzyć i wstawiać elipsy oraz prostokąty wewnątrz grupy kształtów w dokumencie Word przy użyciu Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Utwórz kształt prostokąta w dokumencie Word przy użyciu Javy](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
+- [Wstaw kształt prostokąta w Javie – grupowanie i pozycjonowanie kształtów](/words/pl/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
+- Jak tworzyć i wstawiać elipsy oraz prostokąty wewnątrz grupy kształtów w dokumencie Word przy użyciu Aspose.Words
+- [Utwórz kształt prostokąta w dokumencie Word przy użyciu Javy](/words/pl/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)

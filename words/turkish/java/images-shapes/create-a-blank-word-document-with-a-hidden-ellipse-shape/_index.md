@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Aspose.Words kullanarak boş bir Word belgesi oluşturun ve bir elips şekli
   gizleyin. Word'de şekli nasıl gizleyeceğinizi, elipsi nasıl ekleyeceğinizi ve gizli
   şekli nasıl hızlı bir şekilde oluşturacağınızı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -230,5 +230,5 @@ Farklı şekil tipleri, boyutları ve gizli‑durum mantığını deneyerek otom
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words ile Word'de Dikdörtgen Şekil Oluşturma – Adım Adım Kılavuz](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words ile Word'de Dikdörtgen Şekil Oluşturma – Adım Adım Kılavuz](/words/tr/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/tr/net/working-with-shapes/add-group-shape/)

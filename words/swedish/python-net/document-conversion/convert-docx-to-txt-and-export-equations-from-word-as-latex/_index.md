@@ -218,4 +218,4 @@ Lycklig kodning, och må din LaTeX alltid kompilera på första försöket!
 
 ## Vad bör du lära dig härnäst?
 
-- [Spara dokument som Txt – Exportera Word Math till LaTeX i C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Spara dokument som Txt – Exportera Word Math till LaTeX i C#](/words/sv/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

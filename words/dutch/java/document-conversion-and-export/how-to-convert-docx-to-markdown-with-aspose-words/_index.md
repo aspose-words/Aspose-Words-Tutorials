@@ -229,6 +229,6 @@ Je weet nu hoe je **docx naar markdown** kunt **converteren** en **Word‑tabell
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [Convert Word to Markdown – Complete Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/nl/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Convert Word to Markdown – Complete Guide with Image Extraction](/words/nl/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/nl/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

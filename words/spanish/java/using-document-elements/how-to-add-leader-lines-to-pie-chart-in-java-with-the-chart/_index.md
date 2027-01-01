@@ -204,6 +204,6 @@ A continuación, considera explorar temas relacionados como **explosión de grá
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear un gráfico de columnas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Agregar valores de fecha y hora al eje de un gráfico](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Cómo crear un gráfico de columnas usando Aspose.Words para Java](/words/es/java/document-conversion-and-export/using-charts/)
+- [Agregar valores de fecha y hora al eje de un gráfico](/words/es/net/programming-with-charts/date-time-values-to-axis/)
+- [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/es/net/working-with-charts/insert-column-chart/)

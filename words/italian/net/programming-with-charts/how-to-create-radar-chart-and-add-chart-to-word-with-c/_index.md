@@ -200,6 +200,6 @@ Ora sai come **creare un grafico radar** e **aggiungere un grafico a Word** usan
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
+- [Insert Scatter Chart in Word Document](/words/it/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/it/net/working-with-charts/insert-column-chart/)
+- [Hide Chart Axis In A Word Document](/words/it/net/programming-with-charts/hide-chart-axis/)

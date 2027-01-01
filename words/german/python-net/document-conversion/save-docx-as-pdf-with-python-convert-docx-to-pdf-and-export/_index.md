@@ -196,6 +196,6 @@ Wenn Sie auf ein Problem stoßen oder Ideen haben, wie Sie diesen Leitfaden erwe
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Dokument mit Aspose.Words für Java als PDF speichert](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Erstellen eines barrierefreien PDFs aus DOCX – Vollständiger Leitfaden](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/english/java/document-converting/using-document-converting/)
+- [Wie man ein Dokument mit Aspose.Words für Java als PDF speichert](/words/de/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Erstellen eines barrierefreien PDFs aus DOCX – Vollständiger Leitfaden](/words/de/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/de/java/document-converting/using-document-converting/)

@@ -206,6 +206,6 @@ Ada pertanyaan lebih lanjut? Silakan tinggalkan komentar atau buka issue di repo
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat file teks biasa dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Mengonversi docx ke markdown – Mengekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Cara Mengekspor LaTeX dari Word: Mengonversi DOCX ke Markdown & Menyimpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Cara membuat file teks biasa dengan Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Mengonversi docx ke markdown – Mengekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/id/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Cara Mengekspor LaTeX dari Word: Mengonversi DOCX ke Markdown & Menyimpan sebagai PDF](/words/id/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

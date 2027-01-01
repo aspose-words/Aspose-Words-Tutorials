@@ -239,5 +239,5 @@ Omówiliśmy **jak ładować czcionki** w .NET poprzez:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Ustaw foldery czcionek systemowych i własnych](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [Jak wykrywać czcionki w Aspose.Words – Obsługa ostrzeżeń i ustawień](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Ustaw foldery czcionek systemowych i własnych](/words/pl/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [Jak wykrywać czcionki w Aspose.Words – Obsługa ostrzeżeń i ustawień](/words/pl/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

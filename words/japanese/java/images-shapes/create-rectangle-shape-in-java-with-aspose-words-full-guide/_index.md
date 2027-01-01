@@ -233,6 +233,6 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Word ドキュメント作成 Java – 矩形シェイプに影効果を追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java でドキュメントを PDF として保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java の DocumentBuilder を使用してフォームフィールドを作成し、コンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Word ドキュメント作成 Java – 矩形シェイプに影効果を追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java でドキュメントを PDF として保存する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java の DocumentBuilder を使用してフォームフィールドを作成し、コンテンツを追加する方法](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)

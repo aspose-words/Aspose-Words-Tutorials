@@ -207,6 +207,6 @@ Hãy thử script, khám phá các thiết lập tùy chọn, và tích hợp n�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-- [How to save Word as PDF with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
-- [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/vi/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
+- [How to save Word as PDF with Aspose.Words for Python](/words/vi/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
+- [How to convert DOCX to PDF in Python using Aspose.Words](/words/vi/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)

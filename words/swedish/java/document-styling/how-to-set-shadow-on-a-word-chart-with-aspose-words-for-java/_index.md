@@ -221,6 +221,6 @@ Redo för nästa utmaning? Utforska **how to add data labels**, **customize char
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Skapa Word‑dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Hur man ställer in LoadOptions i Aspose.Words för Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-charts/)
+- [Skapa Word‑dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/sv/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hur man ställer in LoadOptions i Aspose.Words för Java](/words/sv/java/document-loading-and-saving/using-load-options/)

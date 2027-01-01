@@ -247,6 +247,6 @@ Siéntete libre de experimentar: prueba a explotar otra rebanada, ajusta el tama
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/es/net/working-with-charts/insert-column-chart/)
+- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/es/net/working-with-charts/insert-simple-column-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/es/net/working-with-charts/insert-area-chart/)

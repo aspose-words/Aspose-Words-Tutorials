@@ -202,6 +202,6 @@ Punya pertanyaan tentang penanganan tabel, catatan kaki, atau font khusus? Tingg
 
 ## Tutorial Terkait
 
-- [Cara Mengekspor Markdown dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Cara Mengekspor LaTeX dari Word: Mengonversi DOCX ke Markdown & Menyimpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Convert docx to markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Cara Mengekspor Markdown dengan Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Cara Mengekspor LaTeX dari Word: Mengonversi DOCX ke Markdown & Menyimpan sebagai PDF](/words/id/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Convert docx to markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/id/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

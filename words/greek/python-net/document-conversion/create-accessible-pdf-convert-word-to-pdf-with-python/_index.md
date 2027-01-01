@@ -227,6 +227,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Προσβάσιμου PDF από Word – Μετατροπή σε PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Δημιουργία Προσβάσιμου PDF – Οδηγός Βήμα‑βήμα για Συμμόρφωση PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
+- [Δημιουργία Προσβάσιμου PDF από Word – Μετατροπή σε PDF/UA](/words/el/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Δημιουργία Προσβάσιμου PDF – Οδηγός Βήμα‑βήμα για Συμμόρφωση PDF/UA](/words/el/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words για Java](/words/el/java/document-converting/using-document-converting/)

@@ -190,6 +190,6 @@ public class GroupShapeDemo {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [สร้าง Group Shape ในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [สร้างเอกสาร Word ด้วย Java – เพิ่มสี่เหลี่ยมรูปทรงพร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [แทรกรูปทรงในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [สร้าง Group Shape ในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET](/words/th/net/working-with-shapes/add-group-shape/)
+- [สร้างเอกสาร Word ด้วย Java – เพิ่มสี่เหลี่ยมรูปทรงพร้อมเงา](/words/th/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [แทรกรูปทรงในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET](/words/th/net/working-with-shapes/insert-shape/)

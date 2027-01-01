@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: DOCX dosyasından hızlıca erişilebilir PDF oluşturun. docx to pdf dönüşümünü,
   word'ü pdf'ye dışa aktarmayı öğrenin ve PDF/UA‑1 uyumluluğu ile belgeyi pdf olarak
   kaydedin.
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

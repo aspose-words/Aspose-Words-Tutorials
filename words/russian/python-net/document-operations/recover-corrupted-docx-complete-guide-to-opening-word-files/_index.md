@@ -223,5 +223,5 @@ load_options.recovery_mode = aw.loading.RecoveryMode.REPAIR
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Восстановление повреждённого DOCX – открыть и загрузить документ Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Восстановление повреждённого DOCX – открыть и загрузить документ Word](/words/ru/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/ru/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

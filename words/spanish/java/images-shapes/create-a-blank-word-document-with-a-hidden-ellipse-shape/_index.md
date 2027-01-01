@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Crea un documento Word en blanco y oculta una forma elíptica usando Aspose.Words.
   Aprende cómo ocultar una forma en Word, cómo insertar una elipse y crear una forma
   oculta rápidamente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -230,5 +230,5 @@ Siéntete libre de experimentar con diferentes tipos de forma, tamaños y lógic
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear forma de rectángulo en Word con Aspose.Words – Guía paso a paso](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Crear forma de grupo en documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Crear forma de rectángulo en Word con Aspose.Words – Guía paso a paso](/words/es/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Crear forma de grupo en documento Word usando Aspose.Words para .NET](/words/es/net/working-with-shapes/add-group-shape/)

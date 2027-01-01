@@ -295,6 +295,6 @@ Vi har gått igenom ett komplett, end‑to‑end‑arbetsflöde som **återstäl
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringssätt i dina egna projekt.
 
-- [Återställ korrupt DOCX & konvertera Word till Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Återställ korrupt DOCX – öppna & ladda Word‑dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Hur man exporterar LaTeX från Word: konvertera DOCX till Markdown & spara som PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Återställ korrupt DOCX & konvertera Word till Markdown](/words/sv/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Återställ korrupt DOCX – öppna & ladda Word‑dokument](/words/sv/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Hur man exporterar LaTeX från Word: konvertera DOCX till Markdown & spara som PDF](/words/sv/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

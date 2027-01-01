@@ -244,6 +244,6 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [復原損毀的 DOCX – 開啟與載入 Word 文件](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [復原損毀的 DOCX 並將 Word 轉換為 Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [精通 Aspose.Words 在 Python 中的 Markdown 載入選項，以提升文件處理](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [復原損毀的 DOCX – 開啟與載入 Word 文件](/words/zh-hant/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [復原損毀的 DOCX 並將 Word 轉換為 Markdown](/words/zh-hant/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [精通 Aspose.Words 在 Python 中的 Markdown 載入選項，以提升文件處理](/words/zh-hant/python-net/document-operations/aspose-words-markdown-load-options-python/)

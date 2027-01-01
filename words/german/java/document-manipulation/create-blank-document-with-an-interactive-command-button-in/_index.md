@@ -221,6 +221,6 @@ Experimentieren Sie gern mit der Größe, Position und Beschriftung der Schaltfl
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Create Vba Project in Word Document](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/de/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create Vba Project in Word Document](/words/de/net/working-with-vba-macros/create-vba-project/)
+- [Create New Word Document](/words/de/net/add-content-using-documentbuilder/create-new-document/)

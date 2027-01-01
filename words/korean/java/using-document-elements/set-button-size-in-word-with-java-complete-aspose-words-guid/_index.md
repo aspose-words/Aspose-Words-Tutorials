@@ -224,6 +224,6 @@ If you hit any snags, drop a comment below. Happy coding, and enjoy the power of
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words for Java에서 LoadOptions 설정 방법](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Aspose.Words for Java를 사용하여 Word 문서에서 바닥글 제거하는 방법](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java&#58; Word 문서 처리 종합 가이드](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java에서 LoadOptions 설정 방법](/words/ko/java/document-loading-and-saving/using-load-options/)
+- [Aspose.Words for Java를 사용하여 Word 문서에서 바닥글 제거하는 방법](/words/ko/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java&#58; Word 문서 처리 종합 가이드](/words/ko/java/document-operations/aspose-words-java-master-word-processing/)

@@ -240,6 +240,6 @@ Give it a try, tweak the placeholder text, and watch how quickly you can generat
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Comment enregistrer un document au format PDF avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Comment charger du HTML et enregistrer en DOCX avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Comment enregistrer un document au format PDF avec Aspose.Words for Java](/words/fr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Comment charger du HTML et enregistrer en DOCX avec Aspose.Words for Java](/words/fr/java/document-loading-and-saving/loading-and-saving-html-documents/)

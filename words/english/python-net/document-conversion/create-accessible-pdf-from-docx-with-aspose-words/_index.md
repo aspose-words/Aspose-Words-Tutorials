@@ -211,6 +211,6 @@ Feel free to experiment with additional options in `PdfSaveOptions`—such as do
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from DOCX – Complete Guide](/words/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/java/document-converting/using-document-converting/)

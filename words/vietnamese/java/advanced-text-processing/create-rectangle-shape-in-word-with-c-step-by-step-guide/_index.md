@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Tìm hiểu cách lưu tài liệu Word .NET bằng cách tạo rectangle shape, thêm
   shadow effect và xuất tệp bằng Aspose.Words cho C#. Thực hiện theo hướng dẫn step‑by‑step.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

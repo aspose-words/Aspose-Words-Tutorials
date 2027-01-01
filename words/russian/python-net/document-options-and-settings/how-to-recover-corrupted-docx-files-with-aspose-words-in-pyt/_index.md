@@ -241,6 +241,6 @@ API идентичен для .NET, Java и Python. Главное — созд�
 
 Следующие уроки охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/ru/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/ru/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/ru/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

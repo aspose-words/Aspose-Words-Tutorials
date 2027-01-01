@@ -194,6 +194,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Build Table](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Build Table With Style](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Build Table With Borders](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Build Table](/words/pl/net/add-content-using-documentbuilder/build-table/)
+- [Build Table With Style](/words/pl/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Build Table With Borders](/words/pl/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

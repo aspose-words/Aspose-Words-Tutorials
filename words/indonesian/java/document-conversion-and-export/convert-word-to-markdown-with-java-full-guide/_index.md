@@ -228,4 +228,4 @@ Ada variasi yang Anda coba? Bagikan di komentar, dan selamat coding!
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Simpan Gambar Word – Convert Word to Markdown dengan Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Simpan Gambar Word – Convert Word to Markdown dengan Aspose](/words/id/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

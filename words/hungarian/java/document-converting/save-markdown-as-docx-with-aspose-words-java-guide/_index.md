@@ -232,5 +232,5 @@ public class MarkdownToDocxConverter {
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Docx konvertálása markdown-re – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [HTML betöltése és DOCX-be mentése az Aspose.Words for Java segítségével](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Docx konvertálása markdown-re – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [HTML betöltése és DOCX-be mentése az Aspose.Words for Java segítségével](/words/hu/java/document-loading-and-saving/loading-and-saving-html-documents/)

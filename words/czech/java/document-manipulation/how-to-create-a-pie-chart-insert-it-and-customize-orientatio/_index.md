@@ -183,5 +183,5 @@ Neváhejte upravit data, index výseče nebo úhel rotace tak, aby odpovídaly v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vložit koláčový graf do dokumentu Word pomocí Javy](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Jak rozšířit výseč koláčového grafu v Javě – tutoriál grafu Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Jak vložit koláčový graf do dokumentu Word pomocí Javy](/words/cs/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Jak rozšířit výseč koláčového grafu v Javě – tutoriál grafu Aspose.Words](/words/cs/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)

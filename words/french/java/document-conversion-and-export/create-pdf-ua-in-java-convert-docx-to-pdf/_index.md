@@ -274,5 +274,5 @@ R : Oui, Aspose.Words préserve les polices, les tableaux, les en‑têtes/pie
 ## Tutoriels associés
 
 - [Créer un PDF accessible – Guide étape par étape pour convertir Word en](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Exporter Docx en Pdf – Guide complet pour créer un PDF accessible](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Exporter Docx en Pdf – Guide complet pour créer un PDF accessible
 - [Générer un PDF accessible à partir de Word avec Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

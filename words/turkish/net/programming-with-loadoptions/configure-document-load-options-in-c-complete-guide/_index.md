@@ -259,6 +259,6 @@ Kodlamaktan keyif alın ve belgeleriniz her zaman istediğiniz gibi görüntüle
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Gelişmiş Belge İşleme için Python'da Aspose.Words Markdown Yükleme Seçeneklerini Öğrenin](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [HTML, RTF ve TXT Seçenekleriyle Belge Yüklemeyi Optimize Etme](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Aspose.Words for Java'da Belge Seçenekleri ve Ayarlarını Kullanma](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Gelişmiş Belge İşleme için Python'da Aspose.Words Markdown Yükleme Seçeneklerini Öğrenin](/words/tr/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [HTML, RTF ve TXT Seçenekleriyle Belge Yüklemeyi Optimize Etme](/words/tr/java/word-processing/optimizing-document-loading-options/)
+- [Aspose.Words for Java'da Belge Seçenekleri ve Ayarlarını Kullanma](/words/tr/java/document-manipulation/using-document-options-and-settings/)

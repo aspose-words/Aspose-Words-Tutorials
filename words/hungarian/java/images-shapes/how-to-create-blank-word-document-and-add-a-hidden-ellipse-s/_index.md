@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Hozzon létre egy üres Word-dokumentumot egy rejtett ellipszissel C#-ban.
   Tanulja meg, hogyan lehet elrejteni a formát a Wordben, és hogyan generáljon programozottan
   rejtett alakzatot.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -225,5 +225,5 @@ Jó kódolást!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-- [Word dokumentum létrehozása árnyékolt téglalappal – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
+- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/add-group-shape/)
+- [Word dokumentum létrehozása árnyékolt téglalappal – Lépésről‑lépésre útmutató](/words/hu/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)

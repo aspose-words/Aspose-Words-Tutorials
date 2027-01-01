@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: วิธีเพิ่มคอนโทรล ActiveX และแทรกแผนภูมิวงกลมในเอกสาร Word ด้วย Aspose.Words.
   แยกชิ้นส่วนหนึ่งของแผนภูมิและบันทึกเป็นไฟล์ DOCX เพียงไม่กี่ขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -202,6 +202,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ.
 
-- [แทรกแผนภูมิคอลัมน์ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [แทรกแผนภูมิคอลัมน์แบบง่ายใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [แทรกแผนภูมิบับเบิลใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [แทรกแผนภูมิคอลัมน์ใน Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-charts/insert-column-chart/)
+- [แทรกแผนภูมิคอลัมน์แบบง่ายใน Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-charts/insert-simple-column-chart/)
+- [แทรกแผนภูมิบับเบิลใน Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-charts/insert-bubble-chart/)

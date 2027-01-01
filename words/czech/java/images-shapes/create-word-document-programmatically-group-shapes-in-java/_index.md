@@ -181,6 +181,6 @@ Spuštěním metody `main` vznikne soubor pojmenovaný **GroupShapeExample.docx*
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Vytvoření obdélníkového tvaru ve Wordu s Javou – Kompletní průvodce](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Vytvoření skupinového tvaru ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru s efektem stínu](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Vytvoření obdélníkového tvaru ve Wordu s Javou – Kompletní průvodce](/words/cs/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Vytvoření skupinového tvaru ve Word dokumentu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/add-group-shape/)

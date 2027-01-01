@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Wenden Sie den Schatteneffekt auf eine Form in C# mit Aspose.Words an.
   Erfahren Sie, wie Sie einer Form einen Schatten hinzufügen, die Schatten‑Transparenz
   ändern und die Schattenfarbe schnell einstellen.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

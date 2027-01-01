@@ -267,6 +267,6 @@ Lycka till med kodandet, och känn dig fri att experimentera med andra diagramin
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hur man sparar dokument som PDF med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Ställ in standardalternativ för datamärkningar i ett diagram](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-charts/)
+- [Hur man sparar dokument som PDF med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Ställ in standardalternativ för datamärkningar i ett diagram](/words/sv/net/programming-with-charts/default-options-for-data-labels/)

@@ -242,6 +242,6 @@ Chạy
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển Word sang PDF bằng Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Cách lưu tài liệu dưới dạng pdf với Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Chuyển Word sang PDF với Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
+- [Cách chuyển Word sang PDF bằng Aspose.Words for Java](/words/vi/java/document-converting/using-document-converting/)
+- [Cách lưu tài liệu dưới dạng pdf với Aspose.Words for Java](/words/vi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Chuyển Word sang PDF với Aspose.Words for Java](/words/vi/java/document-converting/exporting-documents-to-pdf/)

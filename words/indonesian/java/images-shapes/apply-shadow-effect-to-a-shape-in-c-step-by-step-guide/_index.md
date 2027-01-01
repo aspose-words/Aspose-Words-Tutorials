@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Terapkan efek bayangan pada bentuk di C# dengan Aspose.Words. Pelajari
   cara menambahkan bayangan ke bentuk, mengubah transparansi bayangan, dan mengatur
   warna bayangan dengan cepat.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

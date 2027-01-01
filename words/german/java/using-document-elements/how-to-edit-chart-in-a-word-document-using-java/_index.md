@@ -268,6 +268,6 @@ Viel Spaß beim Coden und experimentieren Sie gern mit anderen Diagrammeinstellu
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Wie man ein Säulendiagramm mit Aspose.Words for Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
-- [Wie man ein Dokument mit Aspose.Words for Java als PDF speichert](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Standardoptionen für Datenbeschriftungen in einem Diagramm festlegen](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Wie man ein Säulendiagramm mit Aspose.Words for Java erstellt](/words/de/java/document-conversion-and-export/using-charts/)
+- [Wie man ein Dokument mit Aspose.Words for Java als PDF speichert](/words/de/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Standardoptionen für Datenbeschriftungen in einem Diagramm festlegen](/words/de/net/programming-with-charts/default-options-for-data-labels/)

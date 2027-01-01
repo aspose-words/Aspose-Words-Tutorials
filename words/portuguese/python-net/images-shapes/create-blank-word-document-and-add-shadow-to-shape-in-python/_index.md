@@ -198,6 +198,6 @@ Sinta‑se à vontade para experimentar os parâmetros e integrar esta técnica 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais, com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Criar documento Word em branco e adicionar sombra a forma – Guia completo em Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [Como adicionar sombra a uma forma Word usando Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [Adicionar sombra a forma no Word com Python – Guia completo](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [Criar documento Word em branco e adicionar sombra a forma – Guia completo em Python](/words/pt/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Como adicionar sombra a uma forma Word usando Python](/words/pt/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [Adicionar sombra a forma no Word com Python – Guia completo](/words/pt/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

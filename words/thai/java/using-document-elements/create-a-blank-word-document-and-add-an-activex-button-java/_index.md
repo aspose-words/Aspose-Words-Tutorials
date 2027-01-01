@@ -186,6 +186,6 @@ public class ActiveXButtonDemo {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจคของคุณ
 
-- [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมผืนผ้าพร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [เพิ่มลายน้ำในเอกสารโดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมผืนผ้าพร้อมเงา](/words/th/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/th/java/document-manipulation/adding-content-using-documentbuilder/)
+- [เพิ่มลายน้ำในเอกสารโดยใช้ Aspose.Words for Java](/words/th/java/document-conversion-and-export/using-watermarks-to-documents/)

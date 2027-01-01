@@ -184,6 +184,6 @@ Esplora argomenti correlati come **come inserire un grafico** da fonti dati este
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Imposta opzioni predefinite per le etichette dei dati in un grafico](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/it/java/document-conversion-and-export/using-charts/)
+- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/it/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Imposta opzioni predefinite per le etichette dei dati in un grafico](/words/it/net/programming-with-charts/default-options-for-data-labels/)

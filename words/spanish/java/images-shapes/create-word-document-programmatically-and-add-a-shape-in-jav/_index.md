@@ -200,6 +200,6 @@ A partir de aquí puedes:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear un documento Word en blanco con Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-- [Cómo ocultar forma en un documento Word usando Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Crear documento Word Java – Agregar forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Cómo crear un documento Word en blanco con Aspose.Words for Java](/words/es/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Cómo ocultar forma en un documento Word usando Java](/words/es/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Crear documento Word Java – Agregar forma rectangular con efecto de sombra](/words/es/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

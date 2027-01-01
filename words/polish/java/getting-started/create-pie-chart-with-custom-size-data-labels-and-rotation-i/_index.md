@@ -241,6 +241,6 @@ Teraz wiesz, jak **create pie chart** w Javie, **set chart size**, włączyć **
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [jak wstawić wykres kołowy w Word – dodać etykietę procentową](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Jak rozdzielić segment wykresu kołowego w Javie – samouczek wykresu Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Wstaw wykres kołowy w Javie – rozdziel, obróć i podświetl segmenty](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [jak wstawić wykres kołowy w Word – dodać etykietę procentową](/words/pl/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Jak rozdzielić segment wykresu kołowego w Javie – samouczek wykresu Aspose.Words](/words/pl/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Wstaw wykres kołowy w Javie – rozdziel, obróć i podświetl segmenty](/words/pl/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

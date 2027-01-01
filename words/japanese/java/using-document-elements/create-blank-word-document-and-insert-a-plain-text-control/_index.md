@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: C# を使用して空白の Word 文書を作成し、プレースホルダー テキストを設定してから docx として保存します。プレーンテキスト コントロールの挿入方法とプレースホルダー名の追加方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -229,6 +229,6 @@ namespace WordSdtExample
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word文書にテキスト入力フォームフィールドを挿入する](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Aspose.Words を使用して表付きの Word 文書を作成する](/words/english/net/add-content-using-document-builder/build-table/)
-- [Aspose.Words を使用してヘッダーとフッター付きの Word 文書を作成する](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Word文書にテキスト入力フォームフィールドを挿入する](/words/ja/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Aspose.Words を使用して表付きの Word 文書を作成する](/words/ja/net/add-content-using-document-builder/build-table/)
+- [Aspose.Words を使用してヘッダーとフッター付きの Word 文書を作成する](/words/ja/net/header-footer-formatting/create-header-footer/)

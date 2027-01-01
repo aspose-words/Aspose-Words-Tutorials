@@ -204,6 +204,6 @@ Jste připraveni na další výzvu? Zkuste export do jiných plain‑text formá
 
 ## Související tutoriály
 
-- [Převést Docx na Txt](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – Převést DOCX na PDF v Javě](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Převést docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Převést Docx na Txt](/words/cs/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – Převést DOCX na PDF v Javě](/words/cs/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Převést docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/cs/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

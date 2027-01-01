@@ -246,6 +246,6 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/ja/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/ja/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/ja/python-net/document-operations/aspose-words-markdown-load-options-python/)

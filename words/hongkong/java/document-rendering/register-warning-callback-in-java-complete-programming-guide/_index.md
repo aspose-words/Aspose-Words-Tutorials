@@ -229,5 +229,5 @@ Document loaded and saved successfully.
 
 ## 相關教學
 
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/zh-hant/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Warning Callback In Word Document](/words/zh-hant/net/programming-with-loadoptions/warning-callback/)

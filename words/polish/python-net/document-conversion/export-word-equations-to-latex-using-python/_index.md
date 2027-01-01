@@ -173,6 +173,6 @@ Następnie rozważ zgłębienie tych powiązanych tematów:
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [zapisz docx jako txt – Eksportuj Word Math do LaTeX przy użyciu Pythona](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [Konwertuj docx do txt i eksportuj równania Word do LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [Zapisz dokument jako TXT – Eksportuj Word Math do LaTeX przy użyciu Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [zapisz docx jako txt – Eksportuj Word Math do LaTeX przy użyciu Pythona](/words/pl/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [Konwertuj docx do txt i eksportuj równania Word do LaTeX](/words/pl/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [Zapisz dokument jako TXT – Eksportuj Word Math do LaTeX przy użyciu Aspose.Words](/words/pl/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

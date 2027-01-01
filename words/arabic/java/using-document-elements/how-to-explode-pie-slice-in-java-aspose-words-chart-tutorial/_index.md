@@ -235,6 +235,6 @@ public class PieChartDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [كيفية تحميل مستندات Word باستخدام Aspose.Words Java: دليل شامل](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-charts/)
+- [كيفية تحميل مستندات Word باستخدام Aspose.Words Java: دليل شامل](/words/ar/java/document-operations/aspose-words-java-master-word-processing/)
+- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/ar/java/document-manipulation/adding-content-using-documentbuilder/)

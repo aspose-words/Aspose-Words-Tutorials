@@ -207,6 +207,6 @@ Boldog kódolást!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Using Themes and Styles in Word Document](/words/english/net/programming-with-styles-and-themes/)
-- [Set Theme Properties in Word Document](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/hu/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Using Themes and Styles in Word Document](/words/hu/net/programming-with-styles-and-themes/)
+- [Set Theme Properties in Word Document](/words/hu/net/programming-with-styles-and-themes/set-theme-properties/)

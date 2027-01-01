@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: PDF dokumentum létrehozása C#-ban, és tanuld meg, hogyan adhatsz hozzá
   téglalap alakzatot, állíthatsz be kitöltőszínt, módosíthatod az alakzat méretét
   és beállíthatod az átlátszóságot néhány lépésben.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

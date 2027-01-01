@@ -246,6 +246,6 @@ Chạy chương trình sẽ minh họa cách **load file from directory**, **set
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [khôi phục docx bị hỏng với Aspose.Words – đặt chế độ phục hồi và tùy chọn tải](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [Cách tải tài liệu RTF với cấu hình RTF Load Options trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Thành thạo Markdown Load Options với Aspose.Words cho Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [khôi phục docx bị hỏng với Aspose.Words – đặt chế độ phục hồi và tùy chọn tải](/words/vi/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Cách tải tài liệu RTF với cấu hình RTF Load Options trong Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Thành thạo Markdown Load Options với Aspose.Words cho Java](/words/vi/java/document-operations/master-markdown-load-options-aspose-words-java/)

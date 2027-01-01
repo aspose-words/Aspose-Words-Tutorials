@@ -239,6 +239,6 @@ A: 로직을 루프 안에 넣고 `LoadOptions` 인스턴스를 재사용하며 
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하거나 연관된 주제를 다룹니다. 각각 완전한 코드 예제와 단계별 설명을 제공하므로 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/ko/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [How to save document as pdf with Aspose.Words for Java](/words/ko/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/ko/java/document-converting/converting-documents-images/)

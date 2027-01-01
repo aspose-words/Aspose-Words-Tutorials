@@ -260,6 +260,6 @@ Apache POI 会为旧的二进制格式自行进行字符集检测，但向加载
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步说明，助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Java 中使用 Aspose.Words 将 RTF 文本转换为 UTF-8 编码](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words for Java 设置选项完整指南](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [使用 Aspose.Words LoadOptions 恢复损坏的 DOCX Word 文档 – Java 指南](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [如何在 Java 中使用 Aspose.Words 将 RTF 文本转换为 UTF-8 编码](/words/zh/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words for Java 设置选项完整指南](/words/zh/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [使用 Aspose.Words LoadOptions 恢复损坏的 DOCX Word 文档 – Java 指南](/words/zh/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

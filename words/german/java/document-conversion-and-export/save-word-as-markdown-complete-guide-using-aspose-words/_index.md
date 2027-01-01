@@ -297,5 +297,5 @@ Passen Sie den Code gerne an die Architektur Ihres Projekts an und teilen Sie Ih
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word‑Bilder speichern – Word in Markdown konvertieren mit Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-- [docx in markdown konvertieren – Mathe‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Word‑Bilder speichern – Word in Markdown konvertieren mit Aspose](/words/de/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [docx in markdown konvertieren – Mathe‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/de/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

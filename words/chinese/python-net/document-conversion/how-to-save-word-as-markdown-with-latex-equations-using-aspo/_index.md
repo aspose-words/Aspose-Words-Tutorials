@@ -240,6 +240,6 @@ python convert_to_md.py
 
 以下教程涵盖与本指南密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [Save Word as Markdown – Complete Guide to Convert DOCX to Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [Save word as markdown – Export Math to LaTeX with Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [save docx as markdown – Export Word Math to LaTeX with Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [Save Word as Markdown – Complete Guide to Convert DOCX to Markdown](/words/zh/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [Save word as markdown – Export Math to LaTeX with Java](/words/zh/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [save docx as markdown – Export Word Math to LaTeX with Aspose.Words](/words/zh/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

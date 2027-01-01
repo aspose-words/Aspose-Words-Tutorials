@@ -216,6 +216,6 @@ public class PieChartDemo {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Вставка точечной диаграммы](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [Вставка областной диаграммы](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/ru/java/document-conversion-and-export/using-charts/)
+- [Вставка точечной диаграммы](/words/ru/net/programming-with-charts/insert-scatter-chart/)
+- [Вставка областной диаграммы](/words/ru/net/programming-with-charts/insert-area-chart/)

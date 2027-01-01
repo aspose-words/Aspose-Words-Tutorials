@@ -277,5 +277,5 @@ Từ đây bạn có thể:
 
 ## Bạn nên học gì tiếp theo?
 
-- [Cách nhúng hình ảnh vào Markdown khi chuyển đổi DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Lưu hình ảnh Word – Chuyển đổi Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Cách nhúng hình ảnh vào Markdown khi chuyển đổi DOCX](/words/vi/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Lưu hình ảnh Word – Chuyển đổi Word sang Markdown với Aspose](/words/vi/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

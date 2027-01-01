@@ -212,5 +212,5 @@ HTML に埋め込んだ MathML など、他のエクスポート形式に興味�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Save docx as txt – Export Word Math to LaTeX with C#](/words/ja/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/ja/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

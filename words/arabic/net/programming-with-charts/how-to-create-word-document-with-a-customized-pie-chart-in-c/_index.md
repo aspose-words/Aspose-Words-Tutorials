@@ -161,6 +161,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إدراج مخطط عمودي في مستند Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [إدراج مخطط مساحي في مستند Word](/words/english/net/programming-with-charts/insert-area-chart/)
-- [إدراج مخطط مبعثر في مستند Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [إدراج مخطط عمودي في مستند Word](/words/ar/net/programming-with-charts/insert-column-chart/)
+- [إدراج مخطط مساحي في مستند Word](/words/ar/net/programming-with-charts/insert-area-chart/)
+- [إدراج مخطط مبعثر في مستند Word](/words/ar/net/programming-with-charts/insert-scatter-chart/)

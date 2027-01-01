@@ -230,5 +230,5 @@ public class MarkdownResourceCallback {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Конвертировать docx в markdown – Экспорт математических уравнений в LaTeX с Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Как встроить изображения в Markdown при конвертации DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Конвертировать docx в markdown – Экспорт математических уравнений в LaTeX с Aspose.Words](/words/ru/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Как встроить изображения в Markdown при конвертации DOCX](/words/ru/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

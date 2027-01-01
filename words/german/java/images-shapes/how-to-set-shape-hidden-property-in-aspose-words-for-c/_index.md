@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Erfahren Sie, wie Sie die Eigenschaft „Hidden“ für Formen in Aspose.Words
   für C# festlegen. Diese Anleitung zeigt das Einfügen eines Bildes und das Ausblenden
   der Form, sodass sie weder in der Benutzeroberfläche noch im Druckausgabe erscheint.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -195,6 +195,6 @@ Experimentieren Sie gern mit verschiedenen Bildformaten, Dokument‑Layouts und 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungs‑Ansätze in Ihren Projekten erkunden können.
 
-- [Rechteckige Form in Word mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Gruppenform in Word‑Dokument mit Aspose.Words für .NET hinzufügen](/words/english/net/working-with-shapes/add-group-shape/)
-- [Inline‑Bild in Word‑Dokument mit Aspose.Words einfügen](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Rechteckige Form in Word mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/de/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Gruppenform in Word‑Dokument mit Aspose.Words für .NET hinzufügen](/words/de/net/working-with-shapes/add-group-shape/)
+- [Inline‑Bild in Word‑Dokument mit Aspose.Words einfügen](/words/de/net/add-content-using-document-builder/insert-inline-image/)

@@ -252,6 +252,6 @@ doc.Save(@"C:\Projects\GrammarDemo\output_corrected.docx", result.CorrectedText)
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Load With Encoding In Word Document](/words/th/net/programming-with-loadoptions/load-with-encoding/)
+- [Load Encrypted In Word Document](/words/th/net/programming-with-loadoptions/load-encrypted-document/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/th/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

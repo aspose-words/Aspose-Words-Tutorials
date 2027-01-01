@@ -217,6 +217,6 @@ Bu varyasyonları deneyerek faturalar, sözleşmeler veya herhangi bir tekrarlan
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word Belgesi - Metin Bul ve Değiştir](/words/english/net/find-and-replace-text/)
-- [Word Belgesi Oluştur](/words/english/java/word-processing/generate-word-document/)
-- [Bozuk DOCX Kurtar – Word Belgesini Aç ve Yükle](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word Belgesi - Metin Bul ve Değiştir](/words/tr/net/find-and-replace-text/)
+- [Word Belgesi Oluştur](/words/tr/java/word-processing/generate-word-document/)
+- [Bozuk DOCX Kurtar – Word Belgesini Aç ve Yükle](/words/tr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

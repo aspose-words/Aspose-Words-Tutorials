@@ -254,6 +254,6 @@ The console will print `hidden: true` for the logo, proving that the flag is cor
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java를 사용하여 Word 문서에서 이미지 숨기기](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Create Word Document Java – Aspose.Words로 이미지 삽입 및 숨기기](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Word에서 그림 숨기기 – Aspose와 함께하는 단계별 Java 가이드](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Java를 사용하여 Word 문서에서 이미지 숨기기](/words/ko/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Create Word Document Java – Aspose.Words로 이미지 삽입 및 숨기기](/words/ko/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Word에서 그림 숨기기 – Aspose와 함께하는 단계별 Java 가이드](/words/ko/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

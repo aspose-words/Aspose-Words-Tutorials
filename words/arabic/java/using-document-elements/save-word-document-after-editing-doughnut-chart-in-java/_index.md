@@ -176,6 +176,6 @@ public class DoughnutChartEditor {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [كيفية حفظ المستند كملف PDF باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [حفظ Word مع كلمة مرور باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-charts/)
+- [كيفية حفظ المستند كملف PDF باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [حفظ Word مع كلمة مرور باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/advance-saving-options/)

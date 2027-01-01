@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Erstellen Sie ein leeres Word‑Dokument mit Aspose.Words für Java – lernen
   Sie, Platzhaltertext festzulegen, ein Plain‑Text‑Steuerelement hinzuzufügen und
   das Dokument als DOCX zu speichern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -202,5 +202,5 @@ public class SDTDemo {
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word-Dokument in Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Wie man eine reine Textdatei mit Aspose.Words für Java erstellt](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Word-Dokument in Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Wie man eine reine Textdatei mit Aspose.Words für Java erstellt](/words/de/java/document-loading-and-saving/saving-documents-as-text-files/)

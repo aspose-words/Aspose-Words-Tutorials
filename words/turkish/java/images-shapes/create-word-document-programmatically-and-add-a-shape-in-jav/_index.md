@@ -201,6 +201,6 @@ Kodlamaktan keyif alın ve Word belgelerinizi otomatikleştirmenin tadını çı
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [How to create blank word document with Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-- [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to create blank word document with Aspose.Words for Java](/words/tr/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [How to hide shape in a Word document using Java](/words/tr/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

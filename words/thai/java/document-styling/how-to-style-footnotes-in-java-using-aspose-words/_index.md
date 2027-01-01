@@ -234,6 +234,6 @@ public class FootnoteStyler {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Change Cell Borders in Tables – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
-- [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
+- [How to save document as pdf with Aspose.Words for Java](/words/th/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Change Cell Borders in Tables – Aspose.Words for Java](/words/th/java/document-conversion-and-export/formatting-tables-and-table-styles/)
+- [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/th/java/document-conversion-and-export/)

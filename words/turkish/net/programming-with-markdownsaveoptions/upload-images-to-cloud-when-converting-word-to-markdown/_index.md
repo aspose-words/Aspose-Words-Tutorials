@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-01
 description: Bir Word belgesini markdown’a dönüştürürken görüntüleri buluta yükleyin.
   Docx’ten görüntüleri nasıl çıkaracağınızı ve Azure Blob depolama alanına nasıl kaydedeceğinizi
   öğrenin.
-draft: false
 keywords:
 - upload images to cloud
 - convert word to markdown

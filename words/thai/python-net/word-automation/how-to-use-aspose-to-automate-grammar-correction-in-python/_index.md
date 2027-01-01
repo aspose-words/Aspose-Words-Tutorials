@@ -224,5 +224,5 @@ Corrected document saved to YOUR_DIRECTORY/GrammarFixed.docx
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ.
 
-- [สรุป AI & การแปลใน Python: คู่มือ Aspose.Words และ OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [วิธีจัดการตัวแปรเอกสารด้วย Aspose.Words ใน Python: คู่มือฉบับสมบูรณ์](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [สรุป AI & การแปลใน Python: คู่มือ Aspose.Words และ OpenAI](/words/th/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [วิธีจัดการตัวแปรเอกสารด้วย Aspose.Words ใน Python: คู่มือฉบับสมบูรณ์](/words/th/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

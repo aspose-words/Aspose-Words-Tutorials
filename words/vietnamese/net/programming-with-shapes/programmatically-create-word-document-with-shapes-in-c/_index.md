@@ -166,5 +166,5 @@ Khi bạn mở `GroupShape.docx` trong Microsoft Word, bạn sẽ thấy một h
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo tài liệu Word – Chèn hình chữ nhật & bóng trong C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
-- [Tạo tài liệu word bằng chương trình và nhóm các hình dạng trong C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
+- [Tạo tài liệu word bằng chương trình và nhóm các hình dạng trong C#](/words/vi/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Tạo tài liệu Word bằng chương trình với một group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)

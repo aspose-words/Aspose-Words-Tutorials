@@ -259,6 +259,6 @@ java -cp ".:path/to/aspose-words-24.9.jar" MarkdownResourceCallback
 
 以下教學與本指南的技巧密切相關，能幫助你進一步掌握 API 功能，或探索在專案中使用的其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Convert HTML to DOCX with Aspose.Words for Java](/words/english/java/document-converting/converting-html-documents/)
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Convert HTML to DOCX with Aspose.Words for Java](/words/zh-hant/java/document-converting/converting-html-documents/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/zh-hant/java/document-converting/converting-documents-images/)

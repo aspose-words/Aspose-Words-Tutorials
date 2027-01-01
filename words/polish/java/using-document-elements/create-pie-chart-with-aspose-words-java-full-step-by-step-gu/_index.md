@@ -191,6 +191,6 @@ Jeśli jesteś ciekawy innych typów wykresów — kolumnowy, słupkowy, liniowy
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [How to create column chart using Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/pl/java/)
+- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-watermarks-to-documents/)

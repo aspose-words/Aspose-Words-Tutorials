@@ -185,5 +185,5 @@ A continuación, podrías explorar **cambiar la orientación del gráfico** más
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo insertar un gráfico circular en un documento Word usando Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Cómo explotar una porción del gráfico circular en Java – tutorial de gráficos Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Cómo insertar un gráfico circular en un documento Word usando Java](/words/es/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Cómo explotar una porción del gráfico circular en Java – tutorial de gráficos Aspose.Words](/words/es/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)

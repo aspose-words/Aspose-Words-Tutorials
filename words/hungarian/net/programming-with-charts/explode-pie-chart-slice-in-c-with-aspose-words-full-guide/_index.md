@@ -236,6 +236,6 @@ Van még kérdésed a diagramok manipulálásával kapcsolatban, vagy mélyebben
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Oszlopdiagram beszúrása Wordbe Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-column-chart/)
-- [Egyszerű oszlopdiagram beszúrása Wordbe Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Területdiagram beszúrása Word dokumentumba | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Oszlopdiagram beszúrása Wordbe Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/insert-column-chart/)
+- [Egyszerű oszlopdiagram beszúrása Wordbe Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/insert-simple-column-chart/)
+- [Területdiagram beszúrása Word dokumentumba | Aspose.Words for .NET](/words/hu/net/working-with-charts/insert-area-chart/)

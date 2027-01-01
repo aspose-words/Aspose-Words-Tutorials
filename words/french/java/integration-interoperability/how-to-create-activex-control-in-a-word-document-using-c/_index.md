@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Apprenez à créer un contrôle ActiveX, à définir la taille du bouton et
   à ajouter le bouton à Word avec un exemple complet en C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -252,6 +252,6 @@ N'hésitez pas à expérimenter avec différentes tailles
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Create Word Document with Floating Image in .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Create Word Document with Floating Image in .NET](/words/fr/net/add-content-using-document-builder/insert-floating-image/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/fr/net/header-footer-formatting/create-header-footer/)
+- [Create Accessible PDF from Word – Complete Guide](/words/fr/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

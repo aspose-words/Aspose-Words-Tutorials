@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: สร้างเอกสาร Word ว่างและซ่อนรูปวงรีโดยใช้ Aspose.Words. เรียนรู้วิธีซ่อนรูปใน
   Word, วิธีแทรกรูปวงรี, และสร้างรูปที่ซ่อนอย่างรวดเร็ว.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -228,5 +228,5 @@ Feel free to experiment with different shape types, sizes, and hidden‑state lo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [สร้างรูปสี่เหลี่ยมใน Word ด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [สร้าง Group Shape ในเอกสาร Word โดยใช้ Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [สร้างรูปสี่เหลี่ยมใน Word ด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด](/words/th/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [สร้าง Group Shape ในเอกสาร Word โดยใช้ Aspose.Words for .NET](/words/th/net/working-with-shapes/add-group-shape/)

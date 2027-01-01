@@ -272,5 +272,5 @@ Ada trik yang ingin Anda bagikan? Mungkin Anda telah mengintegrasikannya dengan 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/id/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Using Document Options and Settings in Aspose.Words for Java](/words/id/java/document-manipulation/using-document-options-and-settings/)

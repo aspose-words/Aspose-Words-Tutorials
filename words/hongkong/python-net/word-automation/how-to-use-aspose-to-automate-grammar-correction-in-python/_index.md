@@ -222,5 +222,5 @@ Corrected document saved to YOUR_DIRECTORY/GrammarFixed.docx
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源都提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [Python 中的 AI 摘要與翻譯&#58; Aspose.Words 與 OpenAI 指南](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [如何在 Python 中使用 Aspose.Words 管理文件變數&#58; 完整指南](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Python 中的 AI 摘要與翻譯&#58; Aspose.Words 與 OpenAI 指南](/words/zh-hant/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [如何在 Python 中使用 Aspose.Words 管理文件變數&#58; 完整指南](/words/zh-hant/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

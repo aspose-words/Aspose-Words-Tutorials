@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Utwórz pusty dokument Word przy użyciu Aspose.Words for Java – dowiedz
   się, jak ustawić tekst zastępczy, dodać kontrolkę zwykłego tekstu i zapisać dokument
   jako docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -202,5 +202,5 @@ public class SDTDemo {
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Jak utworzyć plik tekstowy zwykły z Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak utworzyć plik tekstowy zwykły z Aspose.Words for Java](/words/pl/java/document-loading-and-saving/saving-documents-as-text-files/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Crear un documento en blanco e insertar una forma rectangular, una elipse
   y agrupar varias formas en C# usando Aspose.Words. Aprende cómo insertar formas
   y cómo crear un grupo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -181,6 +181,6 @@ Ahora sabe cómo **crear un documento en blanco**, **insertar una forma rectangu
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/es/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/es/net/working-with-shapes/insert-shape/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/es/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

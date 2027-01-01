@@ -248,6 +248,6 @@ Bạn có thể tự do điều chỉnh DPI, bố cục thư mục, hoặc thậ
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/vi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [How to Embed Images in Markdown When Converting DOCX](/words/vi/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/vi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

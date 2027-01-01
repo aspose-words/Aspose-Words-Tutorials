@@ -224,6 +224,6 @@ public class XadesEpesSignatureDemo {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Подписать Word документ](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Aspose.Words Java: Полное руководство по обработке Word документов](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose Word 轉 PDF – преобразование DOCX в PDF в Java](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Подписать Word документ](/words/ru/net/programming-with-digital-signatures/sign-document/)
+- [Aspose.Words Java: Полное руководство по обработке Word документов](/words/ru/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Word 轉 PDF – преобразование DOCX в PDF в Java](/words/ru/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

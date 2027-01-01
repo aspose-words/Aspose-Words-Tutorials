@@ -249,6 +249,6 @@ Buon coding, e sentiti libero di lasciare un commento se incontri problemi!
 
 ## Tutorial correlati
 
-- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Come aggiungere filigrana ai documenti usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/it/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/it/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Come aggiungere filigrana ai documenti usando Aspose.Words per Java](/words/it/java/document-conversion-and-export/using-watermarks-to-documents/)

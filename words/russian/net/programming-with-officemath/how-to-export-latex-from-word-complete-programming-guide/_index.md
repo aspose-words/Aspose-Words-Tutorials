@@ -214,4 +214,4 @@ dotnet run
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Сохранить документ как Txt – Экспортировать Word Math в LaTeX на C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Сохранить документ как Txt – Экспортировать Word Math в LaTeX на C#](/words/ru/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

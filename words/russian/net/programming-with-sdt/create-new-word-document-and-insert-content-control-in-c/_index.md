@@ -224,6 +224,6 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Create New Word Document](/words/ru/net/add-content-using-documentbuilder/create-new-document/)
+- [Insert Text Input Form Field In Word Document](/words/ru/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Create Word Document with Aspose.Words for .NET](/words/ru/net/add-content-using-documentbuilder/insert-paragraph/)

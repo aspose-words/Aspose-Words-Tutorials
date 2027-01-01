@@ -181,6 +181,6 @@ Het uitvoeren van de `main`‑methode produceert een bestand met de naam **Group
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Word-document Java – Voeg rechthoekvorm toe met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Maak rechthoekvorm in Word met Java – volledige gids](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Maak groepsvorm in Word-document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Maak Word-document Java – Voeg rechthoekvorm toe met schaduweffect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Maak rechthoekvorm in Word met Java – volledige gids](/words/nl/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Maak groepsvorm in Word-document met Aspose.Words voor .NET](/words/nl/net/working-with-shapes/add-group-shape/)

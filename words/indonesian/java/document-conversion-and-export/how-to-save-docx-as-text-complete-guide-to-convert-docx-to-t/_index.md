@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Pelajari cara menyimpan docx sebagai teks biasa, mengonversi docx ke
   txt, dan mengekspor matematika ke LaTeX. Termasuk kode C# langkah demi langkah untuk
   mengekstrak teks dari docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

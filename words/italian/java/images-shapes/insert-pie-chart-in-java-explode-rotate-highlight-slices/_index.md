@@ -216,6 +216,6 @@ Eseguendo il programma viene creato un file chiamato **fruit-pie.png**. Aprilo e
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Inserire grafico a dispersione](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [Inserire grafico ad area](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/it/java/document-conversion-and-export/using-charts/)
+- [Inserire grafico a dispersione](/words/it/net/programming-with-charts/insert-scatter-chart/)
+- [Inserire grafico ad area](/words/it/net/programming-with-charts/insert-area-chart/)

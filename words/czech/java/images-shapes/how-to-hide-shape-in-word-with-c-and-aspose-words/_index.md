@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Naučte se, jak skrýt tvar ve Wordu pomocí C#. Tento průvodce také ukazuje,
   jak vložit obdélníkový tvar a vložit tvar do dokumentu Word pomocí Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -280,5 +280,5 @@ Dále prozkoumejte související témata, jako je **aktualizace vlastností tvar
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vkládání tvarů do Word dokumentů pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Vytvoření skupinového tvaru ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Vkládání tvarů do Word dokumentů pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/insert-shape/)
+- [Vytvoření skupinového tvaru ve Word dokumentu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/add-group-shape/)

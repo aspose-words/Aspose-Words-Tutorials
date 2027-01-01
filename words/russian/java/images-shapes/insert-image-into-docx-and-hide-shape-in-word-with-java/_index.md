@@ -256,6 +256,6 @@ for (Node node : (Iterable<Node>) shapes) {
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающие вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как скрыть изображение в документе Word с помощью Java](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Создание Word Document Java – Вставка и скрытие изображений с Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Скрыть изображение в Word – пошаговое руководство Java с Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Как скрыть изображение в документе Word с помощью Java](/words/ru/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Создание Word Document Java – Вставка и скрытие изображений с Aspose.Words](/words/ru/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Скрыть изображение в Word – пошаговое руководство Java с Aspose](/words/ru/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

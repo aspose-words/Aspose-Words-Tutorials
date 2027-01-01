@@ -176,6 +176,6 @@ enumeration `SaveFormat` มี PNG, JPEG, BMP และอื่น ๆ ให�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/th/java/document-conversion-and-export/using-charts/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/th/net/working-with-charts/insert-column-chart/)
+- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/th/net/working-with-charts/insert-simple-column-chart/)

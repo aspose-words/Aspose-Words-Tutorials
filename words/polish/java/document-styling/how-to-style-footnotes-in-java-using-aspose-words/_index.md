@@ -234,6 +234,6 @@ public class FootnoteStyler {
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać dokument jako PDF przy użyciu Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Jak zmienić obramowanie komórek w tabelach – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
-- [Jak dodać znak wodny – Konwersja i eksport dokumentów z Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
+- [Jak zapisać dokument jako PDF przy użyciu Aspose.Words for Java](/words/pl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Jak zmienić obramowanie komórek w tabelach – Aspose.Words for Java](/words/pl/java/document-conversion-and-export/formatting-tables-and-table-styles/)
+- [Jak dodać znak wodny – Konwersja i eksport dokumentów z Aspose.Words for Java](/words/pl/java/document-conversion-and-export/)

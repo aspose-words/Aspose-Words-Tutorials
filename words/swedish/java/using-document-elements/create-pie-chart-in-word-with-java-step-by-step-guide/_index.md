@@ -193,6 +193,6 @@ Känn dig fri att experimentera med olika datamängder, vinklar och diagramstila
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
+- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-charts/)
+- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/sv/java/document-converting/using-document-converting/)

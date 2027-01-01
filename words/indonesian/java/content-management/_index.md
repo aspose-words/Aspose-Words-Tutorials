@@ -172,5 +172,5 @@ A: Lisensi sementara cukup untuk evaluasi, tetapi lisensi komersial penuh diperl
 ## Tutorial Terkait
 
 - [Aspose Words Java Tingkat Outline Bookmark PDF](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Buat Dokumen Word Kosong di Java dengan Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Buat Dokumen Word Kosong di Java dengan Aspose Words
 - [ekstrak hyperlink word java – Mengelola Hyperlink dengan Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

@@ -241,6 +241,6 @@ Fühlen Sie sich frei, mit Farben, Legenden und Animationseffekten zu experiment
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein pie chart in Word einfügt – Datenbeschriftungsprozentsatz hinzufügen](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Wie man ein pie chart Segment in Java explodiert – Aspose.Words Diagramm‑Tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Pie Chart in Java einfügen – Explodieren, Drehen & Hervorheben von Segmenten](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Wie man ein pie chart in Word einfügt – Datenbeschriftungsprozentsatz hinzufügen](/words/de/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Wie man ein pie chart Segment in Java explodiert – Aspose.Words Diagramm‑Tutorial](/words/de/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Pie Chart in Java einfügen – Explodieren, Drehen & Hervorheben von Segmenten](/words/de/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

@@ -212,6 +212,6 @@ public class AccessiblePdfCreator {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مستندات PDF باستخدام Aspose.Words للـ Java | Document Processing API](/words/english/java/)
-- [كيفية حفظ المستند كـ pdf باستخدام Aspose.Words للـ Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [كيفية تحويل Word إلى PDF باستخدام Aspose.Words للـ Java](/words/english/java/document-converting/using-document-converting/)
+- [كيفية إنشاء مستندات PDF باستخدام Aspose.Words للـ Java | Document Processing API](/words/ar/java/)
+- [كيفية حفظ المستند كـ pdf باستخدام Aspose.Words للـ Java](/words/ar/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [كيفية تحويل Word إلى PDF باستخدام Aspose.Words للـ Java](/words/ar/java/document-converting/using-document-converting/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Programlı olarak Word belgesi oluşturmayı, bir içerik denetimi eklemeyi
   ve belgeyi docx olarak kaydetmeyi Aspose.Words kullanarak C# ile öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,6 +240,6 @@ Bu rehberde **programatik olarak Word belgesi oluşturduk**, Aspose.Words kullan
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/tr/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/tr/net/add-content-using-documentbuilder/insert-check-box/)
+- [Create Word Document with Aspose.Words for .NET](/words/tr/net/add-content-using-document-builder/insert-paragraph/)

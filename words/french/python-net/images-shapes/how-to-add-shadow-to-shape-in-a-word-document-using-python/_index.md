@@ -190,6 +190,6 @@ Bon codage, et profitez de la profondeur visuelle qu’une simple ombre peut app
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to create rectangle shape in a Word document using Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [How to create rectangle shape in a Word document using Python](/words/fr/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/fr/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/fr/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

@@ -194,6 +194,6 @@ Buka file hasilnya di Microsoft Word atau LibreOffice Writer untuk memverifikasi
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Pemrosesan Kata dengan Catatan Kaki dan Catatan Akhir](/words/english/net/working-with-footnote-and-endnote/)
-- [Atur Posisi Catatan Kaki dan Catatan Akhir](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Cara Menampilkan Info Versi Aspose.Words di Java: Panduan Komprehensif](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Pemrosesan Kata dengan Catatan Kaki dan Catatan Akhir](/words/id/net/working-with-footnote-and-endnote/)
+- [Atur Posisi Catatan Kaki dan Catatan Akhir](/words/id/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Cara Menampilkan Info Versi Aspose.Words di Java: Panduan Komprehensif](/words/id/java/getting-started/aspose-words-java-version-info/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Aspose.Words を使用して C# で Word をアクセシブルな PDF に変換します。PDF/UA 準拠、C# による PDF
   変換、文書アクセシビリティのベストプラクティスを学びましょう。
-draft: false
 keywords:
 - convert word to accessible pdf
 - Aspose.Words PDF/UA
@@ -237,4 +237,4 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能を習得したり、別の実装アプローチを探求したりする際に役立ちます。
 
-- [Convert Word Document To PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
+- [Convert Word Document To PDF 1.7](/words/ja/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)

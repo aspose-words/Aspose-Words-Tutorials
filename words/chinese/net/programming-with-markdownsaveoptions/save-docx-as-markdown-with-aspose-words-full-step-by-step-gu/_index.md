@@ -250,4 +250,4 @@ namespace DocxToMarkdown
 
 以下教程与本指南紧密相关，基于相同技术构建，提供完整的代码示例和逐步说明，帮助你掌握更多 API 功能并探索替代实现方式。
 
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/zh/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

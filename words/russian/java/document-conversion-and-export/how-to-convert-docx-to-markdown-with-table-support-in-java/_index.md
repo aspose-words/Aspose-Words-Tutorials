@@ -220,5 +220,5 @@ HTML‑таблица обёрнута в тег `<p>`, потому что Aspo
 
 Следующие руководства охватывают тесно связанные темы, опираясь на техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающие вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [How to Export Markdown from Word using Java – Complete Guide](/words/english/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/ru/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [How to Export Markdown from Word using Java – Complete Guide](/words/ru/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)

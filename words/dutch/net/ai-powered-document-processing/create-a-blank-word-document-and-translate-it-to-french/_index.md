@@ -222,6 +222,6 @@ Het uitvoeren van het programma genereert het Word‑bestand `BlankDocument_With
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Word-document met Aspose.Words voor .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Maak een meerpagina‑Word‑document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
-- [Maak en style een Word‑document in Aspose.Words voor .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [Maak Word-document met Aspose.Words voor .NET](/words/nl/net/add-content-using-document-builder/insert-paragraph/)
+- [Maak een meerpagina‑Word‑document met Aspose.Words](/words/nl/net/add-content-using-document-builder/insert-break/)
+- [Maak en style een Word‑document in Aspose.Words voor .NET](/words/nl/net/document-styling/apply-paragraph-style/)

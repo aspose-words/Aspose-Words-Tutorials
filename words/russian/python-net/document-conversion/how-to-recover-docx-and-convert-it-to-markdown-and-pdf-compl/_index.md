@@ -219,4 +219,4 @@ if __name__ == "__main__":
 
 ## Что стоит изучить дальше?
 
-- [Сохранить docx как pdf с Aspose.Words – полное руководство C#](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Сохранить docx как pdf с Aspose.Words – полное руководство C#](/words/ru/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

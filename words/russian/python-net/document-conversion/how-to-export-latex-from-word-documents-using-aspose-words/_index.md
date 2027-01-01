@@ -216,6 +216,6 @@ for i, eq in enumerate(eqs, 1):
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Сохранить DOCX как TXT – Экспорт уравнений Word в LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [Конвертировать docx в txt – Экспорт уравнений Word как LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [Как конвертировать уравнения в Word в LaTeX – Сохранить как TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Сохранить DOCX как TXT – Экспорт уравнений Word в LaTeX](/words/ru/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [Конвертировать docx в txt – Экспорт уравнений Word как LaTeX](/words/ru/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Как конвертировать уравнения в Word в LaTeX – Сохранить как TXT](/words/ru/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

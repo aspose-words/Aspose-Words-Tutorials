@@ -296,5 +296,5 @@ Des questions ou un problème ? Laissez un commentaire ci‑dessous, et résol
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Créer un PDF accessible à partir de Word – Guide complet](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Créer un PDF accessible – Guide étape par étape pour la conformité PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Créer un PDF accessible à partir de Word – Guide complet](/words/fr/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Créer un PDF accessible – Guide étape par étape pour la conformité PDF/UA](/words/fr/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

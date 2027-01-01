@@ -188,6 +188,6 @@ Word 파일을 열면 차트는 대략 다음과 같이 보입니다:
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 전체 작동 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방법을 탐색하는 데 도움을 줍니다.
 
-- [Aspose.Words for Java를 사용하여 컬럼 차트 만드는 방법](/words/english/java/document-conversion-and-export/using-charts/)
-- [Aspose.Words for Java로 PDF 문서 만들기 | Document Processing API](/words/english/java/)
-- [Aspose.Words for Java를 사용하여 문서에 워터마크 추가](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Aspose.Words for Java를 사용하여 컬럼 차트 만드는 방법](/words/ko/java/document-conversion-and-export/using-charts/)
+- [Aspose.Words for Java로 PDF 문서 만들기 | Document Processing API](/words/ko/java/)
+- [Aspose.Words for Java를 사용하여 문서에 워터마크 추가](/words/ko/java/document-conversion-and-export/using-watermarks-to-documents/)

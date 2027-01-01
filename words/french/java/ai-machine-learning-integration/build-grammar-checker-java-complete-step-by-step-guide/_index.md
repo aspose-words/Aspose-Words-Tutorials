@@ -322,6 +322,6 @@ Vous devriez voir une sortie console similaire à l’exemple présenté précé
 
 ## Tutoriels associés
 
-- [Comment définir la direction et charger des fichiers texte avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [Comment charger des documents RTF avec encodage UTF‑8 en Java en utilisant Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java&#58; Guide complet du traitement de documents Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Comment définir la direction et charger des fichiers texte avec Aspose.Words pour Java](/words/fr/java/document-loading-and-saving/loading-text-files/)
+- [Comment charger des documents RTF avec encodage UTF‑8 en Java en utilisant Aspose.Words](/words/fr/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java&#58; Guide complet du traitement de documents Word](/words/fr/java/document-operations/aspose-words-java-master-word-processing/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: 使用 C# 建立空白 Word 文件並設定佔位文字，然後儲存為 docx。學習插入純文字內容控制項並加入佔位名稱。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -228,6 +228,6 @@ namespace WordSdtExample
 
 以下教學涵蓋與本指南緊密相關的主題，並以此技術為基礎。每個資源皆包含完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Insert Text Input Form Field In Word Document](/words/zh-hant/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Create a Word Document with Table Using Aspose.Words](/words/zh-hant/net/add-content-using-document-builder/build-table/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/zh-hant/net/header-footer-formatting/create-header-footer/)

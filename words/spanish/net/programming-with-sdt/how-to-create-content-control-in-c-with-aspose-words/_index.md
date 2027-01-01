@@ -218,6 +218,6 @@ Desde aquí puedes explorar escenarios más avanzados, como enlazar controles de
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/es/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/es/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/es/net/programming-with-sdt/rich-text-box-content-control/)

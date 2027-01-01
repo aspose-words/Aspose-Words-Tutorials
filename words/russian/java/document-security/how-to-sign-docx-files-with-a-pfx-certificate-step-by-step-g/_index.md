@@ -244,6 +244,6 @@ Both signatures created successfully.
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Подписать Word документ](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Подписать документ](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Подписать документ](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Подписать Word документ](/words/ru/net/programming-with-digital-signatures/sign-document/)
+- [Подписать документ](/words/ru/net/programming-with-digital-signatures/sign-document/)
+- [Подписать документ](/words/ru/net/programming-with-digital-signatures/sign-document/)

@@ -173,6 +173,6 @@ Pokud se kterýkoli soubor nepodaří otevřít, spusťte skript znovu s `load_o
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak obnovit poškozené docx soubory pomocí Aspose.Words for Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
-- [Jak převést DOCX na PDF v Pythonu pomocí Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [Jak uložit Word jako PDF a převést DOCX do Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Jak obnovit poškozené docx soubory pomocí Aspose.Words for Python](/words/cs/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
+- [Jak převést DOCX na PDF v Pythonu pomocí Aspose.Words](/words/cs/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Jak uložit Word jako PDF a převést DOCX do Markdown](/words/cs/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

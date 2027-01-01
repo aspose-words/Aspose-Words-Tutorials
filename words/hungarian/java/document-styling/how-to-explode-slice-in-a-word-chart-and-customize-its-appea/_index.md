@@ -214,6 +214,6 @@ Nyugodtan kísérletezzen különböző robbantási értékekkel vagy fánk lyuk
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
-- [Diagram tengely elrejtése Word dokumentumban](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Buborékdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Diagram tengely elrejtése Word dokumentumban](/words/hu/net/programming-with-charts/hide-chart-axis/)
+- [Buborékdiagram beszúrása Word dokumentumba](/words/hu/net/programming-with-charts/insert-bubble-chart/)

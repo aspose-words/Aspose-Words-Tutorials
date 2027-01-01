@@ -78,5 +78,5 @@ class Program
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Create New Word Document](/words/tr/net/add-content-using-documentbuilder/create-new-document/)
+- [Create a Word Document with Table Using Aspose.Words](/words/tr/net/add-content-using-document-builder/build-table/)

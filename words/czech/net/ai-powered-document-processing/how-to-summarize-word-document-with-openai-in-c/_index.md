@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Shrňte Word dokument pomocí OpenAI v C#. Naučte se načíst velký dokument,
   vygenerovat shrnutí a automaticky vytvořit soubor se shrnutím.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,4 +236,4 @@ Když spustíte program (např. `dotnet run`), měli byste vidět něco podobné
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Shrnutí Word dokumentu v C# – krok za krokem průvodce s využitím AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Shrnutí Word dokumentu v C# – krok za krokem průvodce s využitím AI](/words/cs/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

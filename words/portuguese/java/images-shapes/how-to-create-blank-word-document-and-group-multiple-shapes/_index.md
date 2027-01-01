@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Crie um documento Word em branco em C# e aprenda a inserir um grupo de
   formas, depois adicione uma forma retangular ao grupo. Este guia aborda como agrupar
   várias formas passo a passo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -153,5 +153,5 @@ Sinta‑se à vontade para adaptar o código às suas próprias necessidades de 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como criar um documento Word em branco e agrupar formas em C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [Como agrupar formas no Word e adicionar formas ao documento Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [Como criar um documento Word em branco e agrupar formas em C#](/words/pt/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [Como agrupar formas no Word e adicionar formas ao documento Word](/words/pt/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

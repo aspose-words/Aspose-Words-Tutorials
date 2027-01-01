@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Vytvořte PDF dokument v C# a naučte se, jak přidat obdélníkový tvar,
   nastavit barvu výplně, upravit velikost tvaru a nastavit průhlednost tvaru během
   několika kroků.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

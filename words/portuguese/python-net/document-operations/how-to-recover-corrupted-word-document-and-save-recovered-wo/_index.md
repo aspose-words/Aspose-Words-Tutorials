@@ -230,5 +230,5 @@ Sinta‑se à vontade para experimentar diferentes modos de recuperação, regis
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Recuperar DOCX Corrompido – Abrir e Carregar Documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Salvar Documentos Word como PostScript em Python Usando Aspose.Words: Um Guia Abrangente](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
+- [Recuperar DOCX Corrompido – Abrir e Carregar Documento Word](/words/pt/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Salvar Documentos Word como PostScript em Python Usando Aspose.Words: Um Guia Abrangente](/words/pt/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)

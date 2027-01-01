@@ -208,6 +208,6 @@ public class InsertAndHideImage {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [How to insert image into docx and hide image in Word with Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Create word document with a hidden image in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Hide picture in Word – step‑by‑step Java guide with Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [How to insert image into docx and hide image in Word with Java](/words/el/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Create word document with a hidden image in Java using Aspose.Words](/words/el/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Hide picture in Word – step‑by‑step Java guide with Aspose](/words/el/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

@@ -223,6 +223,6 @@ Beim Ausführen des Programms wird die Word‑Datei `BlankDocument_WithFrenchTex
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten erkunden können.
 
-- [Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Mehrseitiges Word‑Dokument mit Aspose.Words erstellen](/words/english/net/add-content-using-document-builder/insert-break/)
-- [Word‑Dokument in Aspose.Words für .NET erstellen und formatieren](/words/english/net/document-styling/apply-paragraph-style/)
+- [Word‑Dokument mit Aspose.Words für .NET erstellen](/words/de/net/add-content-using-document-builder/insert-paragraph/)
+- [Mehrseitiges Word‑Dokument mit Aspose.Words erstellen](/words/de/net/add-content-using-document-builder/insert-break/)
+- [Word‑Dokument in Aspose.Words für .NET erstellen und formatieren](/words/de/net/document-styling/apply-paragraph-style/)

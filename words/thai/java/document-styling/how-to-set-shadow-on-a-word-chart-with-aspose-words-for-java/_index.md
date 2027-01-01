@@ -219,6 +219,6 @@ API ปัจจุบันรองรับการสลับเปิด/
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [How to create column chart using Aspose.Words for Java](/words/th/java/document-conversion-and-export/using-charts/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/th/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/th/java/document-loading-and-saving/using-load-options/)

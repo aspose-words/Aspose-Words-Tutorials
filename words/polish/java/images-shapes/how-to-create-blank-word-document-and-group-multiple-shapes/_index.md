@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Utwórz pusty dokument Word w C# i dowiedz się, jak wstawić grupę kształtów,
   a następnie dodać do grupy prostokąt. Ten przewodnik krok po kroku opisuje grupowanie
   wielu kształtów.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -153,5 +153,5 @@ Teraz wiesz, jak **utworzyć pusty dokument Word**, **wstawić grupę**, **doda�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to create blank Word document and group shapes in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [How to group shapes in Word and add shapes to Word document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [How to create blank Word document and group shapes in C#](/words/pl/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [How to group shapes in Word and add shapes to Word document](/words/pl/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

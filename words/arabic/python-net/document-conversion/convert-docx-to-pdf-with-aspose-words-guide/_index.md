@@ -212,6 +212,6 @@ for docx_file in source_folder.glob("*.docx"):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/ar/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Convert DOCX to PDF in Java](/words/ar/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Convert Word to PDF with Aspose.Words for Java](/words/ar/java/document-converting/exporting-documents-to-pdf/)

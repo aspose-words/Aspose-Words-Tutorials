@@ -256,5 +256,5 @@ public class PdfUaDemo {
 ## دروس ذات صلة
 
 - [إنشاء PDF قابل للوصول خطوة بخطوة دليل لتحويل Word إلى](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [تصدير Docx إلى Pdf دليل كامل لإنشاء PDF قابل للوصول](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- تصدير Docx إلى Pdf دليل كامل لإنشاء PDF قابل للوصول
 - [إنشاء PDF قابل للوصول من Word باستخدام Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

@@ -253,6 +253,6 @@ public class FontSubstitutionDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/el/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/el/java/document-loading-and-saving/using-load-options/)
+- [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/el/java/document-loading-and-saving/configuring-rtf-load-options/)

@@ -259,4 +259,4 @@ Each of these builds on the core concepts covered here, so feel free to experime
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

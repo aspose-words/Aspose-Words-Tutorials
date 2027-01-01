@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Üres Word-dokumentum létrehozása az Aspose.Words for Java használatával
   – tanulja meg, hogyan állíthat be helyőrző szöveget, adjon hozzá egyszerű szövegvezérlőt,
   és mentse a dokumentumot docx formátumban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -202,5 +202,5 @@ public class SDTDemo {
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Hogyan hozzunk létre egyszerű szövegfájlt az Aspose.Words for Java segítségével](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hogyan hozzunk létre egyszerű szövegfájlt az Aspose.Words for Java segítségével](/words/hu/java/document-loading-and-saving/saving-documents-as-text-files/)

@@ -212,6 +212,6 @@ Als Nächstes erkunden Sie weitere **chart data label positioning**‑Optionen w
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Diagrammdatenbeschriftung anpassen](/words/english/net/programming-with-charts/chart-data-label/)
-- [Zahl der Datenbeschriftungen in einem Diagramm formatieren](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Diagrammdatenbeschriftung](/words/german/net/programming-with-charts/chart-data-label/)
+- [Diagrammdatenbeschriftung anpassen](/words/de/net/programming-with-charts/chart-data-label/)
+- [Zahl der Datenbeschriftungen in einem Diagramm formatieren](/words/de/net/programming-with-charts/format-number-of-data-label/)
+- [Diagrammdatenbeschriftung](/words/de/net/programming-with-charts/chart-data-label/)

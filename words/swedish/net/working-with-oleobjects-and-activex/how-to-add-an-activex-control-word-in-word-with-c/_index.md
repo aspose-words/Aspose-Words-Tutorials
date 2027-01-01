@@ -198,6 +198,6 @@ Du vet nu hur du lägger till ett **ActiveX control word** i ett Word‑dokument
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Bädda in OLE‑objekt och ActiveX‑kontroller i Word‑dokument](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Lägg till ett kombinationsruta‑formulärfält i ett Word‑dokument med Aspose.Words för .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Lägg till ett kryssruta‑formulärfält i ett Word‑dokument med Aspose.Words för .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Bädda in OLE‑objekt och ActiveX‑kontroller i Word‑dokument](/words/sv/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Lägg till ett kombinationsruta‑formulärfält i ett Word‑dokument med Aspose.Words för .NET](/words/sv/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Lägg till ett kryssruta‑formulärfält i ett Word‑dokument med Aspose.Words för .NET](/words/sv/net/add-content-using-documentbuilder/insert-check-box/)

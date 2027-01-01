@@ -210,6 +210,6 @@ for (File mdFile : folder.listFiles((dir, name) -> name.endsWith(".md"))) {
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Words for Java 加载 HTML 并保存为 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [如何在 Java 中将 DOCX 转换为 PNG – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [如何使用 Aspose.Words for Java 加载 HTML 并保存为 DOCX](/words/zh/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [如何在 Java 中将 DOCX 转换为 PNG – Aspose.Words](/words/zh/java/document-converting/converting-documents-images/)
+- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/zh/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

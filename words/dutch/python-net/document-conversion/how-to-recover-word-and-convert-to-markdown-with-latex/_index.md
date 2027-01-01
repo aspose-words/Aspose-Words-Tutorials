@@ -180,4 +180,4 @@ Vervolgens kun je gerelateerde onderwerpen verkennen zoals **save document as ma
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word naar Markdown converteren in C# – Vergelijkingen exporteren als LaTeX](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)
+- [Word naar Markdown converteren in C# – Vergelijkingen exporteren als LaTeX](/words/nl/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)

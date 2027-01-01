@@ -221,6 +221,6 @@ Klaar voor de volgende uitdaging? Verken **hoe je gegevenslabels toevoegt**, **d
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je een kolomdiagram maakt met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word‑document maken Java – Rechthoek‑shape toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Hoe je LoadOptions instelt in Aspose.Words voor Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Hoe je een kolomdiagram maakt met Aspose.Words voor Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Word‑document maken Java – Rechthoek‑shape toevoegen met schaduweffect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hoe je LoadOptions instelt in Aspose.Words voor Java](/words/nl/java/document-loading-and-saving/using-load-options/)

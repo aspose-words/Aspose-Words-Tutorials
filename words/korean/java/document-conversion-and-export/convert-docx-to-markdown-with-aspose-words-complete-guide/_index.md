@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: docx를 markdown으로 빠르게 변환하세요. Word를 markdown으로 저장하고, 수식을 LaTeX로 내보내며, Aspose.Words로
   서식을 보존하는 방법을 배워보세요.
-draft: false
 keywords:
 - convert docx to markdown
 - save word as markdown

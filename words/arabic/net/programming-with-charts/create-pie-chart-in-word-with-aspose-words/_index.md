@@ -256,6 +256,6 @@ lic.SetLicense("Aspose.Words.lic");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [كيفية إضافة مخطط دائري إلى مستند Word باستخدام Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [كيفية إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words](/words/ar/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [إنشاء مخطط دائري في مستند Word باستخدام Aspose.Words](/words/ar/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [كيفية إضافة مخطط دائري إلى مستند Word باستخدام Java](/words/ar/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: แทรกรูปสี่เหลี่ยมในเอกสาร Word ด้วย C# เรียนรู้วิธีจัดกลุ่มรูปใน Word
   บันทึกเอกสารเป็นไฟล์ docx และใช้ DocumentBuilder สำหรับการจัดวางขั้นสูง
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -215,6 +215,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [แทรกรูปทรงในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [สร้างรูปสี่เหลี่ยมผืนผ้าใน Word ด้วย Aspose.Words – คู่มือแบบขั้นตอน](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-shapes/add-group-shape/)
+- [แทรกรูปทรงในเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-shapes/insert-shape/)
+- [สร้างรูปสี่เหลี่ยมผืนผ้าใน Word ด้วย Aspose.Words – คู่มือแบบขั้นตอน](/words/th/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

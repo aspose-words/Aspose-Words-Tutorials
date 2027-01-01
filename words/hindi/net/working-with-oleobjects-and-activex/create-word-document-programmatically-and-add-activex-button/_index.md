@@ -213,6 +213,6 @@ namespace WordActiveXDemo
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.Words for .NET का उपयोग करके वर्ड दस्तावेज़ में ग्रुप शेप बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words का उपयोग करके हेडर और फुटर के साथ वर्ड दस्तावेज़ बनाएं](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Aspose.Words का उपयोग करके वर्ड दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Aspose.Words for .NET का उपयोग करके वर्ड दस्तावेज़ में ग्रुप शेप बनाएं](/words/hi/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words का उपयोग करके हेडर और फुटर के साथ वर्ड दस्तावेज़ बनाएं](/words/hi/net/header-footer-formatting/create-header-footer/)
+- [Aspose.Words का उपयोग करके वर्ड दस्तावेज़ में इनलाइन इमेज डालें](/words/hi/net/add-content-using-document-builder/insert-inline-image/)

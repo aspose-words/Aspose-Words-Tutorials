@@ -195,5 +195,5 @@ Feel free to adapt the code to your own workflow, and share your experiences in 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [손상된 DOCX 복구 – 워드 문서 열기 및 로드](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [손상된 DOCX 복구 및 워드를 마크다운으로 변환](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [손상된 DOCX 복구 – 워드 문서 열기 및 로드](/words/ko/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [손상된 DOCX 복구 및 워드를 마크다운으로 변환](/words/ko/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

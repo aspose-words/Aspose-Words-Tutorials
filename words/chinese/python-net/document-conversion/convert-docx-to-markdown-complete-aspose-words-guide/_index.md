@@ -218,6 +218,6 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步发挥 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [save docx as markdown – Full C# Guide with Image Extraction](/words/zh/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/zh/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/zh/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

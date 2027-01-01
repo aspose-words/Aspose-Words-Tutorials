@@ -226,5 +226,5 @@ We hebben **how to use aspose** behandeld om een volledige grammaticacontrole ui
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [AI Samenvatting & Vertaling in Python&#58; Aspose.Words en OpenAI Gids](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Hoe Documentvariabelen te beheren met Aspose.Words in Python&#58; Een Complete Gids](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [AI Samenvatting & Vertaling in Python&#58; Aspose.Words en OpenAI Gids](/words/nl/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Hoe Documentvariabelen te beheren met Aspose.Words in Python&#58; Een Complete Gids](/words/nl/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

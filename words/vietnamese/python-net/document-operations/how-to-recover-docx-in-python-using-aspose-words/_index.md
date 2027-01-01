@@ -247,6 +247,6 @@ Bạn có thể thoải mái thử nghiệm các tùy chọn tải khác nhau, c
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Khôi phục DOCX bị hỏng – Mở & Tải tài liệu Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Khôi phục DOCX bị hỏng & Chuyển Word sang Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Thành thạo tùy chọn tải Markdown của Aspose.Words trong Python để nâng cao xử lý tài liệu](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Khôi phục DOCX bị hỏng – Mở & Tải tài liệu Word](/words/vi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Khôi phục DOCX bị hỏng & Chuyển Word sang Markdown](/words/vi/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Thành thạo tùy chọn tải Markdown của Aspose.Words trong Python để nâng cao xử lý tài liệu](/words/vi/python-net/document-operations/aspose-words-markdown-load-options-python/)

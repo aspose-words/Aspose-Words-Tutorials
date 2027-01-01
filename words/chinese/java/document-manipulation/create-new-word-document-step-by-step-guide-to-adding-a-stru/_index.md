@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: 创建一个带有纯文本结构化文档标签的新 Word 文档。了解如何在几分钟内使用 Aspose.Words 在 Word 中创建控件。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Successfully created new word document with a control at: C:\YourProject\output.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在此基础上进一步掌握 API 功能并探索替代实现方式：
 
-- [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [使用 Aspose.Words 创建带表格的 Word 文档](/words/english/net/add-content-using-document-builder/build-table/)
+- [创建新 Word 文档](/words/zh/net/add-content-using-documentbuilder/create-new-document/)
+- [使用 Aspose.Words for .NET 创建 Word 文档](/words/zh/net/add-content-using-document-builder/insert-paragraph/)
+- [使用 Aspose.Words 创建带表格的 Word 文档](/words/zh/net/add-content-using-document-builder/build-table/)

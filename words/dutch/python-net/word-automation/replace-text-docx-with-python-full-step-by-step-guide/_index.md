@@ -225,6 +225,6 @@ Veel programmeerplezier, en moge uw **replace text docx**‑taken snel en foutlo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
-- [Word‑document – zoeken en vervangen van tekst](/words/english/net/find-and-replace-text/)
-- [Eenvoudig tekst zoeken en vervangen in Word](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [Word‑documenten optimaliseren met Aspose.Words voor Python: een volledige gids voor compatibiliteitsinstellingen](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [Word‑document – zoeken en vervangen van tekst](/words/nl/net/find-and-replace-text/)
+- [Eenvoudig tekst zoeken en vervangen in Word](/words/nl/net/find-and-replace-text/simple-find-replace/)
+- [Word‑documenten optimaliseren met Aspose.Words voor Python: een volledige gids voor compatibiliteitsinstellingen](/words/nl/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

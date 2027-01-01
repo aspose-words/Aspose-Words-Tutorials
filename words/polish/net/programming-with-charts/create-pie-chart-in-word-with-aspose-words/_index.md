@@ -259,6 +259,6 @@ Od tego momentu możesz eksplorować:
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć wykres kołowy w dokumencie Word przy użyciu Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [Utwórz wykres kołowy w dokumencie Word przy użyciu Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [Jak dodać wykres kołowy do dokumentu Word przy użyciu Javy](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [Jak utworzyć wykres kołowy w dokumencie Word przy użyciu Aspose.Words](/words/pl/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [Utwórz wykres kołowy w dokumencie Word przy użyciu Aspose.Words](/words/pl/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [Jak dodać wykres kołowy do dokumentu Word przy użyciu Javy](/words/pl/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

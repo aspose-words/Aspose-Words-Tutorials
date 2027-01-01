@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 學習如何建立 ActiveX 控制項、設定按鈕大小，並以完整的 C# 範例將按鈕加入 Word。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -239,6 +239,6 @@ for (int i = 0; i < 3; i++)
 
 以下教學與本指南的技術緊密相關，能進一步深化您的應用。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索替代實作方式。
 
-- [使用 .NET 建立帶浮動影像的 Word 文件](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [使用 Aspose.Words 建立帶頁首與頁尾的 Word 文件](/words/english/net/header-footer-formatting/create-header-footer/)
-- [從 Word 建立符合無障礙標準的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [使用 .NET 建立帶浮動影像的 Word 文件](/words/zh-hant/net/add-content-using-document-builder/insert-floating-image/)
+- [使用 Aspose.Words 建立帶頁首與頁尾的 Word 文件](/words/zh-hant/net/header-footer-formatting/create-header-footer/)
+- [從 Word 建立符合無障礙標準的 PDF – 完整指南](/words/zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

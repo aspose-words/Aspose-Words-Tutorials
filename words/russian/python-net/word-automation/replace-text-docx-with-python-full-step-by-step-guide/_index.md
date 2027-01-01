@@ -225,6 +225,6 @@ for filename in os.listdir(folder):
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Документ Word — поиск и замена текста](/words/english/net/find-and-replace-text/)
-- [Простой поиск и замена текста в Word](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [Оптимизация документов Word с помощью Aspose.Words for Python: Полное руководство по настройкам совместимости](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [Документ Word — поиск и замена текста](/words/ru/net/find-and-replace-text/)
+- [Простой поиск и замена текста в Word](/words/ru/net/find-and-replace-text/simple-find-replace/)
+- [Оптимизация документов Word с помощью Aspose.Words for Python: Полное руководство по настройкам совместимости](/words/ru/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

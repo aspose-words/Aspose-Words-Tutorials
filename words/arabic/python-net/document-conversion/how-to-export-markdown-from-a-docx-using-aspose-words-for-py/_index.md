@@ -209,6 +209,6 @@ for filename in os.listdir(input_folder):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ docx كـ markdown مع LaTeX باستخدام Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [كيفية تصدير LaTeX من Word – تحويل DOCX إلى Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [كيفية حفظ PDF وتحويل DOCX إلى Markdown](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
+- [كيفية حفظ docx كـ markdown مع LaTeX باستخدام Aspose.Words](/words/ar/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [كيفية تصدير LaTeX من Word – تحويل DOCX إلى Markdown](/words/ar/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [كيفية حفظ PDF وتحويل DOCX إلى Markdown](/words/ar/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)

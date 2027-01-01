@@ -196,6 +196,6 @@ if (args.getResourceFileName().endsWith(".jpg")) {
 
 ## 相关教程
 
-- [在将 DOCX 转换为 Markdown 时嵌入图像](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Convert docx to markdown – 将数学公式导出为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [从 Word 中保存图像 – Aspose.Words for Java 指南](/words/english/java/document-loading-and-saving/)
+- [在将 DOCX 转换为 Markdown 时嵌入图像](/words/zh/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Convert docx to markdown – 将数学公式导出为 LaTeX](/words/zh/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [从 Word 中保存图像 – Aspose.Words for Java 指南](/words/zh/java/document-loading-and-saving/)

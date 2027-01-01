@@ -208,6 +208,6 @@ Des questions ou envie de partager votre propre succès en matière d’accessib
 
 ## Tutoriels associés
 
-- [Créer un PDF accessible – Guide étape par étape pour la conformité PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Comment créer des documents PDF avec Aspose.Words pour Java | API de traitement de documents](/words/english/java/)
-- [Comment exporter LaTeX depuis Word : convertir DOCX en Markdown et enregistrer en PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Créer un PDF accessible – Guide étape par étape pour la conformité PDF/UA](/words/fr/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Comment créer des documents PDF avec Aspose.Words pour Java | API de traitement de documents](/words/fr/java/)
+- [Comment exporter LaTeX depuis Word : convertir DOCX en Markdown et enregistrer en PDF](/words/fr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

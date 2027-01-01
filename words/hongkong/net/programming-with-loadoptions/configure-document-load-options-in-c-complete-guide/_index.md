@@ -257,6 +257,6 @@ Document loaded and saved to C:\Your\Path\output.pdf
 
 以下教學與本指南所示技術緊密相關，能進一步深化你的應用。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Optimizing Document Loading with HTML, RTF, and TXT Options](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/zh-hant/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Optimizing Document Loading with HTML, RTF, and TXT Options](/words/zh-hant/java/word-processing/optimizing-document-loading-options/)
+- [Using Document Options and Settings in Aspose.Words for Java](/words/zh-hant/java/document-manipulation/using-document-options-and-settings/)

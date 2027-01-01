@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Uložte docx rychle jako markdown pomocí Aspose.Words. Naučte se, jak
   převést docx na markdown a exportovat rovnice z Wordu do LaTeXu během několika řádků
   kódu.
-draft: false
 keywords:
 - save docx as markdown
 - convert docx to markdown

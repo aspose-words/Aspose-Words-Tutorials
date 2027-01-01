@@ -188,6 +188,6 @@ If you have questions about licensing, performance tips for large documents, or 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Komplexní průvodce zpracováním Word dokumentů](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Sledování změn ve Word dokumentech pomocí Aspose.Words Java: Kompletní průvodce revizemi dokumentů](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru se stínovým efektem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Komplexní průvodce zpracováním Word dokumentů](/words/cs/java/document-operations/aspose-words-java-master-word-processing/)
+- [Sledování změn ve Word dokumentech pomocí Aspose.Words Java: Kompletní průvodce revizemi dokumentů](/words/cs/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

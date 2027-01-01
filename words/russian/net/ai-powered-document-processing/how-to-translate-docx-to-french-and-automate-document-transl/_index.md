@@ -249,6 +249,6 @@ Summary written to YOUR_DIRECTORY/summary_20230817_143200.txt
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Java Text Summarization & Translation with Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Java Text Summarization & Translation with Aspose.Words & AI](/words/ru/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/ru/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [How to create plain text file with Aspose.Words for Java](/words/ru/java/document-loading-and-saving/saving-documents-as-text-files/)

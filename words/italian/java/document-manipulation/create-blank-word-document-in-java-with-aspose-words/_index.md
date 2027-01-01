@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Crea un documento Word vuoto usando Aspose.Words per Java – impara a
   impostare il testo segnaposto, aggiungere un controllo di testo semplice e salvare
   il documento come docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,5 +204,5 @@ public class SDTDemo {
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Come creare un file di testo semplice con Aspose.Words per Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/it/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Come creare un file di testo semplice con Aspose.Words per Java](/words/it/java/document-loading-and-saving/saving-documents-as-text-files/)

@@ -261,6 +261,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Восстановление повреждённого DOCX — открытие и загрузка Word‑документа](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [как восстановить docx — установить режим восстановления и открыть повреждённые файлы Word](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Восстановление повреждённого DOCX — открытие и загрузка Word‑документа](/words/ru/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/ru/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [как восстановить docx — установить режим восстановления и открыть повреждённые файлы Word](/words/ru/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

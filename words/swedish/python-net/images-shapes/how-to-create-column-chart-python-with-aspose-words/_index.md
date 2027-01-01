@@ -173,6 +173,6 @@ Nästa steg är att utforska **Aspose.Words chart**‑API:et för att lägga til
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Infoga ett enkelt stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-charts/)
+- [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-column-chart/)
+- [Infoga ett enkelt stapeldiagram i Word med Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-simple-column-chart/)

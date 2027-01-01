@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: 使用 Aspose.Words，Java 快速將 Markdown 轉換為 Word。了解如何在幾個步驟內將 markdown 轉換為 docx（Java），並取得可直接使用的
   DOCX 檔案。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -202,6 +202,6 @@ markdownDocument.save("custom_styled.docx");
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
-- [使用 Aspose.Words for Java 將 HTML 轉換為 DOCX](/words/english/java/document-converting/converting-html-documents/)
-- [如何在 Java 中使用 Aspose.Words 將 DOCX 轉換為 PNG](/words/english/java/document-converting/converting-documents-images/)
+- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/zh-hant/java/document-converting/using-document-converting/)
+- [使用 Aspose.Words for Java 將 HTML 轉換為 DOCX](/words/zh-hant/java/document-converting/converting-html-documents/)
+- [如何在 Java 中使用 Aspose.Words 將 DOCX 轉換為 PNG](/words/zh-hant/java/document-converting/converting-documents-images/)

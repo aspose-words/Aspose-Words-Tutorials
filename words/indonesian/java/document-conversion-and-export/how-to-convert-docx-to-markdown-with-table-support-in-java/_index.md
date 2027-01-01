@@ -219,5 +219,5 @@ Anda kini memiliki metode lengkap, siap produksi untuk **mengonversi docx ke mar
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [How to Export Markdown from Word using Java – Complete Guide](/words/english/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/id/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [How to Export Markdown from Word using Java – Complete Guide](/words/id/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)

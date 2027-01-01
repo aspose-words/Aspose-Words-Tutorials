@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-03-29"
 "description": "Erfahren Sie, wie Sie die Dokumentbearbeitung in Python mit Aspose.Words meistern. Diese Anleitung behandelt das Konvertieren von Formen, das Festlegen von Kodierungen und mehr."
 "title": "Dokumentmanipulation mit Aspose.Words für Python meistern – Ein umfassender Leitfaden"

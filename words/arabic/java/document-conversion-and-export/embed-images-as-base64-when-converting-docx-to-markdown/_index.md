@@ -197,6 +197,6 @@ if (args.getResourceFileName().endsWith(".jpg")) {
 
 ## دروس ذات صلة
 
-- [كيفية تضمين الصور في Markdown عند تحويل DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [تحويل docx إلى markdown – تصدير المعادلات الرياضية إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [حفظ الصور من Word – دليل Aspose.Words for Java](/words/english/java/document-loading-and-saving/)
+- [كيفية تضمين الصور في Markdown عند تحويل DOCX](/words/ar/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [تحويل docx إلى markdown – تصدير المعادلات الرياضية إلى LaTeX باستخدام Aspose.Words](/words/ar/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [حفظ الصور من Word – دليل Aspose.Words for Java](/words/ar/java/document-loading-and-saving/)

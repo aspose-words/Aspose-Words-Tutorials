@@ -288,6 +288,6 @@ Punya pertanyaan, skenario kasus tepi, atau ide untuk langkah selanjutnya? Tingg
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menguasai Opsi Muat Markdown dengan Aspose.Words untuk Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Menguasai Opsi Muat Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Menguasai Opsi Muat Markdown Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Menguasai Opsi Muat Markdown dengan Aspose.Words untuk Java](/words/id/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Menguasai Opsi Muat Markdown Aspose Words Java](/words/id/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Menguasai Opsi Muat Markdown Aspose Words Java](/words/id/java/document-operations/master-markdown-load-options-aspose-words-java/)

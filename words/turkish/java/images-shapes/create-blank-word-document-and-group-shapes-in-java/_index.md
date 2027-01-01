@@ -232,6 +232,6 @@ Boyutları, renkleri veya şekil türlerini projenizin marka kimliğine göre de
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları ayrıntılı bir şekilde ele alır. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Word Belgesi Oluşturma Java – Gölgelendirme Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java ile belgeyi PDF olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java'da Belge Şekillerini Kullanma](/words/english/java/document-conversion-and-export/using-document-shapes/)
+- [Word Belgesi Oluşturma Java – Gölgelendirme Efektiyle Dikdörtgen Şekil Ekleme](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java ile belgeyi PDF olarak kaydetme](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java'da Belge Şekillerini Kullanma](/words/tr/java/document-conversion-and-export/using-document-shapes/)

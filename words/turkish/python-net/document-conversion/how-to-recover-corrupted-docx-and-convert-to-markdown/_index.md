@@ -171,6 +171,6 @@ Herhangi bir dosya açılamazsa, `load_options.recovery_mode = aw.loading.Recove
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Words for Python kullanarak bozuk docx dosyalarını nasıl kurtarılır](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
-- [Aspose.Words kullanarak Python'da DOCX'i PDF'e nasıl dönüştürülür](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [Word'ü PDF olarak kaydetmek ve DOCX'i Markdown'a dönüştürmek](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Aspose.Words for Python kullanarak bozuk docx dosyalarını nasıl kurtarılır](/words/tr/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
+- [Aspose.Words kullanarak Python'da DOCX'i PDF'e nasıl dönüştürülür](/words/tr/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Word'ü PDF olarak kaydetmek ve DOCX'i Markdown'a dönüştürmek](/words/tr/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

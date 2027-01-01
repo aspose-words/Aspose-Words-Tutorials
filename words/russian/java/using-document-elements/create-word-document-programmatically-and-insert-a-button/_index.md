@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Создайте документ Word программно и изучите, как сохранить кнопку сохранения
   документа Word, вставить кнопку команды Word и установить подпись кнопки команды
   с помощью DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,6 +223,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Create New Word Document](/words/ru/net/add-content-using-documentbuilder/create-new-document/)
+- [Create Word Document with Aspose.Words for .NET](/words/ru/net/add-content-using-document-builder/insert-paragraph/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/ru/net/add-content-using-document-builder/insert-inline-image/)

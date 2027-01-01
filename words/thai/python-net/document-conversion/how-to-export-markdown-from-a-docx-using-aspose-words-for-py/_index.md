@@ -211,6 +211,6 @@ for filename in os.listdir(input_folder):
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [How to save docx as markdown with LaTeX using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [How to save PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
+- [How to save docx as markdown with LaTeX using Aspose.Words](/words/th/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/th/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [How to save PDF and convert DOCX to Markdown](/words/th/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)

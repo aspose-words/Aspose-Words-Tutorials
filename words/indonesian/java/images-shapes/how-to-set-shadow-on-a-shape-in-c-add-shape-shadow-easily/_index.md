@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Cara mengatur bayangan pada bentuk dengan cepat. Pelajari cara menambahkan
   bayangan bentuk, mengatur warna bayangan, dan menyesuaikan bayangan bentuk dengan
   Aspose.Words untuk .NET.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Lär dig hur du infogar en ellips och hur du lägger till en rektangel
   i Word med Aspose.Words. Inkluderar att flytta markören till formen och hur du skapar
   en gruppform.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -165,5 +165,5 @@ Redo att utforska mer? Prova att kombinera denna teknik med **hur man skapar gru
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar ett tomt Word‑dokument och lägger till en dold ellipsform i C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-- [Hur man skapar gruppform‑docx och lägger till interaktiva kontroller i C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
+- [Hur man skapar ett tomt Word‑dokument och lägger till en dold ellipsform i C#](/words/sv/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [Hur man skapar gruppform‑docx och lägger till interaktiva kontroller i C#](/words/sv/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)

@@ -253,6 +253,6 @@ Essayez-le, ajustez la table de substitution pour correspondre aux polices de vo
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Capturer les avertissements de substitution de police en Java avec Aspose.Words – Guide complet](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Comment définir LoadOptions dans Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Comment charger des documents RTF en configurant les options de chargement RTF dans Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Capturer les avertissements de substitution de police en Java avec Aspose.Words – Guide complet](/words/fr/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Comment définir LoadOptions dans Aspose.Words for Java](/words/fr/java/document-loading-and-saving/using-load-options/)
+- [Comment charger des documents RTF en configurant les options de chargement RTF dans Aspose.Words for Java](/words/fr/java/document-loading-and-saving/configuring-rtf-load-options/)

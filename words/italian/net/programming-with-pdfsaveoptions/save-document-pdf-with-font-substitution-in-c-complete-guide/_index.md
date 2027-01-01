@@ -228,6 +228,6 @@ Esegui il programma, apri `vf.pdf`, e vedrai il nuovo font applicato ovunque il 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva Word come PDF con Aspose.Words – Guida Completa C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Incorpora Font Sottoinsieme in Documento PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Incorpora Font in Documento PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Salva Word come PDF con Aspose.Words – Guida Completa C#](/words/it/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Incorpora Font Sottoinsieme in Documento PDF](/words/it/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Incorpora Font in Documento PDF](/words/it/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

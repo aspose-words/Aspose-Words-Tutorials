@@ -254,6 +254,6 @@ Sinta‑se à vontade para experimentar outros caracteres ou palavras para combi
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Inserir separador de estilo de documento no Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Obter separador de estilo de parágrafo em documento Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [Como carregar documentos Word com Aspose.Words Java: Guia abrangente](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Inserir separador de estilo de documento no Word](/words/pt/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Obter separador de estilo de parágrafo em documento Word](/words/pt/net/document-formatting/get-paragraph-style-separator/)
+- [Como carregar documentos Word com Aspose.Words Java: Guia abrangente](/words/pt/java/document-operations/aspose-words-java-master-word-processing/)

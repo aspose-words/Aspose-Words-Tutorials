@@ -227,6 +227,6 @@ for shp in doc.get_child_nodes(aw.NodeType.SHAPE, True):
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [How to set shadow on a shape in Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [How to save PNG and add shadow to shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [Add Shadow to Shape in Python – Complete Aspose.Words Tutorial](/words/ru/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [How to set shadow on a shape in Aspose.Words for Python](/words/ru/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [How to save PNG and add shadow to shape with Aspose.Words](/words/ru/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)

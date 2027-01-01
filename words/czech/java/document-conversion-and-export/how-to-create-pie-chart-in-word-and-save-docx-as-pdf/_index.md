@@ -188,6 +188,6 @@ Neváhejte experimentovat s různými datovými sadami, možnostmi stylování n
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak vložit koláčový graf do dokumentu Word pomocí Javy](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Jak uložit Word jako PDF a vytvořit přístupný PDF v Javě](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [Jak vytvořit graf ve Wordu s Javou a Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [Jak vložit koláčový graf do dokumentu Word pomocí Javy](/words/cs/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Jak uložit Word jako PDF a vytvořit přístupný PDF v Javě](/words/cs/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [Jak vytvořit graf ve Wordu s Javou a Aspose.Words](/words/cs/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

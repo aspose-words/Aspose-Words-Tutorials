@@ -240,6 +240,6 @@ public class SignWordDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να υπογράψετε αρχεία docx με πιστοποιητικό PFX – οδηγός βήμα‑βήμα](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-- [Πώς να υπογράψετε ψηφιακά έγγραφο Word χρησιμοποιώντας Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
-- [Υπογραφή εγγράφου Word σε Java με Aspose.Words – Πλήρης Οδηγός](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
+- [Πώς να υπογράψετε αρχεία docx με πιστοποιητικό PFX – οδηγός βήμα‑βήμα](/words/el/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
+- [Πώς να υπογράψετε ψηφιακά έγγραφο Word χρησιμοποιώντας Java](/words/el/java/document-security/how-to-digitally-sign-word-document-using-java/)
+- [Υπογραφή εγγράφου Word σε Java με Aspose.Words – Πλήρης Οδηγός](/words/el/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)

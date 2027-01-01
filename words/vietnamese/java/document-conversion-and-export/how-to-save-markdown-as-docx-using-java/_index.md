@@ -200,6 +200,6 @@ Hãy tự do điều chỉnh mã cho quy trình tài liệu của riêng bạn, 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu tài liệu dưới dạng DOCX – Chuyển đổi Markdown sang Word bằng Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Cách lưu Markdown dưới dạng DOCX bằng Java – Hướng dẫn đầy đủ](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Chuyển DOCX sang Markdown với Aspose.Words for Java – Lưu DOCX dưới dạng Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Lưu tài liệu dưới dạng DOCX – Chuyển đổi Markdown sang Word bằng Java](/words/vi/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Cách lưu Markdown dưới dạng DOCX bằng Java – Hướng dẫn đầy đủ](/words/vi/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Chuyển DOCX sang Markdown với Aspose.Words for Java – Lưu DOCX dưới dạng Markdown](/words/vi/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)

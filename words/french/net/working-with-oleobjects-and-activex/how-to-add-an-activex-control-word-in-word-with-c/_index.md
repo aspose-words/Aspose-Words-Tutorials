@@ -198,6 +198,6 @@ Vous savez maintenant comment ajouter un **contrôle ActiveX** à un document Wo
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Intégration d’objets OLE et de contrôles ActiveX dans les documents Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Ajouter un champ de formulaire Combo Box à un document Word avec Aspose.Words pour .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Ajouter un champ de formulaire Check Box à un document Word avec Aspose.Words pour .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Intégration d’objets OLE et de contrôles ActiveX dans les documents Word](/words/fr/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Ajouter un champ de formulaire Combo Box à un document Word avec Aspose.Words pour .NET](/words/fr/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Ajouter un champ de formulaire Check Box à un document Word avec Aspose.Words pour .NET](/words/fr/net/add-content-using-documentbuilder/insert-check-box/)

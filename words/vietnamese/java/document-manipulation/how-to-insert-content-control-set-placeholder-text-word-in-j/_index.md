@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Cách chèn điều khiển nội dung, đặt văn bản chỗ giữ chỗ trong Java bằng
   Aspose.Words. Thực hiện theo hướng dẫn từng bước để thêm các thẻ có thể chỉnh sửa
   vào tài liệu Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -182,6 +182,6 @@ Placeholder “Enter text here” xuất hiện màu xám nhạt. Nhấp vào b�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm kiểm soát nội dung trong tài liệu Word với Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Tạo tài liệu Word trống và chèn một kiểm soát dạng văn bản thuần](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [Cách lưu tệp DOCX bằng Java – Hướng dẫn chèn kiểm soát nội dung](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Thêm kiểm soát nội dung trong tài liệu Word với Aspose.Words](/words/vi/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Tạo tài liệu Word trống và chèn một kiểm soát dạng văn bản thuần](/words/vi/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [Cách lưu tệp DOCX bằng Java – Hướng dẫn chèn kiểm soát nội dung](/words/vi/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

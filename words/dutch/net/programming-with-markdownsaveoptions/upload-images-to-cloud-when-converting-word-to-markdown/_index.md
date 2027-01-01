@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-01
 description: Upload afbeeldingen naar de cloud terwijl je een Word‑document naar markdown
   converteert. Leer hoe je afbeeldingen uit een docx kunt extraheren en opslaan in
   Azure Blob‑opslag.
-draft: false
 keywords:
 - upload images to cloud
 - convert word to markdown

@@ -310,5 +310,5 @@ Si te interesa seguir avanzando, considera explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo guardar documento como pdf con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Exportar la estructura del documento Word a PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Cómo guardar documento como pdf con Aspose.Words para Java](/words/es/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Exportar la estructura del documento Word a PDF](/words/es/net/programming-with-pdfsaveoptions/export-document-structure/)

@@ -274,4 +274,4 @@ Bằng cách làm theo các bước trên, bạn đã biết cách **tạo hình
 
 - [Tạo PDF từ Word với tạo mã vạch – Aspose.Words cho Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Lưu Word dưới dạng Pdf với Aspose Words – Hướng dẫn từng bước cho Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [Tạo tài liệu Word trống trong Java với Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Tạo tài liệu Word trống trong Java với Aspose Words

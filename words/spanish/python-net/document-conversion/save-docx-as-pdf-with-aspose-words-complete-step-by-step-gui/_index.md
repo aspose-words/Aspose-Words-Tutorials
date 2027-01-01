@@ -228,6 +228,6 @@ Si buscas **convertir docx a pdf** a gran escala, recuerda procesar en lotes, ma
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo exportar LaTeX desde Word: Convertir DOCX a Markdown y guardar como PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-- [Cómo cargar HTML y guardar como DOCX usando Aspose.Words para Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cómo exportar LaTeX desde Word: Convertir DOCX a Markdown y guardar como PDF](/words/es/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/es/java/document-converting/using-document-converting/)
+- [Cómo cargar HTML y guardar como DOCX usando Aspose.Words para Java](/words/es/java/document-loading-and-saving/loading-and-saving-html-documents/)

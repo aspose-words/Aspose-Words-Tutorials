@@ -217,5 +217,5 @@ Document saved to: YOUR_DIRECTORY\output.docx
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/th/net/add-content-using-document-builder/)
+- [Word Document - How to Remove Content](/words/th/net/remove-content/)

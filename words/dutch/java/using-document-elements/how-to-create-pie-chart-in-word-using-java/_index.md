@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Hoe maak je een cirkeldiagram in Word met Java. Volg deze stapsgewijze
   handleiding om een cirkeldiagram in te voegen en op te maken met Aspose.Words, inclusief
   het exploderen van een segment.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -189,6 +189,6 @@ Als het diagram ontbreekt of de partitie niet geëxplodeerd is, controleer dan o
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een taartpartitie te laten exploderen in Java – Aspose.Words diagram‑tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Hoe een taartdiagram in Word te maken en docx op te slaan als PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
-- [Hoe een taartdiagram in een Word‑document in te voegen met Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Hoe een taartpartitie te laten exploderen in Java – Aspose.Words diagram‑tutorial](/words/nl/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Hoe een taartdiagram in Word te maken en docx op te slaan als PDF](/words/nl/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
+- [Hoe een taartdiagram in een Word‑document in te voegen met Java](/words/nl/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)

@@ -244,6 +244,6 @@ Essayez, ajustez les options selon vos besoins, et laissez la bibliothèque fair
 
 ## Que devez‑vous apprendre ensuite ?
 
-- [aspose word to pdf – Convertir DOCX en PDF en Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Convertir Word en PDF avec Aspose.Words pour Java](/words/english/java/document-converting/)
-- [Comment convertir Word en PDF en utilisant Aspose.Words pour Java](/words/english/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Convertir DOCX en PDF en Java](/words/fr/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Convertir Word en PDF avec Aspose.Words pour Java](/words/fr/java/document-converting/)
+- [Comment convertir Word en PDF en utilisant Aspose.Words pour Java](/words/fr/java/document-converting/using-document-converting/)

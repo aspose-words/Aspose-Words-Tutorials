@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Bild in Word mit Aspose.Words einfügen und lernen, wie man das Bild im
   Dokument ausblendet. Vollständiges Java‑Beispiel mit Schritt‑für‑Schritt‑Erklärung.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Unten finden Sie die vollständige, eigenständige Java‑Klasse, die Sie in jed
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Insert Inline Image In Word Document](/words/de/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Insert Floating Image In Word Document](/words/de/net/add-content-using-document-builder/insert-floating-image/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/de/net/working-with-shapes/insert-shape/)

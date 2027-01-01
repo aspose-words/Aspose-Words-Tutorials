@@ -204,6 +204,6 @@ public class BatchExport {
 
 ## 相关教程
 
-- [将 Docx 转换为 Txt](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – 在 Java 中将 DOCX 转换为 PDF](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [将 Docx 转换为 Txt](/words/zh/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – 在 Java 中将 DOCX 转换为 PDF](/words/zh/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/zh/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

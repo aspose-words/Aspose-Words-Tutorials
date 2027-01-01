@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Узнайте, как создать пустой документ Word, вставить прямоугольник и сгруппировать
   несколько фигур с помощью C#. Следуйте этому пошаговому руководству.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -207,5 +207,5 @@ namespace GroupShapeDemo
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Вставка фигур в документы Word с использованием Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Создание групповой фигуры в документе Word с использованием Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Вставка фигур в документы Word с использованием Aspose.Words for .NET](/words/ru/net/working-with-shapes/insert-shape/)
+- [Создание групповой фигуры в документе Word с использованием Aspose.Words for .NET](/words/ru/net/working-with-shapes/add-group-shape/)

@@ -192,6 +192,6 @@ Successfully saved accessible PDF to YOUR_DIRECTORY/accessible.pdf
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Python 產生可存取 PDF – 完整逐步指南](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-- [如何將 Word 匯出為 PDF 並產生可存取的 PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-- [在 Python 中從 Word 文件建立 PDF – 逐步指南](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
+- [使用 Python 產生可存取 PDF – 完整逐步指南](/words/zh-hant/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
+- [如何將 Word 匯出為 PDF 並產生可存取的 PDF/UA](/words/zh-hant/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
+- [在 Python 中從 Word 文件建立 PDF – 逐步指南](/words/zh-hant/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)

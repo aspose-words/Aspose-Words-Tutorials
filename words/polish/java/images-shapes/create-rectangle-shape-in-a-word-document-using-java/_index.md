@@ -229,6 +229,6 @@ Teraz wiesz, jak **utworzyć prostokątny kształt** w pliku Word przy użyciu J
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Create Rectangle Shape in Java Word Document – Full Step‑by‑Step Guide](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
-- [Create word document java – hide shape and set fill color](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Create Rectangle Shape in Java Word Document – Full Step‑by‑Step Guide](/words/pl/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
+- [Create word document java – hide shape and set fill color](/words/pl/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

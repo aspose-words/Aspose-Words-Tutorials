@@ -236,6 +236,6 @@ public class FootnoteStyler {
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Dokument als PDF speichert mit Aspose.Words für Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Wie man Zellenränder in Tabellen ändert – Aspose.Words für Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
-- [Wie man ein Wasserzeichen hinzufügt – Dokumentkonvertierung und Export mit Aspose.Words für Java](/words/english/java/document-conversion-and-export/)
+- [Wie man ein Dokument als PDF speichert mit Aspose.Words für Java](/words/de/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Wie man Zellenränder in Tabellen ändert – Aspose.Words für Java](/words/de/java/document-conversion-and-export/formatting-tables-and-table-styles/)
+- [Wie man ein Wasserzeichen hinzufügt – Dokumentkonvertierung und Export mit Aspose.Words für Java](/words/de/java/document-conversion-and-export/)

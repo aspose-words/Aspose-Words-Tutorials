@@ -193,6 +193,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [How to save docx as pdf with Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Save docx as pdf & detect missing fonts using Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [How to save docx as pdf with Aspose.Words in Python](/words/th/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/th/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Save docx as pdf & detect missing fonts using Aspose.Words](/words/th/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

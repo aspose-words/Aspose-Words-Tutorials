@@ -217,6 +217,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/net/programming-with-sdt/rich-text-box-content-control/)

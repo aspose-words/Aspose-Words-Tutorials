@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: 使用 C# 建立空白 Word 文件，內含隱藏的橢圓形。學習如何在 Word 中隱藏形狀，並以程式方式產生隱藏形狀。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -217,5 +217,5 @@ A: `Hidden` 屬性屬於 OOXML 規範，任何完整實作 OOXML 的 Word 處理
 
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸技術。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [在 Word 文件中使用 Aspose.Words for .NET 建立群組形狀](/words/english/net/working-with-shapes/add-group-shape/)
-- [使用陰影矩形建立 Word 文件 – 步驟指南](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
+- [在 Word 文件中使用 Aspose.Words for .NET 建立群組形狀](/words/zh-hant/net/working-with-shapes/add-group-shape/)
+- [使用陰影矩形建立 Word 文件 – 步驟指南](/words/zh-hant/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)

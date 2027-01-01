@@ -197,6 +197,6 @@ namespace ActiveXControlWordDemo
 
 以下教學與本指南的技巧密切相關，能進一步擴充您的應用。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您熟悉更多 API 功能，並在專案中嘗試不同的實作方式。
 
-- [Embedding OLE Objects and ActiveX Controls in Word Documents](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Embedding OLE Objects and ActiveX Controls in Word Documents](/words/zh-hant/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/zh-hant/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/zh-hant/net/add-content-using-documentbuilder/insert-check-box/)

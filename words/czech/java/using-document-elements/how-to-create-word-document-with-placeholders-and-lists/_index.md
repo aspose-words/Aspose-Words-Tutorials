@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Naučte se, jak vytvořit dokument Word v C# pomocí Aspose.Words, nastavit
   zástupný text, přidat položky seznamu a použít SDT ovládací prvky pro bohatou automatizaci
   Wordu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ Neváhejte experimentovat s různými typy ovládacích prvků, možnostmi stylo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Word dokument s Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Vytvořit Word dokument s hlavičkou a patičkou pomocí Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Vytvořit stylovanou tabulku ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Vytvořit Word dokument s Aspose.Words pro .NET](/words/cs/net/add-content-using-document-builder/insert-paragraph/)
+- [Vytvořit Word dokument s hlavičkou a patičkou pomocí Aspose.Words](/words/cs/net/header-footer-formatting/create-header-footer/)
+- [Vytvořit stylovanou tabulku ve Word dokumentu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-table-styles-and-formatting/create-table-style/)

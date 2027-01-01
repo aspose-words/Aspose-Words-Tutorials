@@ -239,5 +239,5 @@ Ha a hiányzó `Papyrus.ttf` fájlt a `C:\MyCustomFonts` mappába helyezed, és 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Betűtípus mappák beállítása – rendszer és egyedi mappa](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [Hogyan észleljük a betűtípusokat az Aspose.Words‑ben – figyelmeztetések és beállítások kezelése](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Betűtípus mappák beállítása – rendszer és egyedi mappa](/words/hu/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [Hogyan észleljük a betűtípusokat az Aspose.Words‑ben – figyelmeztetések és beállítások kezelése](/words/hu/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

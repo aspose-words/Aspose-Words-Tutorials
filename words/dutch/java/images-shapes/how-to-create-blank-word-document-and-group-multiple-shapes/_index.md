@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Maak een leeg Word‑document in C# en leer hoe je een groepsvorm invoegt,
   vervolgens een rechthoekvorm aan de groep toevoegt. Deze gids behandelt stap‑voor‑stap
   het groeperen van meerdere vormen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -153,5 +153,5 @@ Voel je vrij om de code aan te passen aan je eigen rapportage‑ of diagram‑ge
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een leeg Word-document te maken en vormen te groeperen in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [Hoe vormen te groeperen in Word en vormen toe te voegen aan een Word-document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [Hoe een leeg Word-document te maken en vormen te groeperen in C#](/words/nl/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [Hoe vormen te groeperen in Word en vormen toe te voegen aan een Word-document](/words/nl/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

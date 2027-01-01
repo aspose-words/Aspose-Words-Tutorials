@@ -269,4 +269,4 @@ Heb je een scenario dat hier niet wordt behandeld? Laat een reactie achter, en l
 
 ## Wat je hierna moet leren
 
-- [Word‑bestand naar PDF converteren](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Word‑bestand naar PDF converteren](/words/nl/net/basic-conversions/docx-to-pdf/)

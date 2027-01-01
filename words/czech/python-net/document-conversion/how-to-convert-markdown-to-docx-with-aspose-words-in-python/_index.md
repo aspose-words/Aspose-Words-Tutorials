@@ -233,5 +233,5 @@ Další kroky, které můžete prozkoumat:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převést soubor Docx na Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Mistrovství v Aspose.Words pro Python: Formátování tabulek a seznamů v Markdownu](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
+- [Převést soubor Docx na Markdown](/words/cs/net/basic-conversions/docx-to-markdown/)
+- [Mistrovství v Aspose.Words pro Python: Formátování tabulek a seznamů v Markdownu](/words/cs/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)

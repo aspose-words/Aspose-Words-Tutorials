@@ -200,6 +200,6 @@ Flag `export_floating_shapes_as_inline_tag` menentukan apakah bentuk menjadi bag
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengekspor LaTeX dari Word: Mengonversi DOCX ke Markdown & Menyimpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Simpan Word sebagai PDF di C# – Panduan Lengkap untuk Mengonversi DOCX ke PDF dengan Ekspor Bentuk](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Cara mengekspor LaTeX dari Word dan mengonversi DOCX ke Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
+- [Cara Mengekspor LaTeX dari Word: Mengonversi DOCX ke Markdown & Menyimpan sebagai PDF](/words/id/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Simpan Word sebagai PDF di C# – Panduan Lengkap untuk Mengonversi DOCX ke PDF dengan Ekspor Bentuk](/words/id/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Cara mengekspor LaTeX dari Word dan mengonversi DOCX ke Markdown](/words/id/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)

@@ -256,6 +256,6 @@ doc.custom_document_properties.add("ProjectID", "12345")
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่ใกล้เคียงและต่อยอดจากเทคนิคในคู่มือนี้ ทุกแหล่งข้อมูลมาพร้อมตัวอย่างโค้ดทำงานเต็มรูปแบบและคำอธิบายทีละขั้นตอน เพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Convert Word File to PDF](/words/th/net/basic-conversions/docx-to-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/th/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from Word – Complete Guide](/words/th/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

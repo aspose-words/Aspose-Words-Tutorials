@@ -242,6 +242,6 @@ Masz więcej pytań o odzyskiwanie dokumentów lub chcesz zobaczyć, jak przekon
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Odzyskaj uszkodzony docx – Kompletny przewodnik naprawy i przetwarzania dokumentów](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Jak zapisać dokument jako PDF przy użyciu Aspose.Words dla Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Odzyskaj uszkodzony docx – Kompletny przewodnik naprawy i przetwarzania dokumentów](/words/pl/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Jak zapisać dokument jako PDF przy użyciu Aspose.Words dla Java](/words/pl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/pl/java/document-converting/converting-documents-images/)

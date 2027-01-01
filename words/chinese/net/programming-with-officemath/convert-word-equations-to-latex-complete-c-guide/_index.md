@@ -168,4 +168,4 @@ using (MemoryStream ms = new MemoryStream())
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在项目中进一步探索 API 功能并尝试替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/zh/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

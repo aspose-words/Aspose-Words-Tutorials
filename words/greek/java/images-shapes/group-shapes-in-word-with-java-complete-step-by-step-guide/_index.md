@@ -247,6 +247,6 @@ groupShape.setTop(200);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Χρήση Σχημάτων Εγγράφου στο Aspose.Words για Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Απόδοση Σχημάτων στο Aspose.Words για Java](/words/english/java/rendering-documents/rendering-shapes/)
+- [Χρήση Σχημάτων Εγγράφου στο Aspose.Words για Java](/words/el/java/document-conversion-and-export/using-document-shapes/)
+- [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Απόδοση Σχημάτων στο Aspose.Words για Java](/words/el/java/rendering-documents/rendering-shapes/)

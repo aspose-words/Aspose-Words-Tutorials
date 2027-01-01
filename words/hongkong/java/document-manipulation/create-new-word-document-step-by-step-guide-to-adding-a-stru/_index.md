@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: 使用純文字結構化文件標記建立新的 Word 文件。學習如何在幾分鐘內使用 Aspose.Words 在 Word 中建立控制項。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Successfully created new word document with a control at: C:\YourProject\output.
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [建立新 Word 文件](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [使用 Aspose.Words for .NET 建立 Word 文件](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [使用 Aspose.Words 建立含表格的 Word 文件](/words/english/net/add-content-using-document-builder/build-table/)
+- [建立新 Word 文件](/words/zh-hant/net/add-content-using-documentbuilder/create-new-document/)
+- [使用 Aspose.Words for .NET 建立 Word 文件](/words/zh-hant/net/add-content-using-document-builder/insert-paragraph/)
+- [使用 Aspose.Words 建立含表格的 Word 文件](/words/zh-hant/net/add-content-using-document-builder/build-table/)

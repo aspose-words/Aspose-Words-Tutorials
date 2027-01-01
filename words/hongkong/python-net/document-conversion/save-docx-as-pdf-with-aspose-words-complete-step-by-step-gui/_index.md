@@ -225,6 +225,6 @@ A: `docx2pdf` 依賴於 Windows 上安裝的 Microsoft Word，而 Aspose.Words �
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本篇示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何從 Word 匯出 LaTeX：將 DOCX 轉換為 Markdown 並另存為 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
-- [如何載入 HTML 並使用 Aspose.Words for Java 另存為 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [如何從 Word 匯出 LaTeX：將 DOCX 轉換為 Markdown 並另存為 PDF](/words/zh-hant/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/zh-hant/java/document-converting/using-document-converting/)
+- [如何載入 HTML 並使用 Aspose.Words for Java 另存為 DOCX](/words/zh-hant/java/document-loading-and-saving/loading-and-saving-html-documents/)

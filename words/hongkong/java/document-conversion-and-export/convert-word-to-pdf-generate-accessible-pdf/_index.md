@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: 使用 Aspose.Words 將 Word 轉換為 PDF，並產生符合 PDF/UA‑2 標準的可存取 PDF。了解如何在 C# 中匯出符合規範的
   Word 為 PDF。
-draft: false
 keywords:
 - convert word to pdf
 - generate accessible pdf

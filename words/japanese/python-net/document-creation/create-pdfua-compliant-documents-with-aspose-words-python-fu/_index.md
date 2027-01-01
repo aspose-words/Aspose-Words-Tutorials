@@ -248,6 +248,6 @@ A: PDF/UA‑1 準拠で保存すると、元の Word ファイルで代替テキ
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深掘りするものです。各リソースには、ステップバイステップの解説と完全動作コード例が含まれているので、API の追加機能や代替実装アプローチを自分のプロジェクトでマスターできます。
 
-- [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/ja/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/ja/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Optimize Pdf Loading Python Aspose Words Skip Images](/words/ja/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)

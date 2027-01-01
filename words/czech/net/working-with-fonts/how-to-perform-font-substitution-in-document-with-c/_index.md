@@ -227,5 +227,5 @@ Neváhejte experimentovat s různými cílovými fonty nebo vložit vlastní fo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Zaznamenání varování o náhradě fontů – Kompletní Aspose.Words průvodce](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
-- [Načtení s kódováním ve Word dokumentu](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Zaznamenání varování o náhradě fontů – Kompletní Aspose.Words průvodce](/words/cs/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
+- [Načtení s kódováním ve Word dokumentu](/words/cs/net/programming-with-loadoptions/load-with-encoding/)

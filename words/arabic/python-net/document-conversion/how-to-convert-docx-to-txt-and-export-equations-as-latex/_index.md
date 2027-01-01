@@ -196,6 +196,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل docx إلى txt وتصدير المعادلات من Word كـ LaTeX – دليل كامل](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [حفظ docx كـ txt – تصدير رياضيات Word إلى LaTeX باستخدام Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [حفظ docx كـ txt – دليل كامل لتصدير معادلات Word](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [تحويل docx إلى txt وتصدير المعادلات من Word كـ LaTeX – دليل كامل](/words/ar/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [حفظ docx كـ txt – تصدير رياضيات Word إلى LaTeX باستخدام Python](/words/ar/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [حفظ docx كـ txt – دليل كامل لتصدير معادلات Word](/words/ar/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

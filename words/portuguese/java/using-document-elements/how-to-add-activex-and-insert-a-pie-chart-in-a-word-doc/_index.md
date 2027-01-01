@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Como adicionar controles ActiveX e inserir um gráfico de pizza em um
   documento Word usando Aspose.Words. Explodir uma fatia e salvar como DOCX em poucos
   passos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -206,6 +206,6 @@ Sinta‑se à vontade para experimentar o código, substituir os dados de exempl
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Inserir Gráfico de Colunas no Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Inserir um Gráfico de Colunas Simples no Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Inserir um Gráfico de Bolhas no Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Inserir Gráfico de Colunas no Word Usando Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-column-chart/)
+- [Inserir um Gráfico de Colunas Simples no Word Usando Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-simple-column-chart/)
+- [Inserir um Gráfico de Bolhas no Word Usando Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-bubble-chart/)

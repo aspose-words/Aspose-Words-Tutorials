@@ -240,6 +240,6 @@ Dále prozkoumejte související témata, jako je **přidávání autorit časov
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak podepsat soubory docx pomocí PFX certifikátu – krok za krokem průvodce](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-- [Jak digitálně podepsat Word dokument pomocí Javy](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
-- [Podepsání Word dokumentu v Javě s Aspose.Words – kompletní průvodce](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
+- [Jak podepsat soubory docx pomocí PFX certifikátu – krok za krokem průvodce](/words/cs/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
+- [Jak digitálně podepsat Word dokument pomocí Javy](/words/cs/java/document-security/how-to-digitally-sign-word-document-using-java/)
+- [Podepsání Word dokumentu v Javě s Aspose.Words – kompletní průvodce](/words/cs/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)

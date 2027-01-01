@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Aspose.Words を使用して C# でプレーンテキスト コンテンツ コントロールを挿入する方法を学びます。StructuredDocumentTag、タイトル、タグ
   ID をカバーしたステップバイステップ ガイドです。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -243,6 +243,6 @@ namespace InsertPlainTextContentControl
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で Aspose.Words を使用してコンテンツ コントロールを作成する方法](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [C# で新しい Word 文書を作成し、コンテンツ コントロールを挿入する](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Aspose.Words for .NET の Document Builder を使用してコンテンツを追加する](/words/english/net/add-content-using-document-builder/)
+- [C# で Aspose.Words を使用してコンテンツ コントロールを作成する方法](/words/ja/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [C# で新しい Word 文書を作成し、コンテンツ コントロールを挿入する](/words/ja/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Aspose.Words for .NET の Document Builder を使用してコンテンツを追加する](/words/ja/net/add-content-using-document-builder/)

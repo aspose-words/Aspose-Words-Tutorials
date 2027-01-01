@@ -212,4 +212,4 @@ Cobalah di proyek Anda—tidak ada lagi teks berantakan yang misterius, hanya di
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mendeteksi Font di Aspose.Words – Menangani Peringatan & Pengaturan](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Cara Mendeteksi Font di Aspose.Words – Menangani Peringatan & Pengaturan](/words/id/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

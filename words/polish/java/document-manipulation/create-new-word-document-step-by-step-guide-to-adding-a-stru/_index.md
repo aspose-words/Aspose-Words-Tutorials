@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Utwórz nowy dokument Word z tagiem Structured Document Tag w formacie
   zwykłego tekstu. Dowiedz się, jak w kilka minut utworzyć kontrolkę w Wordzie przy
   użyciu Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -209,6 +209,6 @@ Jeśli ten przewodnik okazał się przydatny, rozważ dalsze tematy, takie jak *
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, pomagając Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Utwórz dokument Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Utwórz nowy dokument Word](/words/pl/net/add-content-using-documentbuilder/create-new-document/)
+- [Utwórz dokument Word przy użyciu Aspose.Words dla .NET](/words/pl/net/add-content-using-document-builder/insert-paragraph/)
+- [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/pl/net/add-content-using-document-builder/build-table/)

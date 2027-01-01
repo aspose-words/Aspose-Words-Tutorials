@@ -229,5 +229,5 @@ Sonraki adımlar, PDF gibi diğer çıktı formatlarını keşfetmek, dönüşü
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/tr/java/document-loading-and-saving/using-load-options/)
+- [Using Document Options and Settings in Aspose.Words for Java](/words/tr/java/document-manipulation/using-document-options-and-settings/)

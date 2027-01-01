@@ -167,5 +167,5 @@ template.save("FinalDocument.pdf", options);
 
 ## دروس ذات صلة
 - [Aspose Words Java مستويات مخطط الإشارات المرجعية PDF](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [إنشاء مستند Word فارغ في جافا باستخدام Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- إنشاء مستند Word فارغ في جافا باستخدام Aspose Words
 - [استخراج روابط تشعبية Word جافا – إتقان إدارة الروابط التشعبية مع Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

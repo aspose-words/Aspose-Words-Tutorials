@@ -208,6 +208,6 @@ Có câu hỏi về mẫu hỏng cụ thể, hoặc muốn biết cách xử lý
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Khôi Phục DOCX Bị Hỏng – Mở & Tải Tài Liệu Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Khôi Phục DOCX Bị Hỏng & Chuyển Đổi Word sang Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [cách khôi phục docx – Hướng dẫn C# cho các tệp Word bị hỏng](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Khôi Phục DOCX Bị Hỏng – Mở & Tải Tài Liệu Word](/words/vi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Khôi Phục DOCX Bị Hỏng & Chuyển Đổi Word sang Markdown](/words/vi/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [cách khôi phục docx – Hướng dẫn C# cho các tệp Word bị hỏng](/words/vi/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)

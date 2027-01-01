@@ -222,6 +222,6 @@ Tem perguntas ou um cenário complicado de substituição de fonte? Deixe um com
 
 ## Tutoriais Relacionados
 
-- [Definir Configurações de Fallback de Fonte](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Definir Configurações de Fallback de Fonte](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Definir Configurações de Fallback de Fonte](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Definir Configurações de Fallback de Fonte](/words/pt/net/working-with-fonts/set-font-fallback-settings/)
+- [Definir Configurações de Fallback de Fonte](/words/pt/net/working-with-fonts/set-font-fallback-settings/)
+- [Definir Configurações de Fallback de Fonte](/words/pt/net/working-with-fonts/set-font-fallback-settings/)

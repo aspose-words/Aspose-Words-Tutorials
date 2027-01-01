@@ -292,5 +292,5 @@ Miłego kodowania i ciesz się prostotą zamiany plików Word na PDF za pomocą 
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać dokument jako pdf przy użyciu Aspose.Words dla Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Eksport struktury dokumentu Word do dokumentu PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Jak zapisać dokument jako pdf przy użyciu Aspose.Words dla Java](/words/pl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Eksport struktury dokumentu Word do dokumentu PDF](/words/pl/net/programming-with-pdfsaveoptions/export-document-structure/)

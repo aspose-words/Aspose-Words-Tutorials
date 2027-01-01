@@ -188,6 +188,6 @@ Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn hiển thị
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Sử dụng Phông chữ trong Aspose.Words cho Java](/words/english/java/using-document-elements/using-fonts/)
-- [Ghi lại Cảnh báo Thay thế Phông chữ trong Java với Aspose.Words – Hướng Dẫn Toàn Diện](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Cách Phát hiện Phông chữ trong Aspose.Words – Xử lý Cảnh báo & Cài đặt](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Sử dụng Phông chữ trong Aspose.Words cho Java](/words/vi/java/using-document-elements/using-fonts/)
+- [Ghi lại Cảnh báo Thay thế Phông chữ trong Java với Aspose.Words – Hướng Dẫn Toàn Diện](/words/vi/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Cách Phát hiện Phông chữ trong Aspose.Words – Xử lý Cảnh báo & Cài đặt](/words/vi/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

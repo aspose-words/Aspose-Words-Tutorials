@@ -176,4 +176,4 @@ Dále prozkoumejte související témata jako **save document as markdown** s vl
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod Wordu na Markdown v C# – Export rovnic jako LaTeX](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)
+- [Převod Wordu na Markdown v C# – Export rovnic jako LaTeX](/words/cs/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)

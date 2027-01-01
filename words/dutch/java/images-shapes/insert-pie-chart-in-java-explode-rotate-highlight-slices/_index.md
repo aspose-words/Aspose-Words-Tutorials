@@ -216,6 +216,6 @@ Het uitvoeren van het programma maakt een bestand genaamd **fruit-pie.png**. Ope
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een kolomgrafiek te maken met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Scatter‑grafiek invoegen](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [Area‑grafiek invoegen](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [Hoe een kolomgrafiek te maken met Aspose.Words voor Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Scatter‑grafiek invoegen](/words/nl/net/programming-with-charts/insert-scatter-chart/)
+- [Area‑grafiek invoegen](/words/nl/net/programming-with-charts/insert-area-chart/)

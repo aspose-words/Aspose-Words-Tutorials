@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Naučte se, jak uložit docx jako prostý text, převést docx na txt a exportovat
   matematiku do LaTeXu. Obsahuje krok‑za‑krokem C# kód pro extrakci textu z docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

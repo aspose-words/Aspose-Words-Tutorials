@@ -170,5 +170,5 @@ A: 평가용으로는 임시 라이선스로 충분하지만, 프로덕션 배�
 ## 관련 튜토리얼
 
 - [Aspose Words Java PDF 북마크 개요 레벨](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Aspose Words를 사용한 Java 빈 Word 문서 만들기](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Aspose Words를 사용한 Java 빈 Word 문서 만들기
 - [Word Java 하이퍼링크 추출 – Aspose.Words와 함께하는 하이퍼링크 관리 마스터](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

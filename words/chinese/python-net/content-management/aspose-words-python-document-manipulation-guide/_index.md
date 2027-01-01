@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-03-29"
 "description": "学习如何使用 Aspose.Words 在 Python 中掌握文档操作。本指南涵盖形状转换、编码设置等内容。"
 "title": "掌握使用 Aspose.Words for Python 进行文档操作的综合指南"

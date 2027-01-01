@@ -200,4 +200,4 @@ Sağ‑sol (RTL) betikler ya da emoji yazı tipleri gibi köşe durumlarıyla il
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-- [Aspose.Words’ta Yazı Tiplerini Algılama – Uyarılar ve Ayarlar](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Aspose.Words’ta Yazı Tiplerini Algılama – Uyarılar ve Ayarlar](/words/tr/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

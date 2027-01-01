@@ -248,6 +248,6 @@ Buon coding e goditi il salto di produttività che il riepilogo guidato dall'AI 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Create New Word Document](/words/it/net/add-content-using-documentbuilder/create-new-document/)
+- [Create Word Document with Aspose.Words for .NET](/words/it/net/add-content-using-document-builder/insert-paragraph/)
+- [Create a Word Document with Table of Contents in .NET](/words/it/net/add-content-using-document-builder/insert-table-contents/)

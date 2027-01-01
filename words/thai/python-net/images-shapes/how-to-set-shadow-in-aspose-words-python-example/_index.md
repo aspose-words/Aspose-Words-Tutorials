@@ -253,5 +253,5 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
-- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/th/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/th/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

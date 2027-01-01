@@ -180,6 +180,6 @@ System.out.println("Recovered document saved to: " + outPath);
 
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
-- [Ανάκτηση κατεστραμμένου docx – Πλήρης Οδηγός για Διόρθωση και Επεξεργασία Εγγράφων](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Πώς να φορτώσετε HTML και να αποθηκεύσετε ως DOCX χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Πώς να μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Ανάκτηση κατεστραμμένου docx – Πλήρης Οδηγός για Διόρθωση και Επεξεργασία Εγγράφων](/words/el/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Πώς να φορτώσετε HTML και να αποθηκεύσετε ως DOCX χρησιμοποιώντας Aspose.Words for Java](/words/el/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Πώς να μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/el/java/document-converting/converting-documents-images/)

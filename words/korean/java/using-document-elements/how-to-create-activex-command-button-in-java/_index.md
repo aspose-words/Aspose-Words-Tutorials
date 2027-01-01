@@ -223,6 +223,6 @@ public class ActiveXButtonDemo {
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Word 문서에 OLE 객체 및 ActiveX 컨트롤 삽입](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드 및 콘텐츠 추가 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Java로 Word에서 사각형 도형 만들기 – 전체 가이드](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Word 문서에 OLE 객체 및 ActiveX 컨트롤 삽입](/words/ko/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드 및 콘텐츠 추가 방법](/words/ko/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Java로 Word에서 사각형 도형 만들기 – 전체 가이드](/words/ko/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

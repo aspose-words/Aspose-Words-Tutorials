@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: C# を使用して空白の Word 文書を作成し、プレースホルダー付きのプレーンテキスト コンテンツ コントロール（SDT）を挿入する方法を学びます。ステップバイステップのコードを含みます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -183,6 +183,6 @@ myDoc.Save("OrderForm.docx");
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、プロジェクトで代替実装を試したりするのに役立ちます。
 
-- [C# で新しい Word ドキュメントを作成し、コンテンツ コントロールを挿入する](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [プログラムで Word ドキュメントを作成 – コンテンツ コントロールとプレースホルダーを追加](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [Aspose を使用してコンテンツ コントロールを追加し、Word ドキュメントを作成する – 完全版](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [C# で新しい Word ドキュメントを作成し、コンテンツ コントロールを挿入する](/words/ja/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [プログラムで Word ドキュメントを作成 – コンテンツ コントロールとプレースホルダーを追加](/words/ja/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Aspose を使用してコンテンツ コントロールを追加し、Word ドキュメントを作成する – 完全版](/words/ja/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

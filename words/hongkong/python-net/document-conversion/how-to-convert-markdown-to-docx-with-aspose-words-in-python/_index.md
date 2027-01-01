@@ -229,5 +229,5 @@ print(f"Document contains {paragraphs} paragraphs.")
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [將 Docx 檔案轉換為 Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [精通 Aspose.Words for Python：格式化 Markdown 表格與清單](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
+- [將 Docx 檔案轉換為 Markdown](/words/zh-hant/net/basic-conversions/docx-to-markdown/)
+- [精通 Aspose.Words for Python：格式化 Markdown 表格與清單](/words/zh-hant/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)

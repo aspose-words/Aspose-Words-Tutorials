@@ -187,6 +187,6 @@ public class InsertCommandButtonDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word فارغ وإضافة زر ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [كيفية إدراج زر أمر في مستند Word باستخدام Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [كيفية إنشاء مستند Word فارغ باستخدام Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [إنشاء مستند Word فارغ وإضافة زر ActiveX (Java)](/words/ar/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [كيفية إدراج زر أمر في مستند Word باستخدام Java](/words/ar/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [كيفية إنشاء مستند Word فارغ باستخدام Aspose.Words for Java](/words/ar/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

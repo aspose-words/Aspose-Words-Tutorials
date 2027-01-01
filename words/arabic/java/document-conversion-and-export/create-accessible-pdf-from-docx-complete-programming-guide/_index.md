@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: أنشئ ملف PDF قابل للوصول من ملف DOCX بسرعة. تعلّم كيفية تحويل docx إلى
   pdf، وتصدير word إلى pdf، وحفظ المستند كـ pdf مع التوافق مع PDF/UA‑1.
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

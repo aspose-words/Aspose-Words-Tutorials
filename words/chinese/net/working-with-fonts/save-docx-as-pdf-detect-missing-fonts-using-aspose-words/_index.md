@@ -198,4 +198,4 @@ namespace WordToPdfWithFontTracking
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 的其他功能，并在自己的项目中探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [将 PDF 保存为 Word 格式（Docx）](/words/english/net/basic-conversions/pdf-to-docx/)
+- [将 PDF 保存为 Word 格式（Docx）](/words/zh/net/basic-conversions/pdf-to-docx/)

@@ -206,6 +206,6 @@ The `export_floating_shapes_as_inline_tag` flag determines whether shapes become
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Word에서 LaTeX 내보내기: DOCX를 Markdown으로 변환 및 PDF로 저장](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [C#에서 Word를 PDF로 저장 – 도형 내보내기를 포함한 DOCX를 PDF로 변환하는 전체 가이드](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Word에서 LaTeX를 내보내고 DOCX를 Markdown으로 변환하는 방법](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
+- [Word에서 LaTeX 내보내기: DOCX를 Markdown으로 변환 및 PDF로 저장](/words/ko/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [C#에서 Word를 PDF로 저장 – 도형 내보내기를 포함한 DOCX를 PDF로 변환하는 전체 가이드](/words/ko/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Word에서 LaTeX를 내보내고 DOCX를 Markdown으로 변환하는 방법](/words/ko/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)

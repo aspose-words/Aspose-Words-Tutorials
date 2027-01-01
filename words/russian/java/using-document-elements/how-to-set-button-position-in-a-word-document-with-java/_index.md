@@ -284,6 +284,6 @@ public class CommandButtonDemo {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Добавить поле формы выпадающего списка в документ Word с помощью Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Как загрузить документы Word с Aspose.Words Java: Полное руководство](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Добавить поле формы выпадающего списка в документ Word с помощью Aspose.Words for .NET](/words/ru/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Как загрузить документы Word с Aspose.Words Java: Полное руководство](/words/ru/java/document-operations/aspose-words-java-master-word-processing/)

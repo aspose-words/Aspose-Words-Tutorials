@@ -227,6 +227,6 @@ Neváhejte experimentovat s různými úrovněmi rozostření, posuny a barvami,
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidat stín k tvaru v Pythonu – Kompletní tutoriál Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Jak nastavit stín na tvar v Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [Jak uložit PNG a přidat stín k tvaru pomocí Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [Přidat stín k tvaru v Pythonu – Kompletní tutoriál Aspose.Words](/words/cs/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Jak nastavit stín na tvar v Aspose.Words for Python](/words/cs/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [Jak uložit PNG a přidat stín k tvaru pomocí Aspose.Words](/words/cs/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)

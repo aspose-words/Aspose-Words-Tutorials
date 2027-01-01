@@ -250,6 +250,6 @@ Voel je vrij om het voorbeeld aan te passen aan je eigen sjablonen, datamodellen
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe plaatsaanduidingen te vervangen in docx‑bestanden met Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [Hoe mail merge en DOCX naar PDF te converteren in C# – Complete Aspose‑gids](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Hoe meerdere DOCX‑bestanden te combineren met Aspose.Words voor Java](/words/english/java/document-merging/using-document-merging/)
+- [Hoe plaatsaanduidingen te vervangen in docx‑bestanden met Aspose.Words](/words/nl/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [Hoe mail merge en DOCX naar PDF te converteren in C# – Complete Aspose‑gids](/words/nl/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Hoe meerdere DOCX‑bestanden te combineren met Aspose.Words voor Java](/words/nl/java/document-merging/using-document-merging/)

@@ -268,4 +268,4 @@ Got a scenario that isn’t covered here? Drop a comment, and let’s troublesho
 
 ## What Should You Learn Next?
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Convert Word File to PDF](/words/net/basic-conversions/docx-to-pdf/)

@@ -261,6 +261,6 @@ Formas ocultas **não** são impressas por padrão no Word, o que pode ser útil
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Rendering Shapes in Aspose.Words for Java](/words/english/java/rendering-documents/rendering-shapes/)
+- [Using Document Shapes in Aspose.Words for Java](/words/pt/java/document-conversion-and-export/using-document-shapes/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/pt/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Rendering Shapes in Aspose.Words for Java](/words/pt/java/rendering-documents/rendering-shapes/)

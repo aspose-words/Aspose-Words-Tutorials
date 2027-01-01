@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: C# में शैडो कैसे जोड़ें, एक सरल कोड उदाहरण के साथ। शैडो की दूरी सेट करना,
   रंग को कस्टमाइज़ करना, और अपने ग्राफ़िक्स में गहराई बनाना सीखें।
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

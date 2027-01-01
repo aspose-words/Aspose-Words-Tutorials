@@ -268,6 +268,6 @@ Lycka till med kodandet, och njut av att bygga PDF‑filer som alla kan läsa!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Optimera PDF‑bokmärken med Aspose.Words för Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Avancerad PDF‑manipulering med Aspose.Words för Python&#58; En omfattande guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python PDF‑manipulering](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimera PDF‑bokmärken med Aspose.Words för Python](/words/sv/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Avancerad PDF‑manipulering med Aspose.Words för Python&#58; En omfattande guide](/words/sv/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python PDF‑manipulering](/words/sv/python-net/document-operations/aspose-words-python-pdf-manipulation/)

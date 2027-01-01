@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Aspose.Words を使用して Word 文書に円グラフを挿入します。数ステップでグラフの追加、スライスの分割、パーセンテージの表示方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -217,6 +217,6 @@ namespace PieChartDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for .NET を使用した Word への列グラフ挿入](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET を使用した Word 文書へのエリアチャート挿入 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Aspose.Words for .NET を使用した Word の散布図作成](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Aspose.Words for .NET を使用した Word への列グラフ挿入](/words/ja/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET を使用した Word 文書へのエリアチャート挿入 | Aspose.Words for .NET](/words/ja/net/working-with-charts/insert-area-chart/)
+- [Aspose.Words for .NET を使用した Word の散布図作成](/words/ja/net/working-with-charts/insert-scatter-chart/)

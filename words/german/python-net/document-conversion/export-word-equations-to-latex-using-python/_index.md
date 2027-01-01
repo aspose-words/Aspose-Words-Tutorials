@@ -172,6 +172,6 @@ Fühlen Sie sich frei, mit dem Code zu experimentieren, die Pfade anzupassen ode
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [docx als txt speichern – Word‑Math nach LaTeX mit Python exportieren](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [docx zu txt konvertieren und Word‑Gleichungen nach LaTeX exportieren](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [Dokument als TXT speichern – Word‑Math nach LaTeX mit Aspose.Words exportieren](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [docx als txt speichern – Word‑Math nach LaTeX mit Python exportieren](/words/de/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [docx zu txt konvertieren und Word‑Gleichungen nach LaTeX exportieren](/words/de/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [Dokument als TXT speichern – Word‑Math nach LaTeX mit Aspose.Words exportieren](/words/de/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

@@ -269,6 +269,6 @@ Ek yer tutucular, koşullu bölümler veya resim ekleme gibi özelliklerle Word 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/tr/net/add-content-using-document-builder/insert-inline-image/)
+- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/tr/net/working-with-headers-and-footers/insert-header-date/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/tr/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

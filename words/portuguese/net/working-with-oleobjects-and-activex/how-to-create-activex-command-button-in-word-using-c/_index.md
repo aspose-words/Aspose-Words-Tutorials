@@ -199,6 +199,6 @@ Em seguida, explore tópicos relacionados, como campos de formulário **Aspose.W
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar documento Word com Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Criar forma retangular no Word com Aspose.Words – Guia passo a passo](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Criar um documento Word com tabela usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Criar documento Word com Aspose.Words para .NET](/words/pt/net/add-content-using-document-builder/insert-paragraph/)
+- [Criar forma retangular no Word com Aspose.Words – Guia passo a passo](/words/pt/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Criar um documento Word com tabela usando Aspose.Words](/words/pt/net/add-content-using-document-builder/build-table/)

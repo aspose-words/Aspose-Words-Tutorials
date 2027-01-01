@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: एक खाली Word दस्तावेज़ बनाएं, उसमें एक आयताकार आकार जोड़ें, और Aspose.Words
   का उपयोग करके Word में उस आकार को छिपाएँ। .NET डेवलपर्स के लिए चरण‑दर‑चरण कोड।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -189,6 +189,6 @@ Happy coding, and feel free to experiment with other shape types and visibility 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Word Document – How to Add Rectangle Shape and Shadow](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
+- [Create Word Document – How to Add Rectangle Shape and Shadow](/words/hi/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/hi/net/working-with-shapes/add-group-shape/)
+- [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide](/words/hi/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)

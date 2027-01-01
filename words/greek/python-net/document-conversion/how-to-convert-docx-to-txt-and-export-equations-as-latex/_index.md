@@ -200,6 +200,6 @@ if __name__ == "__main__":
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [save docx as txt – Complete Guide to Export Word Equations](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/el/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [save docx as txt – Export Word Math to LaTeX with Python](/words/el/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [save docx as txt – Complete Guide to Export Word Equations](/words/el/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

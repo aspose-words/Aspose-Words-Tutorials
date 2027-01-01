@@ -212,6 +212,6 @@ Máte nějaký netradiční případ, který byste chtěli sdílet — třeb
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich vlastních projektech.
 
-- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Převod DOCX na PDF v Javě](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Převod Wordu na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
+- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/cs/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Převod DOCX na PDF v Javě](/words/cs/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Převod Wordu na PDF pomocí Aspose.Words pro Java](/words/cs/java/document-converting/exporting-documents-to-pdf/)

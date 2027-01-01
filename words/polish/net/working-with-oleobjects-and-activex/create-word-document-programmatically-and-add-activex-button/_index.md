@@ -214,6 +214,6 @@ Jeśli przycisk się nie wyświetla, upewnij się, że ustawienia zabezpieczeń 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz kształt grupowy w dokumencie Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Wstaw obraz w linii w dokumencie Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Utwórz kształt grupowy w dokumencie Word przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-shapes/add-group-shape/)
+- [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/pl/net/header-footer-formatting/create-header-footer/)
+- [Wstaw obraz w linii w dokumencie Word przy użyciu Aspose.Words](/words/pl/net/add-content-using-document-builder/insert-inline-image/)

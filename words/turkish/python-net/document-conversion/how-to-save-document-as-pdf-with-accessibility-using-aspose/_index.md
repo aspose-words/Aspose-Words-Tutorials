@@ -197,6 +197,6 @@ Bu adımları projelerinizde uygulayarak yayımladığınız her PDF'in herkes t
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsamaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Python ile Erişilebilir PDF Oluşturma – Tam Adım Adım Kılavuz](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-- [Word'ü PDF'e dışa aktarma ve erişilebilir PDF/UA oluşturma](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-- [Python'da Word Belgesinden PDF Oluşturma – Adım Adım Kılavuz](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
+- [Python ile Erişilebilir PDF Oluşturma – Tam Adım Adım Kılavuz](/words/tr/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
+- [Word'ü PDF'e dışa aktarma ve erişilebilir PDF/UA oluşturma](/words/tr/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
+- [Python'da Word Belgesinden PDF Oluşturma – Adım Adım Kılavuz](/words/tr/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)

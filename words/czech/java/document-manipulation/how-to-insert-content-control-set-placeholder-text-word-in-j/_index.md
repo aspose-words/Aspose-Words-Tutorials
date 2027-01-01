@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Jak vložit ovládací prvek obsahu a nastavit zástupný text ve Wordu v
   Javě pomocí Aspose.Words. Postupujte podle krok‑za‑krokem průvodce a přidejte editovatelné
   značky do dokumentu Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -181,6 +181,6 @@ Placeholder „Enter text here“ se zobrazí světle šedě. Kliknutím do pole
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Přidat content control do Word dokumentu s Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Vytvořit prázdný Word dokument a vložit plain‑text control](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [Jak uložit DOCX soubor v Javě – Průvodce vložením content control](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Přidat content control do Word dokumentu s Aspose.Words](/words/cs/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Vytvořit prázdný Word dokument a vložit plain‑text control](/words/cs/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [Jak uložit DOCX soubor v Javě – Průvodce vložením content control](/words/cs/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

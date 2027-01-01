@@ -215,6 +215,6 @@ for i, eq in enumerate(eqs, 1):
 
 以下教學涵蓋與本指南技術緊密相關的主題，並以完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [將 DOCX 儲存為 TXT – 匯出 Word 方程式為 LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [將 docx 轉換為 txt – 匯出 Word 方程式為 LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [如何將 Word 中的方程式轉換為 LaTeX – 儲存為 TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [將 DOCX 儲存為 TXT – 匯出 Word 方程式為 LaTeX](/words/zh-hant/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [將 docx 轉換為 txt – 匯出 Word 方程式為 LaTeX](/words/zh-hant/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [如何將 Word 中的方程式轉換為 LaTeX – 儲存為 TXT](/words/zh-hant/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

@@ -267,6 +267,6 @@ Nyugodtan kísérletezz további helyőrzőkkel, feltételes szekciókkal vagy k
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Inline kép beillesztése Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Dinamikus fejléc dátum beillesztése Word dokumentumba az Aspose.Words for .NET használatával](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Üres Word dokumentum létrehozása az Aspose.Words segítségével – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Inline kép beillesztése Word dokumentumba az Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/insert-inline-image/)
+- [Dinamikus fejléc dátum beillesztése Word dokumentumba az Aspose.Words for .NET használatával](/words/hu/net/working-with-headers-and-footers/insert-header-date/)
+- [Üres Word dokumentum létrehozása az Aspose.Words segítségével – Lépésről‑lépésre útmutató](/words/hu/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Cómo renombrar imágenes al convertir DOCX a markdown. Aprende a cambiar
   los nombres de las imágenes y guardar Word como markdown con nombres de archivo
   de imagen personalizados.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown
@@ -216,4 +216,4 @@ Esto produce el mismo nombre de archivo cada vez que ejecutas el script con la m
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [guardar docx como markdown – Guía completa en C# con extracción de imágenes](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [guardar docx como markdown – Guía completa en C# con extracción de imágenes](/words/es/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)

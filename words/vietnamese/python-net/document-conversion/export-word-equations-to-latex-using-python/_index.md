@@ -172,6 +172,6 @@ Hãy tự do thử nghiệm với mã, điều chỉnh các đường dẫn, ho�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [Convert docx to txt and export Word equations to LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [Save Document as TXT – Export Word Math to LaTeX with Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [save docx as txt – Export Word Math to LaTeX with Python](/words/vi/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [Convert docx to txt and export Word equations to LaTeX](/words/vi/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [Save Document as TXT – Export Word Math to LaTeX with Aspose.Words](/words/vi/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Learn how to create a blank Word document, add a plain text control,
   set placeholder text, and save the docx file using Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -193,6 +193,6 @@ Feel free to experiment with different placeholder values and control types—do
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Create Word Document with Aspose.Words for .NET](/words/net/add-content-using-document-builder/insert-paragraph/)
+- [Create a Word Document with Table Using Aspose.Words](/words/net/add-content-using-document-builder/build-table/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/net/header-footer-formatting/create-header-footer/)

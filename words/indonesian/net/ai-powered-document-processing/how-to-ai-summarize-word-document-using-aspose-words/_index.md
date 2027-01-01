@@ -230,6 +230,6 @@ Selamat coding, dan nikmati peningkatan produktivitas yang dibawa oleh ringkasan
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-- [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [Summarize Word Document with Aspose.Words AI – Full Guide](/words/id/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- How to summarize Word document with OpenAI in C#
+- [How to summarize Word document with AI providers in C#](/words/id/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)

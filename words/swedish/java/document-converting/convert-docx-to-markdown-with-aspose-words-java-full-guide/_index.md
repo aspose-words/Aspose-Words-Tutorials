@@ -261,6 +261,6 @@ Har du ett eget knep du vill dela—kanske ett sätt att inlinea SVG:er eller ko
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Konvertera HTML till DOCX med Aspose.Words för Java](/words/english/java/document-converting/converting-html-documents/)
-- [Hur man konverterar DOCX till PNG i Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/sv/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Konvertera HTML till DOCX med Aspose.Words för Java](/words/sv/java/document-converting/converting-html-documents/)
+- [Hur man konverterar DOCX till PNG i Java – Aspose.Words](/words/sv/java/document-converting/converting-documents-images/)

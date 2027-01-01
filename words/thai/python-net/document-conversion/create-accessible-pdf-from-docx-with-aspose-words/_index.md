@@ -209,6 +209,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือเต็ม](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [สร้าง PDF ที่เข้าถึงได้จาก Word – แปลงเป็น PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words สำหรับ Java](/words/english/java/document-converting/using-document-converting/)
+- [สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือเต็ม](/words/th/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [สร้าง PDF ที่เข้าถึงได้จาก Word – แปลงเป็น PDF/UA](/words/th/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words สำหรับ Java](/words/th/java/document-converting/using-document-converting/)

@@ -227,6 +227,6 @@ doc.custom_document_properties.add("ProjectID", "12345")
 
 ### Επόμενα Βήματα & Σχετικά Θέματα
 
-- [Μετατροπή αρχείου Word σε PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Πώς να μετατρέψετε Word σε PDF χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
-- [Δημιουργία Προσβάσιμου PDF από Word – Πλήρης Οδηγός](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Μετατροπή αρχείου Word σε PDF](/words/el/net/basic-conversions/docx-to-pdf/)
+- [Πώς να μετατρέψετε Word σε PDF χρησιμοποιώντας Aspose.Words για Java](/words/el/java/document-converting/using-document-converting/)
+- [Δημιουργία Προσβάσιμου PDF από Word – Πλήρης Οδηγός](/words/el/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

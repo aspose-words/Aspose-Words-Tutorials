@@ -214,6 +214,6 @@ Nyní víte, jak **vložit command button** do dokumentu Word pomocí Javy, jak 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Vložit Combo Box formulářové pole do dokumentu Word](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [Vložit Check Box formulářové pole do dokumentu Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Vložit Combo Box formulářové pole do dokumentu Word](/words/cs/net/working-with-form-fields/insert-form-fields/)
+- [Vložit Check Box formulářové pole do dokumentu Word](/words/cs/net/add-content-using-documentbuilder/insert-check-box-form-field/)

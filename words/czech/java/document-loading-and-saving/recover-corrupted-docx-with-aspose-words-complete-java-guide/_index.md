@@ -242,6 +242,6 @@ Máte další otázky ohledně obnovy dokumentů, nebo chcete vidět, jak přev�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Obnovit poškozený docx – Kompletní průvodce opravou a zpracováním dokumentů](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Jak uložit dokument jako PDF pomocí Aspose.Words pro Javu](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Obnovit poškozený docx – Kompletní průvodce opravou a zpracováním dokumentů](/words/cs/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Jak uložit dokument jako PDF pomocí Aspose.Words pro Javu](/words/cs/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/cs/java/document-converting/converting-documents-images/)

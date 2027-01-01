@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: C# を使用して Word 文書に長方形の図形を作成する方法を学びます。このガイドでは、図形のサイズ設定、位置設定、そして Word での図形のグループ化についても解説しています。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -237,4 +237,4 @@ Feel free to experiment with different sizes, positions, and additional shape ty
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words for .NET を使用して Word 文書にグループシェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET を使用して Word 文書にグループシェイプを作成する](/words/ja/net/working-with-shapes/add-group-shape/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Tanulja meg, hogyan hozhat létre egy üres Word-dokumentumot, adjon hozzá
   egy egyszerű szövegvezérlőt, állítson be helyőrző szöveget, és mentse el a docx
   fájlt az Aspose.Words segítségével.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -196,6 +196,6 @@ Kísérletezz különböző helyőrző értékekkel és vezérlőtípusokkal –
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum létrehozása Aspose.Words for .NET‑el](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Word dokumentum táblázattal Aspose.Words használatával](/words/english/net/add-content-using-document-builder/build-table/)
-- [Word dokumentum fejléccel és lábléccel Aspose.Words‑el](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Word dokumentum létrehozása Aspose.Words for .NET‑el](/words/hu/net/add-content-using-document-builder/insert-paragraph/)
+- [Word dokumentum táblázattal Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/build-table/)
+- [Word dokumentum fejléccel és lábléccel Aspose.Words‑el](/words/hu/net/header-footer-formatting/create-header-footer/)

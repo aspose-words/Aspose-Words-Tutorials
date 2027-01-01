@@ -215,5 +215,5 @@ Silakan bereksperimen dengan berbagai jenis bentuk, ukuran, dan posisi—pengelo
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
+- [How to create a blank Word document and group shapes in Java](/words/id/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- [How to group shapes in Word with Java – complete guide](/words/id/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)

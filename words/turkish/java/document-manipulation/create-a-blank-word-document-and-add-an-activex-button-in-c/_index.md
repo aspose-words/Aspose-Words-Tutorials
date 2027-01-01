@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: C# ile boş bir Word belgesi oluşturun ve Aspose.Words kullanarak bir
   düğme dahil ActiveX denetimlerini nasıl ekleyeceğinizi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,5 +212,5 @@ Buradan diğer kontrol tiplerini eklemeyi, VBA makrolarını bağlamayı veya d�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri içerir.
 
-- [Word belgesine Aspose.Words ile ActiveX düğmesi ekleme](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [ActiveX Düğmesiyle Word Belgesi Oluşturma – C# Kılavuzu](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Word belgesine Aspose.Words ile ActiveX düğmesi ekleme](/words/tr/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [ActiveX Düğmesiyle Word Belgesi Oluşturma – C# Kılavuzu](/words/tr/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

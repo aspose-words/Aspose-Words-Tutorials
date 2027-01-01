@@ -237,6 +237,6 @@ Feel free to experiment, adapt the **rectangle shape code**, and share your resu
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Δημιουργία σχήματος ορθογωνίου στο Word με Java – Πλήρης Οδηγός](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Δημιουργία Ομαδικού Σχήματος σε Έγγραφο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Δημιουργία σχήματος ορθογωνίου στο Word με Java – Πλήρης Οδηγός](/words/el/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Δημιουργία Ομαδικού Σχήματος σε Έγγραφο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-shapes/add-group-shape/)

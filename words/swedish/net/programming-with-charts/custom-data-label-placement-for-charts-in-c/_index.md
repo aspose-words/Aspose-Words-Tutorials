@@ -210,6 +210,6 @@ Utforska nästa steg, som andra **diagram‑dataetikett‑positionerings**‑alt
 
 De följande handledningarna täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
-- [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
+- [Customize Chart Data Label](/words/sv/net/programming-with-charts/chart-data-label/)
+- [Format Number Of Data Label In A Chart](/words/sv/net/programming-with-charts/format-number-of-data-label/)
+- [Chart Data Label](/words/sv/net/programming-with-charts/chart-data-label/)

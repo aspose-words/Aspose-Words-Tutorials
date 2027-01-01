@@ -176,6 +176,6 @@ System.out.println("Recovered document saved to: " + outPath);
 
 ## 接下來該學什麼？
 
-- [復原損毀的 docx – 完整指南：修復與處理文件](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [如何使用 Aspose.Words for Java 載入 HTML 並儲存為 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [如何在 Java 中將 DOCX 轉換為 PNG – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [復原損毀的 docx – 完整指南：修復與處理文件](/words/zh-hant/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [如何使用 Aspose.Words for Java 載入 HTML 並儲存為 DOCX](/words/zh-hant/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [如何在 Java 中將 DOCX 轉換為 PNG – Aspose.Words](/words/zh-hant/java/document-converting/converting-documents-images/)

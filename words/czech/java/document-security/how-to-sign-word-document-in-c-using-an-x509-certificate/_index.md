@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Naučte se, jak podepsat dokument Word digitálním podpisem pro smluvní
   soubory. Tento průvodce popisuje načtení certifikátu X.509 z PFX a vytvoření podpisu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -213,6 +213,6 @@ Neváhejte přizpůsobit kód vlastní struktuře projektu a šťastné podepiso
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Detekce digitálního podpisu v dokumentu Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Přístup a ověření podpisu v dokumentu Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Podepisování existující řádky podpisu v dokumentu Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Detekce digitálního podpisu v dokumentu Word](/words/cs/net/programming-with-fileformat/detect-document-signatures/)
+- [Přístup a ověření podpisu v dokumentu Word](/words/cs/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Podepisování existující řádky podpisu v dokumentu Word](/words/cs/net/programming-with-digital-signatures/signing-existing-signature-line/)

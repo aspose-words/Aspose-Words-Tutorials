@@ -205,6 +205,6 @@ Silakan bereksperimen dengan indeks irisan yang berbeda, warna, dan gaya leaderâ
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat column chart menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Menambahkan Nilai Date Time ke Axis Sebuah Chart](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [Menyisipkan Column Chart di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Cara membuat column chart menggunakan Aspose.Words untuk Java](/words/id/java/document-conversion-and-export/using-charts/)
+- [Menambahkan Nilai Date Time ke Axis Sebuah Chart](/words/id/net/programming-with-charts/date-time-values-to-axis/)
+- [Menyisipkan Column Chart di Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-column-chart/)

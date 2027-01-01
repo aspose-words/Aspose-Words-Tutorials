@@ -229,5 +229,5 @@ Farklı `OfficeMathExportMode` değerlerini deneyin, markdown seçeneklerini aya
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım kod örnekleri içerir.
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Convert DOCX to Markdown – Complete Guide Using Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/tr/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Convert DOCX to Markdown – Complete Guide Using Aspose.Words](/words/tr/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)

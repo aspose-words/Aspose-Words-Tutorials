@@ -234,4 +234,4 @@ Har du feedback, berättelser om kantfall eller ett annat arbetsflöde? Lämna e
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man sparar Markdown från Word – Komplett Python‑guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Hur man sparar Markdown från Word – Komplett Python‑guide](/words/sv/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

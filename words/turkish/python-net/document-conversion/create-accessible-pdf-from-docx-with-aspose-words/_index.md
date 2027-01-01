@@ -212,6 +212,6 @@ Artık Aspose.Words for Python kullanarak bir DOCX dosyasından **erişilebilir 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from DOCX – Complete Guide](/words/tr/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/tr/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/tr/java/document-converting/using-document-converting/)

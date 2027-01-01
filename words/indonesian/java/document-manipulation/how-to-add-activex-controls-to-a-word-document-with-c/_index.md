@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Pelajari cara menambahkan kontrol ActiveX di C#—menyisipkan kontrol ActiveX,
   menambahkan tombol perintah, dan menyimpan dokumen sebagai DOCX. Panduan langkah
   demi langkah untuk file Word interaktif.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -229,6 +229,6 @@ Anda sekarang tahu **how to add activex** kontrol ke dokumen Word menggunakan C#
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menambahkan kontrol ActiveX word di Word dengan C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
+- [Cara menambahkan kontrol ActiveX word di Word dengan C#](/words/id/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [Cara menambahkan tombol perintah secara programatis dalam dokumen Word](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
-- [Buat dokumen Word secara programatis dan tambahkan tombol ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [Buat dokumen Word secara programatis dan tambahkan tombol ActiveX](/words/id/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

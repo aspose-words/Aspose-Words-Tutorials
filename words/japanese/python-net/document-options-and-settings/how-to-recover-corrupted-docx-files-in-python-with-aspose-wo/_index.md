@@ -161,6 +161,6 @@ for filename in os.listdir(source_folder):
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [How to recover corrupted Word document and save recovered Word file with Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [How to recover corrupted Word document and save recovered Word file with Aspose.Words](/words/ja/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/ja/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/ja/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

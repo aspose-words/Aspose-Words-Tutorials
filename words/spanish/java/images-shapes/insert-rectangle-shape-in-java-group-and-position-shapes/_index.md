@@ -178,5 +178,5 @@ Hemos cubierto todo el ciclo de vida de **insertar forma rectangular** en Java: 
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/es/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/es/net/working-with-shapes/add-group-shape/)

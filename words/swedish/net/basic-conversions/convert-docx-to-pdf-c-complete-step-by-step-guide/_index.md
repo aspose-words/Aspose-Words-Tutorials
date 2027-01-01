@@ -291,5 +291,5 @@ Prova i ditt eget projekt, justera `PdfSaveOptions` för att matcha dina kvalite
 
 ## Relaterade handledningar
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Convert Word File to PDF](/words/sv/net/basic-conversions/docx-to-pdf/)
+- [Export Word Document Header Footer Bookmarks to PDF Document](/words/sv/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

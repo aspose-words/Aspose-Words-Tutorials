@@ -214,6 +214,6 @@ Sentiti libero di sperimentare con valori di esplosione diversi o percentuali de
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Insert Bubble Chart In Word Document](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/it/java/document-conversion-and-export/using-charts/)
+- [Hide Chart Axis In A Word Document](/words/it/net/programming-with-charts/hide-chart-axis/)
+- [Insert Bubble Chart In Word Document](/words/it/net/programming-with-charts/insert-bubble-chart/)

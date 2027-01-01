@@ -253,6 +253,6 @@ Sinta-se à vontade para experimentar cores, ordem das fatias ou exportação pa
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Ocultar eixo do gráfico em um documento Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Criar um gráfico de linhas no Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [Como criar gráfico de colunas usando Aspose.Words for Java](/words/pt/java/document-conversion-and-export/using-charts/)
+- [Ocultar eixo do gráfico em um documento Word](/words/pt/net/programming-with-charts/hide-chart-axis/)
+- [Criar um gráfico de linhas no Word usando Aspose.Words para .NET](/words/pt/net/working-with-charts/create-chart-using-shape/)

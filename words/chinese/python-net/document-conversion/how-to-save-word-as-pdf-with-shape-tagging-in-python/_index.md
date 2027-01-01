@@ -205,6 +205,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [保存 Word 为 PDF – 使用 Aspose.Words 将形状转换为内联](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-- [如何使用 Aspose.Words for Python 保存 Word 为 PDF](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
-- [如何使用 Aspose.Words 在 Python 中将 DOCX 转换为 PDF](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [保存 Word 为 PDF – 使用 Aspose.Words 将形状转换为内联](/words/zh/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
+- [如何使用 Aspose.Words for Python 保存 Word 为 PDF](/words/zh/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
+- [如何使用 Aspose.Words 在 Python 中将 DOCX 转换为 PDF](/words/zh/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)

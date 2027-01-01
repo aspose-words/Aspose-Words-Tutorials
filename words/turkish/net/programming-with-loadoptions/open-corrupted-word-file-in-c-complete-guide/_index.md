@@ -252,4 +252,4 @@ namespace OpenCorruptedWordFileDemo
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere yakın konuları kapsar ve ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [docx dosyasını kurtarma – set recovery mode & bozuk Word dosyalarını açma](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [docx dosyasını kurtarma – set recovery mode & bozuk Word dosyalarını açma](/words/tr/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

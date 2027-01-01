@@ -209,6 +209,6 @@ Har du frågor om ett specifikt korruptionsmönster, eller vill veta hur du batc
 
 Följande handledningar behandlar närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [how to recover docx – C# guide for corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/sv/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/sv/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [how to recover docx – C# guide for corrupted Word files](/words/sv/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)

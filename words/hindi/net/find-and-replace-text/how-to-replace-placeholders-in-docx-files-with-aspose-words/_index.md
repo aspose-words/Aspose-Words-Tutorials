@@ -269,6 +269,6 @@ Aspose.Words सहेजते समय दस्तावेज़ को स
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/hi/net/add-content-using-document-builder/insert-inline-image/)
+- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/hi/net/working-with-headers-and-footers/insert-header-date/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/hi/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

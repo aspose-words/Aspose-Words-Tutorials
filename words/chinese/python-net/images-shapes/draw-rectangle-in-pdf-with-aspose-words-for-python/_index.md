@@ -196,6 +196,6 @@ print(f"PDF successfully created at: {output_path}")
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-- [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/zh/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Optimize Pdf Loading Python Aspose Words Skip Images](/words/zh/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Aspose Words Python Pdf Manipulation](/words/zh/python-net/document-operations/aspose-words-python-pdf-manipulation/)

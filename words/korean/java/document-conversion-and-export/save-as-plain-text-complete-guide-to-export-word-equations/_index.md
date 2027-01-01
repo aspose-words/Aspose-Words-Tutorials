@@ -209,6 +209,6 @@ Happy coding, and may your plain‑text conversions be forever lossless!
 
 ## What Should You Learn Next?
 
-- [문서를 TXT로 저장 – Word 수식 내보내기 빠른 가이드](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [DOCX를 Markdown으로 변환 – Aspose.Words로 수식 LaTeX 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Word에서 LaTeX 내보내기: DOCX를 Markdown으로 변환하고 PDF로 저장](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [문서를 TXT로 저장 – Word 수식 내보내기 빠른 가이드](/words/ko/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [DOCX를 Markdown으로 변환 – Aspose.Words로 수식 LaTeX 내보내기](/words/ko/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Word에서 LaTeX 내보내기: DOCX를 Markdown으로 변환하고 PDF로 저장](/words/ko/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

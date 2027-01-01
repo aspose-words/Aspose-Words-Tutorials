@@ -247,6 +247,6 @@ Känn dig fri att experimentera med olika `MaxSentences`‑värden, leverantörs
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hämta text i Word-dokument med Ranges](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Spara dokument som TXT – Komplett C#‑guide för att konvertera DOCX till vanlig text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Läs in med kodning i Word-dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Hämta text i Word-dokument med Ranges](/words/sv/net/programming-with-ranges/ranges-get-text/)
+- [Spara dokument som TXT – Komplett C#‑guide för att konvertera DOCX till vanlig text](/words/sv/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Läs in med kodning i Word-dokument](/words/sv/net/programming-with-loadoptions/load-with-encoding/)

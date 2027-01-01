@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Erfahren Sie, wie Sie docx als Nur‑Text speichern, docx in txt konvertieren
   und Mathematik nach LaTeX exportieren. Enthält Schritt‑für‑Schritt C#‑Code zum Extrahieren
   von Text aus docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

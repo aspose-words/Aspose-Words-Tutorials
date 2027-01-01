@@ -281,6 +281,6 @@ Happy charting!
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [Word में Aspose.Words for .NET का उपयोग करके कॉलम चार्ट डालें](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET का उपयोग करके Word स्कैटर चार्ट बनाएं](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Word दस्तावेज़ में एरिया चार्ट डालें | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Word में Aspose.Words for .NET का उपयोग करके कॉलम चार्ट डालें](/words/hi/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET का उपयोग करके Word स्कैटर चार्ट बनाएं](/words/hi/net/working-with-charts/insert-scatter-chart/)
+- [Word दस्तावेज़ में एरिया चार्ट डालें | Aspose.Words for .NET](/words/hi/net/working-with-charts/insert-area-chart/)

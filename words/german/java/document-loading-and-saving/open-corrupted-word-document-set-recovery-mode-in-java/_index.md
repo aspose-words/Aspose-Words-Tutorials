@@ -178,6 +178,6 @@ Was kommt als Nächstes? Versuchen Sie, den Wiederherstellungsmodus zu `RECOVER_
 
 ## Verwandte Tutorials
 
-- [Aspose.Words Java: Umfassender Leitfaden zur Word-Dokumentverarbeitung](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/english/java/document-converting/using-document-converting/)
-- [Wie man zwei Word-Dateien mit Aspose.Words für Java vergleicht](/words/english/java/document-manipulation/comparing-documents/)
+- [Aspose.Words Java: Umfassender Leitfaden zur Word-Dokumentverarbeitung](/words/de/java/document-operations/aspose-words-java-master-word-processing/)
+- [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/de/java/document-converting/using-document-converting/)
+- [Wie man zwei Word-Dateien mit Aspose.Words für Java vergleicht](/words/de/java/document-manipulation/comparing-documents/)

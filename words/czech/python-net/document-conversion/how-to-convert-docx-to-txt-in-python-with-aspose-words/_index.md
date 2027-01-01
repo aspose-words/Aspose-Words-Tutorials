@@ -178,5 +178,5 @@ Osvojením výše uvedených kroků můžete **export word document txt** v libo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod docx na txt – Kompletní průvodce ukládáním Wordu jako prostý text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Word do PDF tutoriál: Převod DOCX na PDF s Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Převod docx na txt – Kompletní průvodce ukládáním Wordu jako prostý text](/words/cs/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Word do PDF tutoriál: Převod DOCX na PDF s Aspose.Words](/words/cs/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

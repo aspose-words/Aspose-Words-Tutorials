@@ -267,6 +267,6 @@ Odtud můžete zkoumat další úpravy, jako je změna barev datových sérií, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Jak uložit dokument jako PDF s Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Nastavit výchozí možnosti pro popisky dat v grafu](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/cs/java/document-conversion-and-export/using-charts/)
+- [Jak uložit dokument jako PDF s Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Nastavit výchozí možnosti pro popisky dat v grafu](/words/cs/net/programming-with-charts/default-options-for-data-labels/)

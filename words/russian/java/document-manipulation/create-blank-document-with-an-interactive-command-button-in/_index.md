@@ -217,6 +217,6 @@ Document created: CommandButton.docx
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как создавать поля формы и добавлять контент с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Создание проекта VBA в документе Word](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Создание нового документа Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Как создавать поля формы и добавлять контент с помощью DocumentBuilder в Aspose.Words for Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Создание проекта VBA в документе Word](/words/ru/net/working-with-vba-macros/create-vba-project/)
+- [Создание нового документа Word](/words/ru/net/add-content-using-documentbuilder/create-new-document/)

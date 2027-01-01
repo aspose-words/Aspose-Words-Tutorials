@@ -193,6 +193,6 @@ N’hésitez pas à expérimenter avec différents jeux de données, angles et s
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [How to create column chart using Aspose.Words for Java](/words/fr/java/document-conversion-and-export/using-charts/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/fr/java/document-converting/using-document-converting/)

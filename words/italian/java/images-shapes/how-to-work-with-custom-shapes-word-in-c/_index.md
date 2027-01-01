@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Impara come utilizzare le forme personalizzate di Word in C# per inserire
   una forma rettangolare, raggruppare più forme e nascondere una forma di Word in
   un documento Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -267,6 +267,6 @@ Sentiti libero di sperimentare con il codice, modificare le dimensioni o aggiung
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Create rectangle shape and group multiple shapes in C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
-- [How to group shapes in Word using C# and Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
+- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/it/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Create rectangle shape and group multiple shapes in C#](/words/it/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
+- [How to group shapes in Word using C# and Aspose.Words](/words/it/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)

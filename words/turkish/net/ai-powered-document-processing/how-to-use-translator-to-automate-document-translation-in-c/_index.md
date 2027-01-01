@@ -192,4 +192,4 @@ Diğer dillerle denemeler yapmaktan, hata yönetimi eklemekten veya kodu daha b�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Word Belgesi - İçeriği Nasıl Kaldırılır](/words/english/net/remove-content/)
+- [Word Belgesi - İçeriği Nasıl Kaldırılır](/words/tr/net/remove-content/)

@@ -229,6 +229,6 @@ Anda sekarang tahu cara **mengonversi docx ke markdown** dan **mengekspor tabel 
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengonversi docx ke markdown – Panduan Langkah‑per‑Langkah C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [Mengonversi Word ke Markdown – Panduan Lengkap dengan Ekstraksi Gambar](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [Simpan Gambar Word – Mengonversi Word ke Markdown dengan Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Mengonversi docx ke markdown – Panduan Langkah‑per‑Langkah C# Guide](/words/id/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Mengonversi Word ke Markdown – Panduan Lengkap dengan Ekstraksi Gambar](/words/id/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [Simpan Gambar Word – Mengonversi Word ke Markdown dengan Aspose](/words/id/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

@@ -214,4 +214,4 @@ Hai domande su casi particolari, come la gestione di equazioni nidificate o macr
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva documento come Txt – Esporta Word Math in LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Salva documento come Txt – Esporta Word Math in LaTeX in C#](/words/it/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

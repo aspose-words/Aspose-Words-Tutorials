@@ -219,6 +219,6 @@ Aspose.Words はストリーミングで出力しますが、`txtOptions.setMemo
 
 以下のチュートリアルは、本ガイドで学んだテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能習得や別実装アプローチの探求に役立ちます。
 
-- [Aspose.Words for Java でプレーンテキストファイルを作成する方法](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Word から LaTeX をエクスポート: DOCX を Markdown に変換し PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Aspose.Words for Java でプレーンテキストファイルを作成する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/ja/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Word から LaTeX をエクスポート: DOCX を Markdown に変換し PDF として保存](/words/ja/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

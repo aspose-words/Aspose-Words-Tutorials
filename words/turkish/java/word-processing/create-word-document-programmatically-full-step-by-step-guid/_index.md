@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: C# ile programlı olarak Word belgesi oluşturun. İçerik denetimi oluşturmayı
   ve belge dosya yolunu sadece birkaç dakikada kaydetmeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -266,6 +266,6 @@ Paylaşmak istediğiniz bir örnek var mı? Aşağıya yorum bırakın, otomasyo
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Create New Word Document](/words/tr/net/add-content-using-documentbuilder/create-new-document/)
+- [Create a Word Document with Table Using Aspose.Words](/words/tr/net/add-content-using-document-builder/build-table/)
+- [Create a Word Document with Table of Contents in .NET](/words/tr/net/add-content-using-document-builder/insert-table-contents/)

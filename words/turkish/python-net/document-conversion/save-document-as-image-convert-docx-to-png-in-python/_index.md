@@ -203,6 +203,6 @@ Farklı `layout` ve `resolution` değerleriyle deney yaparak uygulamanızın per
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Python'da Aspose.Words API kullanarak RTF Görüntü İşlemeyi Optimize Et: WMF Olarak Kaydet ve Uyumluluğu Sağlayın](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
-- [Python’da Aspose.Words ile DOCX’i Sabit‑Form XAML’e Dönüştürme: Kapsamlı Rehber](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Aspose.Words ile Word Belgesine Satır İçi Resim Ekleme](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Python'da Aspose.Words API kullanarak RTF Görüntü İşlemeyi Optimize Et: WMF Olarak Kaydet ve Uyumluluğu Sağlayın](/words/tr/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
+- [Python’da Aspose.Words ile DOCX’i Sabit‑Form XAML’e Dönüştürme: Kapsamlı Rehber](/words/tr/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Aspose.Words ile Word Belgesine Satır İçi Resim Ekleme](/words/tr/net/add-content-using-document-builder/insert-inline-image/)

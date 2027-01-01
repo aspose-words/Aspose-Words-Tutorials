@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: How to create pie chart in Word using Java. Follow this step‑by‑step
   guide to insert and format a pie chart with Aspose.Words, including slice explosion.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -188,6 +188,6 @@ System.out.println("Document saved to: " + outputPath);
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Java में पाई स्लाइस को एक्सप्लोड कैसे करें – Aspose.Words चार्ट ट्यूटोरियल](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Word में पाई चार्ट कैसे बनाएं और docx को PDF के रूप में सहेजें](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
-- [Java का उपयोग करके Word दस्तावेज़ में पाई चार्ट कैसे डालें](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Java में पाई स्लाइस को एक्सप्लोड कैसे करें – Aspose.Words चार्ट ट्यूटोरियल](/words/hi/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Word में पाई चार्ट कैसे बनाएं और docx को PDF के रूप में सहेजें](/words/hi/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
+- [Java का उपयोग करके Word दस्तावेज़ में पाई चार्ट कैसे डालें](/words/hi/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Aspose.Words を使用して Word に楕円を挿入し、長方形の図形を追加する方法を学びます。図形へのカーソル移動やグループ図形の作成方法も含まれます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -163,5 +163,5 @@ class GroupShapeDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、独自プロジェクトで代替実装を試したりするのに役立ちます。
 
-- [C# で空白の Word 文書を作成し、隠し楕円シェイプを追加する方法](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-- [C# でグループ シェイプ docx を作成し、インタラクティブ コントロールを追加する方法](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
+- [C# で空白の Word 文書を作成し、隠し楕円シェイプを追加する方法](/words/ja/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [C# でグループ シェイプ docx を作成し、インタラクティブ コントロールを追加する方法](/words/ja/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)

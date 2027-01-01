@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Crear un documento de Word en blanco con una elipse oculta usando C#.
   Aprende cómo ocultar una forma en Word y generar una forma oculta programáticamente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,5 +223,5 @@ Experimenta con diferentes formas y configuraciones de visibilidad para ver cóm
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear forma de grupo en un documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Crear documento Word con un rectángulo sombreado – Guía paso a paso](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
+- [Crear forma de grupo en un documento Word usando Aspose.Words para .NET](/words/es/net/working-with-shapes/add-group-shape/)
+- [Crear documento Word con un rectángulo sombreado – Guía paso a paso](/words/es/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)

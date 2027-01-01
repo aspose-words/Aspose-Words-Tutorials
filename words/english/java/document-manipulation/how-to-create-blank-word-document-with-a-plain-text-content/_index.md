@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Learn how to create a blank Word document and insert a plain text content control
   control (SDT) with a placeholder using C#. Includes step‑by‑step code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

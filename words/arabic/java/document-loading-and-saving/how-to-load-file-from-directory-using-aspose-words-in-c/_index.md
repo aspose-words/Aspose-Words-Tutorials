@@ -252,6 +252,6 @@ Saved PDF version to "C:\MyDocuments\big5.pdf"
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استعادة ملف docx التالف باستخدام Aspose.Words – تعيين وضع الاسترداد وخيارات التحميل](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [كيفية تحميل مستندات RTF مع تكوين خيارات تحميل RTF في Aspose.Words للـ Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [إتقان خيارات تحميل Markdown مع Aspose.Words للـ Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [استعادة ملف docx التالف باستخدام Aspose.Words – تعيين وضع الاسترداد وخيارات التحميل](/words/ar/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [كيفية تحميل مستندات RTF مع تكوين خيارات تحميل RTF في Aspose.Words للـ Java](/words/ar/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [إتقان خيارات تحميل Markdown مع Aspose.Words للـ Java](/words/ar/java/document-operations/master-markdown-load-options-aspose-words-java/)

@@ -285,6 +285,6 @@ Sonra, **Java content control** doğrulama, **Word document automation** mail‑
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Using Structured Document Tags (SDT) in Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
-- [How to create structured document tag in Java using Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
-- [How to add content control word in a Word document using Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
+- [Using Structured Document Tags (SDT) in Aspose.Words for Java](/words/tr/java/document-manipulation/using-structured-document-tags/)
+- [How to create structured document tag in Java using Aspose.Words](/words/tr/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
+- [How to add content control word in a Word document using Aspose.Words](/words/tr/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)

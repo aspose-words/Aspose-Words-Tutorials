@@ -182,6 +182,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何在 Word 文件中使用 Python 建立矩形形狀](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [在 Python 中為形狀添加陰影 – 完整 Aspose.Words 教學](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [建立空白 Word 文件並為形狀添加陰影 – 完整 Python 指南](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [如何在 Word 文件中使用 Python 建立矩形形狀](/words/zh-hant/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [在 Python 中為形狀添加陰影 – 完整 Aspose.Words 教學](/words/zh-hant/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [建立空白 Word 文件並為形狀添加陰影 – 完整 Python 指南](/words/zh-hant/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

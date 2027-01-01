@@ -190,6 +190,6 @@ Selamat coding, dan semoga dokumen Anda selalu dirender dengan font yang Anda ma
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menggunakan Font di Aspose.Words untuk Java](/words/english/java/using-document-elements/using-fonts/)
-- [Menangkap Peringatan Substitusi Font di Java dengan Aspose.Words – Panduan Lengkap](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Cara Mendeteksi Font di Aspose.Words – Menangani Peringatan & Pengaturan](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Menggunakan Font di Aspose.Words untuk Java](/words/id/java/using-document-elements/using-fonts/)
+- [Menangkap Peringatan Substitusi Font di Java dengan Aspose.Words – Panduan Lengkap](/words/id/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Cara Mendeteksi Font di Aspose.Words – Menangani Peringatan & Pengaturan](/words/id/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

@@ -224,6 +224,6 @@ public class InsertCommandButtonDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تعيين LoadOptions في Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [كيفية إزالة التذييلات من مستندات Word باستخدام Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java: دليل شامل لمعالجة مستندات Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [كيفية تعيين LoadOptions في Aspose.Words for Java](/words/ar/java/document-loading-and-saving/using-load-options/)
+- [كيفية إزالة التذييلات من مستندات Word باستخدام Aspose.Words for Java](/words/ar/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java: دليل شامل لمعالجة مستندات Word](/words/ar/java/document-operations/aspose-words-java-master-word-processing/)

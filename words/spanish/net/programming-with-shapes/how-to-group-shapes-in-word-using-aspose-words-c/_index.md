@@ -265,6 +265,6 @@ A continuación, explora temas relacionados como **agregar texto a una forma agr
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Group Shapes in Word with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/es/net/working-with-shapes/add-group-shape/)
+- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/es/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Group Shapes in Word with Aspose.Words – Complete C# Guide](/words/es/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)

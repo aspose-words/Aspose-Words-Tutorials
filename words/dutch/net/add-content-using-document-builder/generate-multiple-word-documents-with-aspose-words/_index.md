@@ -239,6 +239,6 @@ Vanaf hier kun je de oplossing uitbreiden door afbeeldingen, tabellen of voorwaa
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Inhoud toevoegen en voorvoegen in Word‑documenten met Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Meerdere Word‑bestanden combineren met Aspose.Words voor Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [Rij‑opmaak toepassen in Word‑documenten met Aspose.Words voor .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [Inhoud toevoegen en voorvoegen in Word‑documenten met Aspose.Words](/words/nl/net/document-sections/append-section-content/)
+- [Meerdere Word‑bestanden combineren met Aspose.Words voor Java](/words/nl/java/document-manipulation/cloning-and-combining-documents/)
+- [Rij‑opmaak toepassen in Word‑documenten met Aspose.Words voor .NET](/words/nl/net/working-with-table-styles-and-formatting/apply-row-formatting/)

@@ -270,6 +270,6 @@ These patterns show that **how to add content control** is just the beginning; A
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/)
-- [Dołącz i wstaw zawartość w dokumentach Word przy użyciu Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Dodaj nową sekcję do dokumentu Word | Aspose.Words dla .NET](/words/english/net/document-sections/add-section/)
+- [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/pl/net/add-content-using-document-builder/)
+- [Dołącz i wstaw zawartość w dokumentach Word przy użyciu Aspose.Words](/words/pl/net/document-sections/append-section-content/)
+- [Dodaj nową sekcję do dokumentu Word | Aspose.Words dla .NET](/words/pl/net/document-sections/add-section/)

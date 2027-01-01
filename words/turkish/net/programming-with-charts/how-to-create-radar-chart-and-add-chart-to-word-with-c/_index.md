@@ -200,6 +200,6 @@ Artık **radar grafiği oluşturma** ve **grafiği Word’e ekleme** işlemlerin
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve benzer konuları kapsayan kaynaklardır. Her biri, kendi projelerinizde ek API özelliklerini ustalaşmanız ve alternatif uygulama yaklaşımlarını keşfetmeniz için tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
+- [Insert Scatter Chart in Word Document](/words/tr/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/tr/net/working-with-charts/insert-column-chart/)
+- [Hide Chart Axis In A Word Document](/words/tr/net/programming-with-charts/hide-chart-axis/)

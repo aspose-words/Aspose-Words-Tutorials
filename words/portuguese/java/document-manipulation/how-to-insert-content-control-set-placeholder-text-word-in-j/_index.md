@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Como inserir controle de conteúdo, definir texto de espaço reservado
   em Java usando Aspose.Words. Siga um guia passo a passo para adicionar tags editáveis
   a um documento Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -184,6 +184,6 @@ O placeholder “Enter text here” aparece em cinza claro. Clicar dentro da cai
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Adicionar controle de conteúdo em documento Word com Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Criar documento Word em branco e inserir um controle de texto simples](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [Como salvar arquivo DOCX com Java – Guia de Inserção de Controle de Conteúdo](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Adicionar controle de conteúdo em documento Word com Aspose.Words](/words/pt/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Criar documento Word em branco e inserir um controle de texto simples](/words/pt/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [Como salvar arquivo DOCX com Java – Guia de Inserção de Controle de Conteúdo](/words/pt/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

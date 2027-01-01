@@ -250,6 +250,6 @@ Oto kilka pomysłów na rozszerzenie pipeline konwersji. Możesz zautomatyzować
 
 ## Powiązane tutoriale
 
-- [Konwertuj Docx na Markdown z pełnym przewodnikiem Aspose Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
+- Konwertuj Docx na Markdown z pełnym przewodnikiem Aspose Words
 - [Zapisz dokument jako Docx, konwertuj Markdown na Word przy użyciu Java](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Eksportuj Word do Markdown – przewodnik Java z użyciem Aspose Words](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)

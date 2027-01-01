@@ -199,6 +199,6 @@ Document successfully translated to French.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية ترجمة DOCX إلى الفرنسية وأتمتة ترجمة المستندات](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [إنشاء مستند Word فارغ وترجمته إلى الفرنسية](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [كيفية ترجمة docx إلى الفرنسية باستخدام AI في C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [كيفية ترجمة DOCX إلى الفرنسية وأتمتة ترجمة المستندات](/words/ar/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [إنشاء مستند Word فارغ وترجمته إلى الفرنسية](/words/ar/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [كيفية ترجمة docx إلى الفرنسية باستخدام AI في C#](/words/ar/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

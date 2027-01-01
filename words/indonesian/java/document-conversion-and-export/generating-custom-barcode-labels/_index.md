@@ -275,4 +275,4 @@ Dengan mengikuti langkah‑langkah di atas, Anda kini tahu cara **membuat gambar
 
 - [Buat PDF dari Word dengan Generasi Barcode – Aspose.Words untuk Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Simpan Word Sebagai PDF dengan Panduan Langkah demi Langkah Aspose Words Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [Buat Dokumen Word Kosong di Java dengan Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Buat Dokumen Word Kosong di Java dengan Aspose Words

@@ -256,6 +256,6 @@ Có câu hỏi về trường hợp đặc biệt, như chuyển đổi Word có
 
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có mã mẫu đầy đủ và giải thích chi tiết từng bước để bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Convert Word File to PDF](/words/vi/net/basic-conversions/docx-to-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/vi/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from Word – Complete Guide](/words/vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

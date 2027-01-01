@@ -205,4 +205,4 @@ print(f"Markdown exported successfully → {OUTPUT_PATH}")
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [DOCX を変換して Markdown に画像を埋め込む方法](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [DOCX を変換して Markdown に画像を埋め込む方法](/words/ja/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

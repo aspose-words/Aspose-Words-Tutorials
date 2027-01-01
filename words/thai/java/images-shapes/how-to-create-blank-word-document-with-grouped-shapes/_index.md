@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: เรียนรู้วิธีสร้างเอกสาร Word ว่าง, แทรกรูปสี่เหลี่ยมผืนผ้าและจัดกลุ่มหลายรูปทรงโดยใช้
   C#. ปฏิบัติตามคู่มือขั้นตอนต่อขั้นตอนนี้.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -207,5 +207,5 @@ namespace GroupShapeDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ.
 
-- [แทรกรูปในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [แทรกรูปในเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-shapes/insert-shape/)
+- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-shapes/add-group-shape/)

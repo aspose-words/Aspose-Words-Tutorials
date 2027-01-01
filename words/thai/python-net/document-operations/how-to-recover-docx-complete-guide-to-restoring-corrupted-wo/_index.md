@@ -224,6 +224,6 @@ A: ไม่ Aspose.Words ทำงานบนสำเนาในหน่ว
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่างๆ ในโครงการของคุณ.
 
-- [กู้คืน DOCX ที่เสีย – เปิดและโหลดเอกสาร Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [กู้คืน DOCX ที่เสียและแปลง Word เป็น Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [how to recover docx – ตั้งค่าโหมดการกู้คืนและเปิดไฟล์ Word ที่เสีย](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [กู้คืน DOCX ที่เสีย – เปิดและโหลดเอกสาร Word](/words/th/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [กู้คืน DOCX ที่เสียและแปลง Word เป็น Markdown](/words/th/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [how to recover docx – ตั้งค่าโหมดการกู้คืนและเปิดไฟล์ Word ที่เสีย](/words/th/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

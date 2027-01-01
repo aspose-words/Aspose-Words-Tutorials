@@ -212,6 +212,6 @@ for file in pathlib.Path("batch_input").glob("*.docx"):
 
 以下教程涵盖与本指南紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Words 在 Python 中将 docx 转换为 txt](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [将 docx 转换为 txt 并将 Word 公式导出为 LaTeX – 完整指南](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [docx 转 txt – 将 Word 保存为纯文本的完整指南](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [如何使用 Aspose.Words 在 Python 中将 docx 转换为 txt](/words/zh/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [将 docx 转换为 txt 并将 Word 公式导出为 LaTeX – 完整指南](/words/zh/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [docx 转 txt – 将 Word 保存为纯文本的完整指南](/words/zh/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

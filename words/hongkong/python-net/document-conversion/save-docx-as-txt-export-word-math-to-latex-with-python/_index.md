@@ -266,5 +266,5 @@ if __name__ == "__main__":
 
 以下教學與本指南的技巧緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [將文件另存為 TXT – 匯出 Word 數學快速指南](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [Convert docx to markdown – 匯出數學方程式為 LaTeX（使用 Aspose.Words）](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [將文件另存為 TXT – 匯出 Word 數學快速指南](/words/zh-hant/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [Convert docx to markdown – 匯出數學方程式為 LaTeX（使用 Aspose.Words）](/words/zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

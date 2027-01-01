@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Ringkas dokumen Word menggunakan OpenAI di C#. Pelajari cara memuat dokumen
   besar, menghasilkan ringkasan, dan menulis file ringkasan secara otomatis.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -237,4 +237,4 @@ Saat Anda menjalankan program (misalnya, `dotnet run`), Anda akan melihat sesuat
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Summarize word document in C# – step‑by‑step guide using AI](/words/id/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

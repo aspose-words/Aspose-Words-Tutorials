@@ -208,6 +208,6 @@ Vanaf hier kun je verdere onderwerpen verkennen, zoals **tekst extraheren uit ee
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/nl/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/nl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/nl/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

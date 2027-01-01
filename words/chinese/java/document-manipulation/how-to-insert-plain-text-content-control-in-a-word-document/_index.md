@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: 学习使用 Aspose.Words 在 C# 中插入纯文本内容控件。一步步指南，涵盖 StructuredDocumentTag、标题和标签
   ID。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -244,6 +244,6 @@ namespace InsertPlainTextContentControl
 
 以下教程与本指南紧密相关，帮助您进一步掌握相关技术。每篇资源都包含完整的可运行代码示例和逐步解释，助您在项目中灵活运用更多 API 功能和替代实现方案。
 
-- [How to create content control in C# with Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [How to create content control in C# with Aspose.Words](/words/zh/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Create new Word document and insert content control in C#](/words/zh/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/zh/net/add-content-using-document-builder/)

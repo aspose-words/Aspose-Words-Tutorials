@@ -198,5 +198,5 @@ Viel Spaß beim Coden und passen Sie das Skript gern an Ihre eigene Dokumenten�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [DOCX in TXT – Vollständige Anleitung zum Speichern von Word als Klartext](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [DOCX als TXT speichern – Word‑Mathematik nach LaTeX exportieren mit C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [DOCX in TXT – Vollständige Anleitung zum Speichern von Word als Klartext](/words/de/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [DOCX als TXT speichern – Word‑Mathematik nach LaTeX exportieren mit C#](/words/de/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

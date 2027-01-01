@@ -143,6 +143,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **binding content contr
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm Nội Dung Bằng Document Builder trong Aspose.Words cho .NET](/words/english/net/add-content-using-document-builder/)
-- [Thêm Trường Form Combo Box vào Tài liệu Word với Aspose.Words cho .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Thêm Trường Form Check Box vào Tài liệu Word với Aspose.Words cho .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Thêm Nội Dung Bằng Document Builder trong Aspose.Words cho .NET](/words/vi/net/add-content-using-document-builder/)
+- [Thêm Trường Form Combo Box vào Tài liệu Word với Aspose.Words cho .NET](/words/vi/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Thêm Trường Form Check Box vào Tài liệu Word với Aspose.Words cho .NET](/words/vi/net/add-content-using-documentbuilder/insert-check-box/)

@@ -208,6 +208,6 @@ Jeśli napotkasz jakiekolwiek problemy — być może dziwny fragment XML, któr
 
 ## Co powinieneś się nauczyć dalej?
 
-- [Odzyskaj uszkodzony DOCX – Otwórz i załaduj dokument Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Odzyskaj uszkodzony DOCX i konwertuj Word do Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Jak wdrożyć komentarze i odpowiedzi w dokumentach Word przy użyciu Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Odzyskaj uszkodzony DOCX – Otwórz i załaduj dokument Word](/words/pl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Odzyskaj uszkodzony DOCX i konwertuj Word do Markdown](/words/pl/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Jak wdrożyć komentarze i odpowiedzi w dokumentach Word przy użyciu Aspose.Words for Python](/words/pl/python-net/annotations-comments/aspose-words-python-comments-replies/)

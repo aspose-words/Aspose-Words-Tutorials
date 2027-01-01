@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Создайте пустой документ Word с помощью C# и задайте текст‑заполнитель,
   затем сохраните документ в формате docx. Узнайте, как вставить элемент управления
   простым текстом и добавить имя заполнителя.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -232,6 +232,6 @@ namespace WordSdtExample
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы реализации в ваших проектах.
 
-- [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Insert Text Input Form Field In Word Document](/words/ru/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Create a Word Document with Table Using Aspose.Words](/words/ru/net/add-content-using-document-builder/build-table/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/ru/net/header-footer-formatting/create-header-footer/)

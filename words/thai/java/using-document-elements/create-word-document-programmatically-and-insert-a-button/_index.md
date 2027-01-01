@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: สร้างเอกสาร Word อย่างอัตโนมัติและเรียนรู้วิธีใช้ปุ่มบันทึกเอกสาร Word,
   แทรกปุ่มคำสั่ง Word, และตั้งค่าคำบรรยายของปุ่มคำสั่งโดยใช้ DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -220,6 +220,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดทำงานเต็มที่พร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [แทรกรูปภาพ Inline ในเอกสาร Word ด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [สร้างเอกสาร Word ใหม่](/words/th/net/add-content-using-documentbuilder/create-new-document/)
+- [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/add-content-using-document-builder/insert-paragraph/)
+- [แทรกรูปภาพ Inline ในเอกสาร Word ด้วย Aspose.Words](/words/th/net/add-content-using-document-builder/insert-inline-image/)

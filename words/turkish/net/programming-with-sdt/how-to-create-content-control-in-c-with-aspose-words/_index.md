@@ -218,6 +218,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaştırabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Zengin Metin Kutusu İçerik Kontrolü](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Zengin Metin Kutusu İçerik Kontrolü](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Zengin Metin Kutusu İçerik Kontrolü](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Zengin Metin Kutusu İçerik Kontrolü](/words/tr/net/programming-with-sdt/rich-text-box-content-control/)
+- [Zengin Metin Kutusu İçerik Kontrolü](/words/tr/net/programming-with-sdt/rich-text-box-content-control/)
+- [Zengin Metin Kutusu İçerik Kontrolü](/words/tr/net/programming-with-sdt/rich-text-box-content-control/)

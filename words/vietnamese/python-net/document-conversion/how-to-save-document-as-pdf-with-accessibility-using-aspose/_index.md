@@ -197,6 +197,6 @@ Từ đây bạn có thể khám phá:
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Generate Accessible PDF with Python – Complete Step‑by‑Step Guide](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-- [How to export Word to PDF and generate an accessible PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-- [Create PDF from Word Document in Python – Step‑by‑Step Guide](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
+- [Generate Accessible PDF with Python – Complete Step‑by‑Step Guide](/words/vi/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
+- [How to export Word to PDF and generate an accessible PDF/UA](/words/vi/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
+- [Create PDF from Word Document in Python – Step‑by‑Step Guide](/words/vi/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)

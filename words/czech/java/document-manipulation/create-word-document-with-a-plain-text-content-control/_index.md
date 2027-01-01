@@ -222,6 +222,6 @@ Neváhejte upravit kód pro svůj vlastní šablonový engine a sdílet své vý
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Jak vytvořit PDF dokumenty s Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak vytvořit PDF dokumenty s Aspose.Words for Java | Document Processing API](/words/cs/java/)

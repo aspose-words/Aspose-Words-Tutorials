@@ -231,6 +231,6 @@ Jó kódolást!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan töltsünk be markdown dokumentumot Java-ban egyedi importálási beállításokkal](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [Hogyan olvassunk és töltsünk be egy Markdown fájlt Java-ban az Aspose.Words segítségével](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Hogyan töltsünk be Markdown-t Java-ban – Teljes útmutató](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Hogyan töltsünk be markdown dokumentumot Java-ban egyedi importálási beállításokkal](/words/hu/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [Hogyan olvassunk és töltsünk be egy Markdown fájlt Java-ban az Aspose.Words segítségével](/words/hu/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Hogyan töltsünk be Markdown-t Java-ban – Teljes útmutató](/words/hu/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

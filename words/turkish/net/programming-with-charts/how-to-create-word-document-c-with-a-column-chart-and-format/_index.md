@@ -199,6 +199,6 @@ Next, explore related topics such as **how to insert picture**, **how to generat
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words for .NET Kullanarak Word'de Sütun Grafiği Ekle](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET Kullanarak Word'de Basit Sütun Grafiği Ekle](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Word Belgesine Alan Grafiği Ekle | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Aspose.Words for .NET Kullanarak Word'de Sütun Grafiği Ekle](/words/tr/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET Kullanarak Word'de Basit Sütun Grafiği Ekle](/words/tr/net/working-with-charts/insert-simple-column-chart/)
+- [Word Belgesine Alan Grafiği Ekle | Aspose.Words for .NET](/words/tr/net/working-with-charts/insert-area-chart/)

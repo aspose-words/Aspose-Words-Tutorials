@@ -262,6 +262,6 @@ Nyugodtan kísérletezz a kóddal, módosítsd a címeket, és integráld a mego
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [Üres Word dokumentum létrehozása és egyszerű szöveges tartalomvezérlő beillesztése Aspose.Words for .NET (C#) segítségével](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [Hogyan illesszünk be egyszerű szöveges tartalomvezérlőt egy Word dokumentumba az Aspose.Words API for .NET (C#) használatával](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
-- [Hogyan adjunk hozzá tartalomvezérlőt és hozzunk létre Word dokumentumot Aspose‑szal – Teljes útmutató](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- Üres Word dokumentum létrehozása és egyszerű szöveges tartalomvezérlő beillesztése Aspose.Words for .NET (C#) segítségével
+- Hogyan illesszünk be egyszerű szöveges tartalomvezérlőt egy Word dokumentumba az Aspose.Words API for .NET (C#) használatával
+- [Hogyan adjunk hozzá tartalomvezérlőt és hozzunk létre Word dokumentumot Aspose‑szal – Teljes útmutató](/words/hu/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

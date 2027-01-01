@@ -284,6 +284,6 @@ Dále prozkoumejte související témata, jako je validace **Java content contro
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomůže zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Použití Structured Document Tags (SDT) v Aspose.Words pro Java](/words/english/java/document-manipulation/using-structured-document-tags/)
-- [Jak vytvořit strukturovanou značku dokumentu v Javě pomocí Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
-- [Jak přidat content control word do Word dokumentu pomocí Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
+- [Použití Structured Document Tags (SDT) v Aspose.Words pro Java](/words/cs/java/document-manipulation/using-structured-document-tags/)
+- [Jak vytvořit strukturovanou značku dokumentu v Javě pomocí Aspose.Words](/words/cs/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
+- [Jak přidat content control word do Word dokumentu pomocí Aspose.Words](/words/cs/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)

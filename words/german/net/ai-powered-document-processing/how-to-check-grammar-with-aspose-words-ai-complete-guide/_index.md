@@ -248,5 +248,5 @@ Viel Spaß beim Coden und mögen Ihre Dokumente für immer fehlerfrei sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [How to Integrate AI with Aspose.Words for Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to Integrate AI with Aspose.Words for Java – AI & ML](/words/de/java/ai-machine-learning-integration/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/de/java/document-loading-and-saving/loading-and-saving-html-documents/)

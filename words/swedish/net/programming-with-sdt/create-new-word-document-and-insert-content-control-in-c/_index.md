@@ -223,6 +223,6 @@ Känn dig fri att experimentera med olika SDT‑typer, låsinställningar och st
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa nytt Word-dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Infoga textinmatningsformulärfält i Word-dokument](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Skapa Word-dokument med Aspose.Words för .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Skapa nytt Word-dokument](/words/sv/net/add-content-using-documentbuilder/create-new-document/)
+- [Infoga textinmatningsformulärfält i Word-dokument](/words/sv/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Skapa Word-dokument med Aspose.Words för .NET](/words/sv/net/add-content-using-documentbuilder/insert-paragraph/)

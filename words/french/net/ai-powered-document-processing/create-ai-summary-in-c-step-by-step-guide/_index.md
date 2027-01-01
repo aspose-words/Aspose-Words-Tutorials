@@ -248,6 +248,6 @@ Bon codage, et profitez du gain de productivité que le résumé piloté par l�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Create New Word Document](/words/fr/net/add-content-using-documentbuilder/create-new-document/)
+- [Create Word Document with Aspose.Words for .NET](/words/fr/net/add-content-using-document-builder/insert-paragraph/)
+- [Create a Word Document with Table of Contents in .NET](/words/fr/net/add-content-using-document-builder/insert-table-contents/)

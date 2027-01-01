@@ -219,5 +219,5 @@ From here
 
 Следующие уроки охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/ru/net/add-content-using-document-builder/)
+- [Word Document - How to Remove Content](/words/ru/net/remove-content/)

@@ -227,5 +227,5 @@ Pokud narazíte na problémy, zanechte komentář níže nebo si prohlédněte d
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/cs/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Create Accessible PDF from Word – Complete Guide](/words/cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

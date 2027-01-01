@@ -207,6 +207,6 @@ Dessa tillägg låter dig bygga sofistikerade dokumentmallar, automatiserade rap
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar ett tomt Word-dokument och grupperar former i Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Hur man skapar och infogar ellips- och rektangelformer i en gruppform i ett Word-dokument med Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Skapa ett Word-dokument programatiskt, lägg till och dölj en form i Java med Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Hur man skapar ett tomt Word-dokument och grupperar former i Java](/words/sv/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- Hur man skapar och infogar ellips- och rektangelformer i en gruppform i ett Word-dokument med Aspose.Words
+- [Skapa ett Word-dokument programatiskt, lägg till och dölj en form i Java med Aspose.Words](/words/sv/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

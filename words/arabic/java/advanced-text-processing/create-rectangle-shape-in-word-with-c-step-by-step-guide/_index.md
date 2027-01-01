@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: تعلم كيفية حفظ مستند Word .NET بإنشاء شكل مستطيل، إضافة تأثير الظل، وتصدير
   الملف باستخدام Aspose.Words للغة C#. اتبع الدليل خطوة بخطوة.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

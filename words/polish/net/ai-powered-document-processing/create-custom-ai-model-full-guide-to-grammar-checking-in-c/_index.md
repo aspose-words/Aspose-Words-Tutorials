@@ -274,5 +274,5 @@ Spróbuj, dostosuj prompt, i obserwuj, jak Twoje dokumenty stają się wolne od 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Opcje ładowania Aspose – Ładowanie DOCX z niestandardowymi ustawieniami czcionek](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
-- [Konwersja pliku Docx do Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Opcje ładowania Aspose – Ładowanie DOCX z niestandardowymi ustawieniami czcionek](/words/pl/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
+- [Konwersja pliku Docx do Markdown](/words/pl/net/basic-conversions/docx-to-markdown/)

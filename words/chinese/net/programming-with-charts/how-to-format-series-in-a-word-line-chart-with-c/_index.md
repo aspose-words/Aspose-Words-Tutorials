@@ -170,6 +170,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。每个资源均包含完整的可运行代码示例和逐步说明。
 
-- [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Create a Line Chart in Word using Aspose.Words for .NET](/words/zh/net/working-with-charts/create-chart-using-shape/)
+- [Insert Column Chart In A Word Document](/words/zh/net/programming-with-charts/insert-column-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/zh/net/working-with-charts/insert-area-chart/)

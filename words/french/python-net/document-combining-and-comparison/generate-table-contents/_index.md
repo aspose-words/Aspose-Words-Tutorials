@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Créez une table des matières conviviale avec Aspose.Words pour Python. Apprenez à générer, personnaliser et mettre à jour la structure de votre document en toute simplicité."
 "linktitle": "Rédaction d'une table des matières complète pour les documents Word"
 "second_title": "API de gestion de documents Python Aspose.Words"

@@ -173,4 +173,4 @@ Hãy thử, điều chỉnh các tùy chọn, và để PDF của bạn nói v�
 
 ## Các tutorial liên quan
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/vi/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

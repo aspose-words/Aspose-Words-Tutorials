@@ -148,6 +148,6 @@ doc.save("YOUR_DIRECTORY/output.docx")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [How to apply shadow effect to a Word shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [Create Word Document Python – Add Shadow to Shape Guide](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/el/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [How to apply shadow effect to a Word shape with Aspose.Words](/words/el/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [Create Word Document Python – Add Shadow to Shape Guide](/words/el/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

@@ -212,6 +212,6 @@ System.out.println("Shape hidden flag: " + hiddenShape.isHidden()); // prints tr
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία ορθογώνιου σχήματος σε Word με Java – Πλήρης Οδηγός](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Προσθήκη σκιάς σε σχήμα στο Word – Πλήρης Οδηγός Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [Δημιουργία εγγράφου Word με Java – Προσθήκη ορθογώνιου σχήματος με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Δημιουργία ορθογώνιου σχήματος σε Word με Java – Πλήρης Οδηγός](/words/el/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- Προσθήκη σκιάς σε σχήμα στο Word – Πλήρης Οδηγός Aspose.Words
+- [Δημιουργία εγγράφου Word με Java – Προσθήκη ορθογώνιου σχήματος με εφέ σκιάς](/words/el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

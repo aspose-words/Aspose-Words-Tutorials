@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Masukkan gambar ke dalam Word menggunakan Aspose.Words dan pelajari cara
   menyembunyikan gambar dalam dokumen. Contoh Java lengkap dengan penjelasan langkah
   demi langkah.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -207,6 +207,6 @@ Berikut adalah kelas Java lengkap, mandiri, yang dapat Anda salin‑tempel ke ID
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Insert Inline Image In Word Document](/words/id/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Insert Floating Image In Word Document](/words/id/net/add-content-using-document-builder/insert-floating-image/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/id/net/working-with-shapes/insert-shape/)

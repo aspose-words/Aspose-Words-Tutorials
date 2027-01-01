@@ -218,6 +218,6 @@ public class FontConfig {
 
 ## دروس ذات صلة
 
-- [تعيين إعدادات احتياطي الخط](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [تعيين إعدادات احتياطي الخط](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [تعيين إعدادات احتياطي الخط](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [تعيين إعدادات احتياطي الخط](/words/ar/net/working-with-fonts/set-font-fallback-settings/)
+- [تعيين إعدادات احتياطي الخط](/words/ar/net/working-with-fonts/set-font-fallback-settings/)
+- [تعيين إعدادات احتياطي الخط](/words/ar/net/working-with-fonts/set-font-fallback-settings/)

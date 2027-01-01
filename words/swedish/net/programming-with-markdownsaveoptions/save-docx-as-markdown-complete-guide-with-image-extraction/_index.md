@@ -279,5 +279,5 @@ Härifrån kan du:
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man bäddar in bilder i Markdown när man konverterar DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Hur man bäddar in bilder i Markdown när man konverterar DOCX](/words/sv/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/sv/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

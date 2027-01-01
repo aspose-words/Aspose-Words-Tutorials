@@ -216,6 +216,6 @@ Aspose.Words ड्रॉपडाउन लिस्ट, डेट पिकर
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दर्शाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [रिच टेक्स्ट बॉक्स कंटेंट कंट्रोल](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [रिच टेक्स्ट बॉक्स कंटेंट कंट्रोल](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [रिच टेक्स्ट बॉक्स कंटेंट कंट्रोल](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [रिच टेक्स्ट बॉक्स कंटेंट कंट्रोल](/words/hi/net/programming-with-sdt/rich-text-box-content-control/)
+- [रिच टेक्स्ट बॉक्स कंटेंट कंट्रोल](/words/hi/net/programming-with-sdt/rich-text-box-content-control/)
+- [रिच टेक्स्ट बॉक्स कंटेंट कंट्रोल](/words/hi/net/programming-with-sdt/rich-text-box-content-control/)

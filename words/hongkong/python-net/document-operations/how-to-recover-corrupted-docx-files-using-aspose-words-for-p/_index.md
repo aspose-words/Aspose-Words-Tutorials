@@ -204,4 +204,4 @@ Recovery complete. Files saved to YOUR_DIRECTORY.
 
 以下教學與本指南的技術緊密相關，提供完整的程式碼範例與逐步說明，協助您掌握更多 API 功能並探索替代實作方式：
 
-- [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [how to recover docx – set recovery mode & open corrupted Word files](/words/zh-hant/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

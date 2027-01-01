@@ -283,6 +283,6 @@ Boldog kódolást, és engedd, hogy a generált Word fájlok tiszták maradjanak
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/hu/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [How to hide shape in a Word document using Java](/words/hu/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words

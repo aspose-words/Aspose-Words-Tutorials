@@ -164,6 +164,6 @@ public class HidePictureExample {
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [在 Word 文件中隱藏圖表軸線](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [在 Word 文件中顯示/隱藏書籤內容](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [使用 Aspose.Words 在 Word 文件中插入行內圖片](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [在 Word 文件中隱藏圖表軸線](/words/zh-hant/net/programming-with-charts/hide-chart-axis/)
+- [在 Word 文件中顯示/隱藏書籤內容](/words/zh-hant/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [使用 Aspose.Words 在 Word 文件中插入行內圖片](/words/zh-hant/net/add-content-using-document-builder/insert-inline-image/)

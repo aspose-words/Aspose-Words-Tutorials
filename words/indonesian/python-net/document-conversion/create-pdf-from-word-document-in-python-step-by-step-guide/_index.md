@@ -229,6 +229,6 @@ Jangan ragu bereksperimen—ganti `PdfCompliance.PDF_A_1B` dengan versi PDF yang
 
 ### Langkah Selanjutnya & Topik Terkait
 
-- [Konversi File Word ke PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
-- [Buat PDF Aksesibel dari Word – Panduan Lengkap](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Konversi File Word ke PDF](/words/id/net/basic-conversions/docx-to-pdf/)
+- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/id/java/document-converting/using-document-converting/)
+- [Buat PDF Aksesibel dari Word – Panduan Lengkap](/words/id/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

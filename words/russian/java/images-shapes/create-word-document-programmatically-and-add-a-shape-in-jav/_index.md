@@ -200,6 +200,6 @@ Document created successfully.
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать пустой документ Word с помощью Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-- [Как скрыть форму в документе Word, используя Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Создать документ Word на Java – добавить прямоугольную форму с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Как создать пустой документ Word с помощью Aspose.Words for Java](/words/ru/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Как скрыть форму в документе Word, используя Java](/words/ru/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Создать документ Word на Java – добавить прямоугольную форму с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

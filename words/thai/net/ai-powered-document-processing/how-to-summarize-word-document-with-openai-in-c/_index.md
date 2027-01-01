@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: สรุปเอกสาร Word ด้วย OpenAI ใน C# เรียนรู้วิธีโหลดเอกสารขนาดใหญ่ สร้างสรุป
   และเขียนไฟล์สรุปโดยอัตโนมัติ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -235,4 +235,4 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบอื่นในโปรเจกต์ของคุณ.
 
-- [สรุปเอกสาร word ใน C# – คู่มือขั้นตอนโดยใช้ AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [สรุปเอกสาร word ใน C# – คู่มือขั้นตอนโดยใช้ AI](/words/th/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

@@ -243,5 +243,5 @@ Szczęśliwego kodowania!
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/) – Wstawianie kształtów w dokumentach Word przy użyciu Aspose.Words dla .NET
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/) – Tworzenie grupy kształtów w dokumencie Word przy użyciu Aspose.Words dla .NET
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/pl/net/working-with-shapes/insert-shape/) – Wstawianie kształtów w dokumentach Word przy użyciu Aspose.Words dla .NET
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/pl/net/working-with-shapes/add-group-shape/) – Tworzenie grupy kształtów w dokumencie Word przy użyciu Aspose.Words dla .NET

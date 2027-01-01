@@ -205,6 +205,6 @@ Experimentujte s hodnotami, kombinujte je s dalšími možnostmi formátování 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nastavit možnosti v Aspose.Words pro Java – kompletní průvodce](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Jak nastavit LoadOptions v Aspose.Words pro Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Změna asijského řádkování a odsazení odstavců ve Word dokumentu](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Jak nastavit možnosti v Aspose.Words pro Java – kompletní průvodce](/words/cs/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Jak nastavit LoadOptions v Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/using-load-options/)
+- [Změna asijského řádkování a odsazení odstavců ve Word dokumentu](/words/cs/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

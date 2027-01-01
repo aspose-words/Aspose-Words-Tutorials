@@ -230,6 +230,6 @@ Laat gerust een reactie achter als je ergens vastloopt, of deel hoe jij dit voor
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose Word 轉 PDF – 在 Java 中將 DOCX 轉換為 PDF](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Sign Word Document](/words/nl/net/programming-with-digital-signatures/sign-document/)
+- [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/nl/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Word 轉 PDF – 在 Java 中將 DOCX 轉換為 PDF](/words/nl/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

@@ -247,6 +247,6 @@ namespace DocumentSummarizerDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Λήψη κειμένου με Ranges σε έγγραφο Word](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Αποθήκευση εγγράφου ως TXT – Πλήρης οδηγός C# για μετατροπή DOCX σε απλό κείμενο](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Φόρτωση με κωδικοποίηση σε έγγραφο Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Λήψη κειμένου με Ranges σε έγγραφο Word](/words/el/net/programming-with-ranges/ranges-get-text/)
+- [Αποθήκευση εγγράφου ως TXT – Πλήρης οδηγός C# για μετατροπή DOCX σε απλό κείμενο](/words/el/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Φόρτωση με κωδικοποίηση σε έγγραφο Word](/words/el/net/programming-with-loadoptions/load-with-encoding/)

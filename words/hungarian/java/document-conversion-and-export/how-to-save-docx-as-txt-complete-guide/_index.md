@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Hogyan menthetünk DOCX-et TXT formátumba az Aspose.Words segítségével
   – tanulja meg, hogyan konvertáljon docx-et txt-re, exportálja a matematikát LaTeX-be,
   és másodpercek alatt őrizze meg a formázást.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

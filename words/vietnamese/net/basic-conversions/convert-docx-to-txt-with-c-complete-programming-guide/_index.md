@@ -236,6 +236,6 @@ Bạn có thể thoải mái thử nghiệm—thay đổi mã hoá, bật/tắt 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu docx dưới dạng txt – Xuất Word Math sang LaTeX với C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Lưu Document dưới dạng Txt – Xuất Word Math sang LaTeX trong C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Lưu Document dưới dạng TXT – Hướng dẫn C# toàn diện để chuyển DOCX sang Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Lưu docx dưới dạng txt – Xuất Word Math sang LaTeX với C#](/words/vi/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Lưu Document dưới dạng Txt – Xuất Word Math sang LaTeX trong C#](/words/vi/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Lưu Document dưới dạng TXT – Hướng dẫn C# toàn diện để chuyển DOCX sang Plain Text](/words/vi/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

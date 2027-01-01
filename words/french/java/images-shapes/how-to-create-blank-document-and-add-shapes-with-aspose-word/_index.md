@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Créer un document vierge et insérer une forme rectangulaire, une ellipse,
   puis regrouper plusieurs formes en C# avec Aspose.Words. Apprenez comment insérer
   des formes et comment créer un groupe.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -182,6 +182,6 @@ Prêt à explorer davantage ? Essayez d’ajouter une forme image au groupe, e
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer une forme groupée dans un document Word avec Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insérer des formes dans des documents Word avec Aspose.Words pour .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Créer un document Word vierge avec Aspose.Words – Guide étape par étape](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Créer une forme groupée dans un document Word avec Aspose.Words pour .NET](/words/fr/net/working-with-shapes/add-group-shape/)
+- [Insérer des formes dans des documents Word avec Aspose.Words pour .NET](/words/fr/net/working-with-shapes/insert-shape/)
+- [Créer un document Word vierge avec Aspose.Words – Guide étape par étape](/words/fr/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

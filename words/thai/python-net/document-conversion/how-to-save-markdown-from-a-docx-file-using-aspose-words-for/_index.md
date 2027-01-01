@@ -188,6 +188,6 @@ Footnote จะถูกเรนเดอร์เป็นลิงก์อ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ.
 
-- [วิธีแปลง docx เป็น markdown ด้วย Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [วิธีส่งออก markdown จาก DOCX ด้วย Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [วิธีบันทึก Word เป็น markdown และรักษาสมการด้วย Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
+- [วิธีแปลง docx เป็น markdown ด้วย Aspose.Words (Python)](/words/th/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [วิธีส่งออก markdown จาก DOCX ด้วย Aspose.Words for Python](/words/th/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [วิธีบันทึก Word เป็น markdown และรักษาสมการด้วย Aspose.Words for Python](/words/th/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)

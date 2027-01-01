@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Aprende a crear un documento Word programáticamente, agregar un control
   de contenido y guardar el documento como docx usando Aspose.Words en C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,6 +240,6 @@ Siéntete libre de experimentar con diferentes valores de `SdtType`, mapeos XML 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Agregar un campo de formulario Combo Box a un documento Word con Aspose.Words para .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Agregar un campo de formulario Check Box a un documento Word con Aspose.Words para .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Crear documento Word con Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Agregar un campo de formulario Combo Box a un documento Word con Aspose.Words para .NET](/words/es/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Agregar un campo de formulario Check Box a un documento Word con Aspose.Words para .NET](/words/es/net/add-content-using-documentbuilder/insert-check-box/)
+- [Crear documento Word con Aspose.Words para .NET](/words/es/net/add-content-using-document-builder/insert-paragraph/)

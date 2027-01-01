@@ -252,4 +252,4 @@ A: 結合 `RecoveryMode.Fast`，再於載入後使用過濾器移除 `NodeType.S
 
 以下教學與本指南的技巧緊密相關，能幫助你進一步掌握 API 功能，並探索在專案中實作的其他方式。
 
-- [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [how to recover docx – set recovery mode & open corrupted Word files](/words/zh-hant/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

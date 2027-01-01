@@ -251,6 +251,6 @@ Silakan bereksperimen, dan jika Anda menemui kendala, tinggalkan komentar di baw
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Create Word Document with Aspose.Words for .NET](/words/id/net/add-content-using-document-builder/insert-paragraph/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/id/net/working-with-shapes/add-group-shape/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/id/net/add-content-using-document-builder/insert-inline-image/)

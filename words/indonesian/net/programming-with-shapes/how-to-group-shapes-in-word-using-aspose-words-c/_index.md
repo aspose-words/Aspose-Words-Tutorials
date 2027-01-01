@@ -268,6 +268,6 @@ Selamat coding, dan jangan ragu bereksperimen dengan bentuk, warna, serta hierar
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Group Shapes in Word with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/id/net/working-with-shapes/add-group-shape/)
+- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/id/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Group Shapes in Word with Aspose.Words – Complete C# Guide](/words/id/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)

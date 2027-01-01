@@ -265,4 +265,4 @@ Document loaded successfully.
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment détecter les polices dans Aspose.Words – Gérer les avertissements & paramètres](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Comment détecter les polices dans Aspose.Words – Gérer les avertissements & paramètres](/words/fr/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

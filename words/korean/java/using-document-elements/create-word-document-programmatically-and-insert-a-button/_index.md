@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: 프로그래밍 방식으로 워드 문서를 생성하고 DocumentBuilder를 사용하여 워드 문서 저장 버튼, 명령 버튼 삽입 및
   명령 버튼 캡션 설정 방법을 배웁니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ Now that you know how to **create word document programmatically**, **insert com
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Aspose.Words for .NET을 사용해 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words를 사용해 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [새 Word 문서 만들기](/words/ko/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words for .NET을 사용해 Word 문서 만들기](/words/ko/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words를 사용해 Word 문서에 인라인 이미지 삽입](/words/ko/net/add-content-using-document-builder/insert-inline-image/)

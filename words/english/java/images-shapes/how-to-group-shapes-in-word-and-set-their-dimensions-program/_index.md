@@ -214,5 +214,5 @@ Feel free to experiment with different shape types, sizes, and positions—group
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
+- [How to create a blank Word document and group shapes in Java](/words/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- [How to group shapes in Word with Java – complete guide](/words/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)

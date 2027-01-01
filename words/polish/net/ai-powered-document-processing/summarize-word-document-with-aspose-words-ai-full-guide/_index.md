@@ -292,5 +292,5 @@ O: (odpowiedź do uzupełnienia w zależności od potrzeb użytkownika).
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
-- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Create and Style a Word Document in Aspose.Words for .NET](/words/pl/net/document-styling/apply-paragraph-style/)
+- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/pl/net/working-with-watermark/add-text-watermark/)

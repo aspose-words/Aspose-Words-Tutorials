@@ -208,6 +208,6 @@ Menjelajahi variasi ini memungkinkan Anda membangun alur kerja dokumen yang cang
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menyisipkan gambar ke dalam docx dan menyembunyikan gambar di Word dengan Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Buat dokumen Word dengan gambar tersembunyi di Java menggunakan Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Sembunyikan gambar di Word – panduan Java langkah demi langkah dengan Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Cara menyisipkan gambar ke dalam docx dan menyembunyikan gambar di Word dengan Java](/words/id/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Buat dokumen Word dengan gambar tersembunyi di Java menggunakan Aspose.Words](/words/id/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Sembunyikan gambar di Word – panduan Java langkah demi langkah dengan Aspose](/words/id/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

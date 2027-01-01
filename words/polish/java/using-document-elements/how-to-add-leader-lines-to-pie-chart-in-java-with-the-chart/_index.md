@@ -206,6 +206,6 @@ Następnie rozważ zgłębienie tematów takich jak **pie chart explosion Java**
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Add Date Time Values To Axis Of A Chart](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [Add Date Time Values To Axis Of A Chart](/words/pl/net/programming-with-charts/date-time-values-to-axis/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/pl/net/working-with-charts/insert-column-chart/)

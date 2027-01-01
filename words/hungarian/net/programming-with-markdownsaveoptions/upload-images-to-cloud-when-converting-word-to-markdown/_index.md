@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-01
 description: Tölts fel képeket a felhőbe, miközben egy Word dokumentumot markdown
   formátumba konvertálsz. Tanuld meg, hogyan lehet képeket kinyerni a docx‑ből, és
   tárolni őket az Azure Blob tárolóban.
-draft: false
 keywords:
 - upload images to cloud
 - convert word to markdown

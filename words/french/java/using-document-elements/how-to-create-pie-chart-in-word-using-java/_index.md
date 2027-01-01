@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Comment créer un graphique circulaire dans Word avec Java. Suivez ce
   guide étape par étape pour insérer et formater un graphique circulaire avec Aspose.Words,
   y compris l'explosion des parts.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -189,6 +189,6 @@ Si le graphique est absent ou que la tranche n’est pas éclatée, revérifiez 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [How to create pie chart in Word and save docx as PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
-- [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/fr/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [How to create pie chart in Word and save docx as PDF](/words/fr/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
+- [How to insert a pie chart into a Word document using Java](/words/fr/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)

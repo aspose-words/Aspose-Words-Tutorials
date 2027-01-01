@@ -268,6 +268,6 @@ Document saved to C:\Path\To\Your\Project\GroupShapeExample.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά συνδεδεμένα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Πώς να εισάγετε σχήμα και να ομαδοποιήσετε πολλαπλά σχήματα χρησιμοποιώντας Aspose.Words DocumentBuilder σε C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Ομαδοποίηση Σχημάτων στο Word με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
+- [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-shapes/add-group-shape/)
+- [Πώς να εισάγετε σχήμα και να ομαδοποιήσετε πολλαπλά σχήματα χρησιμοποιώντας Aspose.Words DocumentBuilder σε C#](/words/el/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Ομαδοποίηση Σχημάτων στο Word με Aspose.Words – Πλήρης Οδηγός C#](/words/el/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)

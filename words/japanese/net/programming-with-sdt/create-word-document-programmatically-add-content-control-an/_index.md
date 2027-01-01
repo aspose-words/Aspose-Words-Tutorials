@@ -225,6 +225,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Create New Word Document](/words/ja/net/add-content-using-documentbuilder/create-new-document/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/ja/net/header-footer-formatting/create-header-footer/)
+- [Create a Word Document with Table Using Aspose.Words](/words/ja/net/add-content-using-document-builder/build-table/)

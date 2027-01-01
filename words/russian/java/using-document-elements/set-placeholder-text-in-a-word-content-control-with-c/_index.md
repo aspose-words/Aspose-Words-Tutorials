@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Установите текст‑заполнитель в элемент управления содержимым Word с помощью
   C#. Узнайте, как создать пользовательский тег, вставить элемент управления простым
   текстом и добавить заполнитель к тегу с использованием Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -228,6 +228,6 @@ namespace WordPlaceholderDemo
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Create word document programmatically – add content control and placeholder](/words/ru/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Create new Word document and insert content control in C#](/words/ru/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

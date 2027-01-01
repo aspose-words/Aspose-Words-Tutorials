@@ -263,6 +263,6 @@ Van kérdésed a PDF/UA megfelelőségről, a licencelésről vagy más Word ele
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan mentheted a dokumentumot PDF‑ként Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Hogyan konvertálj Word‑et PDF‑re Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – DOCX konvertálása PDF‑re Java‑ban](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Hogyan mentheted a dokumentumot PDF‑ként Aspose.Words for Java használatával](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hogyan konvertálj Word‑et PDF‑re Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)
+- [aspose word to pdf – DOCX konvertálása PDF‑re Java‑ban](/words/hu/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

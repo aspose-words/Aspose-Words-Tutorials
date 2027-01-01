@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Konversi docx ke markdown menggunakan Python. Pelajari cara mengekstrak
   gambar dari Word dan menyimpan output markdown dengan callback khusus.
-draft: false
 keywords:
 - convert docx to markdown
 - extract images from word
@@ -229,5 +229,5 @@ Ada pertanyaan tentang kasus pojok atau lisensi? Tinggalkan komentar di bawah, d
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Mengonversi File Docx ke Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/id/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Mengonversi File Docx ke Markdown](/words/id/net/basic-conversions/docx-to-markdown/)

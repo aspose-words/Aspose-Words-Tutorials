@@ -258,6 +258,6 @@ Hãy thử nghiệm, điều chỉnh văn bản placeholder, và xem bạn có t
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Cách lưu tài liệu dưới dạng pdf với Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Cách tải HTML và lưu dưới dạng DOCX bằng Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cách lưu tài liệu dưới dạng pdf với Aspose.Words for Java](/words/vi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Cách tải HTML và lưu dưới dạng DOCX bằng Aspose.Words for Java](/words/vi/java/document-loading-and-saving/loading-and-saving-html-documents/)

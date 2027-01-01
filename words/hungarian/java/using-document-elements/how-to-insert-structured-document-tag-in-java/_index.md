@@ -285,6 +285,6 @@ Ezután fedezd fel a kapcsolódó témákat, például a **Java content control*
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Strukturált dokumentumcímkék (SDT) használata az Aspose.Words for Java-ban](/words/english/java/document-manipulation/using-structured-document-tags/)
-- [Hogyan hozzunk létre strukturált dokumentumcímkét Java-ban az Aspose.Words használatával](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
-- [Hogyan adjunk hozzá tartalomvezérlő szót egy Word dokumentumba az Aspose.Words használatával](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
+- [Strukturált dokumentumcímkék (SDT) használata az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/using-structured-document-tags/)
+- [Hogyan hozzunk létre strukturált dokumentumcímkét Java-ban az Aspose.Words használatával](/words/hu/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
+- [Hogyan adjunk hozzá tartalomvezérlő szót egy Word dokumentumba az Aspose.Words használatával](/words/hu/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)

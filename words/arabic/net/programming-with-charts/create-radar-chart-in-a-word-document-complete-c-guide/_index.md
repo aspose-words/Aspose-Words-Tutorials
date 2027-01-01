@@ -211,6 +211,6 @@ document.Save("RadialChartGraduations.docx");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إدراج مخطط منطقة في مستند Word | Aspose.Words لـ .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [إدراج مخطط عمودي في Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [إدراج مخطط منطقة في مستند Word | Aspose.Words لـ .NET](/words/ar/net/working-with-charts/insert-area-chart/)
+- [إدراج مخطط عمودي في Word باستخدام Aspose.Words لـ .NET](/words/ar/net/working-with-charts/insert-column-chart/)
+- [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words لـ .NET](/words/ar/net/working-with-charts/insert-scatter-chart/)

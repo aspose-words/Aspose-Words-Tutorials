@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Aspose.Words kullanarak Word'de elips eklemeyi ve dikdörtgen şekli eklemeyi
   öğrenin. İmleci şekle taşıma ve grup şekli oluşturma konularını içerir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -164,5 +164,5 @@ Daha fazlasını keşfetmeye hazır mısınız? Bu tekniği **grup şekil nasıl
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Boş Word belgesi oluşturma ve C#'ta gizli bir elips şekli ekleme](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-- [C#'ta grup şekil docx oluşturma ve etkileşimli denetimler ekleme](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
+- [Boş Word belgesi oluşturma ve C#'ta gizli bir elips şekli ekleme](/words/tr/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [C#'ta grup şekil docx oluşturma ve etkileşimli denetimler ekleme](/words/tr/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)

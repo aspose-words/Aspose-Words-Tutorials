@@ -254,6 +254,6 @@ Bu fikirlerin her biri, bu **local llm tutorial**da ele alınan temel kavramlar 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Load With Encoding In Word Document](/words/tr/net/programming-with-loadoptions/load-with-encoding/)
+- [Load Encrypted In Word Document](/words/tr/net/programming-with-loadoptions/load-encrypted-document/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/tr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

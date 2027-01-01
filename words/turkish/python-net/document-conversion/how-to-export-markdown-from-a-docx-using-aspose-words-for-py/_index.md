@@ -209,6 +209,6 @@ Bu çözümü belge‑işleme hattınıza entegre etmeye hazır mısınız? Çı
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words kullanarak docx'i LaTeX ile markdown olarak kaydetme](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [Word'den LaTeX Dışa Aktarma – DOCX'i Markdown'a Dönüştürme](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [PDF'yi kaydetme ve DOCX'i Markdown'a dönüştürme](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
+- [Aspose.Words kullanarak docx'i LaTeX ile markdown olarak kaydetme](/words/tr/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [Word'den LaTeX Dışa Aktarma – DOCX'i Markdown'a Dönüştürme](/words/tr/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [PDF'yi kaydetme ve DOCX'i Markdown'a dönüştürme](/words/tr/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)

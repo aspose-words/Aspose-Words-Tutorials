@@ -241,6 +241,6 @@ print(f"Accessible PDF saved to: {output_path}")
 
 以下教程涵盖与本指南技术紧密相关的主题，每篇都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Create accessible PDF from DOCX with Aspose.Words](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
-- [How to create an accessible PDF from a Word document using Python](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
-- [Make PDF Accessible with Aspose.Words – Complete Step‑by‑Step Guide](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
+- [Create accessible PDF from DOCX with Aspose.Words](/words/zh/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
+- [How to create an accessible PDF from a Word document using Python](/words/zh/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
+- [Make PDF Accessible with Aspose.Words – Complete Step‑by‑Step Guide](/words/zh/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)

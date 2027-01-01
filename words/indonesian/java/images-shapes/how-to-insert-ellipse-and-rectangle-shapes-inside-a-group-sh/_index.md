@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Pelajari cara menyisipkan elips dan menambahkan bentuk persegi panjang
   di Word menggunakan Aspose.Words. Termasuk memindahkan kursor ke bentuk dan cara
   membuat grup bentuk.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -166,5 +166,5 @@ Siap untuk menjelajahi lebih lanjut? Cobalah menggabungkan teknik ini dengan **h
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat dokumen Word kosong dan menambahkan bentuk elips tersembunyi dalam C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-- [Cara membuat group shape docx dan menambahkan kontrol interaktif dalam C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
+- [Cara membuat dokumen Word kosong dan menambahkan bentuk elips tersembunyi dalam C#](/words/id/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [Cara membuat group shape docx dan menambahkan kontrol interaktif dalam C#](/words/id/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)

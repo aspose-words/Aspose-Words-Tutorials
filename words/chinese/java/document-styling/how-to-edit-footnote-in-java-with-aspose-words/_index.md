@@ -207,6 +207,6 @@ public class FootnoteSeparatorDemo {
 
 以下教程涵盖了与本指南技术紧密相关的主题，每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [设置脚注和尾注位置](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [如何在 Aspose.Words for Java 中设置 LoadOptions](/words/english/java/document-loading-and-saving/using-load-options/)
+- [设置脚注和尾注位置](/words/zh/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [如何在 Aspose.Words for Java 中设置 LoadOptions](/words/zh/java/document-loading-and-saving/using-load-options/)

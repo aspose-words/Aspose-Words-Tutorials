@@ -273,6 +273,6 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Word 문서 Java 만들기 – 그림자 효과가 있는 사각형 Shape 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Word 문서 처리 종합 가이드](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose.Words for Java를 사용한 Word를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
+- [Word 문서 Java 만들기 – 그림자 효과가 있는 사각형 Shape 추가](/words/ko/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Word 문서 처리 종합 가이드](/words/ko/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java를 사용한 Word를 PDF로 변환하는 방법](/words/ko/java/document-converting/using-document-converting/)

@@ -217,6 +217,48 @@ foreach (var docxPath in Directory.GetFiles(mergedFolder, "*.docx"))
 
 सब कुछ एक साथ जोड़ते हुए, यहाँ एक न्यूनतम `Program.cs` है जो टेम्पलेट निर्माण से लेकर बैच PDF जनरेशन तक पूरे वर्कफ़्लो को दर्शाता है:
 
+```csharp
+using System;
+using System.IO;
+using LowCode.Converter;
+using LowCode.MailMerger;
+
+class Program
+{
+    static void Main()
+    {
+        // 1️⃣ Paths – adjust once
+        string baseDir = @"YOUR_DIRECTORY";
+        string template = Path.Combine(baseDir, "Template.docx");
+        string data = Path.Combine(baseDir, "Data.csv");
+        string merged = Path.Combine(baseDir, "MergedResult.docx");
+        string mergedPdf = Path.Combine(baseDir, "MergedResult.pdf");
+
+        // 2️⃣ Mail merge
+        try
+        {
+            MailMerger.merge(template, data, merged);
+            Console.WriteLine($"✅ Merged DOCX at {merged}");
+        }
+        catch (Exception ex)
+        {
+            Console.Error.WriteLine($"❌ Merge failed: {ex.Message}");
+        }
+
+        // 3️⃣ Convert to PDF
+        try
+        {
+            Converter.convert(merged, mergedPdf);
+            Console.WriteLine($"✅ Final PDF ready at {mergedPdf}");
+        }
+        catch (ConversionException ex)
+        {
+            Console.Error.WriteLine($"❌ PDF conversion failed: {ex.Message}");
+        }
+    }
+}
+```
+
 ## संबंधित ट्यूटोरियल
 
-- [Accessible PDF बनाएं – PDF/UA अनुपालन के लिए चरण‑दर‑चरण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Accessible PDF बनाएं – PDF/UA अनुपालन के लिए चरण‑दर‑चरण गाइड](/words/hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

@@ -230,5 +230,5 @@ Next steps include exploring other output formats such as PDF, integrating the c
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/java/document-loading-and-saving/using-load-options/)
+- [Using Document Options and Settings in Aspose.Words for Java](/words/java/document-manipulation/using-document-options-and-settings/)

@@ -242,6 +242,6 @@ Em seguida, explore tópicos relacionados como **adição de autoridades de time
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to sign docx files with a PFX certificate – step‑by‑step guide](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-- [How to digitally sign Word document using Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
-- [Sign Word Document in Java with Aspose.Words – Complete Guide](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
+- [How to sign docx files with a PFX certificate – step‑by‑step guide](/words/pt/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
+- [How to digitally sign Word document using Java](/words/pt/java/document-security/how-to-digitally-sign-word-document-using-java/)
+- [Sign Word Document in Java with Aspose.Words – Complete Guide](/words/pt/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)

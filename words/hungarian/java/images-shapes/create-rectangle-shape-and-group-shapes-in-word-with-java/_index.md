@@ -215,6 +215,6 @@ Nyugodtan kísérletezzen különböző színekkel, méretekkel és csoporttrans
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Téglalap alakzat hozzáadása és alakzatok csoportosítása Java-ban](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
-- [Hogyan hozhatunk létre és szúrhatunk be ellipszis és téglalap alakzatokat egy csoportos alakzatba egy Word dokumentumban az Aspose.Words használatával](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Word dokumentum létrehozása Java-val – alakzat elrejtése és kitöltőszín beállítása](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Téglalap alakzat hozzáadása és alakzatok csoportosítása Java-ban](/words/hu/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
+- Hogyan hozhatunk létre és szúrhatunk be ellipszis és téglalap alakzatokat egy csoportos alakzatba egy Word dokumentumban az Aspose.Words használatával
+- [Word dokumentum létrehozása Java-val – alakzat elrejtése és kitöltőszín beállítása](/words/hu/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

@@ -247,6 +247,6 @@ public class ShadowDemo {
 
 ## Похожие руководства
 
-- [Создать документ Word Java – Добавить прямоугольную фигуру с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Как добавить водяной знак в документы с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Создать документ Word Java – Добавить прямоугольную фигуру с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Как добавить водяной знак в документы с помощью Aspose.Words for Java](/words/ru/java/document-conversion-and-export/using-watermarks-to-documents/)

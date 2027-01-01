@@ -274,6 +274,6 @@ doc.save("YOUR_DIRECTORY/shadowed.pdf", pdf_opts)
 
 Следующие учебные материалы охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как восстановить DOCX, экспортировать в Markdown и PDF/UA – Полное руководство на Java](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
-- [Как экспортировать markdown из DOCX с помощью Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Как сохранить Word как PDF и конвертировать DOCX в Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Как восстановить DOCX, экспортировать в Markdown и PDF/UA – Полное руководство на Java](/words/ru/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
+- [Как экспортировать markdown из DOCX с помощью Aspose.Words for Python](/words/ru/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Как сохранить Word как PDF и конвертировать DOCX в Markdown](/words/ru/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

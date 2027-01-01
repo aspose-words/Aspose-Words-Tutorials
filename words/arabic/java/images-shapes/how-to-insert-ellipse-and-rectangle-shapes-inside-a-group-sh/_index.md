@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: تعلم كيفية إدراج إهليلج وكيفية إضافة شكل مستطيل في Word باستخدام Aspose.Words.
   يتضمن نقل المؤشر إلى الشكل وكيفية إنشاء مجموعة أشكال.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -163,5 +163,5 @@ class GroupShapeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مستند Word فارغ وإضافة شكل قطع ناقص مخفي في C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-- [كيفية إنشاء شكل مجموعة docx وإضافة عناصر تحكم تفاعلية في C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
+- [كيفية إنشاء مستند Word فارغ وإضافة شكل قطع ناقص مخفي في C#](/words/ar/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [كيفية إنشاء شكل مجموعة docx وإضافة عناصر تحكم تفاعلية في C#](/words/ar/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)

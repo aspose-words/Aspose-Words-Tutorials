@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Создайте пустой документ Word и вставьте кнопку управления с помощью
   Aspose.Words. Узнайте, как задать размер кнопки и добавить кликабельную кнопку на
   C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -224,5 +224,5 @@ namespace WordButtonDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создание групповой фигуры в документе Word с использованием Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Создание документа Word с Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Создание групповой фигуры в документе Word с использованием Aspose.Words for .NET](/words/ru/net/working-with-shapes/add-group-shape/)
+- [Создание документа Word с Aspose.Words for .NET](/words/ru/net/add-content-using-document-builder/insert-paragraph/)

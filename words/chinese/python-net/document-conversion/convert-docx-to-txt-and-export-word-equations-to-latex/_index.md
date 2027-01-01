@@ -175,5 +175,5 @@ A: 完全可以。只要运行时满足版本要求，Aspose.Words for Python �
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [将 docx 转换为 txt – 保存 Word 为纯文本的完整指南](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [将 docx 转换为 txt – 保存 Word 为纯文本的完整指南](/words/zh/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/zh/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

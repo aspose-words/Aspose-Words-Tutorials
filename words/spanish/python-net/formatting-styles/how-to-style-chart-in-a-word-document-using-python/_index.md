@@ -206,6 +206,6 @@ A continuación, explora otras personalizaciones de gráficos como cambiar los c
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Insert Column Chart In A Word Document](/words/es/net/programming-with-charts/insert-column-chart/)
+- [Insert Simple Column Chart In A Word Document](/words/es/net/programming-with-charts/insert-simple-column-chart/)
+- [Insert Area Chart Into A Word Document](/words/es/net/programming-with-charts/insert-area-chart/)

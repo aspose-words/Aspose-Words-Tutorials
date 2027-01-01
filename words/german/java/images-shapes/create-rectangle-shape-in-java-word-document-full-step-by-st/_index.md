@@ -227,6 +227,6 @@ Viel Spaß beim Coden!
 
 ## Verwandte Tutorials
 
-- [Word-Dokument Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Formularfelder erstellen und Inhalte mit DocumentBuilder in Aspose.Words for Java hinzufügen](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [PDF aus Word mit Barcode-Generierung erstellen – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
+- [Word-Dokument Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Formularfelder erstellen und Inhalte mit DocumentBuilder in Aspose.Words for Java hinzufügen](/words/de/java/document-manipulation/adding-content-using-documentbuilder/)
+- [PDF aus Word mit Barcode-Generierung erstellen – Aspose.Words for Java](/words/de/java/document-conversion-and-export/using-barcode-generation/)

@@ -257,6 +257,6 @@ Vanaf hier kun je het volgende verkennen:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een cirkeldiagram in een Word‑document te maken met Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [Cirkeldiagram Word‑document maken met Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [Hoe een cirkeldiagram aan een Word‑document toe te voegen met Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [Hoe een cirkeldiagram in een Word‑document te maken met Aspose.Words](/words/nl/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [Cirkeldiagram Word‑document maken met Aspose.Words](/words/nl/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [Hoe een cirkeldiagram aan een Word‑document toe te voegen met Java](/words/nl/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

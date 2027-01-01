@@ -165,5 +165,5 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Docx opslaan als txt – Vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Docx converteren naar txt – Word‑vergelijkingen exporteren als LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Docx opslaan als txt – Vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/nl/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Docx converteren naar txt – Word‑vergelijkingen exporteren als LaTeX](/words/nl/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)

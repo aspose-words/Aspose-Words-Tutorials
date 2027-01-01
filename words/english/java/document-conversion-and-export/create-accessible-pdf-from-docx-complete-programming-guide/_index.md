@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Create accessible PDF from a DOCX file quickly. Learn to convert docx
   to pdf, export word to pdf, and save document as pdf with PDF/UA‑1 compliance.
-draft: false
 images:
 - /java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-programming-guide/og-image.png
 keywords:

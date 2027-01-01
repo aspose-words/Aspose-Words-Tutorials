@@ -172,6 +172,6 @@ Als een bestand niet opent, voer het script opnieuw uit met `load_options.recove
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to recover corrupted docx files using Aspose.Words for Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
-- [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [How to recover corrupted docx files using Aspose.Words for Python](/words/nl/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
+- [How to convert DOCX to PDF in Python using Aspose.Words](/words/nl/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [How to save Word as PDF and convert DOCX to Markdown](/words/nl/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

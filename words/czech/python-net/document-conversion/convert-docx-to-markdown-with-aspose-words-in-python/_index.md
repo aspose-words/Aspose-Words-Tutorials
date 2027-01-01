@@ -176,5 +176,5 @@ Po spuštění najdete ve zvoleném adresáři tři nové soubory — `output.md
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Obnovit poškozený DOCX a převést Word na Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Jak exportovat LaTeX z Wordu – převést DOCX na Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Obnovit poškozený DOCX a převést Word na Markdown](/words/cs/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Jak exportovat LaTeX z Wordu – převést DOCX na Markdown](/words/cs/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

@@ -290,6 +290,6 @@ Selamat coding, semoga dokumen Anda tetap tidak rusak!
 
 Tutorial berikut mencakup topik‑topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Memulihkan docx yang rusak – Panduan Lengkap untuk Memperbaiki dan Memproses Dokumen](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Cara Mengonversi DOCX ke PNG di Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Cara Menggabungkan Beberapa File DOCX Menggunakan Aspose.Words for Java](/words/english/java/document-merging/using-document-merging/)
+- [Memulihkan docx yang rusak – Panduan Lengkap untuk Memperbaiki dan Memproses Dokumen](/words/id/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Cara Mengonversi DOCX ke PNG di Java – Aspose.Words](/words/id/java/document-converting/converting-documents-images/)
+- [Cara Menggabungkan Beberapa File DOCX Menggunakan Aspose.Words for Java](/words/id/java/document-merging/using-document-merging/)

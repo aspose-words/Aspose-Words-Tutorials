@@ -220,4 +220,4 @@ Nebojte se experimentovat: měňte kódování, upravujte zacházení s tabulkam
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/cs/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

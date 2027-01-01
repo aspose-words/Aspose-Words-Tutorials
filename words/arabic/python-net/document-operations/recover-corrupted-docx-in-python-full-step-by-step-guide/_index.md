@@ -236,6 +236,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [استعادة DOCX التالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [استعادة DOCX التالف وتحويل Word إلى Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [تحويل DOCX إلى XAML ثابت الشكل في بايثون باستخدام Aspose.Words: دليل شامل](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [استعادة DOCX التالف – فتح وتحميل مستند Word](/words/ar/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [استعادة DOCX التالف وتحويل Word إلى Markdown](/words/ar/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [تحويل DOCX إلى XAML ثابت الشكل في بايثون باستخدام Aspose.Words: دليل شامل](/words/ar/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)

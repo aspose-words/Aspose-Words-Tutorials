@@ -242,5 +242,5 @@ Heb je vragen, of heb je een slimme oplossing ontdekt? Laat een reactie achter, 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Corrupt DOCX Herstellen – Openen & Laden van Word‑document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Corrupt DOCX Herstellen & Word naar Markdown Converteren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Corrupt DOCX Herstellen – Openen & Laden van Word‑document](/words/nl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Corrupt DOCX Herstellen & Word naar Markdown Converteren](/words/nl/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

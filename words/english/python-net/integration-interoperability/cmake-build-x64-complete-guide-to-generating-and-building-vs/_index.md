@@ -209,6 +209,6 @@ Feel free to experiment, break things, and then rebuild—after all, that’s th
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Build Table](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Build Table With Style](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Build Table With Borders](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Build Table](/words/net/add-content-using-documentbuilder/build-table/)
+- [Build Table With Style](/words/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Build Table With Borders](/words/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

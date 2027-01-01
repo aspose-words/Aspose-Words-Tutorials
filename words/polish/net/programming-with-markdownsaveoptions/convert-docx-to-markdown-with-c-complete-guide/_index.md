@@ -259,5 +259,5 @@ Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz i powodzen
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [save docx as markdown – Full C# Guide with Image Extraction](/words/pl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/pl/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

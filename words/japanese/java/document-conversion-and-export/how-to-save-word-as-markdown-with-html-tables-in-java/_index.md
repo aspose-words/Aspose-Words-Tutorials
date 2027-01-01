@@ -183,6 +183,6 @@ Java で **Word を markdown として保存** し、 **テーブルを html と
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Convert Word to HTML and Split Documents into HTML Pages with Aspose.Words for Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/ja/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Convert Word to HTML and Split Documents into HTML Pages with Aspose.Words for Java](/words/ja/java/document-manipulation/splitting-documents-into-html-pages/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/ja/java/document-loading-and-saving/loading-and-saving-html-documents/)

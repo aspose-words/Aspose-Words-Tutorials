@@ -163,6 +163,6 @@ Veel programmeerplezier, en deel gerust je resultaten of stel vervolgvragen in d
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Column Chart In A Word Document](/words/nl/net/programming-with-charts/insert-column-chart/)
+- [Insert Area Chart Into A Word Document](/words/nl/net/programming-with-charts/insert-area-chart/)
+- [Insert Scatter Chart in Word Document](/words/nl/net/programming-with-charts/insert-scatter-chart/)

@@ -249,6 +249,6 @@ Document saved successfully.
 
 ## Что стоит изучить дальше?
 
-- [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Warning Callback In Word Document](/words/ru/net/programming-with-loadoptions/warning-callback/)
+- [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/ru/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/ru/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

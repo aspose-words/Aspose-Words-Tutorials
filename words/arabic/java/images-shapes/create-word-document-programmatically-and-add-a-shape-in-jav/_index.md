@@ -200,6 +200,6 @@ Document created successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مستند Word فارغ باستخدام Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-- [كيفية إخفاء شكل في مستند Word باستخدام Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [كيفية إنشاء مستند Word فارغ باستخدام Aspose.Words for Java](/words/ar/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [كيفية إخفاء شكل في مستند Word باستخدام Java](/words/ar/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/ar/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

@@ -213,5 +213,5 @@ Si te interesa explorar otros formatos de exportación—como HTML con MathML in
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar docx como txt – Exportar Word Math a LaTeX con C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Guardar documento como TXT – Guía completa en C# para convertir DOCX a texto plano](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Guardar docx como txt – Exportar Word Math a LaTeX con C#](/words/es/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Guardar documento como TXT – Guía completa en C# para convertir DOCX a texto plano](/words/es/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

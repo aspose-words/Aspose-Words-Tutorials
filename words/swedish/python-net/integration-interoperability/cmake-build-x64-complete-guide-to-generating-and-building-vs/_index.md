@@ -209,6 +209,6 @@ Känn dig fri att experimentera, bryta saker och sedan bygga om—det är ändå
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Build Table](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Build Table With Style](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Build Table With Borders](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Build Table](/words/sv/net/add-content-using-documentbuilder/build-table/)
+- [Build Table With Style](/words/sv/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Build Table With Borders](/words/sv/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

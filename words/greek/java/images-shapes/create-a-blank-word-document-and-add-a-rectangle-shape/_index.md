@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Δημιουργήστε ένα κενό έγγραφο Word, προσθέστε ένα σχήμα ορθογωνίου και
   κρύψτε το σχήμα στο Word χρησιμοποιώντας το Aspose.Words. Κώδικας βήμα‑βήμα για
   προγραμματιστές .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -189,6 +189,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εγγράφου Word – Πώς να προσθέσετε σχήμα ορθογωνίου και σκιά](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
-- [Δημιουργία ομαδικού σχήματος σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Δημιουργία κενού εγγράφου Word με κρυφό σχήμα έλλειψης – Πλήρης οδηγός C#](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
+- [Δημιουργία εγγράφου Word – Πώς να προσθέσετε σχήμα ορθογωνίου και σκιά](/words/el/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
+- [Δημιουργία ομαδικού σχήματος σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/el/net/working-with-shapes/add-group-shape/)
+- [Δημιουργία κενού εγγράφου Word με κρυφό σχήμα έλλειψης – Πλήρης οδηγός C#](/words/el/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)

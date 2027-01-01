@@ -231,5 +231,5 @@ Document loaded and saved successfully.
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [จับคำเตือนการแทนที่แบบอักษรใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Warning Callback ในเอกสาร Word](/words/english/net/programming-with-loadoptions/warning-callback/)
+- [จับคำเตือนการแทนที่แบบอักษรใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์](/words/th/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Warning Callback ในเอกสาร Word](/words/th/net/programming-with-loadoptions/warning-callback/)

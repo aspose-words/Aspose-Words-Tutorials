@@ -176,6 +176,6 @@ public class DoughnutChartEditor {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源均提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Words for Java 创建柱形图](/words/english/java/document-conversion-and-export/using-charts/)
-- [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [使用 Aspose.Words for Java 为 Word 文档设置密码](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [如何使用 Aspose.Words for Java 创建柱形图](/words/zh/java/document-conversion-and-export/using-charts/)
+- [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/zh/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [使用 Aspose.Words for Java 为 Word 文档设置密码](/words/zh/java/document-loading-and-saving/advance-saving-options/)

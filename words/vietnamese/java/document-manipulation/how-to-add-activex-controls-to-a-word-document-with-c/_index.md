@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Tìm hiểu cách thêm điều khiển ActiveX trong C# — chèn điều khiển ActiveX,
   thêm nút lệnh và lưu tài liệu dưới dạng DOCX. Hướng dẫn từng bước cho các tệp Word
   tương tác.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -231,6 +231,6 @@ Hãy tự do thử nghiệm với mã, điều chỉnh nó cho quy trình làm v
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thêm một điều khiển ActiveX vào Word bằng C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
+- [Cách thêm một điều khiển ActiveX vào Word bằng C#](/words/vi/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [Cách thêm nút lệnh một cách lập trình trong tài liệu Word](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
-- [Tạo tài liệu Word một cách lập trình và thêm nút ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [Tạo tài liệu Word một cách lập trình và thêm nút ActiveX](/words/vi/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

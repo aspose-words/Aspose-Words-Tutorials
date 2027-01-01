@@ -299,6 +299,6 @@ Masz teraz solidne, gotowe do produkcji
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyeksportować LaTeX z Worda: konwersja DOCX do Markdown i zapis jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Jak osadzić obrazy w Markdown przy konwersji DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Konwersja docx do markdown – eksport równań matematycznych do LaTeX przy użyciu Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Jak wyeksportować LaTeX z Worda: konwersja DOCX do Markdown i zapis jako PDF](/words/pl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Jak osadzić obrazy w Markdown przy konwersji DOCX](/words/pl/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Konwersja docx do markdown – eksport równań matematycznych do LaTeX przy użyciu Aspose.Words](/words/pl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

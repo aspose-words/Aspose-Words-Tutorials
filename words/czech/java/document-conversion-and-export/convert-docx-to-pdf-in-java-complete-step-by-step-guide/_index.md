@@ -204,6 +204,6 @@ Vyzkoušejte to, upravte `PdfSaveOptions` podle svých potřeb a brzy budete př
 
 ## Související tutoriály
 
-- [Jak exportovat LaTeX z Wordu: Převést DOCX na Markdown & Uložit jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [aspose word to pdf – Převést DOCX na PDF v Javě](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
+- [Jak exportovat LaTeX z Wordu: Převést DOCX na Markdown & Uložit jako PDF](/words/cs/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [aspose word to pdf – Převést DOCX na PDF v Javě](/words/cs/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/cs/java/document-converting/using-document-converting/)

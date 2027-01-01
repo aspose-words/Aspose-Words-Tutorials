@@ -221,4 +221,4 @@ if __name__ == "__main__":
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [حفظ docx كـ pdf باستخدام Aspose.Words – دليل C# الكامل](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [حفظ docx كـ pdf باستخدام Aspose.Words – دليل C# الكامل](/words/ar/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

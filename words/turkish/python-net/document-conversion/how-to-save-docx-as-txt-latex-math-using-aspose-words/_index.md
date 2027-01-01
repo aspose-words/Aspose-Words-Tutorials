@@ -174,4 +174,4 @@ Belge iş akışınızı otomatikleştirmeye hazır mısınız? Word raporların
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Save docx as txt – Export Word Math to LaTeX with C#](/words/tr/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

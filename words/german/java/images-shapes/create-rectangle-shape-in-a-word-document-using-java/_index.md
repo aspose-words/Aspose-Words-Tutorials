@@ -227,6 +227,6 @@ Experimentieren Sie gern mit den Abmessungen, Farben und Positionen, um sie an I
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word-Dokument mit Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Rechteckform in Java-Word-Dokument erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
-- [Word-Dokument mit Java erstellen – Form ausblenden und Füllfarbe setzen](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Word-Dokument mit Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Rechteckform in Java-Word-Dokument erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung](/words/de/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
+- [Word-Dokument mit Java erstellen – Form ausblenden und Füllfarbe setzen](/words/de/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

@@ -254,6 +254,6 @@ Veel programmeerplezier, en geniet van het omzetten van je Word‑bestanden naar
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Sla docx op als markdown – Complete gids om Word naar Markdown te converteren](/words/english/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
-- [Hoe Word opslaan als PDF en DOCX naar Markdown converteren](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-- [Hoe Word opslaan als Markdown met LaTeX‑vergelijkingen met Aspose.Words voor Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+- [Sla docx op als markdown – Complete gids om Word naar Markdown te converteren](/words/nl/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
+- [Hoe Word opslaan als PDF en DOCX naar Markdown converteren](/words/nl/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Hoe Word opslaan als Markdown met LaTeX‑vergelijkingen met Aspose.Words voor Python](/words/nl/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)

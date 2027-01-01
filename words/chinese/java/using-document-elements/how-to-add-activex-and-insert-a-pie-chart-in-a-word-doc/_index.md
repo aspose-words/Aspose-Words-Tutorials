@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: 如何使用 Aspose.Words 在 Word 文档中添加 ActiveX 控件并插入饼图。拆分切片并在几步内保存为 DOCX。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -202,6 +202,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源均提供完整的可运行代码示例和逐步解释。
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/zh/net/working-with-charts/insert-column-chart/)
+- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/zh/net/working-with-charts/insert-simple-column-chart/)
+- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/zh/net/working-with-charts/insert-bubble-chart/)

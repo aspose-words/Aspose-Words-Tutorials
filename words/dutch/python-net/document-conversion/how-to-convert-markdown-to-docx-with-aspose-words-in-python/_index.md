@@ -232,5 +232,5 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Docx‑bestand naar Markdown converteren](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Aspose.Words voor Python beheersen: Markdown‑tabellen en -lijsten opmaken](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
+- [Docx‑bestand naar Markdown converteren](/words/nl/net/basic-conversions/docx-to-markdown/)
+- [Aspose.Words voor Python beheersen: Markdown‑tabellen en -lijsten opmaken](/words/nl/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)

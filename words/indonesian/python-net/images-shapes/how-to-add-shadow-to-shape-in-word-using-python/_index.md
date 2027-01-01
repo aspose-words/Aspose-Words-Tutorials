@@ -146,6 +146,6 @@ Selanjutnya, coba gabungkan teknik ini dengan opsi format lain seperti **set sha
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menambahkan Bayangan ke Bentuk dalam Python dengan Aspose.Words – Panduan Lengkap](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [Cara menerapkan efek bayangan ke bentuk Word dengan Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [Buat Dokumen Word Python – Panduan Menambahkan Bayangan ke Bentuk](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [Menambahkan Bayangan ke Bentuk dalam Python dengan Aspose.Words – Panduan Lengkap](/words/id/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [Cara menerapkan efek bayangan ke bentuk Word dengan Aspose.Words](/words/id/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [Buat Dokumen Word Python – Panduan Menambahkan Bayangan ke Bentuk](/words/id/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

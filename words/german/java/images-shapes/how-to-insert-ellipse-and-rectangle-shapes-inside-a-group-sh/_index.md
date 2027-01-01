@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Erfahren Sie, wie Sie in Word mit Aspose.Words eine Ellipse einfügen
   und ein Rechteck hinzufügen. Enthält das Verschieben des Cursors zur Form und das
   Erstellen einer Gruppierung von Formen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -166,5 +166,5 @@ Bereit, mehr zu entdecken? Versuchen Sie, diese Technik mit **how to create grou
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein leeres Word‑Dokument erstellt und eine versteckte Ellipse in C# hinzufügt](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-- [Wie man eine Gruppierungsform‑docx erstellt und interaktive Steuerelemente in C# hinzufügt](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
+- [Wie man ein leeres Word‑Dokument erstellt und eine versteckte Ellipse in C# hinzufügt](/words/de/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [Wie man eine Gruppierungsform‑docx erstellt und interaktive Steuerelemente in C# hinzufügt](/words/de/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)

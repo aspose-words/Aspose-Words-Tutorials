@@ -196,5 +196,5 @@ Veel plezier met coderen, en voel je vrij om het script aan te passen aan je eig
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Docx naar txt – Complete gids voor het opslaan van Word als platte tekst](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Docx opslaan als txt – Export Word Math naar LaTeX met C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Docx naar txt – Complete gids voor het opslaan van Word als platte tekst](/words/nl/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Docx opslaan als txt – Export Word Math naar LaTeX met C#](/words/nl/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

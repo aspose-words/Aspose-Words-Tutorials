@@ -294,5 +294,5 @@ Aspose.Words を使用して Word 文書から **アクセシブルな PDF** を
 
 ## 次に学ぶべきこと
 
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Create Accessible PDF from Word – Complete Guide](/words/ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

@@ -208,6 +208,6 @@ Sorularınız mı var ya da kendi erişilebilirlik başarı hikayenizi paylaşma
 
 ## İlgili Öğreticiler
 
-- [Erişilebilir PDF Oluşturma – PDF/UA Uyumluluğu için Adım‑Adım Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Aspose.Words for Java ile PDF Belgeleri Nasıl Oluşturulur | Document Processing API](/words/english/java/)
-- [Word'den LaTeX Nasıl Dışa Aktarılır: DOCX'i Markdown'a Dönüştür ve PDF Olarak Kaydet](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Erişilebilir PDF Oluşturma – PDF/UA Uyumluluğu için Adım‑Adım Kılavuz](/words/tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Aspose.Words for Java ile PDF Belgeleri Nasıl Oluşturulur | Document Processing API](/words/tr/java/)
+- [Word'den LaTeX Nasıl Dışa Aktarılır: DOCX'i Markdown'a Dönüştür ve PDF Olarak Kaydet](/words/tr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

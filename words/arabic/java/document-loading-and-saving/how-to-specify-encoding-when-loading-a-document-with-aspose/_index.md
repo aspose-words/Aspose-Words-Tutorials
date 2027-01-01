@@ -262,6 +262,6 @@ Apache POI يتعامل مع كشف مجموعة الأحرف الخاصة به 
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شرح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل نص RTF بترميز UTF-8 في Java باستخدام Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [كيفية ضبط الخيارات في Aspose.Words للـ Java – دليل كامل](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [استعادة مستند Word DOCX تالف باستخدام Aspose.Words LoadOptions – دليل Java](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [كيفية تحويل نص RTF بترميز UTF-8 في Java باستخدام Aspose.Words](/words/ar/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [كيفية ضبط الخيارات في Aspose.Words للـ Java – دليل كامل](/words/ar/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [استعادة مستند Word DOCX تالف باستخدام Aspose.Words LoadOptions – دليل Java](/words/ar/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

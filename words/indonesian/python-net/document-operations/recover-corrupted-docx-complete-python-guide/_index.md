@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Pulihkan file DOCX yang rusak di Python menggunakan Aspose.Words. Pelajari
   cara membuka DOCX yang rusak dengan aman dan mengembalikan kontennya dengan kode
   minimal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -208,6 +208,6 @@ Berikut adalah skrip lengkap yang siap disalin‑tempel yang menggabungkan semua
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Pulihkan DOCX Rusak – Buka & Muat Dokumen Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Pulihkan DOCX Rusak & Konversi Word ke Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [cara memulihkan docx – atur mode pemulihan & buka file Word yang rusak](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Pulihkan DOCX Rusak – Buka & Muat Dokumen Word](/words/id/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Pulihkan DOCX Rusak & Konversi Word ke Markdown](/words/id/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [cara memulihkan docx – atur mode pemulihan & buka file Word yang rusak](/words/id/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

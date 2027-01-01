@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Leer hoe je Office‑wiskunde naar LaTeX kunt exporteren in Python met
   Aspose.Words. Deze stapsgewijze handleiding laat zien hoe je vergelijkingen vanuit
   Word naar LaTeX‑formaat exporteert.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -149,6 +149,6 @@ Hieronder staat het volledige, zelfstandige Python‑script dat je kunt kopiëre
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Docx converteren naar markdown – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Docx opslaan als txt – Vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Hoe LaTeX exporteren vanuit Word – DOCX converteren naar Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Docx converteren naar markdown – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/nl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Docx opslaan als txt – Vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/nl/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Hoe LaTeX exporteren vanuit Word – DOCX converteren naar Markdown](/words/nl/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

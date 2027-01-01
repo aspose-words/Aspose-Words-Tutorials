@@ -243,6 +243,6 @@ Sonra, **sign PDF with a PFX certificate**, **embed visible signature images**, 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word Belgesini İmzala](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Belgeyi İmzala](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Belgeyi İmzala](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Word Belgesini İmzala](/words/tr/net/programming-with-digital-signatures/sign-document/)
+- [Belgeyi İmzala](/words/tr/net/programming-with-digital-signatures/sign-document/)
+- [Belgeyi İmzala](/words/tr/net/programming-with-digital-signatures/sign-document/)

@@ -239,6 +239,6 @@ Padroneggiando questi blocchi di costruzione puoi automatizzare praticamente qua
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Ottimizza la conversione da documento a testo con Aspose.Words Java: padroneggiare efficienza e prestazioni](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
-- [Inserisci campo modulo di input testo in documento Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/it/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Ottimizza la conversione da documento a testo con Aspose.Words Java: padroneggiare efficienza e prestazioni](/words/it/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
+- [Inserisci campo modulo di input testo in documento Word](/words/it/net/add-content-using-documentbuilder/insert-text-input-form-field/)

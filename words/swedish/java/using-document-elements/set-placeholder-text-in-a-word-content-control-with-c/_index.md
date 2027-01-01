@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Ställ in platshållartext i en Word‑innehållskontroll med C#. Lär dig
   hur du skapar en anpassad tagg, infogar en vanlig textkontroll och lägger till en
   platshållare till taggen med Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -227,6 +227,6 @@ Kör programmet med `dotnet run`. Efter körning, öppna `output.docx` för att 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Create word document programmatically – add content control and placeholder](/words/sv/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Create new Word document and insert content control in C#](/words/sv/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Tạo PNG từ Word nhanh chóng bằng C#. Tìm hiểu cách chuyển Word sang PNG,
   xuất các trang PNG và lưu DOCX dưới dạng PNG bằng Aspose.Words.
-draft: false
 keywords:
 - create png from word
 - convert word to png

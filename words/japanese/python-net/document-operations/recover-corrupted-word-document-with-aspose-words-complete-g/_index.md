@@ -236,4 +236,4 @@ Aspose.Words の **自動文書復元** 機能を使って、**破損した Word
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [docx の復元方法 – リカバリーモード設定と破損した Word ファイルの開き方](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [docx の復元方法 – リカバリーモード設定と破損した Word ファイルの開き方](/words/ja/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

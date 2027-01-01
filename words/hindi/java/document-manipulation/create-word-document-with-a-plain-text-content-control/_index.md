@@ -224,6 +224,6 @@ Feel free to adapt the code for your own template engine, and share your results
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना Aspose.Words for Java में](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Word Document Java – शैडो इफ़ेक्ट के साथ रेक्टैंगल शेप जोड़ना](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java के साथ PDF दस्तावेज़ बनाना | Document Processing API](/words/english/java/)
+- [DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना Aspose.Words for Java में](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Word Document Java – शैडो इफ़ेक्ट के साथ रेक्टैंगल शेप जोड़ना](/words/hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java के साथ PDF दस्तावेज़ बनाना | Document Processing API](/words/hi/java/)

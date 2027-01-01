@@ -187,6 +187,6 @@ Ora sai come **draw rectangle in PDF** usando Aspose.Words per Python, **add sha
 
 Successivamente, potresti esplorare:
 
-* [Ottimizzare i segnalibri PDF usando Aspose.Words per Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-* [Ottimizzare il caricamento PDF in Python con Aspose Words - Saltare le immagini](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-* [Manipolazione PDF con Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+* [Ottimizzare i segnalibri PDF usando Aspose.Words per Python](/words/it/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+* [Ottimizzare il caricamento PDF in Python con Aspose Words - Saltare le immagini](/words/it/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+* [Manipolazione PDF con Aspose Words Python](/words/it/python-net/document-operations/aspose-words-python-pdf-manipulation/)

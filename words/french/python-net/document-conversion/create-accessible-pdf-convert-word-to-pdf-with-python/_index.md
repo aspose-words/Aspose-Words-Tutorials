@@ -225,6 +225,6 @@ Rappelez‑vous, la clé d’un PDF réellement accessible est un document sourc
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un PDF accessible à partir de Word – Convertir en PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Créer un PDF accessible – Guide étape par étape pour la conformité PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/english/java/document-converting/using-document-converting/)
+- [Créer un PDF accessible à partir de Word – Convertir en PDF/UA](/words/fr/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Créer un PDF accessible – Guide étape par étape pour la conformité PDF/UA](/words/fr/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/fr/java/document-converting/using-document-converting/)

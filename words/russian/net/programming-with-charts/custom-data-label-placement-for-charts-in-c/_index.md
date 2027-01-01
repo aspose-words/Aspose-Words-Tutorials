@@ -211,6 +211,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Настройка меток данных диаграммы](/words/english/net/programming-with-charts/chart-data-label/)
-- [Форматирование числа метки данных в диаграмме](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Метка данных диаграммы](/words/german/net/programming-with-charts/chart-data-label/)
+- [Настройка меток данных диаграммы](/words/ru/net/programming-with-charts/chart-data-label/)
+- [Форматирование числа метки данных в диаграмме](/words/ru/net/programming-with-charts/format-number-of-data-label/)
+- [Метка данных диаграммы](/words/ru/net/programming-with-charts/chart-data-label/)

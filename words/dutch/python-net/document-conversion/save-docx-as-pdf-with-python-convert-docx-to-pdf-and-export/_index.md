@@ -196,6 +196,6 @@ Als je tegen een probleem aanloopt of ideeën hebt om deze gids uit te breiden �
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je document opslaat als pdf met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Maak toegankelijke PDF van DOCX – Complete gids](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Hoe je Word naar PDF converteert met Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Hoe je document opslaat als pdf met Aspose.Words for Java](/words/nl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Maak toegankelijke PDF van DOCX – Complete gids](/words/nl/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Hoe je Word naar PDF converteert met Aspose.Words for Java](/words/nl/java/document-converting/using-document-converting/)

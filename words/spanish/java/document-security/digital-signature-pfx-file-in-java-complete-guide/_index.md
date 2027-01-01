@@ -246,9 +246,9 @@ Abordar estos casos límite hace que tu solución **java sign document certifica
 
 Ahora que dominas el uso de un **digital signature pfx file** en Java, quizás quieras explorar:
 
-- [Agregar firma digital a PDF usando Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
-- [Detectar firma digital en documento Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Gestión de firmas digitales en Aspose Words Java](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Agregar firma digital a PDF usando Certificate Holder](/words/es/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
+- [Detectar firma digital en documento Word](/words/es/net/programming-with-fileformat/detect-document-signatures/)
+- [Gestión de firmas digitales en Aspose Words Java](/words/es/java/security-protection/aspose-words-java-digital-signature-management/)
 
 ## ¿Qué Deberías Aprender a Continuación?
 

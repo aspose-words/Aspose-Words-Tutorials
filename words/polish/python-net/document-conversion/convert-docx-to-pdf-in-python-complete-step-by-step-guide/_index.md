@@ -199,5 +199,5 @@ Jeśli ten przewodnik okazał się pomocny, daj łapkę w górę, udostępnij go
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertuj Word na PDF przy użyciu Aspose.Words dla Java](/words/english/java/document-converting/)
-- [Zapisz docx jako pdf przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Konwertuj Word na PDF przy użyciu Aspose.Words dla Java](/words/pl/java/document-converting/)
+- [Zapisz docx jako pdf przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/pl/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

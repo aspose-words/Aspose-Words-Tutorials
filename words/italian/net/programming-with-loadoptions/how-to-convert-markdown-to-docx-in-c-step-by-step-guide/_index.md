@@ -207,6 +207,6 @@ Sentiti libero di sperimentare con il codice, adattarlo all'architettura del tuo
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva documento come DOCX – Converti Markdown in Word con Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Come convertire docx in markdown usando Aspose.Words per Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-- [Come salvare Word come PDF e convertire DOCX in Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Salva documento come DOCX – Converti Markdown in Word con Java](/words/it/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Come convertire docx in markdown usando Aspose.Words per Java](/words/it/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Come salvare Word come PDF e convertire DOCX in Markdown](/words/it/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

@@ -234,6 +234,6 @@ chart.Title.Font.Size = 14;
 
 以下教學與本指南所示技巧密切相關，能協助您進一步精通 API 功能並在專案中探索其他實作方式。每篇資源皆包含完整可執行的程式碼範例與逐步說明。
 
-- [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
-- [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-- [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
+- [Customize Chart Data Label](/words/zh-hant/net/programming-with-charts/chart-data-label/)
+- [Set Default Options For Data Labels In A Chart](/words/zh-hant/net/programming-with-charts/default-options-for-data-labels/)
+- [Customize A Single Chart Data Point In A Chart](/words/zh-hant/net/programming-with-charts/single-chart-data-point/)

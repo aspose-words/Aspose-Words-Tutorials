@@ -201,5 +201,5 @@ A: 使用 Aspose PDF（`aspose-pdf`）将生成的 PDF 合并，或通过将�
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Words 将 Word 保存为 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [使用 Aspose Words 将 Word 保存为 PDF – 完整 C# 指南](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [使用 Aspose.Words 将 Word 保存为 PDF – 完整 C# 指南](/words/zh/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [使用 Aspose Words 将 Word 保存为 PDF – 完整 C# 指南](/words/zh/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

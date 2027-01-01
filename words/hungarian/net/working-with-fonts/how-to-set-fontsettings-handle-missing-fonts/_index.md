@@ -201,4 +201,4 @@ Van kérdésed a szélsőséges esetekkel kapcsolatban, például jobbról balra
 
 ## Mit érdemes még megtanulni?
 
-- [Hogyan észleljük a betűkészleteket az Aspose.Words-ban – Figyelmeztetések és beállítások kezelése](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Hogyan észleljük a betűkészleteket az Aspose.Words-ban – Figyelmeztetések és beállítások kezelése](/words/hu/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

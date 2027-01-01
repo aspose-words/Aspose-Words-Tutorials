@@ -262,6 +262,6 @@ groupShape.setTop(200);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخدام أشكال المستند في Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [عرض الأشكال في Aspose.Words for Java](/words/english/java/rendering-documents/rendering-shapes/)
+- [استخدام أشكال المستند في Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-document-shapes/)
+- [إنشاء مستند Word Java – إضافة شكل مستطيل مع تأثير الظل](/words/ar/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [عرض الأشكال في Aspose.Words for Java](/words/ar/java/rendering-documents/rendering-shapes/)

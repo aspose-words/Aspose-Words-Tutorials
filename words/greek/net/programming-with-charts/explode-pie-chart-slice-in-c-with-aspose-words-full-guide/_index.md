@@ -247,6 +247,6 @@ Console.WriteLine("Document saved successfully with exploded pie chart slice.");
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/el/net/working-with-charts/insert-column-chart/)
+- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/el/net/working-with-charts/insert-simple-column-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/el/net/working-with-charts/insert-area-chart/)

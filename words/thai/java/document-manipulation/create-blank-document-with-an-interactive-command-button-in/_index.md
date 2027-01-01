@@ -218,6 +218,6 @@ Document created: CommandButton.docx
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [สร้างโครงการ Vba ในเอกสาร Word](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/th/java/document-manipulation/adding-content-using-documentbuilder/)
+- [สร้างโครงการ Vba ในเอกสาร Word](/words/th/net/working-with-vba-macros/create-vba-project/)
+- [สร้างเอกสาร Word ใหม่](/words/th/net/add-content-using-documentbuilder/create-new-document/)

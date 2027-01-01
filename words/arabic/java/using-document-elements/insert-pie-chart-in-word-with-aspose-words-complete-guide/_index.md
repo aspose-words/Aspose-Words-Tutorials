@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: إدراج مخطط دائري في مستند Word باستخدام Aspose.Words. تعلّم كيفية إضافة
   المخطط، تفجير الشريحة، وعرض النسب المئوية في بضع خطوات فقط.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ namespace PieChartDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [إدراج مخطط مساحة في مستند Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-charts/insert-column-chart/)
+- [إدراج مخطط مساحة في مستند Word | Aspose.Words for .NET](/words/ar/net/working-with-charts/insert-area-chart/)
+- [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-charts/insert-scatter-chart/)

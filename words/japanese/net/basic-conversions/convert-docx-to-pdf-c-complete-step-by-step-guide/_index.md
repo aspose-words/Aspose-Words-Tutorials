@@ -287,5 +287,5 @@ A: はい。`Converter.Convert(Stream source, Stream destination, PdfSaveOptions
 
 ## 関連チュートリアル
 
-- [Word ファイルを PDF に変換](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Word ドキュメントのヘッダー・フッター・ブックマークを PDF にエクスポート](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Word ファイルを PDF に変換](/words/ja/net/basic-conversions/docx-to-pdf/)
+- [Word ドキュメントのヘッダー・フッター・ブックマークを PDF にエクスポート](/words/ja/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

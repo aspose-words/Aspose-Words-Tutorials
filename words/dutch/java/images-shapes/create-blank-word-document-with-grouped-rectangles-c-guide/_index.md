@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Maak een leeg Word‑document en voeg een rechthoekvorm toe in C#. Leer
   hoe je vormen kunt invoegen en vormen kunt groeperen in Word met behulp van Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,5 +249,5 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/nl/net/working-with-shapes/insert-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/nl/net/working-with-shapes/add-group-shape/)

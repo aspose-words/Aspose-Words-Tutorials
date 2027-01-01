@@ -230,6 +230,6 @@ for filename in os.listdir(folder):
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Simple Text Find And Replace In Word](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [Optimize Word Documents Using Aspose.Words for Python: A Complete Guide to Compatibility Settings](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [Word Document - Find And Replace Text](/words/el/net/find-and-replace-text/)
+- [Simple Text Find And Replace In Word](/words/el/net/find-and-replace-text/simple-find-replace/)
+- [Optimize Word Documents Using Aspose.Words for Python: A Complete Guide to Compatibility Settings](/words/el/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

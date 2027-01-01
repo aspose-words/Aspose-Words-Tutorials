@@ -228,5 +228,5 @@ Acabamos de abordar como **salvar Word como PDF** garantindo que as formas flutu
 
 ## O que você deve aprender a seguir?
 
-- [Criar PDF Acessível a partir do Word – Converter para PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Salvar Word como PDF com Aspose.Words – Guia Completo em C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Criar PDF Acessível a partir do Word – Converter para PDF/UA](/words/pt/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Salvar Word como PDF com Aspose.Words – Guia Completo em C#](/words/pt/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

@@ -168,6 +168,6 @@ Happy coding!
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [حفظ docx كـ pdf باستخدام Python – تحويل docx إلى pdf وتصدير الأشكال](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [تحويل docx إلى pdf – دليل كامل لملفات PDF القابلة للوصول](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [تحويل DOCX إلى PDF – إنشاء PDF قابل للوصول (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [حفظ docx كـ pdf باستخدام Python – تحويل docx إلى pdf وتصدير الأشكال](/words/ar/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [تحويل docx إلى pdf – دليل كامل لملفات PDF القابلة للوصول](/words/ar/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [تحويل DOCX إلى PDF – إنشاء PDF قابل للوصول (PDF/UA)](/words/ar/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

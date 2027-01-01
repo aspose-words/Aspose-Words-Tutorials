@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Utwórz pusty dokument Word i dodaj prostokątny kształt w C#. Dowiedz
   się, jak wstawiać kształty i grupować je w Wordzie przy użyciu Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,5 +249,5 @@ Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz jakiekolwiek pro
 
 Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/pl/net/working-with-shapes/insert-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/pl/net/working-with-shapes/add-group-shape/)

@@ -174,6 +174,6 @@ Ezek a kiegészítések lehetővé teszik, hogy kifinomult dokumentumgeneráló 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Inline kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Lebegő kép beszúrása Word dokumentumba](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Inline kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/insert-inline-image/)
+- [Lebegő kép beszúrása Word dokumentumba](/words/hu/net/add-content-using-documentbuilder/insert-floating-image/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

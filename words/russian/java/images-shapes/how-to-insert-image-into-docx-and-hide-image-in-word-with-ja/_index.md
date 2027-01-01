@@ -225,6 +225,6 @@ Document saved to output/HiddenShape.docx
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Вставить встроенное изображение в документ Word с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Создать прямоугольную форму в Word с Java — Полное руководство](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Создать документ Word на Java — Добавить прямоугольную форму с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Вставить встроенное изображение в документ Word с помощью Aspose.Words](/words/ru/net/add-content-using-document-builder/insert-inline-image/)
+- [Создать прямоугольную форму в Word с Java — Полное руководство](/words/ru/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Создать документ Word на Java — Добавить прямоугольную форму с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

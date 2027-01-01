@@ -270,6 +270,6 @@ Recuerda, la accesibilidad no es una casilla de verificación única; es un comp
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Optimizar marcadores PDF usando Aspose.Words para Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Manipulación avanzada de PDF con Aspose.Words para Python&#58; Guía completa](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Manipulación de PDF con Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimizar marcadores PDF usando Aspose.Words para Python](/words/es/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Manipulación avanzada de PDF con Aspose.Words para Python&#58; Guía completa](/words/es/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Manipulación de PDF con Aspose Words Python](/words/es/python-net/document-operations/aspose-words-python-pdf-manipulation/)

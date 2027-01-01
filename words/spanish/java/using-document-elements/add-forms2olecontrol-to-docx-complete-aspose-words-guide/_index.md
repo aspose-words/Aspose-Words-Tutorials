@@ -179,6 +179,6 @@ Ahora tienes un ejemplo funcional de extremo a extremo que **añade Forms2OleCon
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear campos de formulario y añadir contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Añadir marcadores en Word con Aspose.Words para Java – Insertar, actualizar, eliminar](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [Cómo añadir marca de agua a documentos usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Cómo crear campos de formulario y añadir contenido usando DocumentBuilder en Aspose.Words para Java](/words/es/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Añadir marcadores en Word con Aspose.Words para Java – Insertar, actualizar, eliminar](/words/es/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Cómo añadir marca de agua a documentos usando Aspose.Words para Java](/words/es/java/document-conversion-and-export/using-watermarks-to-documents/)

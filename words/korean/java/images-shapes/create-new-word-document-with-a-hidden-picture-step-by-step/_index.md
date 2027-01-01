@@ -186,6 +186,6 @@ The following tutorials cover closely related topics that build on the technique
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Java로 Word에서 사각형 쉐이프 만들기 – 전체 가이드](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Word에서 쉐이프에 그림자 추가 – 완전한 Aspose.Words 가이드](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드 생성 및 콘텐츠 추가 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Java로 Word에서 사각형 쉐이프 만들기 – 전체 가이드](/words/ko/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- Word에서 쉐이프에 그림자 추가 – 완전한 Aspose.Words 가이드
+- [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드 생성 및 콘텐츠 추가 방법](/words/ko/java/document-manipulation/adding-content-using-documentbuilder/)

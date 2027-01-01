@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: 使用 Aspose.Words 於 C# 將 Word 轉換為可存取的 PDF。了解 PDF/UA 合規性、C# PDF 轉換以及文件可存取性的最佳實踐。
-draft: false
 keywords:
 - convert word to accessible pdf
 - Aspose.Words PDF/UA
@@ -236,4 +236,4 @@ class Program
 
 以下教學與本指南緊密相關，能幫助您進一步掌握 API 功能，或探索在專案中實作其他方式的可能性。
 
-- [Word 文件轉 PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
+- [Word 文件轉 PDF 1.7](/words/zh-hant/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)

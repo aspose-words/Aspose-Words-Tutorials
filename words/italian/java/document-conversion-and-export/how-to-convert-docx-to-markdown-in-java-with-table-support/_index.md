@@ -227,6 +227,6 @@ Buon coding, e goditi il ponte senza soluzione di continuità da Word a markdown
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Extract and Save Word Images – Convert DOCX to Markdown Using Aspose.Words for Java API](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
-- [Convert DOCX to Markdown with Aspose.Words for Java – Save DOCX as Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-- [Save Word as Markdown – Export Tables to HTML with Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
+- [Extract and Save Word Images – Convert DOCX to Markdown Using Aspose.Words for Java API](/words/it/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [Convert DOCX to Markdown with Aspose.Words for Java – Save DOCX as Markdown](/words/it/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Save Word as Markdown – Export Tables to HTML with Aspose.Words](/words/it/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)

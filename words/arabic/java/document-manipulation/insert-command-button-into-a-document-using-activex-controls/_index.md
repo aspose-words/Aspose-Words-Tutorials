@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: إدراج زر أمر في مستند باستخدام ActiveX. تعلّم كيفية إضافة زر تفاعلي،
   تعيين نص الزر، وإضافة عنصر تحكم ActiveX في بضع خطوات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -189,6 +189,6 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إدراج زر ActiveX في Word – تعيين تسمية الزر](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [كيفية تعيين موضع الزر في مستند Word باستخدام Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [إنشاء مستند Word فارغ وإضافة زر ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [كيفية إدراج زر ActiveX في Word – تعيين تسمية الزر](/words/ar/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [كيفية تعيين موضع الزر في مستند Word باستخدام Java](/words/ar/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [إنشاء مستند Word فارغ وإضافة زر ActiveX (Java)](/words/ar/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

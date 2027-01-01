@@ -315,5 +315,5 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [新しい Word 文書を作成](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Aspose.Words for .NET で Word 文書を作成およびスタイル設定](/words/english/net/document-styling/apply-paragraph-style/)
+- [新しい Word 文書を作成](/words/ja/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words for .NET で Word 文書を作成およびスタイル設定](/words/ja/net/document-styling/apply-paragraph-style/)

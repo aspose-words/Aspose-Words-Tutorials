@@ -252,4 +252,4 @@ Ready to automate more Word documents? Try adding tables, headers, or dynamic co
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

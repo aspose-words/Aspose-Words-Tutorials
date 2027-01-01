@@ -194,6 +194,6 @@ print(f"PDF successfully created at: {output_path}")
 
 以下教學涵蓋與本指南技術緊密相關的主題，並以完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [使用 Aspose.Words for Python 優化 PDF 書籤](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [使用 Aspose.Words for Python 優化 PDF 載入（跳過圖片）](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-- [Aspose Words Python PDF 操作](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [使用 Aspose.Words for Python 優化 PDF 書籤](/words/zh-hant/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [使用 Aspose.Words for Python 優化 PDF 載入（跳過圖片）](/words/zh-hant/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Aspose Words Python PDF 操作](/words/zh-hant/python-net/document-operations/aspose-words-python-pdf-manipulation/)

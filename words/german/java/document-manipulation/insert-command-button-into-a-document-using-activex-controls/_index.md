@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Fügen Sie eine Befehls-Schaltfläche mit ActiveX in ein Dokument ein.
   Erfahren Sie, wie Sie eine interaktive Schaltfläche hinzufügen, den Schaltflächentext
   festlegen und ein ActiveX-Steuerelement in wenigen Schritten einbinden.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -189,6 +189,6 @@ Viel Spaß beim Coden und teilen Sie gerne Ihre Variationen in den Kommentaren!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Create a blank Word document and add an ActiveX button (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [How to Insert ActiveX Button in Word – Set Button Caption](/words/de/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [How to set button position in a Word document with Java](/words/de/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Create a blank Word document and add an ActiveX button (Java)](/words/de/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

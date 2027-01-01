@@ -238,5 +238,5 @@ Bây giờ bạn đã biết **cách chèn ActiveX** và có ví dụ **tạo n�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to add ActiveX button in a Word document with Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [How to add ActiveX button in a Word document with Aspose.Words](/words/vi/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [Create Word Document with ActiveX Button – C# Guide](/words/vi/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

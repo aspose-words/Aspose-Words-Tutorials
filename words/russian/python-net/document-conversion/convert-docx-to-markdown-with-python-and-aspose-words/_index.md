@@ -254,6 +254,6 @@ python convert_to_md.py "./my_docs" "./markdown_output"
 
 Следующие учебники охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Сохранить docx как markdown – Полное руководство по конвертации Word в Markdown](/words/english/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
-- [Как сохранить Word как PDF и конвертировать DOCX в Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-- [Как сохранить Word как Markdown с уравнениями LaTeX, используя Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+- [Сохранить docx как markdown – Полное руководство по конвертации Word в Markdown](/words/ru/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
+- [Как сохранить Word как PDF и конвертировать DOCX в Markdown](/words/ru/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Как сохранить Word как Markdown с уравнениями LaTeX, используя Aspose.Words for Python](/words/ru/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)

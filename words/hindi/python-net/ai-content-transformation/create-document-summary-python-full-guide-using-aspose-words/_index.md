@@ -303,6 +303,6 @@ Next steps you might explore
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/hi/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/hi/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python](/words/hi/python-net/security-protection/aspose-words-python-docx-security/)

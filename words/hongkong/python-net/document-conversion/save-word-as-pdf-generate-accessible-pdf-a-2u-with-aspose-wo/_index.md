@@ -226,5 +226,5 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南密切相關的主題，建立在本篇示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/zh-hant/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Create Accessible PDF from Word – Complete Guide](/words/zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

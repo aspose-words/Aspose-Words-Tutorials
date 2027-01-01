@@ -284,6 +284,6 @@ Tem um cenário que não foi abordado? Deixe um comentário e aprofundaremos jun
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [salvar docx como pdf com Aspose.Words – Guia Completo C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Mail Merge em Java com Dados Personalizados usando Aspose.Words: Guia Abrangente](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
-- [Domine Mail Merge com HTML & Imagens usando Aspose.Words para Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
+- [salvar docx como pdf com Aspose.Words – Guia Completo C#](/words/pt/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Mail Merge em Java com Dados Personalizados usando Aspose.Words: Guia Abrangente](/words/pt/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
+- [Domine Mail Merge com HTML & Imagens usando Aspose.Words para Java](/words/pt/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)

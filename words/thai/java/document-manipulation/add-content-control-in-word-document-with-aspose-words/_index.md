@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: เพิ่มคอนเทนต์คอนโทรลในเอกสาร Word ด้วย Aspose.Words. ทำตามคำแนะนำขั้นตอนต่อขั้นตอนนี้เพื่อแทรก
   Structured Document Tag (SDT) แบบข้อความธรรมดาโดยโปรแกรม.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ Ready to go further? Explore these related topics:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/th/net/add-content-using-document-builder/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/th/net/add-content-using-document-builder/insert-inline-image/)
+- [Create a Word Document with Table Using Aspose.Words](/words/th/net/add-content-using-document-builder/build-table/)

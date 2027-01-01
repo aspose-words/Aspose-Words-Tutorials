@@ -257,6 +257,6 @@ Qualunque sia il passo successivo, ora hai una base solida e degna di citazione.
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva documento come Txt – Esporta matematica Word in LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Salva docx come txt – Esporta matematica Word in LaTeX con C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Salva documento come TXT – Guida completa C# per convertire DOCX in plain text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Salva documento come Txt – Esporta matematica Word in LaTeX in C#](/words/it/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Salva docx come txt – Esporta matematica Word in LaTeX con C#](/words/it/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Salva documento come TXT – Guida completa C# per convertire DOCX in plain text](/words/it/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

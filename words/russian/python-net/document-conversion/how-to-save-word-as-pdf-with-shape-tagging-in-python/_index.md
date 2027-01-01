@@ -207,6 +207,6 @@ if __name__ == "__main__":
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-- [How to save Word as PDF with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
-- [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/ru/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
+- [How to save Word as PDF with Aspose.Words for Python](/words/ru/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
+- [How to convert DOCX to PDF in Python using Aspose.Words](/words/ru/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)

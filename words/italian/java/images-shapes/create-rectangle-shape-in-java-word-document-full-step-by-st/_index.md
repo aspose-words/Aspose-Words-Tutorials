@@ -247,6 +247,6 @@ Buona programmazione!
 
 ## Related Tutorials
 
-- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Crea PDF da Word con generazione di codici a barre – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
+- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/it/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words for Java](/words/it/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Crea PDF da Word con generazione di codici a barre – Aspose.Words for Java](/words/it/java/document-conversion-and-export/using-barcode-generation/)

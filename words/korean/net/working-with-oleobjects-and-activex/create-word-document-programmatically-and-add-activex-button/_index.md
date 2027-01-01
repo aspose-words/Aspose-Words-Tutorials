@@ -227,6 +227,6 @@ If the button does not show, ensure that Word’s security settings allow Active
 
 다음 튜토리얼에서는 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Words for .NET을 사용하여 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words를 사용하여 헤더와 푸터가 있는 Word 문서 만들기](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Aspose.Words를 사용하여 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Aspose.Words for .NET을 사용하여 Word 문서에 그룹 도형 만들기](/words/ko/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words를 사용하여 헤더와 푸터가 있는 Word 문서 만들기](/words/ko/net/header-footer-formatting/create-header-footer/)
+- [Aspose.Words를 사용하여 Word 문서에 인라인 이미지 삽입](/words/ko/net/add-content-using-document-builder/insert-inline-image/)

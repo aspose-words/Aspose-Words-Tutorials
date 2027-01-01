@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: C#를 사용하여 빈 Word 문서를 만들고 자리 표시자 텍스트를 설정한 뒤 문서를 docx 형식으로 저장합니다. 일반 텍스트
   콘텐츠 컨트롤을 삽입하고 자리 표시자 이름을 추가하는 방법을 배웁니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -230,6 +230,6 @@ namespace WordSdtExample
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Insert Text Input Form Field In Word Document](/words/ko/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Create a Word Document with Table Using Aspose.Words](/words/ko/net/add-content-using-document-builder/build-table/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/ko/net/header-footer-formatting/create-header-footer/)

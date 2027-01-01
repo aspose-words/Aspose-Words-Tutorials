@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Insérer une image dans Word à l'aide d'Aspose.Words et apprendre à masquer
   l'image dans le document. Exemple complet en Java avec explication étape par étape.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Below is the complete, self‑contained Java class you can copy‑paste into any
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Insérer une image en ligne dans un document Word](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Insérer une image flottante dans un document Word](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Insérer des formes dans des documents Word avec Aspose.Words pour .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Insérer une image en ligne dans un document Word](/words/fr/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Insérer une image flottante dans un document Word](/words/fr/net/add-content-using-document-builder/insert-floating-image/)
+- [Insérer des formes dans des documents Word avec Aspose.Words pour .NET](/words/fr/net/working-with-shapes/insert-shape/)

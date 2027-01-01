@@ -222,4 +222,4 @@ Running this script produces the exact same document we discussed earlier. Feel 
 
 ## What Should You Learn Next?
 
-- [Word दस्तावेज़ Java बनाएं – आयत आकार के साथ शैडो इफ़ेक्ट जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Word दस्तावेज़ Java बनाएं – आयत आकार के साथ शैडो इफ़ेक्ट जोड़ें](/words/hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

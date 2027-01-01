@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Utwórz pusty dokument Word i wstaw przycisk polecenia przy użyciu Aspose.Words.
   Dowiedz się, jak ustawić rozmiar przycisku i dodać przycisk klikalny w C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,5 +222,5 @@ Miłego kodowania i przyjemnego tworzenia bogatszych dokumentów Word z interakt
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Utwórz dokument Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/pl/net/working-with-shapes/add-group-shape/)
+- [Utwórz dokument Word przy użyciu Aspose.Words dla .NET](/words/pl/net/add-content-using-document-builder/insert-paragraph/)

@@ -187,6 +187,6 @@ Happy coding, and may your documents always render with the fonts you intended!
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Using Fonts in Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Using Fonts in Aspose.Words for Java](/words/ja/java/using-document-elements/using-fonts/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/ja/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/ja/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

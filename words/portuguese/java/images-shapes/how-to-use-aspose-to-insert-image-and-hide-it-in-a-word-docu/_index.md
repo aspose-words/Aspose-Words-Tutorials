@@ -207,6 +207,6 @@ Explorar essas variações permite criar fluxos de trabalho de documentos sofist
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como inserir imagem em docx e ocultar imagem no Word com Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Criar documento Word com uma imagem oculta em Java usando Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Ocultar imagem no Word – guia Java passo a passo com Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Como inserir imagem em docx e ocultar imagem no Word com Java](/words/pt/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Criar documento Word com uma imagem oculta em Java usando Aspose.Words](/words/pt/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Ocultar imagem no Word – guia Java passo a passo com Aspose](/words/pt/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

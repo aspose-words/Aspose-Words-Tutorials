@@ -199,6 +199,6 @@ Neváhejte přizpůsobit kód pro své vlastní dokumentační pipeline, CI/CD �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit dokument jako DOCX – Převést Markdown do Wordu s Javou](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Jak uložit Markdown jako DOCX pomocí Javy – kompletní průvodce](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Převést DOCX na Markdown pomocí Aspose.Words for Java – Uložit DOCX jako Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Uložit dokument jako DOCX – Převést Markdown do Wordu s Javou](/words/cs/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Jak uložit Markdown jako DOCX pomocí Javy – kompletní průvodce](/words/cs/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Převést DOCX na Markdown pomocí Aspose.Words for Java – Uložit DOCX jako Markdown](/words/cs/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)

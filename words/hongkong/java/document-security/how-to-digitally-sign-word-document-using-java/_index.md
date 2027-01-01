@@ -260,6 +260,6 @@ public class WordSigner {
 
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [偵測 Word 文件的數位簽章](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [存取與驗證 Word 文件中的簽章](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [在 Word 文件中簽署現有簽章行](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [偵測 Word 文件的數位簽章](/words/zh-hant/net/programming-with-fileformat/detect-document-signatures/)
+- [存取與驗證 Word 文件中的簽章](/words/zh-hant/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [在 Word 文件中簽署現有簽章行](/words/zh-hant/net/programming-with-digital-signatures/signing-existing-signature-line/)

@@ -248,6 +248,6 @@ All operations completed successfully.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.Words で docx ファイルのプレースホルダーを置換する方法](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [C# で Mail Merge と DOCX の PDF 変換を行う完全ガイド](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Aspose.Words for Java を使用して複数の DOCX ファイルをマージする方法](/words/english/java/document-merging/using-document-merging/)
+- [Aspose.Words で docx ファイルのプレースホルダーを置換する方法](/words/ja/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [C# で Mail Merge と DOCX の PDF 変換を行う完全ガイド](/words/ja/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Aspose.Words for Java を使用して複数の DOCX ファイルをマージする方法](/words/ja/java/document-merging/using-document-merging/)

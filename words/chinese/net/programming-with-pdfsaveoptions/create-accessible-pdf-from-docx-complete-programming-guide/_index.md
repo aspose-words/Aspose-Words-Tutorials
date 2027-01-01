@@ -266,6 +266,6 @@ Accessible PDF saved to: C:\MyFiles\Accessible.pdf
 
 以下教程涵盖与本指南密切相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [创建可访问的 PDF – PDF/UA 合规性逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [从 Word 创建可访问的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [使用 Aspose.Words 将 Word 保存为 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [创建可访问的 PDF – PDF/UA 合规性逐步指南](/words/zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [从 Word 创建可访问的 PDF – 完整指南](/words/zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [使用 Aspose.Words 将 Word 保存为 PDF – 完整 C# 指南](/words/zh/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

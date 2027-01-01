@@ -216,6 +216,6 @@ implementation 'com.aspose:aspose-words:24.9'
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Изменение интервала и отступов азиатского абзаца в документе Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Изменение интервала и отступов азиатского абзаца](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Изменение интервала и отступов азиатского абзаца](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Изменение интервала и отступов азиатского абзаца в документе Word](/words/ru/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Изменение интервала и отступов азиатского абзаца](/words/ru/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Изменение интервала и отступов азиатского абзаца](/words/ru/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

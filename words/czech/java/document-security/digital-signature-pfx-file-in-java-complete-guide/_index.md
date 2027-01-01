@@ -254,6 +254,6 @@ Nyní, když jste zvládli používání **digital signature pfx file** v Javě,
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Přidat digitální podpis do PDF pomocí Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
-- [Detekovat digitální podpis v dokumentu Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Aspose Words Java Správa digitálních podpisů](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Přidat digitální podpis do PDF pomocí Certificate Holder](/words/cs/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
+- [Detekovat digitální podpis v dokumentu Word](/words/cs/net/programming-with-fileformat/detect-document-signatures/)
+- [Aspose Words Java Správa digitálních podpisů](/words/cs/java/security-protection/aspose-words-java-digital-signature-management/)

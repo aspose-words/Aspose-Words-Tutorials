@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: C# का उपयोग करके Word में आकृति को छिपाना सीखें। यह गाइड यह भी दिखाता
   है कि कैसे आयताकार आकृति डालें और Aspose.Words के साथ Word दस्तावेज़ में आकृति डालें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -254,5 +254,5 @@ A: PDF में कन्वर्ट करते समय, छिपे ह�
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करेंगे।
 
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/hi/net/working-with-shapes/insert-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/hi/net/working-with-shapes/add-group-shape/)

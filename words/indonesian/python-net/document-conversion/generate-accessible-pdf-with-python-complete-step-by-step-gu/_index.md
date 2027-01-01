@@ -270,6 +270,6 @@ Selamat coding, dan nikmati membangun PDF yang dapat dibaca oleh semua orang!
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Optimalkan Bookmark PDF Menggunakan Aspose.Words untuk Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Manipulasi PDF Lanjutan dengan Aspose.Words untuk Python: Panduan Komprehensif](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Manipulasi PDF Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimalkan Bookmark PDF Menggunakan Aspose.Words untuk Python](/words/id/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Manipulasi PDF Lanjutan dengan Aspose.Words untuk Python: Panduan Komprehensif](/words/id/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Manipulasi PDF Aspose Words Python](/words/id/python-net/document-operations/aspose-words-python-pdf-manipulation/)

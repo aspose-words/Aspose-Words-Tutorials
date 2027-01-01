@@ -212,6 +212,6 @@ for file in pathlib.Path("batch_input").glob("*.docx"):
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Python で Aspose.Words を使用して docx を txt に変換する方法](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [docx を txt に変換し、Word の数式を LaTeX としてエクスポートする – 完全ガイド](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [docx を txt に変換 – Word をプレーンテキストとして保存する完全ガイド](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Python で Aspose.Words を使用して docx を txt に変換する方法](/words/ja/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [docx を txt に変換し、Word の数式を LaTeX としてエクスポートする – 完全ガイド](/words/ja/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [docx を txt に変換 – Word をプレーンテキストとして保存する完全ガイド](/words/ja/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

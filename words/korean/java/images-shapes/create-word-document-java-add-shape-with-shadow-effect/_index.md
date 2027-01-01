@@ -229,6 +229,6 @@ public class ShadowEffectDemo {
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [Word 문서 Java 생성 – 그림자 효과가 있는 직사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java로 PDF 문서 만들기 | Document Processing API](/words/english/java/)
-- [Aspose.Words Java: Word 문서 처리 종합 가이드](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Word 문서 Java 생성 – 그림자 효과가 있는 직사각형 도형 추가](/words/ko/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java로 PDF 문서 만들기 | Document Processing API](/words/ko/java/)
+- [Aspose.Words Java: Word 문서 처리 종합 가이드](/words/ko/java/document-operations/aspose-words-java-master-word-processing/)

@@ -191,6 +191,6 @@ Om du är nyfiken på andra diagramtyper – stapel, kolumn, linje – byt bara 
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [How to create column chart using Aspose.Words for Java](/words/sv/java/document-conversion-and-export/using-charts/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/sv/java/)
+- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/sv/java/document-conversion-and-export/using-watermarks-to-documents/)

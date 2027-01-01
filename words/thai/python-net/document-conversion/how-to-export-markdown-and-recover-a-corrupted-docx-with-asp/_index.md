@@ -274,6 +274,6 @@ doc.save("YOUR_DIRECTORY/shadowed.pdf", pdf_opts)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to Recover DOCX, Export to Markdown & PDF/UA – Complete Java Guide](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
-- [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [How to Recover DOCX, Export to Markdown & PDF/UA – Complete Java Guide](/words/th/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
+- [How to export markdown from a DOCX using Aspose.Words for Python](/words/th/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [How to save Word as PDF and convert DOCX to Markdown](/words/th/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

@@ -292,5 +292,5 @@ Viel Spaß beim Programmieren und genießen Sie die Einfachheit, Word‑Dateien 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Dokument mit Aspose.Words für Java als pdf speichert](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Word‑Dokumentstruktur nach PDF‑Dokument exportieren](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Wie man ein Dokument mit Aspose.Words für Java als pdf speichert](/words/de/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Word‑Dokumentstruktur nach PDF‑Dokument exportieren](/words/de/net/programming-with-pdfsaveoptions/export-document-structure/)

@@ -209,6 +209,6 @@ Diese Erweiterungen ermöglichen Ihnen den Aufbau anspruchsvoller Dokumentvorlag
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein leeres Word-Dokument erstellt und Formen in Java gruppiert](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Wie man Ellipsen‑ und Rechteckformen in einer GroupShape in einem Word‑Dokument mit Aspose.Words erstellt und einfügt](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Ein Word‑Dokument programmgesteuert erstellen, eine Form hinzufügen und ausblenden in Java mit Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Wie man ein leeres Word-Dokument erstellt und Formen in Java gruppiert](/words/de/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- Wie man Ellipsen‑ und Rechteckformen in einer GroupShape in einem Word‑Dokument mit Aspose.Words erstellt und einfügt
+- [Ein Word‑Dokument programmgesteuert erstellen, eine Form hinzufügen und ausblenden in Java mit Aspose.Words](/words/de/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

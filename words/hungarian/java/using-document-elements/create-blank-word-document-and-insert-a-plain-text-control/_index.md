@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Készítsen üres Word-dokumentumot C#-ban, és állítson be helyőrző szöveget,
   majd mentse a dokumentumot docx formátumban. Tanulja meg, hogyan szúrjon be egyszerű
   szövegvezérlőt és adjon hozzá helyőrző nevet.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -232,6 +232,6 @@ Nyugodtan kísérletezz más vezérlőtípusokkal, kombinálj több placeholder�
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szövegbevitelű űrlapmező beszúrása Word dokumentumba](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Word dokumentum létrehozása táblázattal az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/build-table/)
-- [Word dokumentum fejléccel és lábléccel az Aspose.Words használatával](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Szövegbevitelű űrlapmező beszúrása Word dokumentumba](/words/hu/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Word dokumentum létrehozása táblázattal az Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/build-table/)
+- [Word dokumentum fejléccel és lábléccel az Aspose.Words használatával](/words/hu/net/header-footer-formatting/create-header-footer/)

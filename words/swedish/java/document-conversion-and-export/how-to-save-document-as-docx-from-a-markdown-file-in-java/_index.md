@@ -202,6 +202,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sparar Markdown som DOCX med Java – komplett guide](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Hur man sparar Markdown som DOCX med Aspose.Words för Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-- [Hur man konverterar docx till markdown med Aspose.Words för Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Hur man sparar Markdown som DOCX med Java – komplett guide](/words/sv/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Hur man sparar Markdown som DOCX med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [Hur man konverterar docx till markdown med Aspose.Words för Java](/words/sv/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)

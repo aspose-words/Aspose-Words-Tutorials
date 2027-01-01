@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Crea un documento Word en blanco y aprende cómo insertar un gráfico de
   radar en un archivo Word usando DocumentBuilder – guía paso a paso.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -263,6 +263,6 @@ Siéntete libre de experimentar con el código, ajustar dimensiones o reemplazar
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Crear gráfico de dispersión en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Insertar un gráfico de burbujas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/es/net/working-with-charts/insert-column-chart/)
+- [Crear gráfico de dispersión en Word usando Aspose.Words para .NET](/words/es/net/working-with-charts/insert-scatter-chart/)
+- [Insertar un gráfico de burbujas en Word usando Aspose.Words para .NET](/words/es/net/working-with-charts/insert-bubble-chart/)

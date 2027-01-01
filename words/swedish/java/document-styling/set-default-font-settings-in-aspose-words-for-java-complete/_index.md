@@ -223,6 +223,6 @@ Har du frågor eller ett knepigt teckensnittssubstitutionsscenario? Lämna en ko
 
 ## Relaterade handledningar
 
-- [Ställ in teckensnittets reservinställningar](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Ställ in teckensnittets reservinställningar](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Ställ in teckensnittets reservinställningar](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Ställ in teckensnittets reservinställningar](/words/sv/net/working-with-fonts/set-font-fallback-settings/)
+- [Ställ in teckensnittets reservinställningar](/words/sv/net/working-with-fonts/set-font-fallback-settings/)
+- [Ställ in teckensnittets reservinställningar](/words/sv/net/working-with-fonts/set-font-fallback-settings/)

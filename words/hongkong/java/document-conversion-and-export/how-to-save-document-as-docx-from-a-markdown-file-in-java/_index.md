@@ -202,6 +202,6 @@ Stream.of(markdownDir.listFiles((d, name) -> name.endsWith(".md")))
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Java 將 Markdown 另存為 DOCX – 完整指南](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [如何使用 Aspose.Words for Java 將 Markdown 另存為 DOCX](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-- [如何使用 Aspose.Words for Java 將 docx 轉換為 markdown](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [如何使用 Java 將 Markdown 另存為 DOCX – 完整指南](/words/zh-hant/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [如何使用 Aspose.Words for Java 將 Markdown 另存為 DOCX](/words/zh-hant/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [如何使用 Aspose.Words for Java 將 docx 轉換為 markdown](/words/zh-hant/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)

@@ -170,5 +170,5 @@ A: Eine temporäre Lizenz ist für die Evaluierung ausreichend, aber für den Pr
 ## Verwandte Tutorials
 
 - [Aspose Words Java PDF Lesezeichen‑Outline‑Levels](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Leeres Word‑Dokument in Java mit Aspose Words erstellen](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Leeres Word‑Dokument in Java mit Aspose Words erstellen
 - [Hyperlinks aus Word Java extrahieren – Meistern der Hyperlink‑Verwaltung mit Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

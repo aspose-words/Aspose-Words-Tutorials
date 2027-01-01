@@ -251,4 +251,4 @@ Haben Sie Fragen zu Randfällen, Lizenzierung oder Performance bei riesigen Doku
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/de/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

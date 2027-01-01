@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Dowiedz się, jak ukryć kształt w programie Word przy użyciu C#. Ten przewodnik
   pokazuje również, jak wstawić prostokątny kształt oraz wstawić kształt do dokumentu
   Word przy użyciu Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -255,5 +255,5 @@ Następnie odkryj powiązane tematy, takie jak **aktualizacja właściwości ksz
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/pl/net/working-with-shapes/insert-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/pl/net/working-with-shapes/add-group-shape/)

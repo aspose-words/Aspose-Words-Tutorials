@@ -198,6 +198,6 @@ md_opts.office_math_export_mode = aw.saving.OfficeMathExportMode.IMAGE  # Altern
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [LaTeX を Word からエクスポートする方法: DOCX を Markdown に変換し PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [C# で Word を PDF に保存 – Shape Export 付き DOCX から PDF への完全ガイド](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Word から LaTeX をエクスポートし DOCX を Markdown に変換する方法](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
+- [LaTeX を Word からエクスポートする方法: DOCX を Markdown に変換し PDF として保存](/words/ja/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [C# で Word を PDF に保存 – Shape Export 付き DOCX から PDF への完全ガイド](/words/ja/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Word から LaTeX をエクスポートし DOCX を Markdown に変換する方法](/words/ja/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)

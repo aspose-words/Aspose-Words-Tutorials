@@ -197,5 +197,5 @@ Bu kılavuzu faydalı bulduysanız, beğenin, ekip arkadaşlarınızla paylaşı
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for Java ile Word'u PDF'e Dönüştür](/words/english/java/document-converting/)
-- [Aspose.Words ile docx'i pdf olarak kaydet – Tam C# Kılavuzu](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words for Java ile Word'u PDF'e Dönüştür](/words/tr/java/document-converting/)
+- [Aspose.Words ile docx'i pdf olarak kaydet – Tam C# Kılavuzu](/words/tr/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

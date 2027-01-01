@@ -238,6 +238,6 @@ Ahora sabes **cómo agregar etiquetas de datos** a un gráfico de Word usando C#
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos de implementación en tus propios proyectos.
 
-- [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
-- [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-- [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
+- [Customize Chart Data Label](/words/es/net/programming-with-charts/chart-data-label/)
+- [Set Default Options For Data Labels In A Chart](/words/es/net/programming-with-charts/default-options-for-data-labels/)
+- [Customize A Single Chart Data Point In A Chart](/words/es/net/programming-with-charts/single-chart-data-point/)

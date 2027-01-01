@@ -284,6 +284,6 @@ Nyní víte, jak **nastavit pozici tlačítka** ve Word dokumentu pomocí Javy, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Přidání pole Combo Box do Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Jak načíst Word dokumenty pomocí Aspose.Words Java: komplexní průvodce](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Přidání pole Combo Box do Word dokumentu pomocí Aspose.Words pro .NET](/words/cs/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Jak načíst Word dokumenty pomocí Aspose.Words Java: komplexní průvodce](/words/cs/java/document-operations/aspose-words-java-master-word-processing/)

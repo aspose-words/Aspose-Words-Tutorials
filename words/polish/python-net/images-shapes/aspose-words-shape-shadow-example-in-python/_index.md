@@ -227,6 +227,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodaj cień do kształtu w Pythonie – Kompletny samouczek Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Jak ustawić cień na kształcie w Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [Jak zapisać PNG i dodać cień do kształtu przy użyciu Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [Dodaj cień do kształtu w Pythonie – Kompletny samouczek Aspose.Words](/words/pl/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Jak ustawić cień na kształcie w Aspose.Words for Python](/words/pl/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [Jak zapisać PNG i dodać cień do kształtu przy użyciu Aspose.Words](/words/pl/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)

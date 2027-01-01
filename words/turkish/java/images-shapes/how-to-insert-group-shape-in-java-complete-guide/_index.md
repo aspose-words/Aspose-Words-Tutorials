@@ -222,6 +222,6 @@ doc.save("GroupShapeDemo.pdf", SaveFormat.PDF);
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alıyor. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içeriyor; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/tr/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

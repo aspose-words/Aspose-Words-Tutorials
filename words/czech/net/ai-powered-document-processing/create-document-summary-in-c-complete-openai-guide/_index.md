@@ -297,6 +297,6 @@ V `SummaryOutput` najdete:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit dokument jako TXT – Kompletní C# průvodce převodem DOCX na prostý text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Uložit dokument jako Txt – Export matematických rovnic Word do LaTeXu v C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Vytvořit nový Word dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Uložit dokument jako TXT – Kompletní C# průvodce převodem DOCX na prostý text](/words/cs/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Uložit dokument jako Txt – Export matematických rovnic Word do LaTeXu v C#](/words/cs/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Vytvořit nový Word dokument](/words/cs/net/add-content-using-documentbuilder/create-new-document/)

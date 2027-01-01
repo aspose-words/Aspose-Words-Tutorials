@@ -207,6 +207,6 @@ Experiment with the values, combine them with other formatting options, and you�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đặt tùy chọn trong Aspose.Words cho Java – hướng dẫn đầy đủ](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Cách đặt LoadOptions trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Thay đổi khoảng cách và thụt lề đoạn văn châu Á trong tài liệu Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Cách đặt tùy chọn trong Aspose.Words cho Java – hướng dẫn đầy đủ](/words/vi/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Cách đặt LoadOptions trong Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/using-load-options/)
+- [Thay đổi khoảng cách và thụt lề đoạn văn châu Á trong tài liệu Word](/words/vi/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

@@ -309,5 +309,5 @@ Lycka till med kodandet, och njut av enkelheten att omvandla Word‑filer till P
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Export Word Document Structure to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [How to save document as pdf with Aspose.Words for Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Export Word Document Structure to PDF Document](/words/sv/net/programming-with-pdfsaveoptions/export-document-structure/)

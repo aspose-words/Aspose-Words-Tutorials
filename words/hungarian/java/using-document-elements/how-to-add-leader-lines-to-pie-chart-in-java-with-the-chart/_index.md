@@ -202,6 +202,6 @@ Nyugodtan kísérletezz különböző szelet indexekkel, színekkel és vezető 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Add Date Time Values To Axis Of A Chart](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Add Date Time Values To Axis Of A Chart](/words/hu/net/programming-with-charts/date-time-values-to-axis/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/hu/net/working-with-charts/insert-column-chart/)

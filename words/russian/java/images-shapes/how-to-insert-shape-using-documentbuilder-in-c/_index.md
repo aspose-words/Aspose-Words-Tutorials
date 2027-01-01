@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Вставка фигуры с помощью DocumentBuilder в C# для создания сгруппированных
   фигур в файле DOCX. Следуйте этому пошаговому руководству Aspose.Words с полным
   кодом.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -251,6 +251,6 @@ Aspose.Words поддерживает множество значений `Shape
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как вставить фигуру и сгруппировать несколько фигур с помощью Aspose.Words DocumentBuilder в C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Создание групповой фигуры в документе Word с использованием Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Вставка содержимого с помощью DocumentBuilder в Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [Как вставить фигуру и сгруппировать несколько фигур с помощью Aspose.Words DocumentBuilder в C#](/words/ru/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Создание групповой фигуры в документе Word с использованием Aspose.Words for .NET](/words/ru/net/working-with-shapes/add-group-shape/)
+- [Вставка содержимого с помощью DocumentBuilder в Aspose.Words for .NET](/words/ru/net/add-content-using-document-builder/)

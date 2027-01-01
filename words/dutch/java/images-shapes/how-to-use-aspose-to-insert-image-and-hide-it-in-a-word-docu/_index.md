@@ -208,6 +208,6 @@ Het verkennen van deze variaties stelt je in staat om geavanceerde document‑wo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe afbeelding in te voegen in docx en afbeelding te verbergen in Word met Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Word‑document maken met een verborgen afbeelding in Java met Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Afbeelding verbergen in Word – stap‑voor‑stap Java‑gids met Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Hoe afbeelding in te voegen in docx en afbeelding te verbergen in Word met Java](/words/nl/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Word‑document maken met een verborgen afbeelding in Java met Aspose.Words](/words/nl/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Afbeelding verbergen in Word – stap‑voor‑stap Java‑gids met Aspose](/words/nl/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

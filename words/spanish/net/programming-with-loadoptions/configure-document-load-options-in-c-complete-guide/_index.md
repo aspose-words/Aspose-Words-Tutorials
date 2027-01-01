@@ -261,6 +261,6 @@ Ahora sabes cómo **configurar opciones de carga de documentos** en C# para capt
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Domina las opciones de carga de Markdown de Aspose.Words en Python para un procesamiento de documentos mejorado](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Optimizar la carga de documentos con opciones HTML, RTF y TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Uso de opciones y configuraciones de documento en Aspose.Words para Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Domina las opciones de carga de Markdown de Aspose.Words en Python para un procesamiento de documentos mejorado](/words/es/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Optimizar la carga de documentos con opciones HTML, RTF y TXT](/words/es/java/word-processing/optimizing-document-loading-options/)
+- [Uso de opciones y configuraciones de documento en Aspose.Words para Java](/words/es/java/document-manipulation/using-document-options-and-settings/)

@@ -247,6 +247,6 @@ DPI'yi, klasör düzenini değiştirmekten veya Base64 gömmeye geçmekten çeki
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [DOCX'i markdown'a dönüştür – Matematik Denklemlerini LaTeX'e Aktar Aspose.Words ile](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [DOCX Dönüştürürken Markdown'a Resim Gömme](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Word'den LaTeX Aktarma: DOCX'i Markdown'a Dönüştür & PDF Olarak Kaydet](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [DOCX'i markdown'a dönüştür – Matematik Denklemlerini LaTeX'e Aktar Aspose.Words ile](/words/tr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [DOCX Dönüştürürken Markdown'a Resim Gömme](/words/tr/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Word'den LaTeX Aktarma: DOCX'i Markdown'a Dönüştür & PDF Olarak Kaydet](/words/tr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

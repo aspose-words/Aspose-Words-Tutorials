@@ -281,6 +281,6 @@ Vous avez un fichier récalcitrant qui refuse toujours de s’ouvrir ? Laissez
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Récupérer DOCX corrompu – Ouvrir & charger le document Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Récupérer DOCX corrompu & convertir Word en Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Comment récupérer docx – définir le mode de récupération & ouvrir des fichiers Word corrompus](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Récupérer DOCX corrompu – Ouvrir & charger le document Word](/words/fr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Récupérer DOCX corrompu & convertir Word en Markdown](/words/fr/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Comment récupérer docx – définir le mode de récupération & ouvrir des fichiers Word corrompus](/words/fr/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

@@ -228,5 +228,5 @@ Viel Spaß beim Programmieren!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Warnungen zur Schriftart‑Ersetzung protokollieren – Vollständige Aspose.Words‑Anleitung](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
-- [Laden mit Kodierung in Word‑Dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Warnungen zur Schriftart‑Ersetzung protokollieren – Vollständige Aspose.Words‑Anleitung](/words/de/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
+- [Laden mit Kodierung in Word‑Dokument](/words/de/net/programming-with-loadoptions/load-with-encoding/)

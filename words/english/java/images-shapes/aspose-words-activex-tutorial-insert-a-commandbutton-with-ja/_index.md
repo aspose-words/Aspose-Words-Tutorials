@@ -221,6 +221,6 @@ From here you can explore additional control types, automate VBA macro injection
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Convert Word to RTF with Aspose.Words for Java Tutorial](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
+- [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/java/using-document-elements/using-ole-objects-and-activex/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Convert Word to RTF with Aspose.Words for Java Tutorial](/words/java/document-loading-and-saving/saving-documents-as-rtf-format/)

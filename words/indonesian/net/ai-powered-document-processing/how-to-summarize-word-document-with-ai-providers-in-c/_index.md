@@ -230,4 +230,4 @@ Selamat coding, dan nikmati kekuatan summarization dokumen berbasis AI!
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat dokumen word kosong dengan Aspose.Words – Panduan Langkah‑per‑Langkah](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Buat dokumen word kosong dengan Aspose.Words – Panduan Langkah‑per‑Langkah](/words/id/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

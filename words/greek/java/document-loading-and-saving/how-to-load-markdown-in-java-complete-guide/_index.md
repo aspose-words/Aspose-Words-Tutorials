@@ -286,6 +286,6 @@ Text : Item 2
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown με Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown με Aspose.Words for Java](/words/el/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown Aspose Words Java](/words/el/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown Aspose Words Java](/words/el/java/document-operations/master-markdown-load-options-aspose-words-java/)

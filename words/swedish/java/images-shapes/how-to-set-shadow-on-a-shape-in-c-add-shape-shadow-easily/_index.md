@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Hur du snabbt sätter skugga på en form. Lär dig hur du lägger till skugga
   på en form, ställer in skuggfärgen och anpassar formens skugga med Aspose.Words
   för .NET.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

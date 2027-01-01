@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Πώς να μετονομάζετε τις εικόνες κατά τη μετατροπή DOCX σε markdown. Μάθετε
   πώς να αλλάζετε τα ονόματα των εικόνων και να αποθηκεύετε το Word ως markdown με
   προσαρμοσμένα ονόματα αρχείων εικόνας.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown
@@ -228,4 +228,4 @@ new_name = f"{hash}{ext}"
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [save docx as markdown – Full C# Guide with Image Extraction](/words/el/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)

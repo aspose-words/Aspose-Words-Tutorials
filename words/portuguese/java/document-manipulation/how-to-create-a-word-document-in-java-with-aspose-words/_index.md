@@ -240,6 +240,6 @@ Ao dominar esses blocos de construção, você pode automatizar praticamente qua
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Optimize Document to Text Conversion with Aspose.Words Java: Mastering Efficiency and Performance](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
-- [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/pt/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Optimize Document to Text Conversion with Aspose.Words Java: Mastering Efficiency and Performance](/words/pt/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
+- [Insert Text Input Form Field In Word Document](/words/pt/net/add-content-using-documentbuilder/insert-text-input-form-field/)

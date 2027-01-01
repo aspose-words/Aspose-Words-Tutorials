@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: ActiveX를 사용하여 문서에 명령 버튼을 삽입합니다. 몇 단계만에 인터랙티브 버튼을 추가하고, 버튼 텍스트를 설정하며,
   ActiveX 컨트롤을 추가하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -191,6 +191,6 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Word에서 ActiveX 버튼 삽입 방법 – 버튼 캡션 설정](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [Java로 Word 문서에서 버튼 위치 설정](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [빈 Word 문서를 만들고 ActiveX 버튼 추가 (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Word에서 ActiveX 버튼 삽입 방법 – 버튼 캡션 설정](/words/ko/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Java로 Word 문서에서 버튼 위치 설정](/words/ko/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [빈 Word 문서를 만들고 ActiveX 버튼 추가 (Java)](/words/ko/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

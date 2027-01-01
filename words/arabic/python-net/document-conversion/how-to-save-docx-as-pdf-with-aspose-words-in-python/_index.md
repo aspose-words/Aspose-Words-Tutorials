@@ -203,6 +203,6 @@ print(f"PDF page count: {pdf_doc.page_count}")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Save docx as pdf with Aspose.Words – Complete Java Guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Save docx as pdf with Aspose.Words – Complete Java Guide](/words/ar/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/ar/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [How to save document as pdf with Aspose.Words for Java](/words/ar/java/document-loading-and-saving/saving-documents-as-pdf/)

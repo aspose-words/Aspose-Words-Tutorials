@@ -237,5 +237,5 @@ Loaded font sources:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [ضبط مجلدات الخطوط النظامية والمخصصة](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [كيفية اكتشاف الخطوط في Aspose.Words – معالجة التحذيرات والإعدادات](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [ضبط مجلدات الخطوط النظامية والمخصصة](/words/ar/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [كيفية اكتشاف الخطوط في Aspose.Words – معالجة التحذيرات والإعدادات](/words/ar/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

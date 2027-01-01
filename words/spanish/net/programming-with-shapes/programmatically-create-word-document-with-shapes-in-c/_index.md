@@ -166,5 +166,5 @@ Al abrir `GroupShape.docx` en Microsoft Word, verás un rectángulo y una elipse
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Crear documento Word – Insertar forma rectangular y sombra en C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
-- [Crear documento Word programáticamente y agrupar formas en C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
+- [Crear documento Word programáticamente y agrupar formas en C#](/words/es/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Crear programáticamente un documento Word con una forma grupal](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)

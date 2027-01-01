@@ -230,6 +230,6 @@ Rendered HTML snippet:
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как загрузить markdown‑документ в Java с пользовательскими параметрами импорта](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [Как прочитать и загрузить файл Markdown в Java с Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Как загрузить Markdown в Java – Полное руководство](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Как загрузить markdown‑документ в Java с пользовательскими параметрами импорта](/words/ru/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [Как прочитать и загрузить файл Markdown в Java с Aspose.Words](/words/ru/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Как загрузить Markdown в Java – Полное руководство](/words/ru/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

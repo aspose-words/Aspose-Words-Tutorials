@@ -163,6 +163,6 @@ Sonra, **hasar görmüş belgelerden metin çıkarma**, **kurtarılan DOCX'i PDF
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Bozuk Word belgesini kurtarma ve kurtarılan Word dosyasını Aspose.Words ile kaydetme](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [Bozuk DOCX'i kurtar ve Aspose.Words (Python) ile PDF'ye dönüştür](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [Bozuk DOCX'i Kurtarma – Aspose.Words for Python Kullanarak Tam Kılavuz](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Bozuk Word belgesini kurtarma ve kurtarılan Word dosyasını Aspose.Words ile kaydetme](/words/tr/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [Bozuk DOCX'i kurtar ve Aspose.Words (Python) ile PDF'ye dönüştür](/words/tr/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Bozuk DOCX'i Kurtarma – Aspose.Words for Python Kullanarak Tam Kılavuz](/words/tr/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Learn how to convert docx to markdown, export images to a sub‑folder
   and save the result using Aspose.Words for .NET. Step‑by‑step guide with best‑practice
   tips.
-draft: false
 images:
 - /java/document-conversion-and-export/create-markdown-from-document-export-and-save-images/og-image.png
 keywords:

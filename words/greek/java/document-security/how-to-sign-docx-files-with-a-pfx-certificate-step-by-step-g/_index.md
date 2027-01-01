@@ -243,6 +243,6 @@ Both signatures created successfully.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Sign Document](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/el/net/programming-with-digital-signatures/sign-document/)
+- [Sign Document](/words/el/net/programming-with-digital-signatures/sign-document/)
+- [Sign Document](/words/el/net/programming-with-digital-signatures/sign-document/)

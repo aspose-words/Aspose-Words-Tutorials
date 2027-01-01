@@ -172,5 +172,5 @@ A: Dočasná licence stačí pro hodnocení, ale pro produkční nasazení je vy
 ## Související tutoriály
 
 - [Aspose Words Java PDF úrovně obrysů záložek](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Vytvořit prázdný dokument Word v Javě s Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Vytvořit prázdný dokument Word v Javě s Aspose Words
 - [extrahovat hypertextové odkazy word java – Mistrovství správy hypertextových odkazů s Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

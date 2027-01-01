@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Aprende cómo crear un documento de Word en blanco e insertar un control
   de contenido de texto sin formato (SDT) con un marcador de posición usando C#. Incluye
   código paso a paso.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -187,6 +187,6 @@ Este tutorial te guió a través de la creación de un **documento Word en blanc
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear nuevo documento Word e insertar control de contenido en C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Crear documento Word programáticamente – agregar control de contenido y marcador de posición](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [Cómo agregar control de contenido y crear documento Word con Aspose – Completo](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Crear nuevo documento Word e insertar control de contenido en C#](/words/es/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Crear documento Word programáticamente – agregar control de contenido y marcador de posición](/words/es/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Cómo agregar control de contenido y crear documento Word con Aspose – Completo](/words/es/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

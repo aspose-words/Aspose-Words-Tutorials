@@ -175,6 +175,6 @@ Bu deseni, gösterge panoları, finansal raporlar veya programatik grafik gerekt
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word'de Aspose.Words for .NET kullanarak Satır Grafiği Oluşturma](/words/english/net/working-with-charts/create-chart-using-shape/)
-- [Word Belgesine Sütun Grafiği Ekleme](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Word Belgesine Alan Grafiği Ekleme | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Word'de Aspose.Words for .NET kullanarak Satır Grafiği Oluşturma](/words/tr/net/working-with-charts/create-chart-using-shape/)
+- [Word Belgesine Sütun Grafiği Ekleme](/words/tr/net/programming-with-charts/insert-column-chart/)
+- [Word Belgesine Alan Grafiği Ekleme | Aspose.Words for .NET](/words/tr/net/working-with-charts/insert-area-chart/)

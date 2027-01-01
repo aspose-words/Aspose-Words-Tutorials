@@ -238,4 +238,4 @@ Wypróbuj, dostosuj opcje i pozwól bibliotece wykonać ciężką pracę. Szczę
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/pl/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

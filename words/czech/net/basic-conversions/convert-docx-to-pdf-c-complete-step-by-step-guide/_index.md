@@ -290,5 +290,5 @@ Vyzkoušejte to ve svém projektu, dolaďte `PdfSaveOptions` podle svých požad
 
 ## Související tutoriály
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Convert Word File to PDF](/words/cs/net/basic-conversions/docx-to-pdf/)
+- [Export Word Document Header Footer Bookmarks to PDF Document](/words/cs/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

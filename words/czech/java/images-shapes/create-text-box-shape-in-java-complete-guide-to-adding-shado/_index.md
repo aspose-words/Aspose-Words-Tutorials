@@ -274,4 +274,4 @@ Právě jsme prošli kompletním příkladem od začátku do konce, který vám 
 
 ## Co byste se měli učit dál?
 
-- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: 学习如何使用 C# 在 Word 中对形状进行分组。本指南展示了如何插入矩形形状、将多个形状分组以及以编程方式创建空白 Word 文件。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -279,5 +279,5 @@ static Document CreateBlankWordFile()
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/zh/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/zh/net/working-with-shapes/insert-shape/)

@@ -240,6 +240,6 @@ Buradan itibaren çözümü, şablona resim, tablo veya koşullu mantık ekleyer
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Words Kullanarak Word Belgelerine İçerik Ekleme ve Ön Ekleme](/words/english/net/document-sections/append-section-content/)
-- [Aspose.Words for Java ile Birden Fazla Word Dosyasını Birleştirme](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [Aspose.Words for .NET ile Word Belgelerinde Satır Biçimlendirme Uygulama](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [Aspose.Words Kullanarak Word Belgelerine İçerik Ekleme ve Ön Ekleme](/words/tr/net/document-sections/append-section-content/)
+- [Aspose.Words for Java ile Birden Fazla Word Dosyasını Birleştirme](/words/tr/java/document-manipulation/cloning-and-combining-documents/)
+- [Aspose.Words for .NET ile Word Belgelerinde Satır Biçimlendirme Uygulama](/words/tr/net/working-with-table-styles-and-formatting/apply-row-formatting/)

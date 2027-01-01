@@ -220,6 +220,6 @@ Chúc bạn lập trình vui vẻ và tận hưởng sự linh hoạt mà việc
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh cùng các giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/vi/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [How to hide shape in a Word document using Java](/words/vi/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- Create a blank .docx Word document and add a hidden rectangle shape with Aspose.Words

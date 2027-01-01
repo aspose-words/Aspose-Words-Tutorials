@@ -220,6 +220,6 @@ Aspose.Words يبث الإخراج، لكن يمكنك تمكين `txtOptions.se
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء ملف نص عادي باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [تحويل docx إلى markdown – تصدير معادلات رياضية إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظه كـ PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [كيفية إنشاء ملف نص عادي باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [تحويل docx إلى markdown – تصدير معادلات رياضية إلى LaTeX باستخدام Aspose.Words](/words/ar/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظه كـ PDF](/words/ar/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

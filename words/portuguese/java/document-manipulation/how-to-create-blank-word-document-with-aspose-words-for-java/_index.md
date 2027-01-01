@@ -209,6 +209,6 @@ Sinta‑se à vontade para experimentar o código, ajustar o espaço reservado o
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/pt/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to create plain text file with Aspose.Words for Java](/words/pt/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/pt/java/document-conversion-and-export/)

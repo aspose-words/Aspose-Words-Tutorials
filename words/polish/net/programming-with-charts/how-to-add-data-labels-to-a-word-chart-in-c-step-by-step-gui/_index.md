@@ -238,6 +238,6 @@ Gotowy na dalsze eksperymenty? Spróbuj dodać wiele serii, zastosować formatow
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
-- [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-- [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
+- [Customize Chart Data Label](/words/pl/net/programming-with-charts/chart-data-label/)
+- [Set Default Options For Data Labels In A Chart](/words/pl/net/programming-with-charts/default-options-for-data-labels/)
+- [Customize A Single Chart Data Point In A Chart](/words/pl/net/programming-with-charts/single-chart-data-point/)

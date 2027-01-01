@@ -216,5 +216,5 @@ Te rozszerzenia pozwalają zbudować w pełni funkcjonalny pipeline stylizacji d
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz dokument Word w Java – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Jak zapisać Markdown z Word – Kompletny przewodnik w Pythonie](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Utwórz dokument Word w Java – Dodaj prostokątny kształt z efektem cienia](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak zapisać Markdown z Word – Kompletny przewodnik w Pythonie](/words/pl/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

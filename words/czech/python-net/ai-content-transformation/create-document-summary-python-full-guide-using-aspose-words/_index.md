@@ -305,6 +305,6 @@ Další kroky, které můžete prozkoumat
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Mistrovství možností načítání Markdown v Aspose.Words v Pythonu pro vylepšené zpracování dokumentů](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Jak spravovat proměnné dokumentu s Aspose.Words v Pythonu: Kompletní průvodce](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [Odemkněte sílu automatizace dokumentů: Vytváření bezpečných a souladných DOCX souborů s Aspose.Words v Pythonu](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Mistrovství možností načítání Markdown v Aspose.Words v Pythonu pro vylepšené zpracování dokumentů](/words/cs/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Jak spravovat proměnné dokumentu s Aspose.Words v Pythonu: Kompletní průvodce](/words/cs/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Odemkněte sílu automatizace dokumentů: Vytváření bezpečných a souladných DOCX souborů s Aspose.Words v Pythonu](/words/cs/python-net/security-protection/aspose-words-python-docx-security/)

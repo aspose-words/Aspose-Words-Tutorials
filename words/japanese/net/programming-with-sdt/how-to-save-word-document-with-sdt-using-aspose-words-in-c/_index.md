@@ -273,5 +273,5 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/ja/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/ja/net/add-content-using-document-builder/insert-inline-image/)

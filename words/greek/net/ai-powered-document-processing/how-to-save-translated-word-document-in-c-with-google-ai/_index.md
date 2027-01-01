@@ -274,6 +274,6 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to save Word document with SDT using Aspose.Words in C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [How to save Word document with SDT using Aspose.Words in C#](/words/el/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/el/net/working-with-headers-and-footers/insert-header-date/)
+- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/el/net/working-with-watermark/add-text-watermark/)

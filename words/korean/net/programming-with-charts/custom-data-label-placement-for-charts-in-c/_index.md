@@ -209,6 +209,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [차트 데이터 레이블 사용자 정의](/words/english/net/programming-with-charts/chart-data-label/)
-- [차트 데이터 레이블 숫자 서식 지정](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [차트 데이터 레이블](/words/german/net/programming-with-charts/chart-data-label/)
+- [차트 데이터 레이블 사용자 정의](/words/ko/net/programming-with-charts/chart-data-label/)
+- [차트 데이터 레이블 숫자 서식 지정](/words/ko/net/programming-with-charts/format-number-of-data-label/)
+- [차트 데이터 레이블](/words/ko/net/programming-with-charts/chart-data-label/)

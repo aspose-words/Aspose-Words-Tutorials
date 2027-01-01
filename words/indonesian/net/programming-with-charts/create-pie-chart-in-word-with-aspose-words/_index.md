@@ -260,6 +260,6 @@ Dari sini Anda dapat mengeksplorasi:
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to create pie chart in a Word document with Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [Create pie chart Word document with Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [How to add a pie chart to a Word document using Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [How to create pie chart in a Word document with Aspose.Words](/words/id/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [Create pie chart Word document with Aspose.Words](/words/id/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [How to add a pie chart to a Word document using Java](/words/id/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

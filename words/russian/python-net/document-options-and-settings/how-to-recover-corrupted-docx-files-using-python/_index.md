@@ -229,6 +229,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Включить режим восстановления для восстановления повреждённого документа Word](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
-- [Как восстановить файлы DOCX в Python – загрузка документа с восстановлением с помощью Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
-- [Восстановление повреждённого DOCX и конвертация в PDF с Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Включить режим восстановления для восстановления повреждённого документа Word](/words/ru/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
+- [Как восстановить файлы DOCX в Python – загрузка документа с восстановлением с помощью Aspose.Words](/words/ru/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
+- [Восстановление повреждённого DOCX и конвертация в PDF с Aspose.Words (Python)](/words/ru/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

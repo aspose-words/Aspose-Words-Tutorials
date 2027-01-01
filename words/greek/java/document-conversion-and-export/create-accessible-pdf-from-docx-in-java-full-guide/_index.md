@@ -272,5 +272,5 @@ A: Όταν ορίζεται `PdfCompliance.PDF_UA_2`, το Aspose.Words δημ�
 ## Σχετικές οδηγίες
 
 - [Αποθήκευση Docx ως Pdf με Aspose Words Πλήρης Οδηγός Java](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Εξαγωγή Docx σε Pdf Πλήρης Οδηγός Δημιουργίας Προσβάσιμου Pdf](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Εξαγωγή Docx σε Pdf Πλήρης Οδηγός Δημιουργίας Προσβάσιμου Pdf
 - [Μετατροπή Docx σε Pdf σε Java Οδηγός Βήμα προς Βήμα](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)

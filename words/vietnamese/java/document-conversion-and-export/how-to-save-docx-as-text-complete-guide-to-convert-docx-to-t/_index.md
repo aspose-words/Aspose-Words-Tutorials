@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Học cách lưu tệp docx dưới dạng văn bản thuần, chuyển docx sang txt và
   xuất công thức toán sang LaTeX. Bao gồm mã C# chi tiết từng bước để trích xuất văn
   bản từ docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

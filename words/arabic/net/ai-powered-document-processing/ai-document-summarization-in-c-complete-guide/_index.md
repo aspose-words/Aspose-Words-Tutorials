@@ -245,6 +245,6 @@ namespace DocumentSummarizerDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [نطاقات الحصول على النص في مستند Word](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [حفظ المستند كملف TXT – دليل C# كامل لتحويل DOCX إلى نص عادي](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [التحميل مع الترميز في مستند Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [نطاقات الحصول على النص في مستند Word](/words/ar/net/programming-with-ranges/ranges-get-text/)
+- [حفظ المستند كملف TXT – دليل C# كامل لتحويل DOCX إلى نص عادي](/words/ar/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [التحميل مع الترميز في مستند Word](/words/ar/net/programming-with-loadoptions/load-with-encoding/)

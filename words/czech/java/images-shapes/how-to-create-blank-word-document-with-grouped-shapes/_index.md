@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Naučte se, jak vytvořit prázdný dokument Word, vložit obdélníkový tvar
   a seskupit více tvarů pomocí C#. Postupujte podle tohoto průvodce krok za krokem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -207,5 +207,5 @@ Experimentujte s různými vlastnostmi tvarů, hierarchiemi skupin a formáty ex
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vkládání tvarů do dokumentů Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Vytvoření skupinového tvaru v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Vkládání tvarů do dokumentů Word pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/insert-shape/)
+- [Vytvoření skupinového tvaru v dokumentu Word pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/add-group-shape/)

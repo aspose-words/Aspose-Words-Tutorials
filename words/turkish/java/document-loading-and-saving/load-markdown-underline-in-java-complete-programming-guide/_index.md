@@ -202,5 +202,5 @@ Sonra, **tablolar için markdown biçimlendirmesini koruma**, **Markdown'ı PDF'
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaştırmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Java ile Markdown Yükleme Seçeneklerini Ustalaştırın](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Aspose Words Java ile Markdown Yükleme Seçeneklerini Ustalaştırın](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose.Words for Java ile Markdown Yükleme Seçeneklerini Ustalaştırın](/words/tr/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose Words Java ile Markdown Yükleme Seçeneklerini Ustalaştırın](/words/tr/java/document-operations/master-markdown-load-options-aspose-words-java/)

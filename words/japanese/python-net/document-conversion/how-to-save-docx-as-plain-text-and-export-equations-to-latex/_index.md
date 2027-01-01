@@ -221,6 +221,6 @@ python convert_docx_to_txt.py ./sample/input.docx ./sample/output.txt
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Words for Java API を使用して docx を txt に変換・保存 – Word の数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
+- [Aspose.Words for Java API を使用して docx を txt に変換・保存 – Word の数式を LaTeX にエクスポート](/words/ja/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [save docx as txt – C# で Word の数式を LaTeX にエクスポート](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
-- [Aspose.Words を使用して LaTeX 数式付きで docx を txt に保存する方法](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
+- [Aspose.Words を使用して LaTeX 数式付きで docx を txt に保存する方法](/words/ja/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)

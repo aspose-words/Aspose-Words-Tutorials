@@ -295,6 +295,6 @@ Percorremos um fluxo de trabalho completo, de ponta a ponta, que **recupera DOCX
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código totalmente funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/pt/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/pt/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/pt/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

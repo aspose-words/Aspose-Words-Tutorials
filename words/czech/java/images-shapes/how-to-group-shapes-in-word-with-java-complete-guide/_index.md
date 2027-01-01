@@ -238,6 +238,6 @@ Feel free to experiment, adapt the **rectangle shape code**, and share your resu
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Vytvořit obdélníkový tvar ve Wordu s Javou – Kompletní průvodce](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Vytvořit skupinový tvar ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar s efektem stínu](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Vytvořit obdélníkový tvar ve Wordu s Javou – Kompletní průvodce](/words/cs/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Vytvořit skupinový tvar ve Word dokumentu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/add-group-shape/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Aspose.Words का उपयोग करके Word को PDF में बदलें और एक सुलभ PDF (PDF/UA‑2)
   बनाएं। C# में अनुपालन के साथ Word को PDF में निर्यात करना सीखें।
-draft: false
 keywords:
 - convert word to pdf
 - generate accessible pdf

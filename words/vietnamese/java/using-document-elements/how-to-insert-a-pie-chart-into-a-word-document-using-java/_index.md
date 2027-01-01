@@ -253,6 +253,6 @@ Hãy thoải mái thử nghiệm màu sắc, thứ tự miếng bánh, hoặc xu
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [How to create column chart using Aspose.Words for Java](/words/vi/java/document-conversion-and-export/using-charts/)
+- [Hide Chart Axis In A Word Document](/words/vi/net/programming-with-charts/hide-chart-axis/)
+- [Create a Line Chart in Word using Aspose.Words for .NET](/words/vi/net/working-with-charts/create-chart-using-shape/)

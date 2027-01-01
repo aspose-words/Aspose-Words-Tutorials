@@ -213,6 +213,6 @@ Bonne programmation !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un document Word avec en‑tête et pied de page en utilisant Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Créer un document Word avec un tableau en utilisant Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Créer un document Word avec en‑tête et pied de page en utilisant Aspose.Words](/words/fr/net/header-footer-formatting/create-header-footer/)
+- [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/fr/net/working-with-shapes/add-group-shape/)
+- [Créer un document Word avec un tableau en utilisant Aspose.Words](/words/fr/net/add-content-using-document-builder/build-table/)

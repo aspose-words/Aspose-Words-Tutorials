@@ -210,6 +210,6 @@ for docx_file in source_folder.glob("*.docx"):
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – 在 Java 中將 DOCX 轉換為 PDF](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/exporting-documents-to-pdf/)
+- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/zh-hant/java/document-converting/using-document-converting/)
+- [aspose word to pdf – 在 Java 中將 DOCX 轉換為 PDF](/words/zh-hant/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/zh-hant/java/document-converting/exporting-documents-to-pdf/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Aspose.Words का उपयोग करके Word में छवि डालें और दस्तावेज़ में छवि को
   छिपाने का तरीका सीखें। चरण‑दर‑चरण व्याख्या के साथ पूर्ण Java उदाहरण।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ shape.setHidden(true);
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [Word दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Word दस्तावेज़ में फ़्लोटिंग इमेज डालें](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में शेप्स डालें](/words/english/net/working-with-shapes/insert-shape/)
+- [Word दस्तावेज़ में इनलाइन इमेज डालें](/words/hi/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Word दस्तावेज़ में फ़्लोटिंग इमेज डालें](/words/hi/net/add-content-using-document-builder/insert-floating-image/)
+- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में शेप्स डालें](/words/hi/net/working-with-shapes/insert-shape/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Научитесь вставлять элемент управления простым текстом с помощью Aspose.Words
   в C#. Пошаговое руководство, охватывающее StructuredDocumentTag, заголовки и идентификаторы
   тегов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -246,6 +246,6 @@ Feel free to experiment with the variations shown earlier, and integrate the pat
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Как создать content control в C# с Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Создать новый документ Word и вставить content control в C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Добавить контент с помощью Document Builder в Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [Как создать content control в C# с Aspose.Words](/words/ru/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Создать новый документ Word и вставить content control в C#](/words/ru/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Добавить контент с помощью Document Builder в Aspose.Words for .NET](/words/ru/net/add-content-using-document-builder/)

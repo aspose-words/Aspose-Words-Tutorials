@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Créez un document Word vierge et apprenez comment insérer un graphique
   radar dans un fichier Word à l’aide de DocumentBuilder – guide étape par étape.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -263,6 +263,6 @@ N’hésitez pas à expérimenter avec le code, à ajuster les dimensions ou à 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/fr/net/working-with-charts/insert-column-chart/)
+- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/fr/net/working-with-charts/insert-scatter-chart/)
+- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/fr/net/working-with-charts/insert-bubble-chart/)

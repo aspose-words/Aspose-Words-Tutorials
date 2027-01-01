@@ -205,5 +205,5 @@ A: Используйте Aspose PDF (`aspose-pdf`) для конкатена�
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Save Word as PDF with Aspose Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/ru/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save Word as PDF with Aspose Words – Complete C# Guide](/words/ru/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

@@ -229,6 +229,6 @@ Lycka till med kodandet, och njut av produktivitetsökningen som AI‑driven sam
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Sammanfatta Word‑dokument med Aspose.Words AI – Fullständig guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [Hur man sammanfattar Word‑dokument med OpenAI i C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-- [Hur man sammanfattar Word‑dokument med AI‑leverantörer i C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [Sammanfatta Word‑dokument med Aspose.Words AI – Fullständig guide](/words/sv/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- Hur man sammanfattar Word‑dokument med OpenAI i C#
+- [Hur man sammanfattar Word‑dokument med AI‑leverantörer i C#](/words/sv/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)

@@ -192,6 +192,6 @@ $$
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μετατρέψετε docx σε markdown με Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [Πώς να εξάγετε markdown από ένα DOCX χρησιμοποιώντας Aspose.Words για Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Πώς να αποθηκεύσετε Word ως markdown και να διατηρήσετε εξισώσεις με Aspose.Words για Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
+- [Πώς να μετατρέψετε docx σε markdown με Aspose.Words (Python)](/words/el/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [Πώς να εξάγετε markdown από ένα DOCX χρησιμοποιώντας Aspose.Words για Python](/words/el/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Πώς να αποθηκεύσετε Word ως markdown και να διατηρήσετε εξισώσεις με Aspose.Words για Python](/words/el/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)

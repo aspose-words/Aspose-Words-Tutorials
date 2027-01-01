@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-10
 description: Tìm hiểu cách lưu Word thành Markdown trong C# với mã từng bước, bao
   gồm sao chép luồng vào tệp C# và trích xuất tài nguyên nhúng C# để xuất khẩu hoàn
   hảo.
-draft: false
 keywords:
 - how to save word as markdown
 - copy stream to file c#

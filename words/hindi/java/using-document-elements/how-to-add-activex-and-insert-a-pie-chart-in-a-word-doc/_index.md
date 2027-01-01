@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Words का उपयोग करके Word दस्तावेज़ में ActiveX नियंत्रण कैसे जोड़ें
   और पाई चार्ट डालें। एक स्लाइस को एक्सप्लोड करें और कुछ चरणों में DOCX के रूप में
   सहेजें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -205,6 +205,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का अन्वेषण कर सकें।
 
-- [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट सम्मिलित करें](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET का उपयोग करके Word में सरल कॉलम चार्ट सम्मिलित करें](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Aspose.Words for .NET का उपयोग करके Word में बबल चार्ट सम्मिलित करें](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट सम्मिलित करें](/words/hi/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET का उपयोग करके Word में सरल कॉलम चार्ट सम्मिलित करें](/words/hi/net/working-with-charts/insert-simple-column-chart/)
+- [Aspose.Words for .NET का उपयोग करके Word में बबल चार्ट सम्मिलित करें](/words/hi/net/working-with-charts/insert-bubble-chart/)

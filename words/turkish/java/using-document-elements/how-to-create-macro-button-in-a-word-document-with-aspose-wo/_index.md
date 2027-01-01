@@ -235,6 +235,6 @@ Farklı başlıklar, makro adları ve buton boyutlarıyla deneyler yaparak kendi
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java kullanarak bir Word belgesine command button ekleme](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Java ile bir Word belgesinde buton konumunu ayarlama](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Word'de ActiveX Button ekleme – Buton Başlığını Ayarlama](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Java kullanarak bir Word belgesine command button ekleme](/words/tr/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Java ile bir Word belgesinde buton konumunu ayarlama](/words/tr/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Word'de ActiveX Button ekleme – Buton Başlığını Ayarlama](/words/tr/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

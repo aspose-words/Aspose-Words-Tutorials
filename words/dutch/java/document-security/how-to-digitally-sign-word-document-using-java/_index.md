@@ -263,6 +263,6 @@ Voel u vrij om te experimenteren met verschillende certificaattype­s, onderteke
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
-- [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Detect Digital Signature on Word Document](/words/nl/net/programming-with-fileformat/detect-document-signatures/)
+- [Access And Verify Signature In Word Document](/words/nl/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Signing Existing Signature Line In Word Document](/words/nl/net/programming-with-digital-signatures/signing-existing-signature-line/)

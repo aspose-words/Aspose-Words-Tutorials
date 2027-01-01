@@ -246,6 +246,6 @@ The following tutorials cover closely related topics that build on the technique
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Set Footnote And End Note Position](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Set Footnote And End Note Position](/words/ko/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/ko/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/ko/java/document-loading-and-saving/using-load-options/)

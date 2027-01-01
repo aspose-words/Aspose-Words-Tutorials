@@ -263,6 +263,6 @@ From here you could explore further—add front‑matter for static site generat
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Export Markdown with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [embed images markdown – Complete Guide to Converting Word Docs](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- [How to Export Markdown with Aspose.Words for Java](/words/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- embed images markdown – Complete Guide to Converting Word Docs

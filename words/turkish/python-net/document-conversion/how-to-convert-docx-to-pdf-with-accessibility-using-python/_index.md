@@ -167,6 +167,6 @@ Sonraki adımda, diğer formatlar (ör. DOC, RTF) için **word'ü erişilebilir 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir, böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Python ile docx'i pdf olarak kaydet – docx'i pdf'e dönüştür ve şekilleri dışa aktar](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [docx'i pdf'e dönüştür – Erişilebilir PDF'ler için Tam Kılavuz](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [DOCX'i PDF'e dönüştür – Erişilebilir PDF (PDF/UA) Oluştur](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [Python ile docx'i pdf olarak kaydet – docx'i pdf'e dönüştür ve şekilleri dışa aktar](/words/tr/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [docx'i pdf'e dönüştür – Erişilebilir PDF'ler için Tam Kılavuz](/words/tr/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [DOCX'i PDF'e dönüştür – Erişilebilir PDF (PDF/UA) Oluştur](/words/tr/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

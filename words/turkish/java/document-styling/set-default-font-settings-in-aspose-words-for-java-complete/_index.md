@@ -220,6 +220,6 @@ Sorularınız veya zor bir yazı tipi‑değiştirme senaryonuz mu var? Aşağı
 
 ## İlgili Öğreticiler
 
-- [Yazı Tipi Geri Dönüş Ayarlarını Belirleme](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Yazı Tipi Geri Dönüş Ayarlarını Belirleme](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Yazı Tipi Geri Dönüş Ayarlarını Belirleme](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Yazı Tipi Geri Dönüş Ayarlarını Belirleme](/words/tr/net/working-with-fonts/set-font-fallback-settings/)
+- [Yazı Tipi Geri Dönüş Ayarlarını Belirleme](/words/tr/net/working-with-fonts/set-font-fallback-settings/)
+- [Yazı Tipi Geri Dönüş Ayarlarını Belirleme](/words/tr/net/working-with-fonts/set-font-fallback-settings/)

@@ -209,4 +209,4 @@ for filename in os.listdir(source_dir):
 
 Следующие руководства охватывают близко связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Save docx as txt – Export Word Math to LaTeX with C#](/words/ru/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

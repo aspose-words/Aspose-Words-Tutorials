@@ -247,5 +247,5 @@ public void ConvertDocxToPdf_ShouldCreateValidPdf()
 
 以下教學與本指南所示技術緊密相關，能進一步深化你的 API 應用與實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你在專案中掌握更多功能與替代實作方案。
 
-- [使用 Aspose.Words 將 docx 另存為 pdf – 完整 C# 指南](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [使用 Aspose.Words 將 Word 另存為 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [使用 Aspose.Words 將 docx 另存為 pdf – 完整 C# 指南](/words/zh-hant/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [使用 Aspose.Words 將 Word 另存為 PDF – 完整 C# 指南](/words/zh-hant/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

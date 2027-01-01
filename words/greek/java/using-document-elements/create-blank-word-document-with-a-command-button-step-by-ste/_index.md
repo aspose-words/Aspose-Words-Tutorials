@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Δημιουργήστε ένα κενό έγγραφο Word και εισάγετε κουμπί εντολής χρησιμοποιώντας
   το Aspose.Words. Μάθετε πώς να ορίσετε το μέγεθος του κουμπιού και να προσθέσετε
   ένα κλικ-δυνατό κουμπί σε C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -226,5 +226,5 @@ namespace WordButtonDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Δημιουργία ομάδας σχήματος σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Δημιουργία εγγράφου Word με Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Δημιουργία ομάδας σχήματος σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/el/net/working-with-shapes/add-group-shape/)
+- [Δημιουργία εγγράφου Word με Aspose.Words for .NET](/words/el/net/add-content-using-document-builder/insert-paragraph/)

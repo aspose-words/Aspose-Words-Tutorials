@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Como adicionar sombra em C# com um exemplo de código simples. Aprenda
   a definir a distância da sombra, personalizar a cor e criar profundidade para seus
   gráficos.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

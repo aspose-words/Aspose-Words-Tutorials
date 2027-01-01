@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Aspose.Words for C#를 사용하여 rectangle shape를 만들고 shadow effect를 추가한 뒤 파일을
   내보내는 방법을 배워보세요. step‑by‑step guide를 따라하세요.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

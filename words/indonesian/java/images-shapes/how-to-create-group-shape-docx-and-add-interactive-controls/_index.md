@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Pelajari cara membuat grup shape docx, menyisipkan tombol perintah ActiveX,
   dan memuat Markdown ke dalam dokumen Word dengan contoh lengkap C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -290,5 +290,5 @@ Ekstensi ini memungkinkan Anda membangun pipeline dokumen yang sepenuhnya otomat
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Buat markdown dari Word – Panduan C# Lengkap](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-shapes/add-group-shape/)
+- [Buat markdown dari Word – Panduan C# Lengkap](/words/id/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

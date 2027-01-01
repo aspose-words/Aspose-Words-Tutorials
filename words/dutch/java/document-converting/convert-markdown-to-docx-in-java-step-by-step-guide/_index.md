@@ -243,5 +243,5 @@ Voel je vrij om te experimenteren met verschillende Markdown‑functies, en deel
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Converteer Docx-bestand naar Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Converteer docx naar markdown – Exporteer wiskundige vergelijkingen naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Converteer Docx-bestand naar Markdown](/words/nl/net/basic-conversions/docx-to-markdown/)
+- [Converteer docx naar markdown – Exporteer wiskundige vergelijkingen naar LaTeX met Aspose.Words](/words/nl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

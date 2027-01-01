@@ -218,6 +218,6 @@ Vous savez maintenant **comment exporter du LaTeX** depuis un document Word avec
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer DOCX en TXT – Exporter les équations Word en LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [Convertir docx en txt – Exporter les équations Word en LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [Comment convertir les équations dans Word en LaTeX – Enregistrer en TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Enregistrer DOCX en TXT – Exporter les équations Word en LaTeX](/words/fr/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [Convertir docx en txt – Exporter les équations Word en LaTeX](/words/fr/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Comment convertir les équations dans Word en LaTeX – Enregistrer en TXT](/words/fr/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

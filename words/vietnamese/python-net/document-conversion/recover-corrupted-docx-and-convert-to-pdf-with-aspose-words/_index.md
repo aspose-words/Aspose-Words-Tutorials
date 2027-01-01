@@ -295,6 +295,6 @@ Chúng tôi đã hướng dẫn toàn bộ quy trình từ đầu đến cuối 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/vi/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/vi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/vi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

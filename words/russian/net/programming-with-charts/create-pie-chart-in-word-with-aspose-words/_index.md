@@ -257,6 +257,6 @@ lic.SetLicense("Aspose.Words.lic");
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать круговую диаграмму в документе Word с Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [Создать документ Word с круговой диаграммой с Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [Как добавить круговую диаграмму в документ Word с помощью Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [Как создать круговую диаграмму в документе Word с Aspose.Words](/words/ru/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [Создать документ Word с круговой диаграммой с Aspose.Words](/words/ru/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [Как добавить круговую диаграмму в документ Word с помощью Java](/words/ru/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

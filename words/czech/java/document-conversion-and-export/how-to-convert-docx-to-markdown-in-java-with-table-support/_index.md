@@ -225,6 +225,6 @@ Nyní máte spolehlivou metodu pro **convert docx to markdown** v Javě, s plnou
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extract and Save Word Images – Convert DOCX to Markdown Using Aspose.Words for Java API](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
-- [Convert DOCX to Markdown with Aspose.Words for Java – Save DOCX as Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-- [Save Word as Markdown – Export Tables to HTML with Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
+- [Extract and Save Word Images – Convert DOCX to Markdown Using Aspose.Words for Java API](/words/cs/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [Convert DOCX to Markdown with Aspose.Words for Java – Save DOCX as Markdown](/words/cs/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Save Word as Markdown – Export Tables to HTML with Aspose.Words](/words/cs/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)

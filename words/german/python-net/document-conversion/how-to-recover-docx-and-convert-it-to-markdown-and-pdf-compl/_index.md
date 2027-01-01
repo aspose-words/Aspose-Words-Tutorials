@@ -224,4 +224,4 @@ Wenn das PDF ohne Fehler öffnet und das Markdown korrekt gerendert wird, haben 
 
 ## Was Sie als Nächstes lernen sollten?
 
-- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/de/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

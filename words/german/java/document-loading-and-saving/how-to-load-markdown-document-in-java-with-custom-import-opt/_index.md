@@ -200,6 +200,6 @@ Ab hier können Sie weitere Flags wie `setImportTables` erkunden, das geladene `
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Markdown‑Unterstreichung in Java laden – vollständiger Programmierleitfaden](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
-- [Wie man Markdown in Java lädt – vollständiger Leitfaden](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-- [Wie man eine Markdown‑Datei in Java mit Aspose.Words liest und lädt](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Markdown‑Unterstreichung in Java laden – vollständiger Programmierleitfaden](/words/de/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
+- [Wie man Markdown in Java lädt – vollständiger Leitfaden](/words/de/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Wie man eine Markdown‑Datei in Java mit Aspose.Words liest und lädt](/words/de/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)

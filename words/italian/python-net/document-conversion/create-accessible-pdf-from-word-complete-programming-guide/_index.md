@@ -163,5 +163,5 @@ Hai domande su casi particolari o hai bisogno di aiuto per adattare lo script al
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Create Accessible PDF from Word – Complete Guide](/words/it/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Convert Word File to PDF](/words/it/net/basic-conversions/docx-to-pdf/)

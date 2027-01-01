@@ -284,6 +284,6 @@ PDF generated at: C:\Docs\final.pdf
 
 บทแนะนำต่อไปนี้เกี่ยวกับหัวข้อที่ใกล้เคียงและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Mail Merge in Java with Custom Data Using Aspose.Words: A Comprehensive Guide](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
-- [Master Mail Merge with HTML & Images using Aspose.Words for Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
+- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/th/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Mail Merge in Java with Custom Data Using Aspose.Words: A Comprehensive Guide](/words/th/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
+- [Master Mail Merge with HTML & Images using Aspose.Words for Java](/words/th/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)

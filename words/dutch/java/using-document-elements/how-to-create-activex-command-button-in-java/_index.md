@@ -224,6 +224,6 @@ Voel je vrij te experimenteren met grootte, bijschrift en positionering om je UI
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [OLE‑objecten en ActiveX‑controls insluiten in Word‑documenten](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Hoe formuliervelden maken en inhoud toevoegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Rechthoekige vorm maken in Word met Java – volledige gids](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [OLE‑objecten en ActiveX‑controls insluiten in Word‑documenten](/words/nl/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Hoe formuliervelden maken en inhoud toevoegen met DocumentBuilder in Aspose.Words voor Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Rechthoekige vorm maken in Word met Java – volledige gids](/words/nl/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

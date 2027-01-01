@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Tanulja meg, hogyan mentse el a Word-dokumentumot .NET-ben egy téglalap
   alakzat létrehozásával, árnyékhatás hozzáadásával, és a fájl exportálásával az Aspose.Words
   for C# segítségével. Kövesse a lépésről‑lépésre útmutatót.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

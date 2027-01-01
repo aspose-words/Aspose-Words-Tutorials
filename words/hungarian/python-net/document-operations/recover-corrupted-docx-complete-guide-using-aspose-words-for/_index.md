@@ -220,5 +220,5 @@ Van még több szituáció, amit szeretne felfedezni? Hagyjon megjegyzést, és 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [hogyan állítsuk helyre a docx‑et – C# útmutató sérült Word fájlokhoz](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [Docx konvertálása markdown‑ba – Lépésről‑lépésre C# útmutató](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [hogyan állítsuk helyre a docx‑et – C# útmutató sérült Word fájlokhoz](/words/hu/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Docx konvertálása markdown‑ba – Lépésről‑lépésre C# útmutató](/words/hu/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

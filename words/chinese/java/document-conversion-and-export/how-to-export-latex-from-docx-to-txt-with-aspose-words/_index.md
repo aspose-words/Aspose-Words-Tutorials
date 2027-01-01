@@ -218,6 +218,6 @@ Aspose.Words 会流式输出，但你可以启用 `txtOptions.setMemoryOptimizat
 
 以下教程涵盖与本指南密切相关的主题，基于其中演示的技术。每篇资源都提供完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Words for Java 创建纯文本文件](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [如何从 Word 导出 LaTeX：将 DOCX 转换为 Markdown 并保存为 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [如何使用 Aspose.Words for Java 创建纯文本文件](/words/zh/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/zh/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [如何从 Word 导出 LaTeX：将 DOCX 转换为 Markdown 并保存为 PDF](/words/zh/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

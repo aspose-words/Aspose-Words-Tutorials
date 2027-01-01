@@ -221,6 +221,6 @@ Bir sonraki meydan okumaya hazır mısınız? **Veri etiketleri nasıl eklenir**
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Java kullanarak sütun grafiği nasıl oluşturulur](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word Belgesi Java – Dikdörtgen Şekil Ekleyip Gölge Efekti Uygulama](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java'da LoadOptions Nasıl Ayarlanır](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Aspose.Words for Java kullanarak sütun grafiği nasıl oluşturulur](/words/tr/java/document-conversion-and-export/using-charts/)
+- [Word Belgesi Java – Dikdörtgen Şekil Ekleyip Gölge Efekti Uygulama](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java'da LoadOptions Nasıl Ayarlanır](/words/tr/java/document-loading-and-saving/using-load-options/)

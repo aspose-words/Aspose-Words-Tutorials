@@ -175,6 +175,6 @@ print(f"Chart saved to {output_path}")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words للغة Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [إدراج مخطط عمودي في Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [إدراج مخطط عمودي بسيط في Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words للغة Java](/words/ar/java/document-conversion-and-export/using-charts/)
+- [إدراج مخطط عمودي في Word باستخدام Aspose.Words لـ .NET](/words/ar/net/working-with-charts/insert-column-chart/)
+- [إدراج مخطط عمودي بسيط في Word باستخدام Aspose.Words لـ .NET](/words/ar/net/working-with-charts/insert-simple-column-chart/)

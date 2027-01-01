@@ -195,6 +195,6 @@ print(f"PDF successfully created at: {output_path}")
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [เพิ่มประสิทธิภาพของบุ๊กมาร์ก PDF ด้วย Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [เพิ่มประสิทธิภาพการโหลด PDF ด้วย Python Aspose Words ข้ามรูปภาพ](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-- [การจัดการ PDF ด้วย Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [เพิ่มประสิทธิภาพของบุ๊กมาร์ก PDF ด้วย Aspose.Words for Python](/words/th/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [เพิ่มประสิทธิภาพการโหลด PDF ด้วย Python Aspose Words ข้ามรูปภาพ](/words/th/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [การจัดการ PDF ด้วย Aspose Words Python](/words/th/python-net/document-operations/aspose-words-python-pdf-manipulation/)

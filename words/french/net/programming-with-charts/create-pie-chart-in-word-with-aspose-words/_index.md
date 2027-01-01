@@ -258,6 +258,6 @@ Vous savez maintenant comment **créer un diagramme circulaire dans Word** de fa
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un diagramme circulaire dans un document Word avec Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [Créer un diagramme circulaire dans un document Word avec Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [Comment ajouter un diagramme circulaire à un document Word en utilisant Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [Comment créer un diagramme circulaire dans un document Word avec Aspose.Words](/words/fr/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [Créer un diagramme circulaire dans un document Word avec Aspose.Words](/words/fr/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [Comment ajouter un diagramme circulaire à un document Word en utilisant Java](/words/fr/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

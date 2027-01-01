@@ -203,6 +203,6 @@ Word पेज काउंट और PDF पेज काउंट में �
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Aspose.Words के साथ docx को pdf में सहेजें – पूर्ण Java गाइड](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Aspose.Words के साथ docx को pdf में सहेजें – पूर्ण C# गाइड](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Aspose.Words for Java के साथ दस्तावेज़ को pdf में कैसे सहेजें](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words के साथ docx को pdf में सहेजें – पूर्ण Java गाइड](/words/hi/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Aspose.Words के साथ docx को pdf में सहेजें – पूर्ण C# गाइड](/words/hi/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words for Java के साथ दस्तावेज़ को pdf में कैसे सहेजें](/words/hi/java/document-loading-and-saving/saving-documents-as-pdf/)

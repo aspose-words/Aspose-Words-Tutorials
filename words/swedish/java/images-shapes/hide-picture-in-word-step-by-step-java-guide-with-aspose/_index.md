@@ -167,6 +167,6 @@ Känn dig fri att experimentera med variationer, som att dölja diagram eller Sm
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Show Hide Bookmarked Content In Word Document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Hide Chart Axis In A Word Document](/words/sv/net/programming-with-charts/hide-chart-axis/)
+- [Show Hide Bookmarked Content In Word Document](/words/sv/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/sv/net/add-content-using-document-builder/insert-inline-image/)

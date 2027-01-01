@@ -241,6 +241,6 @@ public class MacroButtonDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to insert command button in a Word document using Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [How to insert command button in a Word document using Java](/words/ar/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [How to set button position in a Word document with Java](/words/ar/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [How to Insert ActiveX Button in Word – Set Button Caption](/words/ar/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

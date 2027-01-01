@@ -317,5 +317,5 @@ Uložte soubor jako `Program.cs`, place an `
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit nový Word dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Vytvořit a stylovat Word dokument v Aspose.Words pro .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [Vytvořit nový Word dokument](/words/cs/net/add-content-using-documentbuilder/create-new-document/)
+- [Vytvořit a stylovat Word dokument v Aspose.Words pro .NET](/words/cs/net/document-styling/apply-paragraph-style/)

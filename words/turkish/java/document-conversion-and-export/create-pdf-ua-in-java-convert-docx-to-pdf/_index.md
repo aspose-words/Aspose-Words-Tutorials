@@ -255,5 +255,5 @@ C: Evet, Aspose.Words, gerekli erişilebilirlik etiketlerini eklerken yazı tipl
 ## İlgili Öğreticiler
 
 - [Word'ü PDF'ye Dönüştürmek İçin Adım Adım Erişilebilir PDF Oluşturma Rehberi](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Erişilebilir PDF Oluşturma İçin Docx'ten Pdf'ye Dışa Aktarma Tam Kılavuzu](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Erişilebilir PDF Oluşturma İçin Docx'ten Pdf'ye Dışa Aktarma Tam Kılavuzu
 - [Aspose Java ile Word'den Erişilebilir PDF Oluşturma](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

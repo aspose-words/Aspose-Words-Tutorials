@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: สร้างเอกสาร Word ว่างโดยใช้ Aspose.Words for Java – เรียนรู้การตั้งค่าข้อความตัวแทน,
   เพิ่มการควบคุมข้อความธรรมดา, และบันทึกเอกสารเป็นไฟล์ docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -180,5 +180,5 @@ public class SDTDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโครงการของคุณเอง
 
-- [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมผืนผ้าพร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [วิธีสร้างไฟล์ข้อความธรรมดาด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมผืนผ้าพร้อมเงา](/words/th/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [วิธีสร้างไฟล์ข้อความธรรมดาด้วย Aspose.Words for Java](/words/th/java/document-loading-and-saving/saving-documents-as-text-files/)

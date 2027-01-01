@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: C# में OpenAI का उपयोग करके Word दस्तावेज़ का सारांश बनाएं। बड़े दस्तावेज़
   को लोड करना, सारांश उत्पन्न करना, और स्वचालित रूप से सारांश फ़ाइल लिखना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,4 +236,4 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरणबद्ध व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [C# में Word दस्तावेज़ का सारांश – AI का उपयोग करके चरण‑दर‑चरण गाइड](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [C# में Word दस्तावेज़ का सारांश – AI का उपयोग करके चरण‑दर‑चरण गाइड](/words/hi/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

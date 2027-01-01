@@ -284,6 +284,6 @@ public class CommandButtonDemo {
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Προσθήκη πεδίου φόρμας Combo Box σε έγγραφο Word με Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Πώς να φορτώσετε έγγραφα Word με Aspose.Words Java: Ολοκληρωμένος οδηγός](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/el/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Προσθήκη πεδίου φόρμας Combo Box σε έγγραφο Word με Aspose.Words for .NET](/words/el/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Πώς να φορτώσετε έγγραφα Word με Aspose.Words Java: Ολοκληρωμένος οδηγός](/words/el/java/document-operations/aspose-words-java-master-word-processing/)

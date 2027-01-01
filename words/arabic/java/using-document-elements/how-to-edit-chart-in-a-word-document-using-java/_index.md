@@ -265,6 +265,6 @@ Aspose.Words يج abstracts تنسيق الملف، لذا تعمل الشيفر
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [كيفية حفظ المستند كملف PDF باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [تعيين الخيارات الافتراضية لتسميات البيانات في المخطط](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-charts/)
+- [كيفية حفظ المستند كملف PDF باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [تعيين الخيارات الافتراضية لتسميات البيانات في المخطط](/words/ar/net/programming-with-charts/default-options-for-data-labels/)

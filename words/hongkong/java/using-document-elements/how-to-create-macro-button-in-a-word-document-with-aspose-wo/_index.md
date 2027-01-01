@@ -237,6 +237,6 @@ public class MacroButtonDemo {
 
 以下教學涵蓋與本指南密切相關的主題，建立於本教學所示技術之上。每個資源皆包含完整可運作的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Java 在 Word 文件中插入指令按鈕](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [如何使用 Java 設定 Word 文件中按鈕的位置](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [如何在 Word 中插入 ActiveX 按鈕 – 設定按鈕標題](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [如何使用 Java 在 Word 文件中插入指令按鈕](/words/zh-hant/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [如何使用 Java 設定 Word 文件中按鈕的位置](/words/zh-hant/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [如何在 Word 中插入 ActiveX 按鈕 – 設定按鈕標題](/words/zh-hant/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

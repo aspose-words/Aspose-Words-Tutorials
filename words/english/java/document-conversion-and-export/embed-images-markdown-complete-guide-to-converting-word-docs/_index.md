@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Learn how to embed images markdown when converting Word to Markdown with
   Aspose.Words. Convert docx to markdown and export word markdown efficiently.
-draft: false
 images:
 - /java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/og-image.png
 keywords:

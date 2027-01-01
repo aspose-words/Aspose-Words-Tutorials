@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Aspose.Words を使用して空白の Word ドキュメントを作成し、コマンド ボタンを挿入します。C# でボタンのサイズを設定し、クリック可能なボタンを追加する方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,5 +221,5 @@ namespace WordButtonDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Words for .NET を使用した Word 文書でのグループシェイプの作成](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words for .NET を使用した Word 文書の作成](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words for .NET を使用した Word 文書でのグループシェイプの作成](/words/ja/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET を使用した Word 文書の作成](/words/ja/net/add-content-using-document-builder/insert-paragraph/)

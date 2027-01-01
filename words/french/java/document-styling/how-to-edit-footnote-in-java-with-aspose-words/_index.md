@@ -212,6 +212,6 @@ Chacune de ces extensions s’appuie sur la même surface d’API que vous avez 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Set Footnote And End Note Position](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Set Footnote And End Note Position](/words/fr/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/fr/java/document-loading-and-saving/using-load-options/)

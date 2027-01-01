@@ -224,6 +224,6 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας πρότζεκτ.
 
-- [Δημιουργία νέου εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Εισαγωγή πεδίου κειμένου φόρμας σε έγγραφο Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Δημιουργία εγγράφου Word με Aspose.Words για .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Δημιουργία νέου εγγράφου Word](/words/el/net/add-content-using-documentbuilder/create-new-document/)
+- [Εισαγωγή πεδίου κειμένου φόρμας σε έγγραφο Word](/words/el/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Δημιουργία εγγράφου Word με Aspose.Words για .NET](/words/el/net/add-content-using-documentbuilder/insert-paragraph/)

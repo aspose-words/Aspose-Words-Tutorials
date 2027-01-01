@@ -255,6 +255,6 @@ Running the program demonstrates how to **load file from directory**, **set docu
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words で破損した docx を復元 – リカバリモードとロードオプションの設定](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [Aspose.Words for Java で RTF ロードオプションを設定して RTF ドキュメントをロードする方法](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Aspose.Words for Java で Markdown ロードオプションをマスターする](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose.Words で破損した docx を復元 – リカバリモードとロードオプションの設定](/words/ja/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Aspose.Words for Java で RTF ロードオプションを設定して RTF ドキュメントをロードする方法](/words/ja/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Aspose.Words for Java で Markdown ロードオプションをマスターする](/words/ja/java/document-operations/master-markdown-load-options-aspose-words-java/)

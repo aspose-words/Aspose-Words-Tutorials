@@ -218,6 +218,6 @@ Microsoft Word에서 `FilledTemplate.docx`를 열어 개인화된 텍스트를 �
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Generate Word Document](/words/english/java/word-processing/generate-word-document/)
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word Document - Find And Replace Text](/words/ko/net/find-and-replace-text/)
+- [Generate Word Document](/words/ko/java/word-processing/generate-word-document/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/ko/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

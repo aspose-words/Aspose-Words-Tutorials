@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: إنشاء مستند Word فارغ وتعلم كيفية إدراج مخطط رادار في ملف Word باستخدام
   DocumentBuilder – دليل خطوة بخطوة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -261,6 +261,6 @@ class RadarChartDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [إدراج مخطط فقاعة في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-charts/insert-column-chart/)
+- [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-charts/insert-scatter-chart/)
+- [إدراج مخطط فقاعة في Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-charts/insert-bubble-chart/)

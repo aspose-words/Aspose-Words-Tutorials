@@ -252,6 +252,6 @@ public class EditFootnoteSeparator {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Word में दस्तावेज़ शैली सेपरेटर डालें](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Word दस्तावेज़ में पैराग्राफ शैली सेपरेटर प्राप्त करें](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [Aspose.Words Java के साथ Word दस्तावेज़ लोड करने की पूरी गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Word में दस्तावेज़ शैली सेपरेटर डालें](/words/hi/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Word दस्तावेज़ में पैराग्राफ शैली सेपरेटर प्राप्त करें](/words/hi/net/document-formatting/get-paragraph-style-separator/)
+- [Aspose.Words Java के साथ Word दस्तावेज़ लोड करने की पूरी गाइड](/words/hi/java/document-operations/aspose-words-java-master-word-processing/)

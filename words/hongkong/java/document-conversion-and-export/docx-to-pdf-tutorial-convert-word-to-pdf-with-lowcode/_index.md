@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: docx 轉 pdf 教學：使用 LowCode 的 JavaScript API 快速將 Word 文件轉換為 PDF。只需三行程式碼，即可將
   docx 匯出為 pdf。
-draft: false
 keywords:
 - docx to pdf tutorial
 - convert word to pdf

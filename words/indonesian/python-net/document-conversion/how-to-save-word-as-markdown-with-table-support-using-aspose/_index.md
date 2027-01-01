@@ -162,4 +162,4 @@ Anda sekarang tahu cara **save Word as markdown**, mengonfigurasi ekspor menjadi
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Simpan Gambar Word – Konversi Word ke Markdown dengan Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Simpan Gambar Word – Konversi Word ke Markdown dengan Aspose](/words/id/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

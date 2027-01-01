@@ -198,6 +198,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [конвертировать docx в txt и экспортировать уравнения из Word в LaTeX – Полное руководство](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [сохранить docx как txt – Экспортировать Word Math в LaTeX с помощью Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [сохранить docx как txt – Полное руководство по экспорту уравнений Word](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [конвертировать docx в txt и экспортировать уравнения из Word в LaTeX – Полное руководство](/words/ru/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [сохранить docx как txt – Экспортировать Word Math в LaTeX с помощью Python](/words/ru/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [сохранить docx как txt – Полное руководство по экспорту уравнений Word](/words/ru/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

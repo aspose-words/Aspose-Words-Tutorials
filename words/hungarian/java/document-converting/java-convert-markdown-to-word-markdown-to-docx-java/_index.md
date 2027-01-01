@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: 'Java: Markdown gyors átalakítása Word-dokumentummá az Aspose.Words segítségével.
   Tanulja meg, hogyan konvertálhatja a markdownot docx formátumba Java-ban néhány
   lépésben, és kap egy azonnal használható DOCX fájlt.'
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Below is the complete, self‑contained Java program you can copy‑paste into a
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hogyan konvertáljunk Word-et PDF-re az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-- [HTML konvertálása DOCX-re az Aspose.Words for Java segítségével](/words/english/java/document-converting/converting-html-documents/)
-- [Hogyan konvertáljunk DOCX-et PNG-re Java-ban – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Hogyan konvertáljunk Word-et PDF-re az Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)
+- [HTML konvertálása DOCX-re az Aspose.Words for Java segítségével](/words/hu/java/document-converting/converting-html-documents/)
+- [Hogyan konvertáljunk DOCX-et PNG-re Java-ban – Aspose.Words](/words/hu/java/document-converting/converting-documents-images/)

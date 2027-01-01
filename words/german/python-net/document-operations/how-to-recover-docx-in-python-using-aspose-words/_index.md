@@ -248,6 +248,6 @@ Fühlen Sie sich frei, mit verschiedenen Ladeoptionen zu experimentieren, wie `L
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit schrittweisen Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/de/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/de/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/de/python-net/document-operations/aspose-words-markdown-load-options-python/)

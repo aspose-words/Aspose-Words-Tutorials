@@ -243,6 +243,6 @@ Experimenta con diferentes coordenadas, tamaños y tipos de control para adaptar
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Uso de objetos OLE y controles ActiveX en Aspose.Words para Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Crear forma rectangular en Word con Aspose.Words – Guía paso a paso](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Uso de objetos OLE y controles ActiveX en Aspose.Words para Java](/words/es/java/using-document-elements/using-ole-objects-and-activex/)
+- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/es/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Crear forma rectangular en Word con Aspose.Words – Guía paso a paso](/words/es/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

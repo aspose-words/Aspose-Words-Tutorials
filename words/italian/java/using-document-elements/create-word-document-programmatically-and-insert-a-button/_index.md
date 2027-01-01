@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Crea un documento Word programmaticamente e impara come salvare il pulsante
   del documento Word, inserire il pulsante di comando Word e impostare la didascalia
   del pulsante di comando usando DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,6 +221,6 @@ Ora che sai come **creare un documento Word programmaticamente**, **inserire un 
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea nuovo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Crea documento Word con Aspose.Words per .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Inserisci immagine in linea in documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Crea nuovo documento Word](/words/it/net/add-content-using-documentbuilder/create-new-document/)
+- [Crea documento Word con Aspose.Words per .NET](/words/it/net/add-content-using-document-builder/insert-paragraph/)
+- [Inserisci immagine in linea in documento Word usando Aspose.Words](/words/it/net/add-content-using-document-builder/insert-inline-image/)

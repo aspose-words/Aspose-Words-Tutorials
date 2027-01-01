@@ -184,6 +184,6 @@ Co dál? Zkuste kombinovat tuto techniku s Aspose.Words mail‑merge pro generov
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Přidání záložek do Wordu s Aspose.Words pro Java – Vložení, aktualizace, smazání](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [Jak přidat vodoznak do dokumentů pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Přidání záložek do Wordu s Aspose.Words pro Java – Vložení, aktualizace, smazání](/words/cs/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Jak přidat vodoznak do dokumentů pomocí Aspose.Words pro Java](/words/cs/java/document-conversion-and-export/using-watermarks-to-documents/)

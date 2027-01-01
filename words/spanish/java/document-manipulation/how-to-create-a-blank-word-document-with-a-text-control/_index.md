@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Aprende cómo crear un documento Word en blanco, agregar un control de
   texto sin formato, establecer texto de marcador de posición y guardar el archivo docx
   usando Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -196,6 +196,6 @@ Siéntete libre de experimentar con diferentes valores de marcador de posición 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear documento Word con Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Crear un documento Word con tabla usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Crear documento Word con encabezado y pie de página usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Crear documento Word con Aspose.Words para .NET](/words/es/net/add-content-using-document-builder/insert-paragraph/)
+- [Crear un documento Word con tabla usando Aspose.Words](/words/es/net/add-content-using-document-builder/build-table/)
+- [Crear documento Word con encabezado y pie de página usando Aspose.Words](/words/es/net/header-footer-formatting/create-header-footer/)

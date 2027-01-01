@@ -208,6 +208,6 @@ doc.Save("GroupedShapesDemo.docx");
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Вставка фигур в документы Word с помощью Aspose.Words для .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Как создать и вставить эллипс и прямоугольник внутри групповой формы в документе Word с помощью Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Как группировать формы в документе Word с помощью Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
+- [Вставка фигур в документы Word с помощью Aspose.Words для .NET](/words/ru/net/working-with-shapes/insert-shape/)
+- Как создать и вставить эллипс и прямоугольник внутри групповой формы в документе Word с помощью Aspose.Words
+- [Как группировать формы в документе Word с помощью Aspose.Words](/words/ru/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: 도형에 그림자를 빠르게 설정하는 방법. Aspose.Words for .NET을 사용하여 도형 그림자를 추가하고, 그림자 색상을
   설정하며, 도형 그림자를 사용자 지정하는 방법을 배워보세요.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

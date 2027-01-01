@@ -248,6 +248,6 @@ Vous avez d’autres questions sur la manipulation des graphiques, ou vous souha
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Insérer un graphique à colonnes dans Word avec Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insérer un graphique à colonnes simple dans Word avec Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Insérer un graphique en aires dans un document Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Insérer un graphique à colonnes dans Word avec Aspose.Words for .NET](/words/fr/net/working-with-charts/insert-column-chart/)
+- [Insérer un graphique à colonnes simple dans Word avec Aspose.Words for .NET](/words/fr/net/working-with-charts/insert-simple-column-chart/)
+- [Insérer un graphique en aires dans un document Word | Aspose.Words for .NET](/words/fr/net/working-with-charts/insert-area-chart/)

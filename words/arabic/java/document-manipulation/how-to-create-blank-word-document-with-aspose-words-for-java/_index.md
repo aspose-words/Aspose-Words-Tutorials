@@ -204,6 +204,6 @@ public class SDTDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [كيفية إنشاء ملف نص عادي باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [كيفية إضافة علامة مائية – تحويل وتصدير المستندات باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
+- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/ar/java/document-manipulation/adding-content-using-documentbuilder/)
+- [كيفية إنشاء ملف نص عادي باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [كيفية إضافة علامة مائية – تحويل وتصدير المستندات باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/)

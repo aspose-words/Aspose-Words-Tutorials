@@ -211,6 +211,6 @@ Sonraki adımda, `InsideEnd` veya `OutsideEnd` gibi diğer **chart data label po
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Grafik Veri Etiketini Özelleştir](/words/english/net/programming-with-charts/chart-data-label/)
-- [Grafikteki Veri Etiketinin Sayısını Biçimlendir](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
+- [Grafik Veri Etiketini Özelleştir](/words/tr/net/programming-with-charts/chart-data-label/)
+- [Grafikteki Veri Etiketinin Sayısını Biçimlendir](/words/tr/net/programming-with-charts/format-number-of-data-label/)
+- [Chart Data Label](/words/tr/net/programming-with-charts/chart-data-label/)

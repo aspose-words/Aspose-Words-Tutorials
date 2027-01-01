@@ -198,6 +198,6 @@ Sinta‑se à vontade para adaptar o código para seus próprios pipelines de do
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Salvar Documento como DOCX – Converter Markdown para Word com Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Como salvar Markdown como DOCX usando Java – guia completo](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Converter DOCX para Markdown com Aspose.Words for Java – Salvar DOCX como Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Salvar Documento como DOCX – Converter Markdown para Word com Java](/words/pt/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Como salvar Markdown como DOCX usando Java – guia completo](/words/pt/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Converter DOCX para Markdown com Aspose.Words for Java – Salvar DOCX como Markdown](/words/pt/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)

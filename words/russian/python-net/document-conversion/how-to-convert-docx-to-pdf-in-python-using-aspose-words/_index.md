@@ -238,6 +238,6 @@ if __name__ == "__main__":
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Конвертировать DOCX в Fixed-Form XAML на Python с использованием Aspose.Words: Полное руководство](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Создать PDF из Word – Полный Python‑гайд с Aspose.Words](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Учебник Word в PDF: Конвертировать DOCX в PDF с помощью Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Конвертировать DOCX в Fixed-Form XAML на Python с использованием Aspose.Words: Полное руководство](/words/ru/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Создать PDF из Word – Полный Python‑гайд с Aspose.Words](/words/ru/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Учебник Word в PDF: Конвертировать DOCX в PDF с помощью Aspose.Words](/words/ru/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

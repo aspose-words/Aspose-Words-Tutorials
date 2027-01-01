@@ -243,6 +243,6 @@ Experimentera med olika koordinater, storlekar och kontrolltyper för att passa 
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Använda OLE‑objekt och ActiveX‑kontroller i Aspose.Words för Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Skapa rektangel‑form i Word med Aspose.Words – Steg‑för‑steg‑guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Använda OLE‑objekt och ActiveX‑kontroller i Aspose.Words för Java](/words/sv/java/using-document-elements/using-ole-objects-and-activex/)
+- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Skapa rektangel‑form i Word med Aspose.Words – Steg‑för‑steg‑guide](/words/sv/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

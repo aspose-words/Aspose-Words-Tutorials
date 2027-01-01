@@ -242,6 +242,6 @@ Sinta‑se à vontade para experimentar cores, legendas e efeitos de animação 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [como inserir gráfico de pizza no Word – adicionar rótulo de dados percentual](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Como explodir fatia de pizza em Java – tutorial de gráfico Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Inserir gráfico de pizza em Java – Explodir, Rotacionar e Destacar Fatias](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [como inserir gráfico de pizza no Word – adicionar rótulo de dados percentual](/words/pt/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Como explodir fatia de pizza em Java – tutorial de gráfico Aspose.Words](/words/pt/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Inserir gráfico de pizza em Java – Explodir, Rotacionar e Destacar Fatias](/words/pt/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

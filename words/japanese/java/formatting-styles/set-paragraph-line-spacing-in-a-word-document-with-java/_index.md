@@ -202,6 +202,6 @@ Word でファイルを開き、設定した値に応じて区切り線が狭く
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for Java のオプション設定方法 – 完全ガイド](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Aspose.Words for Java の LoadOptions 設定方法](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Word 文書のアジア段落の間隔とインデントを変更する](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Aspose.Words for Java のオプション設定方法 – 完全ガイド](/words/ja/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Aspose.Words for Java の LoadOptions 設定方法](/words/ja/java/document-loading-and-saving/using-load-options/)
+- [Word 文書のアジア段落の間隔とインデントを変更する](/words/ja/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

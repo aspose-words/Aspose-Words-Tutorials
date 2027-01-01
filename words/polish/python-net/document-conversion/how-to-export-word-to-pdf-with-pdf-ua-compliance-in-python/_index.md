@@ -150,5 +150,5 @@ Teraz wiesz, jak **eksportować Word do PDF**, jednocześnie **tworząc pliki PD
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz PDF z Word – Kompletny przewodnik Python z Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Utwórz dostępny PDF z Word przy użyciu Pythona – Przewodnik krok po kroku](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [Utwórz PDF z Word – Kompletny przewodnik Python z Aspose.Words](/words/pl/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Utwórz dostępny PDF z Word przy użyciu Pythona – Przewodnik krok po kroku](/words/pl/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

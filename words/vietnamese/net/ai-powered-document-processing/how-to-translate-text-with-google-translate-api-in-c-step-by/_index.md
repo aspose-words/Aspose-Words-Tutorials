@@ -300,4 +300,4 @@ Chúc lập trình vui vẻ, và tận hưởng việc xây dựng các ứng d�
 
 Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu tài liệu Word đã dịch trong C# với Google AI](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
+- [Cách lưu tài liệu Word đã dịch trong C# với Google AI](/words/vi/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)

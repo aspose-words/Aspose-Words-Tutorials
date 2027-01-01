@@ -198,6 +198,6 @@ Härifrån kan du utforska ytterligare flaggor som `setImportTables`, kombinera 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ladda markdown-understrykning i Java – komplett programmeringsguide](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
-- [Hur man laddar markdown i Java – komplett guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-- [Hur man läser och laddar en Markdown‑fil i Java med Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Ladda markdown-understrykning i Java – komplett programmeringsguide](/words/sv/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
+- [Hur man laddar markdown i Java – komplett guide](/words/sv/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Hur man läser och laddar en Markdown‑fil i Java med Aspose.Words](/words/sv/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)

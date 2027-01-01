@@ -175,6 +175,6 @@ Neváhejte experimentovat s různými zdrojovými soubory, zkoušet přidávat t
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Optimalizace záložek PDF pomocí Aspose.Words pro Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Vytvoření přístupného PDF – krok za krokem průvodce pro PDF/UA kompatibilitu](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Vytvoření přístupného PDF z Wordu – kompletní průvodce](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Optimalizace záložek PDF pomocí Aspose.Words pro Python](/words/cs/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Vytvoření přístupného PDF – krok za krokem průvodce pro PDF/UA kompatibilitu](/words/cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Vytvoření přístupného PDF z Wordu – kompletní průvodce](/words/cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

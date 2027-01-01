@@ -198,6 +198,6 @@ signatureOptions.setXmlDsigLevel(XmlDsigLevel.XADES_T);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [اكتشاف التوقيع الرقمي على مستند Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [التحقق من التوقيع الرقمي باستخدام Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [إدارة التوقيع الرقمي في Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
+- [اكتشاف التوقيع الرقمي على مستند Word](/words/ar/net/programming-with-fileformat/detect-document-signatures/)
+- [التحقق من التوقيع الرقمي باستخدام Aspose.Words for Java](/words/ar/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [إدارة التوقيع الرقمي في Aspose Words Java](/words/ar/java/security-protection/aspose-words-java-digital-signature-management/)

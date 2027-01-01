@@ -206,6 +206,6 @@ Sinta‑se à vontade para experimentar a flag `export_floating_shapes_as_inline
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como converter Word para PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Converter DOCX para PDF em Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Como carregar HTML e salvar como DOCX usando Aspose.Words para Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Como converter Word para PDF usando Aspose.Words para Java](/words/pt/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Converter DOCX para PDF em Java](/words/pt/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Como carregar HTML e salvar como DOCX usando Aspose.Words para Java](/words/pt/java/document-loading-and-saving/loading-and-saving-html-documents/)

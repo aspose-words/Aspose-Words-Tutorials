@@ -231,5 +231,5 @@ Happy coding, en moge je PDF’s altijd exact renderen zoals bedoeld!
 
 ## Gerelateerde tutorials
 
-- [Lettertype‑substitutie‑waarschuwingen vastleggen in Java met Aspose.Words – Complete gids](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Warning Callback in Word‑document](/words/english/net/programming-with-loadoptions/warning-callback/)
+- [Lettertype‑substitutie‑waarschuwingen vastleggen in Java met Aspose.Words – Complete gids](/words/nl/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Warning Callback in Word‑document](/words/nl/net/programming-with-loadoptions/warning-callback/)

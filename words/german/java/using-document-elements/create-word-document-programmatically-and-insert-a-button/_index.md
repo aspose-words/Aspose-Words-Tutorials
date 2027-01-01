@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Erstelle ein Word‑Dokument programmgesteuert und lerne, wie man die Schaltfläche
   zum Speichern des Word‑Dokuments, die Schaltfläche zum Einfügen von Befehlen und
   die Beschriftung der Befehls‑Schaltfläche mit DocumentBuilder festlegt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ Jetzt, da Sie wissen, wie man **Word-Dokument programmgesteuert erstellt**, **Co
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Neues Word-Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Inline‑Bild in Word-Dokument mit Aspose.Words einfügen](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Neues Word-Dokument erstellen](/words/de/net/add-content-using-documentbuilder/create-new-document/)
+- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/de/net/add-content-using-document-builder/insert-paragraph/)
+- [Inline‑Bild in Word-Dokument mit Aspose.Words einfügen](/words/de/net/add-content-using-document-builder/insert-inline-image/)

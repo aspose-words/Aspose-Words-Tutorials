@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Utwórz pusty dokument Word, dodaj kształt prostokąta i ukryj go w Wordzie
   przy użyciu Aspose.Words. Krok po kroku kod dla programistów .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -190,6 +190,6 @@ Miłego kodowania i zachęcamy do eksperymentowania z innymi typami kształtów 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz dokument Word – jak dodać prostokątny kształt i cień](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
-- [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Utwórz pusty dokument Word z ukrytym eliptycznym kształtem – pełny przewodnik C#](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
+- [Utwórz dokument Word – jak dodać prostokątny kształt i cień](/words/pl/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
+- [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-shapes/add-group-shape/)
+- [Utwórz pusty dokument Word z ukrytym eliptycznym kształtem – pełny przewodnik C#](/words/pl/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)

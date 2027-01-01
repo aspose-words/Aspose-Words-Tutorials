@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-03-29"
 "description": "Dowiedz się, jak opanować manipulację dokumentami w Pythonie za pomocą Aspose.Words. Ten przewodnik obejmuje konwersję kształtów, ustawianie kodowania i wiele więcej."
 "title": "Opanowanie manipulacji dokumentami za pomocą Aspose.Words dla języka Python – kompleksowy przewodnik"

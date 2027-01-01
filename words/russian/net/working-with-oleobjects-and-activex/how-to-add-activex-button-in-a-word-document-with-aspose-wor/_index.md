@@ -213,6 +213,6 @@ cmdBtn.Top = 200;    // points from the top margin
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать документ Word с верхним и нижним колонтитулом с помощью Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Создать групповую форму в документе Word с помощью Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Создать документ Word с таблицей с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Создать документ Word с верхним и нижним колонтитулом с помощью Aspose.Words](/words/ru/net/header-footer-formatting/create-header-footer/)
+- [Создать групповую форму в документе Word с помощью Aspose.Words for .NET](/words/ru/net/working-with-shapes/add-group-shape/)
+- [Создать документ Word с таблицей с помощью Aspose.Words](/words/ru/net/add-content-using-document-builder/build-table/)

@@ -183,5 +183,5 @@ print("Shadow effect applied and document saved as output.docx")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- Add shadow to shape in Word – Complete Aspose.Words Guide
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/ar/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

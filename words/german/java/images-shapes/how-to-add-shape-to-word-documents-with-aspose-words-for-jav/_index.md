@@ -220,6 +220,6 @@ Viel Spaß beim Coden und genießen Sie die Flexibilität, die die programmgeste
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Ein Word‑Dokument programmgesteuert erstellen, eine Form hinzufügen und ausblenden in Java mit Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [Wie man eine Form in einem Word‑Dokument mit Java ausblendet](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Ein leeres .docx‑Word‑Dokument erstellen und ein verstecktes Rechteck mit Aspose.Words hinzufügen](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Ein Word‑Dokument programmgesteuert erstellen, eine Form hinzufügen und ausblenden in Java mit Aspose.Words](/words/de/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Wie man eine Form in einem Word‑Dokument mit Java ausblendet](/words/de/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- Ein leeres .docx‑Word‑Dokument erstellen und ein verstecktes Rechteck mit Aspose.Words hinzufügen

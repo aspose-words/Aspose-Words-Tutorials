@@ -263,6 +263,6 @@ Ahora sabes **cargar docx**, realizar una operación *traducir docx a francés* 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to translate docx to French with AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [How to Load DOCX in C# – Complete Guide](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
+- [How to translate docx to French with AI in C#](/words/es/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [How to Load DOCX in C# – Complete Guide](/words/es/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [How to Rewrite Document in C# – Load, Extract, and Edit DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)

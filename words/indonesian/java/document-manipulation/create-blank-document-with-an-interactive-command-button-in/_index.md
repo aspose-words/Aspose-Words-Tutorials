@@ -220,6 +220,6 @@ Silakan bereksperimen dengan ukuran tombol, posisi, dan caption untuk menyesuaik
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Buat Proyek VBA di Dokumen Word](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Buat Dokumen Word Baru](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Buat Proyek VBA di Dokumen Word](/words/id/net/working-with-vba-macros/create-vba-project/)
+- [Buat Dokumen Word Baru](/words/id/net/add-content-using-documentbuilder/create-new-document/)

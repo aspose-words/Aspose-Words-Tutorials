@@ -264,6 +264,6 @@ Pokud narazíte na problém nebo máte chytrý tip na optimalizaci, zanechte kom
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [How to save document as pdf with Aspose.Words for Java](/words/cs/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/cs/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/cs/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

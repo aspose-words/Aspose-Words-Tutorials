@@ -207,6 +207,6 @@ Miłego kodowania i dbaj o to, by Twoje dokumenty były odporne na manipulacje!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zarządzanie podpisami cyfrowymi Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Jak tworzyć edytowalne zakresy w dokumentach tylko do odczytu przy użyciu Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Jak wczytać dokumenty Word przy użyciu Aspose.Words Java: Kompletny przewodnik](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Zarządzanie podpisami cyfrowymi Aspose Words Java](/words/pl/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Jak tworzyć edytowalne zakresy w dokumentach tylko do odczytu przy użyciu Aspose.Words for Java](/words/pl/java/security-protection/editable-ranges-aspose-words-java/)
+- [Jak wczytać dokumenty Word przy użyciu Aspose.Words Java: Kompletny przewodnik](/words/pl/java/document-operations/aspose-words-java-master-word-processing/)

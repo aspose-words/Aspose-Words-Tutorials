@@ -204,6 +204,6 @@ Selanjutnya, jelajahi topik terkait seperti **extracting text from accessible PD
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap Aspose](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Buat PDF yang Dapat Diakses – Panduan Langkah‑per‑Langkah untuk Kepatuhan PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap Aspose](/words/id/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap](/words/id/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Buat PDF yang Dapat Diakses – Panduan Langkah‑per‑Langkah untuk Kepatuhan PDF/UA](/words/id/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

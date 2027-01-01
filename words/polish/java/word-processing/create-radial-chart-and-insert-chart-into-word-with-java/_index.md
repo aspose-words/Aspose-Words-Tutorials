@@ -229,6 +229,6 @@ Teraz wiesz, jak programowo **create radial chart**, **add data series chart**, 
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak stworzyć wykres kolumnowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Wstaw wykres obszarowy do dokumentu Word](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Jak stworzyć wykres kolumnowy przy użyciu Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Wstaw wykres obszarowy do dokumentu Word](/words/pl/net/programming-with-charts/insert-area-chart/)

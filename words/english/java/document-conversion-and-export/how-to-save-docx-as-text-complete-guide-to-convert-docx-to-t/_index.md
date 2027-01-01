@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Learn how to save docx as plain text, convert docx to txt, and export
   math to LaTeX. Includes step‑by‑step C# code for extracting text from docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

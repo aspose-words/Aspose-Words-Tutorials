@@ -272,6 +272,6 @@ Har du ett scenario som inte täcks? Lämna en kommentar så dyker vi djupare ti
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [spara docx som pdf med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Mail Merge i Java med anpassad data med Aspose.Words: En omfattande guide](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
-- [Mästra Mail Merge med HTML & bilder med Aspose.Words för Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
+- [spara docx som pdf med Aspose.Words – Komplett C#‑guide](/words/sv/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Mail Merge i Java med anpassad data med Aspose.Words: En omfattande guide](/words/sv/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
+- [Mästra Mail Merge med HTML & bilder med Aspose.Words för Java](/words/sv/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)

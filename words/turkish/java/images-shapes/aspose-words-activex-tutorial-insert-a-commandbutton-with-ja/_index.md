@@ -219,6 +219,6 @@ Buradan, ek kontrol tiplerini keşfedebilir, VBA makro enjeksiyonunu otomatikle�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Java'da OLE Nesneleri ve ActiveX Kontrolleri Kullanma](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Aspose.Words for Java'da DocumentBuilder ile form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java Öğreticisi ile Word'ü RTF'ye Dönüştürme](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
+- [Aspose.Words for Java'da OLE Nesneleri ve ActiveX Kontrolleri Kullanma](/words/tr/java/using-document-elements/using-ole-objects-and-activex/)
+- [Aspose.Words for Java'da DocumentBuilder ile form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java Öğreticisi ile Word'ü RTF'ye Dönüştürme](/words/tr/java/document-loading-and-saving/saving-documents-as-rtf-format/)

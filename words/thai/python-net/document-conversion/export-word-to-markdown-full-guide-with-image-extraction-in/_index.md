@@ -282,6 +282,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ  
 
-- [วิธีบันทึก Markdown จาก Word – คู่มือ Python ครบถ้วน](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)  
-- [กู้คืน DOCX ที่เสียหาย & แปลง Word เป็น Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)  
-- [บันทึกรูปภาพ Word – แปลง Word เป็น Markdown ด้วย Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [วิธีบันทึก Markdown จาก Word – คู่มือ Python ครบถ้วน](/words/th/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)  
+- [กู้คืน DOCX ที่เสียหาย & แปลง Word เป็น Markdown](/words/th/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)  
+- [บันทึกรูปภาพ Word – แปลง Word เป็น Markdown ด้วย Aspose](/words/th/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

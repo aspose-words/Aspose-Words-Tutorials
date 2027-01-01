@@ -267,6 +267,6 @@ Sentiti libero di sperimentare con segnaposto aggiuntivi, sezioni condizionali o
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Inserire immagine inline in documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Inserire data dinamica nell'intestazione di un documento Word usando Aspose.Words per .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Creare documento Word vuoto con Aspose.Words – Guida passo‑passo](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Inserire immagine inline in documento Word usando Aspose.Words](/words/it/net/add-content-using-document-builder/insert-inline-image/)
+- [Inserire data dinamica nell'intestazione di un documento Word usando Aspose.Words per .NET](/words/it/net/working-with-headers-and-footers/insert-header-date/)
+- [Creare documento Word vuoto con Aspose.Words – Guida passo‑passo](/words/it/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

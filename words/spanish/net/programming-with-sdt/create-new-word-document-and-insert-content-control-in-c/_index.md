@@ -224,6 +224,6 @@ A continuación, podrías explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Create New Word Document](/words/es/net/add-content-using-documentbuilder/create-new-document/)
+- [Insert Text Input Form Field In Word Document](/words/es/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Create Word Document with Aspose.Words for .NET](/words/es/net/add-content-using-documentbuilder/insert-paragraph/)

@@ -225,4 +225,4 @@ Végigjártuk a **rectangle alakzat létrehozásának** minden lépését Python
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

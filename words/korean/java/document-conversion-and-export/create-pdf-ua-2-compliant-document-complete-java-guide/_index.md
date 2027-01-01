@@ -241,6 +241,6 @@ PDF를 만든 뒤 검증기를 실행하는 것이 좋습니다:
 
 ## What Should You Learn Next?
 
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/ko/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [How to save document as pdf with Aspose.Words for Java](/words/ko/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/ko/java/document-converting/using-document-converting/)

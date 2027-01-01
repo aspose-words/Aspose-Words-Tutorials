@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Pelajari cara menyisipkan kontrol konten teks biasa menggunakan Aspose.Words
   dalam C#. Panduan langkah demi langkah yang mencakup StructuredDocumentTag, judul,
   dan ID tag.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -246,6 +246,6 @@ Silakan bereksperimen dengan variasi yang ditunjukkan sebelumnya, dan integrasik
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat kontrol konten di C# dengan Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Buat dokumen Word baru dan sisipkan kontrol konten di C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Tambahkan Konten Menggunakan Document Builder di Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/)
+- [Cara membuat kontrol konten di C# dengan Aspose.Words](/words/id/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Buat dokumen Word baru dan sisipkan kontrol konten di C#](/words/id/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Tambahkan Konten Menggunakan Document Builder di Aspose.Words untuk .NET](/words/id/net/add-content-using-document-builder/)

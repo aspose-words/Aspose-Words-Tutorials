@@ -270,5 +270,5 @@ A: Có, Aspose.Words giữ nguyên phông chữ, bảng, đầu/trang chân, và
 ## Hướng dẫn liên quan
 
 - [Tạo PDF có khả năng truy cập Hướng dẫn từng bước để chuyển đổi Word sang](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Xuất Docx sang Pdf Hướng dẫn đầy đủ để tạo PDF có khả năng truy cập](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Xuất Docx sang Pdf Hướng dẫn đầy đủ để tạo PDF có khả năng truy cập
 - [Tạo PDF có khả năng truy cập từ Word bằng Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

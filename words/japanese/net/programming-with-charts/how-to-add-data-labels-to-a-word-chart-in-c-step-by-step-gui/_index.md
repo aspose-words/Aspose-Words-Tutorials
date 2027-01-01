@@ -234,6 +234,6 @@ chart.Title.Font.Size = 14;
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、**your** プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
-- [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-- [Customize A Single Chart Data Point In A Chart](/words/english/net/programming-with-charts/single-chart-data-point/)
+- [Customize Chart Data Label](/words/ja/net/programming-with-charts/chart-data-label/)
+- [Set Default Options For Data Labels In A Chart](/words/ja/net/programming-with-charts/default-options-for-data-labels/)
+- [Customize A Single Chart Data Point In A Chart](/words/ja/net/programming-with-charts/single-chart-data-point/)

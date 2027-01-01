@@ -187,5 +187,5 @@ Masz teraz kompletną, gotową do produkcji metodę **zapisu Word jako markdown*
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać Markdown z Word – Kompletny przewodnik Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Eksportuj dokumenty Word do Markdown przy użyciu Aspose.Words API dla .NET z MarkdownSaveOptions](/words/english/net/programming-with-markdownsaveoptions/)
+- [Jak zapisać Markdown z Word – Kompletny przewodnik Python](/words/pl/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Eksportuj dokumenty Word do Markdown przy użyciu Aspose.Words API dla .NET z MarkdownSaveOptions](/words/pl/net/programming-with-markdownsaveoptions/)

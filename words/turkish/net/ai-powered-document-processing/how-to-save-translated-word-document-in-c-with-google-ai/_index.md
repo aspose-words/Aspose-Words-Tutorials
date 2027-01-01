@@ -272,6 +272,6 @@ Artık bir `.docx` dosyasını yükleyerek, **Google AI translation C#** ile par
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [How to save Word document with SDT using Aspose.Words in C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [How to save Word document with SDT using Aspose.Words in C#](/words/tr/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/tr/net/working-with-headers-and-footers/insert-header-date/)
+- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/tr/net/working-with-watermark/add-text-watermark/)

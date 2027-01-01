@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Crea un documento Word en blanco con C# y aprende cómo insertar controles
   ActiveX, incluido un botón, usando Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,5 +214,5 @@ Desde aquí puedes explorar agregar otros tipos de controles, conectar macros VB
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo agregar un botón ActiveX en un documento Word con Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Crear documento Word con botón ActiveX – Guía C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Cómo agregar un botón ActiveX en un documento Word con Aspose.Words](/words/es/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [Crear documento Word con botón ActiveX – Guía C#](/words/es/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

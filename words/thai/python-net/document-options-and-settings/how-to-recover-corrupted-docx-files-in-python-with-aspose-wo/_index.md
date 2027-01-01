@@ -161,6 +161,6 @@ for filename in os.listdir(source_folder):
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างที่ทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโปรเจกต์ของคุณเอง
 
-- [How to recover corrupted Word document and save recovered Word file with Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [How to recover corrupted Word document and save recovered Word file with Aspose.Words](/words/th/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/th/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/th/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

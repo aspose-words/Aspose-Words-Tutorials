@@ -204,6 +204,6 @@ Có câu hỏi hoặc công thức khó khăn nào không hiển thị như mong
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Cách Xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Chuyển docx sang markdown – Xuất Công thức Toán học sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Cách Chuyển Word sang PDF Sử dụng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
+- [Cách Xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/vi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Chuyển docx sang markdown – Xuất Công thức Toán học sang LaTeX với Aspose.Words](/words/vi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Cách Chuyển Word sang PDF Sử dụng Aspose.Words cho Java](/words/vi/java/document-converting/using-document-converting/)

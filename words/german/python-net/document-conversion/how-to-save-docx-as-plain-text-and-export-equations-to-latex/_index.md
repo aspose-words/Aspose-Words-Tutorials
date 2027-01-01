@@ -225,6 +225,6 @@ Sie wissen jetzt, wie man **docx speichern** Dateien als Klartext speichert, wä
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Docx als txt konvertieren und speichern mit Aspose.Words für Java API – Word‑Gleichungen nach LaTeX exportieren](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
+- [Docx als txt konvertieren und speichern mit Aspose.Words für Java API – Word‑Gleichungen nach LaTeX exportieren](/words/de/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [docx als txt speichern – Word‑Gleichungen nach LaTeX exportieren mit C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
-- [Wie man docx als txt mit LaTeX‑Gleichungen speichert mit Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
+- [Wie man docx als txt mit LaTeX‑Gleichungen speichert mit Aspose.Words](/words/de/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)

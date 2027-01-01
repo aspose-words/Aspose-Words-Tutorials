@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Πώς να προσθέσετε σκιά σε C# με ένα απλό παράδειγμα κώδικα. Μάθετε πώς
   να ορίσετε την απόσταση της σκιάς, να προσαρμόσετε το χρώμα και να δημιουργήσετε
   βάθος για τα γραφικά σας.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

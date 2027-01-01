@@ -230,6 +230,6 @@ public class GroupShapeDemo {
 
 以下教學與本指南的技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to save document as pdf with Aspose.Words for Java](/words/zh-hant/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Using Document Shapes in Aspose.Words for Java](/words/zh-hant/java/document-conversion-and-export/using-document-shapes/)

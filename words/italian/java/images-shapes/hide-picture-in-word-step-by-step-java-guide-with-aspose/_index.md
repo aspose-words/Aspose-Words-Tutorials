@@ -170,6 +170,6 @@ Sentiti libero di sperimentare variazioni, ad esempio nascondere grafici o ogget
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑paso per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Show Hide Bookmarked Content In Word Document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Hide Chart Axis In A Word Document](/words/it/net/programming-with-charts/hide-chart-axis/)
+- [Show Hide Bookmarked Content In Word Document](/words/it/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/it/net/add-content-using-document-builder/insert-inline-image/)

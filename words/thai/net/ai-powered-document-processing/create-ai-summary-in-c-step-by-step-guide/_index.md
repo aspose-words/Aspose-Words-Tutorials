@@ -246,6 +246,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง.
 
-- [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [สร้างเอกสาร Word พร้อมสารบัญใน .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [สร้างเอกสาร Word ใหม่](/words/th/net/add-content-using-documentbuilder/create-new-document/)
+- [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/add-content-using-document-builder/insert-paragraph/)
+- [สร้างเอกสาร Word พร้อมสารบัญใน .NET](/words/th/net/add-content-using-document-builder/insert-table-contents/)

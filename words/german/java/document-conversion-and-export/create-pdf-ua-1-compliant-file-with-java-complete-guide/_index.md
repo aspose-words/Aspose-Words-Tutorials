@@ -228,6 +228,6 @@ Wir haben Ihnen gezeigt, wie Sie in Java mit Aspose.Words **eine PDF/UA‑1‑ko
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erstelle barrierefreies PDF aus Word – Konvertiere zu PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Erstelle barrierefreies PDF aus DOCX – Komplettanleitung](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/english/java/document-converting/using-document-converting/)
+- [Erstelle barrierefreies PDF aus Word – Konvertiere zu PDF/UA](/words/de/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Erstelle barrierefreies PDF aus DOCX – Komplettanleitung](/words/de/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/de/java/document-converting/using-document-converting/)

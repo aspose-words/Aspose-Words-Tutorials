@@ -241,5 +241,5 @@ You now have a solid grasp of the **Aspose Font Warning Handler** and how
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Master Document Loading with Aspose.Words for Python](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Master Document Loading with Aspose.Words for Python](/words/python-net/document-operations/mastering-aspose-words-document-loading-python/)

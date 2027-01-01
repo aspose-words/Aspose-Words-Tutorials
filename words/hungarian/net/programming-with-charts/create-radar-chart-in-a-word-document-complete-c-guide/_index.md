@@ -211,6 +211,6 @@ Boldog kódolást!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Terület diagram beszúrása Word dokumentumba | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Oszlop diagram beszúrása Word dokumentumba az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-column-chart/)
-- [Szórt diagram létrehozása Word-ben az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Terület diagram beszúrása Word dokumentumba | Aspose.Words for .NET](/words/hu/net/working-with-charts/insert-area-chart/)
+- [Oszlop diagram beszúrása Word dokumentumba az Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/insert-column-chart/)
+- [Szórt diagram létrehozása Word-ben az Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/insert-scatter-chart/)

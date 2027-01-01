@@ -248,5 +248,5 @@ Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn không lỗi
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tích Hợp AI với Aspose.Words cho Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [Cách Tải HTML và Lưu dưới dạng DOCX bằng Aspose.Words cho Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cách Tích Hợp AI với Aspose.Words cho Java – AI & ML](/words/vi/java/ai-machine-learning-integration/)
+- [Cách Tải HTML và Lưu dưới dạng DOCX bằng Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/loading-and-saving-html-documents/)

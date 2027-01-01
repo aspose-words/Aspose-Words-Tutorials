@@ -205,6 +205,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-- [How to save Word as PDF with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
-- [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Save Word as PDF – Convert Shapes to Inline with Aspose.Words](/words/ja/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
+- [How to save Word as PDF with Aspose.Words for Python](/words/ja/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
+- [How to convert DOCX to PDF in Python using Aspose.Words](/words/ja/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)

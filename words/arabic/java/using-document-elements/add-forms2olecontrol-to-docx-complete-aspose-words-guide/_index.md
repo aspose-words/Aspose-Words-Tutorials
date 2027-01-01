@@ -183,6 +183,6 @@ commandButton.setCaption("Accept Terms");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [إضافة إشارات مرجعية إلى Word باستخدام Aspose.Words for Java – إدراج، تحديث، حذف](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [كيفية إضافة علامة مائية إلى المستندات باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/ar/java/document-manipulation/adding-content-using-documentbuilder/)
+- [إضافة إشارات مرجعية إلى Word باستخدام Aspose.Words for Java – إدراج، تحديث، حذف](/words/ar/java/content-management/aspose-words-java-manage-bookmarks/)
+- [كيفية إضافة علامة مائية إلى المستندات باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-watermarks-to-documents/)

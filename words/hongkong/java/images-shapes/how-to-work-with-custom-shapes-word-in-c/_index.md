@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: 學習如何在 C# 中使用 Word 的自訂形狀來插入矩形形狀、將多個形狀分組，以及在 Word 文件中隱藏形狀。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -262,6 +262,6 @@ namespace CustomShapesWordDemo
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能或在專案中探索其他實作方式。
 
-- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Create rectangle shape and group multiple shapes in C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
-- [How to group shapes in Word using C# and Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
+- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/zh-hant/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Create rectangle shape and group multiple shapes in C#](/words/zh-hant/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
+- [How to group shapes in Word using C# and Aspose.Words](/words/zh-hant/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)

@@ -176,6 +176,6 @@ Sinta‑se à vontade para experimentar diferentes arquivos de origem, tentar ad
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Otimizar Marcadores de PDF Usando Aspose.Words para Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Criar PDF Acessível – Guia Passo a Passo para Conformidade PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Criar PDF Acessível a partir do Word – Guia Completo](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Otimizar Marcadores de PDF Usando Aspose.Words para Python](/words/pt/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Criar PDF Acessível – Guia Passo a Passo para Conformidade PDF/UA](/words/pt/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Criar PDF Acessível a partir do Word – Guia Completo](/words/pt/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

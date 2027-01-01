@@ -202,6 +202,6 @@ print(f"Document successfully saved as image: {output_path}")
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [使用 Aspose.Words API 在 Python 中优化 RTF 图像处理：保存为 WMF 并确保兼容性](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
-- [使用 Aspose.Words 将 DOCX 转换为固定格式 XAML（Python）——完整指南](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [使用 Aspose.Words API 在 Python 中优化 RTF 图像处理：保存为 WMF 并确保兼容性](/words/zh/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
+- [使用 Aspose.Words 将 DOCX 转换为固定格式 XAML（Python）——完整指南](/words/zh/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/zh/net/add-content-using-document-builder/insert-inline-image/)

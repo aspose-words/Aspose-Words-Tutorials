@@ -213,6 +213,6 @@ namespace WordActiveXDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Создать групповую форму в документе Word с помощью Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Создать документ Word с верхним и нижним колонтитулом с помощью Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Вставить встроенное изображение в документ Word с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Создать групповую форму в документе Word с помощью Aspose.Words for .NET](/words/ru/net/working-with-shapes/add-group-shape/)
+- [Создать документ Word с верхним и нижним колонтитулом с помощью Aspose.Words](/words/ru/net/header-footer-formatting/create-header-footer/)
+- [Вставить встроенное изображение в документ Word с помощью Aspose.Words](/words/ru/net/add-content-using-document-builder/insert-inline-image/)

@@ -241,6 +241,6 @@ public class ActiveXDocxCreator {
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并在项目中探索替代实现方式：
 
-- [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/zh/java/using-document-elements/using-ole-objects-and-activex/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/zh/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

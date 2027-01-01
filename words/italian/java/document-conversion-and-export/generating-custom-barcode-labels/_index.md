@@ -275,4 +275,4 @@ Seguendo i passaggi sopra, ora sai come **create QR code Java** immagini e **emb
 
 - [Crea PDF da Word con generazione di codice a barre – Aspose.Words per Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Salva Word come PDF con guida passo passo Aspose Words Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [Crea documento Word vuoto in Java con Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Crea documento Word vuoto in Java con Aspose Words

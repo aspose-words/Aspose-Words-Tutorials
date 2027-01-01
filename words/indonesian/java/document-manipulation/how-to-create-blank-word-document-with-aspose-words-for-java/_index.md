@@ -204,6 +204,6 @@ Silakan bereksperimen dengan kode, sesuaikan placeholder, atau rangkaian panggil
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Cara membuat file teks biasa dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Cara Menambahkan Watermark – Konversi Dokumen dan Ekspor dengan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/)
+- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cara membuat file teks biasa dengan Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Cara Menambahkan Watermark – Konversi Dokumen dan Ekspor dengan Aspose.Words untuk Java](/words/id/java/document-conversion-and-export/)

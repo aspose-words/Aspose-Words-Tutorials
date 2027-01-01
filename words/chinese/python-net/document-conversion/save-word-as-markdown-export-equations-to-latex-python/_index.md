@@ -167,4 +167,4 @@ for filename in os.listdir(source_dir):
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [如何从 Word 保存为 Markdown – 完整 Python 指南](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [如何从 Word 保存为 Markdown – 完整 Python 指南](/words/zh/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

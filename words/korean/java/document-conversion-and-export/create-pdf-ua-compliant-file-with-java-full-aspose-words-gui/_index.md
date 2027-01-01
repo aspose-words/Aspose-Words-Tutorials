@@ -305,6 +305,6 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 깊이 있게 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Words for Java로 문서를 PDF로 저장하는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java를 사용해 Word를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
-- [Aspose.Words for Java로 PDF 문서 만들기 | Document Processing API](/words/english/java/)
+- [Aspose.Words for Java로 문서를 PDF로 저장하는 방법](/words/ko/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java를 사용해 Word를 PDF로 변환하는 방법](/words/ko/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java로 PDF 문서 만들기 | Document Processing API](/words/ko/java/)

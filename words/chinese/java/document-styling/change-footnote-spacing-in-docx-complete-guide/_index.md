@@ -212,6 +212,6 @@ implementation 'com.aspose:aspose-words:24.9'
 
 以下教程与本指南紧密相关，基于相同技术实现，提供完整代码示例和逐步解释，帮助你掌握更多 API 功能并探索不同实现方案。
 
-- [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Change Asian Paragraph Spacing And Indents](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Change Asian Paragraph Spacing And Indents](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents In Word Document](/words/zh/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents](/words/zh/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents](/words/zh/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

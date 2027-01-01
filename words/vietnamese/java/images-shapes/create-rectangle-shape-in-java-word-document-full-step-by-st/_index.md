@@ -243,6 +243,6 @@ Chúc lập trình vui vẻ!
 
 ## Các hướng dẫn liên quan
 
-- [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Tạo PDF từ Word với tạo mã vạch – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
+- [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/vi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Tạo PDF từ Word với tạo mã vạch – Aspose.Words for Java](/words/vi/java/document-conversion-and-export/using-barcode-generation/)

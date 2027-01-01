@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Créer un document Word vierge avec C# et apprendre à insérer des contrôles
   ActiveX, y compris un bouton, à l'aide d'Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,5 +212,5 @@ Vous savez maintenant comment **créer un document Word vierge** de manière pro
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment ajouter un bouton ActiveX dans un document Word avec Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Créer un document Word avec un bouton ActiveX – Guide C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Comment ajouter un bouton ActiveX dans un document Word avec Aspose.Words](/words/fr/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [Créer un document Word avec un bouton ActiveX – Guide C#](/words/fr/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

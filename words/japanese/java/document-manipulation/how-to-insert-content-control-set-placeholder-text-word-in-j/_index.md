@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Aspose.Words を使用して Java でコンテンツコントロールを挿入し、プレースホルダー文字列を設定する方法。Word 文書に編集可能なタグを追加するステップバイステップガイドをご覧ください。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -178,6 +178,6 @@ Word の *コンテンツコントロール* は `StructuredDocumentTag`（SDT�
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words を使用した Word ドキュメントへのコンテンツコントロールの追加](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [空白の Word ドキュメントを作成し、プレーンテキスト コントロールを挿入する](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [Java で DOCX ファイルを保存する方法 – コンテンツコントロール挿入ガイド](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Aspose.Words を使用した Word ドキュメントへのコンテンツコントロールの追加](/words/ja/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [空白の Word ドキュメントを作成し、プレーンテキスト コントロールを挿入する](/words/ja/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [Java で DOCX ファイルを保存する方法 – コンテンツコントロール挿入ガイド](/words/ja/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

@@ -229,6 +229,6 @@ A: `docx2pdf` Windows पर इंस्टॉल किए गए Microsoft Wo
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Word से LaTeX एक्सपोर्ट कैसे करें: DOCX को Markdown में बदलें और PDF के रूप में सहेजें](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/english/java/document-converting/using-document-converting/)
-- [Aspose.Words for Java का उपयोग करके HTML लोड करें और DOCX के रूप में सहेजें](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Word से LaTeX एक्सपोर्ट कैसे करें: DOCX को Markdown में बदलें और PDF के रूप में सहेजें](/words/hi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/hi/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java का उपयोग करके HTML लोड करें और DOCX के रूप में सहेजें](/words/hi/java/document-loading-and-saving/loading-and-saving-html-documents/)

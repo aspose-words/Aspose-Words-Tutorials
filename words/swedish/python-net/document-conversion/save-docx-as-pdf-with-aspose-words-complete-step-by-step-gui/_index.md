@@ -227,6 +227,6 @@ Lycka till med kodandet, och känn dig fri att experimentera med de extra altern
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown & spara som PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-- [Hur man laddar HTML och sparar som DOCX med Aspose.Words för Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown & spara som PDF](/words/sv/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/sv/java/document-converting/using-document-converting/)
+- [Hur man laddar HTML och sparar som DOCX med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/loading-and-saving-html-documents/)

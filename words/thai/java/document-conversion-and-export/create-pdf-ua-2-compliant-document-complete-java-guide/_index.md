@@ -241,6 +241,6 @@ All of these build on the core pattern we just covered: load → configure → s
 
 ## สิ่งที่คุณควรเรียนต่อ?
 
-- [สร้าง PDF ที่เข้าถึงได้จาก Word – แปลงเป็น PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [สร้าง PDF ที่เข้าถึงได้จาก Word – แปลงเป็น PDF/UA](/words/th/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/th/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/th/java/document-converting/using-document-converting/)

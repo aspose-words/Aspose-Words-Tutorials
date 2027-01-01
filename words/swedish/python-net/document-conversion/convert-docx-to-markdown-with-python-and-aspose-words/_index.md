@@ -254,6 +254,6 @@ Lycka till med kodandet, och njut av att förvandla dina Word‑filer till ren, 
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara docx som markdown – Komplett guide för att konvertera Word till Markdown](/words/english/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
-- [Hur man sparar Word som PDF och konverterar DOCX till Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-- [Hur man sparar Word som Markdown med LaTeX‑ekvationer med Aspose.Words för Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+- [Spara docx som markdown – Komplett guide för att konvertera Word till Markdown](/words/sv/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
+- [Hur man sparar Word som PDF och konverterar DOCX till Markdown](/words/sv/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Hur man sparar Word som Markdown med LaTeX‑ekvationer med Aspose.Words för Python](/words/sv/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)

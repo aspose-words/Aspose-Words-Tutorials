@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Learn how to create rectangle shape in a Word document with C#. The guide
   also covers set shape size, set shape position, and group shapes in Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -239,4 +239,4 @@ Feel free to experiment with different sizes, positions, and additional shape ty
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/net/working-with-shapes/add-group-shape/)

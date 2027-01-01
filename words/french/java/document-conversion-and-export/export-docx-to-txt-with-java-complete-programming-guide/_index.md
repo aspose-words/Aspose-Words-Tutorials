@@ -224,6 +224,6 @@ Bon codage, et que vos fichiers texte restent toujours riches en Unicode !
 
 ## Tutoriels associés
 
-- [Convert Docx To Txt](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Convert Docx To Txt](/words/fr/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – Convert DOCX to PDF in Java](/words/fr/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/fr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

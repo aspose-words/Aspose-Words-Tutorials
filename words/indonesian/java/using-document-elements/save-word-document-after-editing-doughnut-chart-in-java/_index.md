@@ -178,6 +178,6 @@ Kedua perubahan visual tersebut langsung terlihat di Word.
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Simpan Word dengan Password menggunakan Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/id/java/document-conversion-and-export/using-charts/)
+- [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words for Java](/words/id/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Simpan Word dengan Password menggunakan Aspose.Words for Java](/words/id/java/document-loading-and-saving/advance-saving-options/)

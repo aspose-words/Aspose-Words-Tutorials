@@ -235,6 +235,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术进行扩展。每个资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [将 DOCX 转换为固定格式 XAML（Python 使用 Aspose.Words：全面指南](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Skapa PDF från Word – 使用 Aspose.Words 的完整 Python 指南](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Word 转 PDF 教程：使用 Aspose.Words 将 DOCX 转换为 PDF](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [将 DOCX 转换为固定格式 XAML（Python 使用 Aspose.Words：全面指南](/words/zh/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Skapa PDF från Word – 使用 Aspose.Words 的完整 Python 指南](/words/zh/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Word 转 PDF 教程：使用 Aspose.Words 将 DOCX 转换为 PDF](/words/zh/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

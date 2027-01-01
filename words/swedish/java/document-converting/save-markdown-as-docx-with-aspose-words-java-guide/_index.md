@@ -230,5 +230,5 @@ public class MarkdownToDocxConverter {
 
 De följande handledningarna täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Hur man laddar HTML och sparar som DOCX med Aspose.Words för Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/sv/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hur man laddar HTML och sparar som DOCX med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/loading-and-saving-html-documents/)

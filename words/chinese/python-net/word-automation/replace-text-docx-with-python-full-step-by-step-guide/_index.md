@@ -226,6 +226,6 @@ Happy coding, and may your **replace text docx** tasks be swift and error‑free
 
 以下教程涵盖了与本指南技术紧密相关的主题，可帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。
 
-- [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Simple Text Find And Replace In Word](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [Optimize Word Documents Using Aspose.Words for Python: A Complete Guide to Compatibility Settings](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [Word Document - Find And Replace Text](/words/zh/net/find-and-replace-text/)
+- [Simple Text Find And Replace In Word](/words/zh/net/find-and-replace-text/simple-find-replace/)
+- [Optimize Word Documents Using Aspose.Words for Python: A Complete Guide to Compatibility Settings](/words/zh/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

@@ -267,6 +267,6 @@ Aspose.Words फ़ाइल फ़ॉर्मेट को एब्स्ट�
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
-- [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में कैसे सहेजें](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [चार्ट में डेटा लेबल्स के लिए डिफ़ॉल्ट विकल्प सेट करें](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/hi/java/document-conversion-and-export/using-charts/)
+- [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में कैसे सहेजें](/words/hi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [चार्ट में डेटा लेबल्स के लिए डिफ़ॉल्ट विकल्प सेट करें](/words/hi/net/programming-with-charts/default-options-for-data-labels/)

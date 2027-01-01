@@ -163,6 +163,6 @@ Następnie, zapoznaj się z powiązanymi tematami, takimi jak **extracting text 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak odzyskać uszkodzony dokument Word i zapisać odzyskany plik Word przy użyciu Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [Odzyskaj uszkodzony DOCX i konwertuj do PDF przy użyciu Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [Odzyskaj uszkodzony DOCX – Kompletny przewodnik przy użyciu Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Jak odzyskać uszkodzony dokument Word i zapisać odzyskany plik Word przy użyciu Aspose.Words](/words/pl/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [Odzyskaj uszkodzony DOCX i konwertuj do PDF przy użyciu Aspose.Words (Python)](/words/pl/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Odzyskaj uszkodzony DOCX – Kompletny przewodnik przy użyciu Aspose.Words for Python](/words/pl/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

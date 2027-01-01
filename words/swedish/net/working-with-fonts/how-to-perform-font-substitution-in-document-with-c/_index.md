@@ -227,5 +227,5 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Logga varningar för teckensnittsbyte – komplett Aspose.Words‑guide](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
-- [Läs in med kodning i Word‑dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Logga varningar för teckensnittsbyte – komplett Aspose.Words‑guide](/words/sv/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
+- [Läs in med kodning i Word‑dokument](/words/sv/net/programming-with-loadoptions/load-with-encoding/)

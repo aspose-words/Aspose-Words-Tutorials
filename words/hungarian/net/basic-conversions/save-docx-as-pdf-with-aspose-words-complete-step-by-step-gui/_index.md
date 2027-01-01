@@ -250,5 +250,5 @@ Nyugodtan írj kommentet, ha elakadsz, vagy oszd meg, hogyan testre szabtad a **
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd, illetve alternatív megvalósítási módokat felfedezhess.
 
-- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/hu/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/hu/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

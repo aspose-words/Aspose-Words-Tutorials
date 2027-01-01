@@ -261,6 +261,6 @@ Hidden shapes are **not** printed by default in Word, which can be useful for wa
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Rendering Shapes in Aspose.Words for Java](/words/english/java/rendering-documents/rendering-shapes/)
+- [Using Document Shapes in Aspose.Words for Java](/words/java/document-conversion-and-export/using-document-shapes/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Rendering Shapes in Aspose.Words for Java](/words/java/rendering-documents/rendering-shapes/)

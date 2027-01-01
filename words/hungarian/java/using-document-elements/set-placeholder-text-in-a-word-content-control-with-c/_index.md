@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Állíts be helyőrző szöveget egy Word tartalomvezérlőben C#-tel. Tanuld
   meg, hogyan hozhatsz létre egy egyéni címkét, hogyan szúrj be egy egyszerű szövegvezérlőt,
   és hogyan adhatod hozzá a helyőrzőt a címkéhez az Aspose.Words segítségével.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -228,6 +228,6 @@ Futtasd a programot a `dotnet run` paranccsal. A végrehajtás után nyisd meg a
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Create word document programmatically – add content control and placeholder](/words/hu/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Create new Word document and insert content control in C#](/words/hu/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

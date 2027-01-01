@@ -202,6 +202,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menyimpan Markdown sebagai DOCX menggunakan Java – panduan lengkap](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Cara menyimpan Markdown sebagai DOCX menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-- [Cara mengonversi docx ke markdown menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Cara menyimpan Markdown sebagai DOCX menggunakan Java – panduan lengkap](/words/id/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Cara menyimpan Markdown sebagai DOCX menggunakan Aspose.Words untuk Java](/words/id/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [Cara mengonversi docx ke markdown menggunakan Aspose.Words untuk Java](/words/id/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)

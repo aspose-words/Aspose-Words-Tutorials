@@ -241,6 +241,6 @@ chart.Title.Font.Size = 14;
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Προσαρμογή ετικέτας δεδομένων γραφήματος](/words/english/net/programming-with-charts/chart-data-label/)
-- [Ορισμός προεπιλεγμένων επιλογών για ετικέτες δεδομένων σε γράφημα](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-- [Προσαρμογή ενός μόνο σημείου δεδομένων σε γράφημα](/words/english/net/programming-with-charts/single-chart-data-point/)
+- [Προσαρμογή ετικέτας δεδομένων γραφήματος](/words/el/net/programming-with-charts/chart-data-label/)
+- [Ορισμός προεπιλεγμένων επιλογών για ετικέτες δεδομένων σε γράφημα](/words/el/net/programming-with-charts/default-options-for-data-labels/)
+- [Προσαρμογή ενός μόνο σημείου δεδομένων σε γράφημα](/words/el/net/programming-with-charts/single-chart-data-point/)

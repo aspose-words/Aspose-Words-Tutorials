@@ -173,4 +173,4 @@ Probieren Sie es aus, passen Sie die Optionen an und lassen Sie Ihre PDFs für a
 
 ## Verwandte Tutorials
 
-- [Word als PDF speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word als PDF speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/de/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

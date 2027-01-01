@@ -276,5 +276,5 @@ From here you might:
 
 ## Related Tutorials
 
-- [Java で Aspose.Words を使用したフォント置換警告の取得 – 完全ガイド](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Java 用 Aspose.Words の LoadOptions 設定方法](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Java で Aspose.Words を使用したフォント置換警告の取得 – 完全ガイド](/words/ja/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Java 用 Aspose.Words の LoadOptions 設定方法](/words/ja/java/document-loading-and-saving/using-load-options/)

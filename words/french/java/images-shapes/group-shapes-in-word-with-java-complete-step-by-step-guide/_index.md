@@ -247,6 +247,6 @@ Les formes masquées ne sont **pas** imprimées par défaut dans Word, ce qui pe
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Utiliser les formes de document dans Aspose.Words pour Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d'ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Rendu des formes dans Aspose.Words pour Java](/words/english/java/rendering-documents/rendering-shapes/)
+- [Utiliser les formes de document dans Aspose.Words pour Java](/words/fr/java/document-conversion-and-export/using-document-shapes/)
+- [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d'ombre](/words/fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Rendu des formes dans Aspose.Words pour Java](/words/fr/java/rendering-documents/rendering-shapes/)

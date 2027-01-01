@@ -212,6 +212,6 @@ Heb je een eigen twist die je wilt delen—misschien een lastig diagram dat niet
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – DOCX naar PDF converteren in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Word naar PDF converteren met Aspose.Words voor Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
+- [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/nl/java/document-converting/using-document-converting/)
+- [aspose word to pdf – DOCX naar PDF converteren in Java](/words/nl/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Word naar PDF converteren met Aspose.Words voor Java](/words/nl/java/document-converting/exporting-documents-to-pdf/)

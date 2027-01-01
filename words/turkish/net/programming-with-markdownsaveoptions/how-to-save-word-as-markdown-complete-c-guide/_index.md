@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-10
 description: C# ile Word'ü Markdown olarak kaydetmeyi adım adım kod örnekleriyle öğrenin;
   dosyaya akış kopyalama ve gömülü kaynakları çıkarma konularını kapsayarak hatasız
   dışa aktarım yapın.
-draft: false
 keywords:
 - how to save word as markdown
 - copy stream to file c#

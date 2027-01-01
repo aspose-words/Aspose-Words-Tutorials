@@ -176,6 +176,6 @@ Bạn có thể thoải mái thử nghiệm với các tệp nguồn khác nhau,
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tối ưu dấu trang PDF bằng Aspose.Words cho Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Tạo PDF có thể truy cập – Hướng dẫn từng bước cho tuân thủ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Tạo PDF có thể truy cập từ Word – Hướng dẫn đầy đủ](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Tối ưu dấu trang PDF bằng Aspose.Words cho Python](/words/vi/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Tạo PDF có thể truy cập – Hướng dẫn từng bước cho tuân thủ PDF/UA](/words/vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Tạo PDF có thể truy cập từ Word – Hướng dẫn đầy đủ](/words/vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

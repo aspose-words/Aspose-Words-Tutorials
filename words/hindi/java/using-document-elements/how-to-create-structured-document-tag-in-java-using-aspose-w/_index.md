@@ -205,6 +205,6 @@ Running this program produces `output.docx` in the folder you specified. The fil
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create New Word Document – Step‑by‑Step Guide to Adding a Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [Create word document with a plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Create New Word Document – Step‑by‑Step Guide to Adding a Structured Tag
+- [Create word document with a plain text content control](/words/hi/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- Add content control in Word document with Aspose.Words

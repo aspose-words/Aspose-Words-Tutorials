@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Pelajari cara mengekspor Office Math ke LaTeX dalam Python dengan Aspose.Words.
   Panduan langkah demi langkah ini menunjukkan cara mengekspor persamaan dari Word
   ke format LaTeX.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -186,6 +186,6 @@ if __name__ == "__main__":
 
 Tutorial berikut mencakup topik terkait yang erat yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Save docx as txt – Export Equations to LaTeX with Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/id/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Save docx as txt – Export Equations to LaTeX with Aspose.Words](/words/id/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/id/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Crea un documento Word vuoto e inserisci un pulsante di comando usando
   Aspose.Words. Impara a impostare le dimensioni del pulsante e ad aggiungere un pulsante
   cliccabile in C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -226,5 +226,5 @@ Buona programmazione e divertiti a creare documenti Word più ricchi con control
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/it/net/working-with-shapes/add-group-shape/)
+- [Create Word Document with Aspose.Words for .NET](/words/it/net/add-content-using-document-builder/insert-paragraph/)

@@ -179,6 +179,6 @@ Boldog diagramkészítést!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről-lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre fánkdiagramot egy Word dokumentumban Java-val](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Word dokumentum mentése a fánkdiagram Java-ban történő szerkesztése után](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Kördiagram beszúrása Java-ban – Kiugrás, Forgatás és Szeletek kiemelése](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Hogyan hozzunk létre fánkdiagramot egy Word dokumentumban Java-val](/words/hu/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Word dokumentum mentése a fánkdiagram Java-ban történő szerkesztése után](/words/hu/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Kördiagram beszúrása Java-ban – Kiugrás, Forgatás és Szeletek kiemelése](/words/hu/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

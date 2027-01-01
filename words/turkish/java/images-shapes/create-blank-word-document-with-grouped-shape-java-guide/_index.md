@@ -193,6 +193,6 @@ Kodlamanın tadını çıkarın ve aşağıdaki yorumlarda kendi varyasyonların
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak eksiksiz çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Word Belgesi Oluşturma Java – Gölge Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java ile PDF Belgeleri Oluşturma | Document Processing API](/words/english/java/)
+- [Word Belgesi Oluşturma Java – Gölge Efektiyle Dikdörtgen Şekil Ekleme](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java ile PDF Belgeleri Oluşturma | Document Processing API](/words/tr/java/)

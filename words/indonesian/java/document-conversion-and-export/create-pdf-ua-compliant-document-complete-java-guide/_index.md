@@ -214,6 +214,6 @@ Punya pertanyaan tentang kasus tepi atau butuh bantuan debugging file tertentu? 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | API Pemrosesan Dokumen](/words/english/java/)
-- [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
+- [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | API Pemrosesan Dokumen](/words/id/java/)
+- [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/id/java/document-converting/using-document-converting/)

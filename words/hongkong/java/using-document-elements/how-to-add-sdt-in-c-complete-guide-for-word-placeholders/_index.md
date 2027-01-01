@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: 如何使用 Aspose.Words 快速加入 SDT。學習在 .docx 檔案中建立 Word 佔位符並插入純文字控制項。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ After the SDT
 
 以下教學與本指南所示技術緊密相關，並提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [如何在 Aspose.Words for Java 中的唯讀文件建立可編輯範圍](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [在 Aspose.Words for Java 中新增書籤 – 插入、更新、刪除](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並加入內容](/words/zh-hant/java/document-manipulation/adding-content-using-documentbuilder/)
+- [如何在 Aspose.Words for Java 中的唯讀文件建立可編輯範圍](/words/zh-hant/java/security-protection/editable-ranges-aspose-words-java/)
+- [在 Aspose.Words for Java 中新增書籤 – 插入、更新、刪除](/words/zh-hant/java/content-management/aspose-words-java-manage-bookmarks/)

@@ -258,4 +258,4 @@ public class DocumentController : ControllerBase
 
 บทแนะนำต่อไปนี้เกี่ยวกับหัวข้อที่ใกล้เคียงและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ ทุกแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีตรวจจับฟอนต์ใน Aspose.Words – จัดการการเตือนและการตั้งค่า](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [วิธีตรวจจับฟอนต์ใน Aspose.Words – จัดการการเตือนและการตั้งค่า](/words/th/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: 使用 Aspose.Words 在 Python 中恢復受損的 DOCX 檔案。學習如何安全開啟受損的 DOCX，並以最少的程式碼還原內容。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -237,6 +237,6 @@ try:
 
 以下教學與本指南示範的技巧緊密相關，能進一步深化你的應用。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [恢復損毀的 DOCX – 開啟與載入 Word 文件](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [恢復損毀的 DOCX 並將 Word 轉換為 Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [如何恢復 docx – 設定復原模式並開啟損毀的 Word 檔案](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [恢復損毀的 DOCX – 開啟與載入 Word 文件](/words/zh-hant/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [恢復損毀的 DOCX 並將 Word 轉換為 Markdown](/words/zh-hant/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [如何恢復 docx – 設定復原模式並開啟損毀的 Word 檔案](/words/zh-hant/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

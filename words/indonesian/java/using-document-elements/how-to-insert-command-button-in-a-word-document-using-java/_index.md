@@ -214,6 +214,6 @@ Anda kini tahu cara **menyisipkan tombol perintah** ke dalam dokumen Word menggu
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Insert Combo Box Form Field in Word Document](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [Insert Check Box Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Insert Combo Box Form Field in Word Document](/words/id/net/working-with-form-fields/insert-form-fields/)
+- [Insert Check Box Form Field In Word Document](/words/id/net/add-content-using-documentbuilder/insert-check-box-form-field/)

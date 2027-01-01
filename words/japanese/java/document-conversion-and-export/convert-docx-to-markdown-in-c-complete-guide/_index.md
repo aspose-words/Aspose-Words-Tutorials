@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: C# で docx を markdown に素早く変換し、docx から画像をエクスポートする方法や、Word を markdown として保存する際の画像パスの変更方法を学びましょう。
-draft: false
 keywords:
 - docx to markdown c#
 - how to export images

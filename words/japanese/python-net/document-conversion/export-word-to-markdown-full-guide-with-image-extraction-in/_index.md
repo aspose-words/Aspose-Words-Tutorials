@@ -284,6 +284,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで学んだテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装の探索に役立ちます。
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/ja/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/ja/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/ja/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

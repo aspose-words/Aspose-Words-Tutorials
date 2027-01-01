@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: 学习如何在 Word 中创建饼图、添加数据系列，并使用 Java 将图表保存为 PNG。按照一步一步的指南快速获得结果。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -165,6 +165,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每个资源均提供完整可运行的代码示例和逐步说明。
 
-- [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
-- [使用 Aspose.Words for .NET 创建 Word 散点图](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [在 Word 中使用 Aspose.Words for .NET 插入柱状图](/words/english/net/working-with-charts/insert-column-chart/)
+- [如何使用 Aspose.Words for Java 创建柱状图](/words/zh/java/document-conversion-and-export/using-charts/)
+- [使用 Aspose.Words for .NET 创建 Word 散点图](/words/zh/net/working-with-charts/insert-scatter-chart/)
+- [在 Word 中使用 Aspose.Words for .NET 插入柱状图](/words/zh/net/working-with-charts/insert-column-chart/)

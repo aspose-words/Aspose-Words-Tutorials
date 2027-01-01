@@ -205,6 +205,6 @@ Chúc lập trình vui vẻ, và giữ tài liệu của bạn luôn không th�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Quản lý Chữ ký Kỹ thuật số Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Cách Tạo Phạm vi Có Thể Chỉnh Sửa trong Tài liệu Chỉ Đọc Sử dụng Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Cách Tải Tài liệu Word với Aspose.Words Java: Hướng dẫn Toàn diện](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Quản lý Chữ ký Kỹ thuật số Aspose Words Java](/words/vi/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Cách Tạo Phạm vi Có Thể Chỉnh Sửa trong Tài liệu Chỉ Đọc Sử dụng Aspose.Words for Java](/words/vi/java/security-protection/editable-ranges-aspose-words-java/)
+- [Cách Tải Tài liệu Word với Aspose.Words Java: Hướng dẫn Toàn diện](/words/vi/java/document-operations/aspose-words-java-master-word-processing/)

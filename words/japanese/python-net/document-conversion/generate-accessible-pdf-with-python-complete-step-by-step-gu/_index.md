@@ -270,6 +270,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、関連性の高いトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能をマスターしたり、代替実装アプローチを自分のプロジェクトに取り入れたりする際に役立ちます。
 
-- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Advanced PDF Manipulation with Aspose.Words for Python&#58; A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/ja/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Advanced PDF Manipulation with Aspose.Words for Python&#58; A Comprehensive Guide](/words/ja/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python Pdf Manipulation](/words/ja/python-net/document-operations/aspose-words-python-pdf-manipulation/)

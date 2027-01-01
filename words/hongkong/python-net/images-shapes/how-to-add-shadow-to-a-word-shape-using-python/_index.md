@@ -213,5 +213,5 @@ shape = doc.inline_shapes[0]._inline
 
 以下教學與本指南緊密相關，能進一步擴展您的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助您掌握更多 API 功能或探索其他實作方式。
 
-- [建立 Word 文件 Java – 新增矩形形狀並套用陰影效果](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [如何從 Word 儲存 Markdown – 完整 Python 指南](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [建立 Word 文件 Java – 新增矩形形狀並套用陰影效果](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [如何從 Word 儲存 Markdown – 完整 Python 指南](/words/zh-hant/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

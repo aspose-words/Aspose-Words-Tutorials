@@ -248,5 +248,5 @@ Ahora dispones de una receta sólida, de extremo a extremo, para **guardar DOCX 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [guardar docx como pdf con Aspose.Words – Guía completa en C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Guardar Word como PDF con Aspose.Words – Guía completa en C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [guardar docx como pdf con Aspose.Words – Guía completa en C#](/words/es/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Guardar Word como PDF con Aspose.Words – Guía completa en C#](/words/es/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

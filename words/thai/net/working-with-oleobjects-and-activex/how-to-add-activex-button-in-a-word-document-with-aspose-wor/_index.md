@@ -212,6 +212,6 @@ cmdBtn.Top = 200;    // points from the top margin
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง
 
-- [สร้างเอกสาร Word พร้อม Header และ Footer ด้วย Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [สร้างเอกสาร Word พร้อมตารางด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [สร้างเอกสาร Word พร้อม Header และ Footer ด้วย Aspose.Words](/words/th/net/header-footer-formatting/create-header-footer/)
+- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-shapes/add-group-shape/)
+- [สร้างเอกสาร Word พร้อมตารางด้วย Aspose.Words](/words/th/net/add-content-using-document-builder/build-table/)

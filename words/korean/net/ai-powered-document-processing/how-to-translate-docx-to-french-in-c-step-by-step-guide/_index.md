@@ -234,6 +234,6 @@ GroupDocs.Translation은 보안상의 이유로 매크로를 제거합니다. �
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하는 주제로, 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [DOCX를 프랑스어로 번역하고 문서 번역 자동화하기](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [빈 Word 문서를 만들고 프랑스어로 번역하기](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [C#에서 AI를 활용해 docx를 프랑스어로 번역하기](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [DOCX를 프랑스어로 번역하고 문서 번역 자동화하기](/words/ko/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [빈 Word 문서를 만들고 프랑스어로 번역하기](/words/ko/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [C#에서 AI를 활용해 docx를 프랑스어로 번역하기](/words/ko/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

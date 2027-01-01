@@ -252,5 +252,5 @@ Voel je vrij om een reactie achter te laten als je ergens tegenaan loopt, of dee
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [DOCX opslaan als PDF met Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Word opslaan als PDF met Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [DOCX opslaan als PDF met Aspose.Words – Complete C# Guide](/words/nl/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word opslaan als PDF met Aspose.Words – Complete C# Guide](/words/nl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

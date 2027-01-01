@@ -236,5 +236,5 @@ Nyní, když víte **jak vložit ActiveX** a máte funkční příklad **vytvoř
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přidat ActiveX tlačítko do dokumentu Word s Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Vytvořte dokument Word s ActiveX tlačítkem – průvodce pro C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Jak přidat ActiveX tlačítko do dokumentu Word s Aspose.Words](/words/cs/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [Vytvořte dokument Word s ActiveX tlačítkem – průvodce pro C#](/words/cs/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

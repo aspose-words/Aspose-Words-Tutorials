@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Naučte se, jak vytvořit obdélníkový tvar ve Word dokumentu pomocí C#.
   Průvodce také pokrývá nastavení velikosti tvaru, nastavení pozice tvaru a seskupování
   tvarů ve Wordu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,4 +240,4 @@ Neváhejte experimentovat s různými velikostmi, pozicemi a dalšími typy tvar
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/cs/net/working-with-shapes/add-group-shape/)

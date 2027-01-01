@@ -249,6 +249,6 @@ Summary written to YOUR_DIRECTORY/summary_20230817_143200.txt
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Java टेक्स्ट सारांश और अनुवाद Aspose.Words & AI के साथ](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [Python में AI सारांश और अनुवाद: Aspose.Words और OpenAI गाइड](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Java के लिए Aspose.Words के साथ प्लेन टेक्स्ट फ़ाइल कैसे बनाएं](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Java टेक्स्ट सारांश और अनुवाद Aspose.Words & AI के साथ](/words/hi/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [Python में AI सारांश और अनुवाद: Aspose.Words और OpenAI गाइड](/words/hi/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Java के लिए Aspose.Words के साथ प्लेन टेक्स्ट फ़ाइल कैसे बनाएं](/words/hi/java/document-loading-and-saving/saving-documents-as-text-files/)

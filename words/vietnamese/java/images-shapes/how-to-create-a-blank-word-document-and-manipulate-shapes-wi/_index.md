@@ -210,6 +210,6 @@ Những mở rộng này cho phép bạn xây dựng các mẫu tài liệu ph�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo tài liệu Word trống và nhóm các hình dạng trong Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Cách tạo và chèn hình ellipse và rectangle vào trong group shape trong tài liệu Word bằng Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Tạo tài liệu Word bằng chương trình, thêm và ẩn một hình dạng trong Java bằng Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Cách tạo tài liệu Word trống và nhóm các hình dạng trong Java](/words/vi/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- Cách tạo và chèn hình ellipse và rectangle vào trong group shape trong tài liệu Word bằng Aspose.Words
+- [Tạo tài liệu Word bằng chương trình, thêm và ẩn một hình dạng trong Java bằng Aspose.Words](/words/vi/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

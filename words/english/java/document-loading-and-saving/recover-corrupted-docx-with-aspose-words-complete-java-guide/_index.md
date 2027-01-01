@@ -240,6 +240,6 @@ Got more questions about document recovery, or want to see how to convert the re
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [How to save document as pdf with Aspose.Words for Java](/words/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/java/document-converting/converting-documents-images/)

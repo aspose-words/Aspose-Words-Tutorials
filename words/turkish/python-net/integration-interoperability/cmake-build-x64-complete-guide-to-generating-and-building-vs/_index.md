@@ -193,6 +193,6 @@ Denemekten, şeyleri kırmaktan ve ardından yeniden derlemekten çekinmeyin—s
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Tablo Oluştur](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Stil ile Tablo Oluştur](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Kenarlıklı Tablo Oluştur](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Tablo Oluştur](/words/tr/net/add-content-using-documentbuilder/build-table/)
+- [Stil ile Tablo Oluştur](/words/tr/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Kenarlıklı Tablo Oluştur](/words/tr/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

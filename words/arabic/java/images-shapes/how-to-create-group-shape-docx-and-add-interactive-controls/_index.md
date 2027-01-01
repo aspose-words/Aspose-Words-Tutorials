@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: تعرّف على كيفية إنشاء مجموعة أشكال في ملف docx، وإدراج زر أمر ActiveX،
   وتحميل Markdown إلى مستند Word باستخدام مثال كامل بلغة C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -290,5 +290,5 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [إنشاء markdown من Word – دليل C# كامل](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-shapes/add-group-shape/)
+- [إنشاء markdown من Word – دليل C# كامل](/words/ar/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

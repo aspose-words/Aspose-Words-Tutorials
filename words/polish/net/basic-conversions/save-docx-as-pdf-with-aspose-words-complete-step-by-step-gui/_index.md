@@ -249,5 +249,5 @@ Co dalej? Wypróbuj:
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
-- [zapisz docx jako pdf z Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Zapisz Word jako PDF z Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [zapisz docx jako pdf z Aspose.Words – Kompletny przewodnik C#](/words/pl/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Zapisz Word jako PDF z Aspose.Words – Kompletny przewodnik C#](/words/pl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

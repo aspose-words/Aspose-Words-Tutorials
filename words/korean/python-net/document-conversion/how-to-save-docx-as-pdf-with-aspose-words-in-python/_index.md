@@ -203,6 +203,6 @@ Word 페이지 수와 PDF 페이지 수가 일치하지 않으면 부동 형태�
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Words로 docx를 pdf로 저장 – 완전한 Java 가이드](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Aspose.Words로 docx를 pdf로 저장 – 완전한 C# 가이드](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Aspose.Words for Java로 문서를 pdf로 저장하는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words로 docx를 pdf로 저장 – 완전한 Java 가이드](/words/ko/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Aspose.Words로 docx를 pdf로 저장 – 완전한 C# 가이드](/words/ko/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words for Java로 문서를 pdf로 저장하는 방법](/words/ko/java/document-loading-and-saving/saving-documents-as-pdf/)

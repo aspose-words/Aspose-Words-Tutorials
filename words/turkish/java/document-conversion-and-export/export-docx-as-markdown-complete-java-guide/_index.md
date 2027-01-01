@@ -228,4 +228,4 @@ Denemeler yapın—callback mantığını değiştirin, farklı görsel formatla
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [DOCX Dönüştürürken Markdown'a Görsel Gömme](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [DOCX Dönüştürürken Markdown'a Görsel Gömme](/words/tr/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

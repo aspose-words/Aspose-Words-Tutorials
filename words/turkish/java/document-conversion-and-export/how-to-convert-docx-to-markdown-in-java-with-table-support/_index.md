@@ -225,6 +225,6 @@ Kodlamaktan keyif alın, ve Word'den markdown'a sorunsuz köprünün tadını ç
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Word Görsellerini Çıkar ve Kaydet – Aspose.Words for Java API Kullanarak DOCX'i Markdown'a Dönüştür](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
-- [Aspose.Words for Java ile DOCX'i Markdown'a Dönüştür – DOCX'i Markdown Olarak Kaydet](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-- [Word'ü Markdown Olarak Kaydet – Tabloları HTML Olarak Dışa Aktar Aspose.Words ile](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
+- [Word Görsellerini Çıkar ve Kaydet – Aspose.Words for Java API Kullanarak DOCX'i Markdown'a Dönüştür](/words/tr/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [Aspose.Words for Java ile DOCX'i Markdown'a Dönüştür – DOCX'i Markdown Olarak Kaydet](/words/tr/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Word'ü Markdown Olarak Kaydet – Tabloları HTML Olarak Dışa Aktar Aspose.Words ile](/words/tr/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)

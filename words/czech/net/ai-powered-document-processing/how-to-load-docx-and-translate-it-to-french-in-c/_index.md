@@ -260,6 +260,6 @@ Nyní víte, jak **how to load docx** soubory, provést operaci *translate docx 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přeložit docx do francouzštiny pomocí AI v C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [Jak načíst DOCX v C# – Kompletní průvodce](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
+- [Jak přeložit docx do francouzštiny pomocí AI v C#](/words/cs/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Jak načíst DOCX v C# – Kompletní průvodce](/words/cs/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Jak přepsat dokument v C# – Načíst, extrahovat a upravit DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)

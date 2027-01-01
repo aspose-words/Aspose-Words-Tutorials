@@ -221,6 +221,6 @@ A `SaveFormat` módosítása elegendő ahhoz, hogy ugyanazt a csoportosított gr
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum létrehozása Java‑ban – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilder segítségével az Aspose.Words for Java‑ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Téglalap alakzat létrehozása Word‑ben az Aspose.Words‑szal – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Word dokumentum létrehozása Java‑ban – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilder segítségével az Aspose.Words for Java‑ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Téglalap alakzat létrehozása Word‑ben az Aspose.Words‑szal – Lépésről‑lépésre útmutató](/words/hu/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

@@ -285,6 +285,6 @@ if (existing.Title == "CustomerName")
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Words for .NET에서 Document Builder를 사용한 콘텐츠 추가](/words/english/net/add-content-using-document-builder/)
-- [Aspose.Words를 사용한 Word 문서에 콘텐츠 추가 및 앞에 삽입](/words/english/net/document-sections/append-section-content/)
-- [Word 문서에 새 섹션 추가 | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
+- [Aspose.Words for .NET에서 Document Builder를 사용한 콘텐츠 추가](/words/ko/net/add-content-using-document-builder/)
+- [Aspose.Words를 사용한 Word 문서에 콘텐츠 추가 및 앞에 삽입](/words/ko/net/document-sections/append-section-content/)
+- [Word 문서에 새 섹션 추가 | Aspose.Words for .NET](/words/ko/net/document-sections/add-section/)

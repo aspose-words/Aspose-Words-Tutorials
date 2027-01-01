@@ -190,6 +190,6 @@ footnoteSeparator.appendChild(customRun);
 
 以下教學與本指南緊密相關，能進一步深化您對 API 的掌握，並提供其他實作方式供您在專案中參考。
 
-- [Words Processing with Footnote and Endnote](/words/english/net/working-with-footnote-and-endnote/)
-- [Set Footnote And End Note Position](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Words Processing with Footnote and Endnote](/words/zh-hant/net/working-with-footnote-and-endnote/)
+- [Set Footnote And End Note Position](/words/zh-hant/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/zh-hant/java/getting-started/aspose-words-java-version-info/)

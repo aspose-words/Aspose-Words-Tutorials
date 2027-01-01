@@ -260,5 +260,5 @@ Document loaded successfully.
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [在 Java 中捕捉字型替換警告 – 完整指南](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [在 Aspose.Words for Java 中使用文件選項與設定](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [在 Java 中捕捉字型替換警告 – 完整指南](/words/zh-hant/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [在 Aspose.Words for Java 中使用文件選項與設定](/words/zh-hant/java/document-manipulation/using-document-options-and-settings/)

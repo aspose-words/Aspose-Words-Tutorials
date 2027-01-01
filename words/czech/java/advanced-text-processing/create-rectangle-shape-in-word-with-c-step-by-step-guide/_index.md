@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Naučte se, jak uložit Word dokument .NET vytvořením rectangle shape,
   přidáním shadow efektu a exportem souboru pomocí Aspose.Words for C#. Postupujte
   podle krok‑za‑krokem průvodce.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

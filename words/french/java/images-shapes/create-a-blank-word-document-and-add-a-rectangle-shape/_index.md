@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Créez un document Word vierge, ajoutez une forme rectangle et masquez
   la forme dans Word à l’aide d’Aspose.Words. Code étape par étape pour les développeurs
   .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -190,6 +190,6 @@ Bon codage, et n’hésitez pas à expérimenter avec d’autres types de formes
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Create Word Document – How to Add Rectangle Shape and Shadow](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
+- [Create Word Document – How to Add Rectangle Shape and Shadow](/words/fr/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/fr/net/working-with-shapes/add-group-shape/)
+- [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide](/words/fr/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)

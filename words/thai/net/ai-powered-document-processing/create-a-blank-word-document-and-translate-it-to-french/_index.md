@@ -221,6 +221,6 @@ namespace AsposeDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานสมบูรณ์พร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญคุณสมบัติเพิ่มเติมของ API และสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create a Multi-Page Word Document with Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
-- [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [Create Word Document with Aspose.Words for .NET](/words/th/net/add-content-using-document-builder/insert-paragraph/)
+- [Create a Multi-Page Word Document with Aspose.Words](/words/th/net/add-content-using-document-builder/insert-break/)
+- [Create and Style a Word Document in Aspose.Words for .NET](/words/th/net/document-styling/apply-paragraph-style/)

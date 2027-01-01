@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: C#에서 빈 Word 문서를 만들고 사각형 도형을 추가합니다. Aspose.Words를 사용하여 도형을 삽입하고 그룹화하는
   방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -248,5 +248,5 @@ Aspose.Words는 파일 형식을 추상화하므로 동일한 코드가 `.doc`�
 
 다음 튜토리얼들은 이 가이드에서 사용한 기술을 기반으로 하여 관련 주제를 자세히 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Words for .NET을 사용하여 워드 문서에 도형 삽입](/words/english/net/working-with-shapes/insert-shape/)
-- [Aspose.Words for .NET을 사용하여 워드 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET을 사용하여 워드 문서에 도형 삽입](/words/ko/net/working-with-shapes/insert-shape/)
+- [Aspose.Words for .NET을 사용하여 워드 문서에 그룹 도형 만들기](/words/ko/net/working-with-shapes/add-group-shape/)

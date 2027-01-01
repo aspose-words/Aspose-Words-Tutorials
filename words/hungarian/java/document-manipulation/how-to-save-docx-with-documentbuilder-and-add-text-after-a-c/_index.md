@@ -267,6 +267,6 @@ Nyugodtan adaptáld a mintát a saját dokumentum‑generálási igényeidhez, �
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak a jelen cikkben bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket kínálnak a saját projektjeidben.
 
-- [Hogyan hozzunk létre űrlapmezőket és adjunk tartalmat a DocumentBuilder-rel az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Docx mentése PDF‑ként Java‑val – Teljes lépésről‑lépésre útmutató](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
-- [Docx mentése markdown formátumban Java‑val – Teljes lépésről‑lépésre útmutató](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
+- [Hogyan hozzunk létre űrlapmezőket és adjunk tartalmat a DocumentBuilder-rel az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Docx mentése PDF‑ként Java‑val – Teljes lépésről‑lépésre útmutató](/words/hu/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
+- [Docx mentése markdown formátumban Java‑val – Teljes lépésről‑lépésre útmutató](/words/hu/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)

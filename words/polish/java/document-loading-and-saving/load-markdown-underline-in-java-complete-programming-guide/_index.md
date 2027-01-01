@@ -203,5 +203,5 @@ Następnie eksploruj powiązane tematy, takie jak **zachowanie formatowania mark
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Master Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Master Markdown Load Options with Aspose.Words for Java](/words/pl/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Master Markdown Load Options Aspose Words Java](/words/pl/java/document-operations/master-markdown-load-options-aspose-words-java/)

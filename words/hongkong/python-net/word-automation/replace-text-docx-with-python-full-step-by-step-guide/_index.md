@@ -226,6 +226,6 @@ for filename in os.listdir(folder):
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，或在自己的專案中探索其他實作方式。
 
-- [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Simple Text Find And Replace In Word](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [Optimize Word Documents Using Aspose.Words for Python: A Complete Guide to Compatibility Settings](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [Word Document - Find And Replace Text](/words/zh-hant/net/find-and-replace-text/)
+- [Simple Text Find And Replace In Word](/words/zh-hant/net/find-and-replace-text/simple-find-replace/)
+- [Optimize Word Documents Using Aspose.Words for Python: A Complete Guide to Compatibility Settings](/words/zh-hant/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

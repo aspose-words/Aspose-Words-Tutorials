@@ -226,5 +226,5 @@ Tam bir dilbilgisi kontrolü gerçekleştirmek için **how to use aspose**'ı el
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Python'da AI Özetleme ve Çeviri&#58; Aspose.Words ve OpenAI Rehberi](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Aspose.Words ile Python'da Belge Değişkenlerini Yönetme&#58; Tam Kılavuz](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Python'da AI Özetleme ve Çeviri&#58; Aspose.Words ve OpenAI Rehberi](/words/tr/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Aspose.Words ile Python'da Belge Değişkenlerini Yönetme&#58; Tam Kılavuz](/words/tr/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

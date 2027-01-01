@@ -146,6 +146,6 @@ Dále zkuste kombinovat tuto techniku s dalšími možnostmi formátování, jak
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [How to apply shadow effect to a Word shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [Create Word Document Python – Add Shadow to Shape Guide](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/cs/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [How to apply shadow effect to a Word shape with Aspose.Words](/words/cs/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [Create Word Document Python – Add Shadow to Shape Guide](/words/cs/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

@@ -260,4 +260,4 @@ Van egy bonyolult betűkészlet‑helyettesítési szituáció, amivel küzdesz?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási megközelítéseket fedezhess fel.
 
-- [Hogyan észleljük a betűkészleteket az Aspose.Words‑ben – Figyelmeztetések és beállítások kezelése](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Hogyan észleljük a betűkészleteket az Aspose.Words‑ben – Figyelmeztetések és beállítások kezelése](/words/hu/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

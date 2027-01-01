@@ -270,5 +270,5 @@ Készen állsz, hogy beépítsd a saját projektedbe? Vedd a kódot, állítsd b
 
 ## Kapcsolódó oktatóanyagok
 
-- [Word konvertálása markdownba C#-ban – Teljes útmutató képek kinyerésével](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-- [docx konvertálása markdownba – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Word konvertálása markdownba C#-ban – Teljes útmutató képek kinyerésével](/words/hu/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [docx konvertálása markdownba – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

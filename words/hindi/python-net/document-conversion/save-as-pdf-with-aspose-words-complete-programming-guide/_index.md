@@ -251,6 +251,6 @@ print("All tasks completed successfully.")
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/hi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [How to save document as pdf with Aspose.Words for Java](/words/hi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/hi/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

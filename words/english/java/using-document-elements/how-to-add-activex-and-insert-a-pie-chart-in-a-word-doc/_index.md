@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: How to add ActiveX controls and insert a pie chart in a Word doc using
   Aspose.Words. Explode a slice and save as DOCX in a few steps.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Feel free to experiment with the code, replace the sample data, and integrate th
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/net/working-with-charts/insert-column-chart/)
+- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/net/working-with-charts/insert-simple-column-chart/)
+- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/net/working-with-charts/insert-bubble-chart/)

@@ -244,5 +244,5 @@ Issues found: 3 (processed in 1.42s)
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索替代实现方式：
 
-- [如何在 Java 中将 AI 与 Aspose.Words 集成 – AI 与机器学习](/words/english/java/ai-machine-learning-integration/)
-- [如何在 Java 中加载 HTML 并保存为 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [如何在 Java 中将 AI 与 Aspose.Words 集成 – AI 与机器学习](/words/zh/java/ai-machine-learning-integration/)
+- [如何在 Java 中加载 HTML 并保存为 DOCX](/words/zh/java/document-loading-and-saving/loading-and-saving-html-documents/)

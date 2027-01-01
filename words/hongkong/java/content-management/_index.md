@@ -168,5 +168,5 @@ A: 臨時授權可用於評估，但正式部署必須購買完整的商業授�
 ## 相關教學
 
 - [Aspose Words Java PDF 書籤大綱層級](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [使用 Aspose Words 在 Java 中建立空白 Word 文件](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- 使用 Aspose Words 在 Java 中建立空白 Word 文件
 - [提取 Word Java 超連結 – 精通 Aspose.Words 超連結管理](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

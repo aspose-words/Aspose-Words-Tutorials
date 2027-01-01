@@ -238,6 +238,6 @@ Từ đây, bạn có thể mở rộng giải pháp bằng cách thêm hình �
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm và Đặt trước nội dung trong tài liệu Word bằng Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Kết hợp nhiều tệp Word bằng Aspose.Words for Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [Áp dụng định dạng hàng trong tài liệu Word bằng Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [Thêm và Đặt trước nội dung trong tài liệu Word bằng Aspose.Words](/words/vi/net/document-sections/append-section-content/)
+- [Kết hợp nhiều tệp Word bằng Aspose.Words for Java](/words/vi/java/document-manipulation/cloning-and-combining-documents/)
+- [Áp dụng định dạng hàng trong tài liệu Word bằng Aspose.Words for .NET](/words/vi/net/working-with-table-styles-and-formatting/apply-row-formatting/)

@@ -288,5 +288,5 @@ Wypróbuj to w swoim projekcie, dostosuj `PdfSaveOptions` do swoich potrzeb jako
 
 ## Powiązane samouczki
 
-- [Konwertuj plik Word na PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Eksportuj nagłówki, stopki i zakładki dokumentu Word do dokumentu PDF](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Konwertuj plik Word na PDF](/words/pl/net/basic-conversions/docx-to-pdf/)
+- [Eksportuj nagłówki, stopki i zakładki dokumentu Word do dokumentu PDF](/words/pl/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

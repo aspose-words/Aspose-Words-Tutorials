@@ -179,5 +179,5 @@ A futtatás után három új fájlt találsz – `output.md`, `output.txt`, és 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/hu/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/hu/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

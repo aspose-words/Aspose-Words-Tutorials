@@ -206,6 +206,6 @@ Neváhejte experimentovat s různými typy tagů, názvy a umístění souborů.
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit nový dokument Word – krok za krokem průvodce přidáním strukturovaného tagu](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [Vytvořit dokument Word s plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Přidat content control do dokumentu Word pomocí Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Vytvořit nový dokument Word – krok za krokem průvodce přidáním strukturovaného tagu
+- [Vytvořit dokument Word s plain text content control](/words/cs/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- Přidat content control do dokumentu Word pomocí Aspose.Words

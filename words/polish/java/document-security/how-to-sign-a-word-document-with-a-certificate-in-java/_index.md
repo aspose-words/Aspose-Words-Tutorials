@@ -242,6 +242,6 @@ Następnie eksploruj powiązane tematy, takie jak **dodawanie autorytetów znacz
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak podpisać pliki docx certyfikatem PFX – przewodnik krok po kroku](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-- [Jak cyfrowo podpisać dokument Word przy użyciu Javy](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
-- [Podpisz dokument Word w Javie przy użyciu Aspose.Words – Kompletny przewodnik](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
+- [Jak podpisać pliki docx certyfikatem PFX – przewodnik krok po kroku](/words/pl/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
+- [Jak cyfrowo podpisać dokument Word przy użyciu Javy](/words/pl/java/document-security/how-to-digitally-sign-word-document-using-java/)
+- [Podpisz dokument Word w Javie przy użyciu Aspose.Words – Kompletny przewodnik](/words/pl/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)

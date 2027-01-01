@@ -171,6 +171,6 @@ Se qualche file non si apre, riesegui lo script con `load_options.recovery_mode 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come recuperare file docx corrotti usando Aspose.Words per Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
-- [Come convertire DOCX in PDF in Python usando Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [Come salvare Word come PDF e convertire DOCX in Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Come recuperare file docx corrotti usando Aspose.Words per Python](/words/it/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
+- [Come convertire DOCX in PDF in Python usando Aspose.Words](/words/it/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Come salvare Word come PDF e convertire DOCX in Markdown](/words/it/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

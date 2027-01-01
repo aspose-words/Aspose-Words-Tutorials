@@ -193,6 +193,6 @@ public class PieChartFormattingDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφείς θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [How to create column chart using Aspose.Words for Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/el/java/)
+- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/el/java/document-conversion-and-export/using-watermarks-to-documents/)

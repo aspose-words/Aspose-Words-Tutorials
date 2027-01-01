@@ -189,6 +189,6 @@ for (String missingFont : missingFontsSet) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخدام الخطوط في Aspose.Words لـ Java](/words/english/java/using-document-elements/using-fonts/)
-- [التقاط تحذيرات استبدال الخطوط في Java باستخدام Aspose.Words – دليل شامل](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [كيفية اكتشاف الخطوط في Aspose.Words – التعامل مع التحذيرات والإعدادات](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [استخدام الخطوط في Aspose.Words لـ Java](/words/ar/java/using-document-elements/using-fonts/)
+- [التقاط تحذيرات استبدال الخطوط في Java باستخدام Aspose.Words – دليل شامل](/words/ar/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [كيفية اكتشاف الخطوط في Aspose.Words – التعامل مع التحذيرات والإعدادات](/words/ar/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

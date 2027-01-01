@@ -218,6 +218,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/id/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/id/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/id/net/programming-with-sdt/rich-text-box-content-control/)

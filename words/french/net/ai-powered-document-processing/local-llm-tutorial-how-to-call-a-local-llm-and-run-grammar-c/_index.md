@@ -251,6 +251,6 @@ Chacune de ces idées s’appuie sur les concepts de base abordés dans ce **tut
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Charger avec encodage dans un document Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Charger un document Word chiffré](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Récupérer un DOCX corrompu – Ouvrir & charger un document Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Charger avec encodage dans un document Word](/words/fr/net/programming-with-loadoptions/load-with-encoding/)
+- [Charger un document Word chiffré](/words/fr/net/programming-with-loadoptions/load-encrypted-document/)
+- [Récupérer un DOCX corrompu – Ouvrir & charger un document Word](/words/fr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

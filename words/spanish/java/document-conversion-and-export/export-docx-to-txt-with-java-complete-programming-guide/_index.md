@@ -208,6 +208,6 @@ Acabas de aprender cómo **exportar docx a txt** con Java, garantizando que cada
 
 ## Tutoriales relacionados
 
-- [Convertir Docx a Txt](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – Convertir DOCX a PDF en Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Convertir Docx a Txt](/words/es/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – Convertir DOCX a PDF en Java](/words/es/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/es/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

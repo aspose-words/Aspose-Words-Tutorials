@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Skapa PDF-dokument i C# och lär dig hur du lägger till en rektangel,
   sätter fyllningsfärg, justerar formens storlek och ställer in formens transparens
   på bara några steg.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

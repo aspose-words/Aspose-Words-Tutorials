@@ -268,6 +268,6 @@ Buon coding e divertiti a creare PDF che tutti possano leggere!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Advanced PDF Manipulation with Aspose.Words for Python&#58; A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/it/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Advanced PDF Manipulation with Aspose.Words for Python&#58; A Comprehensive Guide](/words/it/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python Pdf Manipulation](/words/it/python-net/document-operations/aspose-words-python-pdf-manipulation/)

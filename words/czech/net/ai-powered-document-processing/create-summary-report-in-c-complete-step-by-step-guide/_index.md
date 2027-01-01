@@ -305,5 +305,5 @@ Nahraďte zástupné metody `Summarize` skutečnými HTTP voláními na příslu
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou ovládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořte markdown z Wordu – Kompletní průvodce v C#](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-- [Vytvořte Word dokument s tabulkou pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- Vytvořte markdown z Wordu – Kompletní průvodce v C#
+- [Vytvořte Word dokument s tabulkou pomocí Aspose.Words](/words/cs/net/add-content-using-document-builder/build-table/)

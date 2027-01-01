@@ -267,6 +267,6 @@ These patterns show that **how to add content control** is just the beginning; A
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [使用 Document Builder 在 Aspose.Words for .NET 中添加内容](/words/english/net/add-content-using-document-builder/)
-- [使用 Aspose.Words 在 Word 文档中追加和前置内容](/words/english/net/document-sections/append-section-content/)
-- [向 Word 文档添加新节 | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
+- [使用 Document Builder 在 Aspose.Words for .NET 中添加内容](/words/zh/net/add-content-using-document-builder/)
+- [使用 Aspose.Words 在 Word 文档中追加和前置内容](/words/zh/net/document-sections/append-section-content/)
+- [向 Word 文档添加新节 | Aspose.Words for .NET](/words/zh/net/document-sections/add-section/)

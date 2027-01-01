@@ -206,6 +206,6 @@ Sie haben jetzt eine vollständige
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word‑zu‑PDF‑Tutorial: DOCX in PDF mit Aspose.Words konvertieren](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Word als PDF in C# speichern – Vollständige Anleitung zum Konvertieren von DOCX zu PDF mit Shape‑Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [DOCX als PDF mit Aspose.Words speichern – Vollständiger Java‑Leitfaden](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Word‑zu‑PDF‑Tutorial: DOCX in PDF mit Aspose.Words konvertieren](/words/de/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Word als PDF in C# speichern – Vollständige Anleitung zum Konvertieren von DOCX zu PDF mit Shape‑Export](/words/de/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [DOCX als PDF mit Aspose.Words speichern – Vollständiger Java‑Leitfaden](/words/de/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)

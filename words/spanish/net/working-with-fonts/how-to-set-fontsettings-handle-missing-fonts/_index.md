@@ -199,4 +199,4 @@ Ahora tienes un patrón sólido y listo para producción para **cómo configurar
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Cómo detectar fuentes en Aspose.Words – Manejar advertencias y configuraciones](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Cómo detectar fuentes en Aspose.Words – Manejar advertencias y configuraciones](/words/es/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

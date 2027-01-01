@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Apprenez comment insérer une ellipse et comment ajouter une forme rectangulaire
   dans Word en utilisant Aspose.Words. Inclut le déplacement du curseur vers la forme
   et comment créer une forme groupée.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -167,5 +167,5 @@ Prêt à explorer davantage ? Essayez de combiner cette technique avec **comme
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer un document Word vierge et ajouter une forme ellipse cachée en C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-- [Comment créer un docx avec forme groupée et ajouter des contrôles interactifs en C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
+- [Comment créer un document Word vierge et ajouter une forme ellipse cachée en C#](/words/fr/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [Comment créer un docx avec forme groupée et ajouter des contrôles interactifs en C#](/words/fr/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)

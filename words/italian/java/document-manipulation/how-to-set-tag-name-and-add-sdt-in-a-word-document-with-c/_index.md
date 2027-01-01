@@ -219,5 +219,5 @@ Da qui
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Aggiungere contenuto usando Document Builder in Aspose.Words per .NET](/words/english/net/add-content-using-document-builder/)
-- [Documento Word - Come rimuovere contenuto](/words/english/net/remove-content/)
+- [Aggiungere contenuto usando Document Builder in Aspose.Words per .NET](/words/it/net/add-content-using-document-builder/)
+- [Documento Word - Come rimuovere contenuto](/words/it/net/remove-content/)

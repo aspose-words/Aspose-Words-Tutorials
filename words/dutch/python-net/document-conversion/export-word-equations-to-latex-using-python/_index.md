@@ -171,6 +171,6 @@ Voel je vrij om met de code te experimenteren, de paden aan te passen, of de log
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [save docx als txt – Export Word Math naar LaTeX met Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [Convert docx naar txt en export Word‑vergelijkingen naar LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [Document opslaan als TXT – Export Word Math naar LaTeX met Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [save docx als txt – Export Word Math naar LaTeX met Python](/words/nl/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [Convert docx naar txt en export Word‑vergelijkingen naar LaTeX](/words/nl/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [Document opslaan als TXT – Export Word Math naar LaTeX met Aspose.Words](/words/nl/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

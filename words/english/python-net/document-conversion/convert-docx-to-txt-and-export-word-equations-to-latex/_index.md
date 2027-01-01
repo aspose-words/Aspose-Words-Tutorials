@@ -178,5 +178,5 @@ By mastering **convert docx to txt** and the associated LaTeX export, you unlock
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

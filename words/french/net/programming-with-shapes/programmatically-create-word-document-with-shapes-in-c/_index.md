@@ -167,5 +167,5 @@ Lorsque vous ouvrez `GroupShape.docx` dans Microsoft Word, vous verrez un rectan
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Créer un document Word – Insérer une forme rectangle & ombre en C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
-- [Créer un document Word programmatique et regrouper des formes en C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
+- [Créer un document Word programmatique et regrouper des formes en C#](/words/fr/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Créer programmatique un document Word avec une forme groupée](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)

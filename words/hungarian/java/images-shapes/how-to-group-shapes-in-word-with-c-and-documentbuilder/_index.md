@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Tanulja meg, hogyan csoportosíthatja a formákat a Wordben C#-al. Ez az
   útmutató bemutatja, hogyan szúrjon be téglalap alakzatot, hogyan csoportosítson
   több alakzatot, és hogyan hozzon létre programozottan egy üres Word-fájlt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -282,5 +282,5 @@ Ezután a főprogramban a `new Document()` sort cserélheti a `CreateBlankWordFi
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-- [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/insert-shape/)
+- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/add-group-shape/)
+- [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/insert-shape/)

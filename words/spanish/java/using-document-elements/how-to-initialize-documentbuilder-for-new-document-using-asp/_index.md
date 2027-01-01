@@ -198,6 +198,6 @@ Desde aquí puedes explorar controles de formulario adicionales (`Forms2OleContr
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Add a watermark to a document using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/es/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to save document as pdf with Aspose.Words for Java](/words/es/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Add a watermark to a document using Aspose.Words for Java](/words/es/java/document-conversion-and-export/using-watermarks-to-documents/)

@@ -213,6 +213,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/pl/net/header-footer-formatting/create-header-footer/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/pl/net/working-with-shapes/add-group-shape/)
+- [Create a Word Document with Table Using Aspose.Words](/words/pl/net/add-content-using-document-builder/build-table/)

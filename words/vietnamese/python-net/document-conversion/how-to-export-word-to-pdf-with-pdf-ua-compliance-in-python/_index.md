@@ -152,5 +152,5 @@ Hãy tự do thử nghiệm các tùy chọn lưu khác nhau—như nhúng phôn
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo PDF từ Word – Hướng dẫn Python đầy đủ với Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Tạo PDF có thể truy cập từ Word bằng Python – Hướng dẫn từng bước](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [Tạo PDF từ Word – Hướng dẫn Python đầy đủ với Aspose.Words](/words/vi/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Tạo PDF có thể truy cập từ Word bằng Python – Hướng dẫn từng bước](/words/vi/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

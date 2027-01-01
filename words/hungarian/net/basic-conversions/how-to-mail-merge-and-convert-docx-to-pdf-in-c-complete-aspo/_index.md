@@ -288,6 +288,6 @@ Van olyan szituáció, ami nem szerepelt? Hagyj megjegyzést, és együtt mélye
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Mail Merge in Java with Custom Data Using Aspose.Words: A Comprehensive Guide](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
-- [Master Mail Merge with HTML & Images using Aspose.Words for Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
+- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/hu/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Mail Merge in Java with Custom Data Using Aspose.Words: A Comprehensive Guide](/words/hu/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
+- [Master Mail Merge with HTML & Images using Aspose.Words for Java](/words/hu/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)

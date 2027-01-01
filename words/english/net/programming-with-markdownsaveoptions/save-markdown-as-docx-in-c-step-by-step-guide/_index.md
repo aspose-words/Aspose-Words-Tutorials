@@ -223,5 +223,5 @@ Ready to automate your documentation workflow? Try converting a batch of Markdow
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [save docx as markdown – Full C# Guide with Image Extraction](/words/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Convert Docx File To Markdown](/words/net/basic-conversions/docx-to-markdown/)

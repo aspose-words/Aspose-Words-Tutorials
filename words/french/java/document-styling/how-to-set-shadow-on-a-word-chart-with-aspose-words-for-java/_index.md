@@ -221,6 +221,6 @@ Prêt pour le prochain défi ? Explorez **comment ajouter des étiquettes de d
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer un graphique en colonnes avec Aspose.Words pour Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d'ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Comment définir LoadOptions dans Aspose.Words pour Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Comment créer un graphique en colonnes avec Aspose.Words pour Java](/words/fr/java/document-conversion-and-export/using-charts/)
+- [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d'ombre](/words/fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Comment définir LoadOptions dans Aspose.Words pour Java](/words/fr/java/document-loading-and-saving/using-load-options/)

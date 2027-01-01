@@ -222,4 +222,4 @@ Jika PDF terbuka tanpa error dan Markdown dirender dengan benar, Anda telah berh
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/id/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

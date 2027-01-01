@@ -242,6 +242,6 @@ Bạn có thể thoải mái thử nghiệm các cài đặt tùy chọn, tích 
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu Word dưới dạng Markdown – Hướng dẫn đầy đủ để chuyển đổi DOCX sang Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [Lưu Word dưới dạng Markdown – Xuất Math sang LaTeX với Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [Lưu docx dưới dạng markdown – Xuất Word Math sang LaTeX với Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [Lưu Word dưới dạng Markdown – Hướng dẫn đầy đủ để chuyển đổi DOCX sang Markdown](/words/vi/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [Lưu Word dưới dạng Markdown – Xuất Math sang LaTeX với Java](/words/vi/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [Lưu docx dưới dạng markdown – Xuất Word Math sang LaTeX với Aspose.Words](/words/vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

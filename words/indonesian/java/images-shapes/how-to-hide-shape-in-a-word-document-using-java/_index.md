@@ -215,6 +215,6 @@ Menjelajahi ekstensi ini akan memperdalam kontrol Anda atas otomasi dokumen Word
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat shape persegi panjang di Word dengan Java – Panduan Lengkap](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Tambahkan bayangan ke shape di Word – Panduan Aspose.Words Lengkap](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [Buat Dokumen Word dengan Java – Tambahkan Shape Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Buat shape persegi panjang di Word dengan Java – Panduan Lengkap](/words/id/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- Tambahkan bayangan ke shape di Word – Panduan Aspose.Words Lengkap
+- [Buat Dokumen Word dengan Java – Tambahkan Shape Persegi Panjang dengan Efek Bayangan](/words/id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

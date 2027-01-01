@@ -240,6 +240,6 @@ Silakan bereksperimen dengan kode, sesuaikan dengan struktur file Anda sendiri, 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Java Text Summarization & Translation with Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Java Text Summarization & Translation with Aspose.Words & AI](/words/id/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/id/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [How to create plain text file with Aspose.Words for Java](/words/id/java/document-loading-and-saving/saving-documents-as-text-files/)

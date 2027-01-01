@@ -185,6 +185,6 @@ Markdown은 스타일링 기능이 제한적입니다. Aspose.Words는 제목, �
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words (Python)으로 docx를 markdown으로 변환하는 방법](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [Aspose.Words for Python을 사용하여 DOCX에서 markdown 내보내는 방법](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Aspose.Words for Python으로 Word를 markdown으로 저장하고 수식 보존하는 방법](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
+- [Aspose.Words (Python)으로 docx를 markdown으로 변환하는 방법](/words/ko/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [Aspose.Words for Python을 사용하여 DOCX에서 markdown 내보내는 방법](/words/ko/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Aspose.Words for Python으로 Word를 markdown으로 저장하고 수식 보존하는 방법](/words/ko/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)

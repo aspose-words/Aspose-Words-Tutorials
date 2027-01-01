@@ -243,6 +243,6 @@ Bereksperimenlah dengan koordinat, ukuran, dan tipe kontrol yang berbeda untuk m
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menggunakan OLE Objects dan Kontrol ActiveX di Aspose.Words untuk Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Membuat bentuk persegi panjang di Word dengan Aspose.Words – Panduan Langkah‑per‑Langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Menggunakan OLE Objects dan Kontrol ActiveX di Aspose.Words untuk Java](/words/id/java/using-document-elements/using-ole-objects-and-activex/)
+- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Membuat bentuk persegi panjang di Word dengan Aspose.Words – Panduan Langkah‑per‑Langkah](/words/id/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

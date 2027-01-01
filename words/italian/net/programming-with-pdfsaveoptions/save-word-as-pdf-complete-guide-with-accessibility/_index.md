@@ -173,4 +173,4 @@ Provalo, modifica le opzioni e lascia che i tuoi PDF parlino a tutti—lettori d
 
 ## Tutorial correlati
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/it/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

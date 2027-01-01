@@ -182,6 +182,6 @@ Ambos cambios visuales se reflejan instantáneamente en Word.
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Save Word with Password using Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [How to create column chart using Aspose.Words for Java](/words/es/java/document-conversion-and-export/using-charts/)
+- [How to save document as pdf with Aspose.Words for Java](/words/es/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Save Word with Password using Aspose.Words for Java](/words/es/java/document-loading-and-saving/advance-saving-options/)

@@ -263,6 +263,6 @@ Bạn có thể tự do thử nghiệm với các loại chứng chỉ khác nha
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Phát hiện chữ ký số trên tài liệu Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Truy cập và xác minh chữ ký trong tài liệu Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Ký dòng chữ ký hiện có trong tài liệu Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Phát hiện chữ ký số trên tài liệu Word](/words/vi/net/programming-with-fileformat/detect-document-signatures/)
+- [Truy cập và xác minh chữ ký trong tài liệu Word](/words/vi/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Ký dòng chữ ký hiện có trong tài liệu Word](/words/vi/net/programming-with-digital-signatures/signing-existing-signature-line/)

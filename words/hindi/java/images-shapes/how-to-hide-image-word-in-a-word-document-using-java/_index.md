@@ -185,6 +185,6 @@ Happy coding!
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [छुपी हुई तस्वीर के साथ नया Word दस्तावेज़ बनाएं – चरण-दर-चरण गाइड](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Word दस्तावेज़ Java बनाएं – Aspose.Words के साथ इमेज सम्मिलित और छुपाएँ](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Java का उपयोग करके Word दस्तावेज़ में शेप को कैसे छुपाएँ](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [छुपी हुई तस्वीर के साथ नया Word दस्तावेज़ बनाएं – चरण-दर-चरण गाइड](/words/hi/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Word दस्तावेज़ Java बनाएं – Aspose.Words के साथ इमेज सम्मिलित और छुपाएँ](/words/hi/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Java का उपयोग करके Word दस्तावेज़ में शेप को कैसे छुपाएँ](/words/hi/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: Xuất DOCX sang PDF ngay lập tức và học cách tạo các tệp PDF/UA 2.0 có
   khả năng truy cập. Bao gồm các mẹo chuyển Word sang PDF và các bước lưu dưới dạng
   PDF UA.
-draft: false
 keywords:
 - export docx to pdf
 - convert word to pdf

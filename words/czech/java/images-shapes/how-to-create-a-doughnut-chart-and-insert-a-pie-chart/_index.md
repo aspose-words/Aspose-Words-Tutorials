@@ -183,6 +183,6 @@ Nyní víte, jak **vytvořit donutový graf** a **vložit koláčový graf** v J
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak vytvořit donutový graf ve Word dokumentu pomocí Javy](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Uložit Word dokument po úpravě donutového grafu v Javě](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Vložit koláčový graf v Javě – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Jak vytvořit donutový graf ve Word dokumentu pomocí Javy](/words/cs/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Uložit Word dokument po úpravě donutového grafu v Javě](/words/cs/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Vložit koláčový graf v Javě – Explode, Rotate & Highlight Slices](/words/cs/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

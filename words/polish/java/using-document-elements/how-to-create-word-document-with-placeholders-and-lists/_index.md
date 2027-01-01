@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Dowiedz się, jak tworzyć dokumenty Word w C# przy użyciu Aspose.Words,
   ustawiać tekst zastępczy, dodawać elementy listy oraz korzystać z kontrolek SDT
   do zaawansowanej automatyzacji Worda.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ Feel free to experiment with different control types, styling options, and integ
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Utwórz dokument Word z Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Utwórz stylowaną tabelę w dokumencie Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Utwórz dokument Word z Aspose.Words for .NET](/words/pl/net/add-content-using-document-builder/insert-paragraph/)
+- [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/pl/net/header-footer-formatting/create-header-footer/)
+- [Utwórz stylowaną tabelę w dokumencie Word przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-table-styles-and-formatting/create-table-style/)

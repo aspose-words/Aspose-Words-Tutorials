@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Создайте пустой документ Word на C# и узнайте, как вставить групповую
   форму, затем добавить прямоугольник в эту группу. Это руководство пошагово охватывает
   группировку нескольких форм.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -153,5 +153,5 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to create blank Word document and group shapes in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [How to group shapes in Word and add shapes to Word document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [How to create blank Word document and group shapes in C#](/words/ru/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [How to group shapes in Word and add shapes to Word document](/words/ru/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

@@ -241,6 +241,6 @@ chart.setFirstSliceAngle(45);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [πώς να εισάγετε διάγραμμα πίτας σε Word – προσθήκη ποσοστού ετικέτας δεδομένων](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Πώς να εκτοξεύσετε τμήμα πίτας σε Java – tutorial διαγράμματος Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Εισαγωγή διαγράμματος πίτας σε Java – Εκτόξευση, Περιστροφή & Επισήμανση Τμημάτων](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [πώς να εισάγετε διάγραμμα πίτας σε Word – προσθήκη ποσοστού ετικέτας δεδομένων](/words/el/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Πώς να εκτοξεύσετε τμήμα πίτας σε Java – tutorial διαγράμματος Aspose.Words](/words/el/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Εισαγωγή διαγράμματος πίτας σε Java – Εκτόξευση, Περιστροφή & Επισήμανση Τμημάτων](/words/el/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

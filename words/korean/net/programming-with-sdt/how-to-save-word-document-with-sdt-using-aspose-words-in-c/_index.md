@@ -231,5 +231,5 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 데 도움이 되는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있습니다.
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/ko/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/ko/net/add-content-using-document-builder/insert-inline-image/)

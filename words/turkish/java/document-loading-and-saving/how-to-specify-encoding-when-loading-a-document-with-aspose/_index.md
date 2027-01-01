@@ -263,6 +263,6 @@ Artık Aspose.Words for Java ile bir belgeyi yüklerken **kodlamayı nasıl beli
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini hâkim olmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [How to Convert RTF Text with UTF-8 Encoding in Java Using Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Recover Corrupted DOCX Word Document Using Aspose.Words LoadOptions – Java Guide](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [How to Convert RTF Text with UTF-8 Encoding in Java Using Aspose.Words](/words/tr/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [How to set options in Aspose.Words for Java – complete guide](/words/tr/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Recover Corrupted DOCX Word Document Using Aspose.Words LoadOptions – Java Guide](/words/tr/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

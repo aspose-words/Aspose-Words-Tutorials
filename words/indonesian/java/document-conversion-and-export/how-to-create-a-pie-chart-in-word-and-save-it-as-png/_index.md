@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Pelajari cara membuat diagram lingkaran di Word, menambahkan seri data,
   dan menyimpan diagram sebagai PNG menggunakan Java. Ikuti panduan langkah demi langkah
   untuk hasil cepat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -167,6 +167,6 @@ Salin kelas berikut ke dalam proyek Anda, sesuaikan jalur file, dan jalankan. Pr
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Buat Diagram Sebar Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Sisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/id/java/document-conversion-and-export/using-charts/)
+- [Buat Diagram Sebar Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-scatter-chart/)
+- [Sisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-column-chart/)

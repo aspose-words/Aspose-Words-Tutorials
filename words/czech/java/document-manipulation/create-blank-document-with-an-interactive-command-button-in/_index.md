@@ -221,6 +221,6 @@ Neváhejte experimentovat s velikostí, umístěním a popiskem tlačítka, aby 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Vytvořit VBA projekt ve Word dokumentu](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Vytvořit nový Word dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Vytvořit VBA projekt ve Word dokumentu](/words/cs/net/working-with-vba-macros/create-vba-project/)
+- [Vytvořit nový Word dokument](/words/cs/net/add-content-using-documentbuilder/create-new-document/)

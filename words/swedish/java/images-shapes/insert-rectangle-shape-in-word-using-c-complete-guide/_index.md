@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Infoga rektangelform i ett Word‑dokument med C#. Lär dig hur du grupperar
   former i Word, sparar dokumentet som docx och använder DocumentBuilder för avancerade
   layouter.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -215,6 +215,6 @@ Redo att automatisera dina Word‑dokument? Prova att utöka exemplet med fler f
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Skapa rektangelform i Word med Aspose.Words – Steg‑för‑steg‑guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/add-group-shape/)
+- [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/insert-shape/)
+- [Skapa rektangelform i Word med Aspose.Words – Steg‑för‑steg‑guide](/words/sv/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

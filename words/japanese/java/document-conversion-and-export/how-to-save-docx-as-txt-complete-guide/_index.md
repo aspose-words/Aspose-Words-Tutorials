@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Aspose.Words を使用して DOCX を TXT に保存する方法 – docx を txt に変換し、数式を LaTeX にエクスポートし、数秒で書式を保持する方法を学びましょう。
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

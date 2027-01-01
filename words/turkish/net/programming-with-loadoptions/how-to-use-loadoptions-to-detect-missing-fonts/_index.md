@@ -264,4 +264,4 @@ Document loaded successfully.
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words'ta Yazı Tiplerini Nasıl Tespit Edebilirsiniz – Uyarıları ve Ayarları Yönetme](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Aspose.Words'ta Yazı Tiplerini Nasıl Tespit Edebilirsiniz – Uyarıları ve Ayarları Yönetme](/words/tr/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

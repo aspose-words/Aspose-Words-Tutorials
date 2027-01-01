@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Vytvořte Word dokument programově a naučte se, jak uložit tlačítko pro
   uložení dokumentu Word, vložit příkazové tlačítko Word a nastavit popisek příkazového
   tlačítka pomocí DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,6 +221,6 @@ Nyní, když víte, jak **vytvořit Word dokument programově**, **vložit Comma
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit nový Word dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Vytvořit Word dokument pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Vložit inline obrázek do Word dokumentu pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Vytvořit nový Word dokument](/words/cs/net/add-content-using-documentbuilder/create-new-document/)
+- [Vytvořit Word dokument pomocí Aspose.Words pro .NET](/words/cs/net/add-content-using-document-builder/insert-paragraph/)
+- [Vložit inline obrázek do Word dokumentu pomocí Aspose.Words](/words/cs/net/add-content-using-document-builder/insert-inline-image/)

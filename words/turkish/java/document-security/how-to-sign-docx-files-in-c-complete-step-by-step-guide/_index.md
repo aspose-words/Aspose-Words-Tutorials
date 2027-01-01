@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: C# kullanarak docx dosyasını hızlıca nasıl imzalarsınız. Bir sertifika
   ile Word belgesini dijital olarak imzalamayı öğrenin, imzayı uygulayın ve sağlam
   bir örnekte pfx kullanın.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -228,6 +228,6 @@ Artık **how to sign docx** konusunda uzmanlaştığınıza göre, şunları ke�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Word Belgesini İmzala](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word Belgesi - İçeriği Nasıl Kaldırılır](/words/english/net/remove-content/)
-- [Belgeyi İmzala](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Word Belgesini İmzala](/words/tr/net/programming-with-digital-signatures/sign-document/)
+- [Word Belgesi - İçeriği Nasıl Kaldırılır](/words/tr/net/remove-content/)
+- [Belgeyi İmzala](/words/tr/net/programming-with-digital-signatures/sign-document/)

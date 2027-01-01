@@ -279,6 +279,6 @@ Buon lavoro con i grafici!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Creare un grafico a dispersione Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Inserire un grafico ad area in un documento Word | Aspose.Words per .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/it/net/working-with-charts/insert-column-chart/)
+- [Creare un grafico a dispersione Word usando Aspose.Words per .NET](/words/it/net/working-with-charts/insert-scatter-chart/)
+- [Inserire un grafico ad area in un documento Word | Aspose.Words per .NET](/words/it/net/working-with-charts/insert-area-chart/)

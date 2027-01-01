@@ -218,6 +218,6 @@ Masz pytania lub trudny scenariusz zamiany czcionek? zostaw komentarz poniżej i
 
 ## Powiązane samouczki
 
-- [Ustawienia zastępczych czcionek](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Ustawienia zastępczych czcionek](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Ustawienia zastępczych czcionek](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Ustawienia zastępczych czcionek](/words/pl/net/working-with-fonts/set-font-fallback-settings/)
+- [Ustawienia zastępczych czcionek](/words/pl/net/working-with-fonts/set-font-fallback-settings/)
+- [Ustawienia zastępczych czcionek](/words/pl/net/working-with-fonts/set-font-fallback-settings/)

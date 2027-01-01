@@ -286,5 +286,5 @@ A: Да. Используйте `Converter.Convert(Stream source, Stream destina
 
 ## Похожие руководства
 
-- [Конвертировать Word‑файл в PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Экспорт закладок заголовков и нижних колонтитулов Word‑документа в PDF‑документ](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Конвертировать Word‑файл в PDF](/words/ru/net/basic-conversions/docx-to-pdf/)
+- [Экспорт закладок заголовков и нижних колонтитулов Word‑документа в PDF‑документ](/words/ru/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

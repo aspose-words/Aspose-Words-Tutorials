@@ -188,4 +188,4 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word'den PDF oluştur – Aspose.Words ile Tam Python Rehberi](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Word'den PDF oluştur – Aspose.Words ile Tam Python Rehberi](/words/tr/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)

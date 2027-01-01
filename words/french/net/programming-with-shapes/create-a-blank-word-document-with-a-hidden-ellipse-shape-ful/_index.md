@@ -221,5 +221,5 @@ Si vous rencontrez un problème ou avez des idées pour étendre ce schéma, lai
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Créer une forme de rectangle dans Word avec Aspose.Words – Guide étape par étape](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/fr/net/working-with-shapes/add-group-shape/)
+- [Créer une forme de rectangle dans Word avec Aspose.Words – Guide étape par étape](/words/fr/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

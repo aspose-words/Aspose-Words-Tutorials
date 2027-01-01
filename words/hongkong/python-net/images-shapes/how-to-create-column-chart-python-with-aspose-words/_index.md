@@ -175,6 +175,6 @@ print(f"Chart saved to {output_path}")
 
 以下教學與本指南緊密相關，能進一步深化您對相關技術的掌握。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中運用更多 API 功能或探索替代實作方式。
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/zh-hant/java/document-conversion-and-export/using-charts/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/zh-hant/net/working-with-charts/insert-column-chart/)
+- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/zh-hant/net/working-with-charts/insert-simple-column-chart/)

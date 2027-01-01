@@ -231,5 +231,5 @@ Selamat coding, semoga PDF Anda selalu tampil persis seperti yang diharapkan!
 
 ## Tutorial Terkait
 
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/id/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Warning Callback In Word Document](/words/id/net/programming-with-loadoptions/warning-callback/)

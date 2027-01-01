@@ -228,4 +228,4 @@ Selamat coding, semoga markdown Anda selalu bersih dan kaya gambar!
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [How to Embed Images in Markdown When Converting DOCX](/words/id/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

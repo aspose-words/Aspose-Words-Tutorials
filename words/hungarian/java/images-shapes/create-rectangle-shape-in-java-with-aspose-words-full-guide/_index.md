@@ -236,6 +236,6 @@ Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz!
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Hogyan mentheted a dokumentumot PDF‑ként az Aspose.Words for Java‑val](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Hogyan hozhatsz létre űrlapmezőket és adhatsz tartalmat a DocumentBuilder segítségével az Aspose.Words for Java‑ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hogyan mentheted a dokumentumot PDF‑ként az Aspose.Words for Java‑val](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hogyan hozhatsz létre űrlapmezőket és adhatsz tartalmat a DocumentBuilder segítségével az Aspose.Words for Java‑ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)

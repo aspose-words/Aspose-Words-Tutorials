@@ -160,5 +160,5 @@ A: En tillfällig licens är tillräcklig för utvärdering, men en full kommers
 ## Relaterade handledningar
 
 - [Aspose Words Java PDF‑bokmärkesöversiktsnivåer](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Skapa tomt Word‑dokument i Java med Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Skapa tomt Word‑dokument i Java med Aspose Words
 - [extrahera hyperlänkar word java – Mästra hyperlänkshantering med Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

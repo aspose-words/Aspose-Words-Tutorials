@@ -193,6 +193,6 @@ Jika Anda penasaran dengan tipe diagram lain—kolom, batang, garis—cukup gant
 
 Tutorial berikut mencakup topik terkait yang erat dan membangun atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | API Pemrosesan Dokumen](/words/english/java/)
-- [Cara Menambahkan Watermark ke Dokumen Menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/id/java/document-conversion-and-export/using-charts/)
+- [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | API Pemrosesan Dokumen](/words/id/java/)
+- [Cara Menambahkan Watermark ke Dokumen Menggunakan Aspose.Words untuk Java](/words/id/java/document-conversion-and-export/using-watermarks-to-documents/)

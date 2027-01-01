@@ -186,6 +186,6 @@ for (String missingFont : missingFontsSet) {
 
 ## आगे क्या सीखें?
 
-* [Aspose.Words for Java में फ़ॉन्ट्स का उपयोग](/words/english/java/using-document-elements/using-fonts/)
-* [Java में Aspose.Words के साथ फ़ॉन्ट प्रतिस्थापन चेतावनियों को कैप्चर करें – पूर्ण गाइड](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-* [Aspose.Words में फ़ॉन्ट्स का पता कैसे लगाएँ – चेतावनियों और सेटिंग्स को संभालें](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+* [Aspose.Words for Java में फ़ॉन्ट्स का उपयोग](/words/hi/java/using-document-elements/using-fonts/)
+* [Java में Aspose.Words के साथ फ़ॉन्ट प्रतिस्थापन चेतावनियों को कैप्चर करें – पूर्ण गाइड](/words/hi/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+* [Aspose.Words में फ़ॉन्ट्स का पता कैसे लगाएँ – चेतावनियों और सेटिंग्स को संभालें](/words/hi/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

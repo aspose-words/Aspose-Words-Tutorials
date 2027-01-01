@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Buat dokumen PDF dalam C# dan pelajari cara menambahkan bentuk persegi
   panjang, mengatur warna isi, menyesuaikan ukuran bentuk, serta mengatur transparansi
   bentuk dalam beberapa langkah saja.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

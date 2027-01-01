@@ -227,6 +227,6 @@ Nyugodtan kísérletezz különböző elmosódási szintekkel, eltolásokkal és
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Árnyék hozzáadása alakzathoz Pythonban – Teljes Aspose.Words útmutató](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Hogyan állítsunk be árnyékot egy alakzatra az Aspose.Words for Python-ban](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [Hogyan mentsünk PNG-t és adjunk árnyékot alakzathoz az Aspose.Words segítségével](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [Árnyék hozzáadása alakzathoz Pythonban – Teljes Aspose.Words útmutató](/words/hu/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Hogyan állítsunk be árnyékot egy alakzatra az Aspose.Words for Python-ban](/words/hu/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [Hogyan mentsünk PNG-t és adjunk árnyékot alakzathoz az Aspose.Words segítségével](/words/hu/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)

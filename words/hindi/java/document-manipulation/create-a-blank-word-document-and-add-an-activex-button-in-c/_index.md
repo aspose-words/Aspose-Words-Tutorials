@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: C# का उपयोग करके एक खाली Word दस्तावेज़ बनाएं और Aspose.Words का उपयोग
   करके ActiveX नियंत्रण, जिसमें एक बटन भी शामिल है, कैसे डालें, सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,5 +214,5 @@ ActiveX बटन का लुक होस्ट एप्लिकेशन (
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का पता लगा सकें।
 
-- [Aspose.Words के साथ Word दस्तावेज़ में ActiveX बटन कैसे जोड़ें](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Create Word Document with ActiveX Button – C# Guide](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Aspose.Words के साथ Word दस्तावेज़ में ActiveX बटन कैसे जोड़ें](/words/hi/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [Create Word Document with ActiveX Button – C# Guide](/words/hi/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

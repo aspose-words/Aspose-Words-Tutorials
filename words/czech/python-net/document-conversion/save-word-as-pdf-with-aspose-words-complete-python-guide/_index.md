@@ -218,6 +218,6 @@ Jste připraveni automatizovat svůj dokumentační pipeline? Pořiďte si licen
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-- [Uložte Word jako PDF s Aspose.Words – Kompletní průvodce pro C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Jak exportovat LaTeX z Wordu: převést DOCX na Markdown a uložit jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/cs/java/document-converting/using-document-converting/)
+- [Uložte Word jako PDF s Aspose.Words – Kompletní průvodce pro C#](/words/cs/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Jak exportovat LaTeX z Wordu: převést DOCX na Markdown a uložit jako PDF](/words/cs/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

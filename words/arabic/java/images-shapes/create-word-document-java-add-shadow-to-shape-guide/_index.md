@@ -193,6 +193,6 @@ public class ShadowEffectDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word باستخدام Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: دليل شامل لمعالجة مستندات Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [تتبع التغييرات في مستندات Word باستخدام Aspose.Words Java: دليل كامل لتعديلات المستند](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [إنشاء مستند Word باستخدام Java – إضافة شكل مستطيل مع تأثير الظل](/words/ar/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: دليل شامل لمعالجة مستندات Word](/words/ar/java/document-operations/aspose-words-java-master-word-processing/)
+- [تتبع التغييرات في مستندات Word باستخدام Aspose.Words Java: دليل كامل لتعديلات المستند](/words/ar/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

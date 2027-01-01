@@ -186,6 +186,6 @@ Odtud můžete zkoumat další možnosti formátování, jako jsou gradientní v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit obdélníkový tvar ve Word dokumentu pomocí Pythonu](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [Přidat stín k tvaru v Pythonu – Kompletní tutoriál Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Vytvořit prázdný Word dokument a přidat stín k tvaru – Kompletní průvodce pro Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Jak vytvořit obdélníkový tvar ve Word dokumentu pomocí Pythonu](/words/cs/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [Přidat stín k tvaru v Pythonu – Kompletní tutoriál Aspose.Words](/words/cs/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Vytvořit prázdný Word dokument a přidat stín k tvaru – Kompletní průvodce pro Python](/words/cs/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

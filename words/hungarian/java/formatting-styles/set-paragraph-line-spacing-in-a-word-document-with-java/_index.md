@@ -209,6 +209,6 @@ Kísérletezzen az értékekkel, kombinálja őket más formázási lehetősége
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [How to set options in Aspose.Words for Java – complete guide](/words/hu/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/hu/java/document-loading-and-saving/using-load-options/)
+- [Change Asian Paragraph Spacing And Indents In Word Document](/words/hu/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

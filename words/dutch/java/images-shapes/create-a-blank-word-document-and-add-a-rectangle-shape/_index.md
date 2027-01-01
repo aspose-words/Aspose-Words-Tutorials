@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Maak een leeg Word‑document, voeg een rechthoekvorm toe en verberg de
   vorm in Word met Aspose.Words. Stap‑voor‑stap code voor .NET‑ontwikkelaars.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -189,6 +189,6 @@ Veel programmeerplezier, en voel je vrij om met andere vormtypen en zichtbaarhei
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word‑document maken – Hoe een rechthoekvorm en schaduw toe te voegen](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
-- [Groepvorm maken in Word‑document met Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Leeg Word‑document maken met een verborgen ellipsvorm – volledige C#‑gids](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
+- [Word‑document maken – Hoe een rechthoekvorm en schaduw toe te voegen](/words/nl/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
+- [Groepvorm maken in Word‑document met Aspose.Words for .NET](/words/nl/net/working-with-shapes/add-group-shape/)
+- [Leeg Word‑document maken met een verborgen ellipsvorm – volledige C#‑gids](/words/nl/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)

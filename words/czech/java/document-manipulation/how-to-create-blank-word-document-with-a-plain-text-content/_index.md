@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Naučte se, jak vytvořit prázdný dokument Word a vložit plain text content
   control (SDT) se zástupným textem pomocí C#. Obsahuje kód krok za krokem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -185,6 +185,6 @@ Tento tutoriál vás provedl vytvořením **prázdného dokumentu Word**, vlože
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit nový dokument Word a vložit ovládací prvek v C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Programově vytvořit dokument Word – přidat ovládací prvek a zástupný znak](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [Jak přidat ovládací prvek a vytvořit dokument Word s Aspose – Kompletní](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Vytvořit nový dokument Word a vložit ovládací prvek v C#](/words/cs/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Programově vytvořit dokument Word – přidat ovládací prvek a zástupný znak](/words/cs/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Jak přidat ovládací prvek a vytvořit dokument Word s Aspose – Kompletní](/words/cs/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

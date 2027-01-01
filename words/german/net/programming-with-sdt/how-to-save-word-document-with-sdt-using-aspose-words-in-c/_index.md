@@ -234,5 +234,5 @@ Probieren Sie verschiedene Tag‑Typen, Stile und Dateiformate aus. Viel Spaß b
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word als PDF speichern mit Aspose.Words – Vollständige C#‑Anleitung](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Inline‑Bild in Word‑Dokument einfügen mit Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Word als PDF speichern mit Aspose.Words – Vollständige C#‑Anleitung](/words/de/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Inline‑Bild in Word‑Dokument einfügen mit Aspose.Words](/words/de/net/add-content-using-document-builder/insert-inline-image/)

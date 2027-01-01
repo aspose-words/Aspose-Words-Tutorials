@@ -204,6 +204,6 @@ public class SDTDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for Java で DocumentBuilder を使用してフォーム フィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java でプレーンテキスト ファイルを作成する方法](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Aspose.Words for Java を使用した透かしの追加 – ドキュメント変換とエクスポート](/words/english/java/document-conversion-and-export/)
+- [Aspose.Words for Java で DocumentBuilder を使用してフォーム フィールドを作成しコンテンツを追加する方法](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java でプレーンテキスト ファイルを作成する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Aspose.Words for Java を使用した透かしの追加 – ドキュメント変換とエクスポート](/words/ja/java/document-conversion-and-export/)

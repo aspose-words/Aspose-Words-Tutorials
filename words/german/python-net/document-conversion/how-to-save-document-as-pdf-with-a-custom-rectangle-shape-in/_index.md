@@ -215,4 +215,4 @@ Diese Erweiterungen folgen dem gleichen Muster: Eine Form erstellen, ihre Eigens
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Dokument als PDF speichern mit Aspose.Words – Vollständige C#‑Anleitung](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
+- [Dokument als PDF speichern mit Aspose.Words – Vollständige C#‑Anleitung](/words/de/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Naučte se, jak exportovat Office Math do LaTeXu v Pythonu pomocí Aspose.Words.
   Tento krok‑za‑krokem průvodce vám ukáže, jak exportovat rovnice z Wordu do formátu
   LaTeX.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -149,6 +149,6 @@ Níže je kompletní, samostatný Python skript, který můžete zkopírovat, vl
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod docx na markdown – Export rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Uložení docx jako txt – Export rovnic do LaTeXu s Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Jak exportovat LaTeX z Wordu – Převod DOCX na Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Převod docx na markdown – Export rovnic do LaTeXu s Aspose.Words](/words/cs/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Uložení docx jako txt – Export rovnic do LaTeXu s Aspose.Words](/words/cs/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Jak exportovat LaTeX z Wordu – Převod DOCX na Markdown](/words/cs/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

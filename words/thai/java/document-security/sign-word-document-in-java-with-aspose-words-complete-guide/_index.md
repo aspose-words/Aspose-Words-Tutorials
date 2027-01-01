@@ -222,6 +222,6 @@ public class XadesEpesSignatureDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจคของคุณ.  
 
-- [ลงนามเอกสาร Word](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Aspose.Words Java: คู่มือครอบคลุมการประมวลผลเอกสาร Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose Word แปลงเป็น PDF – แปลง DOCX เป็น PDF ใน Java](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [ลงนามเอกสาร Word](/words/th/net/programming-with-digital-signatures/sign-document/)
+- [Aspose.Words Java: คู่มือครอบคลุมการประมวลผลเอกสาร Word](/words/th/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Word แปลงเป็น PDF – แปลง DOCX เป็น PDF ใน Java](/words/th/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

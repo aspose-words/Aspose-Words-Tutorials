@@ -212,6 +212,6 @@ Prošli jsme kompletním pracovním postupem **replace text docx** pomocí Pytho
 
 ## Další kroky a související témata
 
-* [Word Document – Najít a nahradit text](/words/english/net/find-and-replace-text/)
-* [Jednoduché hledání a nahrazení textu ve Wordu](/words/english/net/find-and-replace-text/simple-find-replace/)
-* [Optimalizace Word dokumentů pomocí Aspose.Words pro Python: Kompletní průvodce nastavením kompatibility](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+* [Word Document – Najít a nahradit text](/words/cs/net/find-and-replace-text/)
+* [Jednoduché hledání a nahrazení textu ve Wordu](/words/cs/net/find-and-replace-text/simple-find-replace/)
+* [Optimalizace Word dokumentů pomocí Aspose.Words pro Python: Kompletní průvodce nastavením kompatibility](/words/cs/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

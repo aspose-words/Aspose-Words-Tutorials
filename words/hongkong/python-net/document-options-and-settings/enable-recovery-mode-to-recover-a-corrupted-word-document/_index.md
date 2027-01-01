@@ -203,6 +203,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [修復損毀的 DOCX – 完整指南：啟用復原模式與取得頁數](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [修復損毀的 DOCX – 開啟與載入 Word 文件](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [使用 Aspose.Words 修復受損的 docx – 設定復原模式與載入選項](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [修復損毀的 DOCX – 完整指南：啟用復原模式與取得頁數](/words/zh-hant/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [修復損毀的 DOCX – 開啟與載入 Word 文件](/words/zh-hant/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [使用 Aspose.Words 修復受損的 docx – 設定復原模式與載入選項](/words/zh-hant/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

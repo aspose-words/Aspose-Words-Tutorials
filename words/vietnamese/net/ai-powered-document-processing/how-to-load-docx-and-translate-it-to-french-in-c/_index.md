@@ -261,6 +261,6 @@ Bây giờ bạn đã biết **how to load docx** các tệp, thực hiện thao
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách dịch docx sang tiếng Pháp bằng AI trong C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [Cách tải DOCX trong C# – Hướng dẫn đầy đủ](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
+- [Cách dịch docx sang tiếng Pháp bằng AI trong C#](/words/vi/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Cách tải DOCX trong C# – Hướng dẫn đầy đủ](/words/vi/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Cách viết lại tài liệu trong C# – Tải, Trích xuất và Chỉnh sửa DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)

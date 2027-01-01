@@ -188,6 +188,6 @@ Känn dig fri att experimentera med olika dataset, stilalternativ eller till och
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man infogar ett cirkeldiagram i ett Word-dokument med Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Hur man sparar word som pdf och skapar en tillgänglig PDF i Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [Hur man skapar diagram i Word med Java och Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [Hur man infogar ett cirkeldiagram i ett Word-dokument med Java](/words/sv/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Hur man sparar word som pdf och skapar en tillgänglig PDF i Java](/words/sv/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [Hur man skapar diagram i Word med Java och Aspose.Words](/words/sv/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

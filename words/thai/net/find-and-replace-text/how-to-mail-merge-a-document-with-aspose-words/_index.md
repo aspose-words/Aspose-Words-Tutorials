@@ -250,6 +250,6 @@ All operations completed successfully.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณเอง.
 
-- [วิธีแทนที่ placeholder ในไฟล์ docx ด้วย Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [วิธีทำ Mail Merge และแปลง DOCX เป็น PDF ใน C# – คู่มือ Aspose ฉบับสมบูรณ์](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [วิธีรวมไฟล์ DOCX หลายไฟล์โดยใช้ Aspose.Words สำหรับ Java](/words/english/java/document-merging/using-document-merging/)
+- [วิธีแทนที่ placeholder ในไฟล์ docx ด้วย Aspose.Words](/words/th/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [วิธีทำ Mail Merge และแปลง DOCX เป็น PDF ใน C# – คู่มือ Aspose ฉบับสมบูรณ์](/words/th/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [วิธีรวมไฟล์ DOCX หลายไฟล์โดยใช้ Aspose.Words สำหรับ Java](/words/th/java/document-merging/using-document-merging/)

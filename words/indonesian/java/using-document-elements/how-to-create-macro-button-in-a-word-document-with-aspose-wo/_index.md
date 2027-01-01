@@ -243,6 +243,6 @@ Cobalah berbagai caption, nama makro, dan ukuran tombol untuk menyesuaikan denga
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menyisipkan tombol perintah dalam dokumen Word menggunakan Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Cara mengatur posisi tombol dalam dokumen Word dengan Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Cara Menyisipkan Tombol ActiveX di Word – Mengatur Caption Tombol](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Cara menyisipkan tombol perintah dalam dokumen Word menggunakan Java](/words/id/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Cara mengatur posisi tombol dalam dokumen Word dengan Java](/words/id/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Cara Menyisipkan Tombol ActiveX di Word – Mengatur Caption Tombol](/words/id/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

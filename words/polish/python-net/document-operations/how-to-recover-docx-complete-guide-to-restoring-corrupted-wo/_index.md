@@ -225,6 +225,6 @@ Przeszliśmy przez cały proces **how to recover docx** plików przy użyciu Asp
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Odzyskaj uszkodzony DOCX – otwórz i wczytaj dokument Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Odzyskaj uszkodzony DOCX i konwertuj Word do Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [how to recover docx – ustaw tryb odzyskiwania i otwórz uszkodzone pliki Word](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Odzyskaj uszkodzony DOCX – otwórz i wczytaj dokument Word](/words/pl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Odzyskaj uszkodzony DOCX i konwertuj Word do Markdown](/words/pl/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [how to recover docx – ustaw tryb odzyskiwania i otwórz uszkodzone pliki Word](/words/pl/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

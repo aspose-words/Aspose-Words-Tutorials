@@ -281,6 +281,6 @@ dotnet run
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Use Temp Folder In Word Document](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Load With Encoding In Word Document](/words/ru/net/programming-with-loadoptions/load-with-encoding/)
+- [Load Encrypted In Word Document](/words/ru/net/programming-with-loadoptions/load-encrypted-document/)
+- [Use Temp Folder In Word Document](/words/ru/net/programming-with-loadoptions/use-temp-folder/)

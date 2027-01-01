@@ -235,4 +235,4 @@ python convert.py MathDocument.docx MathExport.md
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ Markdown من Word – دليل بايثون كامل](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [كيفية حفظ Markdown من Word – دليل بايثون كامل](/words/ar/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

@@ -198,6 +198,6 @@ Cờ `export_floating_shapes_as_inline_tag` quyết định liệu các hình d�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu thành PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Lưu Word thành PDF trong C# – Hướng dẫn đầy đủ chuyển DOCX sang PDF với xuất hình dạng](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Cách xuất LaTeX từ Word và chuyển DOCX sang Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
+- [Cách xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu thành PDF](/words/vi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Lưu Word thành PDF trong C# – Hướng dẫn đầy đủ chuyển DOCX sang PDF với xuất hình dạng](/words/vi/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Cách xuất LaTeX từ Word và chuyển DOCX sang Markdown](/words/vi/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)

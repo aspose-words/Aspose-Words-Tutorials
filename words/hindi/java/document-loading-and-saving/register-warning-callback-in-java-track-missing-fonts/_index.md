@@ -247,6 +247,6 @@ Happy coding, और आपके दस्तावेज़ हमेशा �
 
 ## What Should You Learn Next?
 
-- [Word दस्तावेज़ में Warning Callback](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Aspose.Words Java में Theme Colors & Fonts को कस्टमाइज़ करना: एक व्यापक गाइड](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Aspose.Words Java का उपयोग करके Word दस्तावेज़ में परिवर्तन ट्रैक करना: दस्तावेज़ संशोधनों की पूर्ण गाइड](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Word दस्तावेज़ में Warning Callback](/words/hi/net/programming-with-loadoptions/warning-callback/)
+- [Aspose.Words Java में Theme Colors & Fonts को कस्टमाइज़ करना: एक व्यापक गाइड](/words/hi/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Aspose.Words Java का उपयोग करके Word दस्तावेज़ में परिवर्तन ट्रैक करना: दस्तावेज़ संशोधनों की पूर्ण गाइड](/words/hi/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

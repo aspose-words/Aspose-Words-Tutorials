@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aprenda como definir a propriedade Hidden de uma forma no Aspose.Words
   para C#. Este guia mostra como inserir uma imagem e ocultar a forma para que ela
   nunca apareça na interface do usuário ou na saída de impressão.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -195,6 +195,6 @@ Sinta‑se à vontade para experimentar diferentes formatos de imagem, layouts d
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar forma retangular no Word com Aspose.Words – Guia passo a passo](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Criar Group Shape em documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Inserir imagem inline em documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Criar forma retangular no Word com Aspose.Words – Guia passo a passo](/words/pt/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Criar Group Shape em documento Word usando Aspose.Words para .NET](/words/pt/net/working-with-shapes/add-group-shape/)
+- [Inserir imagem inline em documento Word usando Aspose.Words](/words/pt/net/add-content-using-document-builder/insert-inline-image/)

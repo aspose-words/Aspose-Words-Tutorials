@@ -212,6 +212,6 @@ public class PieChartDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for Java を使用したカラムチャートの作成方法](/words/english/java/document-conversion-and-export/using-charts/)
-- [散布図の挿入](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [エリアチャートの挿入](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [Aspose.Words for Java を使用したカラムチャートの作成方法](/words/ja/java/document-conversion-and-export/using-charts/)
+- [散布図の挿入](/words/ja/net/programming-with-charts/insert-scatter-chart/)
+- [エリアチャートの挿入](/words/ja/net/programming-with-charts/insert-area-chart/)

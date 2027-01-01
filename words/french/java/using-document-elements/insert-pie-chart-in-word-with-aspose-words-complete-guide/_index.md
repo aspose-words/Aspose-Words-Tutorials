@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Insérez un diagramme circulaire dans un document Word à l'aide d'Aspose.Words.
   Apprenez à ajouter un graphique, à éclater une tranche et à afficher les pourcentages
   en quelques étapes seulement.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -224,6 +224,6 @@ Bon codage, et que vos documents soient toujours aussi clairs qu’une part de t
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/fr/net/working-with-charts/insert-column-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/fr/net/working-with-charts/insert-area-chart/)
+- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/fr/net/working-with-charts/insert-scatter-chart/)

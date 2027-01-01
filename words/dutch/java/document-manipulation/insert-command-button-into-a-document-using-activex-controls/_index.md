@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Voeg een opdrachtknop toe aan een document met ActiveX. Leer hoe je een
   interactieve knop toevoegt, de knoptekst instelt en een ActiveX‑besturingselement
   toevoegt in enkele stappen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -191,6 +191,6 @@ Veel programmeerplezier, en voel je vrij om je variaties te delen in de reacties
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Create a blank Word document and add an ActiveX button (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [How to Insert ActiveX Button in Word – Set Button Caption](/words/nl/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [How to set button position in a Word document with Java](/words/nl/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Create a blank Word document and add an ActiveX button (Java)](/words/nl/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

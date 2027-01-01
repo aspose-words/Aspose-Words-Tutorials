@@ -207,6 +207,6 @@ Prova lo script, sperimenta con le impostazioni opzionali e integralo nella tua 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva Word come PDF – Converti le forme in Inline con Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-- [Come salvare Word come PDF con Aspose.Words per Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
-- [Come convertire DOCX in PDF in Python usando Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Salva Word come PDF – Converti le forme in Inline con Aspose.Words](/words/it/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
+- [Come salvare Word come PDF con Aspose.Words per Python](/words/it/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
+- [Come convertire DOCX in PDF in Python usando Aspose.Words](/words/it/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)

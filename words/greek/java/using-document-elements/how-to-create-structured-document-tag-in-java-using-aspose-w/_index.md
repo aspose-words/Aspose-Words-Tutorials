@@ -209,6 +209,6 @@ public class StructuredTagExample {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία νέου εγγράφου Word – Οδηγός βήμα‑βήμα για προσθήκη Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [Δημιουργία εγγράφου Word με plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Προσθήκη content control σε έγγραφο Word με Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Δημιουργία νέου εγγράφου Word – Οδηγός βήμα‑βήμα για προσθήκη Structured Tag
+- [Δημιουργία εγγράφου Word με plain text content control](/words/el/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- Προσθήκη content control σε έγγραφο Word με Aspose.Words

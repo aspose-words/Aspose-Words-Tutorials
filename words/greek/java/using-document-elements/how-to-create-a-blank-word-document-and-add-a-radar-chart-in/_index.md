@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Δημιουργήστε ένα κενό έγγραφο Word και μάθετε πώς να εισάγετε διάγραμμα
   ραντάρ σε ένα αρχείο Word χρησιμοποιώντας το DocumentBuilder – βήμα‑βήμα οδηγός.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -264,6 +264,6 @@ class RadarChartDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή Στήλης Γραφήματος στο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Δημιουργία Scatter Γραφήματος Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Εισαγωγή Bubble Γραφήματος στο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Εισαγωγή Στήλης Γραφήματος στο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-column-chart/)
+- [Δημιουργία Scatter Γραφήματος Word Χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-scatter-chart/)
+- [Εισαγωγή Bubble Γραφήματος στο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-bubble-chart/)

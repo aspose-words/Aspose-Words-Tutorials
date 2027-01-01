@@ -320,6 +320,6 @@ mvn compile exec:java -Dexec.mainClass=GrammarCheckerDemo
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.Words for Java के साथ दिशा सेट करना और टेक्स्ट फ़ाइलें लोड करना](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [Aspose.Words का उपयोग करके जावा में UTF-8 एन्कोडिंग के साथ RTF दस्तावेज़ लोड करना](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java&#58; Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java के साथ दिशा सेट करना और टेक्स्ट फ़ाइलें लोड करना](/words/hi/java/document-loading-and-saving/loading-text-files/)
+- [Aspose.Words का उपयोग करके जावा में UTF-8 एन्कोडिंग के साथ RTF दस्तावेज़ लोड करना](/words/hi/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java&#58; Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/hi/java/document-operations/aspose-words-java-master-word-processing/)

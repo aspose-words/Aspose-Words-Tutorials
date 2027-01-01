@@ -241,5 +241,5 @@ Cobrimos **como carregar fontes** em .NET ao:
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Definir Pastas de Fontes do Sistema e Pasta Personalizada](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [Como Detectar Fontes no Aspose.Words – Tratar Avisos & Configurações](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Definir Pastas de Fontes do Sistema e Pasta Personalizada](/words/pt/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [Como Detectar Fontes no Aspose.Words – Tratar Avisos & Configurações](/words/pt/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

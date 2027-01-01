@@ -188,6 +188,6 @@ A tutorial követésével most már tudod, hogyan **hozz létre egy üres Word d
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Üres Word dokumentum létrehozása és ActiveX gomb hozzáadása (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [Hogyan illessz be parancsgombot egy Word dokumentumba Java használatával](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Hogyan hozz létre üres Word dokumentumot Aspose.Words for Java-val](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Üres Word dokumentum létrehozása és ActiveX gomb hozzáadása (Java)](/words/hu/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Hogyan illessz be parancsgombot egy Word dokumentumba Java használatával](/words/hu/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Hogyan hozz létre üres Word dokumentumot Aspose.Words for Java-val](/words/hu/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

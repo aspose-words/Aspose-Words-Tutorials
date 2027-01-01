@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Helyreállítsa a sérült DOCX fájlokat Pythonban az Aspose.Words segítségével.
   Tanulja meg, hogyan nyithatja meg biztonságosan a sérült DOCX-et, és állítsa vissza
   a tartalmat minimális kóddal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,6 +240,6 @@ try:
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat, és alternatív megvalósítási megközelítéseket felfedezni saját projektjeiben.
 
-- [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Sérült DOCX helyreállítása és Word konvertálása Markdownra](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [hogyan állítsuk be a helyreállítási módot és nyissuk meg a sérült Word fájlokat](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/hu/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Sérült DOCX helyreállítása és Word konvertálása Markdownra](/words/hu/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [hogyan állítsuk be a helyreállítási módot és nyissuk meg a sérült Word fájlokat](/words/hu/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

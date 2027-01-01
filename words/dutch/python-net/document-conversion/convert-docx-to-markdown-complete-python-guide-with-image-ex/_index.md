@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Converteer docx naar markdown met Python. Leer afbeeldingen uit Word
   te extraheren en sla de markdown‑uitvoer op met een aangepaste callback.
-draft: false
 keywords:
 - convert docx to markdown
 - extract images from word
@@ -229,5 +229,5 @@ Heb je vragen over randgevallen of licenties? Laat een reactie achter hieronder,
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Markdown opslaan vanuit Word – Complete Python‑gids](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Docx‑bestand naar Markdown converteren](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Hoe Markdown opslaan vanuit Word – Complete Python‑gids](/words/nl/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Docx‑bestand naar Markdown converteren](/words/nl/net/basic-conversions/docx-to-markdown/)

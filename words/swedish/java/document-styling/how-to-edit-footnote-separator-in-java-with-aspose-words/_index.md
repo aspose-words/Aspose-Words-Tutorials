@@ -250,6 +250,6 @@ Känn dig fri att experimentera med andra tecken eller ord för att matcha ditt 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Infoga dokumentstilseparator i Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Hämta stycke‑stilseparator i Word‑dokument](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [Hur man laddar Word-dokument med Aspose.Words Java: Omfattande guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Infoga dokumentstilseparator i Word](/words/sv/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Hämta stycke‑stilseparator i Word‑dokument](/words/sv/net/document-formatting/get-paragraph-style-separator/)
+- [Hur man laddar Word-dokument med Aspose.Words Java: Omfattande guide](/words/sv/java/document-operations/aspose-words-java-master-word-processing/)

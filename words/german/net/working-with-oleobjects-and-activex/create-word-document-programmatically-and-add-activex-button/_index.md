@@ -215,6 +215,6 @@ Falls die Schaltfläche nicht angezeigt wird, stellen Sie sicher, dass die Siche
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erstellen einer Gruppierung in einem Word-Dokument mit Aspose.Words für .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Erstellen eines Word-Dokuments mit Kopf‑ und Fußzeile mit Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Einfügen eines Inline‑Bildes in ein Word-Dokument mit Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Erstellen einer Gruppierung in einem Word-Dokument mit Aspose.Words für .NET](/words/de/net/working-with-shapes/add-group-shape/)
+- [Erstellen eines Word-Dokuments mit Kopf‑ und Fußzeile mit Aspose.Words](/words/de/net/header-footer-formatting/create-header-footer/)
+- [Einfügen eines Inline‑Bildes in ein Word-Dokument mit Aspose.Words](/words/de/net/add-content-using-document-builder/insert-inline-image/)

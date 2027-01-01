@@ -217,6 +217,6 @@ if __name__ == "__main__":
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Pulihkan DOCX Rusak – Panduan Lengkap Menggunakan Aspose.Words untuk Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [Pulihkan DOCX Rusak – Panduan Lengkap untuk Mengaktifkan Mode Pemulihan & Mendapatkan Halaman](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Pulihkan DOCX Rusak dan Konversi ke PDF dengan Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Pulihkan DOCX Rusak – Panduan Lengkap Menggunakan Aspose.Words untuk Python](/words/id/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Pulihkan DOCX Rusak – Panduan Lengkap untuk Mengaktifkan Mode Pemulihan & Mendapatkan Halaman](/words/id/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Pulihkan DOCX Rusak dan Konversi ke PDF dengan Aspose.Words (Python)](/words/id/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

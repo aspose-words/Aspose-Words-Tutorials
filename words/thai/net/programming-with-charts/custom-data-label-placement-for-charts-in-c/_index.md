@@ -197,6 +197,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [ปรับแต่ง Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
-- [จัดรูปแบบ Number Of Data Label ในแผนภูมิ](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
+- [ปรับแต่ง Chart Data Label](/words/th/net/programming-with-charts/chart-data-label/)
+- [จัดรูปแบบ Number Of Data Label ในแผนภูมิ](/words/th/net/programming-with-charts/format-number-of-data-label/)
+- [Chart Data Label](/words/th/net/programming-with-charts/chart-data-label/)

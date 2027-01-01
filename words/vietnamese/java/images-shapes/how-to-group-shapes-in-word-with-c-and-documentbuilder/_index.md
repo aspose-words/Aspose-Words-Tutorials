@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Học cách nhóm các hình dạng trong Word bằng C#. Hướng dẫn này chỉ cách
   chèn hình chữ nhật, nhóm nhiều hình dạng và tạo một tệp Word trống một cách lập
   trình.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -282,5 +282,5 @@ Bạn có thể thay thế dòng `new Document()` trong chương trình chính b
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Nhóm Hình trong Tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Chèn Hình dạng trong Tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Tạo Nhóm Hình trong Tài liệu Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-shapes/add-group-shape/)
+- [Chèn Hình dạng trong Tài liệu Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-shapes/insert-shape/)

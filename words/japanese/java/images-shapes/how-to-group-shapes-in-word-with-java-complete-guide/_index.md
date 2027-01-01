@@ -235,6 +235,6 @@ shape.setWidth(points);
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Create rectangle shape in Word with Java – Full Guide](/words/ja/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/ja/net/working-with-shapes/add-group-shape/)

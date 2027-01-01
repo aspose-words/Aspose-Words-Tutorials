@@ -241,6 +241,6 @@ Document saved successfully.
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
-- [رد النداء التحذيري في مستند Word](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [تخصيص ألوان السمات والخطوط في Aspose.Words Java: دليل شامل](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [تتبع التغييرات في مستندات Word باستخدام Aspose.Words Java: دليل كامل لتعديلات المستند](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [رد النداء التحذيري في مستند Word](/words/ar/net/programming-with-loadoptions/warning-callback/)
+- [تخصيص ألوان السمات والخطوط في Aspose.Words Java: دليل شامل](/words/ar/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [تتبع التغييرات في مستندات Word باستخدام Aspose.Words Java: دليل كامل لتعديلات المستند](/words/ar/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

@@ -216,6 +216,6 @@ Härifrån kan du utforska:
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara DOCX som TXT – Exportera Word‑ekvationer till LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [Konvertera docx till txt – Exportera Word‑ekvationer som LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [Hur man konverterar ekvationer i Word till LaTeX – Spara som TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Spara DOCX som TXT – Exportera Word‑ekvationer till LaTeX](/words/sv/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [Konvertera docx till txt – Exportera Word‑ekvationer som LaTeX](/words/sv/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Hur man konverterar ekvationer i Word till LaTeX – Spara som TXT](/words/sv/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

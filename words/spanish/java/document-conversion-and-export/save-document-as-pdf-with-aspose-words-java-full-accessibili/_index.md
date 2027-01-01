@@ -263,6 +263,6 @@ Acabamos de demostrar cómo **guardar documento como pdf** con Aspose.Words para
 
 ## Tutoriales relacionados
 
-- [Cómo guardar documento como pdf con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Convertir DOCX a PDF en Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Cómo guardar documento como pdf con Aspose.Words para Java](/words/es/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/es/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Convertir DOCX a PDF en Java](/words/es/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

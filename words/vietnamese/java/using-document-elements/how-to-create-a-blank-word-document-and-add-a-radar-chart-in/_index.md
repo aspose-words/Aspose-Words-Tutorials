@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Tạo tài liệu Word trống và học cách chèn biểu đồ radar vào tệp Word bằng
   DocumentBuilder – hướng dẫn từng bước.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -261,6 +261,6 @@ Bạn có thể tự do thử nghiệm với mã, điều chỉnh kích thước
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Tạo biểu đồ phân tán Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Chèn biểu đồ bong bóng trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-column-chart/)
+- [Tạo biểu đồ phân tán Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-scatter-chart/)
+- [Chèn biểu đồ bong bóng trong Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-bubble-chart/)

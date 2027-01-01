@@ -275,5 +275,5 @@ Essayez-le, ajustez les prompts, et voyez vos documents devenir sans erreur avec
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Aspose Load Options – Charger un DOCX avec des paramètres de police personnalisés](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
-- [Convertir un fichier Docx en Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Aspose Load Options – Charger un DOCX avec des paramètres de police personnalisés](/words/fr/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
+- [Convertir un fichier Docx en Markdown](/words/fr/net/basic-conversions/docx-to-markdown/)

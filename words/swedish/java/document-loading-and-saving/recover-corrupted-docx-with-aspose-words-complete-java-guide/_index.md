@@ -241,6 +241,6 @@ Har du fler frågor om dokumentåterställning, eller vill du se hur man konvert
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/sv/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [How to save document as pdf with Aspose.Words for Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/sv/java/document-converting/converting-documents-images/)

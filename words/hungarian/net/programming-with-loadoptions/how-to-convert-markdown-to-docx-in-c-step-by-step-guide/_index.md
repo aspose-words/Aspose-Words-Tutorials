@@ -209,6 +209,6 @@ Nyugodtan kísérletezz a kóddal, igazítsd a projekted architektúrájához, �
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Dokumentum mentése DOCX‑ként – Markdown konvertálása Word‑re Java‑val](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Hogyan konvertálj docx‑et markdown‑ra Aspose.Words for Java használatával](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-- [Hogyan mentsd a Word‑ot PDF‑ként és konvertáld a DOCX‑et markdown‑ra](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Dokumentum mentése DOCX‑ként – Markdown konvertálása Word‑re Java‑val](/words/hu/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Hogyan konvertálj docx‑et markdown‑ra Aspose.Words for Java használatával](/words/hu/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Hogyan mentsd a Word‑ot PDF‑ként és konvertáld a DOCX‑et markdown‑ra](/words/hu/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

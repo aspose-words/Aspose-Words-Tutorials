@@ -264,6 +264,6 @@ for filename in os.listdir(source_folder):
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 프로젝트에 적용할 수 있는 추가 API 기능과 대체 구현 방법을 단계별 예제와 함께 제공합니다.
 
-- [Java용 Aspose.Words로 문서를 PDF로 저장하는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [C#용 Aspose.Words로 Word를 PDF로 저장 – 완전 가이드](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [C#용 Aspose.Words로 docx를 PDF로 저장 – 완전 가이드](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Java용 Aspose.Words로 문서를 PDF로 저장하는 방법](/words/ko/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [C#용 Aspose.Words로 Word를 PDF로 저장 – 완전 가이드](/words/ko/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [C#용 Aspose.Words로 docx를 PDF로 저장 – 완전 가이드](/words/ko/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

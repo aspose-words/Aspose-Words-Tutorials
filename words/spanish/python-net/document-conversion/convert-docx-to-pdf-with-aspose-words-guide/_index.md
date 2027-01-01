@@ -213,6 +213,6 @@ A continuación, podrías explorar **convertir documento word a pdf** con funcio
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Convertir DOCX a PDF en Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Convertir Word a PDF con Aspose.Words para Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
+- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/es/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Convertir DOCX a PDF en Java](/words/es/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Convertir Word a PDF con Aspose.Words para Java](/words/es/java/document-converting/exporting-documents-to-pdf/)

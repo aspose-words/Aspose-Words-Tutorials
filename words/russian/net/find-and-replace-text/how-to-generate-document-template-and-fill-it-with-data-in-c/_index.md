@@ -216,6 +216,6 @@ Verification – name found: True
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Документ Word — поиск и замена текста](/words/english/net/find-and-replace-text/)
-- [Создание документа Word](/words/english/java/word-processing/generate-word-document/)
-- [Восстановление повреждённого DOCX — открыть и загрузить документ Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Документ Word — поиск и замена текста](/words/ru/net/find-and-replace-text/)
+- [Создание документа Word](/words/ru/java/word-processing/generate-word-document/)
+- [Восстановление повреждённого DOCX — открыть и загрузить документ Word](/words/ru/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

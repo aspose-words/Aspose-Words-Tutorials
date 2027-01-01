@@ -269,4 +269,4 @@ A continuación, podrías explorar agregar marcas de agua, encriptar el PDF de s
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Convertir archivo Word a PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Convertir archivo Word a PDF](/words/es/net/basic-conversions/docx-to-pdf/)

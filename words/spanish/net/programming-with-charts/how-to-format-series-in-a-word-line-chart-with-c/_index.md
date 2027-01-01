@@ -175,6 +175,6 @@ Ahora sabes **cómo formatear series** en un gráfico de líneas de Word usando 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Create a Line Chart in Word using Aspose.Words for .NET](/words/es/net/working-with-charts/create-chart-using-shape/)
+- [Insert Column Chart In A Word Document](/words/es/net/programming-with-charts/insert-column-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/es/net/working-with-charts/insert-area-chart/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: C# के साथ Word कंटेंट कंट्रोल में प्लेसहोल्डर टेक्स्ट सेट करें। जानें
   कैसे कस्टम टैग बनाएं, प्लेन टेक्स्ट कंट्रोल डालें, और Aspose.Words का उपयोग करके
   टैग में प्लेसहोल्डर जोड़ें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -227,6 +227,6 @@ namespace WordPlaceholderDemo
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
-- [प्रोग्रामेटिक रूप से Word दस्तावेज़ बनाएं – कंटेंट कंट्रोल और प्लेसहोल्डर जोड़ें](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [प्रोग्रामेटिक रूप से Word दस्तावेज़ बनाएं – कंटेंट कंट्रोल और प्लेसहोल्डर जोड़ें](/words/hi/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Aspose.Words में प्लेसहोल्डर टेक्स्ट सेट करें – पूर्ण C# गाइड](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [नया Word दस्तावेज़ बनाएं और C# में कंटेंट कंट्रोल इन्सर्ट करें](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [नया Word दस्तावेज़ बनाएं और C# में कंटेंट कंट्रोल इन्सर्ट करें](/words/hi/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

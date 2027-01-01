@@ -226,5 +226,5 @@ We hebben zojuist behandeld hoe je **Word als PDF** kunt **opslaan** terwijl je 
 
 ## Wat moet je hierna leren?
 
-- [Maak toegankelijke PDF van Word – Converteer naar PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Maak toegankelijke PDF van Word – Converteer naar PDF/UA](/words/nl/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/nl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

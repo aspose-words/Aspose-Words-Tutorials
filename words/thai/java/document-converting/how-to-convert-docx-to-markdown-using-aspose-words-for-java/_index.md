@@ -205,6 +205,6 @@ A: ไลบรารีใช้ CommonMark 0.29 ซึ่งเข้ากั
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณ
 
-- [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [แปลง DOCX เป็น Markdown พร้อมการส่งออกคณิตศาสตร์ – คู่มือ Java ฉบับเต็ม](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [แปลง Word เป็น Markdown ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/th/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [แปลง DOCX เป็น Markdown พร้อมการส่งออกคณิตศาสตร์ – คู่มือ Java ฉบับเต็ม](/words/th/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [แปลง Word เป็น Markdown ด้วย Aspose.Words for Java](/words/th/java/document-loading-and-saving/saving-documents-as-markdown/)

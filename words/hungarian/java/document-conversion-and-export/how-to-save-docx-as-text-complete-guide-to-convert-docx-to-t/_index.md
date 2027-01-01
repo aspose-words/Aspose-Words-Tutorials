@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Tanulja meg, hogyan mentse a docx fájlt egyszerű szövegként, konvertálja
   a docx-et txt‑be, és exportálja a matematikát LaTeX‑be. Lépésről‑lépésre C# kódot
   tartalmaz a docx szövegének kinyeréséhez.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

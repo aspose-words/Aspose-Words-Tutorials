@@ -200,6 +200,6 @@ public class PieChartExample {
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट डालें](/words/english/net/working-with-charts/insert-column-chart/)
-- [Word दस्तावेज़ में एरिया चार्ट डालें | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Aspose.Words for .NET का उपयोग करके Word में बबल चार्ट डालें](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट डालें](/words/hi/net/working-with-charts/insert-column-chart/)
+- [Word दस्तावेज़ में एरिया चार्ट डालें | Aspose.Words for .NET](/words/hi/net/working-with-charts/insert-area-chart/)
+- [Aspose.Words for .NET का उपयोग करके Word में बबल चार्ट डालें](/words/hi/net/working-with-charts/insert-bubble-chart/)

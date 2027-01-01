@@ -175,6 +175,6 @@ Teraz wiesz **jak sformatować serie** w wykresie liniowym Word przy użyciu C#.
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Create a Line Chart in Word using Aspose.Words for .NET](/words/pl/net/working-with-charts/create-chart-using-shape/)
+- [Insert Column Chart In A Word Document](/words/pl/net/programming-with-charts/insert-column-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/pl/net/working-with-charts/insert-area-chart/)

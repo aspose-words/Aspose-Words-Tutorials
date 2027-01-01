@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: إنشاء مستند Word فارغ يحتوي على إهليلج مخفي باستخدام C#. تعلم كيفية إخفاء
   الشكل في Word وإنشاء شكل مخفي برمجياً.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,5 +218,5 @@ namespace HiddenShapeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [إنشاء مستند Word مع مستطيل مظلل – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
+- [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-shapes/add-group-shape/)
+- [إنشاء مستند Word مع مستطيل مظلل – دليل خطوة بخطوة](/words/ar/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)

@@ -172,6 +172,6 @@ public class HiddenShapeDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο Word χρησιμοποιώντας το Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Εισαγωγή αιωρούμενης εικόνας σε έγγραφο Word](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
-- [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο Word χρησιμοποιώντας το Aspose.Words](/words/el/net/add-content-using-document-builder/insert-inline-image/)
+- [Εισαγωγή αιωρούμενης εικόνας σε έγγραφο Word](/words/el/net/add-content-using-documentbuilder/insert-floating-image/)
+- [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

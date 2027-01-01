@@ -220,6 +220,6 @@ Chỉ cần thay đổi `SaveFormat` là bạn có thể tạo phiên bản PDF 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Tạo hình chữ nhật trong Word với Aspose.Words – Hướng dẫn từng bước](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/vi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Tạo hình chữ nhật trong Word với Aspose.Words – Hướng dẫn từng bước](/words/vi/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

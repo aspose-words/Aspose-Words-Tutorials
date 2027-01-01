@@ -227,6 +227,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Sisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Sisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Buat Diagram Sebar Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Sisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-column-chart/)
+- [Sisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-area-chart/)
+- [Buat Diagram Sebar Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-scatter-chart/)

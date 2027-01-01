@@ -206,6 +206,6 @@ Ge skriptet ett försök, experimentera med de valfria inställningarna och inte
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara Word som PDF – Konvertera former till inline med Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-- [Hur man sparar Word som PDF med Aspose.Words för Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
-- [Hur man konverterar DOCX till PDF i Python med Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Spara Word som PDF – Konvertera former till inline med Aspose.Words](/words/sv/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
+- [Hur man sparar Word som PDF med Aspose.Words för Python](/words/sv/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
+- [Hur man konverterar DOCX till PDF i Python med Aspose.Words](/words/sv/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)

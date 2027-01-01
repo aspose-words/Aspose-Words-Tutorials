@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Aspose.Words का उपयोग करके एक खाली Word दस्तावेज़ बनाएं और एक अण्डाकार
   आकार को छिपाएँ। Word में आकार को छिपाना, अण्डाकार कैसे डालें, और जल्दी से छिपा हुआ
   आकार बनाना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -230,5 +230,5 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज कर सकें।
 
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/hi/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/hi/net/working-with-shapes/add-group-shape/)

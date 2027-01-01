@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Jak szybko podpisać plik docx przy użyciu C#. Dowiedz się, jak cyfrowo
   podpisać dokument Word przy użyciu certyfikatu, zastosować podpis i użyć pliku pfx
   w solidnym przykładzie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -231,6 +231,6 @@ Teraz, gdy opanowałeś **jak podpisać docx**, możesz chcieć zgłębić:
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/pl/net/programming-with-digital-signatures/sign-document/)
+- [Word Document - How to Remove Content](/words/pl/net/remove-content/)
+- [Sign Document](/words/pl/net/programming-with-digital-signatures/sign-document/)

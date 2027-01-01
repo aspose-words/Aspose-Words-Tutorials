@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Words for C#에서 도형의 숨김 속성을 설정하는 방법을 배웁니다. 이 가이드는 이미지를 삽입하고 도형을
   숨겨 UI나 인쇄 출력에 절대 표시되지 않도록 하는 방법을 보여줍니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -190,6 +190,6 @@ Console.WriteLine($"Shape hidden? {isHidden}");
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Words를 사용한 Word에서 사각형 shape 만들기 – 단계별 가이드](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Aspose.Words for .NET을 사용한 Word 문서에서 그룹 shape 만들기](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words를 사용한 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Aspose.Words를 사용한 Word에서 사각형 shape 만들기 – 단계별 가이드](/words/ko/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Aspose.Words for .NET을 사용한 Word 문서에서 그룹 shape 만들기](/words/ko/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words를 사용한 Word 문서에 인라인 이미지 삽입](/words/ko/net/add-content-using-document-builder/insert-inline-image/)

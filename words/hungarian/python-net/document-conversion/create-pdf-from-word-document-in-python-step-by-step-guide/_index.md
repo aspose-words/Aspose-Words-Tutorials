@@ -227,6 +227,6 @@ Nyugodtan kísérletezz – cseréld le a `PdfCompliance.PDF_A_1B`‑t egy könn
 
 ### Következő lépések és kapcsolódó témák
 
-- [Word fájl konvertálása PDF‑be](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Hogyan konvertáljunk Word‑t PDF‑be Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-- [Hozz létre akadálymentes PDF‑et Word‑ből – Teljes útmutató](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Word fájl konvertálása PDF‑be](/words/hu/net/basic-conversions/docx-to-pdf/)
+- [Hogyan konvertáljunk Word‑t PDF‑be Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)
+- [Hozz létre akadálymentes PDF‑et Word‑ből – Teljes útmutató](/words/hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

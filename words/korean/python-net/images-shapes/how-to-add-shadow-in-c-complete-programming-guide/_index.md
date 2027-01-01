@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: 간단한 코드 예제로 C#에서 그림자를 추가하는 방법. 그림자 거리 설정, 색상 맞춤, 그래픽에 깊이감을 만드는 방법을 배워보세요.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

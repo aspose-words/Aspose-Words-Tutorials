@@ -217,6 +217,6 @@ for (Shape shape : charts) {
 
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.Words for Java 建立直條圖](/words/english/java/document-conversion-and-export/using-charts/)
-- [建立 Word 文件（Java） – 新增帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [如何在 Aspose.Words for Java 中設定 LoadOptions](/words/english/java/document-loading-and-saving/using-load-options/)
+- [如何使用 Aspose.Words for Java 建立直條圖](/words/zh-hant/java/document-conversion-and-export/using-charts/)
+- [建立 Word 文件（Java） – 新增帶陰影效果的矩形形狀](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [如何在 Aspose.Words for Java 中設定 LoadOptions](/words/zh-hant/java/document-loading-and-saving/using-load-options/)

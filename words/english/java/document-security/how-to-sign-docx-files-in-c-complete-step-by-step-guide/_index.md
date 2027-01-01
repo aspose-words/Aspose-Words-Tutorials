@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: How to sign docx quickly using C#. Learn to digitally sign word document
   with a certificate, apply signature and use pfx in a robust example.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -229,6 +229,6 @@ Now that you’ve mastered **how to sign docx**, you might want to explore:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/net/programming-with-digital-signatures/sign-document/)
+- [Word Document - How to Remove Content](/words/net/remove-content/)
+- [Sign Document](/words/net/programming-with-digital-signatures/sign-document/)

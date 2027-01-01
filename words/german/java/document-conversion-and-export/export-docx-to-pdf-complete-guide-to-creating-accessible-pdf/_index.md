@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: Exportieren Sie DOCX sofort in PDF und lernen Sie, wie Sie barrierefreie
   PDF/UA 2.0‑Dateien erstellen. Enthält Tipps zum Konvertieren von Word in PDF und
   Schritte zum Speichern als PDF UA.
-draft: false
 keywords:
 - export docx to pdf
 - convert word to pdf

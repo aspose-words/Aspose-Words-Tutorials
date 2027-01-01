@@ -249,6 +249,6 @@ Sinta‑se à vontade para experimentar diferentes opções de carregamento, com
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Recuperar DOCX Corrompido – Abrir e Carregar Documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recuperar DOCX Corrompido & Converter Word para Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Dominar Opções de Carregamento Markdown do Aspose.Words em Python para Processamento Avançado de Documentos](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Recuperar DOCX Corrompido – Abrir e Carregar Documento Word](/words/pt/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recuperar DOCX Corrompido & Converter Word para Markdown](/words/pt/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Dominar Opções de Carregamento Markdown do Aspose.Words em Python para Processamento Avançado de Documentos](/words/pt/python-net/document-operations/aspose-words-markdown-load-options-python/)

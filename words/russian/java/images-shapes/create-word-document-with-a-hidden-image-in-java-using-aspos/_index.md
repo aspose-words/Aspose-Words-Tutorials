@@ -173,6 +173,6 @@ public class HiddenShapeDemo {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Вставить встроенное изображение в документ Word с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Вставить плавающее изображение в документ Word](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
-- [Создать документ Word на Java – добавить прямоугольную форму с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Вставить встроенное изображение в документ Word с помощью Aspose.Words](/words/ru/net/add-content-using-document-builder/insert-inline-image/)
+- [Вставить плавающее изображение в документ Word](/words/ru/net/add-content-using-documentbuilder/insert-floating-image/)
+- [Создать документ Word на Java – добавить прямоугольную форму с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

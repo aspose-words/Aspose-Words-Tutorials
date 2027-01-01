@@ -224,6 +224,6 @@ Nyní víte, **how to save docx** soubory jako prostý text, zatímco **convert 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Převést a uložit docx jako txt pomocí Aspose.Words pro Java API – Export rovnic Word do LaTeXu](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
+- [Převést a uložit docx jako txt pomocí Aspose.Words pro Java API – Export rovnic Word do LaTeXu](/words/cs/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [uložit docx jako txt – Export rovnic Word do LaTeXu s C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
-- [Jak uložit docx jako txt s rovnicemi LaTeX pomocí Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
+- [Jak uložit docx jako txt s rovnicemi LaTeX pomocí Aspose.Words](/words/cs/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)

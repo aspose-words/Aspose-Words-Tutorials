@@ -196,5 +196,5 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能をマスターしたり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/)
-- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Convert Word to PDF with Aspose.Words for Java](/words/ja/java/document-converting/)
+- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/ja/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

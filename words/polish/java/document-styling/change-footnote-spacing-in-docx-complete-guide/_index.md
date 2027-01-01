@@ -215,6 +215,6 @@ Masz więcej pytań o **adjust footnote separator** lub inne zadania automatyzac
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Change Asian Paragraph Spacing And Indents](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Change Asian Paragraph Spacing And Indents](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents In Word Document](/words/pl/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents](/words/pl/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents](/words/pl/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

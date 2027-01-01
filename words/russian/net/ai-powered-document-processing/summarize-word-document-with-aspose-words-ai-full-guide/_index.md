@@ -291,5 +291,5 @@ The Q3 earnings rose 15% YoY, driven primarily by the new SaaS offering. Custome
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
-- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Create and Style a Word Document in Aspose.Words for .NET](/words/ru/net/document-styling/apply-paragraph-style/)
+- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/ru/net/working-with-watermark/add-text-watermark/)

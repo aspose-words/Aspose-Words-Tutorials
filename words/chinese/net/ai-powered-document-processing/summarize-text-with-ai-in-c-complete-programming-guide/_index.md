@@ -287,6 +287,6 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Word Document - Find And Replace Text](/words/zh/net/find-and-replace-text/)
+- [Ranges Get Text In Word Document](/words/zh/net/programming-with-ranges/ranges-get-text/)
+- [Copy Bookmarked Text In Word Document](/words/zh/net/programming-with-bookmarks/copy-bookmarked-text/)

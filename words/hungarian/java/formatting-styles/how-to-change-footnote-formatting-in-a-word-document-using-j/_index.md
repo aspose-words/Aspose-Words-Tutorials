@@ -195,6 +195,6 @@ Nyisd meg a kapott fájlt a Microsoft Word‑ben vagy a LibreOffice Writer‑ben
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Words Processing with Footnote and Endnote](/words/english/net/working-with-footnote-and-endnote/)
-- [Set Footnote And End Note Position](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Words Processing with Footnote and Endnote](/words/hu/net/working-with-footnote-and-endnote/)
+- [Set Footnote And End Note Position](/words/hu/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/hu/java/getting-started/aspose-words-java-version-info/)

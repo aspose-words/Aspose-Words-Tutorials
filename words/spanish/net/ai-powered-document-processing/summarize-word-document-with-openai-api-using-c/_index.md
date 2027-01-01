@@ -257,5 +257,5 @@ Experimenta con diferentes valores de `MaxTokens` y `Temperature` para afinar el
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo resumir documento Word con proveedores de IA en C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-- [Resumir documento Word en C# – guía paso a paso usando IA](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Cómo resumir documento Word con proveedores de IA en C#](/words/es/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [Resumir documento Word en C# – guía paso a paso usando IA](/words/es/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

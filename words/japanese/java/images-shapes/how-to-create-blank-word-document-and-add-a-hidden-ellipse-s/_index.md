@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: C# を使用して、隠し楕円が入った空白の Word ドキュメントを作成します。Word で図形を非表示にする方法と、プログラムで非表示の図形を生成する方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -220,5 +220,5 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自プロジェクトで試したりするのに役立ちます。
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/ja/net/working-with-shapes/add-group-shape/)
+- [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/ja/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)

@@ -241,6 +241,6 @@ Al deze bouwen voort op het kernpatroon dat we net hebben behandeld: laden → c
 
 ## Wat moet je hierna leren?
 
-- [Maak toegankelijke PDF van Word – Converteer naar PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Hoe een document opslaan als pdf met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Hoe Word naar PDF converteren met Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Maak toegankelijke PDF van Word – Converteer naar PDF/UA](/words/nl/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Hoe een document opslaan als pdf met Aspose.Words for Java](/words/nl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hoe Word naar PDF converteren met Aspose.Words for Java](/words/nl/java/document-converting/using-document-converting/)

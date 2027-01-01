@@ -318,5 +318,5 @@ Sostituisci i metodi `Summarize` stub con chiamate HTTP reali alle rispettive AP
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea markdown da Word – Guida completa C#](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-- [Crea un documento Word con tabella usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- Crea markdown da Word – Guida completa C#
+- [Crea un documento Word con tabella usando Aspose.Words](/words/it/net/add-content-using-document-builder/build-table/)

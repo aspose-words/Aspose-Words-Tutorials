@@ -173,6 +173,6 @@ doc.save("YOUR_DIRECTORY/accessible.pdf", pdf_opts)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحسين إشارات PDF باستخدام Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [إنشاء PDF قابل للوصول – دليل خطوة بخطوة لتوافق PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [إنشاء PDF قابل للوصول من Word – دليل كامل](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [تحسين إشارات PDF باستخدام Aspose.Words for Python](/words/ar/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [إنشاء PDF قابل للوصول – دليل خطوة بخطوة لتوافق PDF/UA](/words/ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [إنشاء PDF قابل للوصول من Word – دليل كامل](/words/ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

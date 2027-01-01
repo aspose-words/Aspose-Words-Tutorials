@@ -232,5 +232,5 @@ Nyugodtan kísérletezzen különböző címketípusokkal, stílusokkal és fáj
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Word mentése PDF-be az Aspose.Words használatával – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Word mentése PDF-be az Aspose.Words használatával – Teljes C# útmutató](/words/hu/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/insert-inline-image/)

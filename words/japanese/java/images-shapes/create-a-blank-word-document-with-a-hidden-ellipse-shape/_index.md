@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Aspose.Words を使用して空白の Word 文書を作成し、楕円形の図形を非表示にします。Word で図形を非表示にする方法、楕円形を挿入する方法、そして非表示の図形をすばやく作成する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -226,5 +226,5 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを探求したりするのに役立ちます。
 
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/ja/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/ja/net/working-with-shapes/add-group-shape/)

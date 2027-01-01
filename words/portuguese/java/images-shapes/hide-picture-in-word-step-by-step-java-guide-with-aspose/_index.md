@@ -167,6 +167,6 @@ Sinta‑se à vontade para experimentar variações, como ocultar gráficos ou o
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Ocultar eixo de gráfico em um documento Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Mostrar/Ocultar conteúdo marcado em documento Word](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Inserir imagem embutida em documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Ocultar eixo de gráfico em um documento Word](/words/pt/net/programming-with-charts/hide-chart-axis/)
+- [Mostrar/Ocultar conteúdo marcado em documento Word](/words/pt/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Inserir imagem embutida em documento Word usando Aspose.Words](/words/pt/net/add-content-using-document-builder/insert-inline-image/)

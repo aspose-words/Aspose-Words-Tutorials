@@ -206,6 +206,6 @@ Voel je vrij om te experimenteren met verschillende tagtypes, titels en bestands
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Nieuw Word‑document maken – Stapsgewijze gids voor het toevoegen van een gestructureerde tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [Word‑document maken met een plain‑text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Content control toevoegen in Word‑document met Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Nieuw Word‑document maken – Stapsgewijze gids voor het toevoegen van een gestructureerde tag
+- [Word‑document maken met een plain‑text content control](/words/nl/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- Content control toevoegen in Word‑document met Aspose.Words

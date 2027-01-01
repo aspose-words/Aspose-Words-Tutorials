@@ -207,6 +207,6 @@ public class SDTDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Πώς να δημιουργήσετε αρχείο απλού κειμένου με το Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Πώς να προσθέσετε υδατογράφημα – Μετατροπή και εξαγωγή εγγράφων με το Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
+- [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/el/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Πώς να δημιουργήσετε αρχείο απλού κειμένου με το Aspose.Words for Java](/words/el/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Πώς να προσθέσετε υδατογράφημα – Μετατροπή και εξαγωγή εγγράφων με το Aspose.Words for Java](/words/el/java/document-conversion-and-export/)

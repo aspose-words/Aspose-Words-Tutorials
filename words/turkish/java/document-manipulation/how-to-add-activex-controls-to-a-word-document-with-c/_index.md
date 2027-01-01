@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: C#'de ActiveX denetimlerini eklemeyi öğrenin—ActiveX denetimi ekleyin,
   komut düğmesi ekleyin ve belgeyi DOCX olarak kaydedin. Etkileşimli Word dosyaları
   için adım adım rehber.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -233,6 +233,6 @@ Kodla denemeler yapmaktan, kendi iş akışınıza uyarlamaktan ve sonuçları y
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [How to add an ActiveX control word in Word with C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
+- [How to add an ActiveX control word in Word with C#](/words/tr/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [How to add a command button programmatically in a Word document](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
-- [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [Create word document programmatically and add ActiveX button](/words/tr/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

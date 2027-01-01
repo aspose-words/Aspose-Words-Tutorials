@@ -196,5 +196,5 @@ A: Το Aspose.Words υποστηρίζει το `SaveFormat.MARKDOWN`. Αντι
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή docx σε txt – Πλήρης Οδηγός για την Αποθήκευση Word ως Απλό Κείμενο](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Αποθήκευση docx ως txt – Εξαγωγή Word Math σε LaTeX με C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Μετατροπή docx σε txt – Πλήρης Οδηγός για την Αποθήκευση Word ως Απλό Κείμενο](/words/el/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Αποθήκευση docx ως txt – Εξαγωγή Word Math σε LaTeX με C#](/words/el/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

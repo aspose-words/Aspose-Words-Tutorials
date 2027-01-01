@@ -224,5 +224,5 @@ print("Preview of recovered text:", page_text[:200] + "...")
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在所示技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [恢复损坏的 DOCX – 打开并加载 Word 文档](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [恢复损坏的 DOCX 并将 Word 转换为 Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [恢复损坏的 DOCX – 打开并加载 Word 文档](/words/zh/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [恢复损坏的 DOCX 并将 Word 转换为 Markdown](/words/zh/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

@@ -190,6 +190,6 @@ Boa codificação e aproveite a profundidade visual que uma sombra simples pode 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar forma retangular em um documento Word usando Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [Adicionar sombra a forma em Python – Tutorial completo Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Criar documento Word em branco e adicionar sombra a forma – Guia completo Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Como criar forma retangular em um documento Word usando Python](/words/pt/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [Adicionar sombra a forma em Python – Tutorial completo Aspose.Words](/words/pt/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Criar documento Word em branco e adicionar sombra a forma – Guia completo Python](/words/pt/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

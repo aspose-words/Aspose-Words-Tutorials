@@ -217,6 +217,6 @@ if __name__ == "__main__":
 
 Následující návody pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Obnovit poškozený DOCX – Kompletní průvodce s použitím Aspose.Words pro Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [Obnovit poškozený DOCX – Kompletní průvodce povolením režimu obnovy a získáním stránky](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Obnovit poškozený DOCX a převést do PDF pomocí Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Obnovit poškozený DOCX – Kompletní průvodce s použitím Aspose.Words pro Python](/words/cs/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Obnovit poškozený DOCX – Kompletní průvodce povolením režimu obnovy a získáním stránky](/words/cs/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Obnovit poškozený DOCX a převést do PDF pomocí Aspose.Words (Python)](/words/cs/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

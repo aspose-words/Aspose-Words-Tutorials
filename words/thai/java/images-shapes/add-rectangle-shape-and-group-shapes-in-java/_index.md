@@ -228,6 +228,6 @@ public class ShapeDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [แทรกรูปสี่เหลี่ยมใน Java – จัดกลุ่มและตำแหน่งรูปร่าง](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
-- [วิธีสร้างและแทรกรูปวงรีและสี่เหลี่ยมภายในกลุ่มรูปร่างในเอกสาร Word ด้วย Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [สร้างรูปสี่เหลี่ยมในเอกสาร Word ด้วย Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
+- [แทรกรูปสี่เหลี่ยมใน Java – จัดกลุ่มและตำแหน่งรูปร่าง](/words/th/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
+- วิธีสร้างและแทรกรูปวงรีและสี่เหลี่ยมภายในกลุ่มรูปร่างในเอกสาร Word ด้วย Aspose.Words
+- [สร้างรูปสี่เหลี่ยมในเอกสาร Word ด้วย Java](/words/th/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)

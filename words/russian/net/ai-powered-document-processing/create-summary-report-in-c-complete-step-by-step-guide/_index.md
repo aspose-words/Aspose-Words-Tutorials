@@ -317,5 +317,5 @@ namespace SummaryReportDemo
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Создать markdown из Word – Полное руководство C#](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-- [Создать документ Word с таблицей, используя Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- Создать markdown из Word – Полное руководство C#
+- [Создать документ Word с таблицей, используя Aspose.Words](/words/ru/net/add-content-using-document-builder/build-table/)

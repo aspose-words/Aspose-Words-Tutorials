@@ -291,6 +291,6 @@ Em seguida, considere explorar tópicos relacionados como **updating footnote nu
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/pt/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to remove footers from Word documents using Aspose.Words for Java](/words/pt/java/document-manipulation/removing-content-from-documents/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/pt/java/document-converting/using-document-converting/)

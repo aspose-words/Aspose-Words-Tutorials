@@ -198,6 +198,6 @@ Klidně experimentujte – vyzkoušejte různá pravidla filtrování obrázků,
 
 ## Související tutoriály
 
-- [Jak vložit obrázky do Markdown při převodu DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Převod docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Uložení obrázků z Wordu – Průvodce Aspose.Words pro Java](/words/english/java/document-loading-and-saving/)
+- [Jak vložit obrázky do Markdown při převodu DOCX](/words/cs/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Převod docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/cs/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Uložení obrázků z Wordu – Průvodce Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/)

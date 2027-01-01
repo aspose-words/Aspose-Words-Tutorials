@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Vytvořte dokument Word programově pomocí C#. Naučte se, jak vytvořit
   obsahový ovládací prvek a uložit cestu k souboru dokumentu během několika minut.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -264,6 +264,6 @@ Máte vlastní tip nebo otázku? Zanechte komentář níže a pojďme dál rozv�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Create New Word Document](/words/cs/net/add-content-using-documentbuilder/create-new-document/)
+- [Create a Word Document with Table Using Aspose.Words](/words/cs/net/add-content-using-document-builder/build-table/)
+- [Create a Word Document with Table of Contents in .NET](/words/cs/net/add-content-using-document-builder/insert-table-contents/)

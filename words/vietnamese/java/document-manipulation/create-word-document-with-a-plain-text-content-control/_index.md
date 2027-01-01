@@ -224,6 +224,6 @@ Hãy tự do điều chỉnh mã cho công cụ mẫu của bạn và chia sẻ 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/vi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/vi/java/)

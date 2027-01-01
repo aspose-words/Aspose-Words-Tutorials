@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: كيفية توقيع ملفات docx بسرعة باستخدام C#. تعلم كيفية توقيع مستند Word
   رقميًا باستخدام شهادة، وتطبيق التوقيع واستخدام ملف pfx في مثال قوي.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -227,6 +227,6 @@ doc.LoadOptions.Password = "docPassword";
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [توقيع مستند Word](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [مستند Word - كيفية إزالة المحتوى](/words/english/net/remove-content/)
-- [توقيع المستند](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [توقيع مستند Word](/words/ar/net/programming-with-digital-signatures/sign-document/)
+- [مستند Word - كيفية إزالة المحتوى](/words/ar/net/remove-content/)
+- [توقيع المستند](/words/ar/net/programming-with-digital-signatures/sign-document/)

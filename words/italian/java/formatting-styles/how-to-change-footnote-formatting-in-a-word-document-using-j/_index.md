@@ -198,6 +198,6 @@ Apri il file risultante in Microsoft Word o LibreOffice Writer per verificare le
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Words Processing with Footnote and Endnote](/words/english/net/working-with-footnote-and-endnote/)
-- [Set Footnote And End Note Position](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Words Processing with Footnote and Endnote](/words/it/net/working-with-footnote-and-endnote/)
+- [Set Footnote And End Note Position](/words/it/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/it/java/getting-started/aspose-words-java-version-info/)

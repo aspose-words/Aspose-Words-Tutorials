@@ -243,6 +243,6 @@ Lycka till med kodningen, och må dina dokument alltid renderas exakt som du avs
 
 ## Vad bör du lära dig härnäst?
 
-- [Varningsåteruppringning i Word-dokument](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Anpassa temafärger och teckensnitt i Aspose.Words Java: En omfattande guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Spåra ändringar i Word-dokument med Aspose.Words Java: En komplett guide till dokumentrevisioner](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Varningsåteruppringning i Word-dokument](/words/sv/net/programming-with-loadoptions/warning-callback/)
+- [Anpassa temafärger och teckensnitt i Aspose.Words Java: En omfattande guide](/words/sv/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Spåra ändringar i Word-dokument med Aspose.Words Java: En komplett guide till dokumentrevisioner](/words/sv/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

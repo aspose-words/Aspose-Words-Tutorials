@@ -229,5 +229,5 @@ print("All operations completed successfully.")
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [πώς να ανακτήσετε docx – οδηγός C# για κατεστραμμένα αρχεία Word](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [Μετατροπή docx σε markdown – Οδηγός βήμα‑βήμα C#](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [πώς να ανακτήσετε docx – οδηγός C# για κατεστραμμένα αρχεία Word](/words/el/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Μετατροπή docx σε markdown – Οδηγός βήμα‑βήμα C#](/words/el/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

@@ -273,6 +273,6 @@ Veel programmeerplezier, en geniet van het bouwen van meertalige Word‑verwerki
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Hoe een Word‑document opslaan met SDT met Aspose.Words in C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Dynamische kop‑datum invoegen in Word‑document met Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Tekst‑watermerk toevoegen in Word‑document met Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Hoe een Word‑document opslaan met SDT met Aspose.Words in C#](/words/nl/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Dynamische kop‑datum invoegen in Word‑document met Aspose.Words for .NET](/words/nl/net/working-with-headers-and-footers/insert-header-date/)
+- [Tekst‑watermerk toevoegen in Word‑document met Aspose.Words for .NET](/words/nl/net/working-with-watermark/add-text-watermark/)

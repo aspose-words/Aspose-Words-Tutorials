@@ -282,5 +282,5 @@ Ada pertanyaan atau mengalami kendala? Tinggalkan komentar di bawah, dan mari ki
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Membuat PDF Aksesibel dari Word – Panduan Lengkap](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Membuat PDF Aksesibel – Panduan Langkah‑per‑Langkah untuk Kepatuhan PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Membuat PDF Aksesibel dari Word – Panduan Lengkap](/words/id/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Membuat PDF Aksesibel – Panduan Langkah‑per‑Langkah untuk Kepatuhan PDF/UA](/words/id/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

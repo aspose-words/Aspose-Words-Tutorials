@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: 如何在 Java 中使用 Aspose.Words 插入内容控件并设置占位文本。请按照分步指南向 Word 文档添加可编辑标签。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -178,6 +178,6 @@ Word 中的 *content control* 由 `StructuredDocumentTag`（SDT）表示。下�
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Create blank Word document and insert a plain‑text control](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [How to Save DOCX File with Java – Insert Content Control Guide](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Add content control in Word document with Aspose.Words](/words/zh/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Create blank Word document and insert a plain‑text control](/words/zh/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [How to Save DOCX File with Java – Insert Content Control Guide](/words/zh/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

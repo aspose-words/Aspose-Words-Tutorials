@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: 使用 Aspose.Words 为 Word 中的形状添加阴影。了解如何在 Word 中更改阴影颜色、设置偏移、模糊和不透明度，只需几行代码。
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

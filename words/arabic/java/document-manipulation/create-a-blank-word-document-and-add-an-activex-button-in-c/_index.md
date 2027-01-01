@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: إنشاء مستند Word فارغ باستخدام C# وتعلم كيفية إدراج عناصر تحكم ActiveX،
   بما في ذلك زر، باستخدام Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,5 +214,5 @@ Document saved to C:\Temp\ActiveXButton.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية إضافة زر ActiveX في مستند Word باستخدام Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [إنشاء مستند Word مع زر ActiveX – دليل C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [كيفية إضافة زر ActiveX في مستند Word باستخدام Aspose.Words](/words/ar/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [إنشاء مستند Word مع زر ActiveX – دليل C#](/words/ar/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

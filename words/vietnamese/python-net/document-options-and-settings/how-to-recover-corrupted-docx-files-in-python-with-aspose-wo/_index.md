@@ -163,6 +163,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **trích xuất văn b�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách khôi phục tài liệu Word bị hỏng và lưu tệp Word đã khôi phục với Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [Khôi phục DOCX bị hỏng và chuyển sang PDF với Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [Khôi phục DOCX bị hỏng – Hướng dẫn toàn diện sử dụng Aspose.Words cho Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Cách khôi phục tài liệu Word bị hỏng và lưu tệp Word đã khôi phục với Aspose.Words](/words/vi/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [Khôi phục DOCX bị hỏng và chuyển sang PDF với Aspose.Words (Python)](/words/vi/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Khôi phục DOCX bị hỏng – Hướng dẫn toàn diện sử dụng Aspose.Words cho Python](/words/vi/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

@@ -212,6 +212,6 @@ Następnie, poznaj inne opcje **pozycjonowania etykiet danych wykresu**, takie j
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dostosuj etykietę danych wykresu](/words/english/net/programming-with-charts/chart-data-label/)
-- [Formatuj liczbę etykiet danych w wykresie](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Etykieta danych wykresu](/words/german/net/programming-with-charts/chart-data-label/)
+- [Dostosuj etykietę danych wykresu](/words/pl/net/programming-with-charts/chart-data-label/)
+- [Formatuj liczbę etykiet danych w wykresie](/words/pl/net/programming-with-charts/format-number-of-data-label/)
+- [Etykieta danych wykresu](/words/pl/net/programming-with-charts/chart-data-label/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Cara menambahkan SDT dengan cepat menggunakan Aspose.Words. Pelajari
   cara membuat placeholder kata dan menyisipkan kontrol teks biasa dalam file .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ Selamat coding, dan silakan bereksperimen dengan berbagai tipe SDT untuk memenuh
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Cara Membuat Rentang yang Dapat Diedit dalam Dokumen Hanya‑Baca Menggunakan Aspose.Words untuk Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Menambahkan Bookmark Word dengan Aspose.Words untuk Java – Sisipkan, Perbarui, Hapus](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cara Membuat Rentang yang Dapat Diedit dalam Dokumen Hanya‑Baca Menggunakan Aspose.Words untuk Java](/words/id/java/security-protection/editable-ranges-aspose-words-java/)
+- [Menambahkan Bookmark Word dengan Aspose.Words untuk Java – Sisipkan, Perbarui, Hapus](/words/id/java/content-management/aspose-words-java-manage-bookmarks/)

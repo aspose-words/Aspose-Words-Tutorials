@@ -228,5 +228,5 @@ A: หลังโหลด ให้วนลูป `doc.get_child_nodes(aw.Nod
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีกู้คืน docx – คู่มือ C# สำหรับไฟล์ Word ที่เสีย](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [แปลง docx เป็น markdown – คู่มือ C# ขั้นตอนโดยละเอียด](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [วิธีกู้คืน docx – คู่มือ C# สำหรับไฟล์ Word ที่เสีย](/words/th/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [แปลง docx เป็น markdown – คู่มือ C# ขั้นตอนโดยละเอียด](/words/th/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

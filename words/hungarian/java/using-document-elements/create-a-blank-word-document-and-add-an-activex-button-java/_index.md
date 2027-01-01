@@ -191,6 +191,6 @@ Kísérletezzen különböző méretekkel, pozíciókkal és feliratokkal, hogy 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilder használatával az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Vízjel hozzáadása dokumentumhoz az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilder használatával az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Vízjel hozzáadása dokumentumhoz az Aspose.Words for Java használatával](/words/hu/java/document-conversion-and-export/using-watermarks-to-documents/)

@@ -276,6 +276,6 @@ A: बिल्कुल। MathJax उन `$$ … $$` ब्लॉक्स क
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [DOCX को पुनर्प्राप्त करने, Markdown और PDF/UA में निर्यात करने के लिए – पूर्ण Java गाइड](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
-- [Aspose.Words for Python का उपयोग करके DOCX से markdown निर्यात कैसे करें](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Word को PDF के रूप में सहेजें और DOCX को Markdown में बदलें](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [DOCX को पुनर्प्राप्त करने, Markdown और PDF/UA में निर्यात करने के लिए – पूर्ण Java गाइड](/words/hi/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
+- [Aspose.Words for Python का उपयोग करके DOCX से markdown निर्यात कैसे करें](/words/hi/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Word को PDF के रूप में सहेजें और DOCX को Markdown में बदलें](/words/hi/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

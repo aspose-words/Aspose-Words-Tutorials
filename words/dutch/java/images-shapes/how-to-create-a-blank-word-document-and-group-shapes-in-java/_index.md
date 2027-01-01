@@ -192,6 +192,6 @@ Voel je vrij om de code aan te passen voor je eigen projecten, en deel je result
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Rechthoekvorm maken in Word met Java – Volledige gids](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Word‑document maken Java – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Groepsvorm maken in Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Rechthoekvorm maken in Word met Java – Volledige gids](/words/nl/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Word‑document maken Java – Rechthoekvorm toevoegen met schaduweffect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Groepsvorm maken in Word‑document met Aspose.Words voor .NET](/words/nl/net/working-with-shapes/add-group-shape/)

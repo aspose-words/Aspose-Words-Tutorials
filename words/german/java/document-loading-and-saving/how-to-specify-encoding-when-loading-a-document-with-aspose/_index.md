@@ -264,6 +264,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man RTF-Text mit UTF-8-Kodierung in Java mit Aspose.Words konvertiert](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Wie man Optionen in Aspose.Words für Java festlegt – vollständige Anleitung](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Beschädigtes DOCX-Word-Dokument mit Aspose.Words LoadOptions wiederherstellen – Java‑Leitfaden](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [Wie man RTF-Text mit UTF-8-Kodierung in Java mit Aspose.Words konvertiert](/words/de/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Wie man Optionen in Aspose.Words für Java festlegt – vollständige Anleitung](/words/de/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Beschädigtes DOCX-Word-Dokument mit Aspose.Words LoadOptions wiederherstellen – Java‑Leitfaden](/words/de/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

@@ -245,6 +245,6 @@ Saved PDF version to "C:\MyDocuments\big5.pdf"
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [восстановить повреждённый docx с Aspose.Words – установить режим восстановления и параметры загрузки](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [Как загрузить RTF‑документы с настройкой RTF Load Options в Aspose.Words для Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Освоить Markdown Load Options с Aspose.Words для Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [восстановить повреждённый docx с Aspose.Words – установить режим восстановления и параметры загрузки](/words/ru/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Как загрузить RTF‑документы с настройкой RTF Load Options в Aspose.Words для Java](/words/ru/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Освоить Markdown Load Options с Aspose.Words для Java](/words/ru/java/document-operations/master-markdown-load-options-aspose-words-java/)

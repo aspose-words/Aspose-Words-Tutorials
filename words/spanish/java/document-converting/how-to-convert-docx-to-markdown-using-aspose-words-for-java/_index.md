@@ -207,6 +207,6 @@ Prueba el ejemplo, ajusta las opciones para que coincidan con tu flujo de trabaj
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Convertir DOCX a Markdown con exportación de matemáticas – Guía completa en Java](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [Convertir Word a Markdown con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/es/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Convertir DOCX a Markdown con exportación de matemáticas – Guía completa en Java](/words/es/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [Convertir Word a Markdown con Aspose.Words para Java](/words/es/java/document-loading-and-saving/saving-documents-as-markdown/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Word-Dokument mit OpenAI in C# zusammenfassen. Lernen Sie, ein großes
   Dokument zu laden, eine Zusammenfassung zu erstellen und die Zusammenfassungsdatei
   automatisch zu schreiben.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -237,4 +237,4 @@ Wenn Sie das Programm ausführen (z. B. `dotnet run`), sollten Sie etwas Ähnl
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word‑Dokument in C# zusammenfassen – Schritt‑für‑Schritt‑Anleitung mit KI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Word‑Dokument in C# zusammenfassen – Schritt‑für‑Schritt‑Anleitung mit KI](/words/de/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

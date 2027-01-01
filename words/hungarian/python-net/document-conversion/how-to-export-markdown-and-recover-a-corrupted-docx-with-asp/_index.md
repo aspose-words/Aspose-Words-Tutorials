@@ -278,6 +278,6 @@ Kísérletezzen különböző árnyékbeállításokkal, oldal margókkal vagy a
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to Recover DOCX, Export to Markdown & PDF/UA – Complete Java Guide](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
-- [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [How to Recover DOCX, Export to Markdown & PDF/UA – Complete Java Guide](/words/hu/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
+- [How to export markdown from a DOCX using Aspose.Words for Python](/words/hu/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [How to save Word as PDF and convert DOCX to Markdown](/words/hu/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

@@ -275,6 +275,6 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать Word Document Java – Добавить прямоугольную форму с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Полное руководство по обработке Word документов](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Как конвертировать Word в PDF с помощью Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Создать Word Document Java – Добавить прямоугольную форму с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Полное руководство по обработке Word документов](/words/ru/java/document-operations/aspose-words-java-master-word-processing/)
+- [Как конвертировать Word в PDF с помощью Aspose.Words for Java](/words/ru/java/document-converting/using-document-converting/)

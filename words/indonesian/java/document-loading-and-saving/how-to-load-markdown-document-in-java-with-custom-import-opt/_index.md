@@ -200,6 +200,6 @@ Dari sini Anda dapat menjelajahi flag tambahan seperti `setImportTables`, mengga
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Load markdown underline in Java – complete programming guide](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
-- [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-- [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Load markdown underline in Java – complete programming guide](/words/id/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
+- [How to Load Markdown in Java – Complete Guide](/words/id/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [How to read and load a Markdown file in Java with Aspose.Words](/words/id/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)

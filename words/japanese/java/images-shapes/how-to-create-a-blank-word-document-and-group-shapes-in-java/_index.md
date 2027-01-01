@@ -190,6 +190,6 @@ public class GroupShapeDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [JavaでWordに矩形形状を作成 – 完全ガイド](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [JavaでWord文書を作成 – 影効果付き矩形形状を追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for .NET を使用してWord文書にグループ形状を作成](/words/english/net/working-with-shapes/add-group-shape/)
+- [JavaでWordに矩形形状を作成 – 完全ガイド](/words/ja/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [JavaでWord文書を作成 – 影効果付き矩形形状を追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for .NET を使用してWord文書にグループ形状を作成](/words/ja/net/working-with-shapes/add-group-shape/)

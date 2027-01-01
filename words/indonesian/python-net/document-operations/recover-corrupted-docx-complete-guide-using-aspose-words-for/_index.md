@@ -229,5 +229,5 @@ Ada skenario lain yang ingin Anda jelajahi? Tinggalkan komentar, dan mari terusk
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [cara memulihkan docx – panduan C# untuk file Word yang rusak](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [Convert docx to markdown – Panduan Langkah‑per‑Langkah C#](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [cara memulihkan docx – panduan C# untuk file Word yang rusak](/words/id/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Convert docx to markdown – Panduan Langkah‑per‑Langkah C#](/words/id/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

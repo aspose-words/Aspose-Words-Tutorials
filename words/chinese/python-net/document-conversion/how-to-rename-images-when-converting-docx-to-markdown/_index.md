@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 如何在将 DOCX 转换为 Markdown 时重命名图片。学习更改图片名称并将 Word 保存为带自定义图片文件名的 Markdown。
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown
@@ -212,4 +212,4 @@ new_name = f"{hash}{ext}"
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [将 docx 保存为 markdown – 完整 C# 指南（含图像提取）](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [将 docx 保存为 markdown – 完整 C# 指南（含图像提取）](/words/zh/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)

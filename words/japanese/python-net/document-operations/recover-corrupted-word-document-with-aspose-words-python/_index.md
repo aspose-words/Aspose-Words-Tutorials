@@ -207,6 +207,6 @@ if __name__ == "__main__":
 
 ## 次に学ぶべきことは？
 
-- [破損したDOCXの復元 – Word文書のオープンとロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [破損したDOCXを復元し、WordをMarkdownに変換](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Aspose.Words for Python を使用したWord文書へのコメントと返信の実装方法](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [破損したDOCXの復元 – Word文書のオープンとロード](/words/ja/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [破損したDOCXを復元し、WordをMarkdownに変換](/words/ja/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Aspose.Words for Python を使用したWord文書へのコメントと返信の実装方法](/words/ja/python-net/annotations-comments/aspose-words-python-comments-replies/)

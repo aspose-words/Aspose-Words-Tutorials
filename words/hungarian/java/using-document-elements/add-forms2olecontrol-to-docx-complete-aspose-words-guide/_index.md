@@ -185,6 +185,6 @@ Boldog kódolást, és nyugodtan hagyj kommentet, ha bármilyen problémába üt
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozz létre űrlapmezőket és adj hozzá tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Könyvjelzők hozzáadása Word-hez az Aspose.Words for Java segítségével – Beszúrás, frissítés, törlés](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [Hogyan adjunk hozzá vízjelet a dokumentumokhoz az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Hogyan hozz létre űrlapmezőket és adj hozzá tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Könyvjelzők hozzáadása Word-hez az Aspose.Words for Java segítségével – Beszúrás, frissítés, törlés](/words/hu/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Hogyan adjunk hozzá vízjelet a dokumentumokhoz az Aspose.Words for Java használatával](/words/hu/java/document-conversion-and-export/using-watermarks-to-documents/)

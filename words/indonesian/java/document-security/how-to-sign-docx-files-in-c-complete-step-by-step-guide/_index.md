@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Cara menandatangani docx dengan cepat menggunakan C#. Pelajari cara menandatangani
   dokumen Word secara digital dengan sertifikat, menerapkan tanda tangan, dan menggunakan
   pfx dalam contoh yang kuat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -231,6 +231,6 @@ Setelah Anda menguasai **cara menandatangani docx**, Anda mungkin ingin menjelaj
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/id/net/programming-with-digital-signatures/sign-document/)
+- [Word Document - How to Remove Content](/words/id/net/remove-content/)
+- [Sign Document](/words/id/net/programming-with-digital-signatures/sign-document/)

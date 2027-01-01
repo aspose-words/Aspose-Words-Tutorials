@@ -189,6 +189,6 @@ Markdown की स्टाइलिंग क्षमताएँ सीम�
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन दृष्टिकोणों की खोज करने में मदद करती हैं।
 
-- [Aspose.Words (Python) के साथ docx को markdown में कैसे बदलें](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [Aspose.Words for Python का उपयोग करके DOCX से markdown कैसे निर्यात करें](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Aspose.Words for Python के साथ Word को markdown में सहेजें और समीकरणों को संरक्षित रखें](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
+- [Aspose.Words (Python) के साथ docx को markdown में कैसे बदलें](/words/hi/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [Aspose.Words for Python का उपयोग करके DOCX से markdown कैसे निर्यात करें](/words/hi/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Aspose.Words for Python के साथ Word को markdown में सहेजें और समीकरणों को संरक्षित रखें](/words/hi/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)

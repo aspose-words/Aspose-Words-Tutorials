@@ -281,6 +281,6 @@ Bu rehberi izleyerek artık **summarize word document** dosyalarını verimli bi
 
 Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Word Belgesinde Kodlama ile Yükleme](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Word Belgesinde Şifreli Yükleme](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Word Belgesinde Geçici Klasör Kullanma](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Word Belgesinde Kodlama ile Yükleme](/words/tr/net/programming-with-loadoptions/load-with-encoding/)
+- [Word Belgesinde Şifreli Yükleme](/words/tr/net/programming-with-loadoptions/load-encrypted-document/)
+- [Word Belgesinde Geçici Klasör Kullanma](/words/tr/net/programming-with-loadoptions/use-temp-folder/)

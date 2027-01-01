@@ -236,6 +236,6 @@ Siap untuk menjelajah lebih jauh? Cobalah menambahkan beberapa seri, menerapkan 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Sesuaikan Label Data Diagram](/words/english/net/programming-with-charts/chart-data-label/)
-- [Atur Opsi Default untuk Label Data dalam Diagram](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-- [Sesuaikan Satu Titik Data Diagram dalam Diagram](/words/english/net/programming-with-charts/single-chart-data-point/)
+- [Sesuaikan Label Data Diagram](/words/id/net/programming-with-charts/chart-data-label/)
+- [Atur Opsi Default untuk Label Data dalam Diagram](/words/id/net/programming-with-charts/default-options-for-data-labels/)
+- [Sesuaikan Satu Titik Data Diagram dalam Diagram](/words/id/net/programming-with-charts/single-chart-data-point/)

@@ -253,6 +253,6 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [C# में Aspose.Words का उपयोग करके SDT के साथ Word दस्तावेज़ को कैसे सहेजें](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में डायनेमिक हेडर डेट डालें](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में टेक्स्ट वॉटरमार्क जोड़ें](/words/english/net/working-with-watermark/add-text-watermark/)
+- [C# में Aspose.Words का उपयोग करके SDT के साथ Word दस्तावेज़ को कैसे सहेजें](/words/hi/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में डायनेमिक हेडर डेट डालें](/words/hi/net/working-with-headers-and-footers/insert-header-date/)
+- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में टेक्स्ट वॉटरमार्क जोड़ें](/words/hi/net/working-with-watermark/add-text-watermark/)

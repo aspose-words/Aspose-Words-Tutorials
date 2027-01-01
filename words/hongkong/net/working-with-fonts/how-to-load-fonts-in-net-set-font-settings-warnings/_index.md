@@ -235,5 +235,5 @@ Loaded font sources:
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技術。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [設定字型資料夾（系統與自訂資料夾}](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [如何在 Aspose.Words 中偵測字型 – 處理警告與設定](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [設定字型資料夾（系統與自訂資料夾}](/words/zh-hant/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [如何在 Aspose.Words 中偵測字型 – 處理警告與設定](/words/zh-hant/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

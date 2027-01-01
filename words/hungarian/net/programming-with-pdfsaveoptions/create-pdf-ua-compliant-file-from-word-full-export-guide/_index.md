@@ -267,5 +267,5 @@ További kérdéseid vannak a hozzáférhető PDF generálásával kapcsolatban?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy a saját projektjeidben is mesteri szinten használhasd az API‑kat és felfedezd az alternatív megvalósítási megközelítéseket.
 
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Create Accessible PDF in C# – PDF Accessibility Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
+- [Create Accessible PDF from Word – Complete Guide](/words/hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Create Accessible PDF in C# – PDF Accessibility Tutorial](/words/hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)

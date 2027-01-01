@@ -262,6 +262,6 @@ Je weet nu **hoe docx te laden** bestanden, een *translate docx to french* opera
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe docx naar Frans te vertalen met AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [Hoe DOCX te laden in C# – Complete gids](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
+- [Hoe docx naar Frans te vertalen met AI in C#](/words/nl/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Hoe DOCX te laden in C# – Complete gids](/words/nl/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Hoe document te herschrijven in C# – Laden, extraheren en DOCX bewerken](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)

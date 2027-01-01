@@ -240,6 +240,6 @@ python convert_to_md.py
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [บันทึก Word เป็น Markdown – คู่มือครบถ้วนในการแปลง DOCX เป็น Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [บันทึก Word เป็น markdown – ส่งออก Math เป็น LaTeX ด้วย Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [บันทึก docx เป็น markdown – ส่งออก Word Math เป็น LaTeX ด้วย Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [บันทึก Word เป็น Markdown – คู่มือครบถ้วนในการแปลง DOCX เป็น Markdown](/words/th/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [บันทึก Word เป็น markdown – ส่งออก Math เป็น LaTeX ด้วย Java](/words/th/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [บันทึก docx เป็น markdown – ส่งออก Word Math เป็น LaTeX ด้วย Aspose.Words](/words/th/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Skapa ett tomt Word‑dokument och infoga en kommandoknapp med Aspose.Words.
   Lär dig att ställa in knappens storlek och lägga till en klickbar knapp i C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -225,5 +225,5 @@ Lycka till med kodningen, och njut av att bygga rikare Word‑dokument med inter
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/sv/net/working-with-shapes/add-group-shape/)
+- [Create Word Document with Aspose.Words for .NET](/words/sv/net/add-content-using-document-builder/insert-paragraph/)

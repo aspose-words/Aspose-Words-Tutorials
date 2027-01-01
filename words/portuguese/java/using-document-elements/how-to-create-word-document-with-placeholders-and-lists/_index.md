@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aprenda a criar documentos Word em C# usando Aspose.Words, definir texto
   de espaço reservado, adicionar itens de lista e usar controles SDT para automação
   avançada do Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,6 +223,6 @@ Sinta‑se à vontade para experimentar diferentes tipos de controle, opções d
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar documento Word com Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Criar tabela estilizada em documento Word usando Aspose.Words para .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Criar documento Word com Aspose.Words para .NET](/words/pt/net/add-content-using-document-builder/insert-paragraph/)
+- [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/pt/net/header-footer-formatting/create-header-footer/)
+- [Criar tabela estilizada em documento Word usando Aspose.Words para .NET](/words/pt/net/working-with-table-styles-and-formatting/create-table-style/)

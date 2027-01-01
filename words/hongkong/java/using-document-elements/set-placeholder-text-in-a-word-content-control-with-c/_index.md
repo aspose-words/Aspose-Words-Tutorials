@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: 使用 C# 在 Word 內容控制項中設定佔位文字。了解如何建立自訂標籤、插入純文字控制項，並使用 Aspose.Words 為標籤加入佔位文字。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,6 +223,6 @@ namespace WordPlaceholderDemo
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [以程式方式建立 Word 文件 – 新增內容控制項與佔位文字](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [以程式方式建立 Word 文件 – 新增內容控制項與佔位文字](/words/zh-hant/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [在 Aspose.Words 中設定佔位文字 – 完整 C# 指南](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [建立新 Word 文件並在 C# 中插入內容控制項](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [建立新 Word 文件並在 C# 中插入內容控制項](/words/zh-hant/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

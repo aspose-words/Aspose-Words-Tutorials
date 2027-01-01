@@ -269,4 +269,4 @@ Van olyan szituáció, ami itt nem szerepel? Írj egy megjegyzést, és együtt 
 
 ## What Should You Learn Next?
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Convert Word File to PDF](/words/hu/net/basic-conversions/docx-to-pdf/)

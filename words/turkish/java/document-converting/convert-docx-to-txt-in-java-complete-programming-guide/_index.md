@@ -251,5 +251,5 @@ Bir sonraki meydan okumaya hazır mısınız? Kullanıcıların giriş ve çık�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [How to create plain text file with Aspose.Words for Java](/words/tr/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/tr/java/document-converting/converting-documents-images/)

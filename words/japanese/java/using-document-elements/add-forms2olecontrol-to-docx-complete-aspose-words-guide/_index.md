@@ -183,6 +183,6 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 以下のチュートリアルは、本ガイドで示したテクニックをベースに、さらに関連するトピックを深く掘り下げたものです。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自プロジェクトに取り入れたりするのに役立ちます。
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/ja/java/content-management/aspose-words-java-manage-bookmarks/)
+- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/ja/java/document-conversion-and-export/using-watermarks-to-documents/)

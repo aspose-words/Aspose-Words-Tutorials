@@ -198,6 +198,6 @@ Selanjutnya, jelajahi topik terkait seperti **tanda tangan ber-timestamp**, **me
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Verifikasi Tanda Tangan Digital dengan Aspose.Words untuk Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Manajemen Tanda Tangan Digital Aspose Words Java](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Manajemen Tanda Tangan Digital Aspose Words Java](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Verifikasi Tanda Tangan Digital dengan Aspose.Words untuk Java](/words/id/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Manajemen Tanda Tangan Digital Aspose Words Java](/words/id/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Manajemen Tanda Tangan Digital Aspose Words Java](/words/id/java/security-protection/aspose-words-java-digital-signature-management/)

@@ -251,6 +251,6 @@ Bir deneyin, substitution tablosunu marka fontlarınıza göre ayarlayın ve ses
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da Aspose.Words ile Font Değiştirme Uyarılarını Yakalama – Tam Kılavuz](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Aspose.Words for Java'da LoadOptions Nasıl Ayarlanır](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Aspose.Words for Java'da RTF Load Options'ı Yapılandırarak RTF Belgeleri Nasıl Yüklenir](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Java'da Aspose.Words ile Font Değiştirme Uyarılarını Yakalama – Tam Kılavuz](/words/tr/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Aspose.Words for Java'da LoadOptions Nasıl Ayarlanır](/words/tr/java/document-loading-and-saving/using-load-options/)
+- [Aspose.Words for Java'da RTF Load Options'ı Yapılandırarak RTF Belgeleri Nasıl Yüklenir](/words/tr/java/document-loading-and-saving/configuring-rtf-load-options/)

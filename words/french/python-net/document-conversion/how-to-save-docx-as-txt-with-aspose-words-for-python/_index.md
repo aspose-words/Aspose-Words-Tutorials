@@ -165,5 +165,5 @@ Bonne programmation !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Enregistrer docx en txt – Exporter les équations en LaTeX avec Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Convertir docx en txt – Exporter les équations Word en LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Enregistrer docx en txt – Exporter les équations en LaTeX avec Aspose.Words](/words/fr/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Convertir docx en txt – Exporter les équations Word en LaTeX](/words/fr/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)

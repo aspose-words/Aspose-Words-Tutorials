@@ -227,6 +227,6 @@ Silakan bereksperimen dengan dimensi, warna, dan penempatan untuk menyesuaikan s
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Buat Bentuk Persegi Panjang dalam Dokumen Word Java – Panduan Langkah‑per‑Langkah Lengkap](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
-- [Buat dokumen word java – sembunyikan bentuk dan atur warna isi](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Buat Bentuk Persegi Panjang dalam Dokumen Word Java – Panduan Langkah‑per‑Langkah Lengkap](/words/id/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
+- [Buat dokumen word java – sembunyikan bentuk dan atur warna isi](/words/id/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

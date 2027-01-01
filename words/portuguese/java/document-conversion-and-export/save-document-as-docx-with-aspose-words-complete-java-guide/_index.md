@@ -257,6 +257,6 @@ Sinta‑se à vontade para experimentar — troque cores, altere a opacidade da 
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/pt/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/pt/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to save document as pdf with Aspose.Words for Java](/words/pt/java/document-loading-and-saving/saving-documents-as-pdf/)

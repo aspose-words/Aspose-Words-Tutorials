@@ -248,5 +248,5 @@ Boldog kódolást, és legyenek a dokumentumaid örökké hibamentesek!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Integrate AI with Aspose.Words for Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to Integrate AI with Aspose.Words for Java – AI & ML](/words/hu/java/ai-machine-learning-integration/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/hu/java/document-loading-and-saving/loading-and-saving-html-documents/)

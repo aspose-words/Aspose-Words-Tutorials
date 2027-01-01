@@ -253,6 +253,6 @@ Próbáld ki, finomítsd a helyettesítési táblát a márka betűtípusaidnak 
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Betűtípus‑helyettesítési figyelmeztetések rögzítése Java‑ban az Aspose.Words‑szal – Teljes útmutató](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [LoadOptions beállítása az Aspose.Words for Java-ban](/words/english/java/document-loading-and-saving/using-load-options/)
-- [RTF dokumentumok betöltése RTF Load Options konfigurálásával az Aspose.Words for Java-ban](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Betűtípus‑helyettesítési figyelmeztetések rögzítése Java‑ban az Aspose.Words‑szal – Teljes útmutató](/words/hu/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [LoadOptions beállítása az Aspose.Words for Java-ban](/words/hu/java/document-loading-and-saving/using-load-options/)
+- [RTF dokumentumok betöltése RTF Load Options konfigurálásával az Aspose.Words for Java-ban](/words/hu/java/document-loading-and-saving/configuring-rtf-load-options/)

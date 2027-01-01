@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Erfahren Sie, wie Sie mit C# ein Rechteck in einem Word‑Dokument erstellen.
   Der Leitfaden behandelt außerdem das Festlegen der Formgröße, das Festlegen der
   Position der Form und das Gruppieren von Formen in Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,4 +240,4 @@ Experimentieren Sie gern mit verschiedenen Größen, Positionen und zusätzliche
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/de/net/working-with-shapes/add-group-shape/)

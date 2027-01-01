@@ -241,6 +241,6 @@ Ahora sabes **cómo recuperar docx corruptos** usando Aspose.Words para Java, c�
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Recuperar docx corrupto – Guía completa para reparar y procesar documentos](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Cómo guardar documento como PDF con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Recuperar docx corrupto – Guía completa para reparar y procesar documentos](/words/es/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Cómo guardar documento como PDF con Aspose.Words para Java](/words/es/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/es/java/document-converting/converting-documents-images/)

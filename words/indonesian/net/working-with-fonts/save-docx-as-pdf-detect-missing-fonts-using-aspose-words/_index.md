@@ -186,4 +186,4 @@ Selamat coding, semoga PDF Anda selalu dirender dengan font yang Anda maksud!
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Simpan PDF ke Format Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Simpan PDF ke Format Word (Docx)](/words/id/net/basic-conversions/pdf-to-docx/)

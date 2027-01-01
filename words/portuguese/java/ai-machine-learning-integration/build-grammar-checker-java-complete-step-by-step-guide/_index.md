@@ -320,6 +320,6 @@ Você deverá ver a saída no console semelhante ao exemplo mostrado anteriormen
 
 ## Tutoriais Relacionados
 
-- [Como Definir Direção e Carregar Arquivos de Texto com Aspose.Words para Java](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [Como Carregar Documentos RTF com Codificação UTF-8 em Java Usando Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java&#58; Guia Abrangente para Processamento de Documentos Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Como Definir Direção e Carregar Arquivos de Texto com Aspose.Words para Java](/words/pt/java/document-loading-and-saving/loading-text-files/)
+- [Como Carregar Documentos RTF com Codificação UTF-8 em Java Usando Aspose.Words](/words/pt/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java&#58; Guia Abrangente para Processamento de Documentos Word](/words/pt/java/document-operations/aspose-words-java-master-word-processing/)

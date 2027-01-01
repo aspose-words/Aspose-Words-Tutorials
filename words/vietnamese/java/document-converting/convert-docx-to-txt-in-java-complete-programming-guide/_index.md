@@ -254,5 +254,5 @@ Happy coding!
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh cùng giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [How to create plain text file with Aspose.Words for Java](/words/vi/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/vi/java/document-converting/converting-documents-images/)

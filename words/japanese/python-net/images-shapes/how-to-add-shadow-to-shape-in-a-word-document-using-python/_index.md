@@ -182,6 +182,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装方法を探求するのに役立ちます。
 
-- [Python を使用して Word 文書に長方形の図形を作成する方法](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [Python で図形に影を追加 – 完全な Aspose.Words チュートリアル](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [空白の Word 文書を作成し、図形に影を追加する – 完全な Python ガイド](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Python を使用して Word 文書に長方形の図形を作成する方法](/words/ja/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [Python で図形に影を追加 – 完全な Aspose.Words チュートリアル](/words/ja/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [空白の Word 文書を作成し、図形に影を追加する – 完全な Python ガイド](/words/ja/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

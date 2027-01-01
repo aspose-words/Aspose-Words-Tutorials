@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Tanulja meg, hogyan hozhat létre Word-dokumentumot C#-ban az Aspose.Words
   használatával, állítson be helyettesítő szöveget, adjon hozzá listatelemet, és használjon
   SDT vezérlőket a fejlett Word-automatizáláshoz.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -224,6 +224,6 @@ Nyugodtan kísérletezz különböző vezérlőtípusokkal, stílusbeállításo
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum létrehozása Aspose.Words for .NET használatával](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Word dokumentum létrehozása fejléc és lábléc használatával az Aspose.Words segítségével](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Stílusos táblázat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Word dokumentum létrehozása Aspose.Words for .NET használatával](/words/hu/net/add-content-using-document-builder/insert-paragraph/)
+- [Word dokumentum létrehozása fejléc és lábléc használatával az Aspose.Words segítségével](/words/hu/net/header-footer-formatting/create-header-footer/)
+- [Stílusos táblázat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/hu/net/working-with-table-styles-and-formatting/create-table-style/)

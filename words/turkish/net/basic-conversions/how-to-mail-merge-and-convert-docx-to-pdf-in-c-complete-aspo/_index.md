@@ -273,6 +273,6 @@ Bir senaryo eksik mi? Yorum bırakın, birlikte daha derine inelim. İyi kodlama
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Mail Merge in Java with Custom Data Using Aspose.Words: A Comprehensive Guide](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
-- [Master Mail Merge with HTML & Images using Aspose.Words for Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
+- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/tr/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Mail Merge in Java with Custom Data Using Aspose.Words: A Comprehensive Guide](/words/tr/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
+- [Master Mail Merge with HTML & Images using Aspose.Words for Java](/words/tr/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)

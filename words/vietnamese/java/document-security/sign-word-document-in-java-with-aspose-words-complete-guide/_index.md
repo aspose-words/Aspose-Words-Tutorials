@@ -227,6 +227,6 @@ Bạn cứ thoải mái để lại bình luận nếu gặp khó khăn, hoặc 
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Ký tài liệu Word](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Aspose.Words Java: Hướng dẫn toàn diện về xử lý tài liệu Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose Word 轉 PDF – Chuyển DOCX sang PDF trong Java](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Ký tài liệu Word](/words/vi/net/programming-with-digital-signatures/sign-document/)
+- [Aspose.Words Java: Hướng dẫn toàn diện về xử lý tài liệu Word](/words/vi/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Word 轉 PDF – Chuyển DOCX sang PDF trong Java](/words/vi/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

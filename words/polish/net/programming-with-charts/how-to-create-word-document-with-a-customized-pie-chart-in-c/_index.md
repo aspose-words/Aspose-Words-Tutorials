@@ -163,6 +163,6 @@ Miłego kodowania i zachęcamy do dzielenia się wynikami lub zadawania pytań w
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Column Chart In A Word Document](/words/pl/net/programming-with-charts/insert-column-chart/)
+- [Insert Area Chart Into A Word Document](/words/pl/net/programming-with-charts/insert-area-chart/)
+- [Insert Scatter Chart in Word Document](/words/pl/net/programming-with-charts/insert-scatter-chart/)

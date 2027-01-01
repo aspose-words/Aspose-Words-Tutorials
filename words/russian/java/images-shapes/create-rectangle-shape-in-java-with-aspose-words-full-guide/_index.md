@@ -234,6 +234,6 @@ public class RectangleShadowDemo {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Создать документ Word на Java – Добавить прямоугольную фигуру с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Как сохранить документ в PDF с Aspose.Words для Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Как создать поля формы и добавить контент с помощью DocumentBuilder в Aspose.Words для Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Создать документ Word на Java – Добавить прямоугольную фигуру с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Как сохранить документ в PDF с Aspose.Words для Java](/words/ru/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Как создать поля формы и добавить контент с помощью DocumentBuilder в Aspose.Words для Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)

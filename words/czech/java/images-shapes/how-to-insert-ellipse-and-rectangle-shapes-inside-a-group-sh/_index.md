@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Naučte se, jak vložit elipsu a jak přidat obdélníkový tvar ve Wordu pomocí
   Aspose.Words. Zahrnuje přesunutí kurzoru k tvaru a jak vytvořit skupinový tvar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -164,5 +164,5 @@ Jste připraveni objevovat dál? Zkuste kombinovat tuto techniku s **jak vytvoř
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit prázdný dokument Word a přidat skrytý elipsový tvar v C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-- [Jak vytvořit docx se skupinovým tvarem a přidat interaktivní ovládací prvky v C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
+- [Jak vytvořit prázdný dokument Word a přidat skrytý elipsový tvar v C#](/words/cs/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [Jak vytvořit docx se skupinovým tvarem a přidat interaktivní ovládací prvky v C#](/words/cs/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)

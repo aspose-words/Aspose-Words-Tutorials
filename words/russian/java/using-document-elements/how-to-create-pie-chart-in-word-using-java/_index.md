@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Как создать круговую диаграмму в Word с помощью Java. Следуйте этому
   пошаговому руководству, чтобы вставить и отформатировать круговую диаграмму с Aspose.Words,
   включая взрыв срезов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -189,6 +189,6 @@ System.out.println("Document saved to: " + outputPath);
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как взорвать сектор круговой диаграммы в Java – руководство по Aspose.Words chart](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Как создать круговую диаграмму в Word и сохранить docx как PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
-- [Как вставить круговую диаграмму в документ Word с помощью Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Как взорвать сектор круговой диаграммы в Java – руководство по Aspose.Words chart](/words/ru/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Как создать круговую диаграмму в Word и сохранить docx как PDF](/words/ru/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
+- [Как вставить круговую диаграмму в документ Word с помощью Java](/words/ru/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)

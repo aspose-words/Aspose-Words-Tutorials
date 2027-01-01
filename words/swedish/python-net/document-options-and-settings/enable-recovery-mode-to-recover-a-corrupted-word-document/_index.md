@@ -208,6 +208,6 @@ Härifrån kan du utforska vidare ämnen såsom **extrahera text från ett åter
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Återställ skadat DOCX – Komplett guide för att aktivera återställningsläge & få sida](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Återställ skadat DOCX – Öppna & ladda Word‑dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [återställ skadat docx med Aspose.Words – sätt återställningsläge och laddningsalternativ](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Återställ skadat DOCX – Komplett guide för att aktivera återställningsläge & få sida](/words/sv/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Återställ skadat DOCX – Öppna & ladda Word‑dokument](/words/sv/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [återställ skadat docx med Aspose.Words – sätt återställningsläge och laddningsalternativ](/words/sv/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

@@ -226,5 +226,5 @@ Probrali jsme **jak používat aspose** k provedení kompletní kontroly gramati
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [AI Shrnutí a překlad v Pythonu: Průvodce Aspose.Words a OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Jak spravovat proměnné dokumentu s Aspose.Words v Pythonu: Kompletní průvodce](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [AI Shrnutí a překlad v Pythonu: Průvodce Aspose.Words a OpenAI](/words/cs/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Jak spravovat proměnné dokumentu s Aspose.Words v Pythonu: Kompletní průvodce](/words/cs/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

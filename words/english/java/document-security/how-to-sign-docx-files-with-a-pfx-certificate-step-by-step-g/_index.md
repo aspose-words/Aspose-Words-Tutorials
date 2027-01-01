@@ -243,6 +243,6 @@ Next, explore related topics such as **sign PDF with a PFX certificate**, **embe
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Sign Document](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/net/programming-with-digital-signatures/sign-document/)
+- [Sign Document](/words/net/programming-with-digital-signatures/sign-document/)
+- [Sign Document](/words/net/programming-with-digital-signatures/sign-document/)

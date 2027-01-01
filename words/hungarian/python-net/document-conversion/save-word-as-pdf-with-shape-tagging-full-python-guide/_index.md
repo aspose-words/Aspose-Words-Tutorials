@@ -227,5 +227,5 @@ Most bemutattuk, hogyan **mentheted a Word dokumentumot PDF‑ként**, miközben
 
 ## Mit érdemes még megtanulni?
 
-- [Hozzáférhető PDF létrehozása Word‑ből – PDF/UA konvertálás](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Word mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Hozzáférhető PDF létrehozása Word‑ből – PDF/UA konvertálás](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Word mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/hu/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

@@ -219,6 +219,6 @@ Verification – name found: True
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Έγγραφο Word - Εύρεση και Αντικατάσταση Κειμένου](/words/english/net/find-and-replace-text/)
-- [Δημιουργία Εγγράφου Word](/words/english/java/word-processing/generate-word-document/)
-- [Ανάκτηση Κατεστραμμένου DOCX – Άνοιγμα & Φόρτωση Εγγράφου Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Έγγραφο Word - Εύρεση και Αντικατάσταση Κειμένου](/words/el/net/find-and-replace-text/)
+- [Δημιουργία Εγγράφου Word](/words/el/java/word-processing/generate-word-document/)
+- [Ανάκτηση Κατεστραμμένου DOCX – Άνοιγμα & Φόρτωση Εγγράφου Word](/words/el/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

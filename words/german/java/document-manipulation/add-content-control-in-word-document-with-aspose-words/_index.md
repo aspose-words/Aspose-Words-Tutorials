@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Fügen Sie ein Inhaltssteuerelement in ein Word‑Dokument mit Aspose.Words
   hinzu. Befolgen Sie diese Schritt‑für‑Schritt‑Anleitung, um programmgesteuert ein
   Nur‑Text‑Structured‑Document‑Tag (SDT) einzufügen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ Experimentieren Sie mit dem Code, passen Sie ihn an Ihren eigenen Formular‑Gen
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Inhalt mit Document Builder in Aspose.Words für .NET hinzufügen](/words/english/net/add-content-using-document-builder/)
-- [Inline‑Bild in Word‑Dokument einfügen mit Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Word‑Dokument mit Tabelle erstellen mit Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Inhalt mit Document Builder in Aspose.Words für .NET hinzufügen](/words/de/net/add-content-using-document-builder/)
+- [Inline‑Bild in Word‑Dokument einfügen mit Aspose.Words](/words/de/net/add-content-using-document-builder/insert-inline-image/)
+- [Word‑Dokument mit Tabelle erstellen mit Aspose.Words](/words/de/net/add-content-using-document-builder/build-table/)

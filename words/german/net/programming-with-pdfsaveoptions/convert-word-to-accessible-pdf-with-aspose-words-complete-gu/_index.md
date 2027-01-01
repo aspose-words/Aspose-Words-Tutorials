@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Word in ein barrierefreies PDF mit Aspose.Words in C# konvertieren. Erfahren
   Sie mehr über PDF/UA‑Konformität, C#‑PDF‑Konvertierung und bewährte Methoden zur
   Dokumenten‑Barrierefreiheit.
-draft: false
 keywords:
 - convert word to accessible pdf
 - Aspose.Words PDF/UA
@@ -239,4 +239,4 @@ Sometimes you need to mark a specific paragraph as a *note* for assistive techno
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Word-Dokument in PDF konvertieren 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
+- [Word-Dokument in PDF konvertieren 1.7](/words/de/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)

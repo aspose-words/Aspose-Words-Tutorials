@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Hur man lägger till skugga i C# med ett enkelt kodexempel. Lär dig hur
   du ställer in skuggavstånd, anpassar färg och skapar djup för dina grafik.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

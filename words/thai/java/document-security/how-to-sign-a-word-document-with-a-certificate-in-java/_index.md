@@ -241,6 +241,6 @@ public class SignWordDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [How to sign docx files with a PFX certificate – step‑by‑step guide](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-- [How to digitally sign Word document using Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
-- [Sign Word Document in Java with Aspose.Words – Complete Guide](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
+- [How to sign docx files with a PFX certificate – step‑by‑step guide](/words/th/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
+- [How to digitally sign Word document using Java](/words/th/java/document-security/how-to-digitally-sign-word-document-using-java/)
+- [Sign Word Document in Java with Aspose.Words – Complete Guide](/words/th/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)

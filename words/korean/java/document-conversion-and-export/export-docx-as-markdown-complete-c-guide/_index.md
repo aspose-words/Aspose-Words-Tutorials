@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: C#에서 단계별 코드로 DOCX를 마크다운으로 내보내기. Word를 마크다운으로 변환하고, 빈 단락을 보존하며, 문서를 마크다운으로
   저장하는 방법을 배우세요.
-draft: false
 keywords:
 - export docx as markdown
 - convert word to markdown

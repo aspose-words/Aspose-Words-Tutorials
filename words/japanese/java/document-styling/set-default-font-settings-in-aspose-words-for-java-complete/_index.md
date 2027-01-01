@@ -200,6 +200,6 @@ public class FontConfig {
 
 ## 関連チュートリアル
 
-- [フォントフォールバック設定](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [フォントフォールバック設定](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [フォントフォールバック設定](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [フォントフォールバック設定](/words/ja/net/working-with-fonts/set-font-fallback-settings/)
+- [フォントフォールバック設定](/words/ja/net/working-with-fonts/set-font-fallback-settings/)
+- [フォントフォールバック設定](/words/ja/net/working-with-fonts/set-font-fallback-settings/)

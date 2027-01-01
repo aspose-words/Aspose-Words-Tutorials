@@ -177,6 +177,6 @@ Nyugodtan módosítsd a méreteket, színeket vagy az adatforrást (pl. adatbáz
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Oszlopdiagram beszúrása Word-be az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-column-chart/)
-- [Területdiagram beszúrása Word dokumentumba | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Buborékdiagram beszúrása Word-be az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Oszlopdiagram beszúrása Word-be az Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/insert-column-chart/)
+- [Területdiagram beszúrása Word dokumentumba | Aspose.Words for .NET](/words/hu/net/working-with-charts/insert-area-chart/)
+- [Buborékdiagram beszúrása Word-be az Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/insert-bubble-chart/)

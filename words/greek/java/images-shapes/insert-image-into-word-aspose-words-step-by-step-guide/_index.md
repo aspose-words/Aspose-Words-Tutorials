@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Εισαγωγή εικόνας σε έγγραφο Word χρησιμοποιώντας το Aspose.Words και
   μάθετε πώς να κρύψετε την εικόνα στο έγγραφο. Πλήρες παράδειγμα Java με βήμα‑βήμα
   εξήγηση.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -205,6 +205,6 @@ shape.setHidden(true);
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Insert Inline Image In Word Document](/words/el/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Insert Floating Image In Word Document](/words/el/net/add-content-using-document-builder/insert-floating-image/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/el/net/working-with-shapes/insert-shape/)

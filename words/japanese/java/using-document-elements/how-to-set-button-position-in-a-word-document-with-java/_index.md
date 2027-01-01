@@ -284,6 +284,6 @@ Happy coding, and enjoy automating Word documents with Java!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/ja/net/add-content-using-documentbuilder/insert-combo-box/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/ja/java/document-operations/aspose-words-java-master-word-processing/)

@@ -177,6 +177,6 @@ Aspose.Words 支持 PNG、BMP、GIF、TIFF，甚至 SVG。只需更改文件扩�
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [创建 Word 文档 Java – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [如何使用 Aspose.Words for Java 的 DocumentBuilder 创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/english/java/)
+- [创建 Word 文档 Java – 添加带阴影效果的矩形形状](/words/zh/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [如何使用 Aspose.Words for Java 的 DocumentBuilder 创建表单字段并添加内容](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/zh/java/)

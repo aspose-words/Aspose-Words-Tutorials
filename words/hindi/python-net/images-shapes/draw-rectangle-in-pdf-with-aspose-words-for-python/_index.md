@@ -197,6 +197,6 @@ print(f"PDF successfully created at: {output_path}")
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose.Words for Python का उपयोग करके PDF बुकमार्क अनुकूलित करें](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Python Aspose Words के साथ PDF लोडिंग अनुकूलित करें (इमेज स्किप)](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-- [Aspose Words Python PDF हेरफेर](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose.Words for Python का उपयोग करके PDF बुकमार्क अनुकूलित करें](/words/hi/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Python Aspose Words के साथ PDF लोडिंग अनुकूलित करें (इमेज स्किप)](/words/hi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Aspose Words Python PDF हेरफेर](/words/hi/python-net/document-operations/aspose-words-python-pdf-manipulation/)

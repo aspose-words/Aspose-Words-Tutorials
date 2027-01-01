@@ -211,6 +211,6 @@ Pronto para integrar isso ao seu pipeline de processamento de documentos? Experi
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to save docx as markdown with LaTeX using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [How to save PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
+- [How to save docx as markdown with LaTeX using Aspose.Words](/words/pt/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/pt/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [How to save PDF and convert DOCX to Markdown](/words/pt/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)

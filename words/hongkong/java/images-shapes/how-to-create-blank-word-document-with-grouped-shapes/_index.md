@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: 學習如何使用 C# 建立空白 Word 文件、插入矩形形狀以及將多個形狀群組。請跟隨本逐步指南。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -207,5 +207,5 @@ namespace GroupShapeDemo
 
 以下教學涵蓋與本指南技術緊密相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 Word 文件中插入圖形（使用 Aspose.Words for .NET）](/words/english/net/working-with-shapes/insert-shape/)
-- [在 Word 文件中建立群組圖形（使用 Aspose.Words for .NET）](/words/english/net/working-with-shapes/add-group-shape/)
+- [在 Word 文件中插入圖形（使用 Aspose.Words for .NET）](/words/zh-hant/net/working-with-shapes/insert-shape/)
+- [在 Word 文件中建立群組圖形（使用 Aspose.Words for .NET）](/words/zh-hant/net/working-with-shapes/add-group-shape/)

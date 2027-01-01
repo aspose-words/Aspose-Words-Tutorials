@@ -287,6 +287,6 @@ Haben Sie Feedback oder sind Sie auf ein Problem gestoßen? Hinterlassen Sie unt
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Markdown aus Word speichert – Vollständige Python‑Anleitung](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Beschädigtes DOCX wiederherstellen & Word zu Markdown konvertieren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Word‑Bilder speichern – Word zu Markdown konvertieren mit Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Wie man Markdown aus Word speichert – Vollständige Python‑Anleitung](/words/de/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Beschädigtes DOCX wiederherstellen & Word zu Markdown konvertieren](/words/de/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Word‑Bilder speichern – Word zu Markdown konvertieren mit Aspose](/words/de/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

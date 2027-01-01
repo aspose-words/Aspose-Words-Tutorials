@@ -1,11 +1,11 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Hozzon létre egy üres Word-dokumentumot, és rejtse el egy ellipszis alakzatot
   az Aspose.Words segítségével. Tanulja meg, hogyan lehet elrejteni egy alakzatot
   a Wordben, hogyan illesszen be ellipszist, és hogyan hozzon létre gyorsan rejtett
   alakzatot.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -232,5 +232,5 @@ Nyugodtan kísérletezz különböző alakzattípusokkal, méretekkel és rejtet
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Téglalap alakzat létrehozása Wordben az Aspose.Words segítségével – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
+- [Téglalap alakzat létrehozása Wordben az Aspose.Words segítségével – Lépésről‑lépésre útmutató](/words/hu/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/add-group-shape/)

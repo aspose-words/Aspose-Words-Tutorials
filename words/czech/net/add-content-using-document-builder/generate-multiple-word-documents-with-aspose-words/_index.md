@@ -238,6 +238,6 @@ Odtud můžete řešení rozšířit přidáním obrázků, tabulek nebo podmín
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidání a vložení obsahu do dokumentů Word pomocí Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Kombinace více souborů Word pomocí Aspose.Words pro Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [Použití formátování řádků v dokumentech Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [Přidání a vložení obsahu do dokumentů Word pomocí Aspose.Words](/words/cs/net/document-sections/append-section-content/)
+- [Kombinace více souborů Word pomocí Aspose.Words pro Java](/words/cs/java/document-manipulation/cloning-and-combining-documents/)
+- [Použití formátování řádků v dokumentech Word pomocí Aspose.Words pro .NET](/words/cs/net/working-with-table-styles-and-formatting/apply-row-formatting/)

@@ -208,6 +208,6 @@ if __name__ == "__main__":
 
 ## 다음에 배울 내용은?
 
-- [손상된 DOCX 복구 – Word 문서 열기 및 로드](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [손상된 DOCX 복구 및 Word를 Markdown으로 변환](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Aspose.Words for Python을 사용해 Word 문서에 댓글 및 답글 구현하기](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [손상된 DOCX 복구 – Word 문서 열기 및 로드](/words/ko/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [손상된 DOCX 복구 및 Word를 Markdown으로 변환](/words/ko/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Aspose.Words for Python을 사용해 Word 문서에 댓글 및 답글 구현하기](/words/ko/python-net/annotations-comments/aspose-words-python-comments-replies/)

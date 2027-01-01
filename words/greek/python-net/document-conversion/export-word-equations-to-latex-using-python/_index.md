@@ -173,6 +173,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [αποθήκευση docx ως txt – Εξαγωγή Word Math σε LaTeX με Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [Μετατροπή docx σε txt και εξαγωγή εξισώσεων Word σε LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [Αποθήκευση Εγγράφου ως TXT – Εξαγωγή Word Math σε LaTeX με Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [αποθήκευση docx ως txt – Εξαγωγή Word Math σε LaTeX με Python](/words/el/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [Μετατροπή docx σε txt και εξαγωγή εξισώσεων Word σε LaTeX](/words/el/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [Αποθήκευση Εγγράφου ως TXT – Εξαγωγή Word Math σε LaTeX με Aspose.Words](/words/el/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

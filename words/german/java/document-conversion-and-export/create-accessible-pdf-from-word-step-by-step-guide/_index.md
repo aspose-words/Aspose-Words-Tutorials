@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Erstellen Sie ein barrierefreies PDF aus einer DOCX‑Datei – Word in PDF
   konvertieren, DOCX als PDF speichern, DOCX nach PDF exportieren und erfahren Sie,
   wie Sie PDF barrierefrei machen.
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

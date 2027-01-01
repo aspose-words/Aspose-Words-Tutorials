@@ -211,6 +211,6 @@ public class PieChartFormattingDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [วิธีสร้างแผนภูมิคอลัมน์โดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [การใช้ Word Chart API](/words/english/net/programming-with-charts/)
-- [แทรกแผนภูมิบับเบิลใน Word โดยใช้ Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [วิธีสร้างแผนภูมิคอลัมน์โดยใช้ Aspose.Words for Java](/words/th/java/document-conversion-and-export/using-charts/)
+- [การใช้ Word Chart API](/words/th/net/programming-with-charts/)
+- [แทรกแผนภูมิบับเบิลใน Word โดยใช้ Aspose.Words for .NET](/words/th/net/working-with-charts/insert-bubble-chart/)

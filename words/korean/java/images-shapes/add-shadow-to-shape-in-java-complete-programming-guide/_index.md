@@ -247,6 +247,6 @@ A: `deep` 플래그에 `true`를 전달하면(우리가 한 것처럼) API가 �
 
 ## 관련 튜토리얼
 
-- [Word 문서 만들기 Java – 사각형 도형에 그림자 효과 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java에서 DocumentBuilder를 사용해 양식 필드 만들고 내용 추가하는 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java를 사용해 문서에 워터마크 추가하는 방법](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Word 문서 만들기 Java – 사각형 도형에 그림자 효과 추가](/words/ko/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java에서 DocumentBuilder를 사용해 양식 필드 만들고 내용 추가하는 방법](/words/ko/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java를 사용해 문서에 워터마크 추가하는 방법](/words/ko/java/document-conversion-and-export/using-watermarks-to-documents/)

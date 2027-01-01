@@ -221,6 +221,6 @@ Gotowy na kolejne wyzwanie? Poznaj **jak dodać etykiety danych**, **dostosować
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Jak ustawić LoadOptions w Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Jak utworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak ustawić LoadOptions w Aspose.Words for Java](/words/pl/java/document-loading-and-saving/using-load-options/)

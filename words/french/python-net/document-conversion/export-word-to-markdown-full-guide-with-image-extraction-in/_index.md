@@ -286,6 +286,6 @@ Des retours ou un problème ? Laissez un commentaire ci‑dessous—bon codage
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches alternatives dans vos propres projets.
 
-- [Comment enregistrer du Markdown depuis Word – Guide complet Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Récupérer un DOCX corrompu & convertir Word en Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Enregistrer les images Word – Convertir Word en Markdown avec Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Comment enregistrer du Markdown depuis Word – Guide complet Python](/words/fr/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Récupérer un DOCX corrompu & convertir Word en Markdown](/words/fr/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Enregistrer les images Word – Convertir Word en Markdown avec Aspose](/words/fr/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

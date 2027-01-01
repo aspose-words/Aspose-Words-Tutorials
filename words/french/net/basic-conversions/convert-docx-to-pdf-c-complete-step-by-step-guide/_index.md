@@ -292,5 +292,5 @@ Essayez-le dans votre propre projet, ajustez les `PdfSaveOptions` pour correspon
 
 ## Tutoriels associés
 
-- [Convertir un fichier Word en PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Exporter les en-têtes, pieds de page et signets du document Word vers un document PDF](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Convertir un fichier Word en PDF](/words/fr/net/basic-conversions/docx-to-pdf/)
+- [Exporter les en-têtes, pieds de page et signets du document Word vers un document PDF](/words/fr/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

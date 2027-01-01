@@ -198,6 +198,6 @@ Aspose.Words поддерживает множество типов диагра
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Создать пустой документ Word с Aspose.Words – пошаговое руководство](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-- [Создать документ Word Java – добавить прямоугольную форму с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/ru/java/document-conversion-and-export/using-charts/)
+- [Создать пустой документ Word с Aspose.Words – пошаговое руководство](/words/ru/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Создать документ Word Java – добавить прямоугольную форму с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

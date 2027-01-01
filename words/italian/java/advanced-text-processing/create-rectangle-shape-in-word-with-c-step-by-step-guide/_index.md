@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Scopri come salvare un documento Word .NET creando una forma rettangolare,
   aggiungendo un effetto ombra e esportando il file con Aspose.Words per C#. Segui
   la guida passo‑passo.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

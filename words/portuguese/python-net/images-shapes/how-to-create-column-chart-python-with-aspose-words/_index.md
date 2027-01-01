@@ -177,6 +177,6 @@ Em seguida, explore a **API de gráficos do Aspose.Words** para adicionar legend
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/pt/java/document-conversion-and-export/using-charts/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/pt/net/working-with-charts/insert-column-chart/)
+- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/pt/net/working-with-charts/insert-simple-column-chart/)

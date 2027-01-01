@@ -319,6 +319,6 @@ A: Aspose.Words for Java, Java 8'den Java 17'ye kadar tüm LTS sürümlerini
 
 ## İlgili Eğitimler
 
-- [Add Content Control In Word Document With Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Add Content Control In Word Document With Aspose Words
 - [extract hyperlinks word java – Master Hyperlink Management with Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)

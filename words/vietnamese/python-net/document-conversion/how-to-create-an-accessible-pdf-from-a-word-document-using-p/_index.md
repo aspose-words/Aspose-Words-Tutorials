@@ -204,6 +204,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **trích xuất văn b�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên cung cấp các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo PDF có khả năng truy cập từ DOCX – Hướng dẫn Aspose đầy đủ](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [Tạo PDF có khả năng truy cập từ DOCX – Hướng dẫn đầy đủ](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Tạo PDF có khả năng truy cập – Hướng dẫn từng bước cho Tuân thủ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Tạo PDF có khả năng truy cập từ DOCX – Hướng dẫn Aspose đầy đủ](/words/vi/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [Tạo PDF có khả năng truy cập từ DOCX – Hướng dẫn đầy đủ](/words/vi/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Tạo PDF có khả năng truy cập – Hướng dẫn từng bước cho Tuân thủ PDF/UA](/words/vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

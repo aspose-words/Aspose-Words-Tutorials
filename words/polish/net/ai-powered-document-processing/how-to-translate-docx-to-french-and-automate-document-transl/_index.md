@@ -249,6 +249,6 @@ Masz teraz kompletną, gotową do produkcji rozwiązanie, które **translate doc
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Java Text Summarization & Translation with Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Java Text Summarization & Translation with Aspose.Words & AI](/words/pl/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/pl/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [How to create plain text file with Aspose.Words for Java](/words/pl/java/document-loading-and-saving/saving-documents-as-text-files/)

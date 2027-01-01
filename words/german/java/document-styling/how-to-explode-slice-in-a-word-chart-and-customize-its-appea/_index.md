@@ -214,6 +214,6 @@ Probieren Sie gern verschiedene Explosionswerte oder Donut‑Loch‑Prozentsätz
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
-- [Diagrammachse in einem Word-Dokument ausblenden](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Blasendiagramm in ein Word-Dokument einfügen](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/de/java/document-conversion-and-export/using-charts/)
+- [Diagrammachse in einem Word-Dokument ausblenden](/words/de/net/programming-with-charts/hide-chart-axis/)
+- [Blasendiagramm in ein Word-Dokument einfügen](/words/de/net/programming-with-charts/insert-bubble-chart/)

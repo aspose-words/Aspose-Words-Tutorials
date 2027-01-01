@@ -223,5 +223,5 @@ Pronto para automatizar seu fluxo de trabalho de documentação? Experimente con
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [salvar docx como markdown – Guia completo em C# com extração de imagens](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Converter arquivo Docx para Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [salvar docx como markdown – Guia completo em C# com extração de imagens](/words/pt/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Converter arquivo Docx para Markdown](/words/pt/net/basic-conversions/docx-to-markdown/)

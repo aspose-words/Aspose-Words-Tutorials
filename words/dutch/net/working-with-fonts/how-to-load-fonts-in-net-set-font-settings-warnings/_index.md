@@ -239,5 +239,5 @@ We hebben **hoe je lettertypen laadt** in .NET behandeld door:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Lettertype‑mappen instellen: systeem‑ en aangepaste map](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [Hoe lettertypen te detecteren in Aspose.Words – Waarschuwingen & Instellingen afhandelen](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Lettertype‑mappen instellen: systeem‑ en aangepaste map](/words/nl/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [Hoe lettertypen te detecteren in Aspose.Words – Waarschuwingen & Instellingen afhandelen](/words/nl/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

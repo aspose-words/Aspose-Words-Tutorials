@@ -261,6 +261,6 @@ groupShape.setTop(200);
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 并探索替代实现方式：
 
-- [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Rendering Shapes in Aspose.Words for Java](/words/english/java/rendering-documents/rendering-shapes/)
+- [Using Document Shapes in Aspose.Words for Java](/words/zh/java/document-conversion-and-export/using-document-shapes/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/zh/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Rendering Shapes in Aspose.Words for Java](/words/zh/java/rendering-documents/rendering-shapes/)

@@ -205,6 +205,6 @@ Ezután fedezd fel a kapcsolódó témákat, mint a **extracting text from acces
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Akadálymentes PDF létrehozása DOCX‑ből – Teljes Aspose útmutató](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [Akadálymentes PDF létrehozása DOCX‑ből – Teljes útmutató](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Akadálymentes PDF – Lépésről‑lépésre útmutató a PDF/UA megfelelőséghez](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Akadálymentes PDF létrehozása DOCX‑ből – Teljes Aspose útmutató](/words/hu/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [Akadálymentes PDF létrehozása DOCX‑ből – Teljes útmutató](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Akadálymentes PDF – Lépésről‑lépésre útmutató a PDF/UA megfelelőséghez](/words/hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

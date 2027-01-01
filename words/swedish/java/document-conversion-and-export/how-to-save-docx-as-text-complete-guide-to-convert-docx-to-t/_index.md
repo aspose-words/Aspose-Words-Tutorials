@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Lär dig hur du sparar docx som vanlig text, konverterar docx till txt
   och exporterar matematik till LaTeX. Inkluderar steg‑för‑steg C#‑kod för att extrahera
   text från docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt
@@ -189,7 +189,48 @@ Det är ett användbart tips om du någonsin behöver **extract text from docx**
 
 Nedan är det kompletta programmet, redo att kompileras. Byt bara ut `YOUR_DIRECTORY` mot en faktisk mapp‑sökväg och lägg till Aspose.Words‑NuGet‑paketet (`Install-Package Aspose.Words`).
 
-{{CODE_BLOCK_7}}
+```csharp
+using System;
+using Aspose.Words;
+using Aspose.Words.Saving;
+
+class DocxToTxtConverter
+{
+    static void Main()
+    {
+        // 👉 Step 1: Load the source document
+        string inputPath = @"YOUR_DIRECTORY\input.docx";
+        Document document;
+        try
+        {
+            document = new Document(inputPath);
+        }
+        catch (Exception ex)
+        {
+            Console.Error.WriteLine($"❌ Failed to load DOCX: {ex.Message}");
+            return;
+        }
+
+        // 👉 Step 2: Configure TXT save options – export math as LaTeX
+        TxtSaveOptions txtSaveOptions = new TxtSaveOptions
+        {
+            OfficeMathExportMode = OfficeMathExportMode.LATEX
+        };
+
+        // 👉 Step 3: Save the document as plain‑text
+        string outputPath = @"YOUR_DIRECTORY\output.txt";
+        try
+        {
+            document.Save(outputPath, txtSaveOptions);
+            Console.WriteLine($"✅ Text extracted successfully to: {outputPath}");
+        }
+        catch (Exception ex)
+        {
+            Console.Error.WriteLine($"❌ Saving failed: {ex.Message}");
+        }
+    }
+}
+```
 
 **Förväntat resultat:** Öppna `output.txt` i någon editor så ser du den råa texten plus LaTeX‑ekvationer. Inga dolda tecken, ingen Word‑specifik formatering — bara rent, sökbart innehåll.
 

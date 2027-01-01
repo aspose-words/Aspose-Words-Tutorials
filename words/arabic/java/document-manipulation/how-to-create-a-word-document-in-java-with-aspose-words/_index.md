@@ -240,6 +240,6 @@ public class InsertSDTDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [إنشاء مستند Word في Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [تحسين تحويل المستند إلى نص باستخدام Aspose.Words Java: إتقان الكفاءة والأداء](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
-- [إدراج حقل نموذج إدخال نص في مستند Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [إنشاء مستند Word في Java – إضافة شكل مستطيل مع تأثير الظل](/words/ar/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [تحسين تحويل المستند إلى نص باستخدام Aspose.Words Java: إتقان الكفاءة والأداء](/words/ar/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
+- [إدراج حقل نموذج إدخال نص في مستند Word](/words/ar/net/add-content-using-documentbuilder/insert-text-input-form-field/)

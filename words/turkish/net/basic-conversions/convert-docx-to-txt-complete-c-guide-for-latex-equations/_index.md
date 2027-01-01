@@ -214,5 +214,5 @@ Sorularınız mı var ya da kendi ayarlamalarınızı paylaşmak mı istiyorsunu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [DOCX'yi TXT olarak kaydet – Word Matematiğini C# ile LaTeX'e Dışa Aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Belgeyi TXT Olarak Kaydet – DOCX'yi Düz Metne Dönüştürmek için Tam C# Rehberi](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [DOCX'yi TXT olarak kaydet – Word Matematiğini C# ile LaTeX'e Dışa Aktar](/words/tr/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Belgeyi TXT Olarak Kaydet – DOCX'yi Düz Metne Dönüştürmek için Tam C# Rehberi](/words/tr/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

@@ -159,6 +159,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [워드 문서에 열 차트 삽입](/words/english/net/programming-with-charts/insert-column-chart/)
-- [워드 문서에 영역 차트 삽입](/words/english/net/programming-with-charts/insert-area-chart/)
-- [워드 문서에 산점도 차트 삽입](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [워드 문서에 열 차트 삽입](/words/ko/net/programming-with-charts/insert-column-chart/)
+- [워드 문서에 영역 차트 삽입](/words/ko/net/programming-with-charts/insert-area-chart/)
+- [워드 문서에 산점도 차트 삽입](/words/ko/net/programming-with-charts/insert-scatter-chart/)

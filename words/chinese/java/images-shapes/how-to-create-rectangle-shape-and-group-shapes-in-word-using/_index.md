@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: 学习如何使用 C# 在 Word 文档中创建矩形形状。本指南还涵盖设置形状大小、设置形状位置以及在 Word 中对形状进行分组。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -237,4 +237,4 @@ class ShapeDemo
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [使用 Aspose.Words for .NET 在 Word 文档中创建分组形状](/words/english/net/working-with-shapes/add-group-shape/)
+- [使用 Aspose.Words for .NET 在 Word 文档中创建分组形状](/words/zh/net/working-with-shapes/add-group-shape/)

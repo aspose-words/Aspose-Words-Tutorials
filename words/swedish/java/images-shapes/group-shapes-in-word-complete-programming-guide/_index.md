@@ -223,6 +223,6 @@ Känn dig fri att experimentera, anpassa dimensionerna eller bädda in ytterliga
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Använda dokumentformer i Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Skapa Word‑dokument Java – Lägg till rektangelform med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Använda dokumentformer i Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-document-shapes/)
+- [Skapa Word‑dokument Java – Lägg till rektangelform med skuggeffekt](/words/sv/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/add-group-shape/)

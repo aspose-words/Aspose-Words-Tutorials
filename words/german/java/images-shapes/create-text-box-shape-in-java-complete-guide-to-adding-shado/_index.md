@@ -270,4 +270,4 @@ Wir haben gerade ein vollständiges, End‑zu‑Ende‑Beispiel durchgegangen, d
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Word-Dokument in Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Word-Dokument in Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

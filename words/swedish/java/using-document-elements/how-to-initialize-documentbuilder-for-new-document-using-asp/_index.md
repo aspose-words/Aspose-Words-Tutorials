@@ -197,6 +197,6 @@ Härifrån kan du utforska ytterligare formulärkontroller (`Forms2OleControlTyp
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Hur man sparar dokument som PDF med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Lägg till ett vattenstämpel i ett dokument med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hur man sparar dokument som PDF med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Lägg till ett vattenstämpel i ett dokument med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-watermarks-to-documents/)

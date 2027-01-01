@@ -291,5 +291,5 @@ R : *(Réponse à ajouter selon vos besoins.)*
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
-- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Create and Style a Word Document in Aspose.Words for .NET](/words/fr/net/document-styling/apply-paragraph-style/)
+- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/fr/net/working-with-watermark/add-text-watermark/)

@@ -200,6 +200,6 @@ Sie wissen jetzt, wie Sie ein **ActiveX-Steuerwort** zu einem Word‑Dokument mi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Einbetten von OLE‑Objekten und ActiveX‑Steuerelementen in Word‑Dokumenten](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Hinzufügen eines Kombinationsfeld‑Formularfelds zu einem Word‑Dokument mit Aspose.Words für .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Hinzufügen eines Kontrollkästchen‑Formularfelds zu einem Word‑Dokument mit Aspose.Words für .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Einbetten von OLE‑Objekten und ActiveX‑Steuerelementen in Word‑Dokumenten](/words/de/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Hinzufügen eines Kombinationsfeld‑Formularfelds zu einem Word‑Dokument mit Aspose.Words für .NET](/words/de/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Hinzufügen eines Kontrollkästchen‑Formularfelds zu einem Word‑Dokument mit Aspose.Words für .NET](/words/de/net/add-content-using-documentbuilder/insert-check-box/)

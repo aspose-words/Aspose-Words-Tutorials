@@ -201,6 +201,6 @@ Kodu kendi dokümantasyon hatlarınız, CI/CD iş akışlarınız veya masaüst�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri içerir.
 
-- [Save Document as DOCX – Convert Markdown to Word with Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [How to save Markdown as DOCX using Java – complete guide](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Convert DOCX to Markdown with Aspose.Words for Java – Save DOCX as Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Save Document as DOCX – Convert Markdown to Word with Java](/words/tr/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [How to save Markdown as DOCX using Java – complete guide](/words/tr/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Convert DOCX to Markdown with Aspose.Words for Java – Save DOCX as Markdown](/words/tr/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)

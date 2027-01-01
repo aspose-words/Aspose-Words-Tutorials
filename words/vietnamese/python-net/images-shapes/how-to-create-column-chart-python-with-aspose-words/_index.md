@@ -177,6 +177,6 @@ Tiếp theo, khám phá **API biểu đồ Aspose.Words** để thêm chú giả
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo biểu đồ cột bằng Aspose.Words cho Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Chèn biểu đồ cột đơn giản trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [Cách tạo biểu đồ cột bằng Aspose.Words cho Java](/words/vi/java/document-conversion-and-export/using-charts/)
+- [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-column-chart/)
+- [Chèn biểu đồ cột đơn giản trong Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-simple-column-chart/)

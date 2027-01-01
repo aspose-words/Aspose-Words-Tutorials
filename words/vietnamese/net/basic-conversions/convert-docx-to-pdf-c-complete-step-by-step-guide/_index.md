@@ -292,5 +292,5 @@ Hãy thử trong dự án của mình, điều chỉnh `PdfSaveOptions` cho phù
 
 ## Các hướng dẫn liên quan
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Convert Word File to PDF](/words/vi/net/basic-conversions/docx-to-pdf/)
+- [Export Word Document Header Footer Bookmarks to PDF Document](/words/vi/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

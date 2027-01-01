@@ -243,6 +243,6 @@ A: もちろんです。自動タグ付けが不十分な場合は、`pdf_save_o
 
 ## 次に学ぶべきことは？
 
-- [アクセシブル PDF の作成 – PDF/UA コンプライアンスのステップバイステップガイド](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Aspose.Words for Python を使用した高度な PDF 操作：包括的ガイド](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose.Words for Python で PDF ブックマークを最適化する](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [アクセシブル PDF の作成 – PDF/UA コンプライアンスのステップバイステップガイド](/words/ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Aspose.Words for Python を使用した高度な PDF 操作：包括的ガイド](/words/ja/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose.Words for Python で PDF ブックマークを最適化する](/words/ja/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

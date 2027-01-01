@@ -209,6 +209,6 @@ Van kérdésed egy konkrét sérülési mintával kapcsolatban, vagy szeretnéd 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Sérült DOCX helyreállítása – Word-dokumentum megnyitása és betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Sérült DOCX helyreállítása és Word konvertálása Markdown‑ra](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [how to recover docx – C# útmutató sérült Word fájlokhoz](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Sérült DOCX helyreállítása – Word-dokumentum megnyitása és betöltése](/words/hu/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Sérült DOCX helyreállítása és Word konvertálása Markdown‑ra](/words/hu/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [how to recover docx – C# útmutató sérült Word fájlokhoz](/words/hu/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)

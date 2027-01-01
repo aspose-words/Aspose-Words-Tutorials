@@ -208,6 +208,6 @@ Da qui puoi approfondire ulteriori argomenti come **extracting text from a recov
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Recupera DOCX corrotto – Guida completa per abilitare la modalità di recupero e ottenere la pagina](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Recupera DOCX corrotto – Apri e carica documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recupera docx danneggiato con Aspose.Words – imposta la modalità di recupero e le opzioni di caricamento](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Recupera DOCX corrotto – Guida completa per abilitare la modalità di recupero e ottenere la pagina](/words/it/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Recupera DOCX corrotto – Apri e carica documento Word](/words/it/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recupera docx danneggiato con Aspose.Words – imposta la modalità di recupero e le opzioni di caricamento](/words/it/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

@@ -181,6 +181,6 @@ picture.setVisible(false);
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方案。每个资源均提供完整的可运行代码示例和逐步解释。
 
-- [创建带隐藏图片的新 Word 文档 – 步骤指南](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Word 文档 Java – 使用 Aspose.Words 插入并隐藏图片](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [如何使用 Java 在 Word 文档中隐藏形状](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [创建带隐藏图片的新 Word 文档 – 步骤指南](/words/zh/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Word 文档 Java – 使用 Aspose.Words 插入并隐藏图片](/words/zh/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [如何使用 Java 在 Word 文档中隐藏形状](/words/zh/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

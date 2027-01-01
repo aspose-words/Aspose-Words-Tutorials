@@ -223,6 +223,6 @@ for shp in doc.get_child_nodes(aw.NodeType.SHAPE, True):
 
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [在 Python 中為形狀添加陰影 – 完整 Aspose.Words 教程](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [如何在 Aspose.Words for Python 中為形狀設定陰影](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [如何使用 Aspose.Words 儲存 PNG 並為形狀添加陰影](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [在 Python 中為形狀添加陰影 – 完整 Aspose.Words 教程](/words/zh-hant/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [如何在 Aspose.Words for Python 中為形狀設定陰影](/words/zh-hant/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [如何使用 Aspose.Words 儲存 PNG 並為形狀添加陰影](/words/zh-hant/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: 플레인 텍스트 구조화 문서 태그가 포함된 새 Word 문서를 만드세요. Aspose.Words를 사용하여 몇 분 안에 Word에서
   컨트롤을 만드는 방법을 배우세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -206,6 +206,6 @@ Successfully created new word document with a control at: C:\YourProject\output.
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Aspose.Words for .NET으로 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words를 사용해 표가 포함된 Word 문서 만들기](/words/english/net/add-content-using-document-builder/build-table/)
+- [새 Word 문서 만들기](/words/ko/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words for .NET으로 Word 문서 만들기](/words/ko/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words를 사용해 표가 포함된 Word 문서 만들기](/words/ko/net/add-content-using-document-builder/build-table/)

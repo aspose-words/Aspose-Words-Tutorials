@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Buat PDF yang dapat diakses dari file DOCX – konversi Word ke PDF, simpan
   docx sebagai PDF, ekspor docx ke PDF, dan pelajari cara membuat PDF dapat diakses.
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

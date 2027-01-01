@@ -243,6 +243,6 @@ Mindez a már bemutatott alapmintára épül: betöltés → konfigurálás → 
 
 ## Mit tanulj meg legközelebb?
 
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [How to save document as pdf with Aspose.Words for Java](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/hu/java/document-converting/using-document-converting/)

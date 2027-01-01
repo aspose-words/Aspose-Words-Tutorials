@@ -252,6 +252,6 @@ Saved PDF version to "C:\MyDocuments\big5.pdf"
 
 다음 튜토리얼에서는 이 가이드에서 다룬 기술을 기반으로 한 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/ko/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/ko/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Master Markdown Load Options with Aspose.Words for Java](/words/ko/java/document-operations/master-markdown-load-options-aspose-words-java/)

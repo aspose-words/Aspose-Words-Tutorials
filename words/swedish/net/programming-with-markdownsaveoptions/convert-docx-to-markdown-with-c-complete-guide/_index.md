@@ -257,5 +257,5 @@ Har du ett eget knep du vill dela? Lämna en kommentar, och lycka till med kodan
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [spara docx som markdown – Fullständig C#‑guide med bildextraktion](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Konvertera docx till markdown – Steg‑för‑steg C#‑guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [spara docx som markdown – Fullständig C#‑guide med bildextraktion](/words/sv/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Konvertera docx till markdown – Steg‑för‑steg C#‑guide](/words/sv/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

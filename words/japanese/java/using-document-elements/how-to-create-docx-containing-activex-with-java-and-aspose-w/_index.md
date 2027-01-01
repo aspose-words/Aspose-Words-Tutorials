@@ -240,6 +240,6 @@ public class ActiveXDocxCreator {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for Java で OLE オブジェクトと ActiveX コントロールを使用する](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Aspose.Words for Java で DocumentBuilder を使用してフォーム フィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words で Word に矩形シェイプを作成する – ステップバイステップ ガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Aspose.Words for Java で OLE オブジェクトと ActiveX コントロールを使用する](/words/ja/java/using-document-elements/using-ole-objects-and-activex/)
+- [Aspose.Words for Java で DocumentBuilder を使用してフォーム フィールドを作成しコンテンツを追加する方法](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words で Word に矩形シェイプを作成する – ステップバイステップ ガイド](/words/ja/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

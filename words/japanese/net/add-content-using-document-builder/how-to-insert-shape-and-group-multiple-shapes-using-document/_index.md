@@ -205,6 +205,6 @@ doc.Save("GroupedShapesDemo.docx");
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for .NET を使用した Word 文書へのシェイプ挿入](/words/english/net/working-with-shapes/insert-shape/)
-- [Aspose.Words を使用して Word 文書のグループシェイプ内に楕円と矩形シェイプを作成・挿入する方法](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Aspose.Words を使用した Word 文書でのシェイプのグループ化方法](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
+- [Aspose.Words for .NET を使用した Word 文書へのシェイプ挿入](/words/ja/net/working-with-shapes/insert-shape/)
+- Aspose.Words を使用して Word 文書のグループシェイプ内に楕円と矩形シェイプを作成・挿入する方法
+- [Aspose.Words を使用した Word 文書でのシェイプのグループ化方法](/words/ja/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

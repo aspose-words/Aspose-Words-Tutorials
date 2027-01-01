@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: สร้างเอกสาร Word เปล่าพร้อมวงรีที่ซ่อนอยู่โดยใช้ C# เรียนรู้วิธีซ่อนรูปทรงใน
   Word และสร้างรูปทรงที่ซ่อนโดยอัตโนมัติ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,5 +222,5 @@ Happy coding!
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดตัวอย่างที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/th/net/working-with-shapes/add-group-shape/)
+- [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/th/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)

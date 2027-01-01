@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: DOCX 파일에서 접근성 PDF 만들기 – Word를 PDF로 변환하고, docx를 PDF로 저장하고, docx를 PDF로
   내보내며, PDF를 접근성 있게 만드는 방법을 배우세요.
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

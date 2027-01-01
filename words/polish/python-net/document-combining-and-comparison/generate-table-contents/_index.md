@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Stwórz czytelny spis treści za pomocą Aspose.Words dla Pythona. Naucz się bezproblemowo generować, dostosowywać i aktualizować strukturę dokumentu."
 "linktitle": "Tworzenie kompleksowego spisu treści dla dokumentów Word"
 "second_title": "Aspose.Words API zarządzania dokumentami Python"

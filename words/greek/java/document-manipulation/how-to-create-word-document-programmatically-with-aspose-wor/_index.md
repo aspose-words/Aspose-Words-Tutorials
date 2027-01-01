@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Μάθετε πώς να δημιουργήσετε ένα έγγραφο Word προγραμματιστικά, να προσθέσετε
   έναν έλεγχο περιεχομένου και να αποθηκεύσετε το έγγραφο ως docx χρησιμοποιώντας
   το Aspose.Words σε C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -241,6 +241,6 @@ Document created and saved as SDT.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Προσθήκη πεδίου Combo Box σε έγγραφο Word με Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Προσθήκη πεδίου Check Box σε έγγραφο Word με Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Δημιουργία εγγράφου Word με Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Προσθήκη πεδίου Combo Box σε έγγραφο Word με Aspose.Words for .NET](/words/el/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Προσθήκη πεδίου Check Box σε έγγραφο Word με Aspose.Words for .NET](/words/el/net/add-content-using-documentbuilder/insert-check-box/)
+- [Δημιουργία εγγράφου Word με Aspose.Words for .NET](/words/el/net/add-content-using-document-builder/insert-paragraph/)

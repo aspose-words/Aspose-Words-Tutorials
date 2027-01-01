@@ -286,6 +286,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/el/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/el/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/el/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

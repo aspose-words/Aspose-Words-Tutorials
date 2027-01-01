@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: 如何使用 C# 快速簽署 docx。學習使用證書對 Word 文件進行數位簽署、套用簽名，並在完整範例中使用 pfx。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -227,6 +227,6 @@ doc.LoadOptions.Password = "docPassword";
 
 以下教學涵蓋與本指南密切相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與步驟說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/zh-hant/net/programming-with-digital-signatures/sign-document/)
+- [Word Document - How to Remove Content](/words/zh-hant/net/remove-content/)
+- [Sign Document](/words/zh-hant/net/programming-with-digital-signatures/sign-document/)

@@ -227,5 +227,5 @@ A: 인라인 태깅은 원본 레이아웃을 그대로 유지합니다. 다만 
 
 ## What Should You Learn Next?
 
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/ko/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/ko/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

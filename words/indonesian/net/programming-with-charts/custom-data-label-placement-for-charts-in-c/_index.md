@@ -211,6 +211,6 @@ Selanjutnya, jelajahi opsi **penempatan label data diagram** lainnya seperti `In
 
 Tutorial berikut mencakup topik yang terkait erat yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
-- [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
+- [Customize Chart Data Label](/words/id/net/programming-with-charts/chart-data-label/)
+- [Format Number Of Data Label In A Chart](/words/id/net/programming-with-charts/format-number-of-data-label/)
+- [Chart Data Label](/words/id/net/programming-with-charts/chart-data-label/)

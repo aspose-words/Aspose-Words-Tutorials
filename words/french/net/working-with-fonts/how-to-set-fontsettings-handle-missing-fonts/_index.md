@@ -200,4 +200,4 @@ Des questions sur des cas limites, comme la gestion des scripts de droite à gau
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Comment détecter les polices dans Aspose.Words – Gérer les avertissements et les paramètres](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Comment détecter les polices dans Aspose.Words – Gérer les avertissements et les paramètres](/words/fr/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

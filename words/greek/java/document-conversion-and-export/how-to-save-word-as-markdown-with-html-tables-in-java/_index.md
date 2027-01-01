@@ -186,6 +186,6 @@ private static MarkdownSaveOptions getMarkdownOptions() {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εξάγετε LaTeX από το Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Μετατροπή Word σε HTML και Διαχωρισμός Εγγράφων σε Σελίδες HTML με Aspose.Words for Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
-- [Πώς να φορτώσετε HTML και να αποθηκεύσετε ως DOCX χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Πώς να εξάγετε LaTeX από το Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/el/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Μετατροπή Word σε HTML και Διαχωρισμός Εγγράφων σε Σελίδες HTML με Aspose.Words for Java](/words/el/java/document-manipulation/splitting-documents-into-html-pages/)
+- [Πώς να φορτώσετε HTML και να αποθηκεύσετε ως DOCX χρησιμοποιώντας Aspose.Words for Java](/words/el/java/document-loading-and-saving/loading-and-saving-html-documents/)

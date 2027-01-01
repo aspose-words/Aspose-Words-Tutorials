@@ -199,6 +199,6 @@ loadOptions.setPreserveFootnotes(true);
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，或探索替代實作方式。
 
-- [Save Document as DOCX – Convert Markdown to Word with Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [How to save Markdown as DOCX using Java – complete guide](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Convert DOCX to Markdown with Aspose.Words for Java – Save DOCX as Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Save Document as DOCX – Convert Markdown to Word with Java](/words/zh-hant/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [How to save Markdown as DOCX using Java – complete guide](/words/zh-hant/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Convert DOCX to Markdown with Aspose.Words for Java – Save DOCX as Markdown](/words/zh-hant/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)

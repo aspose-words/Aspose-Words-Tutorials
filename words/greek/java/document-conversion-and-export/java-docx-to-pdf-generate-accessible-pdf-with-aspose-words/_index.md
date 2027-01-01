@@ -225,6 +225,6 @@ public class PdfUaDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση.
 
-- [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
-- [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words για Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρης Οδηγός](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words για Java](/words/el/java/document-converting/using-document-converting/)
+- [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words για Java](/words/el/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρης Οδηγός](/words/el/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)

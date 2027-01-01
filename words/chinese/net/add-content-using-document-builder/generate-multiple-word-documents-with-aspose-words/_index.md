@@ -236,6 +236,6 @@ Parallel.ForEach(mergedDocument.Split(), (singleInvoice, state, index) =>
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [使用 Aspose.Words 在 Word 文档中追加和前置内容](/words/english/net/document-sections/append-section-content/)
-- [使用 Aspose.Words for Java 合并多个 Word 文件](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [使用 Aspose.Words for .NET 在 Word 文档中应用行格式](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [使用 Aspose.Words 在 Word 文档中追加和前置内容](/words/zh/net/document-sections/append-section-content/)
+- [使用 Aspose.Words for Java 合并多个 Word 文件](/words/zh/java/document-manipulation/cloning-and-combining-documents/)
+- [使用 Aspose.Words for .NET 在 Word 文档中应用行格式](/words/zh/net/working-with-table-styles-and-formatting/apply-row-formatting/)

@@ -228,6 +228,6 @@ Dále prozkoumejte související témata, jako je **čtení markdownu s obrázky
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak načíst markdown dokument v Javě s vlastními možnostmi importu](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [Jak číst a načíst Markdown soubor v Javě s Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Jak načíst Markdown v Javě – Kompletní průvodce](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Jak načíst markdown dokument v Javě s vlastními možnostmi importu](/words/cs/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [Jak číst a načíst Markdown soubor v Javě s Aspose.Words](/words/cs/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Jak načíst Markdown v Javě – Kompletní průvodce](/words/cs/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

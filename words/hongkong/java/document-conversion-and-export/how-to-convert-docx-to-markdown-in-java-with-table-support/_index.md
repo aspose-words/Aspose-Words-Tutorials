@@ -223,6 +223,6 @@ public class DocxToMarkdown {
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上進一步說明。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [提取並儲存 Word 圖片 – 使用 Aspose.Words for Java API 將 DOCX 轉換為 Markdown](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
-- [使用 Aspose.Words for Java 將 DOCX 轉換為 Markdown – 將 DOCX 儲存為 Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-- [將 Word 儲存為 Markdown – 使用 Aspose.Words 將表格匯出為 HTML](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
+- [提取並儲存 Word 圖片 – 使用 Aspose.Words for Java API 將 DOCX 轉換為 Markdown](/words/zh-hant/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [使用 Aspose.Words for Java 將 DOCX 轉換為 Markdown – 將 DOCX 儲存為 Markdown](/words/zh-hant/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [將 Word 儲存為 Markdown – 使用 Aspose.Words 將表格匯出為 HTML](/words/zh-hant/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)

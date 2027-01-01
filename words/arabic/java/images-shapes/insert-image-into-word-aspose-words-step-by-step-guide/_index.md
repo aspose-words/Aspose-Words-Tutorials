@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: إدراج صورة في Word باستخدام Aspose.Words وتعلم كيفية إخفاء الصورة في
   المستند. مثال كامل بلغة Java مع شرح خطوة بخطوة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -211,6 +211,6 @@ public class InsertAndHideImage {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إدراج صورة داخلية في مستند Word](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [إدراج صورة عائمة في مستند Word](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [إدراج أشكال في مستندات Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [إدراج صورة داخلية في مستند Word](/words/ar/net/add-content-using-documentbuilder/insert-inline-image/)
+- [إدراج صورة عائمة في مستند Word](/words/ar/net/add-content-using-document-builder/insert-floating-image/)
+- [إدراج أشكال في مستندات Word باستخدام Aspose.Words لـ .NET](/words/ar/net/working-with-shapes/insert-shape/)

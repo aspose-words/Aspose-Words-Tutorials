@@ -204,6 +204,6 @@ for docx_file in input_folder.glob("*.docx"):
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式，每个资源都包含完整的可运行代码示例和逐步解释。
 
-- [Word to PDF 教程：使用 Aspose.Words 将 DOCX 转换为 PDF](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [在 C# 中保存 Word 为 PDF – 完整指南：使用形状导出将 DOCX 转换为 PDF](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [使用 Aspose.Words 将 docx 保存为 pdf – 完整 Java 指南](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Word to PDF 教程：使用 Aspose.Words 将 DOCX 转换为 PDF](/words/zh/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [在 C# 中保存 Word 为 PDF – 完整指南：使用形状导出将 DOCX 转换为 PDF](/words/zh/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [使用 Aspose.Words 将 docx 保存为 pdf – 完整 Java 指南](/words/zh/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)

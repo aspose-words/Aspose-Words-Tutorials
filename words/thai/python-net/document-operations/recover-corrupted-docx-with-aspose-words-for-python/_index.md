@@ -217,6 +217,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [กู้คืน DOCX ที่เสียหาย – คู่มือเต็มโดยใช้ Aspose.Words สำหรับ Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [กู้คืน DOCX ที่เสียหาย – คู่มือเต็มเพื่อเปิดใช้งานโหมดการกู้คืนและรับหน้า](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [กู้คืน DOCX ที่เสียหายและแปลงเป็น PDF ด้วย Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [กู้คืน DOCX ที่เสียหาย – คู่มือเต็มโดยใช้ Aspose.Words สำหรับ Python](/words/th/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [กู้คืน DOCX ที่เสียหาย – คู่มือเต็มเพื่อเปิดใช้งานโหมดการกู้คืนและรับหน้า](/words/th/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [กู้คืน DOCX ที่เสียหายและแปลงเป็น PDF ด้วย Aspose.Words (Python)](/words/th/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

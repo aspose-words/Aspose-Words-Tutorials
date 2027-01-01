@@ -250,4 +250,4 @@ Sẵn sàng tự động hoá nhiều tài liệu Word hơn? Hãy thử thêm b�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/vi/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

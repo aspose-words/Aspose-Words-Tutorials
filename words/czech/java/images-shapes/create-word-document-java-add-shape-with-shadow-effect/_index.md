@@ -219,6 +219,6 @@ Zkusili jste nějaký vlastní obrat? Možná jste za obdélník umístili obrá
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Jak vytvořit PDF dokumenty pomocí Aspose.Words pro Javu | Document Processing API](/words/english/java/)
-- [Aspose.Words Java: Komplexní průvodce zpracováním Word dokumentů](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru se stínovým efektem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak vytvořit PDF dokumenty pomocí Aspose.Words pro Javu | Document Processing API](/words/cs/java/)
+- [Aspose.Words Java: Komplexní průvodce zpracováním Word dokumentů](/words/cs/java/document-operations/aspose-words-java-master-word-processing/)

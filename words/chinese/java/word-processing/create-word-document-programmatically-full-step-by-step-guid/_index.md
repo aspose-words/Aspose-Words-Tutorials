@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: 使用 C# 编程创建 Word 文档。学习如何创建内容控件并在几分钟内保存文档文件路径。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -263,6 +263,6 @@ Document saved successfully to: C:\YourPath\WordAutomationDemo\Output\SDT.docx
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并在项目中尝试不同实现方式。每篇资源都提供完整可运行的代码示例以及逐步解释。
 
-- [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [使用 Aspose.Words 创建带表格的 Word 文档](/words/english/net/add-content-using-document-builder/build-table/)
-- [在 .NET 中创建带目录的 Word 文档](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [创建新 Word 文档](/words/zh/net/add-content-using-documentbuilder/create-new-document/)
+- [使用 Aspose.Words 创建带表格的 Word 文档](/words/zh/net/add-content-using-document-builder/build-table/)
+- [在 .NET 中创建带目录的 Word 文档](/words/zh/net/add-content-using-document-builder/insert-table-contents/)

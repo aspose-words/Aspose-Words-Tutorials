@@ -295,6 +295,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [บันทึกเอกสารเป็น TXT – คู่มือ C# ฉบับสมบูรณ์เพื่อแปลง DOCX เป็นข้อความธรรมดา](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [บันทึกเอกสารเป็น Txt – ส่งออก Math ของ Word ไปเป็น LaTeX ใน C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [สร้างเอกสาร Word ใหม่](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [บันทึกเอกสารเป็น TXT – คู่มือ C# ฉบับสมบูรณ์เพื่อแปลง DOCX เป็นข้อความธรรมดา](/words/th/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [บันทึกเอกสารเป็น Txt – ส่งออก Math ของ Word ไปเป็น LaTeX ใน C#](/words/th/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [สร้างเอกสาร Word ใหม่](/words/th/net/add-content-using-documentbuilder/create-new-document/)

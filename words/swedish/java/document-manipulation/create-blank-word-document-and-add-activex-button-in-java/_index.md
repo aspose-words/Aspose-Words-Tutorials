@@ -188,6 +188,6 @@ Genom att följa den här handledningen vet du nu hur du **skapar ett tomt Word�
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa ett tomt Word-dokument och lägg till en ActiveX‑knapp (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [Hur man infogar en kommandoknapp i ett Word‑dokument med Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Hur man skapar ett tomt Word‑dokument med Aspose.Words för Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Skapa ett tomt Word-dokument och lägg till en ActiveX‑knapp (Java)](/words/sv/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Hur man infogar en kommandoknapp i ett Word‑dokument med Java](/words/sv/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Hur man skapar ett tomt Word‑dokument med Aspose.Words för Java](/words/sv/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

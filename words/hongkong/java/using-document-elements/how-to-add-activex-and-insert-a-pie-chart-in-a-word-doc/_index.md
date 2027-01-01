@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: 如何使用 Aspose.Words 在 Word 文件中加入 ActiveX 控制項並插入圓餅圖。將切片突出顯示並以 DOCX 格式儲存，簡單幾步完成。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -202,6 +202,6 @@ class Program
 
 以下教學與本指南所示技術緊密相關，提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能並探索替代實作方式。
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/zh-hant/net/working-with-charts/insert-column-chart/)
+- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/zh-hant/net/working-with-charts/insert-simple-column-chart/)
+- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/zh-hant/net/working-with-charts/insert-bubble-chart/)

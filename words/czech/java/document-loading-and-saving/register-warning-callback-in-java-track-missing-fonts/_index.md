@@ -244,6 +244,6 @@ Další kroky? Zkuste rozšířit zpětné volání tak, aby zapisovalo varován
 
 ## Co byste se měli naučit dál?
 
-- [Varovné zpětné volání ve Word dokumentu](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Přizpůsobení barev motivu a písem v Aspose.Words Java: Komplexní průvodce](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Sledování změn ve Word dokumentech pomocí Aspose.Words Java: Kompletní průvodce revizemi dokumentů](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Varovné zpětné volání ve Word dokumentu](/words/cs/net/programming-with-loadoptions/warning-callback/)
+- [Přizpůsobení barev motivu a písem v Aspose.Words Java: Komplexní průvodce](/words/cs/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Sledování změn ve Word dokumentech pomocí Aspose.Words Java: Kompletní průvodce revizemi dokumentů](/words/cs/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

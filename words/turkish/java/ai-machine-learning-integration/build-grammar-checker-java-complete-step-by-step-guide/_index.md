@@ -320,6 +320,6 @@ Konsolda, daha önce gösterilen örnek çıktıya benzer bir sonuç görmelisin
 
 ## İlgili Öğreticiler
 
-- [Aspose.Words for Java ile Yön Ayarlama ve Metin Dosyalarını Yükleme](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [Aspose.Words Kullanarak Java'da UTF-8 Kodlamalı RTF Belgeleri Yükleme](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java: Word Belge İşleme İçin Kapsamlı Rehber](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java ile Yön Ayarlama ve Metin Dosyalarını Yükleme](/words/tr/java/document-loading-and-saving/loading-text-files/)
+- [Aspose.Words Kullanarak Java'da UTF-8 Kodlamalı RTF Belgeleri Yükleme](/words/tr/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java: Word Belge İşleme İçin Kapsamlı Rehber](/words/tr/java/document-operations/aspose-words-java-master-word-processing/)

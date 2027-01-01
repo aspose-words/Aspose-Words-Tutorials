@@ -208,6 +208,6 @@ cmake -G "Visual Studio 17 2022" -Thost=x64 -Ax64 \
 
 以下教學涵蓋與本指南密切相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [建立表格](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [建立帶樣式的表格](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [建立帶邊框的表格](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [建立表格](/words/zh-hant/net/add-content-using-documentbuilder/build-table/)
+- [建立帶樣式的表格](/words/zh-hant/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [建立帶邊框的表格](/words/zh-hant/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

@@ -256,6 +256,6 @@ Probieren Sie es aus, passen Sie den Platzhaltertext an und sehen Sie, wie schne
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/de/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to save document as pdf with Aspose.Words for Java](/words/de/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/de/java/document-loading-and-saving/loading-and-saving-html-documents/)

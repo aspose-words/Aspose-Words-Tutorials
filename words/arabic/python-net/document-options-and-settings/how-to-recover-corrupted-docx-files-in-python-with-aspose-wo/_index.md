@@ -162,6 +162,6 @@ for filename in os.listdir(source_folder):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية استعادة مستند Word تالف وحفظ ملف Word المستعاد باستخدام Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [استعادة DOCX تالف وتحويله إلى PDF باستخدام Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [استعادة DOCX تالف – دليل كامل باستخدام Aspose.Words للبايثون](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [كيفية استعادة مستند Word تالف وحفظ ملف Word المستعاد باستخدام Aspose.Words](/words/ar/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [استعادة DOCX تالف وتحويله إلى PDF باستخدام Aspose.Words (Python)](/words/ar/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [استعادة DOCX تالف – دليل كامل باستخدام Aspose.Words للبايثون](/words/ar/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

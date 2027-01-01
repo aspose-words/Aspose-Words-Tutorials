@@ -216,6 +216,6 @@ Chạy chương trình sẽ tạo ra một file có tên **fruit-pie.png**. Mở
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Insert Scatter Chart](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [Insert Area Chart](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/vi/java/document-conversion-and-export/using-charts/)
+- [Insert Scatter Chart](/words/vi/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Area Chart](/words/vi/net/programming-with-charts/insert-area-chart/)

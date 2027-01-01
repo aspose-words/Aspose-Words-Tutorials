@@ -258,5 +258,5 @@ Document has 3 sections.
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを探求したりするのに役立ちます。
 
-- [Java で Aspose.Words を使用したフォント置換警告の取得 – 完全ガイド](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Aspose.Words for Java のドキュメントオプションと設定の使用](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Java で Aspose.Words を使用したフォント置換警告の取得 – 完全ガイド](/words/ja/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Aspose.Words for Java のドキュメントオプションと設定の使用](/words/ja/java/document-manipulation/using-document-options-and-settings/)

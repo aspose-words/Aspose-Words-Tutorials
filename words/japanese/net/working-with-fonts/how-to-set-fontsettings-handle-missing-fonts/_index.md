@@ -197,4 +197,4 @@ Document processed and saved successfully.
 
 ## 次に学ぶべきことは？
 
-- [Aspose.Words でフォントを検出する方法 – 警告と設定の処理](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Aspose.Words でフォントを検出する方法 – 警告と設定の処理](/words/ja/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

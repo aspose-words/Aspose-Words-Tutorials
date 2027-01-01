@@ -251,6 +251,6 @@ Cobalah, sesuaikan tabel substitusi agar cocok dengan font merek Anda, dan saksi
 
 Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menangkap Peringatan Substitusi Font di Java dengan Aspose.Words – Panduan Lengkap](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Cara Memuat Dokumen RTF dengan Mengonfigurasi Opsi Muat RTF di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Menangkap Peringatan Substitusi Font di Java dengan Aspose.Words – Panduan Lengkap](/words/id/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/using-load-options/)
+- [Cara Memuat Dokumen RTF dengan Mengonfigurasi Opsi Muat RTF di Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/configuring-rtf-load-options/)

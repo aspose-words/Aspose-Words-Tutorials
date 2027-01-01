@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Erstellen Sie ein PDF‑Dokument in C# und lernen Sie, wie Sie eine Rechteckform
   hinzufügen, die Füllfarbe festlegen, die Größe der Form anpassen und die Transparenz
   der Form in nur wenigen Schritten einstellen.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

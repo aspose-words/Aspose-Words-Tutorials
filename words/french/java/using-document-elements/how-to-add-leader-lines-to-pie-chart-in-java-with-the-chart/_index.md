@@ -206,6 +206,6 @@ N'hésitez pas à expérimenter avec différents indices de tranche, couleurs et
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer un diagramme en colonnes avec Aspose.Words pour Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Ajouter des valeurs de date et d'heure à l'axe d'un diagramme](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [Insérer un diagramme en colonnes dans Word avec Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Comment créer un diagramme en colonnes avec Aspose.Words pour Java](/words/fr/java/document-conversion-and-export/using-charts/)
+- [Ajouter des valeurs de date et d'heure à l'axe d'un diagramme](/words/fr/net/programming-with-charts/date-time-values-to-axis/)
+- [Insérer un diagramme en colonnes dans Word avec Aspose.Words pour .NET](/words/fr/net/working-with-charts/insert-column-chart/)

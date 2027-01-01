@@ -199,6 +199,6 @@ Hemos cubierto **cómo insertar un gráfico circular** en un documento Word usan
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insertar gráfico de áreas en documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Insertar un gráfico de burbujas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/es/net/working-with-charts/insert-column-chart/)
+- [Insertar gráfico de áreas en documento Word | Aspose.Words para .NET](/words/es/net/working-with-charts/insert-area-chart/)
+- [Insertar un gráfico de burbujas en Word usando Aspose.Words para .NET](/words/es/net/working-with-charts/insert-bubble-chart/)

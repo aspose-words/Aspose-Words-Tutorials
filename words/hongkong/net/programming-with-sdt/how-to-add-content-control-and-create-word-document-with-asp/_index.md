@@ -285,6 +285,6 @@ if (existing.Title == "CustomerName")
 
 以下教學與本篇內容密切相關，能進一步深化你的技巧。每篇資源皆提供完整可執行的範例與逐步說明，協助你掌握更多 API 功能，或在專案中探索其他實作方式。
 
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Add a New Section to Word Document | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/zh-hant/net/add-content-using-document-builder/)
+- [Append and Prepend Content in Word Documents Using Aspose.Words](/words/zh-hant/net/document-sections/append-section-content/)
+- [Add a New Section to Word Document | Aspose.Words for .NET](/words/zh-hant/net/document-sections/add-section/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Aspose.Words kullanarak Java'da içerik denetimi ekleme ve yer tutucu
   metni ayarlama. Word belgesine düzenlenebilir etiketler eklemek için adım adım bir
   kılavuzu izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -181,6 +181,6 @@ Yer tutucu “Enter text here” açık gri renkte görünür. Kutunun içine t�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.Words ile Word belgesine içerik denetimi ekleme](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Boş Word belgesi oluşturma ve düz metin denetimi ekleme](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [Java ile DOCX Dosyasını Kaydetme – İçerik Denetimi Ekleme Kılavuzu](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Aspose.Words ile Word belgesine içerik denetimi ekleme](/words/tr/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Boş Word belgesi oluşturma ve düz metin denetimi ekleme](/words/tr/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [Java ile DOCX Dosyasını Kaydetme – İçerik Denetimi Ekleme Kılavuzu](/words/tr/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

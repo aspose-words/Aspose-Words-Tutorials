@@ -220,6 +220,6 @@ Haben Sie eine Variante ausprobiert? Vielleicht haben Sie ein Bild hinter das Re
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word-Dokument mit Java erstellen – Rechteck-Shape mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Wie man PDF-Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/english/java/)
-- [Aspose.Words Java: Umfassender Leitfaden zur Word‑Dokumentverarbeitung](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Word-Dokument mit Java erstellen – Rechteck-Shape mit Schatteneffekt hinzufügen](/words/de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Wie man PDF-Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/de/java/)
+- [Aspose.Words Java: Umfassender Leitfaden zur Word‑Dokumentverarbeitung](/words/de/java/document-operations/aspose-words-java-master-word-processing/)

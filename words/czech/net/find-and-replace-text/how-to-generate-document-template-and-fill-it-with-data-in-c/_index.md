@@ -217,6 +217,6 @@ Experimentujte s těmito variantami a vytvořte plnohodnotný engine pro generov
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Word Document – Najít a nahradit text](/words/english/net/find-and-replace-text/)
-- [Generovat Word dokument](/words/english/java/word-processing/generate-word-document/)
-- [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word Document – Najít a nahradit text](/words/cs/net/find-and-replace-text/)
+- [Generovat Word dokument](/words/cs/java/word-processing/generate-word-document/)
+- [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/cs/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

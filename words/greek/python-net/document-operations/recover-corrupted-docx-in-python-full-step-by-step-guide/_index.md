@@ -238,6 +238,6 @@ if __name__ == "__main__":
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ανάκτηση Κατεστραμμένων DOCX – Άνοιγμα & Φόρτωση Εγγράφου Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Ανάκτηση Κατεστραμμένων DOCX & Μετατροπή Word σε Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Μετατροπή DOCX σε Fixed-Form XAML σε Python Χρησιμοποιώντας το Aspose.Words: Ένας Πλήρης Οδηγός](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Ανάκτηση Κατεστραμμένων DOCX – Άνοιγμα & Φόρτωση Εγγράφου Word](/words/el/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Ανάκτηση Κατεστραμμένων DOCX & Μετατροπή Word σε Markdown](/words/el/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Μετατροπή DOCX σε Fixed-Form XAML σε Python Χρησιμοποιώντας το Aspose.Words: Ένας Πλήρης Οδηγός](/words/el/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)

@@ -233,6 +233,6 @@ Nyugodtan módosítsd a méreteket, színeket vagy alakzat típusokat, hogy megf
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Hogyan mentsd a dokumentumot pdf formátumba az Aspose.Words for Java-val](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Dokumentum alakzatok használata az Aspose.Words for Java-ban](/words/english/java/document-conversion-and-export/using-document-shapes/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hogyan mentsd a dokumentumot pdf formátumba az Aspose.Words for Java-val](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Dokumentum alakzatok használata az Aspose.Words for Java-ban](/words/hu/java/document-conversion-and-export/using-document-shapes/)

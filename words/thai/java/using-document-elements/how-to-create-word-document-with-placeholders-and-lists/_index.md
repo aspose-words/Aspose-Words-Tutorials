@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: เรียนรู้วิธีสร้างเอกสาร Word ด้วย C# โดยใช้ Aspose.Words ตั้งค่าข้อความตัวแทน
   เพิ่มรายการในรายการ และใช้การควบคุม SDT เพื่อการทำอัตโนมัติ Word อย่างเต็มรูปแบบ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,6 +221,6 @@ drop‑down list ช่วยเพิ่มความสอดคล้อง
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create Styled Table in Word Document using Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Create Word Document with Aspose.Words for .NET](/words/th/net/add-content-using-document-builder/insert-paragraph/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/th/net/header-footer-formatting/create-header-footer/)
+- [Create Styled Table in Word Document using Aspose.Words for .NET](/words/th/net/working-with-table-styles-and-formatting/create-table-style/)

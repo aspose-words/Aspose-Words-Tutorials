@@ -193,6 +193,6 @@ Nyugodtan kísérletezz különböző adatkészletekkel, szögekkel és diagrams
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java segítségével](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hogyan hozzunk létre űrlapmezőket és adjunk tartalmat a DocumentBuilder használatával az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Hogyan konvertáljuk a Word-et PDF-be az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
+- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java segítségével](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Hogyan hozzunk létre űrlapmezőket és adjunk tartalmat a DocumentBuilder használatával az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hogyan konvertáljuk a Word-et PDF-be az Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)

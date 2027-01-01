@@ -253,6 +253,6 @@ Silakan bereksperimen dengan karakter atau kata lain untuk menyesuaikan merek do
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Sisipkan Pemisah Gaya Dokumen di Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Dapatkan Pemisah Gaya Paragraf dalam Dokumen Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Sisipkan Pemisah Gaya Dokumen di Word](/words/id/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Dapatkan Pemisah Gaya Paragraf dalam Dokumen Word](/words/id/net/document-formatting/get-paragraph-style-separator/)
+- [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/id/java/document-operations/aspose-words-java-master-word-processing/)

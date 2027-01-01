@@ -237,6 +237,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [แปลง DOCX เป็น Fixed-Form XAML ด้วย Python โดยใช้ Aspose.Words: คู่มือฉบับสมบูรณ์](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [สร้าง PDF จาก Word – คู่มือ Python ฉบับสมบูรณ์ด้วย Aspose.Words](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [บทแนะนำ Word to PDF: แปลง DOCX เป็น PDF ด้วย Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [แปลง DOCX เป็น Fixed-Form XAML ด้วย Python โดยใช้ Aspose.Words: คู่มือฉบับสมบูรณ์](/words/th/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [สร้าง PDF จาก Word – คู่มือ Python ฉบับสมบูรณ์ด้วย Aspose.Words](/words/th/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [บทแนะนำ Word to PDF: แปลง DOCX เป็น PDF ด้วย Aspose.Words](/words/th/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

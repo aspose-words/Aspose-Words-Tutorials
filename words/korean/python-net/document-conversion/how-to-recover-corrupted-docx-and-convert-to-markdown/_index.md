@@ -170,6 +170,6 @@ doc.save("YOUR_DIRECTORY/sample_modified.docx")
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [How to recover corrupted docx files using Aspose.Words for Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
-- [How to convert DOCX to PDF in Python using Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [How to recover corrupted docx files using Aspose.Words for Python](/words/ko/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
+- [How to convert DOCX to PDF in Python using Aspose.Words](/words/ko/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [How to save Word as PDF and convert DOCX to Markdown](/words/ko/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

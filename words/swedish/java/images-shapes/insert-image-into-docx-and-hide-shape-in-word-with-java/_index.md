@@ -256,6 +256,6 @@ Konsolen kommer att skriva ut `hidden: true` för logotypen, vilket bevisar att 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man döljer bild i ett Word‑dokument med Java](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Skapa Word‑dokument Java – Infoga och dölja bilder med Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Dölj bild i Word – steg‑för‑steg Java‑guide med Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Hur man döljer bild i ett Word‑dokument med Java](/words/sv/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Skapa Word‑dokument Java – Infoga och dölja bilder med Aspose.Words](/words/sv/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Dölj bild i Word – steg‑för‑steg Java‑guide med Aspose](/words/sv/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

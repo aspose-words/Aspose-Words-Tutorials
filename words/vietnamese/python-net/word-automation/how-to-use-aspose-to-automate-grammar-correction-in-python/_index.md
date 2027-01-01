@@ -224,5 +224,5 @@ Chúng tôi đã trình bày **how to use aspose** để thực hiện một quy
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tóm Tắt & Dịch AI trong Python&#58; Hướng Dẫn Aspose.Words và OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Cách Quản Lý Biến Tài Liệu với Aspose.Words trong Python&#58; Hướng Dẫn Toàn Diện](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Tóm Tắt & Dịch AI trong Python&#58; Hướng Dẫn Aspose.Words và OpenAI](/words/vi/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Cách Quản Lý Biến Tài Liệu với Aspose.Words trong Python&#58; Hướng Dẫn Toàn Diện](/words/vi/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

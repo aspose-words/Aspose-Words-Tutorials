@@ -232,5 +232,5 @@ Neváhejte experimentovat s různými typy značek, styly a formáty souborů. �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit Word jako PDF s Aspose.Words – kompletní průvodce C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Vložit inline obrázek do Word dokumentu pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Uložit Word jako PDF s Aspose.Words – kompletní průvodce C#](/words/cs/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Vložit inline obrázek do Word dokumentu pomocí Aspose.Words](/words/cs/net/add-content-using-document-builder/insert-inline-image/)

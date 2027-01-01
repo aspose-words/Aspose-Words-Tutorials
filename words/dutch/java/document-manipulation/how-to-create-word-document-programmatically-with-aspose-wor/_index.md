@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Leer hoe je een Word‑document via code maakt, een contentcontrol toevoegt
   en het document opslaat als docx met Aspose.Words in C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -238,6 +238,6 @@ Voel je vrij om te experimenteren met verschillende `SdtType`‑waarden, aangepa
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Een Combo Box-formulierveld toevoegen aan een Word-document met Aspose.Words voor .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Een Check Box-formulierveld toevoegen aan een Word-document met Aspose.Words voor .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Een Word-document maken met Aspose.Words voor .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Een Combo Box-formulierveld toevoegen aan een Word-document met Aspose.Words voor .NET](/words/nl/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Een Check Box-formulierveld toevoegen aan een Word-document met Aspose.Words voor .NET](/words/nl/net/add-content-using-documentbuilder/insert-check-box/)
+- [Een Word-document maken met Aspose.Words voor .NET](/words/nl/net/add-content-using-document-builder/insert-paragraph/)

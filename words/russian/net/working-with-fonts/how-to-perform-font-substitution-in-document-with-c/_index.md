@@ -227,5 +227,5 @@ namespace FontSubstitutionDemo
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/ru/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
+- [Load With Encoding In Word Document](/words/ru/net/programming-with-loadoptions/load-with-encoding/)

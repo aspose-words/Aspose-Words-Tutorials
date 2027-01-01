@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: एक खाली Word दस्तावेज़ बनाएं और DocumentBuilder का उपयोग करके Word फ़ाइल
   में रडार चार्ट कैसे डालें, यह सीखें – चरण‑दर‑चरण गाइड।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -262,6 +262,6 @@ class RadarChartDemo
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/hi/net/working-with-charts/insert-column-chart/)
+- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/hi/net/working-with-charts/insert-scatter-chart/)
+- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/hi/net/working-with-charts/insert-bubble-chart/)

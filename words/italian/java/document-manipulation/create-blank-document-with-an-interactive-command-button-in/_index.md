@@ -221,6 +221,6 @@ Sentiti libero di sperimentare con dimensioni, posizione e didascalia del pulsan
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Crea progetto VBA in documento Word](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Crea nuovo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/it/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Crea progetto VBA in documento Word](/words/it/net/working-with-vba-macros/create-vba-project/)
+- [Crea nuovo documento Word](/words/it/net/add-content-using-documentbuilder/create-new-document/)

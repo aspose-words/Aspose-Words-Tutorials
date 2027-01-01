@@ -143,5 +143,5 @@ Bon codage, et rappelez‑vous : l’accessibilité est une fonctionnalité, p
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un PDF accessible à partir de DOCX – Guide complet](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Créer un PDF accessible en C# – Tutoriel d’accessibilité PDF](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
+- [Créer un PDF accessible à partir de DOCX – Guide complet](/words/fr/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Créer un PDF accessible en C# – Tutoriel d’accessibilité PDF](/words/fr/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)

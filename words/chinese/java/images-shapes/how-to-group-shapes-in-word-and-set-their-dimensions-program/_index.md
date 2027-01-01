@@ -212,5 +212,5 @@ ellipse.getStroke().setWeight(2.0);
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [如何在 Java 中创建空白 Word 文档并对形状进行分组](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [如何使用 Java 在 Word 中对形状进行分组 – 完整指南](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
+- [如何在 Java 中创建空白 Word 文档并对形状进行分组](/words/zh/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- [如何使用 Java 在 Word 中对形状进行分组 – 完整指南](/words/zh/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)

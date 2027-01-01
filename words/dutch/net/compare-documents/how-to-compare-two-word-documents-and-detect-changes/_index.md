@@ -231,6 +231,6 @@ Je weet nu hoe je **twee Word‑documenten** kunt **vergelijken** met Aspose.Wor
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Vergelijkingsopties in Word‑document](/words/english/net/compare-documents/compare-options/)
-- [Vergelijken op gelijkheid in Word‑document](/words/english/net/compare-documents/compare-for-equal/)
-- [Hoe Word‑documenten laden met Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
+- [Vergelijkingsopties in Word‑document](/words/nl/net/compare-documents/compare-options/)
+- [Vergelijken op gelijkheid in Word‑document](/words/nl/net/compare-documents/compare-for-equal/)
+- [Hoe Word‑documenten laden met Aspose.Words LoadOptions](/words/nl/net/programming-with-loadoptions/)

@@ -211,6 +211,6 @@ chart.getSeries().get(0).getPoints().get(0).getFormat().getFill().setForeColor(C
 
 以下教程涵盖与本指南紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试替代实现方式，每个资源均提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
-- [Create Word Document Java – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [使用 Aspose.Words Java 跟踪 Word 文档更改：文档修订完整指南](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [如何使用 Aspose.Words for Java 创建柱状图](/words/zh/java/document-conversion-and-export/using-charts/)
+- [Create Word Document Java – 添加带阴影效果的矩形形状](/words/zh/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [使用 Aspose.Words Java 跟踪 Word 文档更改：文档修订完整指南](/words/zh/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

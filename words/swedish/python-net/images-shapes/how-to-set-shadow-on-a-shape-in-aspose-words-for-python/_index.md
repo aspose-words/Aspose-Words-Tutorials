@@ -208,4 +208,4 @@ Du har nu en komplett, körbar lösning för **how to set shadow** på en form m
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till skugga på form i Word – Komplett Aspose.Words‑guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Lägg till skugga på form i Word – Komplett Aspose.Words‑guide

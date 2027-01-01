@@ -190,6 +190,6 @@ Pokud vás zajímají jiné typy grafů – sloupcové, pruhové, čárové – 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Jak vytvořit PDF dokumenty pomocí Aspose.Words pro Java | Document Processing API](/words/english/java/)
-- [Jak přidat vodoznak do dokumentů pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/cs/java/document-conversion-and-export/using-charts/)
+- [Jak vytvořit PDF dokumenty pomocí Aspose.Words pro Java | Document Processing API](/words/cs/java/)
+- [Jak přidat vodoznak do dokumentů pomocí Aspose.Words pro Java](/words/cs/java/document-conversion-and-export/using-watermarks-to-documents/)

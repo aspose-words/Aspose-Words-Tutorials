@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Leer hoe je aangepaste Word‑vormen in C# gebruikt om een rechthoekvorm
   in te voegen, meerdere vormen te groeperen en een Word‑vorm te verbergen in een
   Word‑document.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -263,6 +263,6 @@ Voel je vrij om met de code te experimenteren, afmetingen aan te passen of tekst
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een vorm in te voegen en meerdere vormen te groeperen met Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Rechthoekvorm maken en meerdere vormen groeperen in C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
-- [Hoe vormen te groeperen in Word met C# en Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
+- [Hoe een vorm in te voegen en meerdere vormen te groeperen met Aspose.Words DocumentBuilder in C#](/words/nl/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Rechthoekvorm maken en meerdere vormen groeperen in C#](/words/nl/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
+- [Hoe vormen te groeperen in Word met C# en Aspose.Words](/words/nl/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)

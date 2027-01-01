@@ -186,4 +186,4 @@ for doc_file in source_dir.glob("*.docx"):
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学方程为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学方程为 LaTeX](/words/zh/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

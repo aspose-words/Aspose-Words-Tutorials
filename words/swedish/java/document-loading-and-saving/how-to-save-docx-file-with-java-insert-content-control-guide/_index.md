@@ -237,6 +237,6 @@ Prova, justera platshållartexten och se hur snabbt du kan skapa dynamiska Word�
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Hur man sparar dokument som pdf med Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Hur man laddar HTML och sparar som DOCX med Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words for Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hur man sparar dokument som pdf med Aspose.Words for Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hur man laddar HTML och sparar som DOCX med Aspose.Words for Java](/words/sv/java/document-loading-and-saving/loading-and-saving-html-documents/)

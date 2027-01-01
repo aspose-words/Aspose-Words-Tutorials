@@ -218,6 +218,6 @@ Document created: CommandButton.docx
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Create Vba Project in Word Document](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create Vba Project in Word Document](/words/ja/net/working-with-vba-macros/create-vba-project/)
+- [Create New Word Document](/words/ja/net/add-content-using-documentbuilder/create-new-document/)

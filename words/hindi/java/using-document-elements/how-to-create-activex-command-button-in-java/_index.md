@@ -224,6 +224,6 @@ public class ActiveXButtonDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में निपुण हो सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Word दस्तावेज़ों में OLE ऑब्जेक्ट्स और ActiveX नियंत्रण एम्बेड करना](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Java के साथ Word में आयताकार आकार बनाना – पूर्ण गाइड](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Word दस्तावेज़ों में OLE ऑब्जेक्ट्स और ActiveX नियंत्रण एम्बेड करना](/words/hi/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Java के साथ Word में आयताकार आकार बनाना – पूर्ण गाइड](/words/hi/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

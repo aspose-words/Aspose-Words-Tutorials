@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: docx をプレーンテキストとして保存する方法、docx を txt に変換する方法、数式を LaTeX にエクスポートする方法を学びましょう。docx
   からテキストを抽出するためのステップバイステップの C# コードが含まれています。
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

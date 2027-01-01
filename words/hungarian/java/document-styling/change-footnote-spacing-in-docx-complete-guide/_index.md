@@ -214,6 +214,6 @@ További kérdéseid vannak a **lábjegyzet elválasztó módosítása** vagy m�
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Ázsiai bekezdéstávolság és behúzások módosítása Word dokumentumban](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Ázsiai bekezdéstávolság és behúzások módosítása](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Ázsiai bekezdéstávolság és behúzások módosítása](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Ázsiai bekezdéstávolság és behúzások módosítása Word dokumentumban](/words/hu/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Ázsiai bekezdéstávolság és behúzások módosítása](/words/hu/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Ázsiai bekezdéstávolság és behúzások módosítása](/words/hu/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

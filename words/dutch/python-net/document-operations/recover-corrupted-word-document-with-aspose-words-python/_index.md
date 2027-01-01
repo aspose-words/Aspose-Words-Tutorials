@@ -208,6 +208,6 @@ Als je ergens tegenaan loopt—bijvoorbeeld een vreemd XML‑fragment dat niet w
 
 ## Wat moet je hierna leren?
 
-- [Corrupt DOCX herstellen – Openen & laden van Word-document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Corrupt DOCX herstellen & Word naar Markdown converteren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Hoe opmerkingen en antwoorden te implementeren in Word-documenten met Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Corrupt DOCX herstellen – Openen & laden van Word-document](/words/nl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Corrupt DOCX herstellen & Word naar Markdown converteren](/words/nl/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Hoe opmerkingen en antwoorden te implementeren in Word-documenten met Aspose.Words for Python](/words/nl/python-net/annotations-comments/aspose-words-python-comments-replies/)

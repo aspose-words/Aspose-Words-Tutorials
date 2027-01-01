@@ -243,6 +243,6 @@ Si vous rencontrez des difficultés, revérifiez la version de votre bibliothèq
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words pour Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words pour Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/fr/net/add-content-using-document-builder/insert-inline-image/)
+- [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/fr/net/working-with-shapes/add-group-shape/)

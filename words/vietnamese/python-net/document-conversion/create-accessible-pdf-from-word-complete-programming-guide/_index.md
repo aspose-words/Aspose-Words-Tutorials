@@ -164,5 +164,5 @@ Có câu hỏi về các trường hợp đặc biệt hoặc cần trợ giúp 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo PDF có thể truy cập từ Word – Hướng dẫn đầy đủ](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Chuyển đổi tệp Word sang PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Tạo PDF có thể truy cập từ Word – Hướng dẫn đầy đủ](/words/vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Chuyển đổi tệp Word sang PDF](/words/vi/net/basic-conversions/docx-to-pdf/)

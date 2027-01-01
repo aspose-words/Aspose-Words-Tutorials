@@ -238,6 +238,6 @@ public class PieChartDemo {
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Como carregar documentos Word com Aspose.Words Java: Guia abrangente](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Como criar gráfico de colunas usando Aspose.Words for Java](/words/pt/java/document-conversion-and-export/using-charts/)
+- [Como carregar documentos Word com Aspose.Words Java: Guia abrangente](/words/pt/java/document-operations/aspose-words-java-master-word-processing/)
+- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words for Java](/words/pt/java/document-manipulation/adding-content-using-documentbuilder/)

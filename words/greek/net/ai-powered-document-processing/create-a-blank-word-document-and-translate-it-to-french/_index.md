@@ -223,6 +223,6 @@ namespace AsposeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create a Multi-Page Word Document with Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
-- [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [Create Word Document with Aspose.Words for .NET](/words/el/net/add-content-using-document-builder/insert-paragraph/)
+- [Create a Multi-Page Word Document with Aspose.Words](/words/el/net/add-content-using-document-builder/insert-break/)
+- [Create and Style a Word Document in Aspose.Words for .NET](/words/el/net/document-styling/apply-paragraph-style/)

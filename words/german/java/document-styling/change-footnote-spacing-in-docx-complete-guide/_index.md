@@ -214,6 +214,6 @@ Haben Sie weitere Fragen zu **adjust footnote separator** oder anderen Word‑Au
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Ändern des asiatischen Absatzabstands und Einzügen in Word-Dokument](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Ändern des asiatischen Absatzabstands und Einzügen](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Ändern des asiatischen Absatzabstands und Einzügen](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Ändern des asiatischen Absatzabstands und Einzügen in Word-Dokument](/words/de/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Ändern des asiatischen Absatzabstands und Einzügen](/words/de/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Ändern des asiatischen Absatzabstands und Einzügen](/words/de/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

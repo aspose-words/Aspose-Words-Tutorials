@@ -202,6 +202,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南緊密相關的主題，建立於本篇示範的技術之上。每個資源皆提供完整可執行的程式碼範例與步驟說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [從 DOCX 建立可存取 PDF – 完整 Aspose 指南](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [從 DOCX 建立可存取 PDF – 完整指南](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [建立可存取 PDF – PDF/UA 相容性逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [從 DOCX 建立可存取 PDF – 完整 Aspose 指南](/words/zh-hant/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [從 DOCX 建立可存取 PDF – 完整指南](/words/zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [建立可存取 PDF – PDF/UA 相容性逐步指南](/words/zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

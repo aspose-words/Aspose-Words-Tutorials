@@ -230,6 +230,6 @@ AI summarization quickly condenses Word files into concise overviews, helping re
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-- [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [Summarize Word Document with Aspose.Words AI – Full Guide](/words/el/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- How to summarize Word document with OpenAI in C#
+- [How to summarize Word document with AI providers in C#](/words/el/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)

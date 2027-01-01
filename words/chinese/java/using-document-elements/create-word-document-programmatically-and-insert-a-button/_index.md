@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: 使用 DocumentBuilder 编程创建 Word 文档，并学习如何保存 Word 文档按钮、插入命令按钮文字以及设置命令按钮标题。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [创建新 Word 文档](/words/zh/net/add-content-using-documentbuilder/create-new-document/)
+- [使用 Aspose.Words for .NET 创建 Word 文档](/words/zh/net/add-content-using-document-builder/insert-paragraph/)
+- [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/zh/net/add-content-using-document-builder/insert-inline-image/)

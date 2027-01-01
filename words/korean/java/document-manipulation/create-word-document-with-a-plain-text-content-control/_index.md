@@ -220,6 +220,6 @@ public class SdtDemo {
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 전체 작동 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/ko/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/ko/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/ko/java/)

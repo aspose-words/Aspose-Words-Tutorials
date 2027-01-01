@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Insert image into Word using Aspose.Words and learn how to hide image
   word in the document. Complete Java example with step-by-step explanation.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -213,6 +213,6 @@ public class InsertAndHideImage {
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Insert Inline Image In Word Document](/words/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Insert Floating Image In Word Document](/words/net/add-content-using-document-builder/insert-floating-image/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/net/working-with-shapes/insert-shape/)

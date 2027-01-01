@@ -279,5 +279,5 @@ Probieren Sie es mit Ihren eigenen DOCX‑Dateien aus, passen Sie die `FontSetti
 
 ## Verwandte Tutorials
 
-- [Erfassung von Schriftart‑Ersetzungswarnungen in Java mit Aspose.Words – Komplettanleitung](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Wie man LoadOptions in Aspose.Words für Java festlegt](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Erfassung von Schriftart‑Ersetzungswarnungen in Java mit Aspose.Words – Komplettanleitung](/words/de/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Wie man LoadOptions in Aspose.Words für Java festlegt](/words/de/java/document-loading-and-saving/using-load-options/)

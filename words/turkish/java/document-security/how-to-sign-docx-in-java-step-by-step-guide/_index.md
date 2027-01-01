@@ -204,6 +204,6 @@ Kodlamaktan keyif alın ve belgelerinizi manipülasyona karşı korumalı tutun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose Words Java Dijital İmza Yönetimi](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Aspose.Words for Java Kullanarak Salt Okunur Belgelerde Düzenlenebilir Aralıklar Nasıl Oluşturulur](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Aspose.Words Java ile Word Belgelerini Yükleme: Kapsamlı Rehber](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Words Java Dijital İmza Yönetimi](/words/tr/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Aspose.Words for Java Kullanarak Salt Okunur Belgelerde Düzenlenebilir Aralıklar Nasıl Oluşturulur](/words/tr/java/security-protection/editable-ranges-aspose-words-java/)
+- [Aspose.Words Java ile Word Belgelerini Yükleme: Kapsamlı Rehber](/words/tr/java/document-operations/aspose-words-java-master-word-processing/)

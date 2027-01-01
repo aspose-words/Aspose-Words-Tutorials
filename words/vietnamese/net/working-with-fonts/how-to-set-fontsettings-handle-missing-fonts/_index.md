@@ -201,4 +201,4 @@ Có câu hỏi về các trường hợp đặc biệt, chẳng hạn xử lý s
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/vi/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

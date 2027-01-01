@@ -181,6 +181,6 @@ Chạy phương thức `main` sẽ tạo ra một file có tên **GroupShapeExam
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/vi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Create rectangle shape in Word with Java – Full Guide](/words/vi/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/vi/net/working-with-shapes/add-group-shape/)

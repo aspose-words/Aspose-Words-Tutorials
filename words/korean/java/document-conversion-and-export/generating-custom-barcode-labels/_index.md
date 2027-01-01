@@ -273,4 +273,4 @@ A: Aspose 커뮤니티와 엔지니어에게 도움을 받을 수 있는 [suppor
 
 - [바코드 생성으로 Word에서 PDF 만들기 – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Aspose Words 단계별 Java 가이드로 Word를 PDF로 저장](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [Aspose Words를 사용하여 Java에서 빈 Word 문서 만들기](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Aspose Words를 사용하여 Java에서 빈 Word 문서 만들기

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: 從 DOCX 檔案建立可存取的 PDF – 轉換 Word 為 PDF、將 docx 儲存為 PDF、匯出 docx 為 PDF，並學習如何使
   PDF 可存取。
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

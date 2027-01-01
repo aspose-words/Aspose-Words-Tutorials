@@ -189,6 +189,6 @@ Kodlamaktan keyif alın, ve belgeleriniz her zaman istediğiniz yazı tipleriyle
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java için Aspose.Words’ta Yazı Tiplerini Kullanma](/words/english/java/using-document-elements/using-fonts/)
-- [Java’da Aspose.Words ile Yazı Tipi Değişim Uyarılarını Yakalama – Tam Kılavuz](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Aspose.Words’ta Yazı Tiplerini Algılamak – Uyarıları ve Ayarları Yönetme](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Java için Aspose.Words’ta Yazı Tiplerini Kullanma](/words/tr/java/using-document-elements/using-fonts/)
+- [Java’da Aspose.Words ile Yazı Tipi Değişim Uyarılarını Yakalama – Tam Kılavuz](/words/tr/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Aspose.Words’ta Yazı Tiplerini Algılamak – Uyarıları ve Ayarları Yönetme](/words/tr/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

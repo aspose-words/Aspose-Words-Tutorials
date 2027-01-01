@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Crie PDFs acessíveis em Java com código passo a passo. Aprenda a marcar
   PDFs para acessibilidade e habilitar a marcação de PDF usando PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility
@@ -223,6 +223,6 @@ Se algum desses itens estiver ausente, verifique novamente as etapas acima — e
 
 ## Tutoriais Relacionados
 
-- [Criar PDF Acessível a partir do Word – Converter para PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Criar PDF Acessível a partir de DOCX – Guia Completo](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Como salvar documento como PDF com Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Criar PDF Acessível a partir do Word – Converter para PDF/UA](/words/pt/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Criar PDF Acessível a partir de DOCX – Guia Completo](/words/pt/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Como salvar documento como PDF com Aspose.Words for Java](/words/pt/java/document-loading-and-saving/saving-documents-as-pdf/)

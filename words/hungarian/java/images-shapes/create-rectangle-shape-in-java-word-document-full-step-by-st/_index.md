@@ -248,6 +248,6 @@ Boldog kódolást!
 
 ## Kapcsolódó oktatóanyagok
 
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilderrel az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [PDF létrehozása Wordből vonalkód generálással – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilderrel az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [PDF létrehozása Wordből vonalkód generálással – Aspose.Words for Java](/words/hu/java/document-conversion-and-export/using-barcode-generation/)

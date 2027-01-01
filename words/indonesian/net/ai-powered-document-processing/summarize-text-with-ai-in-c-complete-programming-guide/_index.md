@@ -291,6 +291,6 @@ Jika Anda mengubah `options.Model` menjadi `SummarizationModel.Google`, Anda aka
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Dokumen Word - Temukan dan Ganti Teks](/words/english/net/find-and-replace-text/)
-- [Rentang Dapatkan Teks dalam Dokumen Word](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Salin Teks yang Ditandai dalam Dokumen Word](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Dokumen Word - Temukan dan Ganti Teks](/words/id/net/find-and-replace-text/)
+- [Rentang Dapatkan Teks dalam Dokumen Word](/words/id/net/programming-with-ranges/ranges-get-text/)
+- [Salin Teks yang Ditandai dalam Dokumen Word](/words/id/net/programming-with-bookmarks/copy-bookmarked-text/)

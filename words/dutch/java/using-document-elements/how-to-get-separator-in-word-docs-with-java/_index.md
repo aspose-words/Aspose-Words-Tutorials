@@ -290,6 +290,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen zoals **updating footnote n
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Word‑documenten te laden met Aspose.Words Java: Uitgebreide gids](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Hoe voetteksten te verwijderen uit Word‑documenten met Aspose.Words voor Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
+- [Hoe Word‑documenten te laden met Aspose.Words Java: Uitgebreide gids](/words/nl/java/document-operations/aspose-words-java-master-word-processing/)
+- [Hoe voetteksten te verwijderen uit Word‑documenten met Aspose.Words voor Java](/words/nl/java/document-manipulation/removing-content-from-documents/)
+- [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/nl/java/document-converting/using-document-converting/)

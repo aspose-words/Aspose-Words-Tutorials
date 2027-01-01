@@ -236,6 +236,6 @@ Nyugodtan kísérletezz – változtasd a kódolást, kapcsolgass a `PreserveTab
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [DOCX mentése TXT-ként – Word Math exportálása LaTeX-be C#-al](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Dokumentum mentése TXT-ként – Word Math exportálása LaTeX-be C#-ban](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Dokumentum mentése TXT-ként – Teljes C# útmutató a DOCX konvertálásához sima szöveggé](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [DOCX mentése TXT-ként – Word Math exportálása LaTeX-be C#-al](/words/hu/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Dokumentum mentése TXT-ként – Word Math exportálása LaTeX-be C#-ban](/words/hu/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Dokumentum mentése TXT-ként – Teljes C# útmutató a DOCX konvertálásához sima szöveggé](/words/hu/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

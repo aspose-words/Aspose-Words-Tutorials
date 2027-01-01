@@ -210,6 +210,6 @@ Hãy thoải mái thử nghiệm với cờ `export_floating_shapes_as_inline_ta
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi Word sang PDF bằng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Chuyển đổi DOCX sang PDF trong Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Cách tải HTML và lưu dưới dạng DOCX bằng Aspose.Words cho Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cách chuyển đổi Word sang PDF bằng Aspose.Words cho Java](/words/vi/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Chuyển đổi DOCX sang PDF trong Java](/words/vi/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Cách tải HTML và lưu dưới dạng DOCX bằng Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/loading-and-saving-html-documents/)

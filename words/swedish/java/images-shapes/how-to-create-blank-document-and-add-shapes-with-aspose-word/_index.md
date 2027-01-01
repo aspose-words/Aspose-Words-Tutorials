@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Skapa ett tomt dokument och infoga en rektangel, en ellips och gruppera
   flera former i C# med Aspose.Words. Lär dig hur du infogar former och hur du skapar
   en grupp.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -182,6 +182,6 @@ Redo att utforska mer? Prova att lägga till en bildform i gruppen, experimenter
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/sv/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/sv/net/working-with-shapes/insert-shape/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/sv/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

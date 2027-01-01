@@ -199,6 +199,6 @@ Siéntete libre de adaptar el script a tu flujo de trabajo, experimentar con dif
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [convertir docx a txt y exportar ecuaciones de Word como LaTeX – Guía completa](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [guardar docx como txt – Exportar Word Math a LaTeX con Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [guardar docx como txt – Guía completa para exportar ecuaciones de Word](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [convertir docx a txt y exportar ecuaciones de Word como LaTeX – Guía completa](/words/es/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [guardar docx como txt – Exportar Word Math a LaTeX con Python](/words/es/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [guardar docx como txt – Guía completa para exportar ecuaciones de Word](/words/es/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

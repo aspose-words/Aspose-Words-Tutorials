@@ -226,6 +226,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرات مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تمكين وضع الاسترداد لاستعادة مستند Word تالف](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
-- [كيفية استعادة ملفات DOCX في Python – تحميل المستند مع الاسترداد باستخدام Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
-- [استعادة DOCX تالف وتحويله إلى PDF باستخدام Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [تمكين وضع الاسترداد لاستعادة مستند Word تالف](/words/ar/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
+- [كيفية استعادة ملفات DOCX في Python – تحميل المستند مع الاسترداد باستخدام Aspose.Words](/words/ar/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
+- [استعادة DOCX تالف وتحويله إلى PDF باستخدام Aspose.Words (Python)](/words/ar/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

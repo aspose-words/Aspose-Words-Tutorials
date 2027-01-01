@@ -212,6 +212,6 @@ for file in pathlib.Path("batch_input").glob("*.docx"):
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to convert docx to txt in Python with Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [How to convert docx to txt in Python with Aspose.Words](/words/th/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/th/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/th/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

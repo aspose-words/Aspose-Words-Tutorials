@@ -217,5 +217,5 @@ Stąd
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/)
-- [Dokument Word – Jak usunąć zawartość](/words/english/net/remove-content/)
+- [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/pl/net/add-content-using-document-builder/)
+- [Dokument Word – Jak usunąć zawartość](/words/pl/net/remove-content/)

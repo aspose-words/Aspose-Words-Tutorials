@@ -270,5 +270,5 @@ A: Yes, Aspose.Words preserves fonts, tables, headers/footers, and custom styles
 ## 関連チュートリアル
 
 - [アクセシブル PDF をステップバイステップで作成し、Word を変換する方法](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Docx を PDF にエクスポートする完全ガイド – アクセシブル PDF の作成](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Docx を PDF にエクスポートする完全ガイド – アクセシブル PDF の作成
 - [Aspose Java で Word からアクセシブル PDF を生成する](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

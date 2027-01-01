@@ -245,6 +245,6 @@ Aspose.Words는 도형당 하나의 그림자만 지원합니다. 여러 그림�
 
 ## 관련 튜토리얼
 
-- [Word 문서 Java 만들기 – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드 생성 및 내용 추가 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Word에서 바코드 생성으로 PDF 만들기 – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
+- [Word 문서 Java 만들기 – 그림자 효과가 있는 사각형 도형 추가](/words/ko/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드 생성 및 내용 추가 방법](/words/ko/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Word에서 바코드 생성으로 PDF 만들기 – Aspose.Words for Java](/words/ko/java/document-conversion-and-export/using-barcode-generation/)

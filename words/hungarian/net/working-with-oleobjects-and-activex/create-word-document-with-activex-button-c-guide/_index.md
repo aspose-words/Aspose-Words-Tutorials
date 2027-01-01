@@ -251,6 +251,6 @@ Nyugodtan kísérletezz, és ha elakadsz, hagyj egy megjegyzést alul. Boldog k�
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum létrehozása Aspose.Words for .NET használatával](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Csoport alakzat létrehozása Word dokumentumban Aspose.Words for .NET segítségével](/words/english/net/working-with-shapes/add-group-shape/)
-- [Beágyazott kép beszúrása Word dokumentumba Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Word dokumentum létrehozása Aspose.Words for .NET használatával](/words/hu/net/add-content-using-document-builder/insert-paragraph/)
+- [Csoport alakzat létrehozása Word dokumentumban Aspose.Words for .NET segítségével](/words/hu/net/working-with-shapes/add-group-shape/)
+- [Beágyazott kép beszúrása Word dokumentumba Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/insert-inline-image/)

@@ -261,6 +261,6 @@ Apache POI は古いバイナリ形式に対して独自の charset 検出を行
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words を使用した Java での UTF-8 エンコーディングによる RTF テキスト変換方法](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words for Java のオプション設定方法 – 完全ガイド](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Aspose.Words LoadOptions を使用した破損した DOCX Word ドキュメントの復元 – Java ガイド](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [Aspose.Words を使用した Java での UTF-8 エンコーディングによる RTF テキスト変換方法](/words/ja/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words for Java のオプション設定方法 – 完全ガイド](/words/ja/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Aspose.Words LoadOptions を使用した破損した DOCX Word ドキュメントの復元 – Java ガイド](/words/ja/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

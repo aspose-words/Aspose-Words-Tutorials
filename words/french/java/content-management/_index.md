@@ -172,5 +172,5 @@ R : Une licence temporaire suffit pour l’évaluation, mais une licence comme
 ## Tutoriels associés
 
 - [Niveaux de contour de signets PDF Aspose Words Java](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Créer un document Word vierge en Java avec Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Créer un document Word vierge en Java avec Aspose Words
 - [extraire les hyperliens Word Java – Maîtriser la gestion des hyperliens avec Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

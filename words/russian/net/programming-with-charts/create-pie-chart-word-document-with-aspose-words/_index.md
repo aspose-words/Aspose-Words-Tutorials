@@ -227,6 +227,6 @@ namespace PieChartWordDemo
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Вставка столбчатой диаграммы в Word с помощью Aspose.Words для .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Вставка областной диаграммы в документ Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Создание точечной диаграммы Word с использованием Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Вставка столбчатой диаграммы в Word с помощью Aspose.Words для .NET](/words/ru/net/working-with-charts/insert-column-chart/)
+- [Вставка областной диаграммы в документ Word | Aspose.Words for .NET](/words/ru/net/working-with-charts/insert-area-chart/)
+- [Создание точечной диаграммы Word с использованием Aspose.Words for .NET](/words/ru/net/working-with-charts/insert-scatter-chart/)

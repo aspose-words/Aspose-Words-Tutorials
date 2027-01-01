@@ -191,6 +191,6 @@ Farklı veri setleri, açı değerleri ve grafik stilleriyle denemeler yapmaktan
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [How to create column chart using Aspose.Words for Java](/words/tr/java/document-conversion-and-export/using-charts/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/tr/java/document-converting/using-document-converting/)

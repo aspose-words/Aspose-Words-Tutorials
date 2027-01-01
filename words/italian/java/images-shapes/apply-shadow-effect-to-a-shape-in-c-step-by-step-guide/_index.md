@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Applica l'effetto ombra a una forma in C# con Aspose.Words. Scopri come
   aggiungere l'ombra a una forma, modificare la trasparenza dell'ombra e impostare
   rapidamente il colore dell'ombra.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

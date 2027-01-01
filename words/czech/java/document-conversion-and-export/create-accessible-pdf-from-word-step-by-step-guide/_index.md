@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Vytvořte přístupný PDF z DOCX souboru – převod Wordu na PDF, uložení
   docx jako PDF, export docx do PDF a naučte se, jak učinit PDF přístupným.
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

@@ -228,6 +228,6 @@ public class DocxToMarkdown {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [แปลง docx เป็น markdown – คำแนะนำ C# ทีละขั้นตอน](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [แปลง Word เป็น Markdown – คู่มือครบถ้วนพร้อมการดึงภาพ](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [บันทึกภาพ Word – แปลง Word เป็น Markdown ด้วย Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [แปลง docx เป็น markdown – คำแนะนำ C# ทีละขั้นตอน](/words/th/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [แปลง Word เป็น Markdown – คู่มือครบถ้วนพร้อมการดึงภาพ](/words/th/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [บันทึกภาพ Word – แปลง Word เป็น Markdown ด้วย Aspose](/words/th/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

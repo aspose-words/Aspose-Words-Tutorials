@@ -243,5 +243,5 @@ Sentiti libero di sperimentare con diverse funzionalità Markdown e condividi i 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Convertire file Docx in Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Convertire docx in markdown – Esportare equazioni matematiche in LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Convertire file Docx in Markdown](/words/it/net/basic-conversions/docx-to-markdown/)
+- [Convertire docx in markdown – Esportare equazioni matematiche in LaTeX con Aspose.Words](/words/it/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

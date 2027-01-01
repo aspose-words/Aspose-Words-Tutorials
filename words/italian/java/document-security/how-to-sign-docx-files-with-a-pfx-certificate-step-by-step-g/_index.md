@@ -243,6 +243,6 @@ Successivamente, esplora argomenti correlati come **firmare PDF con un certifica
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Sign Document](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/it/net/programming-with-digital-signatures/sign-document/)
+- [Sign Document](/words/it/net/programming-with-digital-signatures/sign-document/)
+- [Sign Document](/words/it/net/programming-with-digital-signatures/sign-document/)

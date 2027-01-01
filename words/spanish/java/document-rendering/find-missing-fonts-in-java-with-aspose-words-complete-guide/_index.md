@@ -190,6 +190,6 @@ Siéntete libre de experimentar con diferentes tipos de documentos y familias ti
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos de implementación en tus propios proyectos.
 
-- [Using Fonts in Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Using Fonts in Aspose.Words for Java](/words/es/java/using-document-elements/using-fonts/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/es/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/es/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

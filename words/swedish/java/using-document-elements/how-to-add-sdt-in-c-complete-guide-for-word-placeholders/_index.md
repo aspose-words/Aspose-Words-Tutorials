@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Hur man snabbt lägger till SDT med Aspose.Words. Lär dig att skapa en
   ordplatshållare och infoga en enkeltextkontroll i en .docx‑fil.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ Lycka till med kodandet, och känn dig fri att experimentera med olika SDT‑typ
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Hur man skapar redigerbara områden i skrivskyddade dokument med Aspose.Words för Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Lägg till bokmärken i Word med Aspose.Words för Java – Infoga, uppdatera, ta bort](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hur man skapar redigerbara områden i skrivskyddade dokument med Aspose.Words för Java](/words/sv/java/security-protection/editable-ranges-aspose-words-java/)
+- [Lägg till bokmärken i Word med Aspose.Words för Java – Infoga, uppdatera, ta bort](/words/sv/java/content-management/aspose-words-java-manage-bookmarks/)

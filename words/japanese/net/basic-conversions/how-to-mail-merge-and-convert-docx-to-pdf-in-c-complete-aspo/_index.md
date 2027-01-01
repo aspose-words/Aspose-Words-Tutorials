@@ -282,6 +282,6 @@ Aspose.Words.LowCode を使った **メールマージ** の方法、最もシ�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Mail Merge in Java with Custom Data Using Aspose.Words: A Comprehensive Guide](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
-- [Master Mail Merge with HTML & Images using Aspose.Words for Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
+- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/ja/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Mail Merge in Java with Custom Data Using Aspose.Words: A Comprehensive Guide](/words/ja/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
+- [Master Mail Merge with HTML & Images using Aspose.Words for Java](/words/ja/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)

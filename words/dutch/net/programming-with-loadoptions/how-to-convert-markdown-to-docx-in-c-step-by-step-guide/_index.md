@@ -207,6 +207,6 @@ Voel je vrij om met de code te experimenteren, deze aan te passen aan de archite
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Document opslaan als DOCX – Markdown naar Word converteren met Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Hoe docx naar markdown te converteren met Aspose.Words voor Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-- [Hoe Word op te slaan als PDF en DOCX naar Markdown te converteren](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Document opslaan als DOCX – Markdown naar Word converteren met Java](/words/nl/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Hoe docx naar markdown te converteren met Aspose.Words voor Java](/words/nl/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Hoe Word op te slaan als PDF en DOCX naar Markdown te converteren](/words/nl/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

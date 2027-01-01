@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: 学习如何将 docx 保存为纯文本、将 docx 转换为 txt，并将数学公式导出为 LaTeX。包括逐步的 C# 代码，用于从 docx
   中提取文本。
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

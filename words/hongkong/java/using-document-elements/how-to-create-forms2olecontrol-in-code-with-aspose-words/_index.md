@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: 學習如何使用 Aspose.Words DocumentBuilder 在程式碼中建立 forms2olecontrol。此一步一步的指南涵蓋
   ActiveX 命令按鈕插入、setOleClassName 的使用以及尺寸設定。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -266,6 +266,6 @@ namespace Forms2OleControlDemo
 
 以下教學與本指南示範的技巧密切相關，能進一步擴充您的 API 應用與實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中掌握更多功能。
 
-- [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [在 Word 文件中使用 Aspose.Words for .NET 建立群組圖形](/words/english/net/working-with-shapes/add-group-shape/)
-- [使用 Aspose.Words 在 Word 中建立矩形圖形 – 步驟說明指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並加入內容](/words/zh-hant/java/document-manipulation/adding-content-using-documentbuilder/)
+- [在 Word 文件中使用 Aspose.Words for .NET 建立群組圖形](/words/zh-hant/net/working-with-shapes/add-group-shape/)
+- [使用 Aspose.Words 在 Word 中建立矩形圖形 – 步驟說明指南](/words/zh-hant/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

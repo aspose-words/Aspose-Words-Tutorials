@@ -199,6 +199,6 @@ Innen további jelzőket fedezhet fel, például a `setImportTables`-t, kombiná
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Markdown aláhúzás betöltése Java‑ban – teljes programozási útmutató](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
-- [Hogyan töltsön be Markdown‑t Java‑ban – Teljes útmutató](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-- [Hogyan olvasson és töltsön be egy Markdown fájlt Java‑ban az Aspose.Words segítségével](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Markdown aláhúzás betöltése Java‑ban – teljes programozási útmutató](/words/hu/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
+- [Hogyan töltsön be Markdown‑t Java‑ban – Teljes útmutató](/words/hu/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Hogyan olvasson és töltsön be egy Markdown fájlt Java‑ban az Aspose.Words segítségével](/words/hu/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)

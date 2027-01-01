@@ -243,6 +243,6 @@ N’hésitez pas à expérimenter avec les paramètres optionnels, à intégrer 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer Word au format Markdown – Guide complet pour convertir DOCX en Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [Enregistrer Word au format Markdown – Exporter les mathématiques vers LaTeX avec Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [Enregistrer docx au format Markdown – Exporter les équations Word vers LaTeX avec Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [Enregistrer Word au format Markdown – Guide complet pour convertir DOCX en Markdown](/words/fr/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [Enregistrer Word au format Markdown – Exporter les mathématiques vers LaTeX avec Java](/words/fr/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [Enregistrer docx au format Markdown – Exporter les équations Word vers LaTeX avec Aspose.Words](/words/fr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

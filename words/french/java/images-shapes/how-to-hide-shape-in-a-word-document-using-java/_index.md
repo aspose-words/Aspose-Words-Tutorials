@@ -214,6 +214,6 @@ Explorer ces extensions renforcera votre maîtrise de l’automatisation des doc
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer une forme rectangulaire dans Word avec Java – Guide complet](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Ajouter une ombre à une forme dans Word – Guide complet Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d’ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Créer une forme rectangulaire dans Word avec Java – Guide complet](/words/fr/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- Ajouter une ombre à une forme dans Word – Guide complet Aspose.Words
+- [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d’ombre](/words/fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

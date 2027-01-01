@@ -230,6 +230,6 @@ A continuación, explora temas relacionados como **leer markdown con imágenes**
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo cargar documento markdown en Java con opciones de importación personalizadas](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [Cómo leer y cargar un archivo Markdown en Java con Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Cómo cargar Markdown en Java – Guía completa](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Cómo cargar documento markdown en Java con opciones de importación personalizadas](/words/es/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [Cómo leer y cargar un archivo Markdown en Java con Aspose.Words](/words/es/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Cómo cargar Markdown en Java – Guía completa](/words/es/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

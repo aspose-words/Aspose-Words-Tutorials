@@ -239,6 +239,6 @@ Nous avons couvert tout ce qu’il faut pour **créer une grille PNG** à partir
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches alternatives dans vos propres projets.
 
-- [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-- [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
+- [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/fr/java/document-converting/converting-documents-images/)
+- [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/fr/java/document-converting/converting-documents-images/)
+- [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/fr/java/document-converting/converting-documents-images/)

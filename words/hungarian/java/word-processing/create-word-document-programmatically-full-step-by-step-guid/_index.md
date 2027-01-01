@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Word dokumentum létrehozása programozottan C#-ban. Tanulja meg, hogyan
   hozhat létre tartalomvezérlőket, és mentse el a dokumentum fájlútvonalát percek
   alatt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,6 +249,6 @@ Van valami saját megoldásod, amit meg szeretnél osztani? Írj egy megjegyzés
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Új Word dokumentum létrehozása](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Word dokumentum létrehozása táblázattal az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/build-table/)
-- [Word dokumentum létrehozása tartalomjegyzékkel .NET‑ben](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Új Word dokumentum létrehozása](/words/hu/net/add-content-using-documentbuilder/create-new-document/)
+- [Word dokumentum létrehozása táblázattal az Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/build-table/)
+- [Word dokumentum létrehozása tartalomjegyzékkel .NET‑ben](/words/hu/net/add-content-using-document-builder/insert-table-contents/)

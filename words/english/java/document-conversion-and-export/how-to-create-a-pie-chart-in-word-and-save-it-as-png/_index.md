@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Learn how to create a pie chart in Word, add data series, and save the
   chart as PNG using Java. Follow the step‑by‑step guide for quick results.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -183,6 +183,6 @@ public class PieChartGenerator {
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/java/document-conversion-and-export/using-charts/)
+- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/net/working-with-charts/insert-scatter-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/net/working-with-charts/insert-column-chart/)

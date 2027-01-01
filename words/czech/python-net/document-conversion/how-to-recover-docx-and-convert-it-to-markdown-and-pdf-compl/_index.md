@@ -220,4 +220,4 @@ Pokud se PDF otevře bez chyb a Markdown se vykreslí správně, úspěšně jst
 
 ## Co se naučíte dál?
 
-- [Uložit docx jako pdf s Aspose.Words – kompletní C# průvodce](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Uložit docx jako pdf s Aspose.Words – kompletní C# průvodce](/words/cs/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

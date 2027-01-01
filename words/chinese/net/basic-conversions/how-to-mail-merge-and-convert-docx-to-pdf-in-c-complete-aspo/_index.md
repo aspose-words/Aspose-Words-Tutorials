@@ -282,6 +282,6 @@ PDF generated at: C:\Docs\final.pdf
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 的其他功能，并探索在项目中实现的替代方案。每篇资源都包含完整可运行的代码示例和逐步说明。
 
-- [使用 Aspose.Words 将 docx 保存为 pdf – 完整 C# 指南](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [使用 Aspose.Words 在 Java 中进行自定义数据邮件合并 – 综合指南](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
-- [使用 Aspose.Words for Java 实现 HTML 与图像的邮件合并](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
+- [使用 Aspose.Words 将 docx 保存为 pdf – 完整 C# 指南](/words/zh/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [使用 Aspose.Words 在 Java 中进行自定义数据邮件合并 – 综合指南](/words/zh/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
+- [使用 Aspose.Words for Java 实现 HTML 与图像的邮件合并](/words/zh/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)

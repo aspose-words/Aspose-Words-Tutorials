@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Create a blank Word document, add a rectangle shape, and hide the shape
   in Word using Aspose.Words. Step‑by‑step code for .NET developers.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

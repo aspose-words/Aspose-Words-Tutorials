@@ -299,6 +299,6 @@ aw.License().set_license("Aspose.Words.lic")
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Python에서 Aspose.Words Markdown 로드 옵션 마스터하기 – 문서 처리 향상](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Python에서 Aspose.Words로 문서 변수 관리하기: 완전 가이드](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [문서 자동화의 힘 풀기: Python에서 Aspose.Words로 안전하고 규정 준수 DOCX 파일 만들기](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Python에서 Aspose.Words Markdown 로드 옵션 마스터하기 – 문서 처리 향상](/words/ko/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Python에서 Aspose.Words로 문서 변수 관리하기: 완전 가이드](/words/ko/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [문서 자동화의 힘 풀기: Python에서 Aspose.Words로 안전하고 규정 준수 DOCX 파일 만들기](/words/ko/python-net/security-protection/aspose-words-python-docx-security/)

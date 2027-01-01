@@ -229,6 +229,6 @@ Bây giờ bạn đã biết cách **chuyển đổi docx sang markdown** và **
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi docx sang markdown – Hướng dẫn từng bước C#](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [Chuyển đổi Word sang Markdown – Hướng dẫn đầy đủ với trích xuất hình ảnh](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [Lưu hình ảnh Word – Chuyển đổi Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Chuyển đổi docx sang markdown – Hướng dẫn từng bước C#](/words/vi/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Chuyển đổi Word sang Markdown – Hướng dẫn đầy đủ với trích xuất hình ảnh](/words/vi/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [Lưu hình ảnh Word – Chuyển đổi Word sang Markdown với Aspose](/words/vi/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

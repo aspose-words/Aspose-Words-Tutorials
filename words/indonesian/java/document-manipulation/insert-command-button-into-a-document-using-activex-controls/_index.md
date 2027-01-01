@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Masukkan tombol perintah ke dalam dokumen dengan ActiveX. Pelajari cara
   menambahkan tombol interaktif, mengatur teks tombol, dan menambahkan kontrol ActiveX
   dalam beberapa langkah.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -189,6 +189,6 @@ Selamat coding, dan silakan bagikan variasi Anda di komentar!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyisipkan Tombol ActiveX di Word – Mengatur Caption Tombol](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [Cara mengatur posisi tombol dalam dokumen Word dengan Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Buat dokumen Word kosong dan tambahkan tombol ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Cara Menyisipkan Tombol ActiveX di Word – Mengatur Caption Tombol](/words/id/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Cara mengatur posisi tombol dalam dokumen Word dengan Java](/words/id/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Buat dokumen Word kosong dan tambahkan tombol ActiveX (Java)](/words/id/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

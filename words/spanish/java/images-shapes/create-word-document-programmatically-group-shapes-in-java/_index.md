@@ -181,6 +181,6 @@ Ejecutar el método `main` genera un archivo llamado **GroupShapeExample.docx**.
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear documento Word Java – Añadir forma de rectángulo con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Crear forma de rectángulo en Word con Java – Guía completa](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Crear Group Shape en documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Crear documento Word Java – Añadir forma de rectángulo con efecto de sombra](/words/es/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Crear forma de rectángulo en Word con Java – Guía completa](/words/es/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Crear Group Shape en documento Word usando Aspose.Words para .NET](/words/es/net/working-with-shapes/add-group-shape/)

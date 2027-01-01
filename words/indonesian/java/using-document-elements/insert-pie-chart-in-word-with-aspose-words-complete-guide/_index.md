@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Masukkan diagram lingkaran ke dalam dokumen Word menggunakan Aspose.Words.
   Pelajari cara menambahkan diagram, memisahkan irisan, dan menampilkan persentase
   dalam beberapa langkah saja.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -224,6 +224,6 @@ Selamat coding, dan semoga dokumen Anda selalu sejelas potongan pai yang sempurn
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menyisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Menyisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Membuat Diagram Scatter di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Menyisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-column-chart/)
+- [Menyisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-area-chart/)
+- [Membuat Diagram Scatter di Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-scatter-chart/)

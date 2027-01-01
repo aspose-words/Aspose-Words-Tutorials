@@ -292,6 +292,6 @@ Successivamente, considera di approfondire argomenti correlati come **aggiornare
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi nei tuoi progetti.
 
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/it/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to remove footers from Word documents using Aspose.Words for Java](/words/it/java/document-manipulation/removing-content-from-documents/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/it/java/document-converting/using-document-converting/)

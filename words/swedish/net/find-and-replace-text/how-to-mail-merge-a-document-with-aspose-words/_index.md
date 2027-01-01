@@ -250,6 +250,6 @@ Känn dig fri att anpassa exemplet till dina egna mallar, datamodeller och mapps
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ersätter platshållare i docx‑filer med Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [Hur man mail merge‑ar och konverterar DOCX till PDF i C# – Komplett Aspose‑guide](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Hur man slår ihop flera DOCX‑filer med Aspose.Words för Java](/words/english/java/document-merging/using-document-merging/)
+- [Hur man ersätter platshållare i docx‑filer med Aspose.Words](/words/sv/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [Hur man mail merge‑ar och konverterar DOCX till PDF i C# – Komplett Aspose‑guide](/words/sv/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Hur man slår ihop flera DOCX‑filer med Aspose.Words för Java](/words/sv/java/document-merging/using-document-merging/)

@@ -189,6 +189,6 @@ Nyní víte, jak **uložit Markdown jako DOCX** pomocí Javy, a také jste vidě
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Převod docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Převod DOCX na Markdown s exportem matematiky – Kompletní Java průvodce](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [Uložení docx jako markdown s Aspose.Words – Kompletní průvodce](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
+- [Převod docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/cs/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Převod DOCX na Markdown s exportem matematiky – Kompletní Java průvodce](/words/cs/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [Uložení docx jako markdown s Aspose.Words – Kompletní průvodce](/words/cs/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)

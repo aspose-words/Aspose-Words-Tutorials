@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: C# kullanarak Word’de şekilleri nasıl gruplayacağınızı öğrenin. Bu kılavuz,
   dikdörtgen şekli eklemeyi, birden fazla şekli gruplamayı ve programlı olarak boş
   bir Word dosyası oluşturmayı gösterir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -358,5 +358,5 @@ The following tutorials cover closely related topics that build on the technique
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for .NET kullanarak Word Belgesinde Grup Şekli Oluştur](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words for .NET kullanarak Word Belgelerine Şekil Ekle](/words/english/net/working-with-shapes/insert-shape/)
+- [Aspose.Words for .NET kullanarak Word Belgesinde Grup Şekli Oluştur](/words/tr/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET kullanarak Word Belgelerine Şekil Ekle](/words/tr/net/working-with-shapes/insert-shape/)

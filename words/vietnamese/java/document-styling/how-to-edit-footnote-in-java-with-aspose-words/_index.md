@@ -210,6 +210,6 @@ Mỗi phần mở rộng này dựa trên cùng một API mà bạn đã dùng �
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Đặt Vị Trí Chú Thích và Ghi Chú Cuối](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Cách Đặt LoadOptions trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Đặt Vị Trí Chú Thích và Ghi Chú Cuối](/words/vi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cách Đặt LoadOptions trong Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/using-load-options/)

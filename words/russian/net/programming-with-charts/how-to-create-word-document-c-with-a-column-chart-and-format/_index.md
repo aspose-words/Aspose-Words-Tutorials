@@ -201,6 +201,6 @@ label.Font.Color = System.Drawing.Color.DarkBlue;
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Вставить столбчатую диаграмму в Word с помощью Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Вставить простую столбчатую диаграмму в Word с помощью Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Вставить диаграмму областей в документ Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Вставить столбчатую диаграмму в Word с помощью Aspose.Words for .NET](/words/ru/net/working-with-charts/insert-column-chart/)
+- [Вставить простую столбчатую диаграмму в Word с помощью Aspose.Words for .NET](/words/ru/net/working-with-charts/insert-simple-column-chart/)
+- [Вставить диаграмму областей в документ Word | Aspose.Words for .NET](/words/ru/net/working-with-charts/insert-area-chart/)

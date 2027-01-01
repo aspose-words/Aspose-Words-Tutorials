@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 了解如何在 Aspose.Words for C# 中设置形状的隐藏属性。本指南展示了插入图像并隐藏形状，使其在用户界面或打印输出中永不出现。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -188,6 +188,6 @@ Console.WriteLine($"Shape hidden? {isHidden}");
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/zh/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/zh/net/working-with-shapes/add-group-shape/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/zh/net/add-content-using-document-builder/insert-inline-image/)

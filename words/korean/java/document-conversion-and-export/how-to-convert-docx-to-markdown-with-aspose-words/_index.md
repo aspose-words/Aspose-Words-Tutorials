@@ -228,6 +228,6 @@ You now know how to **docx를 markdown으로 변환** and **export word tables a
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [docx를 markdown으로 변환 – 단계별 C# 가이드](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [Word를 Markdown으로 변환 – 이미지 추출 포함 전체 가이드](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [Word 이미지 저장 – Aspose를 사용한 Word를 Markdown으로 변환](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [docx를 markdown으로 변환 – 단계별 C# 가이드](/words/ko/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Word를 Markdown으로 변환 – 이미지 추출 포함 전체 가이드](/words/ko/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [Word 이미지 저장 – Aspose를 사용한 Word를 Markdown으로 변환](/words/ko/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

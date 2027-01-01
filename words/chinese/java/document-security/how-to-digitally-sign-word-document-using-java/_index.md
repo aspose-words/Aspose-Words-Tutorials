@@ -260,6 +260,6 @@ public class WordSigner {
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [检测 Word 文档上的数字签名](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [访问并验证 Word 文档中的签名](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [对 Word 文档中的现有签名行进行签名](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [检测 Word 文档上的数字签名](/words/zh/net/programming-with-fileformat/detect-document-signatures/)
+- [访问并验证 Word 文档中的签名](/words/zh/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [对 Word 文档中的现有签名行进行签名](/words/zh/net/programming-with-digital-signatures/signing-existing-signature-line/)

@@ -182,6 +182,6 @@ Miłego wykreślania!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć wykres pierścieniowy w dokumencie Word przy użyciu Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Zapisz dokument Word po edycji wykresu pierścieniowego w Javie](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Wstaw wykres kołowy w Javie – Wybuch, Obrót i podświetlenie kawałków](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Jak utworzyć wykres pierścieniowy w dokumencie Word przy użyciu Java](/words/pl/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Zapisz dokument Word po edycji wykresu pierścieniowego w Javie](/words/pl/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Wstaw wykres kołowy w Javie – Wybuch, Obrót i podświetlenie kawałków](/words/pl/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

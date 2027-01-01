@@ -229,6 +229,6 @@ class Program
 
 以下教學涵蓋與本指南緊密相關的主題，並以此技術為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.Words 將 Word 儲存為 PDF – 完整 C# 教學](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [在 PDF 文件中嵌入子集字型](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [在 PDF 文件中嵌入全部字型](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [使用 Aspose.Words 將 Word 儲存為 PDF – 完整 C# 教學](/words/zh-hant/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [在 PDF 文件中嵌入子集字型](/words/zh-hant/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [在 PDF 文件中嵌入全部字型](/words/zh-hant/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

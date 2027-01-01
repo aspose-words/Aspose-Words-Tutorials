@@ -184,6 +184,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Python का उपयोग करके Word दस्तावेज़ में rectangle shape कैसे बनाएं](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [Python में Shape पर Shadow जोड़ें – पूर्ण Aspose.Words ट्यूटोरियल](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [खाली Word दस्तावेज़ बनाएं और Shape पर Shadow जोड़ें – पूर्ण Python गाइड](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Python का उपयोग करके Word दस्तावेज़ में rectangle shape कैसे बनाएं](/words/hi/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [Python में Shape पर Shadow जोड़ें – पूर्ण Aspose.Words ट्यूटोरियल](/words/hi/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [खाली Word दस्तावेज़ बनाएं और Shape पर Shadow जोड़ें – पूर्ण Python गाइड](/words/hi/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

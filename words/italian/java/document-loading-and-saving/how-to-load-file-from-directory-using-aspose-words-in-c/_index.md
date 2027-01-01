@@ -254,6 +254,6 @@ L'esecuzione del programma dimostra come **caricare un file da una directory**, 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [recuperare docx danneggiato con Aspose.Words – impostare modalità di recupero e opzioni di caricamento](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [Come caricare documenti RTF configurando le opzioni di caricamento RTF in Aspose.Words per Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Padroneggiare le opzioni di caricamento Markdown con Aspose.Words per Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [recuperare docx danneggiato con Aspose.Words – impostare modalità di recupero e opzioni di caricamento](/words/it/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Come caricare documenti RTF configurando le opzioni di caricamento RTF in Aspose.Words per Java](/words/it/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Padroneggiare le opzioni di caricamento Markdown con Aspose.Words per Java](/words/it/java/document-operations/master-markdown-load-options-aspose-words-java/)

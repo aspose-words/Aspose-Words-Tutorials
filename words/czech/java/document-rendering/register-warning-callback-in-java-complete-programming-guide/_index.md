@@ -231,5 +231,5 @@ Jste připraveni na další krok? Zkuste přidat složku s fonty, experimentujte
 
 ## Související tutoriály
 
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/cs/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Warning Callback In Word Document](/words/cs/net/programming-with-loadoptions/warning-callback/)

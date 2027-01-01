@@ -246,6 +246,6 @@ Das Ausführen des Programms zeigt, wie man **load file from directory**, **set 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [beschädigtes docx mit Aspose.Words wiederherstellen – Wiederherstellungsmodus und LoadOptions festlegen](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [Wie man RTF‑Dokumente mit Konfiguration von RTF‑Load‑Options in Aspose.Words für Java lädt](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Markdown‑Load‑Options meistern mit Aspose.Words für Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [beschädigtes docx mit Aspose.Words wiederherstellen – Wiederherstellungsmodus und LoadOptions festlegen](/words/de/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Wie man RTF‑Dokumente mit Konfiguration von RTF‑Load‑Options in Aspose.Words für Java lädt](/words/de/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Markdown‑Load‑Options meistern mit Aspose.Words für Java](/words/de/java/document-operations/master-markdown-load-options-aspose-words-java/)

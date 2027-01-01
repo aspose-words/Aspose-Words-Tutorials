@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Aspose.Words का उपयोग करके Python में Word को PDF के रूप में सहेजें।
   पूर्ण कोड उदाहरणों और विकल्पों के साथ docx को PDF में कैसे बदलें, सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -196,6 +196,6 @@ def convert():
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Save Word as PDF with Aspose Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/hi/java/document-converting/using-document-converting/)
+- [Save Word as PDF with Aspose Words – Complete C# Guide](/words/hi/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save PDF To Word Format (Docx)](/words/hi/net/basic-conversions/pdf-to-docx/)

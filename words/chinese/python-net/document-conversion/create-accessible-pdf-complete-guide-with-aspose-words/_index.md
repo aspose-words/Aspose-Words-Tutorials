@@ -177,6 +177,6 @@ doc.save("YOUR_DIRECTORY/accessible.pdf", pdf_opts)
 
 以下教程与本指南的技术紧密相关，帮助你进一步掌握 API 功能并探索在项目中的不同实现方式。每篇资源都包含完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.Words for Python 优化 PDF 书签](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [创建可访问 PDF – PDF/UA 合规性逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [从 Word 创建可访问 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [使用 Aspose.Words for Python 优化 PDF 书签](/words/zh/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [创建可访问 PDF – PDF/UA 合规性逐步指南](/words/zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [从 Word 创建可访问 PDF – 完整指南](/words/zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

@@ -219,6 +219,6 @@ public class FontSubstitutionDiagnostics {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [การใช้ฟอนต์ใน Aspose.Words สำหรับ Java](/words/english/java/using-document-elements/using-fonts/)
-- [ปรับแต่งสีธีมและฟอนต์ใน Aspose.Words Java: คู่มือฉบับสมบูรณ์](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [วิธีสร้างเอกสาร PDF ด้วย Aspose.Words สำหรับ Java | Document Processing API](/words/english/java/)
+- [การใช้ฟอนต์ใน Aspose.Words สำหรับ Java](/words/th/java/using-document-elements/using-fonts/)
+- [ปรับแต่งสีธีมและฟอนต์ใน Aspose.Words Java: คู่มือฉบับสมบูรณ์](/words/th/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [วิธีสร้างเอกสาร PDF ด้วย Aspose.Words สำหรับ Java | Document Processing API](/words/th/java/)

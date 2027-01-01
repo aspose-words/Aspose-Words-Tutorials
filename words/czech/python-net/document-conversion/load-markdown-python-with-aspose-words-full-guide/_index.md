@@ -203,5 +203,5 @@ Odtud můžete zkoumat další témata, jako je **convert markdown to docx** ve 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Ovládněte možnosti načítání Markdown v Aspose.Words v Pythonu pro pokročilé zpracování dokumentů](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Jak exportovat LaTeX z Wordu: Převést DOCX na Markdown a uložit jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Ovládněte možnosti načítání Markdown v Aspose.Words v Pythonu pro pokročilé zpracování dokumentů](/words/cs/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Jak exportovat LaTeX z Wordu: Převést DOCX na Markdown a uložit jako PDF](/words/cs/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

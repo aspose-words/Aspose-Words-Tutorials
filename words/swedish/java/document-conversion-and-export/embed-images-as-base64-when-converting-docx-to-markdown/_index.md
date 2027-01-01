@@ -198,6 +198,6 @@ Lycka till med kodandet, och njut av dina rena, självständiga Markdown‑filer
 
 ## Relaterade handledningar
 
-- [Hur man bäddar in bilder i Markdown när man konverterar DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Spara bilder från Word – Aspose.Words för Java‑guide](/words/english/java/document-loading-and-saving/)
+- [Hur man bäddar in bilder i Markdown när man konverterar DOCX](/words/sv/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/sv/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Spara bilder från Word – Aspose.Words för Java‑guide](/words/sv/java/document-loading-and-saving/)

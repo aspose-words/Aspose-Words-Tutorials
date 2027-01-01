@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Hogyan adjunk hozzá árnyékot C#-ban egyszerű kódrészlettel. Tanulja meg,
   hogyan állíthatja be az árnyék távolságát, testreszabhatja a színt, és mélységet
   adhat a grafikáihoz.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

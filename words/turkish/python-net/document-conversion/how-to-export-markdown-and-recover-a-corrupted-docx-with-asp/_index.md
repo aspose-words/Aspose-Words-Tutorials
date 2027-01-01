@@ -275,6 +275,6 @@ Farklı gölge ayarları, sayfa kenar boşlukları veya Markdown çıktısı iç
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [DOCX'i Kurtarma, Markdown ve PDF/UA'ya Dışa Aktarma – Tam Java Kılavuzu](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
-- [Aspose.Words for Python kullanarak bir DOCX'ten markdown dışa aktarma](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Word'ü PDF olarak kaydetme ve DOCX'i Markdown'a dönüştürme](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [DOCX'i Kurtarma, Markdown ve PDF/UA'ya Dışa Aktarma – Tam Java Kılavuzu](/words/tr/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
+- [Aspose.Words for Python kullanarak bir DOCX'ten markdown dışa aktarma](/words/tr/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Word'ü PDF olarak kaydetme ve DOCX'i Markdown'a dönüştürme](/words/tr/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

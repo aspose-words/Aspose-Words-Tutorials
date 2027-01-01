@@ -249,6 +249,6 @@ Uruchomienie skryptu generuje trzy pliki:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyeksportować LaTeX z Word: konwertuj DOCX do Markdown i zapisz jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Jak zapisać dokument jako PDF przy użyciu Aspose.Words dla Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Zapisz docx jako PDF przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Jak wyeksportować LaTeX z Word: konwertuj DOCX do Markdown i zapisz jako PDF](/words/pl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Jak zapisać dokument jako PDF przy użyciu Aspose.Words dla Java](/words/pl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Zapisz docx jako PDF przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/pl/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

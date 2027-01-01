@@ -188,6 +188,6 @@ Most már tudja, hogyan **mentse a Word dokumentumot markdown formátumba** Java
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeiben is felfedezhessen.
 
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Convert Word to HTML and Split Documents into HTML Pages with Aspose.Words for Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/hu/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Convert Word to HTML and Split Documents into HTML Pages with Aspose.Words for Java](/words/hu/java/document-manipulation/splitting-documents-into-html-pages/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/hu/java/document-loading-and-saving/loading-and-saving-html-documents/)

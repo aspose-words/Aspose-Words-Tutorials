@@ -251,6 +251,6 @@ Silakan sesuaikan contoh ini dengan template, model data, dan struktur folder An
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara mengganti placeholder dalam file docx dengan Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [Cara Mail Merge dan Mengonversi DOCX ke PDF dalam C# – Panduan Lengkap Aspose](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Cara Menggabungkan Beberapa File DOCX Menggunakan Aspose.Words untuk Java](/words/english/java/document-merging/using-document-merging/)
+- [Cara mengganti placeholder dalam file docx dengan Aspose.Words](/words/id/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [Cara Mail Merge dan Mengonversi DOCX ke PDF dalam C# – Panduan Lengkap Aspose](/words/id/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Cara Menggabungkan Beberapa File DOCX Menggunakan Aspose.Words untuk Java](/words/id/java/document-merging/using-document-merging/)

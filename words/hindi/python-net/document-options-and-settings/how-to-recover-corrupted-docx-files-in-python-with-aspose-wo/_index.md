@@ -164,6 +164,6 @@ for filename in os.listdir(source_folder):
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Aspose.Words के साथ भ्रष्ट Word दस्तावेज़ को पुनर्प्राप्त करने और पुनर्प्राप्त Word फ़ाइल को सहेजने का तरीका](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [Aspose.Words (Python) के साथ भ्रष्ट DOCX को पुनर्प्राप्त करें और PDF में परिवर्तित करें](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [Aspose.Words for Python का उपयोग करके भ्रष्ट DOCX को पुनर्प्राप्त करने – पूर्ण गाइड](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Aspose.Words के साथ भ्रष्ट Word दस्तावेज़ को पुनर्प्राप्त करने और पुनर्प्राप्त Word फ़ाइल को सहेजने का तरीका](/words/hi/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [Aspose.Words (Python) के साथ भ्रष्ट DOCX को पुनर्प्राप्त करें और PDF में परिवर्तित करें](/words/hi/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Aspose.Words for Python का उपयोग करके भ्रष्ट DOCX को पुनर्प्राप्त करने – पूर्ण गाइड](/words/hi/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

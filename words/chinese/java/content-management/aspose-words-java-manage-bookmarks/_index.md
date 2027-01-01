@@ -315,6 +315,6 @@ A: Aspose.Words for Java 支持 Java 8 到 Java 17，包括所有 LTS 版本
 
 ## 相关教程
 
-- [在 Word 文档中使用 Aspose Words 添加内容控件](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- 在 Word 文档中使用 Aspose Words 添加内容控件
 - [提取 Word 超链接 Java – 使用 Aspose.Words 掌握超链接管理](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [如何在 Aspose.Words for Java 中使用 DocumentBuilder 创建表单字段并添加内容](/words/java/document-manipulation/adding-content-using-documentbuilder/)

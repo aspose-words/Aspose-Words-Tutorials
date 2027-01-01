@@ -228,6 +228,6 @@ Du vet nu hur du **konverterar docx till markdown** och **exporterar Word‑tabe
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera docx till markdown – Steg‑för‑Steg C#‑guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [Konvertera Word till Markdown – Komplett guide med bildextraktion](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Konvertera docx till markdown – Steg‑för‑Steg C#‑guide](/words/sv/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Konvertera Word till Markdown – Komplett guide med bildextraktion](/words/sv/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/sv/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

@@ -261,6 +261,6 @@ public class WordSigner {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานได้ครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [ตรวจจับลายเซ็นดิจิทัลบนเอกสาร Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [เข้าถึงและตรวจสอบลายเซ็นในเอกสาร Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [ลงลายเซ็นบนเส้นลายเซ็นที่มีอยู่ในเอกสาร Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [ตรวจจับลายเซ็นดิจิทัลบนเอกสาร Word](/words/th/net/programming-with-fileformat/detect-document-signatures/)
+- [เข้าถึงและตรวจสอบลายเซ็นในเอกสาร Word](/words/th/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [ลงลายเซ็นบนเส้นลายเซ็นที่มีอยู่ในเอกสาร Word](/words/th/net/programming-with-digital-signatures/signing-existing-signature-line/)

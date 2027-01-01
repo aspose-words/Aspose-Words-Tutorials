@@ -287,6 +287,6 @@ Ensuite, explorez des sujets connexes tels que la **validation des contrôles de
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Using Structured Document Tags (SDT) in Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
-- [How to create structured document tag in Java using Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
-- [How to add content control word in a Word document using Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
+- [Using Structured Document Tags (SDT) in Aspose.Words for Java](/words/fr/java/document-manipulation/using-structured-document-tags/)
+- [How to create structured document tag in Java using Aspose.Words](/words/fr/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
+- [How to add content control word in a Word document using Aspose.Words](/words/fr/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)

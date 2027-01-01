@@ -288,6 +288,6 @@ Następnie zgłęb tematy takie jak **walidacja kontrolki treści w Javie**, **a
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Używanie znaczników strukturalnych dokumentu (SDT) w Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
-- [Jak utworzyć znacznik strukturalny dokumentu w Javie przy użyciu Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
-- [Jak dodać kontrolkę treści w dokumencie Word przy użyciu Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
+- [Używanie znaczników strukturalnych dokumentu (SDT) w Aspose.Words for Java](/words/pl/java/document-manipulation/using-structured-document-tags/)
+- [Jak utworzyć znacznik strukturalny dokumentu w Javie przy użyciu Aspose.Words](/words/pl/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
+- [Jak dodać kontrolkę treści w dokumencie Word przy użyciu Aspose.Words](/words/pl/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)

@@ -301,4 +301,4 @@ Kodlamaktan keyif alın ve küresel erişilebilir uygulamalar geliştirmenin tad
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C# ile Google AI kullanarak çevrilmiş Word belgesini kaydetme](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
+- [C# ile Google AI kullanarak çevrilmiş Word belgesini kaydetme](/words/tr/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)

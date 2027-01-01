@@ -215,5 +215,5 @@ Document saved to: YOUR_DIRECTORY\output.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إضافة محتوى باستخدام Document Builder في Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [مستند Word - كيفية إزالة المحتوى](/words/english/net/remove-content/)
+- [إضافة محتوى باستخدام Document Builder في Aspose.Words for .NET](/words/ar/net/add-content-using-document-builder/)
+- [مستند Word - كيفية إزالة المحتوى](/words/ar/net/remove-content/)

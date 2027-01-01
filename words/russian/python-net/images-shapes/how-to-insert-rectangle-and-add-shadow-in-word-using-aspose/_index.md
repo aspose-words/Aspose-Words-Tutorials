@@ -220,4 +220,4 @@ print(f"Document saved to {output_path}")
 
 ## Что изучать дальше?
 
-- [Создать Word документ на Java – добавить форму прямоугольника с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Создать Word документ на Java – добавить форму прямоугольника с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

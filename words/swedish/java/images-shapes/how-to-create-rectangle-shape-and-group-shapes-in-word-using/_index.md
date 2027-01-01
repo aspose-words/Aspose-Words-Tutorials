@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Lär dig hur du skapar en rektangelform i ett Word‑dokument med C#. Guiden
   täcker också hur du ställer in formens storlek, formens position och grupperar former
   i Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,4 +240,4 @@ Känn dig fri att experimentera med olika storlekar, positioner och ytterligare 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/add-group-shape/)

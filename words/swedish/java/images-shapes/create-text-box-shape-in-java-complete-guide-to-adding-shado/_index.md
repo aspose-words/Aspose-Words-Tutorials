@@ -270,4 +270,4 @@ Vi har just gått igenom ett komplett, end‑to‑end‑exempel som visar dig hu
 
 ## Vad bör du lära dig härnäst?
 
-- [Skapa Word‑dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Skapa Word‑dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/sv/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

@@ -290,5 +290,5 @@ Probieren Sie es in Ihrem eigenen Projekt aus, passen Sie die `PdfSaveOptions` a
 
 ## Verwandte Tutorials
 
-- [Word-Datei in PDF konvertieren](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Word-Dokument Header Footer Lesezeichen nach PDF exportieren](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Word-Datei in PDF konvertieren](/words/de/net/basic-conversions/docx-to-pdf/)
+- [Word-Dokument Header Footer Lesezeichen nach PDF exportieren](/words/de/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

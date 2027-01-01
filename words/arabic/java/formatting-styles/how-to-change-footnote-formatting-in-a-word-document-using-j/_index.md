@@ -193,6 +193,6 @@ footnoteSeparator.appendChild(customRun);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [معالجة الكلمات مع الحواشي السفلية والحواشي الختامية](/words/english/net/working-with-footnote-and-endnote/)
-- [تعيين موضع الحاشية السفلية والحاشية الختامية](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [كيفية عرض معلومات إصدار Aspose.Words في Java: دليل شامل](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [معالجة الكلمات مع الحواشي السفلية والحواشي الختامية](/words/ar/net/working-with-footnote-and-endnote/)
+- [تعيين موضع الحاشية السفلية والحاشية الختامية](/words/ar/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [كيفية عرض معلومات إصدار Aspose.Words في Java: دليل شامل](/words/ar/java/getting-started/aspose-words-java-version-info/)

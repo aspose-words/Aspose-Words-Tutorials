@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Erstellen Sie ein leeres Word‑Dokument in C# und lernen Sie, wie Sie
   eine Gruppierung von Formen einfügen und anschließend ein Rechteck zur Gruppe hinzufügen.
   Dieser Leitfaden behandelt das Gruppieren mehrerer Formen Schritt für Schritt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -153,5 +153,5 @@ Passen Sie den Code gern an Ihre eigenen Reporting‑ oder Diagrammgenerierungs�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to create blank Word document and group shapes in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [How to group shapes in Word and add shapes to Word document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [How to create blank Word document and group shapes in C#](/words/de/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [How to group shapes in Word and add shapes to Word document](/words/de/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

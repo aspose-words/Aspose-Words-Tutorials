@@ -287,6 +287,6 @@ Har du frågor, edge‑case‑scenarier eller idéer för nästa steg? Lämna en
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Behärska Markdown‑laddningsalternativ med Aspose.Words för Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Behärska Markdown‑laddningsalternativ Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Behärska Markdown‑laddningsalternativ Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Behärska Markdown‑laddningsalternativ med Aspose.Words för Java](/words/sv/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Behärska Markdown‑laddningsalternativ Aspose Words Java](/words/sv/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Behärska Markdown‑laddningsalternativ Aspose Words Java](/words/sv/java/document-operations/master-markdown-load-options-aspose-words-java/)

@@ -201,5 +201,5 @@ public class LoadMarkdownUnderlineDemo {
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown με Aspose.Words για Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown με Aspose.Words για Java](/words/el/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown Aspose Words Java](/words/el/java/document-operations/master-markdown-load-options-aspose-words-java/)

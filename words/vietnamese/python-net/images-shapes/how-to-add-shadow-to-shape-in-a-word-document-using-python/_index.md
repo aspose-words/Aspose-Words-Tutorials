@@ -185,6 +185,6 @@ Chúc lập trình vui vẻ, và tận hưởng độ sâu trực quan mà một
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình chữ nhật trong tài liệu Word bằng Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [Thêm Bóng cho Hình trong Python – Hướng dẫn đầy đủ Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Tạo Tài liệu Word Trống và Thêm Bóng cho Hình – Hướng dẫn Python đầy đủ](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Cách tạo hình chữ nhật trong tài liệu Word bằng Python](/words/vi/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [Thêm Bóng cho Hình trong Python – Hướng dẫn đầy đủ Aspose.Words](/words/vi/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Tạo Tài liệu Word Trống và Thêm Bóng cho Hình – Hướng dẫn Python đầy đủ](/words/vi/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

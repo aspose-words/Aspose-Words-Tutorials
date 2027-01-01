@@ -224,6 +224,6 @@ public class BatchExport {
 
 ## संबंधित ट्यूटोरियल
 
-- [Docx को Txt में बदलें](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – Java में DOCX को PDF में बदलें](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [docx को markdown में बदलें – Aspose.Words के साथ गणितीय समीकरणों को LaTeX में निर्यात करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Docx को Txt में बदलें](/words/hi/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – Java में DOCX को PDF में बदलें](/words/hi/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [docx को markdown में बदलें – Aspose.Words के साथ गणितीय समीकरणों को LaTeX में निर्यात करें](/words/hi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

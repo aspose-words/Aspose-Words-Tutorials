@@ -257,5 +257,5 @@ Farklı `MaxTokens` ve `Temperature` değerleriyle deneyerek özetlerinizin tonu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım kod örnekleri içerir.
 
-- [C# ile AI sağlayıcıları kullanarak Word belgesini nasıl özetlersiniz](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-- [C# ile Word belgesini özetleme – AI kullanarak adım adım rehber](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [C# ile AI sağlayıcıları kullanarak Word belgesini nasıl özetlersiniz](/words/tr/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [C# ile Word belgesini özetleme – AI kullanarak adım adım rehber](/words/tr/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

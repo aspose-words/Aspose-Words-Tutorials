@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Cách lưu DOCX thành TXT bằng Aspose.Words – tìm hiểu cách chuyển docx
   sang txt, xuất công thức sang LaTeX và giữ nguyên định dạng trong vài giây.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

@@ -277,6 +277,6 @@ Denemeler yapın, snippet'i kendi senaryonuza uyarlayın ve gizli logonun sahne 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Word Belgesi Oluşturma Java – Gölge Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Word Belgesi İşleme İçin Kapsamlı Rehber](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose.Words for Java Kullanarak Word'ü PDF'ye Nasıl Dönüştürürsünüz](/words/english/java/document-converting/using-document-converting/)
+- [Word Belgesi Oluşturma Java – Gölge Efektiyle Dikdörtgen Şekil Ekleme](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Word Belgesi İşleme İçin Kapsamlı Rehber](/words/tr/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java Kullanarak Word'ü PDF'ye Nasıl Dönüştürürsünüz](/words/tr/java/document-converting/using-document-converting/)

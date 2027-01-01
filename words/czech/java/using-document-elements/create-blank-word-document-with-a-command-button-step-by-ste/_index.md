@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Vytvořte prázdný dokument Word a vložte příkazové tlačítko pomocí Aspose.Words.
   Naučte se nastavit velikost tlačítka a přidat klikatelné tlačítko v C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -225,5 +225,5 @@ Nyní víte, jak **vytvořit prázdný dokument Word**, **vložit tlačítko př
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/cs/net/working-with-shapes/add-group-shape/)
+- [Create Word Document with Aspose.Words for .NET](/words/cs/net/add-content-using-document-builder/insert-paragraph/)

@@ -215,4 +215,4 @@ Van kérdésed a szél‑esetekkel kapcsolatban, például beágyazott egyenlete
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.
 
-- [Dokumentum mentése Txt‑ként – Word Math exportálása LaTeX‑be C#‑ban](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Dokumentum mentése Txt‑ként – Word Math exportálása LaTeX‑be C#‑ban](/words/hu/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

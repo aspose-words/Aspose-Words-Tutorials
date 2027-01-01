@@ -228,6 +228,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe markdown‑document te laden in Java met aangepaste importopties](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [Hoe een Markdown‑bestand te lezen en te laden in Java met Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Hoe Markdown te laden in Java – Complete gids](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Hoe markdown‑document te laden in Java met aangepaste importopties](/words/nl/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [Hoe een Markdown‑bestand te lezen en te laden in Java met Aspose.Words](/words/nl/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Hoe Markdown te laden in Java – Complete gids](/words/nl/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

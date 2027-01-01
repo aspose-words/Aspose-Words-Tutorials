@@ -182,6 +182,6 @@ Fedezd fel a kapcsolódó témákat, például **hogyan szúrj be diagramot** k�
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Hogyan készítsünk oszlopdiagramot Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word dokumentum létrehozása Java‑val – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Alapértelmezett beállítások megadása adatcímkékhez egy diagramon](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Hogyan készítsünk oszlopdiagramot Aspose.Words for Java használatával](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Word dokumentum létrehozása Java‑val – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Alapértelmezett beállítások megadása adatcímkékhez egy diagramon](/words/hu/net/programming-with-charts/default-options-for-data-labels/)

@@ -236,6 +236,6 @@ Veel programmeerplezier, en voel je vrij om met andere talen te experimenteren o
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe DOCX naar Frans vertalen en documentvertaling automatiseren](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Een leeg Word‑document maken en naar Frans vertalen](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [Hoe docx naar Frans vertalen met AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Hoe DOCX naar Frans vertalen en documentvertaling automatiseren](/words/nl/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Een leeg Word‑document maken en naar Frans vertalen](/words/nl/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [Hoe docx naar Frans vertalen met AI in C#](/words/nl/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

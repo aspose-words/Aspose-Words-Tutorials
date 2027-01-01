@@ -216,6 +216,6 @@ for i, eq in enumerate(eqs, 1):
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Save DOCX as TXT – Export Word Equations to LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [Convert docx to txt – Export Word Equations as LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [How to Convert Equations in Word to LaTeX – Save as TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Save DOCX as TXT – Export Word Equations to LaTeX](/words/ko/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [Convert docx to txt – Export Word Equations as LaTeX](/words/ko/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [How to Convert Equations in Word to LaTeX – Save as TXT](/words/ko/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

@@ -256,6 +256,6 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Word Document Java बनाएं – शैडो इफ़ेक्ट के साथ रेक्टैंगल शैप जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे कन्वर्ट करें](/words/english/java/document-converting/using-document-converting/)
+- [Word Document Java बनाएं – शैडो इफ़ेक्ट के साथ रेक्टैंगल शैप जोड़ें](/words/hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/hi/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे कन्वर्ट करें](/words/hi/java/document-converting/using-document-converting/)

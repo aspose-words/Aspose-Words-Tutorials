@@ -221,6 +221,6 @@ Heb je vragen of een lastig lettertype‑substitutie‑scenario? Laat een reacti
 
 ## Gerelateerde tutorials
 
-- [Lettertype fallback‑instellingen instellen](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Lettertype fallback‑instellingen instellen](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Lettertype fallback‑instellingen instellen](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Lettertype fallback‑instellingen instellen](/words/nl/net/working-with-fonts/set-font-fallback-settings/)
+- [Lettertype fallback‑instellingen instellen](/words/nl/net/working-with-fonts/set-font-fallback-settings/)
+- [Lettertype fallback‑instellingen instellen](/words/nl/net/working-with-fonts/set-font-fallback-settings/)

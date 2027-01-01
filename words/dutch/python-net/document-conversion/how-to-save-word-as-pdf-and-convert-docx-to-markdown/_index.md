@@ -192,6 +192,6 @@ De `export_floating_shapes_as_inline_tag`‑vlag bepaalt of vormen onderdeel wor
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe LaTeX te exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Word opslaan als PDF in C# – Volledige gids om DOCX naar PDF te converteren met vorm‑export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Hoe LaTeX te exporteren vanuit Word en DOCX naar Markdown te converteren](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
+- [Hoe LaTeX te exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/nl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Word opslaan als PDF in C# – Volledige gids om DOCX naar PDF te converteren met vorm‑export](/words/nl/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Hoe LaTeX te exporteren vanuit Word en DOCX naar Markdown te converteren](/words/nl/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)

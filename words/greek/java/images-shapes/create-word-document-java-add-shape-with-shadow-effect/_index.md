@@ -220,6 +220,6 @@ public class ShadowEffectDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Πώς να Δημιουργήσετε PDF Έγγραφα με Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [Aspose.Words Java: Πλήρης Οδηγός για Επεξεργασία Εγγράφων Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Δημιουργία Εγγράφου Word Java – Προσθήκη Σχήματος Ορθογωνίου με Εφέ Σκιάς](/words/el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Πώς να Δημιουργήσετε PDF Έγγραφα με Aspose.Words for Java | Document Processing API](/words/el/java/)
+- [Aspose.Words Java: Πλήρης Οδηγός για Επεξεργασία Εγγράφων Word](/words/el/java/document-operations/aspose-words-java-master-word-processing/)

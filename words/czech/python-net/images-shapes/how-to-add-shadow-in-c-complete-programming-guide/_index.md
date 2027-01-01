@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Jak přidat stín v C# pomocí jednoduchého příkladu kódu. Naučte se nastavit
   vzdálenost stínu, přizpůsobit barvu a vytvořit hloubku pro vaši grafiku.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

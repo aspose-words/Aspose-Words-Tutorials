@@ -269,4 +269,4 @@ A: เยี่ยมชม [support forum](https://forum.aspose.com/c/words/8/)
 
 - [สร้าง PDF จาก Word พร้อมการสร้างบาร์โค้ด – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [บันทึก Word เป็น Pdf ด้วย Aspose Words ขั้นตอนโดยขั้นตอน คู่มือ Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [สร้างเอกสาร Word ว่างใน Java ด้วย Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- สร้างเอกสาร Word ว่างใน Java ด้วย Aspose Words

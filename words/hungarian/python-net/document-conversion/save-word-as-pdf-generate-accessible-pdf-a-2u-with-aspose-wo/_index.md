@@ -229,5 +229,5 @@ Ha bármilyen problémába ütközik, hagyjon megjegyzést alább, vagy tekintse
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Word mentése PDF‑ként az Aspose.Words segítségével – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Hozzáférhető PDF létrehozása Word‑ből – Teljes útmutató](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Word mentése PDF‑ként az Aspose.Words segítségével – Teljes C# útmutató](/words/hu/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Hozzáférhető PDF létrehozása Word‑ből – Teljes útmutató](/words/hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

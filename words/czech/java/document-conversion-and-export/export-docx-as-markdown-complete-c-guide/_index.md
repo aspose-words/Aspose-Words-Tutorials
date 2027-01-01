@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Exportujte DOCX jako markdown v C# s krok‑za‑krokem kódem. Naučte se,
   jak převést Word do markdownu, zachovat prázdné odstavce a uložit dokument jako
   markdown.
-draft: false
 keywords:
 - export docx as markdown
 - convert word to markdown

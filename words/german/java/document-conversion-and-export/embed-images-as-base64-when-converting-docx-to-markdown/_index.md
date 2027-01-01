@@ -198,6 +198,6 @@ Viel Spaß beim Coden und genießen Sie Ihre sauberen, eigenständigen Markdown�
 
 ## Verwandte Tutorials
 
-- [Wie man Bilder in Markdown einbettet beim Konvertieren von DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [docx zu markdown konvertieren – Mathematische Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Bilder aus Word speichern – Aspose.Words für Java Leitfaden](/words/english/java/document-loading-and-saving/)
+- [Wie man Bilder in Markdown einbettet beim Konvertieren von DOCX](/words/de/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [docx zu markdown konvertieren – Mathematische Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/de/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Bilder aus Word speichern – Aspose.Words für Java Leitfaden](/words/de/java/document-loading-and-saving/)

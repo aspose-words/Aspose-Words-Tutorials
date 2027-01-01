@@ -190,4 +190,4 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)

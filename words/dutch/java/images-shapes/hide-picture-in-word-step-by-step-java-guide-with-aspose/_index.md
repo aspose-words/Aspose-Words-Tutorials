@@ -168,6 +168,6 @@ Voel je vrij om te experimenteren met variaties, zoals het verbergen van grafiek
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Grafiekas verbergen in een Word‑document](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Geboekte inhoud tonen/verbergen in Word‑document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Inline‑afbeelding invoegen in Word‑document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Grafiekas verbergen in een Word‑document](/words/nl/net/programming-with-charts/hide-chart-axis/)
+- [Geboekte inhoud tonen/verbergen in Word‑document](/words/nl/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Inline‑afbeelding invoegen in Word‑document met Aspose.Words](/words/nl/net/add-content-using-document-builder/insert-inline-image/)

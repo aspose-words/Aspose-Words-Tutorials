@@ -231,4 +231,4 @@ Heb je vragen over randgevallen, licenties, of prestaties bij enorme documenten?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word‑afbeeldingen opslaan – Word naar Markdown converteren met Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Word‑afbeeldingen opslaan – Word naar Markdown converteren met Aspose](/words/nl/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

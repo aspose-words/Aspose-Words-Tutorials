@@ -205,6 +205,6 @@ Neváhejte experimentovat s různými hodnotami `ChartStyle` a integrovat tento 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Vložit sloupcový graf do dokumentu Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Vložit jednoduchý sloupcový graf do dokumentu Word](/words/english/net/programming-with-charts/insert-simple-column-chart/)
-- [Vložit oblastní graf do dokumentu Word](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Vložit sloupcový graf do dokumentu Word](/words/cs/net/programming-with-charts/insert-column-chart/)
+- [Vložit jednoduchý sloupcový graf do dokumentu Word](/words/cs/net/programming-with-charts/insert-simple-column-chart/)
+- [Vložit oblastní graf do dokumentu Word](/words/cs/net/programming-with-charts/insert-area-chart/)

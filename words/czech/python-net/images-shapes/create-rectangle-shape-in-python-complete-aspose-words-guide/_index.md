@@ -237,4 +237,4 @@ Máte nějaký vlastní tip, který jste vyzkoušeli? Podělte se o něj v komen
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření Word dokumentu v Java – Přidání obdélníkového tvaru se stínem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Vytvoření Word dokumentu v Java – Přidání obdélníkového tvaru se stínem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

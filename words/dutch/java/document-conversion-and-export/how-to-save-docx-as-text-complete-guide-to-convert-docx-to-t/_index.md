@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Leer hoe je docx als platte tekst opslaat, docx naar txt converteert
   en wiskunde exporteert naar LaTeX. Inclusief stapsgewijze C#‑code voor het extraheren
   van tekst uit docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

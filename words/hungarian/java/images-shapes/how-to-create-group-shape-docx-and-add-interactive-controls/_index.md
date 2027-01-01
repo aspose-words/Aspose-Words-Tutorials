@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Ismerje meg, hogyan hozhat létre csoportos alakzatot docx-ben, szúrjon
   be ActiveX parancsgombot, és töltsön be Markdownot egy Word-dokumentumba egy teljes
   C# példával.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -292,5 +292,5 @@ Ezek a kiegészítések lehetővé teszik, hogy teljesen automatizált dokumentu
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-- [Markdown létrehozása Word-ből – Teljes C# útmutató](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/add-group-shape/)
+- [Markdown létrehozása Word-ből – Teljes C# útmutató](/words/hu/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

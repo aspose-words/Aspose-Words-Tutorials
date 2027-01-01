@@ -243,6 +243,6 @@ Experimente diferentes legendas, nomes de macro e tamanhos de botão para adequa
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como inserir botão de comando em um documento Word usando Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Como definir a posição do botão em um documento Word com Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Como inserir botão ActiveX no Word – Definir legenda do botão](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Como inserir botão de comando em um documento Word usando Java](/words/pt/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Como definir a posição do botão em um documento Word com Java](/words/pt/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Como inserir botão ActiveX no Word – Definir legenda do botão](/words/pt/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

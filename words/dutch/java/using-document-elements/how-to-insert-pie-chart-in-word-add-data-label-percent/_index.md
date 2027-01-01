@@ -201,6 +201,6 @@ Feel free to tweak the dimensions, colors, or data source (e.g., a database quer
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Kolomdiagram invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Vlakdiagram invoegen in Word‑document | Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Bubbeldiagram invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Kolomdiagram invoegen in Word met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-column-chart/)
+- [Vlakdiagram invoegen in Word‑document | Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-area-chart/)
+- [Bubbeldiagram invoegen in Word met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-bubble-chart/)

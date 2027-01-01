@@ -308,5 +308,5 @@ python convert_to_pdf.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Export Word Document Structure to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [How to save document as pdf with Aspose.Words for Java](/words/ar/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Export Word Document Structure to PDF Document](/words/ar/net/programming-with-pdfsaveoptions/export-document-structure/)

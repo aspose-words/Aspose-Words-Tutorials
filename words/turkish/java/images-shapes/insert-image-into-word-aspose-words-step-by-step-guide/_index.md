@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Aspose.Words kullanarak Word belgesine resim ekleyin ve belgede resmi
   nasıl gizleyeceğinizi öğrenin. Adım adım açıklamalı tam Java örneği.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Aşağıda, herhangi bir IDE'ye kopyalayıp yapıştırabileceğiniz, eksiksiz, 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Word Belgesine Satır İçi Resim Ekle](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Word Belgesine Yüzen Resim Ekle](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Aspose.Words for .NET Kullanarak Word Belgelerine Şekil Ekle](/words/english/net/working-with-shapes/insert-shape/)
+- [Word Belgesine Satır İçi Resim Ekle](/words/tr/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Word Belgesine Yüzen Resim Ekle](/words/tr/net/add-content-using-document-builder/insert-floating-image/)
+- [Aspose.Words for .NET Kullanarak Word Belgelerine Şekil Ekle](/words/tr/net/working-with-shapes/insert-shape/)

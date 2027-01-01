@@ -200,6 +200,6 @@ Bây giờ bạn đã biết cách **tạo biểu đồ radar** và **thêm bi�
 
 Các hướng dẫn sau đây liên quan chặt chẽ và xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
+- [Insert Scatter Chart in Word Document](/words/vi/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/vi/net/working-with-charts/insert-column-chart/)
+- [Hide Chart Axis In A Word Document](/words/vi/net/programming-with-charts/hide-chart-axis/)

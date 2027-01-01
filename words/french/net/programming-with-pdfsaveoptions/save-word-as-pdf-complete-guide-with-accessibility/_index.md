@@ -171,4 +171,4 @@ Essayez, ajustez les options, et laissez vos PDF parler à tout le monde—lecte
 
 ## Tutoriels associés
 
-- [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/fr/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

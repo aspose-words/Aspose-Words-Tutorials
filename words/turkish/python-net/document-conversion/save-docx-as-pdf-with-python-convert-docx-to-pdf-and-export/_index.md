@@ -198,6 +198,6 @@ Bir sorunla karşılaşırsanız ya da bu rehberi genişletmek için fikirlerini
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım kod örnekleri içerir.
 
-- [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [DOCX’ten Erişilebilir PDF Oluşturma – Tam Kılavuz](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Aspose.Words for Java ile Word’ü PDF’e Dönüştürme](/words/english/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [DOCX’ten Erişilebilir PDF Oluşturma – Tam Kılavuz](/words/tr/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Aspose.Words for Java ile Word’ü PDF’e Dönüştürme](/words/tr/java/document-converting/using-document-converting/)

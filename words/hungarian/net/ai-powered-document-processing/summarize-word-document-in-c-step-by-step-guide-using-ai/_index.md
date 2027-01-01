@@ -282,6 +282,6 @@ Ezzel az útmutatóval most már tudod, hogyan **summarize word document** fájl
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek az ebben az útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Betöltés kódolással Word dokumentumban](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Titkosított betöltés Word dokumentumban](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Ideiglenes mappa használata Word dokumentumban](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Betöltés kódolással Word dokumentumban](/words/hu/net/programming-with-loadoptions/load-with-encoding/)
+- [Titkosított betöltés Word dokumentumban](/words/hu/net/programming-with-loadoptions/load-encrypted-document/)
+- [Ideiglenes mappa használata Word dokumentumban](/words/hu/net/programming-with-loadoptions/use-temp-folder/)

@@ -213,6 +213,6 @@ Redo att automatisera ditt dokumentationsflöde? Prova att konvertera en batch a
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man konverterar docx till txt i Python med Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [konvertera docx till txt och exportera ekvationer från Word som LaTeX – Komplett guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [Konvertera docx till txt – Komplett guide för att spara Word som plain text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Hur man konverterar docx till txt i Python med Aspose.Words](/words/sv/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [konvertera docx till txt och exportera ekvationer från Word som LaTeX – Komplett guide](/words/sv/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [Konvertera docx till txt – Komplett guide för att spara Word som plain text](/words/sv/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

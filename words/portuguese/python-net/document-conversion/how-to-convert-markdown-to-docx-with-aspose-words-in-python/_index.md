@@ -232,5 +232,5 @@ Feliz codificação!
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Converter arquivo Docx para Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Dominar Aspose.Words para Python: formatar tabelas e listas Markdown](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
+- [Converter arquivo Docx para Markdown](/words/pt/net/basic-conversions/docx-to-markdown/)
+- [Dominar Aspose.Words para Python: formatar tabelas e listas Markdown](/words/pt/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)

@@ -174,5 +174,5 @@ A: A temporary license is fine for evaluation, but a full commercial license is 
 ## Related Tutorials
 
 - [Aspose Words Java Pdf Bookmark Outline Levels](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Create Blank Word Document In Java With Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Create Blank Word Document In Java With Aspose Words
 - [extract hyperlinks word java – Master Hyperlink Management with Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

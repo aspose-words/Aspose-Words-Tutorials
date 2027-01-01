@@ -218,5 +218,5 @@ Innen tovább
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Tartalom hozzáadása a Document Builder segítségével az Aspose.Words for .NET-ben](/words/english/net/add-content-using-document-builder/)
-- [Word dokumentum – Hogyan távolítsunk el tartalmat](/words/english/net/remove-content/)
+- [Tartalom hozzáadása a Document Builder segítségével az Aspose.Words for .NET-ben](/words/hu/net/add-content-using-document-builder/)
+- [Word dokumentum – Hogyan távolítsunk el tartalmat](/words/hu/net/remove-content/)

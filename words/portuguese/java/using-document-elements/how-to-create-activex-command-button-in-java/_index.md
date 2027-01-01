@@ -225,6 +225,6 @@ Sinta‑se à vontade para experimentar tamanho, legenda e posicionamento para c
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Incorporando objetos OLE e controles ActiveX em documentos Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Criar forma retangular no Word com Java – Guia completo](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Incorporando objetos OLE e controles ActiveX em documentos Word](/words/pt/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words para Java](/words/pt/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Criar forma retangular no Word com Java – Guia completo](/words/pt/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

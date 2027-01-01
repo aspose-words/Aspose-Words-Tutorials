@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Lär dig hur du ställer in egenskapen “hidden” för en form i Aspose.Words
   för C#. Den här guiden visar hur du infogar en bild och döljer formen så att den
   aldrig visas i användargränssnittet eller utskriftsresultatet.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -191,6 +191,6 @@ Känn dig fri att experimentera med olika bildformat, dokumentlayouter och expor
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa rektangel‑shape i Word med Aspose.Words – Steg‑för‑steg‑guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Skapa grupp‑shape i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Infoga inline‑bild i Word‑dokument med Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Skapa rektangel‑shape i Word med Aspose.Words – Steg‑för‑steg‑guide](/words/sv/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Skapa grupp‑shape i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/add-group-shape/)
+- [Infoga inline‑bild i Word‑dokument med Aspose.Words](/words/sv/net/add-content-using-document-builder/insert-inline-image/)

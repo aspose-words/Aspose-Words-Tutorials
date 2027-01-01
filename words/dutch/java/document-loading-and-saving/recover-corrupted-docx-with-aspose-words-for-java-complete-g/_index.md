@@ -229,6 +229,6 @@ Heb je vragen of een lastig bestand dat je niet kunt kraken? Laat een reactie ac
 
 ## Gerelateerde tutorials
 
-- [Herstel beschadigde docx – Complete gids om documenten te repareren en te verwerken](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Hoe DOCX naar PNG te converteren in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Hoe HTML te laden en op te slaan als DOCX met Aspose.Words voor Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Herstel beschadigde docx – Complete gids om documenten te repareren en te verwerken](/words/nl/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Hoe DOCX naar PNG te converteren in Java – Aspose.Words](/words/nl/java/document-converting/converting-documents-images/)
+- [Hoe HTML te laden en op te slaan als DOCX met Aspose.Words voor Java](/words/nl/java/document-loading-and-saving/loading-and-saving-html-documents/)

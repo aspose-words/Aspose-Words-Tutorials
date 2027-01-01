@@ -224,6 +224,6 @@ Happy coding, and may your text files always stay Unicode‑rich!
 
 ## Related Tutorials
 
-- [Docx konvertálása Txt-re](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – DOCX konvertálása PDF-re Java-ban](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Docx konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Docx konvertálása Txt-re](/words/hu/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – DOCX konvertálása PDF-re Java-ban](/words/hu/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Docx konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

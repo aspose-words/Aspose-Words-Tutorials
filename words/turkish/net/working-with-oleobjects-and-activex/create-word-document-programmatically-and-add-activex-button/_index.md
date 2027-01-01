@@ -217,6 +217,6 @@ Düğme görünmüyorsa, Word'ün güvenlik ayarlarının ActiveX kontrollerine 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın ilişkili konuları ele alır. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/tr/net/working-with-shapes/add-group-shape/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/tr/net/header-footer-formatting/create-header-footer/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/tr/net/add-content-using-document-builder/insert-inline-image/)

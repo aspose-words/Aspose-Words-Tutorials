@@ -238,6 +238,6 @@ Genom att behärska dessa byggstenar kan du automatisera i princip alla Word‑p
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig att behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Word-dokument Java – Lägg till rektangelform med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Optimera dokument till textkonvertering med Aspose.Words Java: Mästra effektivitet och prestanda](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
-- [Infoga textinmatningsformulärfält i Word-dokument](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Skapa Word-dokument Java – Lägg till rektangelform med skuggeffekt](/words/sv/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Optimera dokument till textkonvertering med Aspose.Words Java: Mästra effektivitet och prestanda](/words/sv/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
+- [Infoga textinmatningsformulärfält i Word-dokument](/words/sv/net/add-content-using-documentbuilder/insert-text-input-form-field/)

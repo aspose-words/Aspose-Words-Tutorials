@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Μάθετε πώς να μετατρέψετε docx σε markdown, εξάγετε εικόνες σε υποφάκελο
   και αποθηκεύστε το αποτέλεσμα χρησιμοποιώντας Aspose.Words for .NET. Οδηγός step‑by‑step
   με συμβουλές best‑practice.
-draft: false
 keywords:
 - convert docx to markdown
 - convert pdf to markdown

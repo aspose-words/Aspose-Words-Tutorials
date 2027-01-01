@@ -243,6 +243,6 @@ Pronto para colocar seu novo conhecimento em prática? Execute o script, abra o 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar PDF acessível a partir de DOCX com Aspose.Words](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
-- [Como criar um PDF acessível a partir de um documento Word usando Python](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
-- [Tornar PDF acessível com Aspose.Words – Guia completo passo a passo](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
+- [Criar PDF acessível a partir de DOCX com Aspose.Words](/words/pt/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
+- [Como criar um PDF acessível a partir de um documento Word usando Python](/words/pt/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
+- [Tornar PDF acessível com Aspose.Words – Guia completo passo a passo](/words/pt/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: C# を使用して Word で図形を非表示にする方法を学びます。このガイドでは、長方形の図形を挿入する方法と、Aspose.Words を使って図形を
   Word 文書に挿入する方法も紹介しています。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -253,5 +253,5 @@ A: PDF 変換時はデフォルトで非表示の図形は除外され、Word �
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/ja/net/working-with-shapes/insert-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/ja/net/working-with-shapes/add-group-shape/)

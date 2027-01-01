@@ -275,4 +275,4 @@ A: Aspose コミュニティとエンジニアからの支援を受けるには�
 
 - [バーコード生成を使用して Word から PDF を作成 – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Aspose Words で Word を PDF として保存するステップバイステップ Java ガイド](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [Aspose Words を使用して Java で空白の Word ドキュメントを作成](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Aspose Words を使用して Java で空白の Word ドキュメントを作成

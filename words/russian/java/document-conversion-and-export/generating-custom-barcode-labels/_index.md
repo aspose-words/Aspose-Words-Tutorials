@@ -275,4 +275,4 @@ By following the steps above, you now know how to **create QR code Java** images
 
 - [Создать PDF из Word с генерацией штрихкода – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Сохранить Word как PDF с Aspose Words пошаговое руководство Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [Создать пустой документ Word в Java с Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Создать пустой документ Word в Java с Aspose Words

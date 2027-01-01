@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Hoe DOCX opslaan als TXT met Aspose.Words – leer hoe je docx naar txt
   converteert, wiskunde exporteert naar LaTeX, en opmaak in enkele seconden behoudt.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

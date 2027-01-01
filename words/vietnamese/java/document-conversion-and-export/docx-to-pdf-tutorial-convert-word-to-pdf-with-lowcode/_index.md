@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: 'Hướng dẫn chuyển docx sang pdf: nhanh chóng chuyển đổi tài liệu Word
   sang PDF bằng API JavaScript của LowCode. Tìm hiểu cách xuất docx thành pdf chỉ
   trong ba dòng.'
-draft: false
 keywords:
 - docx to pdf tutorial
 - convert word to pdf

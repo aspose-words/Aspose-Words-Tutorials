@@ -197,6 +197,6 @@ label.Font.Color = System.Drawing.Color.DarkBlue;
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [إدراج مخطط عمودي بسيط في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [إدراج مخطط مساحة في مستند Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-charts/insert-column-chart/)
+- [إدراج مخطط عمودي بسيط في Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-charts/insert-simple-column-chart/)
+- [إدراج مخطط مساحة في مستند Word | Aspose.Words for .NET](/words/ar/net/working-with-charts/insert-area-chart/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: วิธีเพิ่มเงาใน C# ด้วยตัวอย่างโค้ดง่าย ๆ เรียนรู้วิธีตั้งระยะเงา ปรับสีตามต้องการ
   และสร้างความลึกให้กับกราฟิกของคุณ
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

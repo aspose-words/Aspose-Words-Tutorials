@@ -218,6 +218,6 @@ Veel programmeerplezier, en geniet van de flexibiliteit die programmatische Word
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak een Word‑document programmatically, voeg een vorm toe en verberg deze in Java met Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [Hoe een vorm te verbergen in een Word‑document met Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Maak een leeg .docx Word‑document en voeg een verborgen rechthoekige vorm toe met Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Maak een Word‑document programmatically, voeg een vorm toe en verberg deze in Java met Aspose.Words](/words/nl/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Hoe een vorm te verbergen in een Word‑document met Java](/words/nl/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- Maak een leeg .docx Word‑document en voeg een verborgen rechthoekige vorm toe met Aspose.Words

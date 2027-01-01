@@ -221,6 +221,6 @@ Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dư�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/vi/java/document-loading-and-saving/using-load-options/)
+- [How to remove footers from Word documents using Aspose.Words for Java](/words/vi/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/vi/java/document-operations/aspose-words-java-master-word-processing/)

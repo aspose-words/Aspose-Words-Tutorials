@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: グループシェイプのdocxを作成し、ActiveXコマンドボタンを挿入し、MarkdownをWord文書に読み込む方法を、完全なC#サンプルと共に学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -288,5 +288,5 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するテーマを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/ja/net/working-with-shapes/add-group-shape/)
+- [Create markdown from word – Complete C# Guide](/words/ja/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

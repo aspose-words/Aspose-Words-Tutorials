@@ -237,6 +237,6 @@ Probrali jsme vše, co potřebujete k **vytvoření PNG mřížky** z dokumentu 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-- [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
+- [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/cs/java/document-converting/converting-documents-images/)
+- [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/cs/java/document-converting/converting-documents-images/)
+- [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/cs/java/document-converting/converting-documents-images/)

@@ -237,6 +237,6 @@ public class PieChartDemo {
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć wykres kolumnowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Jak załadować dokumenty Word przy użyciu Aspose.Words Java: Kompletny przewodnik](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Jak utworzyć pola formularza i dodać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Jak utworzyć wykres kolumnowy przy użyciu Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [Jak załadować dokumenty Word przy użyciu Aspose.Words Java: Kompletny przewodnik](/words/pl/java/document-operations/aspose-words-java-master-word-processing/)
+- [Jak utworzyć pola formularza i dodać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)

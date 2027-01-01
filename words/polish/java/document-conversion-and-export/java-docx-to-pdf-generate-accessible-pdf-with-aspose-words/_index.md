@@ -225,6 +225,6 @@ Spróbuj, poeksperymentuj z kodem, a następnie dostosuj go, aż będzie pasowa�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować Word na PDF przy użyciu Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Jak zapisać dokument jako PDF przy użyciu Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Tworzenie dostępnego PDF z DOCX – Kompletny przewodnik](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Jak konwertować Word na PDF przy użyciu Aspose.Words for Java](/words/pl/java/document-converting/using-document-converting/)
+- [Jak zapisać dokument jako PDF przy użyciu Aspose.Words for Java](/words/pl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Tworzenie dostępnego PDF z DOCX – Kompletny przewodnik](/words/pl/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)

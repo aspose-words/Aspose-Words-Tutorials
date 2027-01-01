@@ -197,6 +197,6 @@ Document successfully translated to French.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณเอง  
 
-- [วิธีแปล DOCX เป็นภาษาฝรั่งเศสและอัตโนมัติการแปลเอกสาร](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [สร้างเอกสาร Word ว่างและแปลเป็นภาษาฝรั่งเศส](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [วิธีแปล docx เป็นภาษาฝรั่งเศสด้วย AI ใน C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [วิธีแปล DOCX เป็นภาษาฝรั่งเศสและอัตโนมัติการแปลเอกสาร](/words/th/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [สร้างเอกสาร Word ว่างและแปลเป็นภาษาฝรั่งเศส](/words/th/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [วิธีแปล docx เป็นภาษาฝรั่งเศสด้วย AI ใน C#](/words/th/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

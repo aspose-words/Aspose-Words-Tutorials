@@ -232,5 +232,5 @@ Känn dig fri att experimentera med olika taggtyper, stilar och filformat. Lycka
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Infoga inbäddad bild i Word‑dokument med Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/sv/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Infoga inbäddad bild i Word‑dokument med Aspose.Words](/words/sv/net/add-content-using-document-builder/insert-inline-image/)

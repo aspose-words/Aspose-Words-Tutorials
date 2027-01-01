@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: C#で影を追加する方法（簡単なコード例付き）。影の距離の設定方法、色のカスタマイズ、そしてグラフィックに奥行きを作り出す方法を学びましょう。
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

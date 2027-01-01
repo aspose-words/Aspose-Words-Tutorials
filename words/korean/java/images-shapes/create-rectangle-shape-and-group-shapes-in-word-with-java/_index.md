@@ -214,6 +214,6 @@ Java로 Word 문서에 **create rectangle shape**를 만들고, **group shapes i
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Java에서 사각형 모양 추가 및 모양 그룹화](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
-- [Aspose.Words를 사용하여 Word 문서의 그룹 모양 안에 타원 및 사각형 모양 삽입하기](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Java로 Word 문서 만들기 – 모양 숨기기 및 채우기 색상 설정](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Java에서 사각형 모양 추가 및 모양 그룹화](/words/ko/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
+- Aspose.Words를 사용하여 Word 문서의 그룹 모양 안에 타원 및 사각형 모양 삽입하기
+- [Java로 Word 문서 만들기 – 모양 숨기기 및 채우기 색상 설정](/words/ko/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

@@ -209,6 +209,6 @@ for filename in os.listdir(input_folder):
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Aspose.Words का उपयोग करके LaTeX के साथ docx को markdown के रूप में सहेजना](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [Word से LaTeX निर्यात करना – DOCX को Markdown में बदलना](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [PDF सहेजना और DOCX को Markdown में बदलना](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
+- [Aspose.Words का उपयोग करके LaTeX के साथ docx को markdown के रूप में सहेजना](/words/hi/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [Word से LaTeX निर्यात करना – DOCX को Markdown में बदलना](/words/hi/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [PDF सहेजना और DOCX को Markdown में बदलना](/words/hi/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)

@@ -208,6 +208,6 @@ Haben Sie Fragen oder möchten Ihre eigene Erfolgsgeschichte zur Barrierefreihei
 
 ## Verwandte Tutorials
 
-- [Erstellen Sie ein barrierefreies PDF – Schritt‑für‑Schritt‑Anleitung für PDF/UA‑Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Wie man PDF‑Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/english/java/)
-- [Wie man LaTeX aus Word exportiert: DOCX nach Markdown konvertieren & als PDF speichern](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Erstellen Sie ein barrierefreies PDF – Schritt‑für‑Schritt‑Anleitung für PDF/UA‑Compliance](/words/de/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Wie man PDF‑Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/de/java/)
+- [Wie man LaTeX aus Word exportiert: DOCX nach Markdown konvertieren & als PDF speichern](/words/de/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

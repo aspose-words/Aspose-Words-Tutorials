@@ -264,6 +264,6 @@ Heb je vragen over PDF/UA‑naleving, licenties, of het omgaan met andere Word�
 
 ## Gerelateerde tutorials
 
-- [Hoe document opslaan als pdf met Aspose.Words voor Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Hoe Word naar PDF converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – DOCX naar PDF converteren in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Hoe document opslaan als pdf met Aspose.Words voor Java](/words/nl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hoe Word naar PDF converteren met Aspose.Words voor Java](/words/nl/java/document-converting/using-document-converting/)
+- [aspose word to pdf – DOCX naar PDF converteren in Java](/words/nl/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

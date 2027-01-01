@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Cara menambahkan bayangan di C# dengan contoh kode sederhana. Pelajari
   cara mengatur jarak bayangan, menyesuaikan warna, dan menciptakan kedalaman untuk
   grafik Anda.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

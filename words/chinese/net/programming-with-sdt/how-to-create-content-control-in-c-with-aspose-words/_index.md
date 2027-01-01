@@ -212,6 +212,6 @@ Aspose.Words 支持下拉列表、日期选择器和富文本控件。将 `SdtTy
 
 以下教程涵盖与本指南紧密相关的主题，构建在本教程演示的技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/zh/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/zh/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/zh/net/programming-with-sdt/rich-text-box-content-control/)

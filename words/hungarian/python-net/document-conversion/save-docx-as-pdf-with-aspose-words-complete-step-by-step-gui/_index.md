@@ -230,6 +230,6 @@ Boldog kódolást, és nyugodtan kísérletezz a további beállításokkal – 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan exportáljunk LaTeX-et Word‑ből: DOCX konvertálása Markdown‑ra és mentése PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-- [Hogyan töltsünk be HTML‑t és mentsünk DOCX‑et az Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Hogyan exportáljunk LaTeX-et Word‑ből: DOCX konvertálása Markdown‑ra és mentése PDF‑ként](/words/hu/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)
+- [Hogyan töltsünk be HTML‑t és mentsünk DOCX‑et az Aspose.Words for Java használatával](/words/hu/java/document-loading-and-saving/loading-and-saving-html-documents/)

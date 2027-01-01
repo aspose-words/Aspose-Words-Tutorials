@@ -226,6 +226,6 @@ Neváhejte zanechat komentář, pokud narazíte na problémy, nebo se podělit, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Podepsat Word dokument](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Aspose.Words Java: Kompletní průvodce zpracováním Word dokumentů](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose Word 轉 PDF – Převod DOCX na PDF v Javě](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Podepsat Word dokument](/words/cs/net/programming-with-digital-signatures/sign-document/)
+- [Aspose.Words Java: Kompletní průvodce zpracováním Word dokumentů](/words/cs/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Word 轉 PDF – Převod DOCX na PDF v Javě](/words/cs/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

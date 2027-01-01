@@ -266,6 +266,6 @@ Neváhejte přizpůsobit tento vzor pro své vlastní potřeby generování doku
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Uložit docx jako pdf pomocí Java – Kompletní krok‑za‑krokem průvodce](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
-- [Uložit docx jako markdown v Java – Kompletní krok‑za‑krokem průvodce](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Uložit docx jako pdf pomocí Java – Kompletní krok‑za‑krokem průvodce](/words/cs/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
+- [Uložit docx jako markdown v Java – Kompletní krok‑za‑krokem průvodce](/words/cs/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)

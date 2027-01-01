@@ -226,6 +226,6 @@ Känn dig fri att anpassa skriptet för massoperationer, integrera det i ett dok
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Aktivera återställningsläge för att återställa ett korrupt Word-dokument](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
-- [Hur man återställer DOCX-filer i Python – Ladda dokument med återställning med Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
-- [Återställ korrupt DOCX och konvertera till PDF med Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Aktivera återställningsläge för att återställa ett korrupt Word-dokument](/words/sv/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
+- [Hur man återställer DOCX-filer i Python – Ladda dokument med återställning med Aspose.Words](/words/sv/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
+- [Återställ korrupt DOCX och konvertera till PDF med Aspose.Words (Python)](/words/sv/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

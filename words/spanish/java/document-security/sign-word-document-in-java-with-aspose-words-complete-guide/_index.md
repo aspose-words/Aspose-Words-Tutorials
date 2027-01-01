@@ -230,6 +230,6 @@ Acabamos de cubrir todo lo que necesitas para **firmar un documento Word** en Ja
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Firmar documento Word](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Aspose.Words Java: Guía completa para el procesamiento de documentos Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose Word 轉 PDF – Convertir DOCX a PDF en Java](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Firmar documento Word](/words/es/net/programming-with-digital-signatures/sign-document/)
+- [Aspose.Words Java: Guía completa para el procesamiento de documentos Word](/words/es/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Word 轉 PDF – Convertir DOCX a PDF en Java](/words/es/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

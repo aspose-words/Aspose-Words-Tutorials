@@ -204,6 +204,6 @@ public class SDTDemo {
 
 以下教學涵蓋與本指南技術密切相關的主題，並以步驟說明與完整可執行的程式碼範例，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [如何使用 Aspose.Words for Java 建立純文字檔案](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [如何加入浮水印 – 使用 Aspose.Words for Java 進行文件轉換與匯出](/words/english/java/document-conversion-and-export/)
+- [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並加入內容](/words/zh-hant/java/document-manipulation/adding-content-using-documentbuilder/)
+- [如何使用 Aspose.Words for Java 建立純文字檔案](/words/zh-hant/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [如何加入浮水印 – 使用 Aspose.Words for Java 進行文件轉換與匯出](/words/zh-hant/java/document-conversion-and-export/)

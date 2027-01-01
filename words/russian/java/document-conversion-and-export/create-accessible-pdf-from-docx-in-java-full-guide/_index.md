@@ -281,5 +281,5 @@ doc.save("output.pdf", SaveFormat.PDF);
 ## Связанные руководства
 
 - [Сохранить DOCX как PDF с полным руководством Aspose Words для Java](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Экспорт DOCX в PDF: полное руководство по созданию доступного PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Экспорт DOCX в PDF: полное руководство по созданию доступного PDF
 - [Конвертация DOCX в PDF в Java: пошаговое руководство](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)

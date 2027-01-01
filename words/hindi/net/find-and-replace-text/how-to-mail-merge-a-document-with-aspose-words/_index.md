@@ -250,6 +250,6 @@ All operations completed successfully.
 
 निम्नलिखित ट्यूटोरियल्स निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Aspose.Words के साथ docx फ़ाइलों में प्लेसहोल्डर कैसे बदलें](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [C# में Mail Merge और DOCX को PDF में कन्वर्ट कैसे करें – पूर्ण Aspose गाइड](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Aspose.Words for Java का उपयोग करके कई DOCX फ़ाइलों को कैसे मर्ज करें](/words/english/java/document-merging/using-document-merging/)
+- [Aspose.Words के साथ docx फ़ाइलों में प्लेसहोल्डर कैसे बदलें](/words/hi/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [C# में Mail Merge और DOCX को PDF में कन्वर्ट कैसे करें – पूर्ण Aspose गाइड](/words/hi/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Aspose.Words for Java का उपयोग करके कई DOCX फ़ाइलों को कैसे मर्ज करें](/words/hi/java/document-merging/using-document-merging/)

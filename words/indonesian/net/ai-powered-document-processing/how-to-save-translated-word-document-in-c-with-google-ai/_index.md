@@ -273,6 +273,6 @@ Selamat coding, dan nikmati membangun solusi pemrosesan Word multibahasa!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menyimpan dokumen Word dengan SDT menggunakan Aspose.Words di C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Menyisipkan Tanggal Header Dinamis dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Menambahkan Watermark Teks dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Cara menyimpan dokumen Word dengan SDT menggunakan Aspose.Words di C#](/words/id/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Menyisipkan Tanggal Header Dinamis dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-headers-and-footers/insert-header-date/)
+- [Menambahkan Watermark Teks dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-watermark/add-text-watermark/)

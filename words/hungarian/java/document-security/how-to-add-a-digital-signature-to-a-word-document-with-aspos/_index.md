@@ -197,6 +197,6 @@ Ezután fedezze fel a kapcsolódó témákat, mint a **timestamped signatures**,
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Digitális aláírás ellenőrzése az Aspose.Words for Java segítségével](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Aspose Words Java digitális aláírás kezelése](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Aspose Words Java digitális aláírás kezelése](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Digitális aláírás ellenőrzése az Aspose.Words for Java segítségével](/words/hu/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Aspose Words Java digitális aláírás kezelése](/words/hu/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Aspose Words Java digitális aláírás kezelése](/words/hu/java/security-protection/aspose-words-java-digital-signature-management/)

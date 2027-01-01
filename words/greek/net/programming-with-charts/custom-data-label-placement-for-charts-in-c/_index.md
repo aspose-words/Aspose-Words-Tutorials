@@ -212,6 +212,6 @@ class Program
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Προσαρμογή Ετικέτας Δεδομένων Διαγράμματος](/words/english/net/programming-with-charts/chart-data-label/)
-- [Μορφοποίηση Αριθμού Ετικετών Δεδομένων Σε Διάγραμμα](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Ετικέτα Δεδομένων Διαγράμματος](/words/german/net/programming-with-charts/chart-data-label/)
+- [Προσαρμογή Ετικέτας Δεδομένων Διαγράμματος](/words/el/net/programming-with-charts/chart-data-label/)
+- [Μορφοποίηση Αριθμού Ετικετών Δεδομένων Σε Διάγραμμα](/words/el/net/programming-with-charts/format-number-of-data-label/)
+- [Ετικέτα Δεδομένων Διαγράμματος](/words/el/net/programming-with-charts/chart-data-label/)

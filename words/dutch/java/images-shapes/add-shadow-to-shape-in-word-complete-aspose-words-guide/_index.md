@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Voeg schaduw toe aan een vorm in Word met Aspose.Words. Leer hoe u de
   schaduwkleur in Word kunt wijzigen, offsets, vervaging en doorzichtigheid kunt instellen
   in slechts een paar regels.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

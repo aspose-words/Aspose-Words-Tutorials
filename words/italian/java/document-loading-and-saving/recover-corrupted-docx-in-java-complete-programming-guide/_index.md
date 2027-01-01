@@ -292,6 +292,6 @@ Buon coding, e che i tuoi documenti rimangano integri!
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Recuperare docx corrotti – Guida completa per correggere e processare i documenti](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Come convertire DOCX in PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Come unire più file DOCX usando Aspose.Words per Java](/words/english/java/document-merging/using-document-merging/)
+- [Recuperare docx corrotti – Guida completa per correggere e processare i documenti](/words/it/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Come convertire DOCX in PNG in Java – Aspose.Words](/words/it/java/document-converting/converting-documents-images/)
+- [Come unire più file DOCX usando Aspose.Words per Java](/words/it/java/document-merging/using-document-merging/)

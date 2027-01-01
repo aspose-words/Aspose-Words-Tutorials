@@ -281,6 +281,6 @@ Genom att följa den här guiden vet du nu hur du **sammanfattar word‑dokument
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ladda med kodning i Word‑dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Ladda krypterat i Word‑dokument](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Använd temporär mapp i Word‑dokument](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Ladda med kodning i Word‑dokument](/words/sv/net/programming-with-loadoptions/load-with-encoding/)
+- [Ladda krypterat i Word‑dokument](/words/sv/net/programming-with-loadoptions/load-encrypted-document/)
+- [Använd temporär mapp i Word‑dokument](/words/sv/net/programming-with-loadoptions/use-temp-folder/)

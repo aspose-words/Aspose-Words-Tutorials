@@ -173,6 +173,6 @@ Jeśli którykolwiek plik nie otworzy się, uruchom ponownie skrypt z `load_opti
 
 Następujące samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak odzyskać uszkodzone pliki docx przy użyciu Aspose.Words for Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
-- [Jak przekonwertować DOCX na PDF w Pythonie przy użyciu Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [Jak zapisać Word jako PDF i przekonwertować DOCX na Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Jak odzyskać uszkodzone pliki docx przy użyciu Aspose.Words for Python](/words/pl/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
+- [Jak przekonwertować DOCX na PDF w Pythonie przy użyciu Aspose.Words](/words/pl/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Jak zapisać Word jako PDF i przekonwertować DOCX na Markdown](/words/pl/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

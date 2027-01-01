@@ -194,6 +194,6 @@ Kodlamaktan keyif alın ve sorunsuz PDF sonuçlarının tadını çıkarın!
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words ile Python'da docx'i pdf olarak kaydetme](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [C#'ta Word'ü PDF olarak kaydetme – Şekil Dışa Aktarımlı DOCX'ten PDF'e Tam Rehber](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Aspose.Words kullanarak docx'i pdf olarak kaydetme ve eksik fontları tespit etme](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [Aspose.Words ile Python'da docx'i pdf olarak kaydetme](/words/tr/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [C#'ta Word'ü PDF olarak kaydetme – Şekil Dışa Aktarımlı DOCX'ten PDF'e Tam Rehber](/words/tr/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Aspose.Words kullanarak docx'i pdf olarak kaydetme ve eksik fontları tespit etme](/words/tr/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

@@ -189,6 +189,6 @@ Markdown のスタイリングは限定的です。Aspose.Words は見出し、�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能習得や代替実装アプローチの探求に役立ちます。
 
-- [How to convert docx to markdown with Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [How to save Word as markdown and preserve equations with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
+- [How to convert docx to markdown with Aspose.Words (Python)](/words/ja/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [How to export markdown from a DOCX using Aspose.Words for Python](/words/ja/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [How to save Word as markdown and preserve equations with Aspose.Words for Python](/words/ja/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)

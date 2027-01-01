@@ -268,6 +268,6 @@ Buradan itibaren veri serisi renklerini değiştirme, grafik stilleri uygulama v
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [How to create column chart using Aspose.Words for Java](/words/tr/java/document-conversion-and-export/using-charts/)
+- [How to save document as pdf with Aspose.Words for Java](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Set Default Options For Data Labels In A Chart](/words/tr/net/programming-with-charts/default-options-for-data-labels/)

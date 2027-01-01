@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Erfahren Sie, wie Sie Formen in Word mit C# ausblenden. Dieser Leitfaden
   zeigt außerdem, wie Sie ein Rechteck einfügen und Formen in ein Word‑Dokument mit
   Aspose.Words einfügen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -255,5 +255,5 @@ Als Nächstes können Sie verwandte Themen erkunden, etwa **Aktualisieren von Fo
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Formen in Word‑Dokumenten mit Aspose.Words für .NET einfügen](/words/english/net/working-with-shapes/insert-shape/)
-- [Gruppenform in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
+- [Formen in Word‑Dokumenten mit Aspose.Words für .NET einfügen](/words/de/net/working-with-shapes/insert-shape/)
+- [Gruppenform in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/de/net/working-with-shapes/add-group-shape/)

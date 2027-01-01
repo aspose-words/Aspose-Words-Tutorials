@@ -223,6 +223,6 @@ Des questions ou un scénario de substitution de police difficile ? Laissez un
 
 ## Tutoriels associés
 
-- [Définir les paramètres de secours de police](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Définir les paramètres de secours de police](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Définir les paramètres de secours de police](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Définir les paramètres de secours de police](/words/fr/net/working-with-fonts/set-font-fallback-settings/)
+- [Définir les paramètres de secours de police](/words/fr/net/working-with-fonts/set-font-fallback-settings/)
+- [Définir les paramètres de secours de police](/words/fr/net/working-with-fonts/set-font-fallback-settings/)

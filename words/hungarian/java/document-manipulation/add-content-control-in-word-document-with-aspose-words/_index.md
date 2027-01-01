@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Tartalomvezérlő hozzáadása Word-dokumentumba az Aspose.Words használatával.
   Kövesse ezt a lépésről‑lépésre útmutatót, hogy programozottan beszúrjon egy egyszerű
   szöveges Strukturált Dokumentum Címkét (SDT).
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -220,6 +220,6 @@ Kísérletezzen a kóddal, igazítsa saját űrlap‑generálási munkafolyamat�
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Tartalom hozzáadása Document Builder-rel az Aspose.Words for .NET-ben](/words/english/net/add-content-using-document-builder/)
-- [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Word dokumentum létrehozása táblázattal az Aspose.Words segítségével](/words/english/net/add-content-using-document-builder/build-table/)
+- [Tartalom hozzáadása Document Builder-rel az Aspose.Words for .NET-ben](/words/hu/net/add-content-using-document-builder/)
+- [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/insert-inline-image/)
+- [Word dokumentum létrehozása táblázattal az Aspose.Words segítségével](/words/hu/net/add-content-using-document-builder/build-table/)

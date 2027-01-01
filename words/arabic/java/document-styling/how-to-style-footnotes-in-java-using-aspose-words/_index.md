@@ -232,6 +232,6 @@ public class FootnoteStyler {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ المستند كملف pdf باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [كيفية تغيير حدود الخلايا في الجداول – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
-- [كيفية إضافة علامة مائية – تحويل المستند وتصديره باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
+- [كيفية حفظ المستند كملف pdf باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [كيفية تغيير حدود الخلايا في الجداول – Aspose.Words for Java](/words/ar/java/document-conversion-and-export/formatting-tables-and-table-styles/)
+- [كيفية إضافة علامة مائية – تحويل المستند وتصديره باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/)

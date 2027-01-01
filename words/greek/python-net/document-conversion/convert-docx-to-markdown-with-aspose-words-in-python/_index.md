@@ -177,5 +177,5 @@ python convert_docx.py
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ανάκτηση Κατεστραμμένου DOCX & Μετατροπή Word σε Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Πώς να Εξάγετε LaTeX από το Word – Μετατροπή DOCX σε Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Ανάκτηση Κατεστραμμένου DOCX & Μετατροπή Word σε Markdown](/words/el/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Πώς να Εξάγετε LaTeX από το Word – Μετατροπή DOCX σε Markdown](/words/el/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

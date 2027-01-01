@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: 使用 Aspose.Words 在 Word 文档中添加内容控件。请按照本分步指南以编程方式插入纯文本结构化文档标签（SDT）。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ Document saved to ContentControlExample.docx
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南展示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方式。
 
-- [在 Aspose.Words for .NET 中使用 Document Builder 添加内容](/words/english/net/add-content-using-document-builder/)
-- [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [使用 Aspose.Words 创建带表格的 Word 文档](/words/english/net/add-content-using-document-builder/build-table/)
+- [在 Aspose.Words for .NET 中使用 Document Builder 添加内容](/words/zh/net/add-content-using-document-builder/)
+- [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/zh/net/add-content-using-document-builder/insert-inline-image/)
+- [使用 Aspose.Words 创建带表格的 Word 文档](/words/zh/net/add-content-using-document-builder/build-table/)

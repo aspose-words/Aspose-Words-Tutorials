@@ -241,6 +241,6 @@ Most már tudod, hogyan **how to insert pie chart** egy Word dokumentumba Java s
 
 Ezután érdemes lehet felfedezni:
 
-- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
-- [Diagram tengely elrejtése egy Word dokumentumban](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Vonaldiagram létrehozása Wordben az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Diagram tengely elrejtése egy Word dokumentumban](/words/hu/net/programming-with-charts/hide-chart-axis/)
+- [Vonaldiagram létrehozása Wordben az Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/create-chart-using-shape/)

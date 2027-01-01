@@ -237,6 +237,6 @@ Następnie zapoznaj się z powiązanymi tematami, takimi jak **ładowanie zaszyf
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Odzyskaj uszkodzony DOCX – otwórz i załaduj dokument Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Odzyskaj uszkodzony DOCX – kompletny przewodnik włączania trybu odzyskiwania i uzyskiwania strony](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [odzyskaj uszkodzony docx przy użyciu Aspose.Words – ustaw tryb odzyskiwania i opcje ładowania](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Odzyskaj uszkodzony DOCX – otwórz i załaduj dokument Word](/words/pl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Odzyskaj uszkodzony DOCX – kompletny przewodnik włączania trybu odzyskiwania i uzyskiwania strony](/words/pl/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [odzyskaj uszkodzony docx przy użyciu Aspose.Words – ustaw tryb odzyskiwania i opcje ładowania](/words/pl/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

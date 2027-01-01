@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Word belgesini .NET ile kaydetmeyi, rectangle shape oluşturmayı, shadow
   effect eklemeyi ve dosyayı Aspose.Words for C# kullanarak dışa aktarmayı öğrenin.
   Adım adım rehberi izleyin.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

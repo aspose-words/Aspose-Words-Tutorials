@@ -168,4 +168,4 @@ for filename in os.listdir(source_dir):
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีบันทึก Markdown จาก Word – คู่มือ Python ฉบับสมบูรณ์](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [วิธีบันทึก Markdown จาก Word – คู่มือ Python ฉบับสมบูรณ์](/words/th/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

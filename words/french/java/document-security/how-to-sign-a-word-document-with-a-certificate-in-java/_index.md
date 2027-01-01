@@ -241,6 +241,6 @@ Ensuite, explorez des sujets connexes tels que **l’ajout d’autorités d’ho
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment signer des fichiers docx avec un certificat PFX – guide étape par étape](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-- [Comment signer numériquement un document Word en Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
-- [Signer un document Word en Java avec Aspose.Words – Guide complet](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
+- [Comment signer des fichiers docx avec un certificat PFX – guide étape par étape](/words/fr/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
+- [Comment signer numériquement un document Word en Java](/words/fr/java/document-security/how-to-digitally-sign-word-document-using-java/)
+- [Signer un document Word en Java avec Aspose.Words – Guide complet](/words/fr/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)

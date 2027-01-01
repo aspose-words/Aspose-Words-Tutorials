@@ -241,6 +241,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen zoals **het toevoegen van t
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe docx‑bestanden te ondertekenen met een PFX‑certificaat – stapsgewijze gids](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-- [Hoe een Word‑document digitaal te ondertekenen met Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
-- [Word‑document ondertekenen in Java met Aspose.Words – volledige gids](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
+- [Hoe docx‑bestanden te ondertekenen met een PFX‑certificaat – stapsgewijze gids](/words/nl/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
+- [Hoe een Word‑document digitaal te ondertekenen met Java](/words/nl/java/document-security/how-to-digitally-sign-word-document-using-java/)
+- [Word‑document ondertekenen in Java met Aspose.Words – volledige gids](/words/nl/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)

@@ -171,6 +171,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [บันทึก docx เป็น txt – ส่งออก Word Math เป็น LaTeX ด้วย Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [แปลง docx เป็น txt และส่งออกสมการ Word เป็น LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [บันทึกเอกสารเป็น TXT – ส่งออก Word Math เป็น LaTeX ด้วย Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [บันทึก docx เป็น txt – ส่งออก Word Math เป็น LaTeX ด้วย Python](/words/th/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [แปลง docx เป็น txt และส่งออกสมการ Word เป็น LaTeX](/words/th/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [บันทึกเอกสารเป็น TXT – ส่งออก Word Math เป็น LaTeX ด้วย Aspose.Words](/words/th/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

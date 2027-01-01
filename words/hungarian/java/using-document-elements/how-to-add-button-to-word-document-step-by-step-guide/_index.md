@@ -226,6 +226,6 @@ Ha bármilyen problémába ütközöl, ellenőrizd a könyvtár verzióját és 
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre űrlapmezőket és adjunk tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Inline kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET segítségével](/words/english/net/working-with-shapes/add-group-shape/)
+- [Hogyan hozzunk létre űrlapmezőket és adjunk tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Inline kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/insert-inline-image/)
+- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET segítségével](/words/hu/net/working-with-shapes/add-group-shape/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Μάθετε πώς να εισάγετε έλλειψη και πώς να προσθέσετε σχήμα ορθογωνίου
   στο Word χρησιμοποιώντας το Aspose.Words. Περιλαμβάνει τη μετακίνηση του δρομέα
   στο σχήμα και πώς να δημιουργήσετε ομαδικό σχήμα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -167,5 +167,5 @@ class GroupShapeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε κενό έγγραφο Word και να προσθέσετε κρυφό ellipse shape σε C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-- [Πώς να δημιουργήσετε group shape docx και να προσθέσετε διαδραστικούς ελέγχους σε C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
+- [Πώς να δημιουργήσετε κενό έγγραφο Word και να προσθέσετε κρυφό ellipse shape σε C#](/words/el/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [Πώς να δημιουργήσετε group shape docx και να προσθέσετε διαδραστικούς ελέγχους σε C#](/words/el/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)

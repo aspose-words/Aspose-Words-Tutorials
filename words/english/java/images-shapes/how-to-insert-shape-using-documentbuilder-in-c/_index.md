@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Insert shape using DocumentBuilder in C# to create grouped shapes in
   a DOCX file. Follow this step‑by‑step Aspose.Words guide with full code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -250,6 +250,6 @@ You now know how to **insert shape using DocumentBuilder** to build grouped grap
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/net/working-with-shapes/add-group-shape/)
+- [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/net/add-content-using-document-builder/)

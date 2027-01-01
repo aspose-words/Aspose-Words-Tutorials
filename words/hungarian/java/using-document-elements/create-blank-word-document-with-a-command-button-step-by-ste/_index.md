@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Hozzon létre üres Word-dokumentumot, és szúrjon be parancsgombot az Aspose.Words
   segítségével. Tanulja meg beállítani a gomb méretét, és hozzáadni egy kattintható
   gombot C#-ban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,5 +223,5 @@ Boldog kódolást, és élvezd a gazdagabb Word dokumentumok interaktív vezérl
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-- [Word dokumentum létrehozása az Aspose.Words for .NET használatával](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/add-group-shape/)
+- [Word dokumentum létrehozása az Aspose.Words for .NET használatával](/words/hu/net/add-content-using-document-builder/insert-paragraph/)

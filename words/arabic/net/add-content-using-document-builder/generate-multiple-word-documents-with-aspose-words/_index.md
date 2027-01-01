@@ -238,6 +238,6 @@ Parallel.ForEach(mergedDocument.Split(), (singleInvoice, state, index) =>
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Combine Multiple Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [Apply Row Formatting in Word Documents with Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [Append and Prepend Content in Word Documents Using Aspose.Words](/words/ar/net/document-sections/append-section-content/)
+- [Combine Multiple Word Files with Aspose.Words for Java](/words/ar/java/document-manipulation/cloning-and-combining-documents/)
+- [Apply Row Formatting in Word Documents with Aspose.Words for .NET](/words/ar/net/working-with-table-styles-and-formatting/apply-row-formatting/)

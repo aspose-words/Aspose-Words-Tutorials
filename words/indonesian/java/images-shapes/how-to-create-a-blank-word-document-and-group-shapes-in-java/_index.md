@@ -195,6 +195,6 @@ Silakan sesuaikan kode untuk proyek Anda sendiri, dan bagikan hasil Anda di kome
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Membuat rectangle shape di Word dengan Java – Panduan Lengkap](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Membuat Dokumen Word Java – Tambahkan Rectangle Shape dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Membuat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Membuat rectangle shape di Word dengan Java – Panduan Lengkap](/words/id/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Membuat Dokumen Word Java – Tambahkan Rectangle Shape dengan Efek Bayangan](/words/id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Membuat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-shapes/add-group-shape/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Come recuperare DOCX con Aspose.Words e convertire DOCX in Markdown e
   PDF in Python. Segui questa guida passo passo per salvare facilmente i file markdown.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -175,4 +175,4 @@ Di seguito trovi lo script completo, pronto per l'esecuzione, che incorpora tutt
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Recupera DOCX corrotto e converti Word in Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Recupera DOCX corrotto e converti Word in Markdown](/words/it/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

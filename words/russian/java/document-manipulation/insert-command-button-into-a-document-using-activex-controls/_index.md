@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Вставьте кнопку команды в документ с помощью ActiveX. Узнайте, как добавить
   интерактивную кнопку, установить её текст и добавить элемент управления ActiveX
   за несколько шагов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -191,6 +191,6 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как вставить ActiveX‑кнопку в Word – установить подпись кнопки](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [Как установить позицию кнопки в документе Word с помощью Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Создать пустой документ Word и добавить ActiveX‑кнопку (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Как вставить ActiveX‑кнопку в Word – установить подпись кнопки](/words/ru/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Как установить позицию кнопки в документе Word с помощью Java](/words/ru/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Создать пустой документ Word и добавить ActiveX‑кнопку (Java)](/words/ru/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

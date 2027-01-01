@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Μετατρέψτε docx σε markdown σε C# γρήγορα, μάθετε πώς να εξάγετε εικόνες
   από docx και να αλλάζετε τη διαδρομή της εικόνας κατά την αποθήκευση του Word ως
   markdown.
-draft: false
 keywords:
 - docx to markdown c#
 - how to export images

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Docx gyors aláírása C#-vel. Tanulja meg, hogyan lehet digitálisan aláírni
   Word-dokumentumot tanúsítvánnyal, alkalmazni az aláírást és használni a pfx-et egy
   robusztus példában.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -231,6 +231,6 @@ Miután elsajátítottad a **how to sign docx**‑et, érdemes lehet felfedezni:
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/hu/net/programming-with-digital-signatures/sign-document/)
+- [Word Document - How to Remove Content](/words/hu/net/remove-content/)
+- [Sign Document](/words/hu/net/programming-with-digital-signatures/sign-document/)

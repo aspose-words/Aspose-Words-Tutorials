@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: 'docx na pdf tutoriál: rychle převést dokument Word do PDF pomocí JavaScript
   API LowCode. Naučte se exportovat docx jako PDF během pouhých tří řádků.'
-draft: false
 keywords:
 - docx to pdf tutorial
 - convert word to pdf

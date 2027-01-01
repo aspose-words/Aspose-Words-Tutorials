@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: 使用 Aspose.Words 创建一个空白 Word 文档并隐藏椭圆形状。学习如何在 Word 中隐藏形状、如何插入椭圆以及如何快速创建隐藏形状。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -227,5 +227,5 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方法。
 
-- [在 Word 中使用 Aspose.Words 创建矩形形状 – 步骤指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [使用 Aspose.Words for .NET 在 Word 文档中创建组合形状](/words/english/net/working-with-shapes/add-group-shape/)
+- [在 Word 中使用 Aspose.Words 创建矩形形状 – 步骤指南](/words/zh/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [使用 Aspose.Words for .NET 在 Word 文档中创建组合形状](/words/zh/net/working-with-shapes/add-group-shape/)

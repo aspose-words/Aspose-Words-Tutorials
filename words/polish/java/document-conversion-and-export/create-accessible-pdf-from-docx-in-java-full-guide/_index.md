@@ -279,5 +279,5 @@ Następnie możesz chcieć zbadać **save word as pdf** z własnymi czcionkami l
 ## Powiązane samouczki
 
 - [Zapisz Docx jako PDF z pełnym przewodnikiem Aspose Words w Java](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Eksportuj Docx do PDF – kompletny przewodnik tworzenia dostępnego PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Eksportuj Docx do PDF – kompletny przewodnik tworzenia dostępnego PDF
 - [Konwertuj Docx do PDF w Javie – przewodnik krok po kroku](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)

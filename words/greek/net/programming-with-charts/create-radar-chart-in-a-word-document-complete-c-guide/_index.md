@@ -213,6 +213,6 @@ document.Save("RadialChartGraduations.docx");
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Εισαγωγή Area Chart σε Έγγραφο Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Εισαγωγή Column Chart σε Word Χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Δημιουργία Scatter Chart σε Word Χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Εισαγωγή Area Chart σε Έγγραφο Word | Aspose.Words for .NET](/words/el/net/working-with-charts/insert-area-chart/)
+- [Εισαγωγή Column Chart σε Word Χρησιμοποιώντας Aspose.Words for .NET](/words/el/net/working-with-charts/insert-column-chart/)
+- [Δημιουργία Scatter Chart σε Word Χρησιμοποιώντας Aspose.Words for .NET](/words/el/net/working-with-charts/insert-scatter-chart/)

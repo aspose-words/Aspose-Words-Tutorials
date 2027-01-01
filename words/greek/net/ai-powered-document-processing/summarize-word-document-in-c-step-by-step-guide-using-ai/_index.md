@@ -282,6 +282,6 @@ dotnet run
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Φόρτωση με κωδικοποίηση σε έγγραφο Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Φόρτωση κρυπτογραφημένου σε έγγραφο Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Χρήση προσωρινού φακέλου σε έγγραφο Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Φόρτωση με κωδικοποίηση σε έγγραφο Word](/words/el/net/programming-with-loadoptions/load-with-encoding/)
+- [Φόρτωση κρυπτογραφημένου σε έγγραφο Word](/words/el/net/programming-with-loadoptions/load-encrypted-document/)
+- [Χρήση προσωρινού φακέλου σε έγγραφο Word](/words/el/net/programming-with-loadoptions/use-temp-folder/)

@@ -174,4 +174,4 @@ Prêt à automatiser votre flux de documentation ? Essayez de convertir un lot
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer docx en txt – Exporter les mathématiques Word en LaTeX avec C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Enregistrer docx en txt – Exporter les mathématiques Word en LaTeX avec C#](/words/fr/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

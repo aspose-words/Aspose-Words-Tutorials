@@ -200,6 +200,6 @@ Silakan sesuaikan skrip dengan alur kerja Anda, bereksperimen dengan berbagai en
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [save docx as txt – Complete Guide to Export Word Equations](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/id/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [save docx as txt – Export Word Math to LaTeX with Python](/words/id/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [save docx as txt – Complete Guide to Export Word Equations](/words/id/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

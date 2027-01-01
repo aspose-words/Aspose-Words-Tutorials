@@ -237,5 +237,5 @@ ActiveX 挿入方法と **Word ドキュメントにボタンを作成** のサ�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を試したりするのに役立ちます。
 
-- [Aspose.Words を使用した Word ドキュメントへの ActiveX ボタンの追加方法](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [ActiveX ボタン付き Word ドキュメントの作成 – C# ガイド](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Aspose.Words を使用した Word ドキュメントへの ActiveX ボタンの追加方法](/words/ja/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [ActiveX ボタン付き Word ドキュメントの作成 – C# ガイド](/words/ja/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

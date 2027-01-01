@@ -216,6 +216,6 @@ public class ActiveXButtonDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का पता लगा सकें।
 
-- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में शैप्स डालें](/words/english/net/working-with-shapes/insert-shape/)
-- [Aspose.Words का उपयोग करके Word दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Word दस्तावेज़ हेडर में इमेज डालें | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
+- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में शैप्स डालें](/words/hi/net/working-with-shapes/insert-shape/)
+- [Aspose.Words का उपयोग करके Word दस्तावेज़ में इनलाइन इमेज डालें](/words/hi/net/add-content-using-document-builder/insert-inline-image/)
+- [Word दस्तावेज़ हेडर में इमेज डालें | Aspose.Words for .NET](/words/hi/net/header-footer-formatting/insert-image/)

@@ -190,6 +190,6 @@ Boldog kódolást, és legyenek a dokumentumaid mindig a kívánt betűkkel rend
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Using Fonts in Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Using Fonts in Aspose.Words for Java](/words/hu/java/using-document-elements/using-fonts/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/hu/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/hu/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

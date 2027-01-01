@@ -223,6 +223,6 @@ Om du stöter på problem, lämna en kommentar nedan. Lycka till med kodandet, o
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/sv/java/document-loading-and-saving/using-load-options/)
+- [How to remove footers from Word documents using Aspose.Words for Java](/words/sv/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/sv/java/document-operations/aspose-words-java-master-word-processing/)

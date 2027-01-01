@@ -179,5 +179,5 @@ Genom att behärska stegen ovan kan du **export word document txt** i vilken aut
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Convert docx till txt – Komplett guide för att spara Word som ren text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Word till PDF‑handledning: Konvertera DOCX till PDF med Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Convert docx till txt – Komplett guide för att spara Word som ren text](/words/sv/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Word till PDF‑handledning: Konvertera DOCX till PDF med Aspose.Words](/words/sv/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

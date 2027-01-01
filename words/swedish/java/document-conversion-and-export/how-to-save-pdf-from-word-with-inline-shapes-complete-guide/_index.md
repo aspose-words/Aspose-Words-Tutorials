@@ -232,6 +232,6 @@ Ge det ett försök, justera alternativen, och du kommer snabbt se varför detta
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [aspose word to pdf – Convert DOCX to PDF in Java](/words/sv/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/sv/java/document-converting/using-document-converting/)
+- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/sv/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

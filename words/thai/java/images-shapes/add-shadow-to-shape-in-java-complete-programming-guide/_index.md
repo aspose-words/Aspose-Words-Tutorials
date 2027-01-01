@@ -247,6 +247,6 @@ public class ShadowDemo {
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปร่างสี่เหลี่ยมพร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [วิธีเพิ่มลายน้ำให้กับเอกสารโดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปร่างสี่เหลี่ยมพร้อมเอฟเฟกต์เงา](/words/th/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/th/java/document-manipulation/adding-content-using-documentbuilder/)
+- [วิธีเพิ่มลายน้ำให้กับเอกสารโดยใช้ Aspose.Words for Java](/words/th/java/document-conversion-and-export/using-watermarks-to-documents/)

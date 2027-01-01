@@ -289,5 +289,5 @@ Od tady můžete:
 
 ## Co byste se měli naučit dál?
 
-- [Jak vložit obrázky do Markdownu při převodu DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Uložit obrázky z Wordu – převod Wordu na Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Jak vložit obrázky do Markdownu při převodu DOCX](/words/cs/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Uložit obrázky z Wordu – převod Wordu na Markdown s Aspose](/words/cs/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

@@ -181,5 +181,5 @@ if __name__ == "__main__":
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Конвертация docx в txt – Полное руководство по сохранению Word в виде простого текста](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Учебник Word в PDF: Конвертация DOCX в PDF с помощью Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Конвертация docx в txt – Полное руководство по сохранению Word в виде простого текста](/words/ru/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Учебник Word в PDF: Конвертация DOCX в PDF с помощью Aspose.Words](/words/ru/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

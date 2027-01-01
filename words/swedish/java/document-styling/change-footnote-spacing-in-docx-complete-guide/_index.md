@@ -215,6 +215,6 @@ Har du fler frågor om **justera fotnotseparator** eller andra Word‑automatise
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ändra asiatiskt styckeavstånd och indrag i Word-dokument](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Ändra asiatiskt styckeavstånd och indrag](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Ändra asiatiskt styckeavstånd och indrag](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Ändra asiatiskt styckeavstånd och indrag i Word-dokument](/words/sv/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Ändra asiatiskt styckeavstånd och indrag](/words/sv/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Ändra asiatiskt styckeavstånd och indrag](/words/sv/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

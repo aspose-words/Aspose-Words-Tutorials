@@ -225,6 +225,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء PDF قابل للوصول من Word – التحويل إلى PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [إنشاء PDF قابل للوصول – دليل خطوة بخطوة للامتثال PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [إنشاء PDF قابل للوصول من Word – التحويل إلى PDF/UA](/words/ar/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [إنشاء PDF قابل للوصول – دليل خطوة بخطوة للامتثال PDF/UA](/words/ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/ar/java/document-converting/using-document-converting/)

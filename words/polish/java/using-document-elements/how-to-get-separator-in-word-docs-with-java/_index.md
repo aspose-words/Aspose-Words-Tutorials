@@ -292,6 +292,6 @@ Next, consider exploring related topics such as **updating footnote numbering**,
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Jak ładować dokumenty Word przy użyciu Aspose.Words Java: Kompletny przewodnik](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Jak usunąć stopki z dokumentów Word przy użyciu Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Jak konwertować Word do PDF przy użyciu Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Jak ładować dokumenty Word przy użyciu Aspose.Words Java: Kompletny przewodnik](/words/pl/java/document-operations/aspose-words-java-master-word-processing/)
+- [Jak usunąć stopki z dokumentów Word przy użyciu Aspose.Words for Java](/words/pl/java/document-manipulation/removing-content-from-documents/)
+- [Jak konwertować Word do PDF przy użyciu Aspose.Words for Java](/words/pl/java/document-converting/using-document-converting/)

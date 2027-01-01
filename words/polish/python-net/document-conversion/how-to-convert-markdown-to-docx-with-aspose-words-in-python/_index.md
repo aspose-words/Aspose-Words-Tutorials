@@ -232,5 +232,5 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Konwertuj plik Docx na Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Mistrzostwo Aspose.Words dla Pythona: formatowanie tabel i list w Markdown](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
+- [Konwertuj plik Docx na Markdown](/words/pl/net/basic-conversions/docx-to-markdown/)
+- [Mistrzostwo Aspose.Words dla Pythona: formatowanie tabel i list w Markdown](/words/pl/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)

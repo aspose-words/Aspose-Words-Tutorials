@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: 如何快速为形状设置阴影。了解如何添加形状阴影、设置阴影颜色以及使用 Aspose.Words for .NET 自定义形状阴影。
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

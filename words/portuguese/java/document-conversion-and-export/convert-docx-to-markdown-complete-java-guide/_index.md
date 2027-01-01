@@ -201,6 +201,6 @@ Tem dúvidas sobre como lidar com tabelas, notas de rodapé ou fontes personaliz
 
 ## Tutoriais Relacionados
 
-- [Como Exportar Markdown com Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Como Exportar LaTeX do Word: Converter DOCX para Markdown e Salvar como PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Converter docx para markdown – Exportar Equações Matemáticas para LaTeX com Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Como Exportar Markdown com Aspose.Words para Java](/words/pt/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Como Exportar LaTeX do Word: Converter DOCX para Markdown e Salvar como PDF](/words/pt/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Converter docx para markdown – Exportar Equações Matemáticas para LaTeX com Aspose.Words](/words/pt/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

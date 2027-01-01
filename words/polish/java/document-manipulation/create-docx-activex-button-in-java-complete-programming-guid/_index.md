@@ -238,6 +238,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Jak wczytać HTML i zapisać jako DOCX przy użyciu Aspose.Words dla Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Jak tworzyć dokumenty PDF przy użyciu Aspose.Words dla Java | Document Processing API](/words/english/java/)
+- [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Java](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Jak wczytać HTML i zapisać jako DOCX przy użyciu Aspose.Words dla Java](/words/pl/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Jak tworzyć dokumenty PDF przy użyciu Aspose.Words dla Java | Document Processing API](/words/pl/java/)

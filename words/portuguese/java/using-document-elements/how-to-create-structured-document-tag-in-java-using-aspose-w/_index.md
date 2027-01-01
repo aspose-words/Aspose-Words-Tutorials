@@ -205,6 +205,6 @@ Sinta‑se à vontade para experimentar diferentes tipos de tag, títulos e loca
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar novo documento Word – Guia passo a passo para adicionar uma tag estruturada](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [Criar documento Word com um controle de conteúdo de texto simples](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Adicionar controle de conteúdo em documento Word com Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Criar novo documento Word – Guia passo a passo para adicionar uma tag estruturada
+- [Criar documento Word com um controle de conteúdo de texto simples](/words/pt/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- Adicionar controle de conteúdo em documento Word com Aspose.Words

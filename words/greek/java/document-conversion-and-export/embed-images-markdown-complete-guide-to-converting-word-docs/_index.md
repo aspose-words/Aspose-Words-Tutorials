@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Μάθετε πώς να ενσωματώσετε εικόνες markdown κατά τη μετατροπή από Word
   σε Markdown με το Aspose.Words. Μετατρέψτε docx σε markdown και εξάγετε το Word
   markdown αποδοτικά.
-draft: false
 keywords:
 - how to embed images
 - convert docx to markdown

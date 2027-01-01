@@ -241,5 +241,5 @@ Eksik `Papyrus.ttf` dosyasını `C:\MyCustomFonts` içine koyup programı tekrar
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları daha derinlemesine ele alır. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Set Fonts Folders System And Custom Folder](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Set Fonts Folders System And Custom Folder](/words/tr/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/tr/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Words kullanarak C#'ta Word belgesi oluşturmayı, yer tutucu metin
   ayarlamayı, liste öğeleri eklemeyi ve zengin Word otomasyonu için SDT kontrollerini
   kullanmayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,6 +221,6 @@ Farklı denetim türleri, stil seçenekleri ve entegrasyon senaryoları ile dene
 
 Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.Words for .NET ile Word Belgesi Oluşturma](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words Kullanarak Başlık ve Altbilgi ile Word Belgesi Oluşturma](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Aspose.Words for .NET ile Word Belgesinde Stilize Tablo Oluşturma](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Aspose.Words for .NET ile Word Belgesi Oluşturma](/words/tr/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words Kullanarak Başlık ve Altbilgi ile Word Belgesi Oluşturma](/words/tr/net/header-footer-formatting/create-header-footer/)
+- [Aspose.Words for .NET ile Word Belgesinde Stilize Tablo Oluşturma](/words/tr/net/working-with-table-styles-and-formatting/create-table-style/)

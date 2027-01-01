@@ -230,6 +230,6 @@ Miłego kodowania i śmiało eksperymentuj z dodatkowymi opcjami — Twoje PDF-y
 
 Kolejne samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak wyeksportować LaTeX z Worda: konwertuj DOCX do Markdown i zapisz jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Jak konwertować Word do PDF przy użyciu Aspose.Words dla Java](/words/english/java/document-converting/using-document-converting/)
-- [Jak załadować HTML i zapisać jako DOCX przy użyciu Aspose.Words dla Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Jak wyeksportować LaTeX z Worda: konwertuj DOCX do Markdown i zapisz jako PDF](/words/pl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Jak konwertować Word do PDF przy użyciu Aspose.Words dla Java](/words/pl/java/document-converting/using-document-converting/)
+- [Jak załadować HTML i zapisać jako DOCX przy użyciu Aspose.Words dla Java](/words/pl/java/document-loading-and-saving/loading-and-saving-html-documents/)

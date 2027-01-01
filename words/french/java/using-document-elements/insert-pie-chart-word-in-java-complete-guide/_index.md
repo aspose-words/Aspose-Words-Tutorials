@@ -214,6 +214,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un diagramme en colonnes avec Aspose.Words pour Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Utilisation de l’API Word Chart](/words/english/net/programming-with-charts/)
-- [Insérer un diagramme à bulles dans Word avec Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Comment créer un diagramme en colonnes avec Aspose.Words pour Java](/words/fr/java/document-conversion-and-export/using-charts/)
+- [Utilisation de l’API Word Chart](/words/fr/net/programming-with-charts/)
+- [Insérer un diagramme à bulles dans Word avec Aspose.Words pour .NET](/words/fr/net/working-with-charts/insert-bubble-chart/)

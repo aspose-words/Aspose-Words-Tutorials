@@ -205,6 +205,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как экспортировать markdown из Word‑документа с помощью Aspose.Words](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
-- [Как сохранить docx как markdown с LaTeX, используя Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [Как конвертировать markdown в docx с помощью Aspose.Words в Python](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+- [Как экспортировать markdown из Word‑документа с помощью Aspose.Words](/words/ru/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
+- [Как сохранить docx как markdown с LaTeX, используя Aspose.Words](/words/ru/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [Как конвертировать markdown в docx с помощью Aspose.Words в Python](/words/ru/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)

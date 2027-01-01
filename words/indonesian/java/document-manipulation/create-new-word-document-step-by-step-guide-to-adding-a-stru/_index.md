@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Buat dokumen Word baru dengan Structured Document Tag berformat teks
   biasa. Pelajari cara membuat kontrol di Word menggunakan Aspose.Words dalam hitungan
   menit.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -206,6 +206,6 @@ Jika Anda menemukan panduan ini berguna, pertimbangkan untuk menjelajahi topik t
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Dokumen Word Baru](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Buat Dokumen Word dengan Tabel Menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Buat Dokumen Word Baru](/words/id/net/add-content-using-documentbuilder/create-new-document/)
+- [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/id/net/add-content-using-document-builder/insert-paragraph/)
+- [Buat Dokumen Word dengan Tabel Menggunakan Aspose.Words](/words/id/net/add-content-using-document-builder/build-table/)

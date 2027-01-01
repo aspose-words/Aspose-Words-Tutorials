@@ -207,6 +207,6 @@ doc.Save("GroupedShapesDemo.docx");
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [使用 Aspose.Words for .NET 在 Word 文档中插入形状](/words/english/net/working-with-shapes/insert-shape/)
-- [如何在 Word 文档中使用 Aspose.Words 创建并在组形状内插入椭圆和矩形形状](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [如何使用 Aspose.Words 在 Word 文档中对形状进行分组](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
+- [使用 Aspose.Words for .NET 在 Word 文档中插入形状](/words/zh/net/working-with-shapes/insert-shape/)
+- 如何在 Word 文档中使用 Aspose.Words 创建并在组形状内插入椭圆和矩形形状
+- [如何使用 Aspose.Words 在 Word 文档中对形状进行分组](/words/zh/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

@@ -227,6 +227,6 @@ Se incontri problemi, lascia un commento qui sotto. Buona programmazione e godit
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come impostare LoadOptions in Aspose.Words per Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Come rimuovere i piè di pagina dai documenti Word usando Aspose.Words per Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java: Guida Completa all'Elaborazione di Documenti Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Come impostare LoadOptions in Aspose.Words per Java](/words/it/java/document-loading-and-saving/using-load-options/)
+- [Come rimuovere i piè di pagina dai documenti Word usando Aspose.Words per Java](/words/it/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java: Guida Completa all'Elaborazione di Documenti Word](/words/it/java/document-operations/aspose-words-java-master-word-processing/)

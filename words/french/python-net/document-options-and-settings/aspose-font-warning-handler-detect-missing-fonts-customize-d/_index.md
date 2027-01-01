@@ -244,5 +244,5 @@ Vous avez maintenant une maîtrise solide du **Gestionnaire d’avertissement de
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Master Document Loading with Aspose.Words for Python](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/fr/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Master Document Loading with Aspose.Words for Python](/words/fr/python-net/document-operations/mastering-aspose-words-document-loading-python/)

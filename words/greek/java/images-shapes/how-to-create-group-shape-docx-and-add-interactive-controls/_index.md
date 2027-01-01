@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Μάθετε πώς να δημιουργήσετε ομάδα σχημάτων σε docx, να εισάγετε κουμπί
   εντολής ActiveX και να φορτώσετε Markdown σε έγγραφο Word με ένα πλήρες παράδειγμα
   C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -294,5 +294,5 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/el/net/working-with-shapes/add-group-shape/)
+- [Create markdown from word – Complete C# Guide](/words/el/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

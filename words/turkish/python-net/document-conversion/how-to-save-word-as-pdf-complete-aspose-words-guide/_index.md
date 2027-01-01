@@ -243,6 +243,6 @@ Bir sorunla karşılaşırsanız ya da paylaşacak akıllı bir optimizasyonunuz
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.Words for Java ile belgeyi PDF olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words – Tam C# Kılavuzu ile Word'ü PDF Olarak Kaydetme](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Aspose.Words – Tam C# Kılavuzu ile docx'i PDF Olarak Kaydetme](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words for Java ile belgeyi PDF olarak kaydetme](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words – Tam C# Kılavuzu ile Word'ü PDF Olarak Kaydetme](/words/tr/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words – Tam C# Kılavuzu ile docx'i PDF Olarak Kaydetme](/words/tr/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

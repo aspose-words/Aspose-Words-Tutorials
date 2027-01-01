@@ -253,6 +253,6 @@ public class ShadowEffectDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自のプロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Word ドキュメント作成 Java – 影効果付き矩形形状の追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java を使用して HTML をロードし DOCX に保存する方法](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Aspose.Words for Java で PDF に文書を保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Word ドキュメント作成 Java – 影効果付き矩形形状の追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java を使用して HTML をロードし DOCX に保存する方法](/words/ja/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Aspose.Words for Java で PDF に文書を保存する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-pdf/)

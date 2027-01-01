@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Δημιουργήστε έγγραφο Word προγραμματιστικά χρησιμοποιώντας C#. Μάθετε
   πώς να δημιουργήσετε έλεγχο περιεχομένου Word και να αποθηκεύσετε τη διαδρομή του
   αρχείου εγγράφου σε λίγα λεπτά.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,6 +249,6 @@ Document saved successfully to: C:\YourPath\WordAutomationDemo\Output\SDT.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
-- [Δημιουργία Νέου Εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Δημιουργία Εγγράφου Word με Πίνακα Περιεχομένων σε .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Δημιουργία Νέου Εγγράφου Word](/words/el/net/add-content-using-documentbuilder/create-new-document/)
+- [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας Aspose.Words](/words/el/net/add-content-using-document-builder/build-table/)
+- [Δημιουργία Εγγράφου Word με Πίνακα Περιεχομένων σε .NET](/words/el/net/add-content-using-document-builder/insert-table-contents/)

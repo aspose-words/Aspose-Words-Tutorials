@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: 使用 Aspose.Words 创建空白 Word 文档并插入命令按钮。学习在 C# 中设置按钮大小并添加可点击的按钮。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,5 +221,5 @@ namespace WordButtonDemo
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [使用 Aspose.Words for .NET 在 Word 文档中创建组合形状](/words/english/net/working-with-shapes/add-group-shape/)
-- [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [使用 Aspose.Words for .NET 在 Word 文档中创建组合形状](/words/zh/net/working-with-shapes/add-group-shape/)
+- [使用 Aspose.Words for .NET 创建 Word 文档](/words/zh/net/add-content-using-document-builder/insert-paragraph/)

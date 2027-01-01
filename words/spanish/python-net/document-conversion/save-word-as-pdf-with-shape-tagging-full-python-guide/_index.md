@@ -227,5 +227,5 @@ Acabamos de cubrir cómo **guardar Word como PDF** asegurando que las formas flo
 
 ## ¿Qué Deberías Aprender a Continuación?
 
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/es/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/es/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

@@ -254,6 +254,6 @@ Voel je vrij om met andere tekens of woorden te experimenteren om ze aan te late
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Documentstijlseparator invoegen in Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Paragraafstijlseparator ophalen in Word‑document](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [Hoe Word‑documenten te laden met Aspose.Words Java: uitgebreide gids](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Documentstijlseparator invoegen in Word](/words/nl/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Paragraafstijlseparator ophalen in Word‑document](/words/nl/net/document-formatting/get-paragraph-style-separator/)
+- [Hoe Word‑documenten te laden met Aspose.Words Java: uitgebreide gids](/words/nl/java/document-operations/aspose-words-java-master-word-processing/)

@@ -261,6 +261,6 @@ PDF/UA uyumluluğu, lisanslama veya diğer Word öğeleriyle ilgili sorularını
 
 ## İlgili Öğreticiler
 
-- [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java kullanarak Word'ü PDF'e Dönüştürme](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Java'da DOCX'i PDF'e Dönüştür](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java kullanarak Word'ü PDF'e Dönüştürme](/words/tr/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Java'da DOCX'i PDF'e Dönüştür](/words/tr/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

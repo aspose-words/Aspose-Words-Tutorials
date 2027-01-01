@@ -269,6 +269,6 @@ chart.setShowGraduations(false);
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που επιδείχθηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε γράφημα στήλης χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Ορισμός προεπιλεγμένων επιλογών για ετικέτες δεδομένων σε γράφημα](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Πώς να δημιουργήσετε γράφημα στήλης χρησιμοποιώντας Aspose.Words for Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/el/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Ορισμός προεπιλεγμένων επιλογών για ετικέτες δεδομένων σε γράφημα](/words/el/net/programming-with-charts/default-options-for-data-labels/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 学习如何创建 ActiveX 控件，设置按钮大小，并使用完整的 C# 示例将按钮添加到 Word 中。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,6 +249,6 @@ for (int i = 0; i < 3; i++)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方案，每篇均提供完整可运行的代码示例和逐步说明。
 
-- [在 .NET 中创建带浮动图片的 Word 文档](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [使用 Aspose.Words 在 Word 文档中创建页眉页脚](/words/english/net/header-footer-formatting/create-header-footer/)
-- [从 Word 创建可访问的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [在 .NET 中创建带浮动图片的 Word 文档](/words/zh/net/add-content-using-document-builder/insert-floating-image/)
+- [使用 Aspose.Words 在 Word 文档中创建页眉页脚](/words/zh/net/header-footer-formatting/create-header-footer/)
+- [从 Word 创建可访问的 PDF – 完整指南](/words/zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

@@ -187,6 +187,6 @@ Dengan mengikuti tutorial ini Anda kini tahu cara **membuat dokumen Word kosong*
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat dokumen Word kosong dan tambahkan tombol ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [Cara menyisipkan tombol perintah dalam dokumen Word menggunakan Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Cara membuat dokumen Word kosong dengan Aspose.Words untuk Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Buat dokumen Word kosong dan tambahkan tombol ActiveX (Java)](/words/id/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Cara menyisipkan tombol perintah dalam dokumen Word menggunakan Java](/words/id/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Cara membuat dokumen Word kosong dengan Aspose.Words untuk Java](/words/id/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

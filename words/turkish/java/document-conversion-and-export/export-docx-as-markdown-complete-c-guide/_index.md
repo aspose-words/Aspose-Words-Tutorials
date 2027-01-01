@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: C#'ta adım adım kodla DOCX'i markdown olarak dışa aktarın. Word'ü markdown'a
   nasıl dönüştüreceğinizi, boş paragrafları nasıl koruyacağınızı ve belgeyi markdown
   olarak nasıl kaydedeceğinizi öğrenin.
-draft: false
 keywords:
 - export docx as markdown
 - convert word to markdown

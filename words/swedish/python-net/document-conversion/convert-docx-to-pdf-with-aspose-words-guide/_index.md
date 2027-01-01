@@ -212,6 +212,6 @@ Har du en variant du vill dela—kanske ett knepigt diagram som vägrade rendera
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Konvertera DOCX till PDF i Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Konvertera Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
+- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/sv/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Konvertera DOCX till PDF i Java](/words/sv/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Konvertera Word till PDF med Aspose.Words för Java](/words/sv/java/document-converting/exporting-documents-to-pdf/)

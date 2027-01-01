@@ -303,6 +303,6 @@ aw.License().set_license("Aspose.Words.lic")
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
-- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown του Aspose.Words σε Python για Βελτιωμένη Επεξεργασία Εγγράφων](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Πώς να Διαχειριστείτε τις Μεταβλητές Εγγράφου με Aspose.Words σε Python: Ένας Πλήρης Οδηγός](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [Απελευθερώστε τη Δύναμη της Αυτοματοποίησης Εγγράφων: Δημιουργία Ασφαλών και Συμμορφούμενων Αρχείων DOCX με Aspose.Words σε Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown του Aspose.Words σε Python για Βελτιωμένη Επεξεργασία Εγγράφων](/words/el/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Πώς να Διαχειριστείτε τις Μεταβλητές Εγγράφου με Aspose.Words σε Python: Ένας Πλήρης Οδηγός](/words/el/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Απελευθερώστε τη Δύναμη της Αυτοματοποίησης Εγγράφων: Δημιουργία Ασφαλών και Συμμορφούμενων Αρχείων DOCX με Aspose.Words σε Python](/words/el/python-net/security-protection/aspose-words-python-docx-security/)

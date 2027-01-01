@@ -215,6 +215,6 @@ Kodlamaktan keyif alın!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve birbirine yakın konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Word Belgesine Alan Grafiği Ekle | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Aspose.Words for .NET ile Word'de Sütun Grafiği Ekle](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET ile Word Dağılım Grafiği Oluştur](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Word Belgesine Alan Grafiği Ekle | Aspose.Words for .NET](/words/tr/net/working-with-charts/insert-area-chart/)
+- [Aspose.Words for .NET ile Word'de Sütun Grafiği Ekle](/words/tr/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET ile Word Dağılım Grafiği Oluştur](/words/tr/net/working-with-charts/insert-scatter-chart/)

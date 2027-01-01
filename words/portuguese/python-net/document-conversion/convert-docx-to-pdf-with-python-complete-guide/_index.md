@@ -270,6 +270,6 @@ Tem mais perguntas sobre **converter documento Word para pdf python** ou quer ve
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui código completo e funcional com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como converter Word para PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-- [Converter arquivo Word para PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Criar PDF acessível a partir de Word – Converter para PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Como converter Word para PDF usando Aspose.Words para Java](/words/pt/java/document-converting/using-document-converting/)
+- [Converter arquivo Word para PDF](/words/pt/net/basic-conversions/docx-to-pdf/)
+- [Criar PDF acessível a partir de Word – Converter para PDF/UA](/words/pt/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)

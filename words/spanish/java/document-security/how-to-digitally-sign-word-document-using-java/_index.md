@@ -261,6 +261,6 @@ Ahora sabes cómo **digitally sign Word document** usando Java, desde cargar el 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Detectar firma digital en documento Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Acceder y verificar firma en documento Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Firmar línea de firma existente en documento Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Detectar firma digital en documento Word](/words/es/net/programming-with-fileformat/detect-document-signatures/)
+- [Acceder y verificar firma en documento Word](/words/es/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Firmar línea de firma existente en documento Word](/words/es/net/programming-with-digital-signatures/signing-existing-signature-line/)

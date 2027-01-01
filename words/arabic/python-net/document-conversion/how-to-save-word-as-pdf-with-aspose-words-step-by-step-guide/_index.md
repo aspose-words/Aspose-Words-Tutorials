@@ -203,5 +203,5 @@ python convert_to_pdf.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ Word كملف PDF باستخدام Aspose.Words – دليل C# كامل](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [حفظ Word كملف PDF باستخدام Aspose Words – دليل C# كامل](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [حفظ Word كملف PDF باستخدام Aspose.Words – دليل C# كامل](/words/ar/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [حفظ Word كملف PDF باستخدام Aspose Words – دليل C# كامل](/words/ar/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

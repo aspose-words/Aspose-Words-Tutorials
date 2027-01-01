@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Apprenez à créer une forme rectangulaire dans un document Word avec C#.
   Le guide couvre également la définition de la taille de la forme, la définition
   de la position de la forme et le regroupement des formes dans Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -241,4 +241,4 @@ N'hésitez pas à expérimenter avec différentes tailles, positions et types de
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/fr/net/working-with-shapes/add-group-shape/)

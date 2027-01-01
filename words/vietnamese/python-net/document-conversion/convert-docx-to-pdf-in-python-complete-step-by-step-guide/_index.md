@@ -199,5 +199,5 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy nhấn like, chia sẻ v
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/)
-- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Convert Word to PDF with Aspose.Words for Java](/words/vi/java/document-converting/)
+- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/vi/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Tanulja meg, hogyan lehet digitális aláírással aláírni Word dokumentumot
   szerződésfájlokhoz. Ez az útmutató bemutatja az x509 tanúsítvány PFX-ből történő
   betöltését és az aláírás létrehozását.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,6 +214,6 @@ Nyugodtan igazítsa a kódot saját projektstruktúrájához, és jó aláírás
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Word dokumentum digitális aláírásának észlelése](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Aláírás elérése és ellenőrzése Word dokumentumban](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Meglévő aláírási sor aláírása Word dokumentumban](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Word dokumentum digitális aláírásának észlelése](/words/hu/net/programming-with-fileformat/detect-document-signatures/)
+- [Aláírás elérése és ellenőrzése Word dokumentumban](/words/hu/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Meglévő aláírási sor aláírása Word dokumentumban](/words/hu/net/programming-with-digital-signatures/signing-existing-signature-line/)

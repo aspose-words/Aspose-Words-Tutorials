@@ -201,6 +201,6 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Load markdown underline in Java – complete programming guide](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
-- [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-- [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Load markdown underline in Java – complete programming guide](/words/el/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
+- [How to Load Markdown in Java – Complete Guide](/words/el/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [How to read and load a Markdown file in Java with Aspose.Words](/words/el/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)

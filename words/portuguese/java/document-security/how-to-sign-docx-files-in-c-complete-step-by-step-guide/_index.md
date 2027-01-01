@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Como assinar docx rapidamente usando C#. Aprenda a assinar digitalmente
   um documento Word com um certificado, aplicar a assinatura e usar pfx em um exemplo
   robusto.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -230,6 +230,6 @@ Agora que você dominou **como assinar docx**, pode querer explorar:
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Assinar Documento Word](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Documento Word – Como Remover Conteúdo](/words/english/net/remove-content/)
-- [Assinar Documento](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Assinar Documento Word](/words/pt/net/programming-with-digital-signatures/sign-document/)
+- [Documento Word – Como Remover Conteúdo](/words/pt/net/remove-content/)
+- [Assinar Documento](/words/pt/net/programming-with-digital-signatures/sign-document/)

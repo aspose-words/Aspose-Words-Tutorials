@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: إنشاء مستند Word فارغ، إضافة شكل مستطيل، وإخفاء الشكل في Word باستخدام
   Aspose.Words. كود خطوة بخطوة لمطوري .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -189,6 +189,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word – كيفية إضافة شكل مستطيل وظل](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
-- [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [إنشاء مستند Word فارغ مع شكل إهليلجي مخفي – دليل C# كامل](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
+- [إنشاء مستند Word – كيفية إضافة شكل مستطيل وظل](/words/ar/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
+- [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-shapes/add-group-shape/)
+- [إنشاء مستند Word فارغ مع شكل إهليلجي مخفي – دليل C# كامل](/words/ar/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)

@@ -202,6 +202,6 @@ Fühlen Sie sich frei, mit verschiedenen Segment‑Indizes, Farben und Führungs
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
-- [Datums‑ und Zeitwerte zur Achse eines Diagramms hinzufügen](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [Säulendiagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-column-chart/)
+- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/de/java/document-conversion-and-export/using-charts/)
+- [Datums‑ und Zeitwerte zur Achse eines Diagramms hinzufügen](/words/de/net/programming-with-charts/date-time-values-to-axis/)
+- [Säulendiagramm in Word mit Aspose.Words für .NET einfügen](/words/de/net/working-with-charts/insert-column-chart/)

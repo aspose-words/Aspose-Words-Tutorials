@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Πώς να προσθέσετε γρήγορα SDT με το Aspose.Words. Μάθετε πώς να δημιουργήσετε
   πλαίσιο κράτησης λέξης και να εισάγετε έλεγχο απλού κειμένου σε αρχείο .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ After the SDT
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Πώς να δημιουργήσετε Editable Ranges σε έγγραφα μόνο για ανάγνωση χρησιμοποιώντας Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Προσθήκη σελιδοδεικτών Word με Aspose.Words for Java – Εισαγωγή, Ενημέρωση, Διαγραφή](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/el/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Πώς να δημιουργήσετε Editable Ranges σε έγγραφα μόνο για ανάγνωση χρησιμοποιώντας Aspose.Words for Java](/words/el/java/security-protection/editable-ranges-aspose-words-java/)
+- [Προσθήκη σελιδοδεικτών Word με Aspose.Words for Java – Εισαγωγή, Ενημέρωση, Διαγραφή](/words/el/java/content-management/aspose-words-java-manage-bookmarks/)

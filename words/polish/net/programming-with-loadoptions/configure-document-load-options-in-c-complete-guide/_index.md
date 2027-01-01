@@ -261,6 +261,6 @@ Miłego kodowania i niech Twoje dokumenty zawsze renderują się dokładnie tak,
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Opanuj opcje ładowania Markdown w Aspose.Words w Pythonie dla zaawansowanego przetwarzania dokumentów](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Optymalizacja ładowania dokumentów przy użyciu opcji HTML, RTF i TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Używanie opcji i ustawień dokumentu w Aspose.Words dla Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Opanuj opcje ładowania Markdown w Aspose.Words w Pythonie dla zaawansowanego przetwarzania dokumentów](/words/pl/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Optymalizacja ładowania dokumentów przy użyciu opcji HTML, RTF i TXT](/words/pl/java/word-processing/optimizing-document-loading-options/)
+- [Używanie opcji i ustawień dokumentu w Aspose.Words dla Java](/words/pl/java/document-manipulation/using-document-options-and-settings/)

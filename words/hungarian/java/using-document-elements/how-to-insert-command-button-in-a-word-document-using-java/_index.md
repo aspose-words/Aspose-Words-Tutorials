@@ -214,6 +214,6 @@ Most már tudja, hogyan **insert command button** egy Word dokumentumba Java seg
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan hozzunk létre űrlapmezőket és adjunk hozzá tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Combo Box űrlapmező beszúrása Word dokumentumba](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [Check Box űrlapmező beszúrása Word dokumentumba](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [Hogyan hozzunk létre űrlapmezőket és adjunk hozzá tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Combo Box űrlapmező beszúrása Word dokumentumba](/words/hu/net/working-with-form-fields/insert-form-fields/)
+- [Check Box űrlapmező beszúrása Word dokumentumba](/words/hu/net/add-content-using-documentbuilder/insert-check-box-form-field/)

@@ -209,6 +209,6 @@ doc.save(output_path, pdf_opts)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم عرضها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [إنشاء PDF من Word – دليل Python كامل مع Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [دروس Word إلى PDF: تحويل DOCX إلى PDF باستخدام Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [حفظ Word كـ PDF باستخدام Aspose.Words – دليل Java خطوة بخطوة](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [إنشاء PDF من Word – دليل Python كامل مع Aspose.Words](/words/ar/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [دروس Word إلى PDF: تحويل DOCX إلى PDF باستخدام Aspose.Words](/words/ar/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [حفظ Word كـ PDF باستخدام Aspose.Words – دليل Java خطوة بخطوة](/words/ar/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

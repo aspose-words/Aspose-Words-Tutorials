@@ -211,6 +211,6 @@ Ezután fedezd fel a további **diagram adatcímke‑pozicionálási** lehetős�
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit, illetve alternatív megvalósítási módszereket a saját projektjeidben.
 
-- [Diagram adatcímke testreszabása](/words/english/net/programming-with-charts/chart-data-label/)
-- [Diagram adatcímke számformátumának beállítása](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Diagram adatcímke](/words/german/net/programming-with-charts/chart-data-label/)
+- [Diagram adatcímke testreszabása](/words/hu/net/programming-with-charts/chart-data-label/)
+- [Diagram adatcímke számformátumának beállítása](/words/hu/net/programming-with-charts/format-number-of-data-label/)
+- [Diagram adatcímke](/words/hu/net/programming-with-charts/chart-data-label/)

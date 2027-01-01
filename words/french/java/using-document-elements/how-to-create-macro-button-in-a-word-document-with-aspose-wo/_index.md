@@ -245,6 +245,6 @@ Expérimentez avec différentes légendes, noms de macro et tailles de bouton po
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment insérer un bouton de commande dans un document Word en Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Comment définir la position du bouton dans un document Word avec Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Comment insérer un bouton ActiveX dans Word – Définir la légende du bouton](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Comment insérer un bouton de commande dans un document Word en Java](/words/fr/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Comment définir la position du bouton dans un document Word avec Java](/words/fr/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Comment insérer un bouton ActiveX dans Word – Définir la légende du bouton](/words/fr/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

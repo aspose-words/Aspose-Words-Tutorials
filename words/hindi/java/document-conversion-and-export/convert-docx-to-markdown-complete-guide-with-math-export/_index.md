@@ -249,4 +249,4 @@ public class DocxToMarkdown {
 
 ## संबंधित ट्यूटोरियल
 
-- [DOCX को Markdown में बदलें – Aspose.Words के साथ गणित समीकरणों को LaTeX में निर्यात करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [DOCX को Markdown में बदलें – Aspose.Words के साथ गणित समीकरणों को LaTeX में निर्यात करें](/words/hi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: 学习如何在 C# 中使用 Word 的自定义形状来插入矩形、对多个形状进行分组以及在 Word 文档中隐藏形状。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -262,6 +262,6 @@ Feel free to experiment with the code, adjust dimensions, or add text inside the
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [如何使用 Aspose.Words DocumentBuilder 在 C# 中插入形状并对多个形状进行分组](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [在 C# 中创建矩形形状并对多个形状进行分组](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
-- [如何使用 C# 和 Aspose.Words 在 Word 中对形状进行分组](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
+- [如何使用 Aspose.Words DocumentBuilder 在 C# 中插入形状并对多个形状进行分组](/words/zh/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [在 C# 中创建矩形形状并对多个形状进行分组](/words/zh/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
+- [如何使用 C# 和 Aspose.Words 在 Word 中对形状进行分组](/words/zh/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)

@@ -256,6 +256,6 @@ Belgenizin marka kimliğine uygun karakterler ya da kelimelerle denemeler yapmak
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Insert Document Style Separator in Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Get Paragraph Style Separator In Word Document](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Insert Document Style Separator in Word](/words/tr/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Get Paragraph Style Separator In Word Document](/words/tr/net/document-formatting/get-paragraph-style-separator/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/tr/java/document-operations/aspose-words-java-master-word-processing/)

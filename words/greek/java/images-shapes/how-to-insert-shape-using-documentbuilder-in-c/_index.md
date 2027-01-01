@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Εισαγωγή σχήματος χρησιμοποιώντας το DocumentBuilder σε C# για τη δημιουργία
   ομαδοποιημένων σχημάτων σε αρχείο DOCX. Ακολουθήστε αυτόν τον οδηγό Aspose.Words
   βήμα‑βήμα με πλήρη κώδικα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,6 +249,6 @@ groupShape.Top = 200;    // points from the top margin
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εισάγετε σχήμα και να ομαδοποιήσετε πολλαπλά σχήματα χρησιμοποιώντας το Aspose.Words DocumentBuilder σε C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Δημιουργία Group Shape σε Έγγραφο Word Χρησιμοποιώντας το Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Εισαγωγή Περιεχομένου Χρησιμοποιώντας το DocumentBuilder στο Aspose.Words για .NET](/words/english/net/add-content-using-document-builder/)
+- [Πώς να εισάγετε σχήμα και να ομαδοποιήσετε πολλαπλά σχήματα χρησιμοποιώντας το Aspose.Words DocumentBuilder σε C#](/words/el/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Δημιουργία Group Shape σε Έγγραφο Word Χρησιμοποιώντας το Aspose.Words για .NET](/words/el/net/working-with-shapes/add-group-shape/)
+- [Εισαγωγή Περιεχομένου Χρησιμοποιώντας το DocumentBuilder στο Aspose.Words για .NET](/words/el/net/add-content-using-document-builder/)

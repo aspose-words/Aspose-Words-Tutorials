@@ -206,6 +206,6 @@ for docx_file in input_folder.glob("*.docx"):
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Οδηγός Word σε PDF: Μετατροπή DOCX σε PDF με Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Αποθήκευση Word ως PDF σε C# – Πλήρης Οδηγός για Μετατροπή DOCX σε PDF με Εξαγωγή Σχημάτων](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Αποθήκευση docx ως pdf με Aspose.Words – Πλήρης Οδηγός Java](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Οδηγός Word σε PDF: Μετατροπή DOCX σε PDF με Aspose.Words](/words/el/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Αποθήκευση Word ως PDF σε C# – Πλήρης Οδηγός για Μετατροπή DOCX σε PDF με Εξαγωγή Σχημάτων](/words/el/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Αποθήκευση docx ως pdf με Aspose.Words – Πλήρης Οδηγός Java](/words/el/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)

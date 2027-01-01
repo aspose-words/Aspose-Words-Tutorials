@@ -246,6 +246,6 @@ Spuštěním programu se ukáže, jak **load file from directory**, **set docume
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [obnovit poškozený docx pomocí Aspose.Words – nastavit režim obnovy a load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [Jak načíst RTF dokumenty s konfigurací RTF Load Options v Aspose.Words pro Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Mistrovství v Markdown Load Options s Aspose.Words pro Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [obnovit poškozený docx pomocí Aspose.Words – nastavit režim obnovy a load options](/words/cs/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Jak načíst RTF dokumenty s konfigurací RTF Load Options v Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Mistrovství v Markdown Load Options s Aspose.Words pro Java](/words/cs/java/document-operations/master-markdown-load-options-aspose-words-java/)

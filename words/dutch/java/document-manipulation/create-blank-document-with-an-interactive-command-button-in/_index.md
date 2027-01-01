@@ -220,6 +220,6 @@ Voel je vrij om te experimenteren met de grootte, positie en het bijschrift van 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe formuliervelden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [VBA‑project maken in Word‑document](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Nieuw Word‑document maken](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Hoe formuliervelden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [VBA‑project maken in Word‑document](/words/nl/net/working-with-vba-macros/create-vba-project/)
+- [Nieuw Word‑document maken](/words/nl/net/add-content-using-documentbuilder/create-new-document/)

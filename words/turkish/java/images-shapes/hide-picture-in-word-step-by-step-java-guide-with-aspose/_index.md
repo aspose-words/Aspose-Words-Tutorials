@@ -168,6 +168,6 @@ Grafikler veya SmartArt nesneleri gibi varyasyonlarla denemeler yapmaktan çekin
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word Belgesinde Grafik Eksenini Gizle](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Word Belgesinde Yer İmiyle İşaretlenmiş İçeriği Göster/Gizle](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Aspose.Words Kullanarak Word Belgesine Satır İçi Resim Ekle](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Word Belgesinde Grafik Eksenini Gizle](/words/tr/net/programming-with-charts/hide-chart-axis/)
+- [Word Belgesinde Yer İmiyle İşaretlenmiş İçeriği Göster/Gizle](/words/tr/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Aspose.Words Kullanarak Word Belgesine Satır İçi Resim Ekle](/words/tr/net/add-content-using-document-builder/insert-inline-image/)

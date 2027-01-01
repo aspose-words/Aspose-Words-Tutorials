@@ -212,6 +212,6 @@ A continuación, explore otras opciones de **posicionamiento de etiquetas de dat
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
-- [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
+- [Customize Chart Data Label](/words/es/net/programming-with-charts/chart-data-label/)
+- [Format Number Of Data Label In A Chart](/words/es/net/programming-with-charts/format-number-of-data-label/)
+- [Chart Data Label](/words/es/net/programming-with-charts/chart-data-label/)

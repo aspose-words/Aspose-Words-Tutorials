@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Leer hoe je een groepsvorm‑docx maakt, een ActiveX‑commando‑knop invoegt
   en Markdown laadt in een Word‑document met een volledig C#‑voorbeeld.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -291,5 +291,5 @@ Deze uitbreidingen stellen je in staat volledig geautomatiseerde document‑pijp
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies te beheersen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Groepsvorm maken in Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Markdown maken vanuit Word – Complete C#‑gids](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [Groepsvorm maken in Word‑document met Aspose.Words voor .NET](/words/nl/net/working-with-shapes/add-group-shape/)
+- [Markdown maken vanuit Word – Complete C#‑gids](/words/nl/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

@@ -201,6 +201,6 @@ loadOptions.setPreserveFootnotes(true);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση Εγγράφου ως DOCX – Μετατροπή Markdown σε Word με Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Πώς να αποθηκεύσετε Markdown ως DOCX χρησιμοποιώντας Java – πλήρης οδηγός](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Μετατροπή DOCX σε Markdown με Aspose.Words for Java – Αποθήκευση DOCX ως Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Αποθήκευση Εγγράφου ως DOCX – Μετατροπή Markdown σε Word με Java](/words/el/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Πώς να αποθηκεύσετε Markdown ως DOCX χρησιμοποιώντας Java – πλήρης οδηγός](/words/el/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Μετατροπή DOCX σε Markdown με Aspose.Words for Java – Αποθήκευση DOCX ως Markdown](/words/el/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)

@@ -252,6 +252,6 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ مستند Word مع SDT باستخدام Aspose.Words في C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [إدراج تاريخ رأس ديناميكي في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [إضافة علامة مائية نصية في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [كيفية حفظ مستند Word مع SDT باستخدام Aspose.Words في C#](/words/ar/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [إدراج تاريخ رأس ديناميكي في مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-headers-and-footers/insert-header-date/)
+- [إضافة علامة مائية نصية في مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-watermark/add-text-watermark/)

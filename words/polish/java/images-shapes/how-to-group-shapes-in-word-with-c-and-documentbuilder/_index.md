@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Dowiedz się, jak grupować kształty w programie Word przy użyciu C#. Ten
   przewodnik pokazuje, jak wstawić kształt prostokąta, grupować wiele kształtów oraz
   programowo utworzyć pusty plik Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -282,5 +282,5 @@ Możesz wtedy zastąpić linię `new Document()` w głównym programie wywołani
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Wstaw kształty w dokumentach Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/pl/net/working-with-shapes/add-group-shape/)
+- [Wstaw kształty w dokumentach Word przy użyciu Aspose.Words dla .NET](/words/pl/net/working-with-shapes/insert-shape/)

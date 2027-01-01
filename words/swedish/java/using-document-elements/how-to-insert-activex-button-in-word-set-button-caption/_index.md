@@ -217,6 +217,6 @@ Du vet nu **hur man infogar ActiveX** CommandButton‑kontroller i ett Word‑do
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Infoga inbäddad bild i Word‑dokument med Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Infoga en bild i Word‑dokumentets sidhuvud | Aspose.Words för .NET](/words/english/net/header-footer-formatting/insert-image/)
+- [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/insert-shape/)
+- [Infoga inbäddad bild i Word‑dokument med Aspose.Words](/words/sv/net/add-content-using-document-builder/insert-inline-image/)
+- [Infoga en bild i Word‑dokumentets sidhuvud | Aspose.Words för .NET](/words/sv/net/header-footer-formatting/insert-image/)

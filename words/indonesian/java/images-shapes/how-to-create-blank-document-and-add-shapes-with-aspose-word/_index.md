@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Buat dokumen kosong dan sisipkan bentuk persegi panjang, elips, serta
   grup beberapa bentuk dalam C# menggunakan Aspose.Words. Pelajari cara menyisipkan
   bentuk dan cara membuat grup.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -182,6 +182,6 @@ Siap menjelajah lebih jauh? Cobalah menambahkan bentuk gambar ke dalam grup, ber
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Sisipkan Bentuk dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Buat dokumen Word kosong dengan Aspose.Words – Panduan Langkah demi Langkah](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-shapes/add-group-shape/)
+- [Sisipkan Bentuk dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-shapes/insert-shape/)
+- [Buat dokumen Word kosong dengan Aspose.Words – Panduan Langkah demi Langkah](/words/id/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

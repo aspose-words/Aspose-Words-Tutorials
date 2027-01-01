@@ -207,6 +207,6 @@ Nyugodtan kísérletezz különböző `ChartStyle` értékekkel, és integráld 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Oszlopdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Egyszerű oszlopdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-simple-column-chart/)
-- [Területdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Oszlopdiagram beszúrása Word dokumentumba](/words/hu/net/programming-with-charts/insert-column-chart/)
+- [Egyszerű oszlopdiagram beszúrása Word dokumentumba](/words/hu/net/programming-with-charts/insert-simple-column-chart/)
+- [Területdiagram beszúrása Word dokumentumba](/words/hu/net/programming-with-charts/insert-area-chart/)

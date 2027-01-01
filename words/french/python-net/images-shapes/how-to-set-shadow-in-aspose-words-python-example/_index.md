@@ -255,5 +255,5 @@ Nous avons couvert **
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
-- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/fr/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/fr/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

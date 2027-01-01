@@ -236,6 +236,6 @@ Sinta‑se à vontade para experimentar—alterar a codificação, alternar `Pre
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Salvar docx como txt – Exportar Word Math para LaTeX com C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Salvar Documento como Txt – Exportar Word Math para LaTeX em C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Salvar Documento como TXT – Guia Completo de C# para Converter DOCX em Texto Simples](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Salvar docx como txt – Exportar Word Math para LaTeX com C#](/words/pt/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Salvar Documento como Txt – Exportar Word Math para LaTeX em C#](/words/pt/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Salvar Documento como TXT – Guia Completo de C# para Converter DOCX em Texto Simples](/words/pt/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

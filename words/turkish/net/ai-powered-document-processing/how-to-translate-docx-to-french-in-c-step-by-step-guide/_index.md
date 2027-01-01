@@ -234,6 +234,6 @@ Kodlamaktan keyif alın, diğer dillerle denemeler yapmaktan çekinmeyin veya ka
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [DOCX'i Fransızcaya Çevirmek ve Belge Çevirisini Otomatikleştirmek](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Boş bir Word belgesi oluşturun ve Fransızcaya çevirin](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [C#'ta AI ile docx'i Fransızcaya nasıl çevirirsiniz](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [DOCX'i Fransızcaya Çevirmek ve Belge Çevirisini Otomatikleştirmek](/words/tr/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Boş bir Word belgesi oluşturun ve Fransızcaya çevirin](/words/tr/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [C#'ta AI ile docx'i Fransızcaya nasıl çevirirsiniz](/words/tr/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

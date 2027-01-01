@@ -236,6 +236,6 @@ Zauważ, że całka pojawia się jako czysty ciąg LaTeX, podczas gdy otaczając
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz docx jako txt – Eksportuj matematykę Word do LaTeX w C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Zapisz dokument jako Txt – Eksportuj matematykę Word do LaTeX w C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Zapisz dokument jako TXT – Kompletny przewodnik C# do konwersji DOCX na czysty tekst](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Zapisz docx jako txt – Eksportuj matematykę Word do LaTeX w C#](/words/pl/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Zapisz dokument jako Txt – Eksportuj matematykę Word do LaTeX w C#](/words/pl/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Zapisz dokument jako TXT – Kompletny przewodnik C# do konwersji DOCX na czysty tekst](/words/pl/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

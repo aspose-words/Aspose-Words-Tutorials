@@ -219,6 +219,6 @@ public class ActiveXButtonDemo {
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 Word 文件中嵌入 OLE 物件與 ActiveX 控制項](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位與加入內容的方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [使用 Java 在 Word 中建立矩形形狀 – 完整指南](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [在 Word 文件中嵌入 OLE 物件與 ActiveX 控制項](/words/zh-hant/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位與加入內容的方法](/words/zh-hant/java/document-manipulation/adding-content-using-documentbuilder/)
+- [使用 Java 在 Word 中建立矩形形狀 – 完整指南](/words/zh-hant/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

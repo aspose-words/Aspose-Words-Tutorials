@@ -227,5 +227,5 @@ Chúng tôi vừa mới trình bày cách **lưu Word thành PDF** đồng thờ
 
 ## What Should You Learn Next?
 
-- [Tạo PDF Truy Cập Được từ Word – Chuyển Đổi sang PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Lưu Word thành PDF với Aspose.Words – Hướng Dẫn C# Đầy Đủ](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Tạo PDF Truy Cập Được từ Word – Chuyển Đổi sang PDF/UA](/words/vi/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Lưu Word thành PDF với Aspose.Words – Hướng Dẫn C# Đầy Đủ](/words/vi/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

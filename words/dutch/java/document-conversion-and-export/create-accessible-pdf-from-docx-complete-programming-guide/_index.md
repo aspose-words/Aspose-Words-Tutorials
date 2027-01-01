@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Maak snel een toegankelijke PDF van een DOCX‑bestand. Leer hoe je docx
   naar pdf converteert, Word naar pdf exporteert en het document opslaat als pdf met
   PDF/UA‑1‑compliance.
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

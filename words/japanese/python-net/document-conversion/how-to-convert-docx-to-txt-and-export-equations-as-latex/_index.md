@@ -196,6 +196,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [docx を txt に変換し、Word の数式を LaTeX としてエクスポート – 完全ガイド](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [docx を txt として保存 – Python で Word Math を LaTeX にエクスポート](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [docx を txt として保存 – Word の数式エクスポート完全ガイド](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [docx を txt に変換し、Word の数式を LaTeX としてエクスポート – 完全ガイド](/words/ja/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [docx を txt として保存 – Python で Word Math を LaTeX にエクスポート](/words/ja/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [docx を txt として保存 – Word の数式エクスポート完全ガイド](/words/ja/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

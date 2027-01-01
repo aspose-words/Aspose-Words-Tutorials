@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Créer un document Word vierge et insérer un bouton de commande à l'aide
   d'Aspose.Words. Apprenez à définir la taille du bouton et à ajouter un bouton cliquable
   en C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -227,5 +227,5 @@ Bon codage, et profitez de la création de documents Word plus riches avec des c
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Créer une forme de groupe dans un document Word avec Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Créer un document Word avec Aspose.Words pour .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Créer une forme de groupe dans un document Word avec Aspose.Words pour .NET](/words/fr/net/working-with-shapes/add-group-shape/)
+- [Créer un document Word avec Aspose.Words pour .NET](/words/fr/net/add-content-using-document-builder/insert-paragraph/)

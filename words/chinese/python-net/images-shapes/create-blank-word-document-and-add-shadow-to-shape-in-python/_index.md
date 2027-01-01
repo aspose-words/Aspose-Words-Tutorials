@@ -194,6 +194,6 @@ if __name__ == "__main__":
 
 以下教程涵盖了与本指南技术密切相关的主题，每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [创建空白 Word 文档并添加阴影到形状 – 完整 Python 指南](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [如何使用 Python 为 Word 形状添加阴影](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [使用 Python 在 Word 中为形状添加阴影 – 完整指南](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [创建空白 Word 文档并添加阴影到形状 – 完整 Python 指南](/words/zh/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [如何使用 Python 为 Word 形状添加阴影](/words/zh/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [使用 Python 在 Word 中为形状添加阴影 – 完整指南](/words/zh/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

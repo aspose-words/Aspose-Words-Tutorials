@@ -183,6 +183,6 @@ commandButton.setCaption("Accept Terms");
 
 以下教學與本指南緊密相關，能在此基礎上延伸更多 API 功能與實作方式，每篇皆提供完整可執行的程式碼範例與逐步說明，協助你在專案中更進一步。
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/zh-hant/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/zh-hant/java/content-management/aspose-words-java-manage-bookmarks/)
+- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/zh-hant/java/document-conversion-and-export/using-watermarks-to-documents/)

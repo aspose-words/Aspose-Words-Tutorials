@@ -198,6 +198,6 @@ public class AccessiblePdfCreator {
 
 以下のチュートリアルは、本ガイドで示した手法を応用できる関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Words for Java を使用した PDF ドキュメントの作成方法 | Document Processing API](/words/english/java/)
-- [Aspose.Words for Java でドキュメントを PDF として保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java を使用した Word から PDF への変換方法](/words/english/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java を使用した PDF ドキュメントの作成方法 | Document Processing API](/words/ja/java/)
+- [Aspose.Words for Java でドキュメントを PDF として保存する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java を使用した Word から PDF への変換方法](/words/ja/java/document-converting/using-document-converting/)

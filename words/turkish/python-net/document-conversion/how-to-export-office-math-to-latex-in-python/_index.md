@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Aspose.Words ile Python’da Office matematiğini LaTeX’e nasıl dışa aktaracağınızı
   öğrenin. Bu adım adım kılavuz, denklemleri Word’den LaTeX formatına nasıl dışa aktaracağınızı
   gösterir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -150,6 +150,6 @@ Aşağıda, kopyalayıp yapıştırıp çalıştırabileceğiniz tam, bağımsı
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [docx'i markdown'a dönüştür – Aspose.Words ile Matematik Denklemlerini LaTeX'e Dışa Aktar](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [docx'i txt olarak kaydet – Aspose.Words ile Denklemleri LaTeX'e Dışa Aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Word'den LaTeX Nasıl Dışa Aktarılır – DOCX'i Markdown'a Dönüştür](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [docx'i markdown'a dönüştür – Aspose.Words ile Matematik Denklemlerini LaTeX'e Dışa Aktar](/words/tr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [docx'i txt olarak kaydet – Aspose.Words ile Denklemleri LaTeX'e Dışa Aktar](/words/tr/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Word'den LaTeX Nasıl Dışa Aktarılır – DOCX'i Markdown'a Dönüştür](/words/tr/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

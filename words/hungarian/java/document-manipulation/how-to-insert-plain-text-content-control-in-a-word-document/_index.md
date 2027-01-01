@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Tanulja meg, hogyan szúrjon be egyszerű szöveges tartalomvezérlőt az
   Aspose.Words használatával C#-ban. Lépésről‑lépésre útmutató a StructuredDocumentTag,
   a címek és a címkeazonosítók bemutatásával.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -253,6 +253,6 @@ Nyugodtan kísérletezz a korábban bemutatott variációkkal, és integráld a 
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre tartalomvezérlőt C#-ban az Aspose.Words segítségével](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Új Word dokumentum létrehozása és tartalomvezérlő beszúrása C#-ban](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Tartalom hozzáadása Document Builderrel az Aspose.Words for .NET-ben](/words/english/net/add-content-using-document-builder/)
+- [Hogyan hozzunk létre tartalomvezérlőt C#-ban az Aspose.Words segítségével](/words/hu/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Új Word dokumentum létrehozása és tartalomvezérlő beszúrása C#-ban](/words/hu/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Tartalom hozzáadása Document Builderrel az Aspose.Words for .NET-ben](/words/hu/net/add-content-using-document-builder/)

@@ -244,6 +244,6 @@ Buon coding, e che i tuoi documenti vengano sempre renderizzati esattamente come
 
 ## Cosa dovresti imparare dopo?
 
-- [Callback di avviso in Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Personalizza colori tema e font in Aspose.Words Java: Guida completa](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Traccia le modifiche nei documenti Word usando Aspose.Words Java: Guida completa alle revisioni dei documenti](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Callback di avviso in Word Document](/words/it/net/programming-with-loadoptions/warning-callback/)
+- [Personalizza colori tema e font in Aspose.Words Java: Guida completa](/words/it/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Traccia le modifiche nei documenti Word usando Aspose.Words Java: Guida completa alle revisioni dei documenti](/words/it/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

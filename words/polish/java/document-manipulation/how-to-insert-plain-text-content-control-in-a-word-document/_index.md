@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Naucz się wstawiać kontrolkę treści zwykłego tekstu przy użyciu Aspose.Words
   w C#. Przewodnik krok po kroku obejmujący StructuredDocumentTag, tytuły i identyfikatory
   tagów.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -247,6 +247,6 @@ Teraz wiesz, jak **wstawić kontrolkę zawartości tekstu zwykłego** do dokumen
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć kontrolkę zawartości w C# przy użyciu Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Utwórz nowy dokument Word i wstaw kontrolkę zawartości w C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/)
+- [Jak utworzyć kontrolkę zawartości w C# przy użyciu Aspose.Words](/words/pl/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Utwórz nowy dokument Word i wstaw kontrolkę zawartości w C#](/words/pl/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/pl/net/add-content-using-document-builder/)

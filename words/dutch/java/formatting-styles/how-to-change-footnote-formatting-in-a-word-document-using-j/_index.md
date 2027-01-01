@@ -192,6 +192,6 @@ Open het resulterende bestand in Microsoft Word of LibreOffice Writer om de wijz
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Woorden verwerken met voetnoot en eindnoot](/words/english/net/working-with-footnote-and-endnote/)
-- [Voetnoot‑ en eindnoot‑positie instellen](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Hoe Aspose.Words versie‑info weer te geven in Java: Een uitgebreide gids](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Woorden verwerken met voetnoot en eindnoot](/words/nl/net/working-with-footnote-and-endnote/)
+- [Voetnoot‑ en eindnoot‑positie instellen](/words/nl/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Hoe Aspose.Words versie‑info weer te geven in Java: Een uitgebreide gids](/words/nl/java/getting-started/aspose-words-java-version-info/)

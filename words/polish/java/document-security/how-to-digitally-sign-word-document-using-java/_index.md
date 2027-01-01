@@ -264,6 +264,6 @@ Teraz wiesz, jak **digitally sign Word document** przy użyciu Javy, od załadow
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wykrywanie cyfrowego podpisu w dokumencie Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Dostęp i weryfikacja podpisu w dokumencie Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Podpisywanie istniejącej linii podpisu w dokumencie Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Wykrywanie cyfrowego podpisu w dokumencie Word](/words/pl/net/programming-with-fileformat/detect-document-signatures/)
+- [Dostęp i weryfikacja podpisu w dokumencie Word](/words/pl/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Podpisywanie istniejącej linii podpisu w dokumencie Word](/words/pl/net/programming-with-digital-signatures/signing-existing-signature-line/)

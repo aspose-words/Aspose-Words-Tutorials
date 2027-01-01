@@ -214,6 +214,6 @@ Je weet nu hoe je een **command button** in een Word‑document kunt **invoegen*
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe formuliervelden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Combo‑box formveld invoegen in Word‑document](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [Selectievakje formveld invoegen in Word‑document](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [Hoe formuliervelden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words for Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Combo‑box formveld invoegen in Word‑document](/words/nl/net/working-with-form-fields/insert-form-fields/)
+- [Selectievakje formveld invoegen in Word‑document](/words/nl/net/add-content-using-documentbuilder/insert-check-box-form-field/)

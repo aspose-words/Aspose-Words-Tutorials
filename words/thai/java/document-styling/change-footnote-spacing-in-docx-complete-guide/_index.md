@@ -212,6 +212,6 @@ implementation 'com.aspose:aspose-words:24.9'
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [เปลี่ยนระยะห่างและการเยื้องของย่อหน้าแบบเอเชียนในเอกสาร Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [เปลี่ยนระยะห่างและการเยื้องของย่อหน้าแบบเอเชียน](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [เปลี่ยนระยะห่างและการเยื้องของย่อหน้าแบบเอเชียน](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [เปลี่ยนระยะห่างและการเยื้องของย่อหน้าแบบเอเชียนในเอกสาร Word](/words/th/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [เปลี่ยนระยะห่างและการเยื้องของย่อหน้าแบบเอเชียน](/words/th/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [เปลี่ยนระยะห่างและการเยื้องของย่อหน้าแบบเอเชียน](/words/th/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

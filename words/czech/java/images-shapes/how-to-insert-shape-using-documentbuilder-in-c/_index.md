@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Vložte tvar pomocí DocumentBuilder v C# pro vytvoření seskupených tvarů
   v souboru DOCX. Postupujte podle tohoto podrobného návodu Aspose.Words s kompletním
   kódem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,6 +249,6 @@ Nyní víte, jak **vložit tvar pomocí DocumentBuilder** pro tvorbu seskupenýc
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením krok za krokem, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vložit tvar a seskupit více tvarů pomocí Aspose.Words DocumentBuilder v C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Vytvoření Group Shape v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Vkládání obsahu pomocí DocumentBuilder v Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/)
+- [Jak vložit tvar a seskupit více tvarů pomocí Aspose.Words DocumentBuilder v C#](/words/cs/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Vytvoření Group Shape v dokumentu Word pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/add-group-shape/)
+- [Vkládání obsahu pomocí DocumentBuilder v Aspose.Words pro .NET](/words/cs/net/add-content-using-document-builder/)

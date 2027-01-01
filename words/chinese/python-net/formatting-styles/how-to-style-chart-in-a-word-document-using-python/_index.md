@@ -202,6 +202,6 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步应用这些技巧。每个资源均提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方式。
 
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Insert Column Chart In A Word Document](/words/zh/net/programming-with-charts/insert-column-chart/)
+- [Insert Simple Column Chart In A Word Document](/words/zh/net/programming-with-charts/insert-simple-column-chart/)
+- [Insert Area Chart Into A Word Document](/words/zh/net/programming-with-charts/insert-area-chart/)

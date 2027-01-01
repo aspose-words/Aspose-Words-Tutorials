@@ -139,6 +139,6 @@ doc.save("YOUR_DIRECTORY/output.docx")
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ.
 
-- [เพิ่มเงาให้กับรูปร่างใน Python ด้วย Aspose.Words – คู่มือเต็ม](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [วิธีใช้เอฟเฟกต์เงากับรูปร่าง Word ด้วย Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [สร้างเอกสาร Word ด้วย Python – คู่มือเพิ่มเงาให้กับรูปร่าง](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [เพิ่มเงาให้กับรูปร่างใน Python ด้วย Aspose.Words – คู่มือเต็ม](/words/th/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [วิธีใช้เอฟเฟกต์เงากับรูปร่าง Word ด้วย Aspose.Words](/words/th/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [สร้างเอกสาร Word ด้วย Python – คู่มือเพิ่มเงาให้กับรูปร่าง](/words/th/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

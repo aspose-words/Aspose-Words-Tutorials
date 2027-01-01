@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: 使用 Aspose.Words 快速将 docx 保存为 markdown。了解如何将 docx 转换为 markdown，并在几行代码中将
   Word 方程导出为 LaTeX。
-draft: false
 keywords:
 - save docx as markdown
 - convert docx to markdown

@@ -198,4 +198,4 @@ Bu snippet, bir dizindeki tüm dosyalar için **convert docx with latex** işlem
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [How to Export LaTeX from Word – Convert Word to TXT](/words/english/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)
+- [How to Export LaTeX from Word – Convert Word to TXT](/words/tr/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: Exporteer DOCX direct naar PDF en leer hoe je toegankelijke PDF/UA 2.0‑bestanden
   maakt. Inclusief tips voor het converteren van Word naar PDF en stappen om op te
   slaan als PDF UA.
-draft: false
 keywords:
 - export docx to pdf
 - convert word to pdf

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: บันทึกไฟล์ docx เป็น markdown อย่างรวดเร็วด้วย Aspose.Words. เรียนรู้วิธีแปลง
   docx เป็น markdown และส่งออกสมการ Word ไปเป็น LaTeX ด้วยไม่กี่บรรทัดของโค้ด.
-draft: false
 keywords:
 - save docx as markdown
 - convert docx to markdown

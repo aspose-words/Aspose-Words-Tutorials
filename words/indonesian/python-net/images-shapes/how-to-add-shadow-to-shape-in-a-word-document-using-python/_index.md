@@ -190,6 +190,6 @@ Selamat coding, dan nikmati kedalaman visual yang dibawa oleh bayangan sederhana
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat bentuk persegi panjang di dokumen Word menggunakan Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [Menambahkan Bayangan pada Bentuk di Python – Tutorial Lengkap Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Buat Dokumen Word Kosong dan Tambahkan Bayangan pada Bentuk – Panduan Python Lengkap](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Cara membuat bentuk persegi panjang di dokumen Word menggunakan Python](/words/id/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [Menambahkan Bayangan pada Bentuk di Python – Tutorial Lengkap Aspose.Words](/words/id/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Buat Dokumen Word Kosong dan Tambahkan Bayangan pada Bentuk – Panduan Python Lengkap](/words/id/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

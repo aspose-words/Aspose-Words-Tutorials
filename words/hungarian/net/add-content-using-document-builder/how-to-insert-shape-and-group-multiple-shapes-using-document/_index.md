@@ -208,6 +208,6 @@ Nyugodtan kísérletezz különböző alakzat típusokkal, színekkel és csopor
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/insert-shape/)
-- [Hogyan hozzunk létre és szúrjunk be ellipszis és téglalap alakzatokat egy csoportos alakzatba egy Word dokumentumban az Aspose.Words segítségével](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Hogyan csoportosítsunk alakzatokat egy Word dokumentumban az Aspose.Words használatával](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
+- [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/insert-shape/)
+- Hogyan hozzunk létre és szúrjunk be ellipszis és téglalap alakzatokat egy csoportos alakzatba egy Word dokumentumban az Aspose.Words segítségével
+- [Hogyan csoportosítsunk alakzatokat egy Word dokumentumban az Aspose.Words használatával](/words/hu/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

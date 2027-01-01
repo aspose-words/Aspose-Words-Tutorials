@@ -229,6 +229,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [บันทึก Word เป็น PDF ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [ฝังฟอนต์ย่อยในเอกสาร PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [ฝังฟอนต์ทั้งหมดในเอกสาร PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [บันทึก Word เป็น PDF ด้วย Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/th/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [ฝังฟอนต์ย่อยในเอกสาร PDF](/words/th/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [ฝังฟอนต์ทั้งหมดในเอกสาร PDF](/words/th/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

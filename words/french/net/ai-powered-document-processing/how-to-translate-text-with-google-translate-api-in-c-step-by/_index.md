@@ -302,4 +302,4 @@ Bonne programmation, et profitez de la création d'applications accessibles mond
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer un document Word traduit en C# avec Google AI](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
+- [Comment enregistrer un document Word traduit en C# avec Google AI](/words/fr/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)

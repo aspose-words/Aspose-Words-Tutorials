@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Crear un documento de Word en blanco usando Aspose.Words para Java –
   aprender a establecer texto de marcador de posición, agregar un control de texto
   sin formato y guardar el documento como docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -184,5 +184,5 @@ El documento está en otro caso vacío, confirmando que ha creado con éxito **u
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Crear documento de Word en Java – Agregar forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Cómo crear un archivo de texto plano con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Crear documento de Word en Java – Agregar forma rectangular con efecto de sombra](/words/es/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Cómo crear un archivo de texto plano con Aspose.Words para Java](/words/es/java/document-loading-and-saving/saving-documents-as-text-files/)

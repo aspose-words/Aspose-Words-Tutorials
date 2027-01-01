@@ -287,6 +287,6 @@ Máte scénář, který zde není pokryt? Zanechte komentář a ponoříme se do
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [uložit docx jako pdf s Aspose.Words – Kompletní C# průvodce](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Hromadná korespondence v Javě s vlastními daty pomocí Aspose.Words: Kompletní průvodce](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
-- [Mistrovství hromadné korespondence s HTML a obrázky pomocí Aspose.Words pro Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
+- [uložit docx jako pdf s Aspose.Words – Kompletní C# průvodce](/words/cs/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Hromadná korespondence v Javě s vlastními daty pomocí Aspose.Words: Kompletní průvodce](/words/cs/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
+- [Mistrovství hromadné korespondence s HTML a obrázky pomocí Aspose.Words pro Java](/words/cs/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)

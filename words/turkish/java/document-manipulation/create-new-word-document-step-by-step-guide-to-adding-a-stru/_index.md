@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Yeni bir Word belgesi oluşturun ve içinde düz metinli Yapılandırılmış
   Belge Etiketi ekleyin. Aspose.Words kullanarak Word'de kontrol oluşturmayı dakikalar
   içinde öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -207,6 +207,6 @@ Bu rehberi faydalı bulduysanız, *Structured Document Tag'i veriyle doldurma* v
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Yeni Word Belgesi Oluştur](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words Kullanarak Tabloyla Word Belgesi Oluştur](/words/english/net/add-content-using-document-builder/build-table/)
+- [Yeni Word Belgesi Oluştur](/words/tr/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/tr/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words Kullanarak Tabloyla Word Belgesi Oluştur](/words/tr/net/add-content-using-document-builder/build-table/)

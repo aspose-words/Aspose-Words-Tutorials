@@ -204,6 +204,6 @@ print(f"Document successfully saved as image: {output_path}")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Βελτιστοποίηση διαχείρισης εικόνων RTF σε Python χρησιμοποιώντας το Aspose.Words API: Αποθήκευση ως WMF και διασφάλιση συμβατότητας](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
-- [Μετατροπή DOCX σε XAML σταθερής μορφής σε Python χρησιμοποιώντας το Aspose.Words: Ένας ολοκληρωμένος οδηγός](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο Word χρησιμοποιώντας το Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Βελτιστοποίηση διαχείρισης εικόνων RTF σε Python χρησιμοποιώντας το Aspose.Words API: Αποθήκευση ως WMF και διασφάλιση συμβατότητας](/words/el/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
+- [Μετατροπή DOCX σε XAML σταθερής μορφής σε Python χρησιμοποιώντας το Aspose.Words: Ένας ολοκληρωμένος οδηγός](/words/el/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο Word χρησιμοποιώντας το Aspose.Words](/words/el/net/add-content-using-document-builder/insert-inline-image/)

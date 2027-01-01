@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Konvertera docx till markdown snabbt. Lär dig hur du sparar Word som
   markdown, exporterar ekvationer till LaTeX och bevarar formatering med Aspose.Words.
-draft: false
 keywords:
 - convert docx to markdown
 - save word as markdown

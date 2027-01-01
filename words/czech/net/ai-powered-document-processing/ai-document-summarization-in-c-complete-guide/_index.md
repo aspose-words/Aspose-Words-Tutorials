@@ -246,6 +246,6 @@ Neváhejte experimentovat s různými hodnotami `MaxSentences`, nastavením posk
 
 Následující návody pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Rozsahy získání textu ve Word dokumentu](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Uložit dokument jako TXT – Kompletní C# průvodce konverzí DOCX na prostý text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Načtení s kódováním ve Word dokumentu](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Rozsahy získání textu ve Word dokumentu](/words/cs/net/programming-with-ranges/ranges-get-text/)
+- [Uložit dokument jako TXT – Kompletní C# průvodce konverzí DOCX na prostý text](/words/cs/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Načtení s kódováním ve Word dokumentu](/words/cs/net/programming-with-loadoptions/load-with-encoding/)

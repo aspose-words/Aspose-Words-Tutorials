@@ -238,6 +238,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-- [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
+- [Πώς να Μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/el/java/document-converting/converting-documents-images/)
+- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/el/java/document-converting/converting-documents-images/)
+- [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/el/java/document-converting/converting-documents-images/)

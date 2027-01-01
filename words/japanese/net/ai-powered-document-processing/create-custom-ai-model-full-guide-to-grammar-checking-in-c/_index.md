@@ -286,5 +286,5 @@ Console.WriteLine("Corrected document saved as output_corrected.docx");
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれています。
 
-- [Aspose Load Options – カスタムフォント設定で DOCX をロード](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
-- [Docx ファイルを Markdown に変換](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Aspose Load Options – カスタムフォント設定で DOCX をロード](/words/ja/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
+- [Docx ファイルを Markdown に変換](/words/ja/net/basic-conversions/docx-to-markdown/)

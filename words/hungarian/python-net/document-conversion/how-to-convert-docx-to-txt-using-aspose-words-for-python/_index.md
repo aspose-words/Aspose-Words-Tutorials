@@ -215,6 +215,6 @@ Készen állsz a dokumentációs csővezetéked automatizálására? Próbálj m
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk docx-et txt-be Pythonban az Aspose.Words segítségével](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [docx konvertálása txt-be és egyenletek exportálása Wordből LaTeX‑ként – Teljes útmutató](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [docx konvertálása txt-be – Teljes útmutató a Word plain text‑ként mentéséhez](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Hogyan konvertáljunk docx-et txt-be Pythonban az Aspose.Words segítségével](/words/hu/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [docx konvertálása txt-be és egyenletek exportálása Wordből LaTeX‑ként – Teljes útmutató](/words/hu/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [docx konvertálása txt-be – Teljes útmutató a Word plain text‑ként mentéséhez](/words/hu/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

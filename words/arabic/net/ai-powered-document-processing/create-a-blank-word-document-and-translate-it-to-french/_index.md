@@ -221,6 +221,6 @@ namespace AsposeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [إنشاء مستند Word متعدد الصفحات باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
-- [إنشاء وتنسيق مستند Word في Aspose.Words لـ .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [إنشاء مستند Word باستخدام Aspose.Words لـ .NET](/words/ar/net/add-content-using-document-builder/insert-paragraph/)
+- [إنشاء مستند Word متعدد الصفحات باستخدام Aspose.Words](/words/ar/net/add-content-using-document-builder/insert-break/)
+- [إنشاء وتنسيق مستند Word في Aspose.Words لـ .NET](/words/ar/net/document-styling/apply-paragraph-style/)

@@ -272,6 +272,6 @@ Bạn có thể thoải mái thử nghiệm các thiết lập bóng khác nhau,
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Khôi phục DOCX, Xuất sang Markdown & PDF/UA – Hướng dẫn Java đầy đủ](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
-- [Cách xuất markdown từ DOCX bằng Aspose.Words cho Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Cách lưu Word dưới dạng PDF và chuyển DOCX sang Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Cách Khôi phục DOCX, Xuất sang Markdown & PDF/UA – Hướng dẫn Java đầy đủ](/words/vi/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
+- [Cách xuất markdown từ DOCX bằng Aspose.Words cho Python](/words/vi/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Cách lưu Word dưới dạng PDF và chuyển DOCX sang Markdown](/words/vi/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

@@ -227,5 +227,5 @@ public class MarkdownToDocxConverter {
 
 以下教學與本指南所示技術密切相關，能幫助你進一步掌握 API 功能，並在自己的專案中探索其他實作方式。
 
-- [將 docx 轉換為 markdown – 使用 Aspose.Words 匯出數學方程式至 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [如何使用 Aspose.Words for Java 載入 HTML 並儲存為 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [將 docx 轉換為 markdown – 使用 Aspose.Words 匯出數學方程式至 LaTeX](/words/zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [如何使用 Aspose.Words for Java 載入 HTML 並儲存為 DOCX](/words/zh-hant/java/document-loading-and-saving/loading-and-saving-html-documents/)

@@ -212,6 +212,6 @@ Belirli bir dosyayla ilgili uç durumlar veya hata ayıklama konusunda soruları
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Java ile PDF Belgeleri Oluşturma | Document Processing API](/words/english/java/)
-- [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java kullanarak Word'ü PDF'e dönüştürme](/words/english/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java ile PDF Belgeleri Oluşturma | Document Processing API](/words/tr/java/)
+- [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java kullanarak Word'ü PDF'e dönüştürme](/words/tr/java/document-converting/using-document-converting/)

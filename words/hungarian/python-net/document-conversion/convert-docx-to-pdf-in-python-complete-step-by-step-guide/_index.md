@@ -198,5 +198,5 @@ Ha hasznosnak találtad ezt az útmutatót, nyomj egy lájkot, oszd meg a csapat
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word konvertálása PDF-re Aspose.Words for Java segítségével](/words/english/java/document-converting/)
-- [Docx mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word konvertálása PDF-re Aspose.Words for Java segítségével](/words/hu/java/document-converting/)
+- [Docx mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/hu/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

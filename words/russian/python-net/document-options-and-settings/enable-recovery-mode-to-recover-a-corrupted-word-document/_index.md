@@ -208,6 +208,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Восстановление повреждённого DOCX – Полное руководство по включению режима восстановления и получению страниц](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Восстановление повреждённого DOCX – Открытие и загрузка документа Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Восстановление повреждённого docx с Aspose.Words – установка режима восстановления и параметров загрузки](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Восстановление повреждённого DOCX – Полное руководство по включению режима восстановления и получению страниц](/words/ru/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Восстановление повреждённого DOCX – Открытие и загрузка документа Word](/words/ru/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Восстановление повреждённого docx с Aspose.Words – установка режима восстановления и параметров загрузки](/words/ru/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

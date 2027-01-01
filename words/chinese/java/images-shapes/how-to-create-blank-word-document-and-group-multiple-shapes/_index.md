@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: 在 C# 中创建一个空白的 Word 文档，学习如何插入组合形状，然后向该组合中添加矩形形状。本指南逐步讲解如何对多个形状进行组合。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -149,5 +149,5 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [How to create blank Word document and group shapes in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [How to group shapes in Word and add shapes to Word document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [How to create blank Word document and group shapes in C#](/words/zh/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [How to group shapes in Word and add shapes to Word document](/words/zh/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

@@ -198,6 +198,6 @@ python convert_docx.py
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μετατρέψετε docx σε markdown με Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [Πώς να μετατρέψετε DOCX σε PDF σε Python χρησιμοποιώντας Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [Πώς να μετατρέψετε markdown σε docx με Aspose.Words σε Python](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+- [Πώς να μετατρέψετε docx σε markdown με Aspose.Words (Python)](/words/el/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [Πώς να μετατρέψετε DOCX σε PDF σε Python χρησιμοποιώντας Aspose.Words](/words/el/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Πώς να μετατρέψετε markdown σε docx με Aspose.Words σε Python](/words/el/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)

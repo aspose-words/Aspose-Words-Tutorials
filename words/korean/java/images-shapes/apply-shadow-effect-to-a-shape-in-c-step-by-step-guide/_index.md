@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Aspose.Words를 사용하여 C#에서 도형에 그림자 효과를 적용합니다. 도형에 그림자를 추가하고, 그림자 투명도를 변경하며,
   그림자 색상을 빠르게 설정하는 방법을 배워보세요.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

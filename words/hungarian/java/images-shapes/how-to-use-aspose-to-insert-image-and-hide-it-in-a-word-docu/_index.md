@@ -207,6 +207,6 @@ Ezeknek a változatoknak a felfedezése lehetővé teszi, hogy kifinomult dokume
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan szúrjunk be képet a docx-be és rejtsük el a képet Word-ben Java-val](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Word dokumentum létrehozása rejtett képpel Java-ban az Aspose.Words használatával](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Kép elrejtése Word-ben – lépésről‑lépésre Java útmutató Aspose-szal](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Hogyan szúrjunk be képet a docx-be és rejtsük el a képet Word-ben Java-val](/words/hu/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Word dokumentum létrehozása rejtett képpel Java-ban az Aspose.Words használatával](/words/hu/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Kép elrejtése Word-ben – lépésről‑lépésre Java útmutató Aspose-szal](/words/hu/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

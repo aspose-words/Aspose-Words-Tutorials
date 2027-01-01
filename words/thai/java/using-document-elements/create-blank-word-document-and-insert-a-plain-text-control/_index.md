@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: สร้างเอกสาร Word ว่างโดยใช้ C# แล้วตั้งค่าข้อความตัวแทน จากนั้นบันทึกเอกสารเป็นไฟล์
   docx เรียนรู้การแทรกคอนโทรลข้อความธรรมดาและเพิ่มชื่อตัวแทน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -230,6 +230,6 @@ namespace WordSdtExample
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [แทรกฟิลด์ฟอร์มข้อความในเอกสาร Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [สร้างเอกสาร Word พร้อมตารางโดยใช้ Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [สร้างเอกสาร Word พร้อมส่วนหัวและส่วนท้ายโดยใช้ Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [แทรกฟิลด์ฟอร์มข้อความในเอกสาร Word](/words/th/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [สร้างเอกสาร Word พร้อมตารางโดยใช้ Aspose.Words](/words/th/net/add-content-using-document-builder/build-table/)
+- [สร้างเอกสาร Word พร้อมส่วนหัวและส่วนท้ายโดยใช้ Aspose.Words](/words/th/net/header-footer-formatting/create-header-footer/)

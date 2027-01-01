@@ -166,5 +166,5 @@ Console.WriteLine($"Document saved to {outputPath}");
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом уроке. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Создать Word‑документ – вставить прямоугольную фигуру и тень на C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
-- [Создать Word‑документ программно и группировать фигуры на C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
+- [Создать Word‑документ программно и группировать фигуры на C#](/words/ru/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Программно создать Word‑документ с групповой фигурой](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)

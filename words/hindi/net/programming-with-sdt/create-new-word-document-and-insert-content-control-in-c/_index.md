@@ -224,6 +224,6 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Create New Word Document](/words/hi/net/add-content-using-documentbuilder/create-new-document/)
+- [Insert Text Input Form Field In Word Document](/words/hi/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Create Word Document with Aspose.Words for .NET](/words/hi/net/add-content-using-documentbuilder/insert-paragraph/)

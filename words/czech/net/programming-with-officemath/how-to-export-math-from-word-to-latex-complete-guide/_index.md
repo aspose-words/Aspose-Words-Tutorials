@@ -231,4 +231,4 @@ Vyzkoušejte to, upravte možnosti a nechte kód udělat těžkou práci. Šťas
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy v vašich projektech.
 
-- [Uložit dokument jako Txt – Exportovat matematiku z Wordu do LaTeXu v C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Uložit dokument jako Txt – Exportovat matematiku z Wordu do LaTeXu v C#](/words/cs/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

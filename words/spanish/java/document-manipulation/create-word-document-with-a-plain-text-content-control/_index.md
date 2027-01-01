@@ -222,6 +222,6 @@ Ahora sabes cómo **crear documento de Word** que contiene un **control de conte
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Crear documento de Word Java – Añadir forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Cómo crear documentos PDF con Aspose.Words for Java | API de procesamiento de documentos](/words/english/java/)
+- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words for Java](/words/es/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Crear documento de Word Java – Añadir forma rectangular con efecto de sombra](/words/es/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Cómo crear documentos PDF con Aspose.Words for Java | API de procesamiento de documentos](/words/es/java/)

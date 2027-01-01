@@ -273,6 +273,6 @@ Miłego kodowania i przyjemności z budowaniem wielojęzycznych rozwiązań prze
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać dokument Word z SDT używając Aspose.Words w C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Wstaw dynamiczną datę w nagłówku dokumentu Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Dodaj znak wodny tekstowy w dokumencie Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Jak zapisać dokument Word z SDT używając Aspose.Words w C#](/words/pl/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Wstaw dynamiczną datę w nagłówku dokumentu Word przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-headers-and-footers/insert-header-date/)
+- [Dodaj znak wodny tekstowy w dokumencie Word przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-watermark/add-text-watermark/)

@@ -263,5 +263,5 @@ Wypróbuj to, dostosuj logger, i pozwól swoim aplikacjom zgłaszać, gdy czcion
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Przechwytywanie ostrzeżeń o podstawianiu czcionek w Javie z Aspose.Words – Kompletny przewodnik](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Używanie opcji i ustawień dokumentu w Aspose.Words dla Javy](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Przechwytywanie ostrzeżeń o podstawianiu czcionek w Javie z Aspose.Words – Kompletny przewodnik](/words/pl/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Używanie opcji i ustawień dokumentu w Aspose.Words dla Javy](/words/pl/java/document-manipulation/using-document-options-and-settings/)

@@ -217,6 +217,6 @@ string placeholder = sdt.PlaceholderName; // returns "Enter name here"
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/ar/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/ar/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/ar/net/programming-with-sdt/rich-text-box-content-control/)

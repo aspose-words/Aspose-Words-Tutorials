@@ -238,6 +238,6 @@ Renkler, lejandlar ve animasyon efektleriyle denemeler yapmaktan çekinmeyin—v
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word'de pasta grafiği ekleme – veri etiketi yüzde ekleme](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Java'da pasta dilimini patlatma – Aspose.Words grafik öğreticisi](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Java'da Pasta Grafiği Ekle – Patlatma, Döndürme ve Dilimleri Vurgulama](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Word'de pasta grafiği ekleme – veri etiketi yüzde ekleme](/words/tr/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Java'da pasta dilimini patlatma – Aspose.Words grafik öğreticisi](/words/tr/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Java'da Pasta Grafiği Ekle – Patlatma, Döndürme ve Dilimleri Vurgulama](/words/tr/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

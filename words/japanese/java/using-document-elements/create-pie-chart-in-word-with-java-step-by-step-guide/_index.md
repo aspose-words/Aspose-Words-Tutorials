@@ -189,6 +189,6 @@ Java を使用して **Word に円グラフを作成** する方法、**チャ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for Java を使用した縦棒グラフの作成方法](/words/english/java/document-conversion-and-export/using-charts/)
-- [Aspose.Words for Java の DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java を使用した縦棒グラフの作成方法](/words/ja/java/document-conversion-and-export/using-charts/)
+- [Aspose.Words for Java の DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/ja/java/document-converting/using-document-converting/)

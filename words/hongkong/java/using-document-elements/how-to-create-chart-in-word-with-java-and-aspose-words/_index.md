@@ -197,6 +197,6 @@ Aspose.Words 支援多種圖表類型。若要 **insert radial chart**，呼叫 
 
 以下教學與本指南緊密相關，能在此基礎上進一步擴充技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to create column chart using Aspose.Words for Java](/words/zh-hant/java/document-conversion-and-export/using-charts/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/zh-hant/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

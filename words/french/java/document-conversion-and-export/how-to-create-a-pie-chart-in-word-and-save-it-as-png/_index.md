@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Apprenez à créer un diagramme circulaire dans Word, à ajouter des séries
   de données et à enregistrer le graphique au format PNG en utilisant Java. Suivez
   le guide étape par étape pour des résultats rapides.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -170,6 +170,6 @@ Copiez la classe suivante dans votre projet, ajustez les chemins de fichiers, pu
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un diagramme en colonnes avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Créer un diagramme de dispersion Word avec Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Insérer un diagramme en colonnes dans Word avec Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Comment créer un diagramme en colonnes avec Aspose.Words for Java](/words/fr/java/document-conversion-and-export/using-charts/)
+- [Créer un diagramme de dispersion Word avec Aspose.Words for .NET](/words/fr/net/working-with-charts/insert-scatter-chart/)
+- [Insérer un diagramme en colonnes dans Word avec Aspose.Words for .NET](/words/fr/net/working-with-charts/insert-column-chart/)

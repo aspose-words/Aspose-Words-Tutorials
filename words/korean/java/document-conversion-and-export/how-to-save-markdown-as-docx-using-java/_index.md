@@ -197,6 +197,6 @@ loadOptions.setPreserveFootnotes(true);
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [DOCX로 문서 저장 – Java로 Markdown을 Word로 변환](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Java로 Markdown을 DOCX로 저장하는 방법 – 완전 가이드](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Aspose.Words for Java로 DOCX를 Markdown으로 변환 – DOCX를 Markdown으로 저장](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [DOCX로 문서 저장 – Java로 Markdown을 Word로 변환](/words/ko/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Java로 Markdown을 DOCX로 저장하는 방법 – 완전 가이드](/words/ko/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Aspose.Words for Java로 DOCX를 Markdown으로 변환 – DOCX를 Markdown으로 저장](/words/ko/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: C#에서 빈 Word 문서를 만들고 그룹 도형을 삽입하는 방법을 배운 다음, 그 그룹에 사각형 도형을 추가합니다. 이 가이드는
   여러 도형을 그룹화하는 과정을 단계별로 다룹니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -151,5 +151,5 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to create blank Word document and group shapes in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [How to group shapes in Word and add shapes to Word document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [How to create blank Word document and group shapes in C#](/words/ko/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [How to group shapes in Word and add shapes to Word document](/words/ko/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

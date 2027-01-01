@@ -267,6 +267,6 @@ Bon codage, et n’hésitez pas à expérimenter d’autres paramètres de graph
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un graphique à colonnes avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Comment enregistrer un document au format PDF avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Définir les options par défaut pour les étiquettes de données dans un graphique](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Comment créer un graphique à colonnes avec Aspose.Words for Java](/words/fr/java/document-conversion-and-export/using-charts/)
+- [Comment enregistrer un document au format PDF avec Aspose.Words for Java](/words/fr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Définir les options par défaut pour les étiquettes de données dans un graphique](/words/fr/net/programming-with-charts/default-options-for-data-labels/)

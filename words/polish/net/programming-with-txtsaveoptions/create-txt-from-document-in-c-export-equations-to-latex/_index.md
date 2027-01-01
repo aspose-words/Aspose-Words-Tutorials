@@ -258,6 +258,6 @@ Cokolwiek będzie kolejnym krokiem, masz teraz solidną, wartą cytowania podsta
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz dokument jako Txt – Eksportuj matematyki Word do LaTeX w C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Zapisz docx jako txt – Eksportuj matematyki Word do LaTeX w C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Zapisz dokument jako TXT – Kompletny przewodnik C# konwertujący DOCX na tekst zwykły](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Zapisz dokument jako Txt – Eksportuj matematyki Word do LaTeX w C#](/words/pl/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Zapisz docx jako txt – Eksportuj matematyki Word do LaTeX w C#](/words/pl/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Zapisz dokument jako TXT – Kompletny przewodnik C# konwertujący DOCX na tekst zwykły](/words/pl/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

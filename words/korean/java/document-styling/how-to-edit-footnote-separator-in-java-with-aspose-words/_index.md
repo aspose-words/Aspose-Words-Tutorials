@@ -254,6 +254,6 @@ public class EditFootnoteSeparator {
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 비슷한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [Insert Document Style Separator in Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Get Paragraph Style Separator In Word Document](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Insert Document Style Separator in Word](/words/ko/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Get Paragraph Style Separator In Word Document](/words/ko/net/document-formatting/get-paragraph-style-separator/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/ko/java/document-operations/aspose-words-java-master-word-processing/)

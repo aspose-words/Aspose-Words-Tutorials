@@ -243,6 +243,6 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **sign PDF with a 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được minh họa trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Ký tài liệu Word](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Ký tài liệu](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Ký tài liệu](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Ký tài liệu Word](/words/vi/net/programming-with-digital-signatures/sign-document/)
+- [Ký tài liệu](/words/vi/net/programming-with-digital-signatures/sign-document/)
+- [Ký tài liệu](/words/vi/net/programming-with-digital-signatures/sign-document/)

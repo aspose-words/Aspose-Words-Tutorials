@@ -249,4 +249,4 @@ Essayez, ajustez les options, et laissez le code faire le gros du travail. Bon c
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer le document en Txt – Exporter les formules Word vers LaTeX en C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Enregistrer le document en Txt – Exporter les formules Word vers LaTeX en C#](/words/fr/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

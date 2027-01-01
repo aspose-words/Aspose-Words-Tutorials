@@ -204,6 +204,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara dokument som TXT – Komplett C#‑guide för att konvertera DOCX till vanlig text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Använda teman och stilar i Word‑dokument](/words/english/net/programming-with-styles-and-themes/)
-- [Ställ in temapropter i Word‑dokument](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [Spara dokument som TXT – Komplett C#‑guide för att konvertera DOCX till vanlig text](/words/sv/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Använda teman och stilar i Word‑dokument](/words/sv/net/programming-with-styles-and-themes/)
+- [Ställ in temapropter i Word‑dokument](/words/sv/net/programming-with-styles-and-themes/set-theme-properties/)

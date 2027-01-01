@@ -205,6 +205,6 @@ if (cert.getNotAfter().before(new Date())) {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Words Java Digital Signature Management](/words/th/java/security-protection/aspose-words-java-digital-signature-management/)
+- [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/th/java/security-protection/editable-ranges-aspose-words-java/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/th/java/document-operations/aspose-words-java-master-word-processing/)

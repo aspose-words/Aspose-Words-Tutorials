@@ -202,6 +202,6 @@ Happy coding, and may your PDFs always render with the fonts you expect!
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [Aspose.Words for Java में फ़ॉन्ट्स का उपयोग](/words/english/java/using-document-elements/using-fonts/)
-- [Aspose.Words Java में थीम रंग और फ़ॉन्ट्स को कस्टमाइज़ करें: एक व्यापक गाइड](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Aspose.Words for Java के साथ PDF दस्तावेज़ कैसे बनाएं | Document Processing API](/words/english/java/)
+- [Aspose.Words for Java में फ़ॉन्ट्स का उपयोग](/words/hi/java/using-document-elements/using-fonts/)
+- [Aspose.Words Java में थीम रंग और फ़ॉन्ट्स को कस्टमाइज़ करें: एक व्यापक गाइड](/words/hi/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Aspose.Words for Java के साथ PDF दस्तावेज़ कैसे बनाएं | Document Processing API](/words/hi/java/)

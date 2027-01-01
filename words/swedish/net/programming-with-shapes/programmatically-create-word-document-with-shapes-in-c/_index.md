@@ -166,5 +166,5 @@ När du öppnar `GroupShape.docx` i Microsoft Word kommer du att se en rektangel
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Skapa Word-dokument – Infoga rektangel och skugga i C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
-- [Skapa Word-dokument programatiskt och gruppera former i C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
+- [Skapa Word-dokument programatiskt och gruppera former i C#](/words/sv/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programatiskt skapa ett Word-dokument med en gruppform](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)

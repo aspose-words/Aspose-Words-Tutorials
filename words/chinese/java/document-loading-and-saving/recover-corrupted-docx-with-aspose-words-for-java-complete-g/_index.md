@@ -225,6 +225,6 @@ Successfully recovered and saved to: YOUR_DIRECTORY/Recovered.docx
 
 ## 相关教程
 
-- [恢复损坏的 docx – 完整指南：修复和处理文档](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [如何在 Java 中将 DOCX 转换为 PNG – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [使用 Aspose.Words for Java 加载 HTML 并保存为 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [恢复损坏的 docx – 完整指南：修复和处理文档](/words/zh/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [如何在 Java 中将 DOCX 转换为 PNG – Aspose.Words](/words/zh/java/document-converting/converting-documents-images/)
+- [使用 Aspose.Words for Java 加载 HTML 并保存为 DOCX](/words/zh/java/document-loading-and-saving/loading-and-saving-html-documents/)

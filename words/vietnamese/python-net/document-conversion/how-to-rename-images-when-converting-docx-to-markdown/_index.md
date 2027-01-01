@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Cách đổi tên hình ảnh khi chuyển DOCX sang markdown. Tìm hiểu cách thay
   đổi tên hình ảnh và lưu Word dưới dạng markdown với tên tệp hình ảnh tùy chỉnh.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown
@@ -227,4 +227,4 @@ new_name = f"{hash}{ext}"
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [lưu docx thành markdown – Hướng dẫn C# đầy đủ với việc trích xuất hình ảnh](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [lưu docx thành markdown – Hướng dẫn C# đầy đủ với việc trích xuất hình ảnh](/words/vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)

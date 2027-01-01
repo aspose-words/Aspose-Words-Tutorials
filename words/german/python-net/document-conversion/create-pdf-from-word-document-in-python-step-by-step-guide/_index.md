@@ -257,6 +257,6 @@ Haben Sie Fragen zu einem speziellen Edge‑Case, etwa der Konvertierung von Wor
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Word‑Datei in PDF konvertieren](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Wie man Word zu PDF mit Aspose.Words für Java konvertiert](/words/english/java/document-converting/using-document-converting/)
-- [Barrierefreies PDF aus Word erstellen – Komplett‑Anleitung](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Word‑Datei in PDF konvertieren](/words/de/net/basic-conversions/docx-to-pdf/)
+- [Wie man Word zu PDF mit Aspose.Words für Java konvertiert](/words/de/java/document-converting/using-document-converting/)
+- [Barrierefreies PDF aus Word erstellen – Komplett‑Anleitung](/words/de/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

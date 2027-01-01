@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Μάθετε πώς να δημιουργήσετε σχήμα ορθογωνίου σε ένα έγγραφο Word με C#.
   Ο οδηγός καλύπτει επίσης τον καθορισμό του μεγέθους του σχήματος, τη θέση του σχήματος
   και την ομαδοποίηση σχημάτων στο Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -242,4 +242,4 @@ Next, you might explore:
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-shapes/add-group-shape/)

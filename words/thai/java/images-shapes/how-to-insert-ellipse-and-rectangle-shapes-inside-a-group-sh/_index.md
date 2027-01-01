@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: เรียนรู้วิธีแทรกรูปวงรีและวิธีเพิ่มรูปสี่เหลี่ยมใน Word โดยใช้ Aspose.Words
   รวมถึงการย้ายเคอร์เซอร์ไปยังรูปและวิธีสร้างรูปกลุ่ม
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -163,5 +163,5 @@ class GroupShapeDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ
 
-- [วิธีสร้างเอกสาร Word เปล่าและเพิ่มรูปวงรีซ่อนใน C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-- [วิธีสร้างรูปกลุ่ม docx และเพิ่มคอนโทรลแบบโต้ตอบใน C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
+- [วิธีสร้างเอกสาร Word เปล่าและเพิ่มรูปวงรีซ่อนใน C#](/words/th/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [วิธีสร้างรูปกลุ่ม docx และเพิ่มคอนโทรลแบบโต้ตอบใน C#](/words/th/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)

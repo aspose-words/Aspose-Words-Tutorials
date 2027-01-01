@@ -202,6 +202,6 @@ Kodlamanın tadını çıkar!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java kullanarak Markdown'i DOCX olarak kaydetme – tam kılavuz](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Java için Aspose.Words kullanarak Markdown'i DOCX olarak kaydetme](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-- [Aspose.Words for Java kullanarak docx'i markdown'a dönüştürme](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Java kullanarak Markdown'i DOCX olarak kaydetme – tam kılavuz](/words/tr/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Java için Aspose.Words kullanarak Markdown'i DOCX olarak kaydetme](/words/tr/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [Aspose.Words for Java kullanarak docx'i markdown'a dönüştürme](/words/tr/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)

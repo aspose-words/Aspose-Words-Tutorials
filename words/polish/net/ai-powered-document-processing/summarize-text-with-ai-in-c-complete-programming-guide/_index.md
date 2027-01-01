@@ -292,6 +292,6 @@ Jeśli zmienisz `options.Model` na `SummarizationModel.Google`, zobaczysz podobn
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Word Document – Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Word Document – Find And Replace Text](/words/pl/net/find-and-replace-text/)
+- [Ranges Get Text In Word Document](/words/pl/net/programming-with-ranges/ranges-get-text/)
+- [Copy Bookmarked Text In Word Document](/words/pl/net/programming-with-bookmarks/copy-bookmarked-text/)

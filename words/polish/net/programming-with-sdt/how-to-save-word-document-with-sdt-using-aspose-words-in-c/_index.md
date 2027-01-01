@@ -233,5 +233,5 @@ Teraz wiesz **jak zapisać dokument Word z SDT** przy użyciu Aspose.Words w C#.
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Zapisz Word jako PDF przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Wstaw obraz w linii w dokumencie Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Zapisz Word jako PDF przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/pl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Wstaw obraz w linii w dokumencie Word przy użyciu Aspose.Words](/words/pl/net/add-content-using-document-builder/insert-inline-image/)

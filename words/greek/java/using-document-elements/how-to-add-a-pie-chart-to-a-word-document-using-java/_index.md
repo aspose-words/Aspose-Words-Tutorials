@@ -314,5 +314,5 @@ public class AddPieChart {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς τομείς που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να εκρηγνύετε κομμάτι πίτας σε Java – tutorial διαγράμματος Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Δημιουργία διαγράμματος πίτας με Aspose.Words Java – πλήρης οδηγός βήμα‑βήμα](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
+- [Πώς να εκρηγνύετε κομμάτι πίτας σε Java – tutorial διαγράμματος Aspose.Words](/words/el/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Δημιουργία διαγράμματος πίτας με Aspose.Words Java – πλήρης οδηγός βήμα‑βήμα](/words/el/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)

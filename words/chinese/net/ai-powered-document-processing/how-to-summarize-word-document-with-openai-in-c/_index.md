@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: 使用 OpenAI 在 C# 中对 Word 文档进行摘要。学习如何加载大型文档、生成摘要，并自动写入摘要文件。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -233,4 +233,4 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方案，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [使用 AI 的 C# Word 文档摘要 – 步骤指南](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [使用 AI 的 C# Word 文档摘要 – 步骤指南](/words/zh/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

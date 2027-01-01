@@ -205,6 +205,6 @@ public class SDTDemo {
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to create plain text file with Aspose.Words for Java](/words/zh/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/zh/java/document-conversion-and-export/)

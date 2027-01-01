@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Learn how to create forms2olecontrol in code using Aspose.Words DocumentBuilder.
   This step‑by‑step guide covers ActiveX command button insertion, setOleClassName
   usage, and sizing.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -276,6 +276,6 @@ You now know how to **create forms2olecontrol in code** using Aspose.Words, from
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/net/working-with-shapes/add-group-shape/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

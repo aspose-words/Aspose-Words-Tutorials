@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Leer hoe je een leeg Word‑document maakt en een platte‑tekst content‑control
   (SDT) met een tijdelijke aanduiding invoegt met C#. Inclusief stap‑voor‑stap code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -185,6 +185,6 @@ Deze tutorial heeft je stap voor stap laten zien hoe je een **leeg Word-document
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Nieuw Word-document maken en content control invoegen in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Word-document programmatically maken – content control en placeholder toevoegen](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [Hoe content control toevoegen en Word-document maken met Aspose – Volledig](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Nieuw Word-document maken en content control invoegen in C#](/words/nl/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Word-document programmatically maken – content control en placeholder toevoegen](/words/nl/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Hoe content control toevoegen en Word-document maken met Aspose – Volledig](/words/nl/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

@@ -249,6 +249,6 @@ public class FontSubstitutionDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโครงการของคุณ
 
-- [จับคำเตือนการแทนที่ฟอนต์ใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [วิธีตั้งค่า LoadOptions ใน Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [วิธีโหลดเอกสาร RTF พร้อมกำหนดค่า RTF Load Options ใน Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [จับคำเตือนการแทนที่ฟอนต์ใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์](/words/th/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [วิธีตั้งค่า LoadOptions ใน Aspose.Words for Java](/words/th/java/document-loading-and-saving/using-load-options/)
+- [วิธีโหลดเอกสาร RTF พร้อมกำหนดค่า RTF Load Options ใน Aspose.Words for Java](/words/th/java/document-loading-and-saving/configuring-rtf-load-options/)

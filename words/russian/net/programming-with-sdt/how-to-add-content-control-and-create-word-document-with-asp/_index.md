@@ -272,6 +272,6 @@ if (existing.Title == "CustomerName")
 
 Следующие руководства охватывают близко связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Добавить содержимое с помощью Document Builder в Aspose.Words для .NET](/words/english/net/add-content-using-document-builder/)
-- [Добавление и предварительное добавление содержимого в документы Word с помощью Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Добавить новый раздел в документ Word | Aspose.Words для .NET](/words/english/net/document-sections/add-section/)
+- [Добавить содержимое с помощью Document Builder в Aspose.Words для .NET](/words/ru/net/add-content-using-document-builder/)
+- [Добавление и предварительное добавление содержимого в документы Word с помощью Aspose.Words](/words/ru/net/document-sections/append-section-content/)
+- [Добавить новый раздел в документ Word | Aspose.Words для .NET](/words/ru/net/document-sections/add-section/)

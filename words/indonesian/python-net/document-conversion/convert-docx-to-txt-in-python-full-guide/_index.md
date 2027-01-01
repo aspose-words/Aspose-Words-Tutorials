@@ -198,5 +198,5 @@ Selamat coding, dan silakan sesuaikan skrip agar cocok dengan pipeline pemrosesa
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Convert docx to txt – Panduan Lengkap untuk Menyimpan Word sebagai Teks Biasa](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Save docx as txt – Ekspor Word Math ke LaTeX dengan C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Convert docx to txt – Panduan Lengkap untuk Menyimpan Word sebagai Teks Biasa](/words/id/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Save docx as txt – Ekspor Word Math ke LaTeX dengan C#](/words/id/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

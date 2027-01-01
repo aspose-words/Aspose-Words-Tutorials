@@ -189,6 +189,6 @@ Fühlen Sie sich frei, mit verschiedenen DOCX‑Quellen zu experimentieren, die 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man docx in markdown mit Aspose.Words (Python) konvertiert](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [Wie man Markdown aus einer DOCX mit Aspose.Words für Python exportiert](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Wie man Word als markdown speichert und Gleichungen mit Aspose.Words für Python beibehält](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
+- [Wie man docx in markdown mit Aspose.Words (Python) konvertiert](/words/de/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [Wie man Markdown aus einer DOCX mit Aspose.Words für Python exportiert](/words/de/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Wie man Word als markdown speichert und Gleichungen mit Aspose.Words für Python beibehält](/words/de/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)

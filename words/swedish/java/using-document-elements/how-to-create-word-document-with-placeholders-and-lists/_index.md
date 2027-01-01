@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Lär dig hur du skapar ett Word‑dokument i C# med Aspose.Words, sätter
   platshållartext, lägger till listobjekt och använder SDT‑kontroller för avancerad
   Word‑automation.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ Känn dig fri att experimentera med olika kontrolltyper, stilalternativ och inte
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Word-dokument med Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Skapa Word-dokument med sidhuvud och sidfot med Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Skapa stiliserad tabell i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Skapa Word-dokument med Aspose.Words för .NET](/words/sv/net/add-content-using-document-builder/insert-paragraph/)
+- [Skapa Word-dokument med sidhuvud och sidfot med Aspose.Words](/words/sv/net/header-footer-formatting/create-header-footer/)
+- [Skapa stiliserad tabell i Word-dokument med Aspose.Words för .NET](/words/sv/net/working-with-table-styles-and-formatting/create-table-style/)

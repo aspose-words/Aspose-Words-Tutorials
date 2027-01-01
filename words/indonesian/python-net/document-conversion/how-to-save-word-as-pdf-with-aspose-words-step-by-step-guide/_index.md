@@ -205,5 +205,5 @@ Dari sini Anda dapat menjelajahi topik terkait seperti pemrosesan batch **aspose
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Simpan Word sebagai PDF dengan Aspose.Words – Panduan Lengkap C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Simpan Word sebagai PDF dengan Aspose Words – Panduan Lengkap C#](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Simpan Word sebagai PDF dengan Aspose.Words – Panduan Lengkap C#](/words/id/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Simpan Word sebagai PDF dengan Aspose Words – Panduan Lengkap C#](/words/id/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

@@ -241,6 +241,6 @@ Experimentieren Sie mit verschiedenen Beschriftungen, Makronamen und Schaltfläc
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man eine Befehlsschaltfläche in ein Word‑Dokument mit Java einfügt](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Wie man die Schaltflächenposition in einem Word‑Dokument mit Java festlegt](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Wie man eine ActiveX‑Schaltfläche in Word einfügt – Schaltflächenbeschriftung festlegen](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Wie man eine Befehlsschaltfläche in ein Word‑Dokument mit Java einfügt](/words/de/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Wie man die Schaltflächenposition in einem Word‑Dokument mit Java festlegt](/words/de/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Wie man eine ActiveX‑Schaltfläche in Word einfügt – Schaltflächenbeschriftung festlegen](/words/de/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

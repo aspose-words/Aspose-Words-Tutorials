@@ -200,6 +200,6 @@ Java で **convert docx to pdf** を実現し、難しい **how to export shapes
 
 ## 関連チュートリアル
 
-- [Word から LaTeX をエクスポートする方法：DOCX を Markdown に変換し PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [aspose word to pdf – Java で DOCX を PDF に変換](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
+- [Word から LaTeX をエクスポートする方法：DOCX を Markdown に変換し PDF として保存](/words/ja/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [aspose word to pdf – Java で DOCX を PDF に変換](/words/ja/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/ja/java/document-converting/using-document-converting/)

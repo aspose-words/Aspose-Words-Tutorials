@@ -292,6 +292,6 @@ Next, consider exploring related topics such as **updating footnote numbering**,
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan töltsünk be Word dokumentumokat az Aspose.Words Java‑val: Átfogó útmutató](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Hogyan távolítsuk el a láblécet Word dokumentumokból az Aspose.Words for Java használatával](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java segítségével](/words/english/java/document-converting/using-document-converting/)
+- [Hogyan töltsünk be Word dokumentumokat az Aspose.Words Java‑val: Átfogó útmutató](/words/hu/java/document-operations/aspose-words-java-master-word-processing/)
+- [Hogyan távolítsuk el a láblécet Word dokumentumokból az Aspose.Words for Java használatával](/words/hu/java/document-manipulation/removing-content-from-documents/)
+- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java segítségével](/words/hu/java/document-converting/using-document-converting/)

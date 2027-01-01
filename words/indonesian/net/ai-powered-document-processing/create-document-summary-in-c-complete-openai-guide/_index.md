@@ -299,6 +299,6 @@ Di dalam `SummaryOutput` Anda akan menemukan:
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Simpan Dokumen sebagai TXT – Panduan Lengkap C# untuk Mengonversi DOCX ke Teks Biasa](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Simpan Dokumen sebagai Txt – Ekspor Matematika Word ke LaTeX dalam C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Buat Dokumen Word Baru](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Simpan Dokumen sebagai TXT – Panduan Lengkap C# untuk Mengonversi DOCX ke Teks Biasa](/words/id/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Simpan Dokumen sebagai Txt – Ekspor Matematika Word ke LaTeX dalam C#](/words/id/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Buat Dokumen Word Baru](/words/id/net/add-content-using-documentbuilder/create-new-document/)

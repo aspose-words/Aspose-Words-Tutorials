@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Aprenda como inserir elipse e como adicionar forma de retângulo no Word
   usando Aspose.Words. Inclui mover o cursor para a forma e como criar forma de grupo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -163,5 +163,5 @@ Pronto para explorar mais? Tente combinar esta técnica com **como criar um grup
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar documento Word em branco e adicionar uma forma de elipse oculta em C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-- [Como criar docx de grupo de formas e adicionar controles interativos em C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
+- [Como criar documento Word em branco e adicionar uma forma de elipse oculta em C#](/words/pt/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [Como criar docx de grupo de formas e adicionar controles interativos em C#](/words/pt/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)

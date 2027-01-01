@@ -171,6 +171,6 @@ Neváhejte experimentovat s kódem, upravit cesty nebo integrovat logiku do vět
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [uložit docx jako txt – Export Word Math do LaTeXu s Pythonem](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [Převést docx na txt a exportovat rovnice z Wordu do LaTeXu](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [Uložit dokument jako TXT – Export Word Math do LaTeXu s Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [uložit docx jako txt – Export Word Math do LaTeXu s Pythonem](/words/cs/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [Převést docx na txt a exportovat rovnice z Wordu do LaTeXu](/words/cs/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [Uložit dokument jako TXT – Export Word Math do LaTeXu s Aspose.Words](/words/cs/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

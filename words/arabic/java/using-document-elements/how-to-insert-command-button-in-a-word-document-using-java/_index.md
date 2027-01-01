@@ -212,6 +212,6 @@ public class InsertCommandButtonDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [إدراج حقل نموذج صندوق اختيار (Combo Box) في مستند Word](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [إدراج حقل نموذج مربع اختيار (Check Box) في مستند Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/ar/java/document-manipulation/adding-content-using-documentbuilder/)
+- [إدراج حقل نموذج صندوق اختيار (Combo Box) في مستند Word](/words/ar/net/working-with-form-fields/insert-form-fields/)
+- [إدراج حقل نموذج مربع اختيار (Check Box) في مستند Word](/words/ar/net/add-content-using-documentbuilder/insert-check-box-form-field/)

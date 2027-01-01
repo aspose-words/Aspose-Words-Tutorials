@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Aspose.Words का उपयोग करके Word में आकृति पर शैडो जोड़ें। Word में शैडो
   का रंग बदलना, ऑफसेट सेट करना, ब्लर और अपारदर्शिता को केवल कुछ लाइनों में सीखें।
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

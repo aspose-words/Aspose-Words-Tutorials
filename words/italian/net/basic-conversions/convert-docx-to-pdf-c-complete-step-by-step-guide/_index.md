@@ -290,5 +290,5 @@ Provalo nel tuo progetto, modifica le `PdfSaveOptions` per adattarle alle tue es
 
 ## Tutorial Correlati
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Convert Word File to PDF](/words/it/net/basic-conversions/docx-to-pdf/)
+- [Export Word Document Header Footer Bookmarks to PDF Document](/words/it/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

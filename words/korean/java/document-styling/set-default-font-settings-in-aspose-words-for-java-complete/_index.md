@@ -220,6 +220,6 @@ public class FontConfig {
 
 ## 관련 튜토리얼
 
-- [글꼴 폴백 설정](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [글꼴 폴백 설정](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [글꼴 폴백 설정](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [글꼴 폴백 설정](/words/ko/net/working-with-fonts/set-font-fallback-settings/)
+- [글꼴 폴백 설정](/words/ko/net/working-with-fonts/set-font-fallback-settings/)
+- [글꼴 폴백 설정](/words/ko/net/working-with-fonts/set-font-fallback-settings/)

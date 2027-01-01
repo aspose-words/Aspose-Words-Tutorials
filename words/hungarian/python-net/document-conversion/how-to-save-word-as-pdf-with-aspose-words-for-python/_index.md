@@ -205,6 +205,6 @@ Most már rendelkezik egy teljes, termelésre kész szkripttel, amely **save wor
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [PDF létrehozása Word-ből – Teljes Python útmutató az Aspose.Words segítségével](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Word to PDF oktató: DOCX konvertálása PDF-be az Aspose.Words segítségével](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Word mentése PDF-ként az Aspose.Words segítségével – Lépésről‑lépésre Java útmutató](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [PDF létrehozása Word-ből – Teljes Python útmutató az Aspose.Words segítségével](/words/hu/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Word to PDF oktató: DOCX konvertálása PDF-be az Aspose.Words segítségével](/words/hu/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Word mentése PDF-ként az Aspose.Words segítségével – Lépésről‑lépésre Java útmutató](/words/hu/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Tạo PDF có thể truy cập từ tệp DOCX – chuyển đổi Word sang PDF, lưu docx
   dưới dạng PDF, xuất docx sang PDF, và tìm hiểu cách làm cho PDF có thể truy cập.
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

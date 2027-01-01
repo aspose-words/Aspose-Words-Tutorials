@@ -236,6 +236,6 @@ public class PieChartDemo {
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for Java kullanarak sütun grafiği oluşturma](/words/english/java/document-conversion-and-export/using-charts/)
-- [Aspose.Words Java ile Word Belgelerini Yükleme: Kapsamlı Rehber](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose.Words for Java’da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java kullanarak sütun grafiği oluşturma](/words/tr/java/document-conversion-and-export/using-charts/)
+- [Aspose.Words Java ile Word Belgelerini Yükleme: Kapsamlı Rehber](/words/tr/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java’da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)

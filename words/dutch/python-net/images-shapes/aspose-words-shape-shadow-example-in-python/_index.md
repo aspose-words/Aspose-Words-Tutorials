@@ -227,6 +227,6 @@ Voel je vrij om te experimenteren met verschillende vervagingsniveaus, offsets e
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Schaduw toevoegen aan vorm in Python – Complete Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Hoe schaduw instellen op een vorm in Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [Hoe PNG opslaan en schaduw toevoegen aan vorm met Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [Schaduw toevoegen aan vorm in Python – Complete Aspose.Words Tutorial](/words/nl/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Hoe schaduw instellen op een vorm in Aspose.Words for Python](/words/nl/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [Hoe PNG opslaan en schaduw toevoegen aan vorm met Aspose.Words](/words/nl/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)

@@ -236,6 +236,6 @@ Another line of text follows the math.
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधी विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [docx को txt के रूप में सहेजें – C# के साथ Word Math को LaTeX में निर्यात करें](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [दस्तावेज़ को Txt के रूप में सहेजें – C# में Word Math को LaTeX में निर्यात करें](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [दस्तावेज़ को TXT के रूप में सहेजें – DOCX को साधारण टेक्स्ट में बदलने के लिए पूर्ण C# गाइड](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [docx को txt के रूप में सहेजें – C# के साथ Word Math को LaTeX में निर्यात करें](/words/hi/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [दस्तावेज़ को Txt के रूप में सहेजें – C# में Word Math को LaTeX में निर्यात करें](/words/hi/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [दस्तावेज़ को TXT के रूप में सहेजें – DOCX को साधारण टेक्स्ट में बदलने के लिए पूर्ण C# गाइड](/words/hi/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

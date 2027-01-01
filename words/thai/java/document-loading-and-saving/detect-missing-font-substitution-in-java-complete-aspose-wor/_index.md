@@ -261,5 +261,5 @@ Document loaded successfully.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [จับคำเตือนการแทนที่ฟอนต์ใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [การใช้ Document Options และ Settings ใน Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [จับคำเตือนการแทนที่ฟอนต์ใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์](/words/th/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [การใช้ Document Options และ Settings ใน Aspose.Words for Java](/words/th/java/document-manipulation/using-document-options-and-settings/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Mentse a docx fájlt gyorsan markdown formátumba az Aspose.Words segítségével.
   Tanulja meg, hogyan konvertálhatja a docx-et markdownra, és exportálhatja a Word
   egyenleteket LaTeX-be néhány kódsorral.
-draft: false
 keywords:
 - save docx as markdown
 - convert docx to markdown

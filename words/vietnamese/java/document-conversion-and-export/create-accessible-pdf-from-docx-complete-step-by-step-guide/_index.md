@@ -208,6 +208,6 @@ Có câu hỏi hoặc muốn chia sẻ câu chuyện thành công về truy cậ
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Tạo PDF Truy cập được – Hướng Dẫn Từng Bước cho Tuân Thủ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Cách Tạo Tài Liệu PDF với Aspose.Words cho Java | API Xử Lý Tài Liệu](/words/english/java/)
-- [Cách Xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Tạo PDF Truy cập được – Hướng Dẫn Từng Bước cho Tuân Thủ PDF/UA](/words/vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Cách Tạo Tài Liệu PDF với Aspose.Words cho Java | API Xử Lý Tài Liệu](/words/vi/java/)
+- [Cách Xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/vi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

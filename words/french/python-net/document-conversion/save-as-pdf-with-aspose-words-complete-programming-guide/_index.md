@@ -249,6 +249,6 @@ L'exécution du script produit trois fichiers :
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment exporter LaTeX depuis Word : convertir DOCX en Markdown & enregistrer en PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Comment enregistrer un document en pdf avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Enregistrer docx en pdf avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Comment exporter LaTeX depuis Word : convertir DOCX en Markdown & enregistrer en PDF](/words/fr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Comment enregistrer un document en pdf avec Aspose.Words pour Java](/words/fr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Enregistrer docx en pdf avec Aspose.Words – Guide complet C#](/words/fr/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

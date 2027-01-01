@@ -249,4 +249,4 @@ public class WordButtonDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word برمجيًا وإضافة زر ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [إنشاء مستند Word برمجيًا وإضافة زر ActiveX](/words/ar/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

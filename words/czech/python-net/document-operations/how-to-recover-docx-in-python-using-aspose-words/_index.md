@@ -246,6 +246,6 @@ Neváhejte experimentovat s různými možnostmi načtení, jako je `LoadFormat`
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy implementace ve vlastních projektech.
 
-- [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Obnovit poškozený DOCX a převést Word na Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Mistrovství v Aspose.Words Markdown Load Options v Pythonu pro pokročilé zpracování dokumentů](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/cs/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Obnovit poškozený DOCX a převést Word na Markdown](/words/cs/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Mistrovství v Aspose.Words Markdown Load Options v Pythonu pro pokročilé zpracování dokumentů](/words/cs/python-net/document-operations/aspose-words-markdown-load-options-python/)

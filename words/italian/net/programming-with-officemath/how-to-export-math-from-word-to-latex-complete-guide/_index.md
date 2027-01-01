@@ -249,4 +249,4 @@ Prova, modifica le opzioni e lascia che il codice faccia il lavoro pesante. Buon
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Salva documento come Txt – Esporta formule Word in LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Salva documento come Txt – Esporta formule Word in LaTeX in C#](/words/it/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

@@ -277,6 +277,6 @@ Teraz wiesz, jak **export markdown** z potencjalnie uszkodzonego DOCX, jak **exp
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak odzyskać DOCX, wyeksportować do Markdown i PDF/UA — kompletny przewodnik Java](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
-- [Jak wyeksportować markdown z DOCX przy użyciu Aspose.Words dla Pythona](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Jak zapisać Word jako PDF i skonwertować DOCX do Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Jak odzyskać DOCX, wyeksportować do Markdown i PDF/UA — kompletny przewodnik Java](/words/pl/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
+- [Jak wyeksportować markdown z DOCX przy użyciu Aspose.Words dla Pythona](/words/pl/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Jak zapisać Word jako PDF i skonwertować DOCX do Markdown](/words/pl/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

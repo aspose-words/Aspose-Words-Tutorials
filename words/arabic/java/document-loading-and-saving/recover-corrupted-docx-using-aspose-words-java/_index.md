@@ -178,6 +178,6 @@ System.out.println("Recovered document saved to: " + outPath);
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [استعادة ملف docx تالف – دليل كامل لإصلاح ومعالجة المستندات](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [كيفية تحميل HTML وحفظه كـ DOCX باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [استعادة ملف docx تالف – دليل كامل لإصلاح ومعالجة المستندات](/words/ar/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [كيفية تحميل HTML وحفظه كـ DOCX باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/ar/java/document-converting/converting-documents-images/)

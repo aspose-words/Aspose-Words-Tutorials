@@ -198,5 +198,5 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Конвертация Word в PDF с помощью Aspose.Words для Java](/words/english/java/document-converting/)
-- [Сохранить docx как pdf с Aspose.Words – Полное руководство по C#](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Конвертация Word в PDF с помощью Aspose.Words для Java](/words/ru/java/document-converting/)
+- [Сохранить docx как pdf с Aspose.Words – Полное руководство по C#](/words/ru/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

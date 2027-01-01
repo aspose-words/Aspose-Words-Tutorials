@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Aspose.Words를 사용하여 빈 Word 문서를 만들고 타원 모양을 숨깁니다. Word에서 모양을 숨기는 방법, 타원을
   삽입하는 방법, 그리고 숨겨진 모양을 빠르게 만드는 방법을 배우세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -228,5 +228,5 @@ foreach (Shape shape in doc.GetChildNodes(NodeType.Shape, true))
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/ko/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/ko/net/working-with-shapes/add-group-shape/)

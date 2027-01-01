@@ -193,6 +193,6 @@ Open the resulting file in Microsoft Word or LibreOffice Writer to verify the ch
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Words Processing with Footnote and Endnote](/words/english/net/working-with-footnote-and-endnote/)
-- [Set Footnote And End Note Position](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Words Processing with Footnote and Endnote](/words/net/working-with-footnote-and-endnote/)
+- [Set Footnote And End Note Position](/words/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/java/getting-started/aspose-words-java-version-info/)

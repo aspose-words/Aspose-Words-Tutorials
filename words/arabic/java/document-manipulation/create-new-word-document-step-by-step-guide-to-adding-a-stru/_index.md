@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: إنشاء مستند Word جديد مع علامة مستند منسق نصية عادية. تعلّم كيفية إنشاء
   عنصر تحكم في Word باستخدام Aspose.Words في دقائق.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -206,6 +206,6 @@ Successfully created new word document with a control at: C:\YourProject\output.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [إنشاء مستند Word جديد](/words/ar/net/add-content-using-documentbuilder/create-new-document/)
+- [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/add-content-using-document-builder/insert-paragraph/)
+- [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/ar/net/add-content-using-document-builder/build-table/)

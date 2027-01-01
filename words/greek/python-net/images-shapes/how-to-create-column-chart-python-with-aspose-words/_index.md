@@ -177,6 +177,6 @@ print(f"Chart saved to {output_path}")
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε γράφημα στήλης χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Εισαγωγή γραφήματος στήλης στο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Εισαγωγή απλού γραφήματος στήλης στο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [Πώς να δημιουργήσετε γράφημα στήλης χρησιμοποιώντας Aspose.Words για Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Εισαγωγή γραφήματος στήλης στο Word χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-column-chart/)
+- [Εισαγωγή απλού γραφήματος στήλης στο Word χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-simple-column-chart/)

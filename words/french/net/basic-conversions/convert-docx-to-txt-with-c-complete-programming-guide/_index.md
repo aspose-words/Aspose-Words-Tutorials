@@ -236,6 +236,6 @@ N’hésitez pas à expérimenter—modifiez l’encodage, activez ou désactive
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer docx en txt – Exporter les mathématiques Word en LaTeX avec C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Enregistrer le document en Txt – Exporter les mathématiques Word en LaTeX en C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Enregistrer le document en TXT – Guide complet C# pour convertir DOCX en texte brut](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Enregistrer docx en txt – Exporter les mathématiques Word en LaTeX avec C#](/words/fr/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Enregistrer le document en Txt – Exporter les mathématiques Word en LaTeX en C#](/words/fr/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Enregistrer le document en TXT – Guide complet C# pour convertir DOCX en texte brut](/words/fr/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

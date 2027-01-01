@@ -216,5 +216,5 @@ These extensions let you build a full‑featured document‑styling pipeline tha
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

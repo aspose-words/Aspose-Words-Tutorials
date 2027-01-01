@@ -192,6 +192,6 @@ Aspose.Words делает вставку диаграммы однострочн
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Как создавать PDF‑документы с помощью Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [Как добавить водяной знак в документы с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/ru/java/document-conversion-and-export/using-charts/)
+- [Как создавать PDF‑документы с помощью Aspose.Words for Java | Document Processing API](/words/ru/java/)
+- [Как добавить водяной знак в документы с помощью Aspose.Words for Java](/words/ru/java/document-conversion-and-export/using-watermarks-to-documents/)

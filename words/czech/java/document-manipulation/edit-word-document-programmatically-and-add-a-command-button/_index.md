@@ -251,4 +251,4 @@ Neváhejte experimentovat s velikostí, pozicí a obsluhou událostí tlačítka
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [Create word document programmatically and add ActiveX button](/words/cs/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

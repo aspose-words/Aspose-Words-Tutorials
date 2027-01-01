@@ -273,5 +273,5 @@ Document has 3 sections.
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Захват предупреждений о замене шрифтов в Java с Aspose.Words – Полное руководство](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Использование параметров и настроек документа в Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Захват предупреждений о замене шрифтов в Java с Aspose.Words – Полное руководство](/words/ru/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Использование параметров и настроек документа в Aspose.Words for Java](/words/ru/java/document-manipulation/using-document-options-and-settings/)

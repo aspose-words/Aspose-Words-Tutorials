@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: 使用 Aspose.Words for Java 创建空白 Word 文档——学习设置占位符文本、添加纯文本控件，并将文档保存为 docx。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -181,5 +181,5 @@ public class SDTDemo {
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在实际项目中进一步掌握 API 功能并探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/zh/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to create plain text file with Aspose.Words for Java](/words/zh/java/document-loading-and-saving/saving-documents-as-text-files/)

@@ -236,4 +236,4 @@ Masz uwagi, historie o przypadkach brzegowych lub inny przepływ pracy? Dodaj ko
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać Markdown z Word – Kompletny przewodnik Pythona](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Jak zapisać Markdown z Word – Kompletny przewodnik Pythona](/words/pl/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

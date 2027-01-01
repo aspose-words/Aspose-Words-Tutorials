@@ -203,6 +203,6 @@ public class FontConfig {
 
 ## Σχετικά Μαθήματα
 
-- [Ορισμός Ρυθμίσεων Εναλλακτικής Γραμματοσειράς](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Ορισμός Ρυθμίσεων Εναλλακτικής Γραμματοσειράς](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Ορισμός Ρυθμίσεων Εναλλακτικής Γραμματοσειράς](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Ορισμός Ρυθμίσεων Εναλλακτικής Γραμματοσειράς](/words/el/net/working-with-fonts/set-font-fallback-settings/)
+- [Ορισμός Ρυθμίσεων Εναλλακτικής Γραμματοσειράς](/words/el/net/working-with-fonts/set-font-fallback-settings/)
+- [Ορισμός Ρυθμίσεων Εναλλακτικής Γραμματοσειράς](/words/el/net/working-with-fonts/set-font-fallback-settings/)

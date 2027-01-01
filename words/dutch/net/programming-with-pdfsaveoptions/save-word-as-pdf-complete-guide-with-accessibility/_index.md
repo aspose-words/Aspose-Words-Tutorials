@@ -173,4 +173,4 @@ Probeer het, pas de opties aan, en laat je PDF's tot iedereen spreken — scherm
 
 ## Gerelateerde tutorials
 
-- [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/nl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

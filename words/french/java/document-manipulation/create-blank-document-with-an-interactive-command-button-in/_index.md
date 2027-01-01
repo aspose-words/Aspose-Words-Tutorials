@@ -221,6 +221,6 @@ N’hésitez pas à expérimenter la taille, la position et la légende du bouto
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Créer un projet VBA dans un document Word](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Créer un nouveau document Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Créer un projet VBA dans un document Word](/words/fr/net/working-with-vba-macros/create-vba-project/)
+- [Créer un nouveau document Word](/words/fr/net/add-content-using-documentbuilder/create-new-document/)

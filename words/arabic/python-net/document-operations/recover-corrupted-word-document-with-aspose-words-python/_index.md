@@ -208,6 +208,6 @@ if __name__ == "__main__":
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [استعادة DOCX التالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [استعادة DOCX التالف وتحويل Word إلى Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [كيفية تنفيذ التعليقات والردود في مستندات Word باستخدام Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [استعادة DOCX التالف – فتح وتحميل مستند Word](/words/ar/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [استعادة DOCX التالف وتحويل Word إلى Markdown](/words/ar/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [كيفية تنفيذ التعليقات والردود في مستندات Word باستخدام Aspose.Words for Python](/words/ar/python-net/annotations-comments/aspose-words-python-comments-replies/)

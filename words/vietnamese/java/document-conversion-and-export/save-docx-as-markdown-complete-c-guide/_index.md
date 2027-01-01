@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Lưu file docx thành markdown nhanh chóng với Aspose.Words. Tìm hiểu cách
   chuyển đổi docx sang markdown và xuất các công thức Word sang LaTeX chỉ trong vài
   dòng mã.
-draft: false
 keywords:
 - save docx as markdown
 - convert docx to markdown

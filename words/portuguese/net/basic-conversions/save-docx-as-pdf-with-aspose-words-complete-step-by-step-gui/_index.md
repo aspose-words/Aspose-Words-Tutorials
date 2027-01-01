@@ -248,5 +248,5 @@ Sinta-se à vontade para deixar um comentário se encontrar algum problema, ou c
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [salvar docx como pdf com Aspose.Words – Guia Completo C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Salvar Word como PDF com Aspose.Words – Guia Completo C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [salvar docx como pdf com Aspose.Words – Guia Completo C#](/words/pt/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Salvar Word como PDF com Aspose.Words – Guia Completo C#](/words/pt/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

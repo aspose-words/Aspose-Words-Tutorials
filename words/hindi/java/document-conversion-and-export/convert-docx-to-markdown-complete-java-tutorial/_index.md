@@ -247,6 +247,6 @@ DPI, फ़ोल्डर लेआउट, या Base64 एम्बेडि�
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकते हैं।
 
-- [DOCX को Markdown में बदलें – Aspose.Words के साथ Math Equations को LaTeX में एक्सपोर्ट करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [DOCX को Markdown में बदलते समय इमेजेज़ को एम्बेड कैसे करें](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Word से LaTeX एक्सपोर्ट करना: DOCX को Markdown में बदलें और PDF के रूप में सेव करें](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [DOCX को Markdown में बदलें – Aspose.Words के साथ Math Equations को LaTeX में एक्सपोर्ट करें](/words/hi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [DOCX को Markdown में बदलते समय इमेजेज़ को एम्बेड कैसे करें](/words/hi/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Word से LaTeX एक्सपोर्ट करना: DOCX को Markdown में बदलें और PDF के रूप में सेव करें](/words/hi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

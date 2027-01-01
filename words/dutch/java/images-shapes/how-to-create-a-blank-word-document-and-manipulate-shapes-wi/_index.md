@@ -235,6 +235,6 @@ These extensions let you build sophisticated document templates, automated repor
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hoe een leeg Word‑document te maken en vormen te groeperen in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Hoe ellips‑ en rechthoek‑vormen in een groepsvorm in een Word‑document in te voegen met Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Een Word‑document programmatically maken, een vorm toevoegen en verbergen in Java met Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Hoe een leeg Word‑document te maken en vormen te groeperen in Java](/words/nl/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- Hoe ellips‑ en rechthoek‑vormen in een groepsvorm in een Word‑document in te voegen met Aspose.Words
+- [Een Word‑document programmatically maken, een vorm toevoegen en verbergen in Java met Aspose.Words](/words/nl/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

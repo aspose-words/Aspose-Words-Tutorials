@@ -179,6 +179,6 @@ Miłego kodowania i zachęcamy do dzielenia się własnymi wariantami w komentar
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz dokument Word w Javie – Dodaj kształt prostokąta z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Javy](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Jak tworzyć dokumenty PDF przy użyciu Aspose.Words dla Javy | API przetwarzania dokumentów](/words/english/java/)
+- [Utwórz dokument Word w Javie – Dodaj kształt prostokąta z efektem cienia](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Javy](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Jak tworzyć dokumenty PDF przy użyciu Aspose.Words dla Javy | API przetwarzania dokumentów](/words/pl/java/)

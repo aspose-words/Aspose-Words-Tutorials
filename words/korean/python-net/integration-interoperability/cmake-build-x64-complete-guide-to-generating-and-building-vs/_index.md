@@ -238,6 +238,6 @@ The following tutorials cover closely related topics that build on the technique
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [테이블 빌드](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [스타일이 적용된 테이블 빌드](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [테두리가 있는 테이블 빌드](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [테이블 빌드](/words/ko/net/add-content-using-documentbuilder/build-table/)
+- [스타일이 적용된 테이블 빌드](/words/ko/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [테두리가 있는 테이블 빌드](/words/ko/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

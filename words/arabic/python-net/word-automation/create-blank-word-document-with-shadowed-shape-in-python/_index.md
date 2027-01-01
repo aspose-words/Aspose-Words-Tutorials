@@ -189,4 +189,4 @@ PDF generated at: output/shape_with_shadow.pdf
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/ar/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)

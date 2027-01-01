@@ -237,6 +237,6 @@ chart.setFirstSliceAngle(45);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณเอง.
 
-- [วิธีแทรกแผนภูมิวงกลมใน Word – เพิ่มป้ายข้อมูลเปอร์เซ็นต์](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [วิธีแยกส่วนแผนภูมิวงกลมใน Java – บทแนะนำแผนภูมิ Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [แทรกแผนภูมิวงกลมใน Java – แยกส่วน, หมุน & ไฮไลท์ส่วน](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [วิธีแทรกแผนภูมิวงกลมใน Word – เพิ่มป้ายข้อมูลเปอร์เซ็นต์](/words/th/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [วิธีแยกส่วนแผนภูมิวงกลมใน Java – บทแนะนำแผนภูมิ Aspose.Words](/words/th/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [แทรกแผนภูมิวงกลมใน Java – แยกส่วน, หมุน & ไฮไลท์ส่วน](/words/th/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

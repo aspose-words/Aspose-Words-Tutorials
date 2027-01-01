@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: เรียนรู้วิธีจัดกลุ่มรูปทรงใน Word ด้วย C# คู่มือนี้จะแสดงวิธีแทรกรูปสี่เหลี่ยม,
   จัดกลุ่มหลายรูปทรง, และสร้างไฟล์ Word เปล่าโดยอัตโนมัติ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -280,5 +280,5 @@ static Document CreateBlankWordFile()
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
 
-- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [แทรกรูปร่างในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/th/net/working-with-shapes/add-group-shape/)
+- [แทรกรูปร่างในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/th/net/working-with-shapes/insert-shape/)

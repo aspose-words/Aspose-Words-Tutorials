@@ -245,6 +245,6 @@ Bir deneyin, seçenekleri projenize göre ayarlayın ve PDF'lerinizin herkesle�
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Erişilebilir PDF Oluşturma – PDF/UA Uyumluluğu için Adım‑Adım Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Aspose.Words for Python ile Gelişmiş PDF Manipülasyonu: Kapsamlı Kılavuz](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose.Words for Python Kullanarak PDF Yer İmlerini Optimize Etme](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Erişilebilir PDF Oluşturma – PDF/UA Uyumluluğu için Adım‑Adım Kılavuz](/words/tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Aspose.Words for Python ile Gelişmiş PDF Manipülasyonu: Kapsamlı Kılavuz](/words/tr/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose.Words for Python Kullanarak PDF Yer İmlerini Optimize Etme](/words/tr/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

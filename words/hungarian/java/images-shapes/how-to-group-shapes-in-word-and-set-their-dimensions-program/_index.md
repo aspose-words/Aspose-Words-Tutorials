@@ -217,5 +217,5 @@ Nyugodtan kísérletezz különböző forma típusokkal, méretekkel és pozíci
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre üres Word dokumentumot és csoportosítsuk a formákat Java‑ban](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Hogyan csoportosítsuk a formákat a Wordben Java‑val – teljes útmutató](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
+- [Hogyan hozzunk létre üres Word dokumentumot és csoportosítsuk a formákat Java‑ban](/words/hu/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- [Hogyan csoportosítsuk a formákat a Wordben Java‑val – teljes útmutató](/words/hu/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)

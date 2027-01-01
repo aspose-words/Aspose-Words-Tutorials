@@ -204,6 +204,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer Markdown en DOCX avec Java – guide complet](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Comment enregistrer Markdown en DOCX avec Aspose.Words pour Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-- [Comment convertir docx en markdown avec Aspose.Words pour Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Comment enregistrer Markdown en DOCX avec Java – guide complet](/words/fr/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Comment enregistrer Markdown en DOCX avec Aspose.Words pour Java](/words/fr/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [Comment convertir docx en markdown avec Aspose.Words pour Java](/words/fr/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)

@@ -183,6 +183,6 @@ Chúc bạn vẽ biểu đồ vui vẻ!
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ hoạt động cùng các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to create doughnut chart in a Word document with Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Save Word document after editing doughnut chart in Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [How to create doughnut chart in a Word document with Java](/words/vi/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Save Word document after editing doughnut chart in Java](/words/vi/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/vi/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

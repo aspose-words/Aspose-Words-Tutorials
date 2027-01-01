@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Erstellen Sie ein leserfreundliches Inhaltsverzeichnis mit Aspose.Words für Python. Lernen Sie, die Struktur Ihres Dokuments nahtlos zu generieren, anzupassen und zu aktualisieren."
 "linktitle": "Erstellen eines umfassenden Inhaltsverzeichnisses für Word-Dokumente"
 "second_title": "Aspose.Words Python-Dokumentenverwaltungs-API"

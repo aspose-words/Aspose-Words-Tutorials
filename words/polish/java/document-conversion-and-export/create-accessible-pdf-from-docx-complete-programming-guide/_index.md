@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Utwórz dostępny PDF z pliku DOCX szybko. Dowiedz się, jak konwertować
   docx to pdf, eksportować word to pdf i zapisywać dokument jako pdf z zgodnością
   PDF/UA‑1.
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

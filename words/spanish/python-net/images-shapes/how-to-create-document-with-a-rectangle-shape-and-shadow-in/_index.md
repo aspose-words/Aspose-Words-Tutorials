@@ -253,4 +253,4 @@ A partir de aquí puedes explorar temas relacionados como **agregar sombra a la 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo administrar variables de documento con Aspose.Words en Python&#58; Guía completa](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Cómo administrar variables de documento con Aspose.Words en Python&#58; Guía completa](/words/es/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

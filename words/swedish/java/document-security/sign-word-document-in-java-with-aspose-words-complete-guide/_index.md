@@ -225,6 +225,6 @@ Känn dig fri att lämna en kommentar om du stöter på problem, eller dela hur 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Signera Word-dokument](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Aspose.Words Java: Omfattande guide till Word-dokumentbehandling](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose Word 轉 PDF – Att konvertera DOCX till PDF i Java](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Signera Word-dokument](/words/sv/net/programming-with-digital-signatures/sign-document/)
+- [Aspose.Words Java: Omfattande guide till Word-dokumentbehandling](/words/sv/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Word 轉 PDF – Att konvertera DOCX till PDF i Java](/words/sv/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

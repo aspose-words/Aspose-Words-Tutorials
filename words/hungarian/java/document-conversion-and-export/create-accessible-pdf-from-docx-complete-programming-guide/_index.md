@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Hozzon létre gyorsan akadálymentes PDF-et egy DOCX fájlból. Tanulja meg,
   hogyan konvertáljon docx‑t pdf‑re, exportálja a word‑et pdf‑be, és mentse a dokumentumot
   pdf‑ként PDF/UA‑1 megfelelőséggel.
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

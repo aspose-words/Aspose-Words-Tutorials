@@ -259,6 +259,6 @@ Voel je vrij om met de code te experimenteren, de titels aan te passen en de opl
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak een leeg Word‑document en voeg een platte‑tekst‑content‑control toe met Aspose.Words voor .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [Hoe een platte‑tekst‑content‑control in een Word‑document in te voegen met de Aspose.Words API voor .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
-- [Hoe Content Control toevoegen en Word‑document maken met Aspose – Compleet](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- Maak een leeg Word‑document en voeg een platte‑tekst‑content‑control toe met Aspose.Words voor .NET (C#)
+- Hoe een platte‑tekst‑content‑control in een Word‑document in te voegen met de Aspose.Words API voor .NET (C#)
+- [Hoe Content Control toevoegen en Word‑document maken met Aspose – Compleet](/words/nl/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

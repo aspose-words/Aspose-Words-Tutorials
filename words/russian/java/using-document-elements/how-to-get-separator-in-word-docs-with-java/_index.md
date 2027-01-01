@@ -291,6 +291,6 @@ Footnote ID 3 separator: -
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/ru/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to remove footers from Word documents using Aspose.Words for Java](/words/ru/java/document-manipulation/removing-content-from-documents/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/ru/java/document-converting/using-document-converting/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Save docx as markdown quickly with Aspose.Words. Learn how to convert
   docx to markdown and export word equations to LaTeX in a few lines of code.
-draft: false
 keywords:
 - save docx as markdown
 - convert docx to markdown

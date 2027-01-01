@@ -248,5 +248,5 @@ Issues found: 3 (processed in 1.42s)
 
 निम्नलिखित ट्यूटोरियल निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करेंगे।
 
-- [Java के लिए Aspose.Words के साथ AI को एकीकृत करना – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [Java के लिए Aspose.Words का उपयोग करके HTML लोड करना और DOCX के रूप में सहेजना](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Java के लिए Aspose.Words के साथ AI को एकीकृत करना – AI & ML](/words/hi/java/ai-machine-learning-integration/)
+- [Java के लिए Aspose.Words का उपयोग करके HTML लोड करना और DOCX के रूप में सहेजना](/words/hi/java/document-loading-and-saving/loading-and-saving-html-documents/)

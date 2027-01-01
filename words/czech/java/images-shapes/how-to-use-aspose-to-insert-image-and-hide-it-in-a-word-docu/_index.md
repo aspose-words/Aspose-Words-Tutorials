@@ -206,6 +206,6 @@ Prozkoumáním těchto variant můžete vytvořit sofistikované pracovní postu
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Jak vložit obrázek do docx a skrýt obrázek ve Wordu pomocí Javy](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Vytvořit Word dokument se skrytým obrázkem v Javě pomocí Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Skrýt obrázek ve Wordu – krok za krokem Java průvodce s Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Jak vložit obrázek do docx a skrýt obrázek ve Wordu pomocí Javy](/words/cs/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Vytvořit Word dokument se skrytým obrázkem v Javě pomocí Aspose.Words](/words/cs/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Skrýt obrázek ve Wordu – krok za krokem Java průvodce s Aspose](/words/cs/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

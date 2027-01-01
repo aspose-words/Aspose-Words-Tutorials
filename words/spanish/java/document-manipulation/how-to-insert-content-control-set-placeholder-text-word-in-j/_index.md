@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Cómo insertar un control de contenido, establecer texto de marcador de
   posición en Java usando Aspose.Words. Sigue una guía paso a paso para agregar etiquetas
   editables a un documento de Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -184,6 +184,6 @@ El marcador de posición “Enter text here” aparece en gris claro. Al hacer c
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Agregar control de contenido en documento Word con Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Crear documento Word en blanco e insertar un control de texto plano](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [Cómo guardar archivo DOCX con Java – Guía de inserción de control de contenido](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Agregar control de contenido en documento Word con Aspose.Words](/words/es/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Crear documento Word en blanco e insertar un control de texto plano](/words/es/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [Cómo guardar archivo DOCX con Java – Guía de inserción de control de contenido](/words/es/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

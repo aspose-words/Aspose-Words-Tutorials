@@ -200,6 +200,6 @@ Most már tudod, **hogyan szúrjunk be ActiveX** CommandButton vezérlőket egy 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/insert-shape/)
-- [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words segítségével](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Kép beszúrása Word dokumentum fejlécébe | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
+- [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/insert-shape/)
+- [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words segítségével](/words/hu/net/add-content-using-document-builder/insert-inline-image/)
+- [Kép beszúrása Word dokumentum fejlécébe | Aspose.Words for .NET](/words/hu/net/header-footer-formatting/insert-image/)

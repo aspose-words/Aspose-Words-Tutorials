@@ -146,6 +146,6 @@ Sonraki adımda, **şekil gölge rengini ayarla**, **gölge ofsetini yapılandı
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakın konuları kapsayan kaynaklardır. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Python ile Aspose.Words Kullanarak Şekle Gölge Ekleme – Tam Kılavuz](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [Aspose.Words ile Word şekline gölge efekti uygulama](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [Python ile Word Belgesi Oluşturma – Şekle Gölge Ekleme Kılavuzu](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [Python ile Aspose.Words Kullanarak Şekle Gölge Ekleme – Tam Kılavuz](/words/tr/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [Aspose.Words ile Word şekline gölge efekti uygulama](/words/tr/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [Python ile Word Belgesi Oluşturma – Şekle Gölge Ekleme Kılavuzu](/words/tr/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

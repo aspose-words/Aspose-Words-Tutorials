@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Узнайте, как создать пустой документ Word, добавить элемент управления
   простым текстом, установить текст‑заполнитель и сохранить файл docx с помощью Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -195,6 +195,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Создать документ Word с помощью Aspose.Words для .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Создать документ Word с таблицей, используя Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Создать документ Word с верхним и нижним колонтитулом, используя Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Создать документ Word с помощью Aspose.Words для .NET](/words/ru/net/add-content-using-document-builder/insert-paragraph/)
+- [Создать документ Word с таблицей, используя Aspose.Words](/words/ru/net/add-content-using-document-builder/build-table/)
+- [Создать документ Word с верхним и нижним колонтитулом, используя Aspose.Words](/words/ru/net/header-footer-formatting/create-header-footer/)

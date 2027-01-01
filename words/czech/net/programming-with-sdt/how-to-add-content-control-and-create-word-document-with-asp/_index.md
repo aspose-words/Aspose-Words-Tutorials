@@ -269,6 +269,6 @@ Tyto vzory ukazují, že **jak přidat ovládací prvek obsahu** je jen začáte
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidat obsah pomocí Document Builder v Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/)
-- [Přidat a vložit obsah v dokumentech Word pomocí Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Přidat novou sekci do Word dokumentu | Aspose.Words pro .NET](/words/english/net/document-sections/add-section/)
+- [Přidat obsah pomocí Document Builder v Aspose.Words pro .NET](/words/cs/net/add-content-using-document-builder/)
+- [Přidat a vložit obsah v dokumentech Word pomocí Aspose.Words](/words/cs/net/document-sections/append-section-content/)
+- [Přidat novou sekci do Word dokumentu | Aspose.Words pro .NET](/words/cs/net/document-sections/add-section/)

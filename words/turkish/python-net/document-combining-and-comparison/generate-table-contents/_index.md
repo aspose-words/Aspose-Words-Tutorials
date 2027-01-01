@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Aspose.Words for Python ile okuyucu dostu bir içerik tablosu oluşturun. Belgenizin yapısını sorunsuz bir şekilde oluşturmayı, özelleştirmeyi ve güncellemeyi öğrenin."
 "linktitle": "Word Belgeleri İçin Kapsamlı İçindekiler Tablosu Oluşturma"
 "second_title": "Aspose.Words Python Belge Yönetim API'si"

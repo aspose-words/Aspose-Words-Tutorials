@@ -239,5 +239,5 @@ Aspose.Words for Python を使って **破損した DOCX** を復元するため
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [破損した DOCX の復元と Word から Markdown への変換](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/ja/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [破損した DOCX の復元と Word から Markdown への変換](/words/ja/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

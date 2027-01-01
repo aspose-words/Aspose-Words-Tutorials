@@ -203,6 +203,6 @@ Boldog kódolást, és élvezd a Word dokumentumok automatizálását!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási megközelítéseket felfedezhess.
 
-- [Hogyan hozzunk létre üres Word dokumentumot Aspose.Words for Java használatával](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-- [Hogyan rejtsünk el alakzatot egy Word dokumentumban Java használatával](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hogyan hozzunk létre üres Word dokumentumot Aspose.Words for Java használatával](/words/hu/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Hogyan rejtsünk el alakzatot egy Word dokumentumban Java használatával](/words/hu/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

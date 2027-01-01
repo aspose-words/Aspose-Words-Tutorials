@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Оптимизация закладок PDF с помощью Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Продвинутая работа с PDF в Aspose.Words for Python: Полное руководство](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python Manipulation PDF](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Оптимизация закладок PDF с помощью Aspose.Words for Python](/words/ru/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Продвинутая работа с PDF в Aspose.Words for Python: Полное руководство](/words/ru/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python Manipulation PDF](/words/ru/python-net/document-operations/aspose-words-python-pdf-manipulation/)

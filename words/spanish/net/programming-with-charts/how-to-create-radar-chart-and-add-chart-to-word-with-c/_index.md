@@ -198,6 +198,6 @@ Ahora sabes cómo **crear un gráfico de radar** y **agregar un gráfico a Word*
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques alternativos de implementación en tus propios proyectos.
 
-- [Insertar gráfico de dispersión en documento Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
-- [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Ocultar eje del gráfico en un documento Word](/words/english/net/programming-with-charts/hide-chart-axis/)
+- [Insertar gráfico de dispersión en documento Word](/words/es/net/programming-with-charts/insert-scatter-chart/)
+- [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/es/net/working-with-charts/insert-column-chart/)
+- [Ocultar eje del gráfico en un documento Word](/words/es/net/programming-with-charts/hide-chart-axis/)

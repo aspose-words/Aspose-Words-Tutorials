@@ -237,5 +237,5 @@ Loaded font sources:
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装を検討したりする際に役立ちます。
 
-- [Set Fonts Folders System And Custom Folder](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Set Fonts Folders System And Custom Folder](/words/ja/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/ja/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

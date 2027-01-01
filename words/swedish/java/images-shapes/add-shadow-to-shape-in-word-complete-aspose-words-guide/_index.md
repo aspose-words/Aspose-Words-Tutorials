@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Lägg till skugga på en form i Word med Aspose.Words. Lär dig hur du ändrar
   skuggans färg i Word, ställer in förskjutningar, oskärpa och opacitet på bara några
   rader.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

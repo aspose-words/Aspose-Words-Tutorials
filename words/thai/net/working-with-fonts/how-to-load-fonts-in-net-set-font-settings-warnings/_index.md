@@ -237,5 +237,5 @@ Loaded font sources:
 
 ## สิ่งที่คุณควรเรียนต่อ
 
-- [ตั้งค่าโฟลเดอร์ฟอนต์ระบบและโฟลเดอร์กำหนดเอง](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [วิธีตรวจจับฟอนต์ใน Aspose.Words – จัดการคำเตือนและการตั้งค่า](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [ตั้งค่าโฟลเดอร์ฟอนต์ระบบและโฟลเดอร์กำหนดเอง](/words/th/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [วิธีตรวจจับฟอนต์ใน Aspose.Words – จัดการคำเตือนและการตั้งค่า](/words/th/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

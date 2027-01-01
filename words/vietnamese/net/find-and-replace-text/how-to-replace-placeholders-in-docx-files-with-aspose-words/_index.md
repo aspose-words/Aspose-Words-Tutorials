@@ -270,6 +270,6 @@ Hãy thoải mái thử nghiệm thêm các placeholder, phần điều kiện, 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chèn hình ảnh nội tuyến trong tài liệu Word bằng Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Chèn ngày tiêu đề động trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Tạo tài liệu Word trống với Aspose.Words – Hướng dẫn từng bước](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Chèn hình ảnh nội tuyến trong tài liệu Word bằng Aspose.Words](/words/vi/net/add-content-using-document-builder/insert-inline-image/)
+- [Chèn ngày tiêu đề động trong tài liệu Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-headers-and-footers/insert-header-date/)
+- [Tạo tài liệu Word trống với Aspose.Words – Hướng dẫn từng bước](/words/vi/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

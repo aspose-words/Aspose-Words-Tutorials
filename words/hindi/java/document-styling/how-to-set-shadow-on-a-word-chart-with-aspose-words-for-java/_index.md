@@ -218,6 +218,6 @@ API वर्तमान में एक सरल ऑन/ऑफ़ टॉग�
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word दस्तावेज़ Java बनाएं – आयताकार आकार में शैडो इफ़ेक्ट जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java में LoadOptions कैसे सेट करें](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/hi/java/document-conversion-and-export/using-charts/)
+- [Word दस्तावेज़ Java बनाएं – आयताकार आकार में शैडो इफ़ेक्ट जोड़ें](/words/hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java में LoadOptions कैसे सेट करें](/words/hi/java/document-loading-and-saving/using-load-options/)

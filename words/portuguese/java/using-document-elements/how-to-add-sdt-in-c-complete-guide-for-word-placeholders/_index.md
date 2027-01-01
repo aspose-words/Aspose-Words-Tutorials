@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Como adicionar SDT rapidamente com Aspose.Words. Aprenda a criar um placeholder
   de Word e inserir um controle de texto simples em um arquivo .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ Feliz codificação, e sinta-se à vontade para experimentar diferentes tipos de
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Como criar intervalos editáveis em documentos somente leitura usando Aspose.Words para Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Adicionar marcadores Word com Aspose.Words para Java – Inserir, Atualizar, Excluir](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words para Java](/words/pt/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Como criar intervalos editáveis em documentos somente leitura usando Aspose.Words para Java](/words/pt/java/security-protection/editable-ranges-aspose-words-java/)
+- [Adicionar marcadores Word com Aspose.Words para Java – Inserir, Atualizar, Excluir](/words/pt/java/content-management/aspose-words-java-manage-bookmarks/)

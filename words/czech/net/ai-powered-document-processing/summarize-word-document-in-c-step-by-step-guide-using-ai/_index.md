@@ -281,6 +281,6 @@ Podle tohoto průvodce nyní víte, jak efektivně **shrňte Word dokument** sou
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Načíst s kódováním ve Word dokumentu](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Načíst šifrovaný ve Word dokumentu](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Použít dočasnou složku ve Word dokumentu](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Načíst s kódováním ve Word dokumentu](/words/cs/net/programming-with-loadoptions/load-with-encoding/)
+- [Načíst šifrovaný ve Word dokumentu](/words/cs/net/programming-with-loadoptions/load-encrypted-document/)
+- [Použít dočasnou složku ve Word dokumentu](/words/cs/net/programming-with-loadoptions/use-temp-folder/)

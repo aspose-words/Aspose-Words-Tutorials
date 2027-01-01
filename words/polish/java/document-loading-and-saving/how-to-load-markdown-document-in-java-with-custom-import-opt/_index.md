@@ -198,6 +198,6 @@ Od tego momentu możesz eksplorować dodatkowe flagi, takie jak `setImportTables
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Ładowanie podkreślenia markdown w Javie – kompletny przewodnik programistyczny](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
-- [Jak wczytać Markdown w Javie – kompletny przewodnik](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-- [Jak odczytać i wczytać plik Markdown w Javie przy użyciu Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Ładowanie podkreślenia markdown w Javie – kompletny przewodnik programistyczny](/words/pl/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
+- [Jak wczytać Markdown w Javie – kompletny przewodnik](/words/pl/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Jak odczytać i wczytać plik Markdown w Javie przy użyciu Aspose.Words](/words/pl/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)

@@ -199,6 +199,6 @@ Nyugodtan kísérletezz a stílusbeállításokkal, a diagram méretekkel és az
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
-- [Üres Word dokumentum létrehozása az Aspose.Words segítségével – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-- [Word dokumentum Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Üres Word dokumentum létrehozása az Aspose.Words segítségével – Lépésről‑lépésre útmutató](/words/hu/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Word dokumentum Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

@@ -207,4 +207,4 @@ Silakan bereksperimen dengan opsi penyimpanan tambahan, memproses banyak file se
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyisipkan Gambar dalam Markdown Saat Mengonversi DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Cara Menyisipkan Gambar dalam Markdown Saat Mengonversi DOCX](/words/id/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Πώς να ορίσετε σκιά σε ένα σχήμα γρήγορα. Μάθετε πώς να προσθέσετε σκιά
   σε σχήμα, να ορίσετε το χρώμα της σκιάς και να προσαρμόσετε τη σκιά του σχήματος
   με το Aspose.Words για .NET.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

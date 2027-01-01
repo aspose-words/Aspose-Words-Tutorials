@@ -225,6 +225,6 @@ Chúc lập trình vui vẻ, và tận hưởng cầu nối liền mạch từ W
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất và Lưu Hình Ảnh Word – Chuyển DOCX sang Markdown bằng Aspose.Words for Java API](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
-- [Chuyển DOCX sang Markdown với Aspose.Words for Java – Lưu DOCX dưới dạng Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-- [Lưu Word dưới dạng Markdown – Xuất Bảng sang HTML với Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
+- [Trích xuất và Lưu Hình Ảnh Word – Chuyển DOCX sang Markdown bằng Aspose.Words for Java API](/words/vi/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [Chuyển DOCX sang Markdown với Aspose.Words for Java – Lưu DOCX dưới dạng Markdown](/words/vi/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Lưu Word dưới dạng Markdown – Xuất Bảng sang HTML với Aspose.Words](/words/vi/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)

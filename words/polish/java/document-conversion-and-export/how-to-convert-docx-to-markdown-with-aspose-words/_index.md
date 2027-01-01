@@ -229,6 +229,6 @@ Teraz wiesz, jak **konwertować docx do markdown** i **eksportować tabele Word 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertuj docx do markdown – Przewodnik krok po kroku w C#](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [Konwertuj Word do Markdown – Kompletny przewodnik z ekstrakcją obrazów](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [Zapisz obrazy Word – Konwertuj Word do Markdown z Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Konwertuj docx do markdown – Przewodnik krok po kroku w C#](/words/pl/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Konwertuj Word do Markdown – Kompletny przewodnik z ekstrakcją obrazów](/words/pl/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [Zapisz obrazy Word – Konwertuj Word do Markdown z Aspose](/words/pl/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

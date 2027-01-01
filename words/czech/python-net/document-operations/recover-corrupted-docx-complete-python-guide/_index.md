@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Obnovte poškozené soubory DOCX v Pythonu pomocí Aspose.Words. Naučte
   se, jak bezpečně otevřít poškozený DOCX a obnovit obsah s minimálním kódem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -237,6 +237,6 @@ try:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Obnovit poškozený DOCX a převést Word do Markdownu](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [jak obnovit docx – nastavit režim obnovy a otevřít poškozené Word soubory](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/cs/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Obnovit poškozený DOCX a převést Word do Markdownu](/words/cs/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [jak obnovit docx – nastavit režim obnovy a otevřít poškozené Word soubory](/words/cs/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

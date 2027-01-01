@@ -187,6 +187,6 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách **tạo mộ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo tài liệu Word trống và thêm nút ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [Cách chèn nút lệnh vào tài liệu Word bằng Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Cách tạo tài liệu Word trống với Aspose.Words cho Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Tạo tài liệu Word trống và thêm nút ActiveX (Java)](/words/vi/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Cách chèn nút lệnh vào tài liệu Word bằng Java](/words/vi/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Cách tạo tài liệu Word trống với Aspose.Words cho Java](/words/vi/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

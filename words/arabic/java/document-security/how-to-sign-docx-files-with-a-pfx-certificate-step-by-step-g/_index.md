@@ -241,6 +241,6 @@ Both signatures created successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [توقيع مستند Word](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [توقيع المستند](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [توقيع المستند](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [توقيع مستند Word](/words/ar/net/programming-with-digital-signatures/sign-document/)
+- [توقيع المستند](/words/ar/net/programming-with-digital-signatures/sign-document/)
+- [توقيع المستند](/words/ar/net/programming-with-digital-signatures/sign-document/)

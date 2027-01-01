@@ -256,6 +256,6 @@ Die Konsole gibt `hidden: true` für das Logo aus und beweist, dass das Flag kor
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Bild in einem Word‑Dokument mit Java ausblendet](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Word‑Dokument mit Java erstellen – Bilder einfügen und ausblenden mit Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Bild in Word ausblenden – Schritt‑für‑Schritt‑Java‑Leitfaden mit Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Wie man ein Bild in einem Word‑Dokument mit Java ausblendet](/words/de/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Word‑Dokument mit Java erstellen – Bilder einfügen und ausblenden mit Aspose.Words](/words/de/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Bild in Word ausblenden – Schritt‑für‑Schritt‑Java‑Leitfaden mit Aspose](/words/de/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

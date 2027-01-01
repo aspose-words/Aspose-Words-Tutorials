@@ -228,5 +228,5 @@ public class ShapeVisibilityDemo {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать документ Word Java — добавить прямоугольную фигуру с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Полное руководство по обработке документов Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Создать документ Word Java — добавить прямоугольную фигуру с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Полное руководство по обработке документов Word](/words/ru/java/document-operations/aspose-words-java-master-word-processing/)

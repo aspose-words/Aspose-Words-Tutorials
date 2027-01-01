@@ -206,6 +206,6 @@ Teraz wiesz **how to save PDF** z pliku DOCX przy użyciu Aspose.Words for Pytho
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować Word do PDF przy użyciu Aspose.Words dla Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Konwertuj DOCX do PDF w Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Jak wczytać HTML i zapisać jako DOCX przy użyciu Aspose.Words dla Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Jak konwertować Word do PDF przy użyciu Aspose.Words dla Java](/words/pl/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Konwertuj DOCX do PDF w Java](/words/pl/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Jak wczytać HTML i zapisać jako DOCX przy użyciu Aspose.Words dla Java](/words/pl/java/document-loading-and-saving/loading-and-saving-html-documents/)

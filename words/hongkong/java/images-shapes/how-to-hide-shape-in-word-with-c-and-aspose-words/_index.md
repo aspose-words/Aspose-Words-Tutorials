@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: 學習如何使用 C# 在 Word 中隱藏圖形。本指南亦示範如何插入矩形圖形以及使用 Aspose.Words 將圖形插入 Word 文件。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -251,5 +251,5 @@ A: 轉換為 PDF 時，預設會省略隱藏的圖形，與 Word 的渲染行為
 
 以下教程涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [在 Word 文件中使用 Aspose.Words for .NET 插入圖形](/words/english/net/working-with-shapes/insert-shape/)
-- [使用 Aspose.Words for .NET 在 Word 文件中建立群組圖形](/words/english/net/working-with-shapes/add-group-shape/)
+- [在 Word 文件中使用 Aspose.Words for .NET 插入圖形](/words/zh-hant/net/working-with-shapes/insert-shape/)
+- [使用 Aspose.Words for .NET 在 Word 文件中建立群組圖形](/words/zh-hant/net/working-with-shapes/add-group-shape/)

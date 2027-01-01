@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Imposta il testo segnaposto in un controllo di contenuto Word con C#.
   Scopri come creare un tag personalizzato, inserire un controllo di testo semplice
   e aggiungere un segnaposto al tag usando Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -226,6 +226,6 @@ Esegui il programma con `dotnet run`. Dopo l'esecuzione, apri `output.docx` per 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea documento Word programmaticamente – aggiungi controllo di contenuto e segnaposto](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Crea documento Word programmaticamente – aggiungi controllo di contenuto e segnaposto](/words/it/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Imposta testo segnaposto in Aspose.Words – Guida completa C#](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [Crea nuovo documento Word e inserisci controllo di contenuto in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Crea nuovo documento Word e inserisci controllo di contenuto in C#](/words/it/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

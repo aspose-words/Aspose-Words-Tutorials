@@ -257,6 +257,6 @@ Found 3 equation(s).
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [ドキュメントを Txt として保存 – C# で Word 数式を LaTeX にエクスポート](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [docx を txt に保存 – C# で Word 数式を LaTeX にエクスポート](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [ドキュメントを TXT として保存 – DOCX をプレーンテキストに変換する完全 C# ガイド](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [ドキュメントを Txt として保存 – C# で Word 数式を LaTeX にエクスポート](/words/ja/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [docx を txt に保存 – C# で Word 数式を LaTeX にエクスポート](/words/ja/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [ドキュメントを TXT として保存 – DOCX をプレーンテキストに変換する完全 C# ガイド](/words/ja/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

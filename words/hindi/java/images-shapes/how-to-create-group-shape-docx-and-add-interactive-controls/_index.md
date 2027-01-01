@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: सीखें कि समूह आकार वाली docx कैसे बनाएं, ActiveX कमांड बटन डालें, और
   एक पूर्ण C# उदाहरण के साथ Markdown को Word दस्तावेज़ में लोड करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -291,5 +291,5 @@ class Program
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/hi/net/working-with-shapes/add-group-shape/)
+- [Create markdown from word – Complete C# Guide](/words/hi/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

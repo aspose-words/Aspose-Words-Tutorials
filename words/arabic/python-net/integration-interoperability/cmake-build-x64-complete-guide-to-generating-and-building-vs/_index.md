@@ -204,6 +204,6 @@ cmake -G "Visual Studio 17 2022" -Thost=x64 -Ax64 \
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [إنشاء جدول](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [إنشاء جدول مع نمط](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [إنشاء جدول مع حدود](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [إنشاء جدول](/words/ar/net/add-content-using-documentbuilder/build-table/)
+- [إنشاء جدول مع نمط](/words/ar/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [إنشاء جدول مع حدود](/words/ar/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

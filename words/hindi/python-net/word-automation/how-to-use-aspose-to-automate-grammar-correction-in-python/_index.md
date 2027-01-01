@@ -226,5 +226,5 @@ Corrected document saved to YOUR_DIRECTORY/GrammarFixed.docx
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/hi/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/hi/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

@@ -171,5 +171,5 @@ Aspose.Words for Java ile belge manipülasyonunu ustalıkla öğrenin. Bu rehber
 ## İlgili Öğreticiler
 
 - [Aspose Words Java PDF Yer İmi Taslak Seviyeleri](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Aspose Words ile Java'da Boş Word Belgesi Oluşturma](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Aspose Words ile Java'da Boş Word Belgesi Oluşturma
 - [Word'de Hiperlinkleri Çıkarma – Aspose.Words ile Hiperlink Yönetimini Öğrenin](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

@@ -257,6 +257,6 @@ Uruchom program, otwórz wygenerowany plik i podziwiaj rezultat. 🎉
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/pl/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to save document as pdf with Aspose.Words for Java](/words/pl/java/document-loading-and-saving/saving-documents-as-pdf/)

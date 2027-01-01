@@ -290,6 +290,6 @@ Dále zvažte prozkoumání souvisejících témat, jako je **updating footnote 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak načíst dokumenty Word pomocí Aspose.Words Java: Komplexní průvodce](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Jak odstranit zápatí z dokumentů Word pomocí Aspose.Words pro Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
+- [Jak načíst dokumenty Word pomocí Aspose.Words Java: Komplexní průvodce](/words/cs/java/document-operations/aspose-words-java-master-word-processing/)
+- [Jak odstranit zápatí z dokumentů Word pomocí Aspose.Words pro Java](/words/cs/java/document-manipulation/removing-content-from-documents/)
+- [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/cs/java/document-converting/using-document-converting/)

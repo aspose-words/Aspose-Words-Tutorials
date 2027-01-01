@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: เรียนรู้วิธีสร้าง forms2olecontrol ในโค้ดโดยใช้ Aspose.Words DocumentBuilder 
   คู่มือขั้นตอนนี้ครอบคลุมการแทรกปุ่มคำสั่ง ActiveX, การใช้ setOleClassName และการกำหนดขนาด.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -275,6 +275,6 @@ namespace Forms2OleControlDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโครงการของคุณ
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/th/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/th/net/working-with-shapes/add-group-shape/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/th/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

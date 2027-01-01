@@ -254,6 +254,6 @@ python convert_to_md.py "./my_docs" "./markdown_output"
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [保存 docx 为 markdown – 将 Word 转换为 Markdown 的完整指南](/words/english/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
-- [如何将 Word 保存为 PDF 并将 DOCX 转换为 Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-- [如何使用 Aspose.Words for Python 将 Word 保存为带 LaTeX 公式的 Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+- [保存 docx 为 markdown – 将 Word 转换为 Markdown 的完整指南](/words/zh/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
+- [如何将 Word 保存为 PDF 并将 DOCX 转换为 Markdown](/words/zh/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [如何使用 Aspose.Words for Python 将 Word 保存为带 LaTeX 公式的 Markdown](/words/zh/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)

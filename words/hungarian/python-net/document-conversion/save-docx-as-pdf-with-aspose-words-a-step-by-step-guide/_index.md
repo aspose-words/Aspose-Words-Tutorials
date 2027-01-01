@@ -206,6 +206,6 @@ Most már van egy teljes
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word to PDF oktató: DOCX konvertálása PDF-be az Aspose.Words segítségével](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Word mentése PDF-ként C#‑ban – Teljes útmutató a DOCX PDF-be konvertálásához alakzat exportálással](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [DOCX mentése PDF-be az Aspose.Words segítségével – Teljes Java útmutató](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Word to PDF oktató: DOCX konvertálása PDF-be az Aspose.Words segítségével](/words/hu/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Word mentése PDF-ként C#‑ban – Teljes útmutató a DOCX PDF-be konvertálásához alakzat exportálással](/words/hu/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [DOCX mentése PDF-be az Aspose.Words segítségével – Teljes Java útmutató](/words/hu/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)

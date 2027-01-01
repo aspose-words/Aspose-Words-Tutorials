@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: C# kullanarak gizli bir elips içeren boş bir Word belgesi oluşturun.
   Word’de şekli nasıl gizleyeceğinizi öğrenin ve programlı olarak gizli bir şekil
   oluşturun.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -224,5 +224,5 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.Words for .NET ile Word Belgesine Grup Şekli Ekleme](/words/english/net/working-with-shapes/add-group-shape/)
-- [Gölgelendirilmiş Dikdörtgen ile Word Belgesi Oluşturma – Adım‑adım Kılavuz](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
+- [Aspose.Words for .NET ile Word Belgesine Grup Şekli Ekleme](/words/tr/net/working-with-shapes/add-group-shape/)
+- [Gölgelendirilmiş Dikdörtgen ile Word Belgesi Oluşturma – Adım‑adım Kılavuz](/words/tr/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)

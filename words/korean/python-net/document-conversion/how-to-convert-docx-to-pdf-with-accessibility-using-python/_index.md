@@ -168,6 +168,6 @@ Adobe Acrobat Reader에서 `ua_compliant.pdf`를 열고 **파일 → 속성 → 
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 자세히 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Python으로 docx를 pdf로 저장 – docx를 pdf로 변환하고 도형을 내보내기](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [docx를 pdf로 변환 – 접근 가능한 PDF에 대한 완전 가이드](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [DOCX를 PDF로 변환 – 접근 가능한 PDF(PDF/UA) 생성](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [Python으로 docx를 pdf로 저장 – docx를 pdf로 변환하고 도형을 내보내기](/words/ko/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [docx를 pdf로 변환 – 접근 가능한 PDF에 대한 완전 가이드](/words/ko/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [DOCX를 PDF로 변환 – 접근 가능한 PDF(PDF/UA) 생성](/words/ko/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

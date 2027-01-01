@@ -224,5 +224,5 @@ Omówiliśmy **how to use aspose**, aby wykonać pełną korektę gramatyczną
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Podsumowanie AI i tłumaczenie w Pythonie: przewodnik Aspose.Words i OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Jak zarządzać zmiennymi dokumentu w Aspose.Words w Pythonie: kompletny przewodnik](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Podsumowanie AI i tłumaczenie w Pythonie: przewodnik Aspose.Words i OpenAI](/words/pl/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Jak zarządzać zmiennymi dokumentu w Aspose.Words w Pythonie: kompletny przewodnik](/words/pl/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

@@ -301,6 +301,6 @@ Nästa steg du kan utforska
 
 ## Vad bör du lära dig härnäst?
 
-- [Behärska Aspose.Words Markdown Load Options i Python för förbättrad dokumentbehandling](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Hur man hanterar dokumentvariabler med Aspose.Words i Python: En komplett guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [Lås upp kraften i dokumentautomatisering: Skapa säkra och efterlevnads­godkända DOCX‑filer med Aspose.Words i Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Behärska Aspose.Words Markdown Load Options i Python för förbättrad dokumentbehandling](/words/sv/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Hur man hanterar dokumentvariabler med Aspose.Words i Python: En komplett guide](/words/sv/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Lås upp kraften i dokumentautomatisering: Skapa säkra och efterlevnads­godkända DOCX‑filer med Aspose.Words i Python](/words/sv/python-net/security-protection/aspose-words-python-docx-security/)

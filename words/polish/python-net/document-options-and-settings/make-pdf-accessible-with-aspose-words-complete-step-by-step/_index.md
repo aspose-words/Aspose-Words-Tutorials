@@ -233,6 +233,6 @@ Wypróbuj go, dostosuj opcje do swojego projektu i pozwól, aby Twoje PDF‑y by
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Utwórz dostępny PDF – Przewodnik krok po kroku dla zgodności z PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Zaawansowana manipulacja PDF przy użyciu Aspose.Words dla Pythona: Kompletny przewodnik](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Optymalizacja zakładek PDF przy użyciu Aspose.Words dla Pythona](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Utwórz dostępny PDF – Przewodnik krok po kroku dla zgodności z PDF/UA](/words/pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Zaawansowana manipulacja PDF przy użyciu Aspose.Words dla Pythona: Kompletny przewodnik](/words/pl/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optymalizacja zakładek PDF przy użyciu Aspose.Words dla Pythona](/words/pl/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

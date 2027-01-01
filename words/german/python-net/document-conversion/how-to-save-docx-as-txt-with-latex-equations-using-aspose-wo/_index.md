@@ -246,5 +246,5 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungs‑Ansätze in eigenen Projekten erkunden können.
 
-- [docx in txt mit LaTeX‑Gleichungen konvertieren – Aspose.Words‑Leitfaden](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
-- [Wie man Gleichungen in Word nach LaTeX konvertiert – als txt speichern](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [docx in txt mit LaTeX‑Gleichungen konvertieren – Aspose.Words‑Leitfaden](/words/de/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
+- [Wie man Gleichungen in Word nach LaTeX konvertiert – als txt speichern](/words/de/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

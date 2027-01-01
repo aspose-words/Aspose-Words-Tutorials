@@ -290,5 +290,5 @@ A: Öka argumentet `maxSentences`. Tänk på att längre utskrifter förbrukar f
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa och formatera ett Word-dokument i Aspose.Words för .NET](/words/english/net/document-styling/apply-paragraph-style/)
-- [Lägg till textvattenstämpel i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Skapa och formatera ett Word-dokument i Aspose.Words för .NET](/words/sv/net/document-styling/apply-paragraph-style/)
+- [Lägg till textvattenstämpel i Word-dokument med Aspose.Words för .NET](/words/sv/net/working-with-watermark/add-text-watermark/)

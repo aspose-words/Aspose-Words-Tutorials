@@ -281,6 +281,6 @@ dotnet run
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [تحميل مع الترميز في مستند Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [تحميل مشفر في مستند Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [استخدام مجلد مؤقت في مستند Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [تحميل مع الترميز في مستند Word](/words/ar/net/programming-with-loadoptions/load-with-encoding/)
+- [تحميل مشفر في مستند Word](/words/ar/net/programming-with-loadoptions/load-encrypted-document/)
+- [استخدام مجلد مؤقت في مستند Word](/words/ar/net/programming-with-loadoptions/use-temp-folder/)

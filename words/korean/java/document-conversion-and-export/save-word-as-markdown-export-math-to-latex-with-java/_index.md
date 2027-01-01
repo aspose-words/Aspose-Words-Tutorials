@@ -206,6 +206,6 @@ public class MathToLatexMarkdown {
 
 ## 관련 튜토리얼
 
-- [워드에서 LaTeX 내보내기: DOCX를 마크다운으로 변환 및 PDF로 저장](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [docx를 마크다운으로 변환 – Aspose.Words로 수학 수식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Aspose.Words for Java를 사용해 워드를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
+- [워드에서 LaTeX 내보내기: DOCX를 마크다운으로 변환 및 PDF로 저장](/words/ko/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [docx를 마크다운으로 변환 – Aspose.Words로 수학 수식을 LaTeX로 내보내기](/words/ko/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Aspose.Words for Java를 사용해 워드를 PDF로 변환하는 방법](/words/ko/java/document-converting/using-document-converting/)

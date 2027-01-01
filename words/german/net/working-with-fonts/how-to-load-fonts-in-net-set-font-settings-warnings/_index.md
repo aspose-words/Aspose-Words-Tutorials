@@ -239,5 +239,5 @@ Wir haben **wie man Schriftarten lädt** in .NET behandelt, indem wir:
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Schriftordner festlegen: System‑ und benutzerdefinierter Ordner](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [Wie man Schriftarten in Aspose.Words erkennt – Warnungen & Einstellungen behandeln](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Schriftordner festlegen: System‑ und benutzerdefinierter Ordner](/words/de/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [Wie man Schriftarten in Aspose.Words erkennt – Warnungen & Einstellungen behandeln](/words/de/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

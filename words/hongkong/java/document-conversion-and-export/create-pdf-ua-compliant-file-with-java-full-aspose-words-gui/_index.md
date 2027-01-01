@@ -285,6 +285,6 @@ A: 將邏輯包在迴圈中，遍歷 `File[] files = new File("inputFolder").lis
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技術之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Aspose.Words for Java 將文件儲存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
-- [如何使用 Aspose.Words for Java 建立 PDF 文件 | Document Processing API](/words/english/java/)
+- [如何使用 Aspose.Words for Java 將文件儲存為 PDF](/words/zh-hant/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/zh-hant/java/document-converting/using-document-converting/)
+- [如何使用 Aspose.Words for Java 建立 PDF 文件 | Document Processing API](/words/zh-hant/java/)

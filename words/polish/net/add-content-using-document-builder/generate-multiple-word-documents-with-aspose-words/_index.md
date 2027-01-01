@@ -238,6 +238,6 @@ Od tego momentu możesz rozbudować rozwiązanie, dodając obrazy, tabele lub lo
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodawanie i wstawianie treści w dokumentach Word przy użyciu Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Łączenie wielu plików Word przy użyciu Aspose.Words dla Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [Zastosowanie formatowania wierszy w dokumentach Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [Dodawanie i wstawianie treści w dokumentach Word przy użyciu Aspose.Words](/words/pl/net/document-sections/append-section-content/)
+- [Łączenie wielu plików Word przy użyciu Aspose.Words dla Java](/words/pl/java/document-manipulation/cloning-and-combining-documents/)
+- [Zastosowanie formatowania wierszy w dokumentach Word przy użyciu Aspose.Words dla .NET](/words/pl/net/working-with-table-styles-and-formatting/apply-row-formatting/)

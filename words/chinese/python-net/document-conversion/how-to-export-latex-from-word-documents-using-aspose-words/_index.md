@@ -210,6 +210,6 @@ for i, eq in enumerate(eqs, 1):
 从这里你可以进一步探索：
 
 - 生成完整的 LaTeX 项目结构（前导、`...`）
-- [将 DOCX 保存为 TXT – 将 Word 公式导出为 LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [将 docx 转换为 txt – 将 Word 公式导出为 LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [如何将 Word 中的公式转换为 LaTeX – 保存为 TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [将 DOCX 保存为 TXT – 将 Word 公式导出为 LaTeX](/words/zh/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [将 docx 转换为 txt – 将 Word 公式导出为 LaTeX](/words/zh/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [如何将 Word 中的公式转换为 LaTeX – 保存为 TXT](/words/zh/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

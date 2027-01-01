@@ -299,6 +299,6 @@ Im Ordner `SummaryOutput` finden Sie:
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Dokument als TXT speichern – Vollständiger C#‑Leitfaden zum Konvertieren von DOCX in Klartext](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Dokument als Txt speichern – Word‑Mathe nach LaTeX exportieren in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Neues Word‑Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Dokument als TXT speichern – Vollständiger C#‑Leitfaden zum Konvertieren von DOCX in Klartext](/words/de/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Dokument als Txt speichern – Word‑Mathe nach LaTeX exportieren in C#](/words/de/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Neues Word‑Dokument erstellen](/words/de/net/add-content-using-documentbuilder/create-new-document/)

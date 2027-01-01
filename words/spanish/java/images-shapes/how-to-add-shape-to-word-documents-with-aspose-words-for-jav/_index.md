@@ -220,6 +220,6 @@ A partir de aquí puede explorar temas relacionados como **cómo insertar forma*
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Crear un documento Word programáticamente, agregar y ocultar una forma en Java usando Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [Cómo ocultar forma en un documento Word usando Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Crear un documento .docx en blanco y agregar una forma rectangular oculta con Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Crear un documento Word programáticamente, agregar y ocultar una forma en Java usando Aspose.Words](/words/es/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Cómo ocultar forma en un documento Word usando Java](/words/es/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- Crear un documento .docx en blanco y agregar una forma rectangular oculta con Aspose.Words

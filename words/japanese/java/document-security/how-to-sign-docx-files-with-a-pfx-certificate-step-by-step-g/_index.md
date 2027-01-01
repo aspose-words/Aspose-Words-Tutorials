@@ -239,6 +239,6 @@ Both signatures created successfully.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word 文書に署名](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [文書に署名](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [文書に署名](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Word 文書に署名](/words/ja/net/programming-with-digital-signatures/sign-document/)
+- [文書に署名](/words/ja/net/programming-with-digital-signatures/sign-document/)
+- [文書に署名](/words/ja/net/programming-with-digital-signatures/sign-document/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Créer un PDF accessible en Java avec du code étape par étape. Apprenez
   comment baliser un PDF pour l’accessibilité et activer le balisage PDF à l’aide
   de PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility
@@ -218,6 +218,6 @@ Si l'un de ces éléments est manquant, revérifiez les étapes ci‑dessus — 
 
 ## Tutoriels associés
 
-- [Créer un PDF accessible à partir de Word – Convertir en PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Créer un PDF accessible à partir de DOCX – Guide complet](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Comment enregistrer un document en PDF avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Créer un PDF accessible à partir de Word – Convertir en PDF/UA](/words/fr/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Créer un PDF accessible à partir de DOCX – Guide complet](/words/fr/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Comment enregistrer un document en PDF avec Aspose.Words pour Java](/words/fr/java/document-loading-and-saving/saving-documents-as-pdf/)

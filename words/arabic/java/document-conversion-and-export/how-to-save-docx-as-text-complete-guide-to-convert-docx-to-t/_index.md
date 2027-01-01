@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: تعلم كيفية حفظ ملفات docx كنص عادي، وتحويل docx إلى txt، وتصدير الصيغ
   الرياضية إلى LaTeX. يتضمن كود C# خطوة بخطوة لاستخراج النص من docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

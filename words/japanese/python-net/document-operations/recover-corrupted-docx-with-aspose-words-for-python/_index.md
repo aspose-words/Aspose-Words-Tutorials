@@ -215,6 +215,6 @@ if __name__ == "__main__":
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words for Python を使用した破損した DOCX の完全ガイド](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [破損した DOCX の復元モード有効化とページ取得の完全ガイド](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Aspose.Words (Python) を使用した破損した DOCX の復元と PDF への変換](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Aspose.Words for Python を使用した破損した DOCX の完全ガイド](/words/ja/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [破損した DOCX の復元モード有効化とページ取得の完全ガイド](/words/ja/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Aspose.Words (Python) を使用した破損した DOCX の復元と PDF への変換](/words/ja/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

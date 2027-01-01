@@ -274,5 +274,5 @@ A: Igen, az Aspose.Words megőrzi a betűtípusokat, táblázatokat, fejléceket
 ## Kapcsolódó útmutatók
 
 - [Hozzáférhető PDF létrehozása lépésről lépésre útmutató a Word konvertálásához](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [DOCX exportálása PDF‑be: Teljes útmutató a hozzáférhető PDF létrehozásához](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- DOCX exportálása PDF‑be: Teljes útmutató a hozzáférhető PDF létrehozásához
 - [Hozzáférhető PDF generálása Word‑ből Aspose Java‑val](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

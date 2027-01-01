@@ -252,4 +252,4 @@ A: 使用 `RecoveryMode.Fast`，并在加载后通过过滤移除 `NodeType.Shap
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方案。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何恢复 docx – 设置恢复模式并打开损坏的 Word 文件](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [如何恢复 docx – 设置恢复模式并打开损坏的 Word 文件](/words/zh/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Создайте доступный PDF на Java с пошаговым кодом. Узнайте, как добавить
   теги в PDF для обеспечения доступности и включить тегирование PDF с помощью PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility
@@ -209,6 +209,6 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## Связанные руководства
 
-- [Создать доступный PDF из Word – Конвертация в PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Создать доступный PDF из DOCX – Полное руководство](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Как сохранить документ как PDF с помощью Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Создать доступный PDF из Word – Конвертация в PDF/UA](/words/ru/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Создать доступный PDF из DOCX – Полное руководство](/words/ru/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Как сохранить документ как PDF с помощью Aspose.Words for Java](/words/ru/java/document-loading-and-saving/saving-documents-as-pdf/)

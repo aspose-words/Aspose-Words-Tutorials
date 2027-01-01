@@ -214,6 +214,6 @@ public class InsertCommandButtonDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API सुविधाओं में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना कैसे करें](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Word दस्तावेज़ में कॉम्बो बॉक्स फ़ॉर्म फ़ील्ड डालें](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [Word दस्तावेज़ में चेक बॉक्स फ़ॉर्म फ़ील्ड डालें](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना कैसे करें](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Word दस्तावेज़ में कॉम्बो बॉक्स फ़ॉर्म फ़ील्ड डालें](/words/hi/net/working-with-form-fields/insert-form-fields/)
+- [Word दस्तावेज़ में चेक बॉक्स फ़ॉर्म फ़ील्ड डालें](/words/hi/net/add-content-using-documentbuilder/insert-check-box-form-field/)

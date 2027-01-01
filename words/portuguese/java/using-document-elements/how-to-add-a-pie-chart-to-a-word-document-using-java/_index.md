@@ -312,5 +312,5 @@ Sinta‑se à vontade para experimentar diferentes tipos de gráficos, fontes de
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como explodir a fatia de pizza em Java – tutorial de gráfico Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Criar gráfico de pizza com Aspose.Words Java – Guia completo passo a passo](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
+- [Como explodir a fatia de pizza em Java – tutorial de gráfico Aspose.Words](/words/pt/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Criar gráfico de pizza com Aspose.Words Java – Guia completo passo a passo](/words/pt/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)

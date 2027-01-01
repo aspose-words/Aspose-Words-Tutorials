@@ -292,6 +292,6 @@ Ensuite, envisagez d'explorer des sujets connexes tels que **updating footnote n
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment charger des documents Word avec Aspose.Words Java : guide complet](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Comment supprimer les pieds de page des documents Word avec Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Comment convertir Word en PDF avec Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Comment charger des documents Word avec Aspose.Words Java : guide complet](/words/fr/java/document-operations/aspose-words-java-master-word-processing/)
+- [Comment supprimer les pieds de page des documents Word avec Aspose.Words for Java](/words/fr/java/document-manipulation/removing-content-from-documents/)
+- [Comment convertir Word en PDF avec Aspose.Words for Java](/words/fr/java/document-converting/using-document-converting/)

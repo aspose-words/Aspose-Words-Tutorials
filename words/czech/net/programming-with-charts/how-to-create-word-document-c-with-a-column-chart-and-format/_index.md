@@ -198,6 +198,6 @@ Dále prozkoumejte související témata, jako je **how to insert picture**, **h
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Vložit jednoduchý sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Vložit oblastní graf do Word dokumentu | Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-column-chart/)
+- [Vložit jednoduchý sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-simple-column-chart/)
+- [Vložit oblastní graf do Word dokumentu | Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-area-chart/)

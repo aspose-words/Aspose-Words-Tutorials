@@ -209,6 +209,6 @@ Experimente os valores, combine‑os com outras opções de formatação e você
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como definir opções no Aspose.Words for Java – guia completo](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Como definir LoadOptions no Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Alterar espaçamento e recuos de parágrafos asiáticos em documento Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Como definir opções no Aspose.Words for Java – guia completo](/words/pt/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Como definir LoadOptions no Aspose.Words for Java](/words/pt/java/document-loading-and-saving/using-load-options/)
+- [Alterar espaçamento e recuos de parágrafos asiáticos em documento Word](/words/pt/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

@@ -183,6 +183,6 @@ picture.setVisible(false);
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ
 
-- [สร้างเอกสาร Word ใหม่พร้อมรูปภาพที่ซ่อน – คู่มือขั้นตอนโดยละเอียด](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [สร้างเอกสาร Word ด้วย Java – แทรกและซ่อนรูปภาพด้วย Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [วิธีซ่อน shape ในเอกสาร Word ด้วย Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [สร้างเอกสาร Word ใหม่พร้อมรูปภาพที่ซ่อน – คู่มือขั้นตอนโดยละเอียด](/words/th/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [สร้างเอกสาร Word ด้วย Java – แทรกและซ่อนรูปภาพด้วย Aspose.Words](/words/th/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [วิธีซ่อน shape ในเอกสาร Word ด้วย Java](/words/th/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

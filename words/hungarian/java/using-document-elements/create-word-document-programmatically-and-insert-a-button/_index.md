@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Word dokumentum programozott létrehozása, valamint a Word dokumentum
   mentése gomb, a parancsgomb beszúrása a Wordben és a parancsgomb feliratának beállítása
   a DocumentBuilder segítségével.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ Most, hogy tudod, hogyan **programozott módon Word dokumentumot hozhatsz létre
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Új Word dokumentum létrehozása](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Word dokumentum létrehozása Aspose.Words for .NET‑tel](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Beágyazott kép beszúrása Word dokumentumba Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Új Word dokumentum létrehozása](/words/hu/net/add-content-using-documentbuilder/create-new-document/)
+- [Word dokumentum létrehozása Aspose.Words for .NET‑tel](/words/hu/net/add-content-using-document-builder/insert-paragraph/)
+- [Beágyazott kép beszúrása Word dokumentumba Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/insert-inline-image/)

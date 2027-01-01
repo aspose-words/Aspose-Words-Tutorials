@@ -227,6 +227,6 @@ Nous vous avons montré comment **créer un fichier conforme PDF/UA‑1** en Jav
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un PDF accessible à partir de Word – Convertir en PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Créer un PDF accessible à partir de DOCX – Guide complet](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Comment convertir Word en PDF avec Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Créer un PDF accessible à partir de Word – Convertir en PDF/UA](/words/fr/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Créer un PDF accessible à partir de DOCX – Guide complet](/words/fr/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Comment convertir Word en PDF avec Aspose.Words for Java](/words/fr/java/document-converting/using-document-converting/)

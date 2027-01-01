@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: 使用 ActiveX 在文件中插入命令按鈕。學習如何新增互動按鈕、設定按鈕文字，以及在幾個步驟內加入 ActiveX 控制項。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -187,6 +187,6 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 
 以下教學涵蓋與本指南密切相關的主題，建立在所示技術之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何在 Word 中插入 ActiveX 按鈕 – 設定按鈕標題](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [如何使用 Java 設定 Word 文件中按鈕位置](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [建立空白 Word 文件並加入 ActiveX 按鈕（Java）](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [如何在 Word 中插入 ActiveX 按鈕 – 設定按鈕標題](/words/zh-hant/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [如何使用 Java 設定 Word 文件中按鈕位置](/words/zh-hant/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [建立空白 Word 文件並加入 ActiveX 按鈕（Java）](/words/zh-hant/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

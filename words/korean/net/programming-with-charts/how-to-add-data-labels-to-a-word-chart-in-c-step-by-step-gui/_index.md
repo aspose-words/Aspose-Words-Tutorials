@@ -231,6 +231,6 @@ chart.Title.Font.Size = 14;
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [차트 데이터 레이블 사용자 정의](/words/english/net/programming-with-charts/chart-data-label/)
-- [차트에서 데이터 레이블 기본 옵션 설정](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-- [차트의 단일 데이터 포인트 사용자 정의](/words/english/net/programming-with-charts/single-chart-data-point/)
+- [차트 데이터 레이블 사용자 정의](/words/ko/net/programming-with-charts/chart-data-label/)
+- [차트에서 데이터 레이블 기본 옵션 설정](/words/ko/net/programming-with-charts/default-options-for-data-labels/)
+- [차트의 단일 데이터 포인트 사용자 정의](/words/ko/net/programming-with-charts/single-chart-data-point/)

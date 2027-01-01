@@ -240,5 +240,5 @@ Probrali jsme **jak načíst písma** v .NET tím, že:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Nastavit složky písem – systémová a vlastní](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [Jak detekovat písma v Aspose.Words – zpracovat varování a nastavení](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Nastavit složky písem – systémová a vlastní](/words/cs/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [Jak detekovat písma v Aspose.Words – zpracovat varování a nastavení](/words/cs/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Scopri come creare un grafico a torta in Word, aggiungere serie di dati
   e salvare il grafico come PNG usando Java. Segui la guida passo‑passo per risultati
   rapidi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -165,6 +165,6 @@ Copia la classe seguente nel tuo progetto, regola i percorsi dei file e eseguila
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Creare un grafico a dispersione Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/it/java/document-conversion-and-export/using-charts/)
+- [Creare un grafico a dispersione Word usando Aspose.Words per .NET](/words/it/net/working-with-charts/insert-scatter-chart/)
+- [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/it/net/working-with-charts/insert-column-chart/)

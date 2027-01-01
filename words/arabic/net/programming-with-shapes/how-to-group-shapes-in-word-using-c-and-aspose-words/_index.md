@@ -199,5 +199,5 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مجموعة شكل في مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [إدراج أشكال في مستندات Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [إنشاء مجموعة شكل في مستند Word باستخدام Aspose.Words لـ .NET](/words/ar/net/working-with-shapes/add-group-shape/)
+- [إدراج أشكال في مستندات Word باستخدام Aspose.Words لـ .NET](/words/ar/net/working-with-shapes/insert-shape/)

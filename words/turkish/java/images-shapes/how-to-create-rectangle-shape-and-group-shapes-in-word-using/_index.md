@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: C# ile bir Word belgesinde dikdörtgen şekli oluşturmayı öğrenin. Kılavuz
   ayrıca şekil boyutunu ayarlamayı, şekil konumunu ayarlamayı ve Word’de şekilleri
   gruplayıp birleştirmeyi kapsar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -241,4 +241,4 @@ Farklı boyutlar, konumlar ve ek şekil tipleriyle denemeler yapmaktan çekinmey
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for .NET ile Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET ile Word Belgesinde Grup Şekli Oluşturma](/words/tr/net/working-with-shapes/add-group-shape/)

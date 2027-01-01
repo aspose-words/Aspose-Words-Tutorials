@@ -194,6 +194,6 @@ Neváhejte experimentovat s parametry a integrovat tuto techniku do vlastních p
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit prázdný dokument Word a přidat stín k tvaru – kompletní průvodce v Pythonu](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [Jak přidat stín k tvaru Wordu pomocí Pythonu](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [Přidat stín k tvaru ve Wordu s Pythonem – kompletní průvodce](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [Vytvořit prázdný dokument Word a přidat stín k tvaru – kompletní průvodce v Pythonu](/words/cs/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Jak přidat stín k tvaru Wordu pomocí Pythonu](/words/cs/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [Přidat stín k tvaru ve Wordu s Pythonem – kompletní průvodce](/words/cs/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

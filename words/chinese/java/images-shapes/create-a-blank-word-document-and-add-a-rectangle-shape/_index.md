@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: 创建一个空白的 Word 文档，添加一个矩形形状，并使用 Aspose.Words 在 Word 中隐藏该形状。面向 .NET 开发者的逐步代码示例。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -188,6 +188,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题，每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Create Word Document – How to Add Rectangle Shape and Shadow](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
+- [Create Word Document – How to Add Rectangle Shape and Shadow](/words/zh/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/zh/net/working-with-shapes/add-group-shape/)
+- [Create a Blank Word Document with a Hidden Ellipse Shape – Full C# Guide](/words/zh/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)

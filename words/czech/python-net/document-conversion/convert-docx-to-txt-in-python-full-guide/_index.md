@@ -193,5 +193,5 @@ Nyní víte, jak **převést docx na txt** v Pythonu, extrahovat text z docx, ul
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod docx na txt – Kompletní průvodce ukládáním Wordu jako prostý text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Uložení docx jako txt – Export rovnic Wordu do LaTeXu pomocí C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Převod docx na txt – Kompletní průvodce ukládáním Wordu jako prostý text](/words/cs/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Uložení docx jako txt – Export rovnic Wordu do LaTeXu pomocí C#](/words/cs/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

@@ -281,6 +281,6 @@ dotnet run
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [โหลดด้วยการเข้ารหัสในเอกสาร Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [โหลดไฟล์เข้ารหัสในเอกสาร Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [ใช้โฟลเดอร์ชั่วคราวในเอกสาร Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [โหลดด้วยการเข้ารหัสในเอกสาร Word](/words/th/net/programming-with-loadoptions/load-with-encoding/)
+- [โหลดไฟล์เข้ารหัสในเอกสาร Word](/words/th/net/programming-with-loadoptions/load-encrypted-document/)
+- [ใช้โฟลเดอร์ชั่วคราวในเอกสาร Word](/words/th/net/programming-with-loadoptions/use-temp-folder/)

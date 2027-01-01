@@ -257,6 +257,6 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 C# 中使用 AI 将 docx 翻译成法语](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [如何在 C# 中加载 DOCX – 完整指南](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
+- [如何在 C# 中使用 AI 将 docx 翻译成法语](/words/zh/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [如何在 C# 中加载 DOCX – 完整指南](/words/zh/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [如何在 C# 中重写文档 – 加载、提取和编辑 DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)

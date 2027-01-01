@@ -242,6 +242,6 @@ Happy coding, and may your documents always render exactly as you intended!
 
 ## Bạn nên học gì tiếp theo?
 
-- [Callback Cảnh báo trong Tài liệu Word](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Tùy chỉnh Màu Chủ đề & Phông chữ trong Aspose.Words Java: Hướng dẫn toàn diện](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Theo dõi Thay đổi trong Tài liệu Word bằng Aspose.Words Java: Hướng dẫn đầy đủ về Phiên bản Tài liệu](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Callback Cảnh báo trong Tài liệu Word](/words/vi/net/programming-with-loadoptions/warning-callback/)
+- [Tùy chỉnh Màu Chủ đề & Phông chữ trong Aspose.Words Java: Hướng dẫn toàn diện](/words/vi/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Theo dõi Thay đổi trong Tài liệu Word bằng Aspose.Words Java: Hướng dẫn đầy đủ về Phiên bản Tài liệu](/words/vi/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

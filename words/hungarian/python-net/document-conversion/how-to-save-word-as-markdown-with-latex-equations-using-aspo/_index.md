@@ -243,6 +243,6 @@ Kísérletezz az opcionális beállításokkal, integráld a betűkészlet‑reg
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy mesteri szinten saját projektjeidben is alkalmazhasd az API‑k további funkcióit és alternatív megvalósítási módokat.
 
-- [Word mentése Markdown formátumba – Teljes útmutató a DOCX Markdown‑ra konvertálásához](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [Word mentése markdown‑ként – Egyenletek exportálása LaTeX‑be Java‑val](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [docx mentése markdown‑ként – Word Math exportálása LaTeX‑be Aspose.Words‑szal](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [Word mentése Markdown formátumba – Teljes útmutató a DOCX Markdown‑ra konvertálásához](/words/hu/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [Word mentése markdown‑ként – Egyenletek exportálása LaTeX‑be Java‑val](/words/hu/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [docx mentése markdown‑ként – Word Math exportálása LaTeX‑be Aspose.Words‑szal](/words/hu/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

@@ -228,4 +228,4 @@ Hãy thử nghiệm, điều chỉnh các tùy chọn, và để các tệp Mark
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [lưu docx dưới dạng markdown – Hướng dẫn C# đầy đủ với trích xuất hình ảnh](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [lưu docx dưới dạng markdown – Hướng dẫn C# đầy đủ với trích xuất hình ảnh](/words/vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)

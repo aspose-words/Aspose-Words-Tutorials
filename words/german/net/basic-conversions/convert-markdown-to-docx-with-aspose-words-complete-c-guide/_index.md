@@ -235,4 +235,4 @@ Probieren Sie es aus, passen Sie die Optionen an und lassen Sie die Bibliothek d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/de/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

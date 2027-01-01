@@ -205,6 +205,6 @@ Masz teraz kompletny
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Samouczek Word do PDF: Konwertuj DOCX na PDF przy użyciu Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Zapisz Word jako PDF w C# – Pełny przewodnik konwersji DOCX do PDF z eksportem kształtów](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Zapisz docx jako pdf przy użyciu Aspose.Words – Kompletny przewodnik Java](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Samouczek Word do PDF: Konwertuj DOCX na PDF przy użyciu Aspose.Words](/words/pl/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Zapisz Word jako PDF w C# – Pełny przewodnik konwersji DOCX do PDF z eksportem kształtów](/words/pl/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Zapisz docx jako pdf przy użyciu Aspose.Words – Kompletny przewodnik Java](/words/pl/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)

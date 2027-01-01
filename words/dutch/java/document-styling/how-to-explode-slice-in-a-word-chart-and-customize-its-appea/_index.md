@@ -214,6 +214,6 @@ Voel je vrij om te experimenteren met verschillende explosiewaarden of donut‑h
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een kolomdiagram te maken met Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Diagramas as verbergen in een Word‑document](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Bubbeldiagram invoegen in Word‑document](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [Hoe een kolomdiagram te maken met Aspose.Words for Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Diagramas as verbergen in een Word‑document](/words/nl/net/programming-with-charts/hide-chart-axis/)
+- [Bubbeldiagram invoegen in Word‑document](/words/nl/net/programming-with-charts/insert-bubble-chart/)

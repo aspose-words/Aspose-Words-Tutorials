@@ -201,4 +201,4 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.docx"))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ docx كملف txt – تصدير رياضيات Word إلى LaTeX باستخدام C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [حفظ docx كملف txt – تصدير رياضيات Word إلى LaTeX باستخدام C#](/words/ar/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

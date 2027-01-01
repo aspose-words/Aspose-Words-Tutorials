@@ -206,6 +206,6 @@ Bon codage, et gardez vos documents à l’épreuve de la falsification !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Gestion des signatures numériques Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Comment créer des plages éditables dans des documents en lecture seule avec Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Comment charger des documents Word avec Aspose.Words Java : guide complet](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Gestion des signatures numériques Aspose Words Java](/words/fr/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Comment créer des plages éditables dans des documents en lecture seule avec Aspose.Words for Java](/words/fr/java/security-protection/editable-ranges-aspose-words-java/)
+- [Comment charger des documents Word avec Aspose.Words Java : guide complet](/words/fr/java/document-operations/aspose-words-java-master-word-processing/)

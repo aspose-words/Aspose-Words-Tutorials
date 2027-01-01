@@ -185,6 +185,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak nieuw Word‑document met een verborgen afbeelding – stap‑voor‑stap gids](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Maak Word‑document Java – Afbeeldingen invoegen en verbergen met Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Hoe een vorm te verbergen in een Word‑document met Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Maak nieuw Word‑document met een verborgen afbeelding – stap‑voor‑stap gids](/words/nl/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Maak Word‑document Java – Afbeeldingen invoegen en verbergen met Aspose.Words](/words/nl/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Hoe een vorm te verbergen in een Word‑document met Java](/words/nl/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

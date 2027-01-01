@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Cách thêm SDT nhanh chóng với Aspose.Words. Tìm hiểu cách tạo trình giữ
   chỗ Word và chèn điều khiển văn bản thuần trong tệp .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,6 +221,6 @@ Chúc bạn lập trình vui vẻ, và đừng ngại thử nghiệm các loại
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/vi/java/security-protection/editable-ranges-aspose-words-java/)
+- [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/vi/java/content-management/aspose-words-java-manage-bookmarks/)

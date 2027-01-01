@@ -262,6 +262,6 @@ Artık **docx dosyasını nasıl yükleyeceğinizi** biliyorsunuz, bir *translat
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'ta AI ile docx'i Fransızcaya nasıl çevirirsiniz](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [C#'ta DOCX Nasıl Yüklenir – Tam Kılavuz](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
+- [C#'ta AI ile docx'i Fransızcaya nasıl çevirirsiniz](/words/tr/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [C#'ta DOCX Nasıl Yüklenir – Tam Kılavuz](/words/tr/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [C#'ta Belgeyi Nasıl Yeniden Yazarsınız – DOCX'i Yükle, Çıkar ve Düzenle](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)

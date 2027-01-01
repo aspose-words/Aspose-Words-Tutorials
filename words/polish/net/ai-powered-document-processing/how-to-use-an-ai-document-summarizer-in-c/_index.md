@@ -317,5 +317,5 @@ Zapisz plik jako `Program.cs`, umieść `
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Utwórz i stylizuj dokument Word w Aspose.Words dla .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [Utwórz nowy dokument Word](/words/pl/net/add-content-using-documentbuilder/create-new-document/)
+- [Utwórz i stylizuj dokument Word w Aspose.Words dla .NET](/words/pl/net/document-styling/apply-paragraph-style/)

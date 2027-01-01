@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: Esporta DOCX in PDF istantaneamente e impara a creare file PDF/UA 2.0
   accessibili. Include consigli per convertire Word in PDF e passaggi per salvare
   come PDF UA.
-draft: false
 keywords:
 - export docx to pdf
 - convert word to pdf

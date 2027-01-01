@@ -226,6 +226,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [नया Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Aspose.Words के साथ हेडर और फुटर के साथ Word दस्तावेज़ बनाएं](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Aspose.Words के साथ टेबल वाला Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/build-table/)
+- [नया Word दस्तावेज़ बनाएं](/words/hi/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words के साथ हेडर और फुटर के साथ Word दस्तावेज़ बनाएं](/words/hi/net/header-footer-formatting/create-header-footer/)
+- [Aspose.Words के साथ टेबल वाला Word दस्तावेज़ बनाएं](/words/hi/net/add-content-using-document-builder/build-table/)

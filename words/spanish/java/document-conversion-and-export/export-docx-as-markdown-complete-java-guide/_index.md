@@ -228,4 +228,4 @@ Siéntete libre de experimentar—cambiar la lógica del callback, probar difere
 
 ## ¿Qué Deberías Aprender a Continuación?
 
-- [Cómo incrustar imágenes en Markdown al convertir DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Cómo incrustar imágenes en Markdown al convertir DOCX](/words/es/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

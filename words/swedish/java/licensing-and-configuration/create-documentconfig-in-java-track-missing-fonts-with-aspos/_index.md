@@ -219,6 +219,6 @@ Lycka till med kodandet, och må dina PDF‑filer alltid renderas med de teckens
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Använda teckensnitt i Aspose.Words för Java](/words/english/java/using-document-elements/using-fonts/)
-- [Anpassa temafärger och teckensnitt i Aspose.Words Java: En omfattande guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Hur man skapar PDF-dokument med Aspose.Words för Java | Document Processing API](/words/english/java/)
+- [Använda teckensnitt i Aspose.Words för Java](/words/sv/java/using-document-elements/using-fonts/)
+- [Anpassa temafärger och teckensnitt i Aspose.Words Java: En omfattande guide](/words/sv/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Hur man skapar PDF-dokument med Aspose.Words för Java | Document Processing API](/words/sv/java/)

@@ -197,6 +197,6 @@ Ahora sabes cómo **traducir docx a francés** usando Aspose.Words AI, desde c
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo traducir DOCX a francés y automatizar la traducción de documentos](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Crear un documento Word en blanco y traducirlo a francés](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [Cómo traducir docx a francés con IA en C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Cómo traducir DOCX a francés y automatizar la traducción de documentos](/words/es/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Crear un documento Word en blanco y traducirlo a francés](/words/es/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [Cómo traducir docx a francés con IA en C#](/words/es/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

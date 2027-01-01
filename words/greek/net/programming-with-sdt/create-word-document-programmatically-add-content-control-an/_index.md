@@ -225,6 +225,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Νέου Εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Δημιουργία Εγγράφου Word με Κεφαλίδα και Υποσέλιδο Χρησιμοποιώντας Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Δημιουργία Νέου Εγγράφου Word](/words/el/net/add-content-using-documentbuilder/create-new-document/)
+- [Δημιουργία Εγγράφου Word με Κεφαλίδα και Υποσέλιδο Χρησιμοποιώντας Aspose.Words](/words/el/net/header-footer-formatting/create-header-footer/)
+- [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας Aspose.Words](/words/el/net/add-content-using-document-builder/build-table/)

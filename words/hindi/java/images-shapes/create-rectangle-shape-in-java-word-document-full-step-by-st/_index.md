@@ -244,6 +244,6 @@ Aspose.Words प्रत्येक आकार के लिए केवल
 
 ## संबंधित ट्यूटोरियल
 
-- [Word Document Java बनाएं – शैडो इफ़ेक्ट के साथ आयताकार आकार जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Word से PDF बनाना बारकोड जेनरेशन के साथ – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
+- [Word Document Java बनाएं – शैडो इफ़ेक्ट के साथ आयताकार आकार जोड़ें](/words/hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Word से PDF बनाना बारकोड जेनरेशन के साथ – Aspose.Words for Java](/words/hi/java/document-conversion-and-export/using-barcode-generation/)

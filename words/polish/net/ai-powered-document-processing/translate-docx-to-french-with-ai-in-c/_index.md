@@ -205,6 +205,6 @@ Szczęśliwego kodowania!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz dokument jako TXT – Kompletny przewodnik C# konwertujący DOCX na tekst zwykły](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Używanie motywów i stylów w dokumencie Word](/words/english/net/programming-with-styles-and-themes/)
-- [Ustaw właściwości motywu w dokumencie Word](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [Zapisz dokument jako TXT – Kompletny przewodnik C# konwertujący DOCX na tekst zwykły](/words/pl/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Używanie motywów i stylów w dokumencie Word](/words/pl/net/programming-with-styles-and-themes/)
+- [Ustaw właściwości motywu w dokumencie Word](/words/pl/net/programming-with-styles-and-themes/set-theme-properties/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: How to create pie chart in Word using Java. Follow this step‑by‑step
   guide to insert and format a pie chart with Aspose.Words, including slice explosion.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -188,6 +188,6 @@ Se o gráfico estiver ausente ou a fatia não estiver explodida, verifique novam
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como explodir uma fatia de pizza em Java – tutorial de gráfico Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Como criar um gráfico de pizza no Word e salvar docx como PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
-- [Como inserir um gráfico de pizza em um documento Word usando Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Como explodir uma fatia de pizza em Java – tutorial de gráfico Aspose.Words](/words/pt/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Como criar um gráfico de pizza no Word e salvar docx como PDF](/words/pt/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
+- [Como inserir um gráfico de pizza em um documento Word usando Java](/words/pt/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)

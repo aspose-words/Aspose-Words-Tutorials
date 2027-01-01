@@ -240,6 +240,6 @@ chart.setFirstSliceAngle(45);
 
 Следующие учебные материалы охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [как вставить круговую диаграмму в Word – добавить процент метки данных](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Как разорвать сегмент круговой диаграммы в Java – учебник по Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Вставка круговой диаграммы в Java – разрыв, вращение и выделение сегментов](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [как вставить круговую диаграмму в Word – добавить процент метки данных](/words/ru/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Как разорвать сегмент круговой диаграммы в Java – учебник по Aspose.Words](/words/ru/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Вставка круговой диаграммы в Java – разрыв, вращение и выделение сегментов](/words/ru/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

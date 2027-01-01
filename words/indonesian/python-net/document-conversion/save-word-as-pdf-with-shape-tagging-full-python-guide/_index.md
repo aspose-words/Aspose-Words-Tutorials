@@ -229,5 +229,5 @@ Kami baru saja membahas cara **save Word as PDF** sambil memastikan bahwa bentuk
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Buat PDF Aksesibel dari Word – Konversi ke PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Simpan Word sebagai PDF dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Buat PDF Aksesibel dari Word – Konversi ke PDF/UA](/words/id/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Simpan Word sebagai PDF dengan Aspose.Words – Panduan C# Lengkap](/words/id/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

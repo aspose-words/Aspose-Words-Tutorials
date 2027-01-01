@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: DOCX'i markdown'a dönüştürürken resimlerin adını nasıl değiştireceğinizi
   öğrenin. Resim adlarını değiştirin ve Word belgesini özel resim dosya adlarıyla
   markdown olarak kaydedin.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown
@@ -228,4 +228,4 @@ Bu, aynı kaynak görseli üzerinde betiği her çalıştırdığınızda aynı 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [save docx as markdown – Full C# Guide with Image Extraction](/words/tr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)

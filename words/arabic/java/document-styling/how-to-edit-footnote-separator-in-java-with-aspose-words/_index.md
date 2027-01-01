@@ -254,6 +254,6 @@ public class EditFootnoteSeparator {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [إدراج فاصل نمط المستند في Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [الحصول على فاصل نمط الفقرة في مستند Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [كيفية تحميل مستندات Word باستخدام Aspose.Words Java: دليل شامل](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [إدراج فاصل نمط المستند في Word](/words/ar/net/programming-with-styles-and-themes/insert-style-separator/)
+- [الحصول على فاصل نمط الفقرة في مستند Word](/words/ar/net/document-formatting/get-paragraph-style-separator/)
+- [كيفية تحميل مستندات Word باستخدام Aspose.Words Java: دليل شامل](/words/ar/java/document-operations/aspose-words-java-master-word-processing/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Aprende a insertar un control de contenido de texto sin formato usando
   Aspose.Words en C#. Guía paso a paso que cubre StructuredDocumentTag, títulos e
   IDs de etiqueta.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -244,6 +244,6 @@ Ahora sabe cómo **insertar control de contenido de texto plano** en un document
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo crear un control de contenido en C# con Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Crear un nuevo documento Word e insertar control de contenido en C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Agregar contenido usando Document Builder en Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/)
+- [Cómo crear un control de contenido en C# con Aspose.Words](/words/es/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Crear un nuevo documento Word e insertar control de contenido en C#](/words/es/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Agregar contenido usando Document Builder en Aspose.Words para .NET](/words/es/net/add-content-using-document-builder/)

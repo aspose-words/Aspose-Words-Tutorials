@@ -240,6 +240,6 @@ Prêt à explorer davantage ? Essayez d'ajouter plusieurs séries, d'appliquer
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Personnaliser les étiquettes de données du graphique](/words/english/net/programming-with-charts/chart-data-label/)
-- [Définir les options par défaut pour les étiquettes de données dans un graphique](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-- [Personnaliser un point de données unique dans un graphique](/words/english/net/programming-with-charts/single-chart-data-point/)
+- [Personnaliser les étiquettes de données du graphique](/words/fr/net/programming-with-charts/chart-data-label/)
+- [Définir les options par défaut pour les étiquettes de données dans un graphique](/words/fr/net/programming-with-charts/default-options-for-data-labels/)
+- [Personnaliser un point de données unique dans un graphique](/words/fr/net/programming-with-charts/single-chart-data-point/)

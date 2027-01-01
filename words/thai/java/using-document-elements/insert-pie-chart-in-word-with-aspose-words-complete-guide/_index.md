@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: แทรกแผนภูมิวงกลมลงในเอกสาร Word ด้วย Aspose.Words. เรียนรู้วิธีเพิ่มแผนภูมิ
   แยกชิ้นส่วน และแสดงเปอร์เซ็นต์ในไม่กี่ขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -205,6 +205,6 @@ namespace PieChartDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณ
 
-- [แทรกแผนภูมิคอลัมน์ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [แทรกแผนภูมิพื้นที่ในเอกสาร Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [สร้างแผนภูมิ Scatter ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [แทรกแผนภูมิคอลัมน์ใน Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-charts/insert-column-chart/)
+- [แทรกแผนภูมิพื้นที่ในเอกสาร Word | Aspose.Words for .NET](/words/th/net/working-with-charts/insert-area-chart/)
+- [สร้างแผนภูมิ Scatter ใน Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-charts/insert-scatter-chart/)

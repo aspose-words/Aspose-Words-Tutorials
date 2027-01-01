@@ -229,4 +229,4 @@ Aspose.Words поддерживает таблицы в стиле GitHub‑flav
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/ru/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

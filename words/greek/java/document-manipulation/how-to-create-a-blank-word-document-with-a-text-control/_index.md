@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word, να προσθέσετε έναν
   έλεγχο απλού κειμένου, να ορίσετε κείμενο κράτησης θέσης και να αποθηκεύσετε το
   αρχείο docx χρησιμοποιώντας το Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -196,6 +196,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Δημιουργία εγγράφου Word με Aspose.Words για .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Δημιουργία εγγράφου Word με Πίνακα χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Δημιουργία εγγράφου Word με Κεφαλίδα και Υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Δημιουργία εγγράφου Word με Aspose.Words για .NET](/words/el/net/add-content-using-document-builder/insert-paragraph/)
+- [Δημιουργία εγγράφου Word με Πίνακα χρησιμοποιώντας Aspose.Words](/words/el/net/add-content-using-document-builder/build-table/)
+- [Δημιουργία εγγράφου Word με Κεφαλίδα και Υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/el/net/header-footer-formatting/create-header-footer/)

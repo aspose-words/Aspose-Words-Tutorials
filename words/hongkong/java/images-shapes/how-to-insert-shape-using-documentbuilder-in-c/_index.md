@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: 使用 C# 中的 DocumentBuilder 插入圖形，以在 DOCX 檔案中建立群組圖形。請參考此一步一步的 Aspose.Words
   教學，內含完整程式碼。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -248,6 +248,6 @@ Aspose.Words 支援多種 `ShapeType`，如 `ShapeType.Line`、`ShapeType.Arrow`
 
 以下教學與本指南緊密相關，能進一步深化您對 API 的運用，並提供其他實作方式的完整範例與步驟說明。
 
-- [如何使用 Aspose.Words DocumentBuilder 在 C# 中插入形狀並群組多個形狀](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [在 Word 文件中使用 Aspose.Words for .NET 建立群組形狀](/words/english/net/working-with-shapes/add-group-shape/)
-- [在 Aspose.Words for .NET 中使用 DocumentBuilder 插入內容](/words/english/net/add-content-using-document-builder/)
+- [如何使用 Aspose.Words DocumentBuilder 在 C# 中插入形狀並群組多個形狀](/words/zh-hant/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [在 Word 文件中使用 Aspose.Words for .NET 建立群組形狀](/words/zh-hant/net/working-with-shapes/add-group-shape/)
+- [在 Aspose.Words for .NET 中使用 DocumentBuilder 插入內容](/words/zh-hant/net/add-content-using-document-builder/)

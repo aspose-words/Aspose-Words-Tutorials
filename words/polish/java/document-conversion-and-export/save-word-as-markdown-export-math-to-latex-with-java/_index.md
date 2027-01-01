@@ -218,6 +218,6 @@ Masz pytania lub trudne równanie, które nie zostało poprawnie wyrenderowane? 
 
 ## Powiązane tutoriale
 
-- [Jak wyeksportować LaTeX z Worda: konwertuj DOCX do Markdown i zapisz jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Konwertuj docx do markdown – Eksportuj równania matematyczne do LaTeX przy użyciu Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Jak konwertować Word do PDF przy użyciu Aspose.Words dla Javy](/words/english/java/document-converting/using-document-converting/)
+- [Jak wyeksportować LaTeX z Worda: konwertuj DOCX do Markdown i zapisz jako PDF](/words/pl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Konwertuj docx do markdown – Eksportuj równania matematyczne do LaTeX przy użyciu Aspose.Words](/words/pl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Jak konwertować Word do PDF przy użyciu Aspose.Words dla Javy](/words/pl/java/document-converting/using-document-converting/)

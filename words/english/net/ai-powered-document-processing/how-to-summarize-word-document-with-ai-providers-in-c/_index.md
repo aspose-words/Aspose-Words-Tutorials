@@ -229,4 +229,4 @@ Happy coding, and enjoy the power of AI‑driven document summarization!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

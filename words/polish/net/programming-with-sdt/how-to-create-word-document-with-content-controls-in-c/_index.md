@@ -234,6 +234,6 @@ Eksperymentuj z różnymi typami tagów i komunikatami zastępczymi, aby dopasow
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz dokument Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Utwórz dokument Word przy użyciu Aspose.Words dla .NET](/words/pl/net/add-content-using-document-builder/insert-paragraph/)
+- [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/pl/net/add-content-using-document-builder/build-table/)
+- [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/pl/net/header-footer-formatting/create-header-footer/)

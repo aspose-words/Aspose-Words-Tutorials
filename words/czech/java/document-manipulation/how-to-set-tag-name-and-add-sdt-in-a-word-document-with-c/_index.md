@@ -217,5 +217,5 @@ Od tady
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidání obsahu pomocí Document Builder v Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/)
-- [Word dokument – Jak odstranit obsah](/words/english/net/remove-content/)
+- [Přidání obsahu pomocí Document Builder v Aspose.Words pro .NET](/words/cs/net/add-content-using-document-builder/)
+- [Word dokument – Jak odstranit obsah](/words/cs/net/remove-content/)

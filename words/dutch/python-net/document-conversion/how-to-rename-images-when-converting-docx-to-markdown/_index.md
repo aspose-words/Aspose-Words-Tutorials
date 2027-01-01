@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Hoe afbeeldingen te hernoemen tijdens het converteren van DOCX naar markdown.
   Leer hoe je afbeeldingsnamen wijzigt en Word opslaat als markdown met aangepaste
   afbeeldingsbestandsnamen.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown
@@ -216,4 +216,4 @@ Dit levert elke keer dezelfde bestandsnaam op wanneer je het script uitvoert op 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [docx opslaan als markdown – volledige C#‑gids met afbeeldingsextractie](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [docx opslaan als markdown – volledige C#‑gids met afbeeldingsextractie](/words/nl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)

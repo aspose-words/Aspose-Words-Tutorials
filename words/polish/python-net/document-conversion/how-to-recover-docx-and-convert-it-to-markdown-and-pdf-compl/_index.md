@@ -223,4 +223,4 @@ Jeśli PDF otwiera się bez błędów, a Markdown renderuje się poprawnie, pomy
 
 ## Co warto nauczyć się dalej?
 
-- [Zapisz docx jako pdf przy użyciu Aspose.Words – kompletny przewodnik C#](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Zapisz docx jako pdf przy użyciu Aspose.Words – kompletny przewodnik C#](/words/pl/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

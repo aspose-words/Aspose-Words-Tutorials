@@ -242,6 +242,6 @@ Run
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन तरीकों का अन्वेषण कर सकें।
 
-- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/english/java/document-converting/using-document-converting/)
-- [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में कैसे सहेजें](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java के साथ Word को PDF में कैसे निर्यात करें](/words/english/java/document-converting/exporting-documents-to-pdf/)
+- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/hi/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में कैसे सहेजें](/words/hi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java के साथ Word को PDF में कैसे निर्यात करें](/words/hi/java/document-converting/exporting-documents-to-pdf/)

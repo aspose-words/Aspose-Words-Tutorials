@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Words を使用して Word 文書に ActiveX コントロールを追加し、円グラフを挿入する方法。スライスを分割して
   DOCX として保存する手順を数ステップで解説。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for .NET を使用して Word に列グラフを挿入する](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET を使用して Word にシンプルな列グラフを挿入する](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Aspose.Words for .NET を使用して Word にバブルチャートを挿入する](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Aspose.Words for .NET を使用して Word に列グラフを挿入する](/words/ja/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET を使用して Word にシンプルな列グラフを挿入する](/words/ja/net/working-with-charts/insert-simple-column-chart/)
+- [Aspose.Words for .NET を使用して Word にバブルチャートを挿入する](/words/ja/net/working-with-charts/insert-bubble-chart/)

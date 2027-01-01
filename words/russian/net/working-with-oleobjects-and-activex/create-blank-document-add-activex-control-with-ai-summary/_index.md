@@ -78,5 +78,5 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать новый документ Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Создать документ Word с таблицей с использованием Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Создать новый документ Word](/words/ru/net/add-content-using-documentbuilder/create-new-document/)
+- [Создать документ Word с таблицей с использованием Aspose.Words](/words/ru/net/add-content-using-document-builder/build-table/)

@@ -207,6 +207,6 @@ Har du frågor eller vill dela din egen framgångshistoria kring tillgänglighet
 
 ## Relaterade handledningar
 
-- [Skapa Tillgänglig PDF – Steg‑för‑Steg Guide för PDF/UA‑efterlevnad](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Hur man Skapar PDF‑dokument med Aspose.Words för Java \| Document Processing API](/words/english/java/)
-- [Hur man Exporterar LaTeX från Word: Konvertera DOCX till Markdown & Spara som PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Skapa Tillgänglig PDF – Steg‑för‑Steg Guide för PDF/UA‑efterlevnad](/words/sv/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Hur man Skapar PDF‑dokument med Aspose.Words för Java \| Document Processing API](/words/sv/java/)
+- [Hur man Exporterar LaTeX från Word: Konvertera DOCX till Markdown & Spara som PDF](/words/sv/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

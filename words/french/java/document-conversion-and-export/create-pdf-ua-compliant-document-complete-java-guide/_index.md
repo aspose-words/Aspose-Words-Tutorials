@@ -214,6 +214,6 @@ Des questions sur des cas particuliers ou besoin d'aide pour déboguer un fichie
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer des documents PDF avec Aspose.Words pour Java | API de traitement de documents](/words/english/java/)
-- [Comment enregistrer un document en PDF avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Comment convertir Word en PDF en utilisant Aspose.Words pour Java](/words/english/java/document-converting/using-document-converting/)
+- [Comment créer des documents PDF avec Aspose.Words pour Java | API de traitement de documents](/words/fr/java/)
+- [Comment enregistrer un document en PDF avec Aspose.Words pour Java](/words/fr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Comment convertir Word en PDF en utilisant Aspose.Words pour Java](/words/fr/java/document-converting/using-document-converting/)

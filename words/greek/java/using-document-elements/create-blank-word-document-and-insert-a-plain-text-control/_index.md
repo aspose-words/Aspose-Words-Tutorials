@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Δημιουργήστε κενό έγγραφο Word χρησιμοποιώντας C# και ορίστε κείμενο
   κράτησης θέσης, στη συνέχεια αποθηκεύστε το έγγραφο ως docx. Μάθετε πώς να εισάγετε
   έλεγχο απλού κειμένου και να προσθέσετε όνομα κράτησης θέσης.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -232,6 +232,6 @@ namespace WordSdtExample
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή πεδίου κειμένου φόρμας σε έγγραφο Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Δημιουργία εγγράφου Word με πίνακα χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Δημιουργία εγγράφου Word με κεφαλίδα και υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Εισαγωγή πεδίου κειμένου φόρμας σε έγγραφο Word](/words/el/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Δημιουργία εγγράφου Word με πίνακα χρησιμοποιώντας Aspose.Words](/words/el/net/add-content-using-document-builder/build-table/)
+- [Δημιουργία εγγράφου Word με κεφαλίδα και υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/el/net/header-footer-formatting/create-header-footer/)

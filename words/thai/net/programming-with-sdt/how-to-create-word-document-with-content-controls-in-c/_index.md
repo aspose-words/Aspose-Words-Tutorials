@@ -233,6 +233,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แหล่งข้อมูลแต่ละรายการมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [สร้างเอกสาร Word ด้วยตารางโดยใช้ Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [สร้างเอกสาร Word พร้อม Header และ Footer โดยใช้ Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [สร้างเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/add-content-using-document-builder/insert-paragraph/)
+- [สร้างเอกสาร Word ด้วยตารางโดยใช้ Aspose.Words](/words/th/net/add-content-using-document-builder/build-table/)
+- [สร้างเอกสาร Word พร้อม Header และ Footer โดยใช้ Aspose.Words](/words/th/net/header-footer-formatting/create-header-footer/)

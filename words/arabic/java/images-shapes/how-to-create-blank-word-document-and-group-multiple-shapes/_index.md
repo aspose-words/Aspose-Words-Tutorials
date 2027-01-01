@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: إنشاء مستند Word فارغ في C# وتعلم كيفية إدراج مجموعة أشكال، ثم إضافة
   شكل مستطيل إلى المجموعة. يغطي هذا الدليل تجميع أشكال متعددة خطوة بخطوة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -151,5 +151,5 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مستند Word فارغ وتجميع الأشكال في C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [كيفية تجميع الأشكال في Word وإضافة أشكال إلى مستند Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [كيفية إنشاء مستند Word فارغ وتجميع الأشكال في C#](/words/ar/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [كيفية تجميع الأشكال في Word وإضافة أشكال إلى مستند Word](/words/ar/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

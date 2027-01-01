@@ -154,6 +154,6 @@ Sonraki adım olarak, **Word'de şekilleri gruplama** ile metin kutuları ekleme
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan örnek kodlar ve adım adım açıklamalar içerir.
 
-- [Java ile Word'de Dikdörtgen Şekil Oluşturma – Tam Kılavuz](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Java ile Word Belgesi Oluşturma – Gölgelendirme Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [.NET için Aspose.Words ile Word Belgesinde Grup Şekil Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
+- [Java ile Word'de Dikdörtgen Şekil Oluşturma – Tam Kılavuz](/words/tr/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Java ile Word Belgesi Oluşturma – Gölgelendirme Efektiyle Dikdörtgen Şekil Ekleme](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [.NET için Aspose.Words ile Word Belgesinde Grup Şekil Oluşturma](/words/tr/net/working-with-shapes/add-group-shape/)

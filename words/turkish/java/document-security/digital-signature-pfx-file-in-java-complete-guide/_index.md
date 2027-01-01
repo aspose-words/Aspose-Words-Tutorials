@@ -256,6 +256,6 @@ Artık Java’da bir **digital signature pfx file** kullanmayı öğrendiğinize
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Sertifika Sahibi Kullanarak PDF'ye Dijital İmza Ekle](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
-- [Word Belgesinde Dijital İmzayı Algıla](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Aspose Words Java Dijital İmza Yönetimi](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Sertifika Sahibi Kullanarak PDF'ye Dijital İmza Ekle](/words/tr/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
+- [Word Belgesinde Dijital İmzayı Algıla](/words/tr/net/programming-with-fileformat/detect-document-signatures/)
+- [Aspose Words Java Dijital İmza Yönetimi](/words/tr/java/security-protection/aspose-words-java-digital-signature-management/)

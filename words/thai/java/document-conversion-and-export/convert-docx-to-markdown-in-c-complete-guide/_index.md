@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: แปลง docx เป็น markdown ใน C# อย่างรวดเร็ว, เรียนรู้วิธีส่งออกรูปภาพจาก
   docx และเปลี่ยนเส้นทางรูปภาพขณะบันทึก Word เป็น markdown.
-draft: false
 keywords:
 - docx to markdown c#
 - how to export images

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: 使用 Aspose.Words 将图像插入 Word，并学习如何在文档中隐藏图像。完整的 Java 示例以及逐步说明。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ shape.setHidden(true);
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在此基础上进一步掌握 API 功能并探索在项目中的替代实现方式。每个资源都包含完整的可运行代码示例和逐步解释。
 
-- [Insert Inline Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Insert Floating Image In Word Document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Insert Inline Image In Word Document](/words/zh/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Insert Floating Image In Word Document](/words/zh/net/add-content-using-document-builder/insert-floating-image/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/zh/net/working-with-shapes/insert-shape/)

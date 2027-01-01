@@ -264,5 +264,5 @@ Hãy thử, tinh chỉnh logger, và để ứng dụng của bạn lên tiếng
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Bắt lỗi cảnh báo thay thế phông chữ trong Java với Aspose.Words – Hướng dẫn đầy đủ](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Sử dụng Document Options và Settings trong Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Bắt lỗi cảnh báo thay thế phông chữ trong Java với Aspose.Words – Hướng dẫn đầy đủ](/words/vi/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Sử dụng Document Options và Settings trong Aspose.Words for Java](/words/vi/java/document-manipulation/using-document-options-and-settings/)

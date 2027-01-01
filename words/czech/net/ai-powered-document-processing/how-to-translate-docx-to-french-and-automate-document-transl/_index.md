@@ -249,6 +249,6 @@ Neváhejte experimentovat s kódem, přizpůsobit jej vlastní struktuře soubor
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Java Shrnutí textu a překlad s Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [AI Shrnutí & překlad v Pythonu: Aspose.Words a OpenAI průvodce](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Jak vytvořit soubor prostého textu s Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Java Shrnutí textu a překlad s Aspose.Words & AI](/words/cs/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [AI Shrnutí & překlad v Pythonu: Aspose.Words a OpenAI průvodce](/words/cs/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Jak vytvořit soubor prostého textu s Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/saving-documents-as-text-files/)

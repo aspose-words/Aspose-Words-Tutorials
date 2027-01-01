@@ -215,5 +215,5 @@ Från här
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till innehåll med Document Builder i Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/)
-- [Word-dokument – Hur man tar bort innehåll](/words/english/net/remove-content/)
+- [Lägg till innehåll med Document Builder i Aspose.Words för .NET](/words/sv/net/add-content-using-document-builder/)
+- [Word-dokument – Hur man tar bort innehåll](/words/sv/net/remove-content/)

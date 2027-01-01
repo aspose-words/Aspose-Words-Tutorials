@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: OpenAI kullanarak C#'de Word belgesini özetle. Büyük bir belgeyi nasıl
   yükleyeceğinizi, bir özet oluşturmayı ve özeti otomatik olarak dosyaya yazmayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,4 +236,4 @@ When you run the program (e.g., `dotnet run`), you should see something similar 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [C#'ta kelime belgesini özetleme – AI kullanarak adım adım kılavuz](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [C#'ta kelime belgesini özetleme – AI kullanarak adım adım kılavuz](/words/tr/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

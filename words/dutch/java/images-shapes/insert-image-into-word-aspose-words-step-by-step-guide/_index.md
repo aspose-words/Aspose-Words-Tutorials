@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Afbeelding invoegen in Word met Aspose.Words en leren hoe je een afbeelding
   in het document verbergt. Volledig Java‑voorbeeld met stapsgewijze uitleg.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Hieronder staat de volledige, zelfstandige Java‑klasse die je kunt kopiëren�
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Inline‑afbeelding invoegen in Word‑document](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Zwevende afbeelding invoegen in Word‑document](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Vormen invoegen in Word‑documenten met Aspose.Words voor .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Inline‑afbeelding invoegen in Word‑document](/words/nl/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Zwevende afbeelding invoegen in Word‑document](/words/nl/net/add-content-using-document-builder/insert-floating-image/)
+- [Vormen invoegen in Word‑documenten met Aspose.Words voor .NET](/words/nl/net/working-with-shapes/insert-shape/)

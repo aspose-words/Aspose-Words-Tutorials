@@ -212,6 +212,6 @@ public class ChartExploder {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Скрыть оси диаграммы в документе Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Вставить пузырьковую диаграмму в документ Word](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/ru/java/document-conversion-and-export/using-charts/)
+- [Скрыть оси диаграммы в документе Word](/words/ru/net/programming-with-charts/hide-chart-axis/)
+- [Вставить пузырьковую диаграмму в документ Word](/words/ru/net/programming-with-charts/insert-bubble-chart/)

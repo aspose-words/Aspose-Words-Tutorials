@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Hoe onderteken je docx snel met C#. Leer hoe je een Word‑document digitaal
   ondertekent met een certificaat, een handtekening toepast en een pfx gebruikt in
   een robuust voorbeeld.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -231,6 +231,6 @@ Nu je **hoe je docx ondertekent** onder de knie hebt, kun je wellicht het volgen
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word‑document ondertekenen](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word‑document – Inhoud verwijderen](/words/english/net/remove-content/)
-- [Document ondertekenen](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Word‑document ondertekenen](/words/nl/net/programming-with-digital-signatures/sign-document/)
+- [Word‑document – Inhoud verwijderen](/words/nl/net/remove-content/)
+- [Document ondertekenen](/words/nl/net/programming-with-digital-signatures/sign-document/)

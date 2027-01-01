@@ -300,6 +300,6 @@ aw.License().set_license("Aspose.Words.lic")
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [掌握 Aspose.Words 在 Python 中的 Markdown 載入選項，以提升文件處理](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [如何在 Python 中使用 Aspose.Words 管理文件變數：完整指南](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [釋放文件自動化的力量：在 Python 中使用 Aspose.Words 建立安全且合規的 DOCX 檔案](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [掌握 Aspose.Words 在 Python 中的 Markdown 載入選項，以提升文件處理](/words/zh-hant/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [如何在 Python 中使用 Aspose.Words 管理文件變數：完整指南](/words/zh-hant/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [釋放文件自動化的力量：在 Python 中使用 Aspose.Words 建立安全且合規的 DOCX 檔案](/words/zh-hant/python-net/security-protection/aspose-words-python-docx-security/)

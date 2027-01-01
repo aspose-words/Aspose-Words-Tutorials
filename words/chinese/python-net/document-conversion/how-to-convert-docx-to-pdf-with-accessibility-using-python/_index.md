@@ -165,6 +165,6 @@ Converted 'YOUR_DIRECTORY/sample.docx' to accessible PDF at 'YOUR_DIRECTORY/ua_c
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [使用 Python 将 docx 保存为 pdf – 将 docx 转换为 pdf 并导出形状](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [将 docx 转换为 pdf – 可访问 PDF 完整指南](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [将 DOCX 转换为 PDF – 生成可访问 PDF（PDF/UA）](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [使用 Python 将 docx 保存为 pdf – 将 docx 转换为 pdf 并导出形状](/words/zh/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [将 docx 转换为 pdf – 可访问 PDF 完整指南](/words/zh/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [将 DOCX 转换为 PDF – 生成可访问 PDF（PDF/UA）](/words/zh/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

@@ -200,6 +200,6 @@ Anda kini tahu **cara menyisipkan ActiveX** kontrol CommandButton ke dalam dokum
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menyisipkan Bentuk dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Menyisipkan Gambar Inline dalam Dokumen Word menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Menyisipkan Gambar ke Header Dokumen Word | Aspose.Words untuk .NET](/words/english/net/header-footer-formatting/insert-image/)
+- [Menyisipkan Bentuk dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-shapes/insert-shape/)
+- [Menyisipkan Gambar Inline dalam Dokumen Word menggunakan Aspose.Words](/words/id/net/add-content-using-document-builder/insert-inline-image/)
+- [Menyisipkan Gambar ke Header Dokumen Word | Aspose.Words untuk .NET](/words/id/net/header-footer-formatting/insert-image/)

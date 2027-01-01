@@ -288,5 +288,5 @@ A: 有。使用 `Converter.Convert(Stream source, Stream destination, PdfSaveOpt
 
 ## 相关教程
 
-- [将 Word 文件转换为 PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [导出 Word 文档的页眉页脚书签为 PDF 文档](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [将 Word 文件转换为 PDF](/words/zh/net/basic-conversions/docx-to-pdf/)
+- [导出 Word 文档的页眉页脚书签为 PDF 文档](/words/zh/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

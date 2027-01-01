@@ -234,4 +234,4 @@ Artık Markdown'ı bir statik site jeneratörüne besleyebilir veya PDF'yi eriş
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [docx'i markdown'a dönüştür – LaTeX ile Matematik Denklemlerini Dışa Aktarma Aspose.Words ile](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [docx'i markdown'a dönüştür – LaTeX ile Matematik Denklemlerini Dışa Aktarma Aspose.Words ile](/words/tr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

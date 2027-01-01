@@ -257,4 +257,4 @@ public class DocumentController : ControllerBase
 
 以下教學與本指南示範的技巧密切相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [如何在 Aspose.Words 中偵測字體 – 處理警告與設定](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [如何在 Aspose.Words 中偵測字體 – 處理警告與設定](/words/zh-hant/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

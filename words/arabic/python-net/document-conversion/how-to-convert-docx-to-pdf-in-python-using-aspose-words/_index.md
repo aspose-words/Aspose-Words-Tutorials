@@ -237,6 +237,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [تحويل DOCX إلى XAML ثابت الشكل في بايثون باستخدام Aspose.Words: دليل شامل](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [إنشاء PDF من Word – دليل بايثون كامل مع Aspose.Words](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [دروس Word إلى PDF: تحويل DOCX إلى PDF باستخدام Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [تحويل DOCX إلى XAML ثابت الشكل في بايثون باستخدام Aspose.Words: دليل شامل](/words/ar/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [إنشاء PDF من Word – دليل بايثون كامل مع Aspose.Words](/words/ar/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [دروس Word إلى PDF: تحويل DOCX إلى PDF باستخدام Aspose.Words](/words/ar/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

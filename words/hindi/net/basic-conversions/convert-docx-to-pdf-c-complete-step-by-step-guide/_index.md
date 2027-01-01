@@ -292,5 +292,5 @@ A: हाँ। `Converter.Convert(Stream source, Stream destination, PdfSaveOpt
 
 ## Related Tutorials
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Convert Word File to PDF](/words/hi/net/basic-conversions/docx-to-pdf/)
+- [Export Word Document Header Footer Bookmarks to PDF Document](/words/hi/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

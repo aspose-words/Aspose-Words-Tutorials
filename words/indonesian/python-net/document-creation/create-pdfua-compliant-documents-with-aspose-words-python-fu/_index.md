@@ -251,6 +251,6 @@ Punya skenario sulit? Tinggalkan komentar atau buat isu di forum Aspose. Selamat
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Manipulasi PDF Lanjutan dengan Aspose.Words untuk Python: Panduan Komprehensif](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Optimalkan Bookmark PDF Menggunakan Aspose.Words untuk Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Optimalkan Pemuatan PDF Python Aspose Words Lewati Gambar](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Manipulasi PDF Lanjutan dengan Aspose.Words untuk Python: Panduan Komprehensif](/words/id/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimalkan Bookmark PDF Menggunakan Aspose.Words untuk Python](/words/id/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Optimalkan Pemuatan PDF Python Aspose Words Lewati Gambar](/words/id/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)

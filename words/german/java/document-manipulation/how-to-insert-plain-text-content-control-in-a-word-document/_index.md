@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Lernen Sie, ein Nur‑Text‑Inhaltssteuerelement mit Aspose.Words in C#
   einzufügen. Schritt‑für‑Schritt‑Anleitung zu StructuredDocumentTag, Titeln und Tag‑IDs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -247,6 +247,6 @@ Experimentieren Sie gern mit den zuvor gezeigten Varianten und integrieren Sie d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man ein Content‑Control in C# mit Aspose.Words erstellt](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Neues Word‑Dokument erstellen und Content‑Control in C# einfügen](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Inhalt mit Document Builder in Aspose.Words für .NET hinzufügen](/words/english/net/add-content-using-document-builder/)
+- [Wie man ein Content‑Control in C# mit Aspose.Words erstellt](/words/de/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Neues Word‑Dokument erstellen und Content‑Control in C# einfügen](/words/de/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Inhalt mit Document Builder in Aspose.Words für .NET hinzufügen](/words/de/net/add-content-using-document-builder/)

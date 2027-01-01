@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Come aggiungere rapidamente SDT con Aspose.Words. Impara a creare un
   segnaposto Word e inserire un controllo di testo semplice in un file .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ Buon coding, e sentiti libero di sperimentare diversi tipi di SDT per soddisfare
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Come creare intervalli modificabili in documenti di sola lettura usando Aspose.Words per Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Aggiungere segnalibri Word con Aspose.Words per Java – Inserire, aggiornare, eliminare](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/it/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Come creare intervalli modificabili in documenti di sola lettura usando Aspose.Words per Java](/words/it/java/security-protection/editable-ranges-aspose-words-java/)
+- [Aggiungere segnalibri Word con Aspose.Words per Java – Inserire, aggiornare, eliminare](/words/it/java/content-management/aspose-words-java-manage-bookmarks/)

@@ -195,6 +195,6 @@ public class PieChartExample {
 
 以下教學與本篇內容緊密相關，能進一步深化你對 API 的掌握，並探索在專案中實作的其他方式。
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/zh-hant/net/working-with-charts/insert-column-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/zh-hant/net/working-with-charts/insert-area-chart/)
+- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/zh-hant/net/working-with-charts/insert-bubble-chart/)

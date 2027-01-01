@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Aspose.Words for Java का उपयोग करके खाली वर्ड दस्तावेज़ बनाएं – प्लेसहोल्डर
   टेक्स्ट सेट करना, प्लेन टेक्स्ट कंट्रोल जोड़ना, और दस्तावेज़ को docx के रूप में
   सहेजना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -201,5 +201,5 @@ public class SDTDemo {
 
 निम्नलिखित ट्यूटोरियल उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Word दस्तावेज़ जावा बनाएं – शैडो इफ़ेक्ट के साथ आयताकार आकार जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java के साथ plain text फ़ाइल कैसे बनाएं](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Word दस्तावेज़ जावा बनाएं – शैडो इफ़ेक्ट के साथ आयताकार आकार जोड़ें](/words/hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java के साथ plain text फ़ाइल कैसे बनाएं](/words/hi/java/document-loading-and-saving/saving-documents-as-text-files/)

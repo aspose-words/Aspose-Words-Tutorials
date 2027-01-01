@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: 使用 C# 中的 DocumentBuilder 插入形状，以在 DOCX 文件中创建分组形状。请按照此分步 Aspose.Words 指南进行操作，附带完整代码。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -245,6 +245,6 @@ Aspose.Words 支持多种 `ShapeType` 值，例如 `ShapeType.Line`、`ShapeType
 
 以下教程涵盖与本指南紧密相关的主题，基于所演示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Aspose.Words DocumentBuilder 在 C# 中插入形状并分组多个形状](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [在 Word 文档中使用 Aspose.Words for .NET 创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
-- [在 Aspose.Words for .NET 中使用 DocumentBuilder 插入内容](/words/english/net/add-content-using-document-builder/)
+- [如何使用 Aspose.Words DocumentBuilder 在 C# 中插入形状并分组多个形状](/words/zh/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [在 Word 文档中使用 Aspose.Words for .NET 创建组形状](/words/zh/net/working-with-shapes/add-group-shape/)
+- [在 Aspose.Words for .NET 中使用 DocumentBuilder 插入内容](/words/zh/net/add-content-using-document-builder/)

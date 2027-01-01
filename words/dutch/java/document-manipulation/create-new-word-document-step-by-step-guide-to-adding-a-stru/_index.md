@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Maak een nieuw Word‑document met een platte‑tekst Structured Document
   Tag. Leer hoe je een besturingselement in Word maakt met Aspose.Words in enkele
   minuten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -208,6 +208,6 @@ Als je deze gids nuttig vond, overweeg dan gerelateerde onderwerpen zoals *hoe j
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak een nieuw Word-document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Maak Word-document met Aspose.Words voor .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Maak een Word-document met tabel met Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Maak een nieuw Word-document](/words/nl/net/add-content-using-documentbuilder/create-new-document/)
+- [Maak Word-document met Aspose.Words voor .NET](/words/nl/net/add-content-using-document-builder/insert-paragraph/)
+- [Maak een Word-document met tabel met Aspose.Words](/words/nl/net/add-content-using-document-builder/build-table/)

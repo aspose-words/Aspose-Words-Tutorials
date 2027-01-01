@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: 在 C# 中建立一個空白的 Word 文件，學習如何插入群組形狀，然後向群組中加入矩形形狀。本指南逐步說明如何將多個形狀群組。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -149,5 +149,5 @@ class Program
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何在 C# 中建立空白 Word 文件並群組圖形](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [如何在 Word 中群組圖形並將圖形加入 Word 文件](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [如何在 C# 中建立空白 Word 文件並群組圖形](/words/zh-hant/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [如何在 Word 中群組圖形並將圖形加入 Word 文件](/words/zh-hant/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

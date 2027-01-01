@@ -221,4 +221,4 @@ print(f"Document saved to {output_path}")
 
 ## 次に学ぶべきことは？
 
-- [Java で Word ドキュメントを作成 – 長方形シェイプに影効果を追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Java で Word ドキュメントを作成 – 長方形シェイプに影効果を追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

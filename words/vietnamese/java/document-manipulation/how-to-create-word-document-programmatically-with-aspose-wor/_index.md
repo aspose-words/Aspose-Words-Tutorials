@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Tìm hiểu cách tạo tài liệu Word bằng lập trình, thêm một điều khiển nội
   dung và lưu tài liệu dưới dạng docx bằng Aspose.Words trong C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,6 +240,6 @@ Hãy thoải mái thử nghiệm các giá trị `SdtType` khác nhau, ánh xạ
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/vi/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/vi/net/add-content-using-documentbuilder/insert-check-box/)
+- [Create Word Document with Aspose.Words for .NET](/words/vi/net/add-content-using-document-builder/insert-paragraph/)

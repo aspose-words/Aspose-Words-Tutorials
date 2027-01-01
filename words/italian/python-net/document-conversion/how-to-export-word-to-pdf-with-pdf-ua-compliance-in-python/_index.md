@@ -152,5 +152,5 @@ Sentiti libero di sperimentare con diverse opzioni di salvataggio—come l'incor
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Create Accessible PDF from Word with Python – Step‑by‑Step Guide](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/it/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Create Accessible PDF from Word with Python – Step‑by‑Step Guide](/words/it/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

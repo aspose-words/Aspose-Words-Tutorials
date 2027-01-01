@@ -262,4 +262,4 @@ Document loaded successfully.
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wykrywać czcionki w Aspose.Words – obsługa ostrzeżeń i ustawień](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Jak wykrywać czcionki w Aspose.Words – obsługa ostrzeżeń i ustawień](/words/pl/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

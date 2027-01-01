@@ -205,6 +205,6 @@ Happy coding, and keep your documents tamper‑proof!
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose Words Java デジタル署名管理](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Aspose.Words for Java を使用して読み取り専用ドキュメントに編集可能範囲を作成する方法](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Aspose.Words Java で Word ドキュメントを読み込む方法：包括的ガイド](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Words Java デジタル署名管理](/words/ja/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Aspose.Words for Java を使用して読み取り専用ドキュメントに編集可能範囲を作成する方法](/words/ja/java/security-protection/editable-ranges-aspose-words-java/)
+- [Aspose.Words Java で Word ドキュメントを読み込む方法：包括的ガイド](/words/ja/java/document-operations/aspose-words-java-master-word-processing/)

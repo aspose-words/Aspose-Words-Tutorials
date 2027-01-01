@@ -211,6 +211,6 @@ Ha bármilyen akadályba ütközöl – például egy furcsa XML‑darab, ami ne
 
 ## Mit érdemes még tanulni?
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/hu/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/hu/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/hu/python-net/annotations-comments/aspose-words-python-comments-replies/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Resuma um documento Word usando OpenAI em C#. Aprenda a carregar um documento
   grande, gerar um resumo e gravar o arquivo de resumo automaticamente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -235,4 +235,4 @@ Ao executar o programa (por exemplo, `dotnet run`), você deve ver algo semelhan
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Resumir documento Word em C# – guia passo a passo usando IA](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Resumir documento Word em C# – guia passo a passo usando IA](/words/pt/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

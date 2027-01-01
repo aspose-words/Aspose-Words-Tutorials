@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Inserir forma retangular em um documento Word com C#. Aprenda como agrupar
   formas no Word, salvar o documento como docx e usar DocumentBuilder para layouts
   avançados.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -215,6 +215,6 @@ Pronto para automatizar seus documentos Word? Experimente estender o exemplo com
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Forma de Grupo em Documento Word Usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Inserir Formas em Documentos Word Usando Aspose.Words para .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Criar forma retangular no Word com Aspose.Words – Guia passo a passo](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Criar Forma de Grupo em Documento Word Usando Aspose.Words para .NET](/words/pt/net/working-with-shapes/add-group-shape/)
+- [Inserir Formas em Documentos Word Usando Aspose.Words para .NET](/words/pt/net/working-with-shapes/insert-shape/)
+- [Criar forma retangular no Word com Aspose.Words – Guia passo a passo](/words/pt/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

@@ -234,6 +234,6 @@ public class FootnoteStyler {
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan mentse a dokumentumot PDF-ként az Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Hogyan változtassa meg a cella szegélyeket a táblázatokban – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
-- [Hogyan adjon hozzá vízjelet – Dokumentum konvertálás és exportálás az Aspose.Words for Java segítségével](/words/english/java/document-conversion-and-export/)
+- [Hogyan mentse a dokumentumot PDF-ként az Aspose.Words for Java használatával](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hogyan változtassa meg a cella szegélyeket a táblázatokban – Aspose.Words for Java](/words/hu/java/document-conversion-and-export/formatting-tables-and-table-styles/)
+- [Hogyan adjon hozzá vízjelet – Dokumentum konvertálás és exportálás az Aspose.Words for Java segítségével](/words/hu/java/document-conversion-and-export/)

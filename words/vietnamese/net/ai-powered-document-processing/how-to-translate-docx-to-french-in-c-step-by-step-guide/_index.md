@@ -234,6 +234,6 @@ Chúc lập trình vui vẻ, và hãy tự do thử nghiệm các ngôn ngữ kh
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách dịch DOCX sang tiếng Pháp và tự động hoá việc dịch tài liệu](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Tạo một tài liệu Word trống và dịch nó sang tiếng Pháp](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [Cách dịch docx sang tiếng Pháp với AI trong C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Cách dịch DOCX sang tiếng Pháp và tự động hoá việc dịch tài liệu](/words/vi/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Tạo một tài liệu Word trống và dịch nó sang tiếng Pháp](/words/vi/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [Cách dịch docx sang tiếng Pháp với AI trong C#](/words/vi/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

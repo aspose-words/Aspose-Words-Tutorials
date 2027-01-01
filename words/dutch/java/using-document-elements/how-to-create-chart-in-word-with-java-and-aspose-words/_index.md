@@ -198,6 +198,6 @@ Voel je vrij om te experimenteren met de stylingopties, grafiekafmetingen en geg
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een kolomgrafiek met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Leeg Word‑document maken met Aspose.Words – Stapsgewijze gids](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-- [Word‑document Java maken – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hoe maak je een kolomgrafiek met Aspose.Words voor Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Leeg Word‑document maken met Aspose.Words – Stapsgewijze gids](/words/nl/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Word‑document Java maken – Rechthoekvorm toevoegen met schaduweffect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

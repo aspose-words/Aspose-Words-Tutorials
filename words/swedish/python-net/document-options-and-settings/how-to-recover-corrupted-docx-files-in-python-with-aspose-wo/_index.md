@@ -163,6 +163,6 @@ Nästa steg är att utforska relaterade ämnen såsom **extrahera text från ska
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man återställer korrupt Word‑dokument och sparar återställt Word‑fil med Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [Återställ korrupt DOCX och konvertera till PDF med Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [Återställ korrupt DOCX – Komplett guide med Aspose.Words för Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Hur man återställer korrupt Word‑dokument och sparar återställt Word‑fil med Aspose.Words](/words/sv/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [Återställ korrupt DOCX och konvertera till PDF med Aspose.Words (Python)](/words/sv/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Återställ korrupt DOCX – Komplett guide med Aspose.Words för Python](/words/sv/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

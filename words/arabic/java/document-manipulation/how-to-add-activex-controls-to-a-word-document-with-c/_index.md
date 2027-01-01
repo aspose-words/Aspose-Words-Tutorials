@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: تعلم كيفية إضافة عناصر تحكم ActiveX في C# — إدراج عنصر تحكم ActiveX،
   إضافة زر أمر، وحفظ المستند بصيغة DOCX. دليل خطوة بخطوة لإنشاء ملفات Word تفاعلية.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -231,6 +231,6 @@ Document created successfully: ActiveXExample.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية إضافة عنصر تحكم ActiveX إلى Word باستخدام C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
+- [كيفية إضافة عنصر تحكم ActiveX إلى Word باستخدام C#](/words/ar/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [كيفية إضافة زر أمر برمجيًا في مستند Word](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
-- [إنشاء مستند Word برمجيًا وإضافة زر ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [إنشاء مستند Word برمجيًا وإضافة زر ActiveX](/words/ar/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

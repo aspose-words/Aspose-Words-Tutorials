@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Μάθετε πώς να δημιουργήσετε ένα διάγραμμα πίτας στο Word, να προσθέσετε
   σειρά δεδομένων και να αποθηκεύσετε το διάγραμμα ως PNG χρησιμοποιώντας Java. Ακολουθήστε
   τον οδηγό βήμα‑βήμα για γρήγορα αποτελέσματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -169,6 +169,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας το Aspose.Words για Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Δημιουργία Scatter Chart σε Word χρησιμοποιώντας το Aspose.Words για .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Εισαγωγή διαγράμματος στήλης σε Word χρησιμοποιώντας το Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας το Aspose.Words για Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Δημιουργία Scatter Chart σε Word χρησιμοποιώντας το Aspose.Words για .NET](/words/el/net/working-with-charts/insert-scatter-chart/)
+- [Εισαγωγή διαγράμματος στήλης σε Word χρησιμοποιώντας το Aspose.Words για .NET](/words/el/net/working-with-charts/insert-column-chart/)

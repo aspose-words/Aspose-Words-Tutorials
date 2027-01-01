@@ -179,6 +179,6 @@ Siéntete libre de experimentar con diferentes archivos fuente, probar agregar t
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/es/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/es/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Create Accessible PDF from Word – Complete Guide](/words/es/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

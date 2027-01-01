@@ -216,6 +216,6 @@ for i, eq in enumerate(eqs, 1):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك الخاصة.
 
-- [حفظ DOCX كـ TXT – تصدير معادلات Word إلى LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [تحويل docx إلى txt – تصدير معادلات Word كـ LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [كيفية تحويل المعادلات في Word إلى LaTeX – حفظ كـ TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [حفظ DOCX كـ TXT – تصدير معادلات Word إلى LaTeX](/words/ar/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [تحويل docx إلى txt – تصدير معادلات Word كـ LaTeX](/words/ar/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [كيفية تحويل المعادلات في Word إلى LaTeX – حفظ كـ TXT](/words/ar/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

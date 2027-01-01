@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Aspose.Words を使用して Word に画像を挿入し、文書内で画像を非表示にする方法を学びます。ステップバイステップの解説付き完全な
   Java のサンプルです。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -201,6 +201,6 @@ Aspose.Words を使用して Word ファイルを PDF に変換する際（`doc.
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word 文書にインライン画像を挿入](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Word 文書にフローティング画像を挿入](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Aspose.Words for .NET を使用して Word 文書にシェイプを挿入](/words/english/net/working-with-shapes/insert-shape/)
+- [Word 文書にインライン画像を挿入](/words/ja/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Word 文書にフローティング画像を挿入](/words/ja/net/add-content-using-document-builder/insert-floating-image/)
+- [Aspose.Words for .NET を使用して Word 文書にシェイプを挿入](/words/ja/net/working-with-shapes/insert-shape/)

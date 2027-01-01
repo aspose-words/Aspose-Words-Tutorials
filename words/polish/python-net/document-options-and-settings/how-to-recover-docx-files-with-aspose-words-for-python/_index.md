@@ -227,5 +227,5 @@ Nauczyłeś się **how to recover docx** przy użyciu Aspose.Words dla Pythona, 
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
-- [Odzyskaj uszkodzony DOCX – otwórz i załaduj dokument Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Odzyskaj uszkodzony DOCX i konwertuj Word do Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Odzyskaj uszkodzony DOCX – otwórz i załaduj dokument Word](/words/pl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Odzyskaj uszkodzony DOCX i konwertuj Word do Markdown](/words/pl/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

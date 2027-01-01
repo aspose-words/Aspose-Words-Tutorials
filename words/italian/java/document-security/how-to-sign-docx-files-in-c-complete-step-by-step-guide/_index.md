@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Come firmare rapidamente un file docx usando C#. Impara a firmare digitalmente
   un documento Word con un certificato, applicare la firma e utilizzare pfx in un
   esempio robusto.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -230,6 +230,6 @@ Ora che hai padroneggiato **come firmare docx**, potresti voler approfondire:
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Firma documento Word](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Documento Word - Come rimuovere contenuto](/words/english/net/remove-content/)
-- [Firma documento](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Firma documento Word](/words/it/net/programming-with-digital-signatures/sign-document/)
+- [Documento Word - Come rimuovere contenuto](/words/it/net/remove-content/)
+- [Firma documento](/words/it/net/programming-with-digital-signatures/sign-document/)

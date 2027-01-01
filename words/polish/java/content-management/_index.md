@@ -171,5 +171,5 @@ A: Licencja tymczasowa wystarczy do oceny, ale pełna licencja komercyjna jest w
 ## Powiązane samouczki
 
 - [Aspose Words Java Poziomy konturów zakładek PDF](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Utwórz pusty dokument Word w Javie przy użyciu Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Utwórz pusty dokument Word w Javie przy użyciu Aspose Words
 - [wyodrębnij hiperłącza word java – Opanuj zarządzanie hiperłączami z Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

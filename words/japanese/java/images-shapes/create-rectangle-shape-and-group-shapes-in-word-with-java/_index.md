@@ -213,6 +213,6 @@ JavaでWord文書に**長方形シェイプを作成**し、**Wordでシェイ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Javaで長方形シェイプを追加し、シェイプをグループ化する](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
-- [Aspose.Words を使用して Word 文書のグループシェイプ内に楕円形と長方形シェイプを作成・挿入する方法](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [JavaでWord文書を作成 – シェイプを非表示にし塗りつぶし色を設定する](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Javaで長方形シェイプを追加し、シェイプをグループ化する](/words/ja/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
+- Aspose.Words を使用して Word 文書のグループシェイプ内に楕円形と長方形シェイプを作成・挿入する方法
+- [JavaでWord文書を作成 – シェイプを非表示にし塗りつぶし色を設定する](/words/ja/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

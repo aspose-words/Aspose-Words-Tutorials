@@ -201,6 +201,6 @@ Nyní víte, jak **uložit docx jako pdf** pomocí Aspose.Words pro Python, od i
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit docx jako pdf s Aspose.Words – Kompletní Java průvodce](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [uložit docx jako pdf s Aspose.Words – Kompletní C# průvodce](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Jak uložit dokument jako pdf s Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Uložit docx jako pdf s Aspose.Words – Kompletní Java průvodce](/words/cs/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [uložit docx jako pdf s Aspose.Words – Kompletní C# průvodce](/words/cs/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Jak uložit dokument jako pdf s Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/saving-documents-as-pdf/)

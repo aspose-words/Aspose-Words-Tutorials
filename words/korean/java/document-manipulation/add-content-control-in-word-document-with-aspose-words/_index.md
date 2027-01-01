@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Aspose.Words를 사용하여 Word 문서에 콘텐츠 컨트롤을 추가합니다. 단계별 가이드를 따라 프로그래밍 방식으로 일반
   텍스트 구조화 문서 태그(SDT)를 삽입하세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ Word에서 생성된 파일을 열면 회색 자리표시자 **Enter name here**
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 작동 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Words for .NET에서 Document Builder를 사용한 콘텐츠 추가](/words/english/net/add-content-using-document-builder/)
-- [Aspose.Words를 사용한 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Aspose.Words를 사용한 표가 포함된 Word 문서 만들기](/words/english/net/add-content-using-document-builder/build-table/)
+- [Aspose.Words for .NET에서 Document Builder를 사용한 콘텐츠 추가](/words/ko/net/add-content-using-document-builder/)
+- [Aspose.Words를 사용한 Word 문서에 인라인 이미지 삽입](/words/ko/net/add-content-using-document-builder/insert-inline-image/)
+- [Aspose.Words를 사용한 표가 포함된 Word 문서 만들기](/words/ko/net/add-content-using-document-builder/build-table/)

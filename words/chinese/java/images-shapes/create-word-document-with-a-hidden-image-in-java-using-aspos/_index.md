@@ -170,6 +170,6 @@ public class HiddenShapeDemo {
 
 以下教程涵盖与本指南技术紧密相关的主题，每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 Word 文档中使用 Aspose.Words 插入内联图片](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [在 Word 文档中插入浮动图片](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
-- [使用 Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [在 Word 文档中使用 Aspose.Words 插入内联图片](/words/zh/net/add-content-using-document-builder/insert-inline-image/)
+- [在 Word 文档中插入浮动图片](/words/zh/net/add-content-using-documentbuilder/insert-floating-image/)
+- [使用 Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/zh/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

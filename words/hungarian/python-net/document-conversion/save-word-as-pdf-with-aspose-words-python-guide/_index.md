@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Mentse a Word fájlt PDF formátumba az Aspose.Words használatával Pythonban.
   Ismerje meg, hogyan konvertálhatja a docx-et PDF-re teljes kódrészletekkel és opciókkal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -194,6 +194,6 @@ Az alábbi önálló script tartalmazza a megbeszélt összes lépést. Másold 
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk Word-et PDF-be az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-- [Word mentése PDF-be az Aspose Words segítségével – Teljes C# útmutató](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [PDF mentése Word formátumba (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Hogyan konvertáljunk Word-et PDF-be az Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)
+- [Word mentése PDF-be az Aspose Words segítségével – Teljes C# útmutató](/words/hu/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [PDF mentése Word formátumba (Docx)](/words/hu/net/basic-conversions/pdf-to-docx/)

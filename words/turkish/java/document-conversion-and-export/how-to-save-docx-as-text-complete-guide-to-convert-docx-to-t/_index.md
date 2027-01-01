@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Docx'i düz metin olarak kaydetmeyi, docx'i txt'ye dönüştürmeyi ve matematiği
   LaTeX'e aktarmayı öğrenin. Docx'ten metin çıkarma için adım adım C# kodu içerir.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

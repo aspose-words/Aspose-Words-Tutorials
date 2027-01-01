@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Εισάγετε διάγραμμα πίτας σε έγγραφο Word χρησιμοποιώντας το Aspose.Words.
   Μάθετε πώς να προσθέσετε διάγραμμα, να εκτοξεύσετε το τμήμα και να εμφανίσετε τα
   ποσοστά σε λίγα μόνο βήματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,6 +221,6 @@ namespace PieChartDemo
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή Στήλης Διαγράμματος σε Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Εισαγωγή Διαγράμματος Περιοχής σε Έγγραφο Word | Aspose.Words για .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Δημιουργία Scatter Διαγράμματος Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Εισαγωγή Στήλης Διαγράμματος σε Word Χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-column-chart/)
+- [Εισαγωγή Διαγράμματος Περιοχής σε Έγγραφο Word | Aspose.Words για .NET](/words/el/net/working-with-charts/insert-area-chart/)
+- [Δημιουργία Scatter Διαγράμματος Word Χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-scatter-chart/)

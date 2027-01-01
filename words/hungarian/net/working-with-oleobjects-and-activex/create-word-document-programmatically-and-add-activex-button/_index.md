@@ -215,6 +215,6 @@ Ha a gomb nem jelenik meg, ellenőrizd, hogy a Word biztonsági beállításai e
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-- [Word dokumentum létrehozása fejléc és lábléc használatával az Aspose.Words segítségével](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/add-group-shape/)
+- [Word dokumentum létrehozása fejléc és lábléc használatával az Aspose.Words segítségével](/words/hu/net/header-footer-formatting/create-header-footer/)
+- [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/insert-inline-image/)

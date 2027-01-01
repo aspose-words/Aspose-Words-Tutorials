@@ -251,4 +251,4 @@ Máte otázky ohledně okrajových případů, licencování nebo výkonu u obro
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Uložit obrázky z Wordu – Převod Wordu na Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Uložit obrázky z Wordu – Převod Wordu na Markdown s Aspose](/words/cs/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

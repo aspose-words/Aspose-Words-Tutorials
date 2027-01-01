@@ -242,6 +242,6 @@ Kísérletezz különböző címkékkel, makrónevekkel és gombméretekkel, hog
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan illessz be parancsgombot egy Word dokumentumba Java használatával](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Hogyan állítsd be a gomb pozícióját egy Word dokumentumban Java-val](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Hogyan illessz be ActiveX gombot Word-be – Gombcímke beállítása](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Hogyan illessz be parancsgombot egy Word dokumentumba Java használatával](/words/hu/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Hogyan állítsd be a gomb pozícióját egy Word dokumentumban Java-val](/words/hu/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Hogyan illessz be ActiveX gombot Word-be – Gombcímke beállítása](/words/hu/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

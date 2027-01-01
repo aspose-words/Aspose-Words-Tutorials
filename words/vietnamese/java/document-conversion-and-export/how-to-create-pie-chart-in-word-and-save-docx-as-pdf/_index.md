@@ -185,6 +185,6 @@ Hãy tự do thử nghiệm với các bộ dữ liệu khác nhau, các tùy ch
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [How to save word as pdf and create accessible PDF in Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [How to create chart in Word with Java and Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [How to insert a pie chart into a Word document using Java](/words/vi/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [How to save word as pdf and create accessible PDF in Java](/words/vi/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [How to create chart in Word with Java and Aspose.Words](/words/vi/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

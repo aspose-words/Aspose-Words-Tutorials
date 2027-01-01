@@ -290,5 +290,5 @@ A: มี ใช้ `Converter.Convert(Stream source, Stream destination, PdfSav
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Convert Word File to PDF](/words/th/net/basic-conversions/docx-to-pdf/)
+- [Export Word Document Header Footer Bookmarks to PDF Document](/words/th/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

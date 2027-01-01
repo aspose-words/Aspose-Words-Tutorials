@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: كيفية إضافة SDT بسرعة باستخدام Aspose.Words. تعلّم إنشاء عنصر نائب للكلمة
   وإدراج عنصر تحكم نص عادي في ملف .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -216,6 +216,6 @@ The bracketed text is the **insert plain text control** placeholder that users c
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [كيفية إنشاء نطاقات قابلة للتحرير في مستندات للقراءة فقط باستخدام Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [إضافة إشارات مرجعية في Word باستخدام Aspose.Words for Java – إدراج، تحديث، حذف](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/ar/java/document-manipulation/adding-content-using-documentbuilder/)
+- [كيفية إنشاء نطاقات قابلة للتحرير في مستندات للقراءة فقط باستخدام Aspose.Words for Java](/words/ar/java/security-protection/editable-ranges-aspose-words-java/)
+- [إضافة إشارات مرجعية في Word باستخدام Aspose.Words for Java – إدراج، تحديث، حذف](/words/ar/java/content-management/aspose-words-java-manage-bookmarks/)

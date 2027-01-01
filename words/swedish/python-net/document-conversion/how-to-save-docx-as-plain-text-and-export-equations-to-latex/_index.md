@@ -225,6 +225,6 @@ Du vet nu hur du **how to save docx** filer som vanlig text samtidigt som du **c
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera och spara docx som txt med Aspose.Words för Java API – Exportera Word‑ekvationer till LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
+- [Konvertera och spara docx som txt med Aspose.Words för Java API – Exportera Word‑ekvationer till LaTeX](/words/sv/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [spara docx som txt – Exportera Word‑ekvationer till LaTeX med C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
-- [Hur man sparar docx som txt med LaTeX‑ekvationer med Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
+- [Hur man sparar docx som txt med LaTeX‑ekvationer med Aspose.Words](/words/sv/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)

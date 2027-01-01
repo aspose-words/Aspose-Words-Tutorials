@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: สร้างเอกสาร Word เปล่าและเรียนรู้วิธีแทรกแผนภูมิเรดาร์ในไฟล์ Word ด้วย
   DocumentBuilder – คู่มือแบบทีละขั้นตอน
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -261,6 +261,6 @@ class RadarChartDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ
 
-- [แทรกแผนภูมิคอลัมน์ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [สร้างแผนภูมิสแคตเตอร์ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [แทรกแผนภูมิบับเบิลใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [แทรกแผนภูมิคอลัมน์ใน Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-charts/insert-column-chart/)
+- [สร้างแผนภูมิสแคตเตอร์ใน Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-charts/insert-scatter-chart/)
+- [แทรกแผนภูมิบับเบิลใน Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-charts/insert-bubble-chart/)

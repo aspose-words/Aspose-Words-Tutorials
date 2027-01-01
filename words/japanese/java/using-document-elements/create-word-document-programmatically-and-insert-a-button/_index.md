@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: DocumentBuilder を使用してプログラムで Word 文書を作成し、Word 文書を保存するボタン、コマンド ボタン（Word）を挿入する方法、およびコマンド
   ボタンのキャプションを設定する方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,6 +249,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [新規 Word 文書の作成](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Aspose.Words for .NET を使用した Word 文書の作成](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words を使用した Word 文書へのインライン画像挿入](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [新規 Word 文書の作成](/words/ja/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words for .NET を使用した Word 文書の作成](/words/ja/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words を使用した Word 文書へのインライン画像挿入](/words/ja/net/add-content-using-document-builder/insert-inline-image/)

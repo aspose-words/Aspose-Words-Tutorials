@@ -188,6 +188,6 @@ Veel plezier met coderen, en geniet van de visuele diepte die een eenvoudige sch
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een rechthoekige vorm in een Word‑document met Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [Schaduw toevoegen aan vorm in Python – Complete Aspose.Words‑tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Leeg Word‑document maken en schaduw toevoegen aan vorm – Volledige Python‑gids](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Hoe maak je een rechthoekige vorm in een Word‑document met Python](/words/nl/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [Schaduw toevoegen aan vorm in Python – Complete Aspose.Words‑tutorial](/words/nl/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Leeg Word‑document maken en schaduw toevoegen aan vorm – Volledige Python‑gids](/words/nl/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

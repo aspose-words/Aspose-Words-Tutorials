@@ -192,6 +192,6 @@ footnoteSeparator.appendChild(customRun);
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करेंगे।
 
-- [फ़ुटनोट और एंडनोट के साथ शब्द प्रोसेसिंग](/words/english/net/working-with-footnote-and-endnote/)
-- [फ़ुटनोट और एंडनोट पोज़ीशन सेट करें](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Java में Aspose.Words संस्करण जानकारी कैसे प्रदर्शित करें: एक व्यापक गाइड](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [फ़ुटनोट और एंडनोट के साथ शब्द प्रोसेसिंग](/words/hi/net/working-with-footnote-and-endnote/)
+- [फ़ुटनोट और एंडनोट पोज़ीशन सेट करें](/words/hi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Java में Aspose.Words संस्करण जानकारी कैसे प्रदर्शित करें: एक व्यापक गाइड](/words/hi/java/getting-started/aspose-words-java-version-info/)

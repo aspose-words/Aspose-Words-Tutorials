@@ -247,6 +247,6 @@ L'exécution du programme montre comment **charger un fichier depuis un réperto
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [récupérer un docx endommagé avec Aspose.Words – définir le mode de récupération et les options de chargement](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [Comment charger des documents RTF en configurant les options de chargement RTF dans Aspose.Words pour Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Maîtriser les options de chargement Markdown avec Aspose.Words pour Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [récupérer un docx endommagé avec Aspose.Words – définir le mode de récupération et les options de chargement](/words/fr/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Comment charger des documents RTF en configurant les options de chargement RTF dans Aspose.Words pour Java](/words/fr/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Maîtriser les options de chargement Markdown avec Aspose.Words pour Java](/words/fr/java/document-operations/master-markdown-load-options-aspose-words-java/)

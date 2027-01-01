@@ -225,6 +225,6 @@ Kodlamanın keyfini çıkar!
 
 ## İlgili Öğreticiler
 
-- [Word Belgesi Java Oluştur – Dikdörtgen Şekil ve Gölge Efekti Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Word'den PDF Oluşturma ve Barkod Üretimi – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
+- [Word Belgesi Java Oluştur – Dikdörtgen Şekil ve Gölge Efekti Ekle](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Word'den PDF Oluşturma ve Barkod Üretimi – Aspose.Words for Java](/words/tr/java/document-conversion-and-export/using-barcode-generation/)

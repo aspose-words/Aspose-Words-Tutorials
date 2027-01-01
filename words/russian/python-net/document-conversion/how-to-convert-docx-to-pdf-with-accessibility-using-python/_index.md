@@ -167,6 +167,6 @@ Converted 'YOUR_DIRECTORY/sample.docx' to accessible PDF at 'YOUR_DIRECTORY/ua_c
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [сохранить docx как pdf с Python – конвертировать docx в pdf и экспортировать фигуры](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [Конвертировать docx в pdf – Полное руководство по доступным PDF](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [Конвертировать DOCX в PDF – Создать доступный PDF (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [сохранить docx как pdf с Python – конвертировать docx в pdf и экспортировать фигуры](/words/ru/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [Конвертировать docx в pdf – Полное руководство по доступным PDF](/words/ru/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [Конвертировать DOCX в PDF – Создать доступный PDF (PDF/UA)](/words/ru/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

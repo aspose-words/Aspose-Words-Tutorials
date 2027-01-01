@@ -203,6 +203,6 @@ Dále prozkoumejte související témata jako **extrahování textu z přístupn
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit přístupný PDF z DOCX – Kompletní Aspose průvodce](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [Vytvořit přístupný PDF z DOCX – Kompletní průvodce](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Vytvořit přístupný PDF – Krok za krokem průvodce pro shodu s PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Vytvořit přístupný PDF z DOCX – Kompletní Aspose průvodce](/words/cs/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [Vytvořit přístupný PDF z DOCX – Kompletní průvodce](/words/cs/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Vytvořit přístupný PDF – Krok za krokem průvodce pro shodu s PDF/UA](/words/cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

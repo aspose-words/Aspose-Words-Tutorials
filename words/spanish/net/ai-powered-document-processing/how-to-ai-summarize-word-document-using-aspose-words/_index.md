@@ -228,6 +228,6 @@ Ahora sabes cómo **resumir documentos Word con IA** usando Aspose.Words, cómo 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Resumir documento Word con Aspose.Words AI – Guía completa](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [Cómo resumir documento Word con OpenAI en C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-- [Cómo resumir documento Word con proveedores de IA en C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [Resumir documento Word con Aspose.Words AI – Guía completa](/words/es/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- Cómo resumir documento Word con OpenAI en C#
+- [Cómo resumir documento Word con proveedores de IA en C#](/words/es/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)

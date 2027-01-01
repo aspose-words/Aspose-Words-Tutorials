@@ -238,5 +238,5 @@ First page rendered to first_page.png
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整的可运行代码示例以及逐步解释。
 
-- [在 Java 中捕获字体替换警告 – 完整指南](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [掌握 Aspose.Words for Python 的文档加载](/words/english/python-net/document-operations/mastering-aspose-words-document-loading-python/)
+- [在 Java 中捕获字体替换警告 – 完整指南](/words/zh/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [掌握 Aspose.Words for Python 的文档加载](/words/zh/python-net/document-operations/mastering-aspose-words-document-loading-python/)

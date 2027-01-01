@@ -249,6 +249,6 @@ public class PieChartExample {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [วิธีสร้าง column chart ด้วย Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [ซ่อนแกน Chart ในเอกสาร Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [สร้าง Line Chart ใน Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [วิธีสร้าง column chart ด้วย Aspose.Words for Java](/words/th/java/document-conversion-and-export/using-charts/)
+- [ซ่อนแกน Chart ในเอกสาร Word](/words/th/net/programming-with-charts/hide-chart-axis/)
+- [สร้าง Line Chart ใน Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-charts/create-chart-using-shape/)

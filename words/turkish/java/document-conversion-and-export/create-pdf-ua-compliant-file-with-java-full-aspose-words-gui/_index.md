@@ -287,6 +287,6 @@ Bir sonraki adıma hazır mısınız? Özel dil etiketleri eklemeyi deneyin, gö
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Java ile Aspose.Words for Java kullanarak belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Java ile Aspose.Words for Java kullanarak Word'ü PDF'ye dönüştürme](/words/english/java/document-converting/using-document-converting/)
-- [Java için Aspose.Words ile PDF Belgeleri Oluşturma | Document Processing API](/words/english/java/)
+- [Java ile Aspose.Words for Java kullanarak belgeyi pdf olarak kaydetme](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Java ile Aspose.Words for Java kullanarak Word'ü PDF'ye dönüştürme](/words/tr/java/document-converting/using-document-converting/)
+- [Java için Aspose.Words ile PDF Belgeleri Oluşturma | Document Processing API](/words/tr/java/)

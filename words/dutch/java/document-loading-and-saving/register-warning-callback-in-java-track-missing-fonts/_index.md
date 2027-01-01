@@ -247,6 +247,6 @@ Happy coding, en moge je documenten altijd precies renderen zoals je bedoeld heb
 
 ## Wat kun je hierna leren?
 
-- [Waarschuwingscallback in Word‑document](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Thema‑kleuren & lettertypen aanpassen in Aspose.Words Java: Een uitgebreide gids](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Wijzigingen bijhouden in Word‑documenten met Aspose.Words Java: Een complete gids voor documentrevisies](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Waarschuwingscallback in Word‑document](/words/nl/net/programming-with-loadoptions/warning-callback/)
+- [Thema‑kleuren & lettertypen aanpassen in Aspose.Words Java: Een uitgebreide gids](/words/nl/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Wijzigingen bijhouden in Word‑documenten met Aspose.Words Java: Een complete gids voor documentrevisies](/words/nl/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

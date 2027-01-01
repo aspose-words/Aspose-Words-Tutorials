@@ -243,6 +243,6 @@ Aspose.Words 每个形状仅支持单个阴影。若想模拟多个阴影，可�
 
 ## 相关教程
 
-- [创建 Word 文档 Java – 添加矩形形状并应用阴影效果](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [使用 Aspose.Words for Java 的 DocumentBuilder 创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [使用 Aspose.Words for Java 从 Word 创建带条码的 PDF](/words/english/java/document-conversion-and-export/using-barcode-generation/)
+- [创建 Word 文档 Java – 添加矩形形状并应用阴影效果](/words/zh/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [使用 Aspose.Words for Java 的 DocumentBuilder 创建表单字段并添加内容](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [使用 Aspose.Words for Java 从 Word 创建带条码的 PDF](/words/zh/java/document-conversion-and-export/using-barcode-generation/)

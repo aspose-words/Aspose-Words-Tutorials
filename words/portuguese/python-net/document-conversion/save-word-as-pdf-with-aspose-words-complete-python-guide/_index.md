@@ -220,6 +220,6 @@ Pronto para automatizar seu pipeline de documentos? Pegue sua licença, execute 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Converter Word para PDF Usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-- [Salvar Word como PDF com Aspose.Words – Guia Completo em C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Como Exportar LaTeX do Word: Converter DOCX para Markdown e Salvar como PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Como Converter Word para PDF Usando Aspose.Words para Java](/words/pt/java/document-converting/using-document-converting/)
+- [Salvar Word como PDF com Aspose.Words – Guia Completo em C#](/words/pt/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Como Exportar LaTeX do Word: Converter DOCX para Markdown e Salvar como PDF](/words/pt/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

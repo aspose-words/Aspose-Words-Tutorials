@@ -214,6 +214,6 @@ Verification – name found: True
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [Word 文件 - 尋找與取代文字](/words/english/net/find-and-replace-text/)
-- [產生 Word 文件](/words/english/java/word-processing/generate-word-document/)
-- [修復損毀的 DOCX – 開啟與載入 Word 文件](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word 文件 - 尋找與取代文字](/words/zh-hant/net/find-and-replace-text/)
+- [產生 Word 文件](/words/zh-hant/java/word-processing/generate-word-document/)
+- [修復損毀的 DOCX – 開啟與載入 Word 文件](/words/zh-hant/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

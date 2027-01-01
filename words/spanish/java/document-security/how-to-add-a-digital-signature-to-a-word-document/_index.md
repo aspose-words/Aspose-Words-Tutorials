@@ -201,6 +201,6 @@ Desde aquí puede explorar temas relacionados como **sign word with certificate*
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Detectar firma digital en documento Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Verificar firma digital con Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Gestión de firmas digitales en Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Detectar firma digital en documento Word](/words/es/net/programming-with-fileformat/detect-document-signatures/)
+- [Verificar firma digital con Aspose.Words for Java](/words/es/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Gestión de firmas digitales en Aspose Words Java](/words/es/java/security-protection/aspose-words-java-digital-signature-management/)

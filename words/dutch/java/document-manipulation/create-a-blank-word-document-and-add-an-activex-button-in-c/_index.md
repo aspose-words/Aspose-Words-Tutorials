@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Maak een leeg Word‑document met C# en leer hoe je ActiveX‑besturingselementen,
   inclusief een knop, kunt invoegen met Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,5 +212,5 @@ Vanaf hier kun je andere besturingselementtypen verkennen, VBA‑macro's koppele
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een ActiveX‑knop toe te voegen in een Word‑document met Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Word‑document maken met ActiveX‑knop – C#‑gids](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Hoe een ActiveX‑knop toe te voegen in een Word‑document met Aspose.Words](/words/nl/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [Word‑document maken met ActiveX‑knop – C#‑gids](/words/nl/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

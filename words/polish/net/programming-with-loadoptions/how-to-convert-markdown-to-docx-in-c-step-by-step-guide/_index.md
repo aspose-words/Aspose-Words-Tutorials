@@ -208,6 +208,6 @@ Kolejne kroki, które możesz rozważyć, to:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Save Document as DOCX – Convert Markdown to Word with Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [How to convert docx to markdown using Aspose.Words for Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-- [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Save Document as DOCX – Convert Markdown to Word with Java](/words/pl/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [How to convert docx to markdown using Aspose.Words for Java](/words/pl/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [How to save Word as PDF and convert DOCX to Markdown](/words/pl/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

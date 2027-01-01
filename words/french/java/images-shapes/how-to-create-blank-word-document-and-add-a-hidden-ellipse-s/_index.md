@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Créer un document Word vierge avec une ellipse cachée en C#. Apprenez
   à masquer une forme dans Word et à générer une forme cachée par programmation.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,5 +221,5 @@ Bonne programmation !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer une forme groupée dans un document Word avec Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Créer un document Word avec un rectangle ombré – Guide étape par étape](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
+- [Créer une forme groupée dans un document Word avec Aspose.Words for .NET](/words/fr/net/working-with-shapes/add-group-shape/)
+- [Créer un document Word avec un rectangle ombré – Guide étape par étape](/words/fr/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)

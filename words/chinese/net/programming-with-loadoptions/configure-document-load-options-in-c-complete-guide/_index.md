@@ -257,6 +257,6 @@ Document loaded and saved to C:\Your\Path\output.pdf
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [掌握 Aspose.Words 在 Python 中的 Markdown 加载选项以提升文档处理](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [使用 HTML、RTF 和 TXT 选项优化文档加载](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [在 Aspose.Words for Java 中使用文档选项和设置](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [掌握 Aspose.Words 在 Python 中的 Markdown 加载选项以提升文档处理](/words/zh/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [使用 HTML、RTF 和 TXT 选项优化文档加载](/words/zh/java/word-processing/optimizing-document-loading-options/)
+- [在 Aspose.Words for Java 中使用文档选项和设置](/words/zh/java/document-manipulation/using-document-options-and-settings/)

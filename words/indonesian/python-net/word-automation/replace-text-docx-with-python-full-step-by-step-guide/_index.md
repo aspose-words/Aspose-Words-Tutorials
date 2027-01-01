@@ -226,6 +226,6 @@ Selamat coding, semoga tugas **replace text docx** Anda cepat dan bebas error!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Dokumen Word - Temukan dan Ganti Teks](/words/english/net/find-and-replace-text/)
-- [Temukan dan Ganti Teks Sederhana di Word](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [Optimalkan Dokumen Word Menggunakan Aspose.Words untuk Python: Panduan Lengkap Pengaturan Kompatibilitas](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [Dokumen Word - Temukan dan Ganti Teks](/words/id/net/find-and-replace-text/)
+- [Temukan dan Ganti Teks Sederhana di Word](/words/id/net/find-and-replace-text/simple-find-replace/)
+- [Optimalkan Dokumen Word Menggunakan Aspose.Words untuk Python: Panduan Lengkap Pengaturan Kompatibilitas](/words/id/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

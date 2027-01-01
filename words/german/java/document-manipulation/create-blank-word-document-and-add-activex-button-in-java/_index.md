@@ -190,6 +190,6 @@ Durch das Befolgen dieses Tutorials wissen Sie jetzt, wie man **ein leeres Word�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erstelle ein leeres Word‑Dokument und füge einen ActiveX‑Button hinzu (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [Wie man einen CommandButton in ein Word‑Dokument mit Java einfügt](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Wie man ein leeres Word‑Dokument mit Aspose.Words for Java erstellt](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Erstelle ein leeres Word‑Dokument und füge einen ActiveX‑Button hinzu (Java)](/words/de/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Wie man einen CommandButton in ein Word‑Dokument mit Java einfügt](/words/de/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Wie man ein leeres Word‑Dokument mit Aspose.Words for Java erstellt](/words/de/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

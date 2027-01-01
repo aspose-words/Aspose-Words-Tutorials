@@ -226,5 +226,5 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Words로 Word를 PDF로 저장 – 완전한 C# 가이드](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Word에서 접근성 있는 PDF 만들기 – 완전 가이드](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Aspose.Words로 Word를 PDF로 저장 – 완전한 C# 가이드](/words/ko/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word에서 접근성 있는 PDF 만들기 – 완전 가이드](/words/ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

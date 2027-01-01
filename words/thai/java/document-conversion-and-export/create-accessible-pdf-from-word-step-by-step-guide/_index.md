@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: สร้าง PDF ที่เข้าถึงได้จากไฟล์ DOCX – แปลง Word เป็น PDF, บันทึก docx
   เป็น PDF, ส่งออก docx ไปเป็น PDF, และเรียนรู้วิธีทำให้ PDF เข้าถึงได้
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

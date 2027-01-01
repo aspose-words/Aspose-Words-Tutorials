@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Créer un document Word vierge en C# et définir un texte de remplacement,
   puis enregistrer le document au format docx. Apprenez à insérer un contrôle de texte
   brut et à ajouter un nom de remplacement.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -232,6 +232,6 @@ N’hésitez pas à expérimenter d’autres types de contrôles, à combiner pl
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Insérer un champ de saisie de texte dans un document Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Créer un document Word avec un tableau en utilisant Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Créer un document Word avec en-tête et pied de page en utilisant Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Insérer un champ de saisie de texte dans un document Word](/words/fr/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Créer un document Word avec un tableau en utilisant Aspose.Words](/words/fr/net/add-content-using-document-builder/build-table/)
+- [Créer un document Word avec en-tête et pied de page en utilisant Aspose.Words](/words/fr/net/header-footer-formatting/create-header-footer/)

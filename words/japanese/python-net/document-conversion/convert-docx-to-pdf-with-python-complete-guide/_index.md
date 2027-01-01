@@ -267,6 +267,6 @@ A: `PdfSaveOptions` を `PngSaveOptions` や `HtmlSaveOptions` に置き換え�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java 用 Aspose.Words で Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
-- [Word ファイルを PDF に変換](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Word からアクセシブル PDF を作成 – PDF/UA に変換](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Java 用 Aspose.Words で Word を PDF に変換する方法](/words/ja/java/document-converting/using-document-converting/)
+- [Word ファイルを PDF に変換](/words/ja/net/basic-conversions/docx-to-pdf/)
+- [Word からアクセシブル PDF を作成 – PDF/UA に変換](/words/ja/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)

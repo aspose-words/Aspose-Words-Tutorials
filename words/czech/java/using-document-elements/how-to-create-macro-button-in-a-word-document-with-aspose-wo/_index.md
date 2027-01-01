@@ -235,6 +235,6 @@ Experimentujte s různými popisky, názvy makr a velikostmi tlačítek, aby vyh
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vložit příkazové tlačítko do dokumentu Word pomocí Javy](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Jak nastavit pozici tlačítka v dokumentu Word pomocí Javy](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Jak vložit ActiveX tlačítko do Wordu – nastavit popisek tlačítka](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Jak vložit příkazové tlačítko do dokumentu Word pomocí Javy](/words/cs/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Jak nastavit pozici tlačítka v dokumentu Word pomocí Javy](/words/cs/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Jak vložit ActiveX tlačítko do Wordu – nastavit popisek tlačítka](/words/cs/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

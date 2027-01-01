@@ -228,4 +228,4 @@ Klidně experimentujte—měňte logiku callbacku, hrajte si s různými formát
 
 ## Co byste se měli naučit dál?
 
-- [Jak vložit obrázky do Markdown při konverzi DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Jak vložit obrázky do Markdown při konverzi DOCX](/words/cs/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

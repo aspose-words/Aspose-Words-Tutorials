@@ -223,6 +223,6 @@ Sinta-se à vontade para experimentar, adaptar as dimensões ou incorporar conte
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Usando formas de documento no Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Criar documento Word Java – Adicionar forma retangular com efeito de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Criar forma de grupo em documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Usando formas de documento no Aspose.Words para Java](/words/pt/java/document-conversion-and-export/using-document-shapes/)
+- [Criar documento Word Java – Adicionar forma retangular com efeito de sombra](/words/pt/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Criar forma de grupo em documento Word usando Aspose.Words para .NET](/words/pt/net/working-with-shapes/add-group-shape/)

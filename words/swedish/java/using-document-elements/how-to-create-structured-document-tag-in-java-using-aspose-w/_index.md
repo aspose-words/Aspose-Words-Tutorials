@@ -205,6 +205,6 @@ Känn dig fri att experimentera med olika taggtyper, titlar och filplatser. Aspo
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa nytt Word‑dokument – Steg‑för‑steg‑guide för att lägga till en Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [Skapa Word‑dokument med en plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Lägg till content control i Word‑dokument med Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Skapa nytt Word‑dokument – Steg‑för‑steg‑guide för att lägga till en Structured Tag
+- [Skapa Word‑dokument med en plain text content control](/words/sv/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- Lägg till content control i Word‑dokument med Aspose.Words

@@ -214,6 +214,6 @@ System.out.println("Shape hidden flag: " + hiddenShape.isHidden()); // prints tr
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Create rectangle shape in Word with Java – Full Guide](/words/ru/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- Add shadow to shape in Word – Complete Aspose.Words Guide
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

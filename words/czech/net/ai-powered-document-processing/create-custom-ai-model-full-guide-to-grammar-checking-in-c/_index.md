@@ -286,5 +286,5 @@ Vyzkoušejte to, upravte prompty a sledujte, jak se vaše dokumenty stanou bez c
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Aspose Load Options – Načtení DOCX s vlastními nastaveními fontů](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
-- [Převod souboru Docx na Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Aspose Load Options – Načtení DOCX s vlastními nastaveními fontů](/words/cs/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
+- [Převod souboru Docx na Markdown](/words/cs/net/basic-conversions/docx-to-markdown/)

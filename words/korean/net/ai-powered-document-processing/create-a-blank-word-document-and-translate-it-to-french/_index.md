@@ -220,6 +220,6 @@ namespace AsposeDemo
 
 다음 튜토리얼에서는 이 가이드에서 다룬 기술을 기반으로 한 관련 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Words for .NET으로 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words로 다중 페이지 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-break/)
-- [Aspose.Words for .NET에서 Word 문서 스타일 지정하기](/words/english/net/document-styling/apply-paragraph-style/)
+- [Aspose.Words for .NET으로 Word 문서 만들기](/words/ko/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words로 다중 페이지 Word 문서 만들기](/words/ko/net/add-content-using-document-builder/insert-break/)
+- [Aspose.Words for .NET에서 Word 문서 스타일 지정하기](/words/ko/net/document-styling/apply-paragraph-style/)

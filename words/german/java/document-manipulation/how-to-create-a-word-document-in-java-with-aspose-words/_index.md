@@ -240,6 +240,6 @@ Durch das Beherrschen dieser Bausteine können Sie praktisch jeden Word‑Verarb
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word-Dokument in Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Dokument‑zu‑Text‑Konvertierung optimieren mit Aspose.Words Java: Effizienz und Leistung meistern](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
-- [Text‑Eingabeformularfeld in Word‑Dokument einfügen](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Word-Dokument in Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Dokument‑zu‑Text‑Konvertierung optimieren mit Aspose.Words Java: Effizienz und Leistung meistern](/words/de/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
+- [Text‑Eingabeformularfeld in Word‑Dokument einfügen](/words/de/net/add-content-using-documentbuilder/insert-text-input-form-field/)

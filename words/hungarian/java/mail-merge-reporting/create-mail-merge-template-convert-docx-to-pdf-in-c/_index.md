@@ -241,8 +241,25 @@ class Program
             MailMerger.merge(template, data, merged);
             Console.WriteLine($"✅ Merged DOCX at {merged}");
         }
+        catch (Exception ex)
+        {
+            Console.Error.WriteLine($"❌ Merge failed: {ex.Message}");
+        }
+
+        // 3️⃣ Convert to PDF
+        try
+        {
+            Converter.convert(merged, mergedPdf);
+            Console.WriteLine($"✅ Final PDF ready at {mergedPdf}");
+        }
+        catch (ConversionException ex)
+        {
+            Console.Error.WriteLine($"❌ PDF conversion failed: {ex.Message}");
+        }
+    }
+}
 ```
 
 ## Kapcsolódó útmutatók
 
-- [Elérhető PDF létrehozása – Lépésről‑lépésre útmutató a PDF/UA megfeleléshez](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Elérhető PDF létrehozása – Lépésről‑lépésre útmutató a PDF/UA megfeleléshez](/words/hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

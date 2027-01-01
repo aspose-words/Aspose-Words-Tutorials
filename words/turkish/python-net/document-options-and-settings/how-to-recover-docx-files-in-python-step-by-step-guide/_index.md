@@ -247,6 +247,6 @@ Kodlamaktan keyif alın ve belgeleriniz sağlam kalsın!
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Bozuk DOCX'i Kurtarma – Word Belgesini Aç ve Yükle](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Bozuk DOCX'i Kurtar ve Word'ü Markdown'a Dönüştür](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Aspose.Words ile hasarlı docx'i kurtar – kurtarma modunu ayarla ve yükleme seçeneklerini belirle](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Bozuk DOCX'i Kurtarma – Word Belgesini Aç ve Yükle](/words/tr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Bozuk DOCX'i Kurtar ve Word'ü Markdown'a Dönüştür](/words/tr/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Aspose.Words ile hasarlı docx'i kurtar – kurtarma modunu ayarla ve yükleme seçeneklerini belirle](/words/tr/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Aspose.Words를 사용하여 Word 문서에 원형 차트를 삽입합니다. 차트를 추가하고, 슬라이스를 분리하며, 백분율을
   표시하는 방법을 몇 단계만에 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ namespace PieChartDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작업 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Words for .NET을 사용하여 Word에 열 차트 삽입](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET | Word 문서에 영역 차트 삽입](/words/english/net/working-with-charts/insert-area-chart/)
-- [Aspose.Words for .NET을 사용하여 Word 산점도 차트 만들기](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Aspose.Words for .NET을 사용하여 Word에 열 차트 삽입](/words/ko/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET | Word 문서에 영역 차트 삽입](/words/ko/net/working-with-charts/insert-area-chart/)
+- [Aspose.Words for .NET을 사용하여 Word 산점도 차트 만들기](/words/ko/net/working-with-charts/insert-scatter-chart/)

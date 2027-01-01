@@ -177,6 +177,6 @@ Omówiliśmy **how to insert pie chart** w dokumencie Word przy użyciu Aspose.W
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Wstaw wykres kolumnowy w Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Wstaw wykres powierzchniowy w dokumencie Word | Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Wstaw wykres bąbelkowy w Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Wstaw wykres kolumnowy w Word przy użyciu Aspose.Words dla .NET](/words/pl/net/working-with-charts/insert-column-chart/)
+- [Wstaw wykres powierzchniowy w dokumencie Word | Aspose.Words dla .NET](/words/pl/net/working-with-charts/insert-area-chart/)
+- [Wstaw wykres bąbelkowy w Word przy użyciu Aspose.Words dla .NET](/words/pl/net/working-with-charts/insert-bubble-chart/)

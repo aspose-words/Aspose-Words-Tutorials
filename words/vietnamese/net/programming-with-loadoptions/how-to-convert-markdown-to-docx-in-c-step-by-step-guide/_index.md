@@ -207,6 +207,6 @@ Hãy thoải mái thử nghiệm với mã, điều chỉnh nó cho kiến trúc
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu Tài liệu dưới dạng DOCX – Chuyển đổi Markdown sang Word với Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Cách chuyển đổi docx sang markdown bằng Aspose.Words cho Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-- [Cách lưu Word dưới dạng PDF và chuyển đổi DOCX sang Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Lưu Tài liệu dưới dạng DOCX – Chuyển đổi Markdown sang Word với Java](/words/vi/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Cách chuyển đổi docx sang markdown bằng Aspose.Words cho Java](/words/vi/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Cách lưu Word dưới dạng PDF và chuyển đổi DOCX sang Markdown](/words/vi/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

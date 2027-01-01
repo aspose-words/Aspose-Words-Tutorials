@@ -246,6 +246,6 @@ Document doc = new Document("Template.docx");
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία κενού εγγράφου Word και εισαγωγή ελέγχου περιεχομένου απλού κειμένου με Aspose.Words για .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [Πώς να εισαγάγετε έναν έλεγχο περιεχομένου απλού κειμένου σε έγγραφο Word χρησιμοποιώντας το Aspose.Words API για .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
-- [Πώς να προσθέσετε έλεγχο περιεχομένου και να δημιουργήσετε έγγραφο Word με το Aspose – Πλήρης οδηγός](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- Δημιουργία κενού εγγράφου Word και εισαγωγή ελέγχου περιεχομένου απλού κειμένου με Aspose.Words για .NET (C#)
+- Πώς να εισαγάγετε έναν έλεγχο περιεχομένου απλού κειμένου σε έγγραφο Word χρησιμοποιώντας το Aspose.Words API για .NET (C#)
+- [Πώς να προσθέσετε έλεγχο περιεχομένου και να δημιουργήσετε έγγραφο Word με το Aspose – Πλήρης οδηγός](/words/el/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

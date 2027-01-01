@@ -213,6 +213,6 @@ Ensuite, explorez d’autres options de **positionnement des étiquettes de donn
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Personnaliser les étiquettes de données du graphique](/words/english/net/programming-with-charts/chart-data-label/)
-- [Formater le nombre d’étiquettes de données dans un graphique](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Étiquette de données du graphique](/words/german/net/programming-with-charts/chart-data-label/)
+- [Personnaliser les étiquettes de données du graphique](/words/fr/net/programming-with-charts/chart-data-label/)
+- [Formater le nombre d’étiquettes de données dans un graphique](/words/fr/net/programming-with-charts/format-number-of-data-label/)
+- [Étiquette de données du graphique](/words/fr/net/programming-with-charts/chart-data-label/)

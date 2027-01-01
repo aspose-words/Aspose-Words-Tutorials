@@ -202,6 +202,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak stworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Wstaw wykres słupkowy w dokumencie Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Wstaw wykres punktowy w dokumencie Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Jak stworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [Wstaw wykres słupkowy w dokumencie Word](/words/pl/net/programming-with-charts/insert-column-chart/)
+- [Wstaw wykres punktowy w dokumencie Word](/words/pl/net/programming-with-charts/insert-scatter-chart/)

@@ -272,6 +272,6 @@ Text : Item 2
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจคของคุณ  
 
-- [เชี่ยวชาญตัวเลือกการโหลด Markdown ด้วย Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)  
-- [เชี่ยวชาญตัวเลือกการโหลด Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)  
-- [เชี่ยวชาญตัวเลือกการโหลด Markdown Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)  
+- [เชี่ยวชาญตัวเลือกการโหลด Markdown ด้วย Aspose.Words for Java](/words/th/java/document-operations/master-markdown-load-options-aspose-words-java/)  
+- [เชี่ยวชาญตัวเลือกการโหลด Markdown Aspose Words Java](/words/th/java/document-operations/master-markdown-load-options-aspose-words-java/)  
+- [เชี่ยวชาญตัวเลือกการโหลด Markdown Aspose Words Java](/words/th/java/document-operations/master-markdown-load-options-aspose-words-java/)  

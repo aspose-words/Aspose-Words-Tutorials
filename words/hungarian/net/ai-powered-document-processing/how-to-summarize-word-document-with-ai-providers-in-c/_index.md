@@ -231,4 +231,4 @@ Boldog kódolást, és élvezd az AI‑vezérelt dokumentum‑összefoglalás er
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/hu/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

@@ -205,6 +205,6 @@ print(f"Document successfully saved as image: {output_path}")
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Python में Aspose.Words API का उपयोग करके RTF इमेज हैंडलिंग को ऑप्टिमाइज़ करें: WMF के रूप में सहेजें और संगतता सुनिश्चित करें](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
-- [Python में Aspose.Words का उपयोग करके DOCX को Fixed‑Form XAML में बदलें: एक व्यापक गाइड](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Aspose.Words का उपयोग करके Word दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Python में Aspose.Words API का उपयोग करके RTF इमेज हैंडलिंग को ऑप्टिमाइज़ करें: WMF के रूप में सहेजें और संगतता सुनिश्चित करें](/words/hi/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
+- [Python में Aspose.Words का उपयोग करके DOCX को Fixed‑Form XAML में बदलें: एक व्यापक गाइड](/words/hi/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Aspose.Words का उपयोग करके Word दस्तावेज़ में इनलाइन इमेज डालें](/words/hi/net/add-content-using-document-builder/insert-inline-image/)

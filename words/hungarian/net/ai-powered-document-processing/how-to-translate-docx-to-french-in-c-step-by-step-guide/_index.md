@@ -234,6 +234,6 @@ Boldog kódolást, és nyugodtan kísérletezz más nyelvekkel, vagy adj hozzá 
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan fordítsuk le a DOCX-et franciára és automatizáljuk a dokumentumfordítást](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Üres Word dokumentum létrehozása és lefordítása franciára](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [Hogyan fordítsuk le a docx-et franciára AI-val C#-ban](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Hogyan fordítsuk le a DOCX-et franciára és automatizáljuk a dokumentumfordítást](/words/hu/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Üres Word dokumentum létrehozása és lefordítása franciára](/words/hu/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [Hogyan fordítsuk le a docx-et franciára AI-val C#-ban](/words/hu/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

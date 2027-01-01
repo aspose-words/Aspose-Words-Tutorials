@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Herstel corrupte DOCX‑bestanden in Python met Aspose.Words. Leer hoe
   je corrupte DOCX veilig kunt openen en de inhoud kunt herstellen met minimale code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -239,6 +239,6 @@ try:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Herstel Beschadigde DOCX – Openen & Laden van Word-document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Herstel Beschadigde DOCX & Converteer Word naar Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Hoe docx te herstellen – herstelmodus instellen & beschadigde Word‑bestanden openen](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Herstel Beschadigde DOCX – Openen & Laden van Word-document](/words/nl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Herstel Beschadigde DOCX & Converteer Word naar Markdown](/words/nl/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Hoe docx te herstellen – herstelmodus instellen & beschadigde Word‑bestanden openen](/words/nl/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

@@ -227,6 +227,6 @@ Boyutlar, renkler ve konumlandırma ile özgürce denemeler yapın, böylece ken
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Word Belgesi Oluşturma Java – Gölge Efektiyle Dikdörtgen Şekli Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Java Word Belgesinde Dikdörtgen Şekli Oluşturma – Tam Adım‑Adım Kılavuz](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
-- [Word Belgesi Oluşturma Java – Şekli Gizle ve Dolgu Rengini Ayarla](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Word Belgesi Oluşturma Java – Gölge Efektiyle Dikdörtgen Şekli Ekle](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Java Word Belgesinde Dikdörtgen Şekli Oluşturma – Tam Adım‑Adım Kılavuz](/words/tr/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
+- [Word Belgesi Oluşturma Java – Şekli Gizle ve Dolgu Rengini Ayarla](/words/tr/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

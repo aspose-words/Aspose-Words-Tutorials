@@ -249,6 +249,6 @@ Successfully created PDF/UA‑1 file at: YOUR_DIRECTORY/UA_Compliant.pdf
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [معالجة PDF المتقدمة باستخدام Aspose.Words for Python: دليل شامل](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [تحسين إشارات PDF باستخدام Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [تحسين تحميل PDF في Python مع Aspose Words وتخطي الصور](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [معالجة PDF المتقدمة باستخدام Aspose.Words for Python: دليل شامل](/words/ar/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [تحسين إشارات PDF باستخدام Aspose.Words for Python](/words/ar/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [تحسين تحميل PDF في Python مع Aspose Words وتخطي الصور](/words/ar/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)

@@ -301,4 +301,4 @@ A: Η Google χρεώνει ανά χαρακτήρα που μεταφράζε�
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε μεταφρασμένο έγγραφο Word σε C# με Google AI](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
+- [Πώς να αποθηκεύσετε μεταφρασμένο έγγραφο Word σε C# με Google AI](/words/el/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)

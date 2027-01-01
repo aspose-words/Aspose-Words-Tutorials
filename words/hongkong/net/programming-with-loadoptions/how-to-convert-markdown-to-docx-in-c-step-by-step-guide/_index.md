@@ -208,6 +208,6 @@ foreach (var mdFile in Directory.GetFiles(@"C:\Docs\MarkdownBatch", "*.md"))
 
 以下教學與本指南所示技術緊密相關，能幫助您進一步掌握 API 功能並探索其他實作方式：
 
-- [Save Document as DOCX – Convert Markdown to Word with Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [How to convert docx to markdown using Aspose.Words for Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-- [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Save Document as DOCX – Convert Markdown to Word with Java](/words/zh-hant/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [How to convert docx to markdown using Aspose.Words for Java](/words/zh-hant/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [How to save Word as PDF and convert DOCX to Markdown](/words/zh-hant/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

@@ -229,4 +229,4 @@ Most már tudja, hogyan **exportálja a Word-et PDF-be**, és hogyan állítson 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Word dokumentum struktúrájának exportálása PDF-dokumentumba](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Word dokumentum struktúrájának exportálása PDF-dokumentumba](/words/hu/net/programming-with-pdfsaveoptions/export-document-structure/)

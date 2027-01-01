@@ -251,6 +251,6 @@ public class FontSubstitutionDemo {
 
 नीचे दिए गए ट्यूटोरियल्स इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं और अतिरिक्त API फीचर्स एवं वैकल्पिक कार्यान्वयन दृष्टिकोणों को समझने में मदद करेंगे।
 
-- [जावा में Aspose.Words के साथ फ़ॉन्ट सब्स्टिट्यूशन चेतावनियों को कैप्चर करें – पूर्ण गाइड](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Aspose.Words for Java में LoadOptions कैसे सेट करें](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Aspose.Words for Java में RTF लोड विकल्प कॉन्फ़िगर करके RTF दस्तावेज़ कैसे लोड करें](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [जावा में Aspose.Words के साथ फ़ॉन्ट सब्स्टिट्यूशन चेतावनियों को कैप्चर करें – पूर्ण गाइड](/words/hi/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Aspose.Words for Java में LoadOptions कैसे सेट करें](/words/hi/java/document-loading-and-saving/using-load-options/)
+- [Aspose.Words for Java में RTF लोड विकल्प कॉन्फ़िगर करके RTF दस्तावेज़ कैसे लोड करें](/words/hi/java/document-loading-and-saving/configuring-rtf-load-options/)

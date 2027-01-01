@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Buat daftar isi yang mudah dibaca dengan Aspose.Words untuk Python. Pelajari cara membuat, menyesuaikan, dan memperbarui struktur dokumen Anda dengan mudah."
 "linktitle": "Membuat Daftar Isi yang Komprehensif untuk Dokumen Word"
 "second_title": "API Manajemen Dokumen Python Aspose.Words"

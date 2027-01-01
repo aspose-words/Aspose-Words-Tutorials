@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Dowiedz się, jak w C# używać niestandardowych kształtów w Wordzie, aby
   wstawiać prostokąt, grupować wiele kształtów i ukrywać kształt w dokumencie Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -265,6 +265,6 @@ Teraz wiesz, jak używać **niestandardowych kształtów w Wordzie** w C# do wst
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak wstawić kształt i grupować wiele kształtów przy użyciu Aspose.Words DocumentBuilder w C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Tworzenie prostokątnego kształtu i grupowanie wielu kształtów w C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
-- [Jak grupować kształty w Wordzie przy użyciu C# i Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
+- [Jak wstawić kształt i grupować wiele kształtów przy użyciu Aspose.Words DocumentBuilder w C#](/words/pl/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Tworzenie prostokątnego kształtu i grupowanie wielu kształtów w C#](/words/pl/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
+- [Jak grupować kształty w Wordzie przy użyciu C# i Aspose.Words](/words/pl/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)

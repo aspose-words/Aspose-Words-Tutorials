@@ -227,6 +227,6 @@ Selamat coding, dan nikmati jembatan mulus dari Word ke markdown!
 
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekstrak dan Simpan Gambar Word – Konversi DOCX ke Markdown Menggunakan Aspose.Words untuk Java API](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
-- [Konversi DOCX ke Markdown dengan Aspose.Words untuk Java – Simpan DOCX sebagai Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-- [Simpan Word sebagai Markdown – Ekspor Tabel ke HTML dengan Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
+- [Ekstrak dan Simpan Gambar Word – Konversi DOCX ke Markdown Menggunakan Aspose.Words untuk Java API](/words/id/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [Konversi DOCX ke Markdown dengan Aspose.Words untuk Java – Simpan DOCX sebagai Markdown](/words/id/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Simpan Word sebagai Markdown – Ekspor Tabel ke HTML dengan Aspose.Words](/words/id/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)

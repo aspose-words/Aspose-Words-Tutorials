@@ -243,6 +243,6 @@ Siéntete libre de experimentar con colores, leyendas y efectos de animación; t
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [cómo insertar gráfico de pastel en Word – añadir etiqueta de datos con porcentaje](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Cómo explotar una porción de pastel en Java – tutorial de gráficos Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Insertar gráfico de pastel en Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [cómo insertar gráfico de pastel en Word – añadir etiqueta de datos con porcentaje](/words/es/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Cómo explotar una porción de pastel en Java – tutorial de gráficos Aspose.Words](/words/es/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Insertar gráfico de pastel en Java – Explode, Rotate & Highlight Slices](/words/es/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

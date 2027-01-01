@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Jak dodać cień w C# przy użyciu prostego przykładu kodu. Dowiedz się,
   jak ustawić odległość cienia, dostosować kolor i stworzyć głębię w swoich grafikach.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

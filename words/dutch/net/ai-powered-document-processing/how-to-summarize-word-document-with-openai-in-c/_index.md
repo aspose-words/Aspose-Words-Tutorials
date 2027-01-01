@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Samenvatten van een Word‑document met OpenAI in C#. Leer hoe je een groot
   document laadt, een samenvatting genereert en het samenvattingsbestand automatisch
   schrijft.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -242,4 +242,4 @@ Loaded document: C:\Projects\Summarizer
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Samenvatten van Word-document in C# – stapsgewijze gids met AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Samenvatten van Word-document in C# – stapsgewijze gids met AI](/words/nl/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

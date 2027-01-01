@@ -199,6 +199,6 @@ Microsoft Word 2016 या बाद के संस्करण में उ�
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
-- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java में दस्तावेज़ को PDF के रूप में सहेजना](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java में दस्तावेज़ में वॉटरमार्क जोड़ना](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java में दस्तावेज़ को PDF के रूप में सहेजना](/words/hi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java में दस्तावेज़ में वॉटरमार्क जोड़ना](/words/hi/java/document-conversion-and-export/using-watermarks-to-documents/)

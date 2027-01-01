@@ -190,6 +190,6 @@ document.save("YOUR_DIRECTORY/DocWithResources.md", markdownOptions);
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.Words for Java के साथ Markdown निर्यात कैसे करें](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Word से LaTeX निर्यात कैसे करें: DOCX को Markdown में बदलें और PDF के रूप में सेव करें](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [docx को markdown में बदलें – Aspose.Words के साथ गणितीय समीकरणों को LaTeX में निर्यात करें](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Aspose.Words for Java के साथ Markdown निर्यात कैसे करें](/words/hi/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Word से LaTeX निर्यात कैसे करें: DOCX को Markdown में बदलें और PDF के रूप में सेव करें](/words/hi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [docx को markdown में बदलें – Aspose.Words के साथ गणितीय समीकरणों को LaTeX में निर्यात करें](/words/hi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

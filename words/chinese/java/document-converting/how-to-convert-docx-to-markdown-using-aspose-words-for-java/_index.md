@@ -205,6 +205,6 @@ A: 该库遵循 CommonMark 0.29，兼容大多数静态站点生成器。
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [将 DOCX 转换为 Markdown 并导出数学公式 – 完整 Java 指南](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [使用 Aspose.Words for Java 将 Word 转换为 Markdown](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/zh/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [将 DOCX 转换为 Markdown 并导出数学公式 – 完整 Java 指南](/words/zh/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [使用 Aspose.Words for Java 将 Word 转换为 Markdown](/words/zh/java/document-loading-and-saving/saving-documents-as-markdown/)

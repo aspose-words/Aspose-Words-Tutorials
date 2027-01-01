@@ -193,6 +193,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε docx ως pdf με Aspose.Words σε Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [Αποθήκευση Word ως PDF σε C# – Πλήρης Οδηγός για τη Μετατροπή DOCX σε PDF με Εξαγωγή Σχημάτων](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Αποθήκευση docx ως pdf & ανίχνευση ελλιπών γραμματοσειρών χρησιμοποιώντας Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [Πώς να αποθηκεύσετε docx ως pdf με Aspose.Words σε Python](/words/el/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [Αποθήκευση Word ως PDF σε C# – Πλήρης Οδηγός για τη Μετατροπή DOCX σε PDF με Εξαγωγή Σχημάτων](/words/el/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Αποθήκευση docx ως pdf & ανίχνευση ελλιπών γραμματοσειρών χρησιμοποιώντας Aspose.Words](/words/el/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

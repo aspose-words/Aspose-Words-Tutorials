@@ -251,5 +251,5 @@ public class DocxToTxtConverter {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء ملف نص عادي باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [كيفية إنشاء ملف نص عادي باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/ar/java/document-converting/converting-documents-images/)

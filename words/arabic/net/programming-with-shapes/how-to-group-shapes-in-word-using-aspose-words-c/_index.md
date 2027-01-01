@@ -265,6 +265,6 @@ Document saved to C:\Path\To\Your\Project\GroupShapeExample.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [كيفية إدراج شكل وتجميع أشكال متعددة باستخدام Aspose.Words DocumentBuilder في C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [تجميع الأشكال في Word باستخدام Aspose.Words – دليل C# كامل](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
+- [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words لـ .NET](/words/ar/net/working-with-shapes/add-group-shape/)
+- [كيفية إدراج شكل وتجميع أشكال متعددة باستخدام Aspose.Words DocumentBuilder في C#](/words/ar/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [تجميع الأشكال في Word باستخدام Aspose.Words – دليل C# كامل](/words/ar/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)

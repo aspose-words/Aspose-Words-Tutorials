@@ -195,4 +195,4 @@ for filename in os.listdir(input_folder):
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word から LaTeX をエクスポートする方法 – Word を TXT に変換](/words/english/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)
+- [Word から LaTeX をエクスポートする方法 – Word を TXT に変換](/words/ja/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Crea un documento PDF en C# y aprende cómo agregar una forma rectangular,
   establecer el color de relleno, ajustar el tamaño de la forma y definir la transparencia
   de la forma en solo unos pocos pasos.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

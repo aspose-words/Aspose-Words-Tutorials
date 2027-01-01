@@ -318,6 +318,6 @@ Anda akan melihat output konsol yang mirip dengan contoh yang ditunjukkan sebelu
 
 ## Tutorial Terkait
 
-- [Cara Mengatur Arah dan Memuat File Teks dengan Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-text-files/)  
-- [Cara Memuat Dokumen RTF dengan Encoding UTF-8 di Java Menggunakan Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)  
-- [Aspose.Words Java&#58; Panduan Komprehensif untuk Pemrosesan Dokumen Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Cara Mengatur Arah dan Memuat File Teks dengan Aspose.Words for Java](/words/id/java/document-loading-and-saving/loading-text-files/)  
+- [Cara Memuat Dokumen RTF dengan Encoding UTF-8 di Java Menggunakan Aspose.Words](/words/id/java/document-operations/load-rtf-with-utf8-java-asposewords/)  
+- [Aspose.Words Java&#58; Panduan Komprehensif untuk Pemrosesan Dokumen Word](/words/id/java/document-operations/aspose-words-java-master-word-processing/)

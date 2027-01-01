@@ -263,5 +263,5 @@ Sonraki adımda, özel yazı tipleriyle **save word as pdf** keşfetmek ya da **
 ## İlgili Öğreticiler
 
 - [Aspose Words ile Docx'i PDF Olarak Kaydetme - Tam Java Rehberi](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Docx'i PDF'e Dışa Aktarma - Erişilebilir PDF Oluşturma Tam Rehberi](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Docx'i PDF'e Dışa Aktarma - Erişilebilir PDF Oluşturma Tam Rehberi
 - [Java'da Docx'i PDF'e Dönüştürme - Adım Adım Rehber](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)

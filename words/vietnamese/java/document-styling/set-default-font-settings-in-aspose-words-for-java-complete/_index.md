@@ -222,6 +222,6 @@ Có câu hỏi hoặc tình huống thay thế phông khó khăn? Hãy để l�
 
 ## Các Bài Hướng Dẫn Liên Quan
 
-- [Cài Đặt Phông Dự Phòng](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Cài Đặt Phông Dự Phòng](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Cài Đặt Phông Dự Phòng](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Cài Đặt Phông Dự Phòng](/words/vi/net/working-with-fonts/set-font-fallback-settings/)
+- [Cài Đặt Phông Dự Phòng](/words/vi/net/working-with-fonts/set-font-fallback-settings/)
+- [Cài Đặt Phông Dự Phòng](/words/vi/net/working-with-fonts/set-font-fallback-settings/)

@@ -317,5 +317,5 @@ Save the file as `Program.cs`, place an `
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [Create New Word Document](/words/tr/net/add-content-using-documentbuilder/create-new-document/)
+- [Create and Style a Word Document in Aspose.Words for .NET](/words/tr/net/document-styling/apply-paragraph-style/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Tanulja meg, hogyan exportálhatja az Office matematikát LaTeX-be Pythonban
   az Aspose.Words segítségével. Ez a lépésről‑lépésre útmutató megmutatja, hogyan
   exportálhatja a képleteket a Wordből LaTeX formátumba.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -185,6 +185,6 @@ if __name__ == "__main__":
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [docx konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [docx mentése txt-ként – Egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Hogyan exportáljunk LaTeX-et a Wordből – DOCX konvertálása markdownra](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [docx konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [docx mentése txt-ként – Egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/hu/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Hogyan exportáljunk LaTeX-et a Wordből – DOCX konvertálása markdownra](/words/hu/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

@@ -244,6 +244,6 @@ Omówiliśmy wszystko, co potrzebne, aby **create PDF from Word document** przy 
 
 ### Kolejne kroki i powiązane tematy
 
-- [Konwertuj plik Word do PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Jak konwertować Word do PDF przy użyciu Aspose.Words dla Java](/words/english/java/document-converting/using-document-converting/)
-- [Utwórz dostępny PDF z Word – Kompletny przewodnik](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Konwertuj plik Word do PDF](/words/pl/net/basic-conversions/docx-to-pdf/)
+- [Jak konwertować Word do PDF przy użyciu Aspose.Words dla Java](/words/pl/java/document-converting/using-document-converting/)
+- [Utwórz dostępny PDF z Word – Kompletny przewodnik](/words/pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

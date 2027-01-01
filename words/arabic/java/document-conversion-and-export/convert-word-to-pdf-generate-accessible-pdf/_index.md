@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: تحويل مستند Word إلى PDF وإنشاء PDF قابل للوصول (PDF/UA‑2) باستخدام Aspose.Words.
   تعلّم كيفية تصدير Word إلى PDF مع الالتزام بالمعايير في C#.
-draft: false
 keywords:
 - convert word to pdf
 - generate accessible pdf

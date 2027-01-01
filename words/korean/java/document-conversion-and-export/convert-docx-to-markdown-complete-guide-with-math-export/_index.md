@@ -248,4 +248,4 @@ public class DocxToMarkdown {
 
 ## 관련 튜토리얼
 
-- [DOCX를 Markdown으로 변환 – Aspose.Words로 수학 방정식 LaTeX 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [DOCX를 Markdown으로 변환 – Aspose.Words로 수학 방정식 LaTeX 내보내기](/words/ko/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

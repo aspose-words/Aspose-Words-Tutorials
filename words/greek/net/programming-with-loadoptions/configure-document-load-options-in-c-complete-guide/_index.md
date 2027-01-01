@@ -261,6 +261,6 @@ Document loaded and saved to C:\Your\Path\output.pdf
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown του Aspose.Words σε Python για Βελτιωμένη Επεξεργασία Εγγράφων](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Βελτιστοποίηση Φόρτωσης Εγγράφων με Επιλογές HTML, RTF και TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Χρήση Επιλογών και Ρυθμίσεων Εγγράφου στο Aspose.Words για Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Κατακτήστε τις Επιλογές Φόρτωσης Markdown του Aspose.Words σε Python για Βελτιωμένη Επεξεργασία Εγγράφων](/words/el/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Βελτιστοποίηση Φόρτωσης Εγγράφων με Επιλογές HTML, RTF και TXT](/words/el/java/word-processing/optimizing-document-loading-options/)
+- [Χρήση Επιλογών και Ρυθμίσεων Εγγράφου στο Aspose.Words για Java](/words/el/java/document-manipulation/using-document-options-and-settings/)

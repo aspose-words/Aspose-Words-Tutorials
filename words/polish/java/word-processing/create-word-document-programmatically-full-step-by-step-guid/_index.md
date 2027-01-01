@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Utwórz dokument Word programowo przy użyciu C#. Dowiedz się, jak stworzyć
   kontrolkę zawartości w Wordzie i zapisać ścieżkę pliku dokumentu w zaledwie kilka
   minut.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -267,6 +267,6 @@ Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz poniżej i
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Utwórz dokument Word ze spisem treści w .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Utwórz nowy dokument Word](/words/pl/net/add-content-using-documentbuilder/create-new-document/)
+- [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/pl/net/add-content-using-document-builder/build-table/)
+- [Utwórz dokument Word ze spisem treści w .NET](/words/pl/net/add-content-using-document-builder/insert-table-contents/)

@@ -227,4 +227,4 @@ Ora sai come **export Word to PDF** e produrre un file conforme a PDF/UA con Asp
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Esporta la struttura del documento Word in documento PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Esporta la struttura del documento Word in documento PDF](/words/it/net/programming-with-pdfsaveoptions/export-document-structure/)

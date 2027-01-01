@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Узнайте, как создать круговую диаграмму в Word, добавить серии данных
   и сохранить её в формате PNG с помощью Java. Следуйте пошаговому руководству для
   быстрого результата.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -167,6 +167,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Создать точечную диаграмму Word с помощью Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Вставить столбчатую диаграмму в Word с помощью Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/ru/java/document-conversion-and-export/using-charts/)
+- [Создать точечную диаграмму Word с помощью Aspose.Words for .NET](/words/ru/net/working-with-charts/insert-scatter-chart/)
+- [Вставить столбчатую диаграмму в Word с помощью Aspose.Words for .NET](/words/ru/net/working-with-charts/insert-column-chart/)

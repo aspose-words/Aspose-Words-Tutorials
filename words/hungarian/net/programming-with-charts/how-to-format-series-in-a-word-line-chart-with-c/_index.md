@@ -175,6 +175,6 @@ Nyugodtan alkalmazd ezt a mintát irányítópultok, pénzügyi jelentések vagy
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Vonaldiagram létrehozása Wordben az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/create-chart-using-shape/)
-- [Oszlopdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Területdiagram beszúrása Word dokumentumba | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Vonaldiagram létrehozása Wordben az Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/create-chart-using-shape/)
+- [Oszlopdiagram beszúrása Word dokumentumba](/words/hu/net/programming-with-charts/insert-column-chart/)
+- [Területdiagram beszúrása Word dokumentumba | Aspose.Words for .NET](/words/hu/net/working-with-charts/insert-area-chart/)

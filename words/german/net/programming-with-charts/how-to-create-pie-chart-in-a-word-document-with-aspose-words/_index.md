@@ -279,6 +279,6 @@ Viel Spaß beim Erstellen von Diagrammen!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Spaltendiagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-column-chart/)
-- [Word‑Scatter‑Diagramm mit Aspose.Words für .NET erstellen](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Flächendiagramm in ein Word‑Dokument einfügen | Aspose.Words für .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Spaltendiagramm in Word mit Aspose.Words für .NET einfügen](/words/de/net/working-with-charts/insert-column-chart/)
+- [Word‑Scatter‑Diagramm mit Aspose.Words für .NET erstellen](/words/de/net/working-with-charts/insert-scatter-chart/)
+- [Flächendiagramm in ein Word‑Dokument einfügen | Aspose.Words für .NET](/words/de/net/working-with-charts/insert-area-chart/)

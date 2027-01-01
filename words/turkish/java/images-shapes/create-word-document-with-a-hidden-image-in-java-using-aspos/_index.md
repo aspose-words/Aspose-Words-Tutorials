@@ -172,6 +172,6 @@ Bu genişletmeler, temel **Word belgesi oluşturma** mantığını temiz ve sür
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Words kullanarak Word Belgesine Satır İçi Resim Ekleme](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Word Belgesine Yüzen Resim Ekleme](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
-- [Java ile Word Belgesi Oluşturma – Gölge Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words kullanarak Word Belgesine Satır İçi Resim Ekleme](/words/tr/net/add-content-using-document-builder/insert-inline-image/)
+- [Word Belgesine Yüzen Resim Ekleme](/words/tr/net/add-content-using-documentbuilder/insert-floating-image/)
+- [Java ile Word Belgesi Oluşturma – Gölge Efektiyle Dikdörtgen Şekil Ekleme](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

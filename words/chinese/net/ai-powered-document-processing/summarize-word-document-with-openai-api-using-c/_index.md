@@ -255,5 +255,5 @@ class Program
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索其他实现方式：
 
-- [How to summarize Word document with AI providers in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-- [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [How to summarize Word document with AI providers in C#](/words/zh/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [Summarize word document in C# – step‑by‑step guide using AI](/words/zh/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Узнайте, как сохранять docx как обычный текст, конвертировать docx в
   txt и экспортировать формулы в LaTeX. Включает пошаговый код C# для извлечения текста
   из docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

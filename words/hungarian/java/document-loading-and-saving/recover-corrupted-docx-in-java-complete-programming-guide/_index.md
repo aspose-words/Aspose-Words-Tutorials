@@ -290,6 +290,6 @@ Boldog kódolást, és legyenek a dokumentumai mindig sértetlenek!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Sérült docx helyreállítása – Teljes útmutató a dokumentumok javításához és feldolgozásához](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Hogyan konvertáljunk DOCX-et PNG-re Java-ban – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Hogyan egyesítsünk több DOCX fájlt az Aspose.Words for Java segítségével](/words/english/java/document-merging/using-document-merging/)
+- [Sérült docx helyreállítása – Teljes útmutató a dokumentumok javításához és feldolgozásához](/words/hu/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Hogyan konvertáljunk DOCX-et PNG-re Java-ban – Aspose.Words](/words/hu/java/document-converting/converting-documents-images/)
+- [Hogyan egyesítsünk több DOCX fájlt az Aspose.Words for Java segítségével](/words/hu/java/document-merging/using-document-merging/)

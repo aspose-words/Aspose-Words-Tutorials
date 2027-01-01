@@ -284,6 +284,6 @@ Veel plezier met coderen, en geniet van het automatiseren van Word‑documenten 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Een Combo‑box formulier‑veld toevoegen aan een Word‑document met Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Hoe Word‑documenten te laden met Aspose.Words Java: uitgebreide gids](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words for Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Een Combo‑box formulier‑veld toevoegen aan een Word‑document met Aspose.Words for .NET](/words/nl/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Hoe Word‑documenten te laden met Aspose.Words Java: uitgebreide gids](/words/nl/java/document-operations/aspose-words-java-master-word-processing/)

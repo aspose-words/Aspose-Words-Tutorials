@@ -217,6 +217,6 @@ Experimentieren Sie mit diesen Varianten, um eine voll ausgestattete Dokumentgen
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, die Ihnen helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Generate Word Document](/words/english/java/word-processing/generate-word-document/)
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word Document - Find And Replace Text](/words/de/net/find-and-replace-text/)
+- [Generate Word Document](/words/de/java/word-processing/generate-word-document/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/de/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

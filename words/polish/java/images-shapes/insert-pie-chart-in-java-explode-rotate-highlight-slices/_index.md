@@ -216,6 +216,6 @@ Uruchomienie programu tworzy plik o nazwie **fruit-pie.png**. Otwórz go, a zoba
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak stworzyć wykres słupkowy przy użyciu Aspose.Words dla Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Wstaw wykres punktowy](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [Wstaw wykres powierzchniowy](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [Jak stworzyć wykres słupkowy przy użyciu Aspose.Words dla Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [Wstaw wykres punktowy](/words/pl/net/programming-with-charts/insert-scatter-chart/)
+- [Wstaw wykres powierzchniowy](/words/pl/net/programming-with-charts/insert-area-chart/)

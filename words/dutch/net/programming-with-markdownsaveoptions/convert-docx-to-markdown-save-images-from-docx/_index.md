@@ -211,4 +211,4 @@ Happy coding, and may your documentation always stay both beautiful **and** mach
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeeldingen opslaan uit Word – Word naar Markdown converteren met Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Afbeeldingen opslaan uit Word – Word naar Markdown converteren met Aspose](/words/nl/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

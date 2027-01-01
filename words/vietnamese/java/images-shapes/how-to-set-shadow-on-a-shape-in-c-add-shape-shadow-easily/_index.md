@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Cách đặt bóng cho hình nhanh chóng. Tìm hiểu cách thêm bóng cho hình,
   thiết lập màu bóng và tùy chỉnh bóng cho hình với Aspose.Words cho .NET.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

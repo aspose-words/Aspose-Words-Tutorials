@@ -226,6 +226,6 @@ Silakan sesuaikan skrip untuk operasi massal, integrasikan ke dalam sistem manaj
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Aktifkan recovery mode untuk memulihkan dokumen Word yang rusak](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
-- [Cara Memulihkan File DOCX di Python – Memuat Dokumen dengan Recovery Menggunakan Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
-- [Pulihkan DOCX Rusak dan Konversi ke PDF dengan Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Aktifkan recovery mode untuk memulihkan dokumen Word yang rusak](/words/id/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
+- [Cara Memulihkan File DOCX di Python – Memuat Dokumen dengan Recovery Menggunakan Aspose.Words](/words/id/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
+- [Pulihkan DOCX Rusak dan Konversi ke PDF dengan Aspose.Words (Python)](/words/id/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

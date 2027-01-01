@@ -267,6 +267,6 @@ Aspose.Words обрабатывает документы в потоковом �
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Вставка встроенного изображения в документ Word с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Вставка динамической даты в заголовок документа Word с помощью Aspose.Words для .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Создание пустого документа Word с Aspose.Words – пошаговое руководство](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Вставка встроенного изображения в документ Word с помощью Aspose.Words](/words/ru/net/add-content-using-document-builder/insert-inline-image/)
+- [Вставка динамической даты в заголовок документа Word с помощью Aspose.Words для .NET](/words/ru/net/working-with-headers-and-footers/insert-header-date/)
+- [Создание пустого документа Word с Aspose.Words – пошаговое руководство](/words/ru/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

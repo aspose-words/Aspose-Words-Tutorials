@@ -205,6 +205,6 @@ Farklı dilim indeksleri, renkler ve lider‑çizgi stilleriyle denemeler yapmak
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Java için Aspose.Words kullanarak sütun grafiği oluşturma](/words/english/java/document-conversion-and-export/using-charts/)
-- [Bir grafiğin eksenine tarih saat değerleri ekleme](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [.NET için Aspose.Words kullanarak Word'e sütun grafiği ekleme](/words/english/net/working-with-charts/insert-column-chart/)
+- [Java için Aspose.Words kullanarak sütun grafiği oluşturma](/words/tr/java/document-conversion-and-export/using-charts/)
+- [Bir grafiğin eksenine tarih saat değerleri ekleme](/words/tr/net/programming-with-charts/date-time-values-to-axis/)
+- [.NET için Aspose.Words kullanarak Word'e sütun grafiği ekleme](/words/tr/net/working-with-charts/insert-column-chart/)

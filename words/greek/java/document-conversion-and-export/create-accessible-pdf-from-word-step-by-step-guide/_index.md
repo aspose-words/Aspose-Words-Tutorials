@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Δημιουργία προσβάσιμου PDF από αρχείο DOCX – convert Word to PDF, save
   docx as PDF, export docx to PDF, και μάθετε πώς να κάνετε το PDF accessible.
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

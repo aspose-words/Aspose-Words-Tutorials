@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: C# で Aspose.Words を使用して、プログラムで Word 文書を作成し、コンテンツ コントロールを追加し、docx として保存する方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,6 +236,6 @@ A: ドキュメントを保存して再度開いた後、`doc.GetChildNodes(Node
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for .NET を使用して Word ドキュメントにコンボ ボックス フォーム フィールドを追加する](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Aspose.Words for .NET を使用して Word ドキュメントにチェック ボックス フォーム フィールドを追加する](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Aspose.Words for .NET を使用して Word ドキュメントを作成する](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words for .NET を使用して Word ドキュメントにコンボ ボックス フォーム フィールドを追加する](/words/ja/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Aspose.Words for .NET を使用して Word ドキュメントにチェック ボックス フォーム フィールドを追加する](/words/ja/net/add-content-using-documentbuilder/insert-check-box/)
+- [Aspose.Words for .NET を使用して Word ドキュメントを作成する](/words/ja/net/add-content-using-document-builder/insert-paragraph/)

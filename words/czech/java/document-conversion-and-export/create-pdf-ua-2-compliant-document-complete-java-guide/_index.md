@@ -239,6 +239,6 @@ Všechny tyto postupy staví na základním vzoru, který jsme právě probrali:
 
 ## Co byste se měli naučit dál?
 
-- [Vytvořit přístupný PDF z Wordu – Převod na PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Jak uložit dokument jako pdf s Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
+- [Vytvořit přístupný PDF z Wordu – Převod na PDF/UA](/words/cs/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Jak uložit dokument jako pdf s Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/cs/java/document-converting/using-document-converting/)

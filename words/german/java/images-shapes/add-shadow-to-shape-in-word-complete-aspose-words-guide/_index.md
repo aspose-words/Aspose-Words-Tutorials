@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Fügen Sie einer Form in Word mit Aspose.Words einen Schatten hinzu. Erfahren
   Sie, wie Sie die Schattenfarbe in Word ändern, Versatz, Unschärfe und Transparenz
   mit nur wenigen Zeilen festlegen.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

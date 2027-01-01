@@ -179,6 +179,6 @@ Veel plezier met coderen, en deel gerust je eigen variaties in de reacties hiero
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Word‑document Java – Voeg rechthoek‑vorm toe met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Hoe PDF‑documenten te maken met Aspose.Words voor Java | Document Processing API](/words/english/java/)
+- [Maak Word‑document Java – Voeg rechthoek‑vorm toe met schaduweffect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hoe PDF‑documenten te maken met Aspose.Words voor Java | Document Processing API](/words/nl/java/)

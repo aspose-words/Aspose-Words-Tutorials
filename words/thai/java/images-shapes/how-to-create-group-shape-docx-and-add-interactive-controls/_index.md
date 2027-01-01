@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: เรียนรู้วิธีสร้างกลุ่มรูปร่างในไฟล์ docx, แทรกปุ่มคำสั่ง ActiveX, และโหลด
   Markdown ลงในเอกสาร Word พร้อมตัวอย่าง C# ที่สมบูรณ์.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -290,5 +290,5 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [สร้าง markdown จาก Word – คู่มือ C# ฉบับสมบูรณ์](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-shapes/add-group-shape/)
+- [สร้าง markdown จาก Word – คู่มือ C# ฉบับสมบูรณ์](/words/th/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

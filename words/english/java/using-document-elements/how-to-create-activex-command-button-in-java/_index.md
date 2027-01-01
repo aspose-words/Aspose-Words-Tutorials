@@ -224,6 +224,6 @@ Feel free to experiment with size, caption, and positioning to match your UI des
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Embedding OLE Objects and ActiveX Controls in Word Documents](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Embedding OLE Objects and ActiveX Controls in Word Documents](/words/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create rectangle shape in Word with Java – Full Guide](/words/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

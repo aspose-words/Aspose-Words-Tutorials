@@ -186,6 +186,6 @@ Sie wissen jetzt, wie Sie **Word als Markdown speichern** in Java, während Sie 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man LaTeX aus Word exportiert: DOCX zu Markdown konvertieren & als PDF speichern](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Word zu HTML konvertieren und Dokumente in HTML‑Seiten aufteilen mit Aspose.Words für Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
-- [HTML laden und als DOCX speichern mit Aspose.Words für Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Wie man LaTeX aus Word exportiert: DOCX zu Markdown konvertieren & als PDF speichern](/words/de/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Word zu HTML konvertieren und Dokumente in HTML‑Seiten aufteilen mit Aspose.Words für Java](/words/de/java/document-manipulation/splitting-documents-into-html-pages/)
+- [HTML laden und als DOCX speichern mit Aspose.Words für Java](/words/de/java/document-loading-and-saving/loading-and-saving-html-documents/)

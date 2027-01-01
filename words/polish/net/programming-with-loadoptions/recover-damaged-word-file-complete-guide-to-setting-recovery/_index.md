@@ -254,4 +254,4 @@ Właśnie omówiliśmy, jak **odzyskać uszkodzony plik Word** poprzez jawne **u
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [jak odzyskać docx – ustawić tryb odzyskiwania i otworzyć uszkodzone pliki Word](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [jak odzyskać docx – ustawić tryb odzyskiwania i otworzyć uszkodzone pliki Word](/words/pl/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

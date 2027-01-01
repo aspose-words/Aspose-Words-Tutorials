@@ -228,6 +228,6 @@ public class ShadowEffectDemo {
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程演示的技巧之上。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [创建 Word Document Java – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/english/java/)
-- [Aspose.Words Java：Word 文档处理综合指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [创建 Word Document Java – 添加带阴影效果的矩形形状](/words/zh/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/zh/java/)
+- [Aspose.Words Java：Word 文档处理综合指南](/words/zh/java/document-operations/aspose-words-java-master-word-processing/)

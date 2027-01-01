@@ -190,4 +190,4 @@ Känn dig fri att experimentera med andra språk, lägga till felhantering eller
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Word-dokument – Hur man tar bort innehåll](/words/english/net/remove-content/)
+- [Word-dokument – Hur man tar bort innehåll](/words/sv/net/remove-content/)

@@ -223,6 +223,6 @@ Teraz wiesz, jak **grupować kształty w Word** przy użyciu Javy, od **tworzeni
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Używanie kształtów dokumentu w Aspose.Words dla Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Tworzenie dokumentu Word w Java – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Tworzenie grupowego kształtu w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Używanie kształtów dokumentu w Aspose.Words dla Java](/words/pl/java/document-conversion-and-export/using-document-shapes/)
+- [Tworzenie dokumentu Word w Java – Dodaj prostokątny kształt z efektem cienia](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Tworzenie grupowego kształtu w dokumencie Word przy użyciu Aspose.Words dla .NET](/words/pl/net/working-with-shapes/add-group-shape/)

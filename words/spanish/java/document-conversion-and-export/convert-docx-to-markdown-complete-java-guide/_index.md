@@ -201,6 +201,6 @@ Desde aquí, experimenta con diferentes configuraciones de `MarkdownSaveOptions`
 
 ## Tutoriales relacionados
 
-- [Cómo exportar Markdown con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Cómo exportar LaTeX desde Word: Convertir DOCX a Markdown y guardar como PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Cómo exportar Markdown con Aspose.Words para Java](/words/es/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Cómo exportar LaTeX desde Word: Convertir DOCX a Markdown y guardar como PDF](/words/es/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/es/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

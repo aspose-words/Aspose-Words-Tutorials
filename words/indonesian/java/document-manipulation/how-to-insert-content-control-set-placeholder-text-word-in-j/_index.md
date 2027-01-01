@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Cara menyisipkan kontrol konten, mengatur teks placeholder di Word menggunakan
   Java dengan Aspose.Words. Ikuti panduan langkah demi langkah untuk menambahkan tag
   yang dapat diedit ke dokumen Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -182,6 +182,6 @@ Placeholder “Enter text here” muncul dalam warna abu‑abu muda. Mengklik di
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menambahkan content control dalam dokumen Word dengan Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Membuat dokumen Word kosong dan menyisipkan kontrol teks biasa](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [Cara Menyimpan File DOCX dengan Java – Panduan Menyisipkan Content Control](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Menambahkan content control dalam dokumen Word dengan Aspose.Words](/words/id/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Membuat dokumen Word kosong dan menyisipkan kontrol teks biasa](/words/id/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [Cara Menyimpan File DOCX dengan Java – Panduan Menyisipkan Content Control](/words/id/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

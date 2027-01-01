@@ -167,6 +167,6 @@ Buona programmazione!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [salva docx come pdf con Python – converti docx in pdf ed esporta forme](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [Converti docx in pdf – Guida completa per PDF accessibili](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [Converti DOCX in PDF – Genera PDF accessibile (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [salva docx come pdf con Python – converti docx in pdf ed esporta forme](/words/it/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [Converti docx in pdf – Guida completa per PDF accessibili](/words/it/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [Converti DOCX in PDF – Genera PDF accessibile (PDF/UA)](/words/it/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

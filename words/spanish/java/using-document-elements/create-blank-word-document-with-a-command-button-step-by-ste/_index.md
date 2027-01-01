@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Crear un documento de Word en blanco e insertar un botón de comando usando
   Aspose.Words. Aprende a establecer el tamaño del botón y añadir un botón clicable
   en C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -226,5 +226,5 @@ Ahora sabes cómo **crear documento Word en blanco**, **insertar botón de coman
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear forma de grupo en documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Crear documento Word con Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Crear forma de grupo en documento Word usando Aspose.Words para .NET](/words/es/net/working-with-shapes/add-group-shape/)
+- [Crear documento Word con Aspose.Words para .NET](/words/es/net/add-content-using-document-builder/insert-paragraph/)

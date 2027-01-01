@@ -179,6 +179,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधी विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।  
 
-- [Aspose.Words for Java के साथ दस्तावेज़ को pdf के रूप में सहेजने का तरीका](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)  
-- [DOCX से सुलभ PDF बनाना – पूर्ण गाइड](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)  
-- [Aspose.Words for Java का उपयोग करके Word को PDF में बदलने का तरीका](/words/english/java/document-converting/using-document-converting/)  
+- [Aspose.Words for Java के साथ दस्तावेज़ को pdf के रूप में सहेजने का तरीका](/words/hi/java/document-loading-and-saving/saving-documents-as-pdf/)  
+- [DOCX से सुलभ PDF बनाना – पूर्ण गाइड](/words/hi/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)  
+- [Aspose.Words for Java का उपयोग करके Word को PDF में बदलने का तरीका](/words/hi/java/document-converting/using-document-converting/)  

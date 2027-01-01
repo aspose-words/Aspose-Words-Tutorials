@@ -211,6 +211,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [تخصيص تسمية بيانات الرسم البياني](/words/english/net/programming-with-charts/chart-data-label/)
-- [تنسيق عدد تسميات البيانات في الرسم البياني](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [تسمية بيانات الرسم البياني](/words/german/net/programming-with-charts/chart-data-label/)
+- [تخصيص تسمية بيانات الرسم البياني](/words/ar/net/programming-with-charts/chart-data-label/)
+- [تنسيق عدد تسميات البيانات في الرسم البياني](/words/ar/net/programming-with-charts/format-number-of-data-label/)
+- [تسمية بيانات الرسم البياني](/words/ar/net/programming-with-charts/chart-data-label/)

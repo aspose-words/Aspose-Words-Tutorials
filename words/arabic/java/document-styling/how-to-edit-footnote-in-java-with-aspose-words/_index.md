@@ -207,6 +207,6 @@ public class FootnoteSeparatorDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [تعيين موضع الحاشية السفلية وملاحظة النهاية](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [كيفية تعيين LoadOptions في Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [تعيين موضع الحاشية السفلية وملاحظة النهاية](/words/ar/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/ar/java/document-manipulation/adding-content-using-documentbuilder/)
+- [كيفية تعيين LoadOptions في Aspose.Words for Java](/words/ar/java/document-loading-and-saving/using-load-options/)

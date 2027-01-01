@@ -208,6 +208,6 @@ doc.save(output_path, pdf_opts)
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные функции API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать PDF из Word – Полное руководство по Python с Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Учебник Word в PDF: Конвертировать DOCX в PDF с Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Сохранить Word как PDF с Aspose.Words – Пошаговое руководство на Java](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [Создать PDF из Word – Полное руководство по Python с Aspose.Words](/words/ru/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Учебник Word в PDF: Конвертировать DOCX в PDF с Aspose.Words](/words/ru/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Сохранить Word как PDF с Aspose.Words – Пошаговое руководство на Java](/words/ru/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

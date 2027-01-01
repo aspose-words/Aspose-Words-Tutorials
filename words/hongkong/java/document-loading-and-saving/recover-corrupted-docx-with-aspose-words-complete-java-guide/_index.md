@@ -237,6 +237,6 @@ A: 將邏輯包在迴圈中，重複使用同一個 `LoadOptions` 實例，並�
 
 以下教學涵蓋與本指南密切相關的主題，建立在本篇示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [復原損毀的 docx – 完整修復與處理文件指南](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [如何使用 Aspose.Words for Java 將文件儲存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [如何在 Java 中將 DOCX 轉換為 PNG – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [復原損毀的 docx – 完整修復與處理文件指南](/words/zh-hant/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [如何使用 Aspose.Words for Java 將文件儲存為 PDF](/words/zh-hant/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [如何在 Java 中將 DOCX 轉換為 PNG – Aspose.Words](/words/zh-hant/java/document-converting/converting-documents-images/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Μετατρέψτε docx σε markdown γρήγορα. Μάθετε πώς να αποθηκεύετε Word ως
   markdown, να εξάγετε εξισώσεις σε LaTeX και να διατηρείτε τη μορφοποίηση με Aspose.Words.
-draft: false
 keywords:
 - convert docx to markdown
 - save word as markdown

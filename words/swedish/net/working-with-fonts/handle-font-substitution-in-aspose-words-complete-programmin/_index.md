@@ -259,4 +259,4 @@ Har du ett knepigt teckensnittssubstitutions‑scenario du kämpar med? Lämna e
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man upptäcker teckensnitt i Aspose.Words – Hantera varningar & inställningar](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Hur man upptäcker teckensnitt i Aspose.Words – Hantera varningar & inställningar](/words/sv/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

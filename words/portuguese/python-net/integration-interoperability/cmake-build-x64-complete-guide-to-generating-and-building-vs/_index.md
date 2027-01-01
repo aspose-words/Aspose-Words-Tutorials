@@ -210,6 +210,6 @@ Sinta‑se à vontade para experimentar, quebrar coisas e então recompilar — 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Build Table](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Build Table With Style](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Build Table With Borders](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Build Table](/words/pt/net/add-content-using-documentbuilder/build-table/)
+- [Build Table With Style](/words/pt/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Build Table With Borders](/words/pt/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

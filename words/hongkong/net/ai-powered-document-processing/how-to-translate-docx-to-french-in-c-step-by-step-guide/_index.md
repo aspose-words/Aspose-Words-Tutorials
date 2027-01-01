@@ -231,6 +231,6 @@ GroupDocs.Translation 會出於安全考量移除巨集。若需保留巨集，�
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [如何將 DOCX 翻譯成法文並自動化文件翻譯](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [建立空白 Word 文件並翻譯成法文](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [如何在 C# 中使用 AI 翻譯 docx 成法文](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [如何將 DOCX 翻譯成法文並自動化文件翻譯](/words/zh-hant/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [建立空白 Word 文件並翻譯成法文](/words/zh-hant/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [如何在 C# 中使用 AI 翻譯 docx 成法文](/words/zh-hant/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

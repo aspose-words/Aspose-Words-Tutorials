@@ -222,6 +222,6 @@ public class BatchExport {
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [แปลง Docx เป็น Txt](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – แปลง DOCX เป็น PDF ด้วย Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [แปลง Docx เป็น Txt](/words/th/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – แปลง DOCX เป็น PDF ด้วย Java](/words/th/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/th/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

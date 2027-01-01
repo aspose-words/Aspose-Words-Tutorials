@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 전체 C# 예제를 통해 ActiveX 컨트롤을 생성하고, 버튼 크기를 설정하며, Word에 버튼을 추가하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -250,6 +250,6 @@ for (int i = 0; i < 3; i++)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 전체 작업 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방법을 탐색하는 데 도움이 됩니다.
 
-- [.NET에서 플로팅 이미지가 포함된 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Aspose.Words를 사용하여 머리글 및 바닥글이 있는 Word 문서 만들기](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Word에서 접근성 PDF 만들기 – 완전 가이드](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [.NET에서 플로팅 이미지가 포함된 Word 문서 만들기](/words/ko/net/add-content-using-document-builder/insert-floating-image/)
+- [Aspose.Words를 사용하여 머리글 및 바닥글이 있는 Word 문서 만들기](/words/ko/net/header-footer-formatting/create-header-footer/)
+- [Word에서 접근성 PDF 만들기 – 완전 가이드](/words/ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

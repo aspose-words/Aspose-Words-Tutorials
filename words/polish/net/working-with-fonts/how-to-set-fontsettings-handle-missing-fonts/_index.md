@@ -200,4 +200,4 @@ Masz pytania o przypadki brzegowe, np. obsługę skryptów od prawej do lewej lu
 
 ## What Should You Learn Next?
 
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/pl/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

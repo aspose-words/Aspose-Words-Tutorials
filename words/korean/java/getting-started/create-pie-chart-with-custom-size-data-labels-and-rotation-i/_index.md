@@ -237,6 +237,6 @@ chart.setFirstSliceAngle(45);
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 포함하여 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [how to insert pie chart in Word – add data label percent](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [how to insert pie chart in Word – add data label percent](/words/ko/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/ko/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/ko/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

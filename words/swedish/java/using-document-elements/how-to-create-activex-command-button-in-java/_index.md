@@ -222,6 +222,6 @@ Känn dig fri att experimentera med storlek, rubrik och positionering för att m
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Bädda in OLE‑objekt och ActiveX‑kontroller i Word‑dokument](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Skapa rektangel‑form i Word med Java – Fullständig guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Bädda in OLE‑objekt och ActiveX‑kontroller i Word‑dokument](/words/sv/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Skapa rektangel‑form i Word med Java – Fullständig guide](/words/sv/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

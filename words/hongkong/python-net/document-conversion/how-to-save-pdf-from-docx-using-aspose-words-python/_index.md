@@ -207,6 +207,6 @@ python convert_docx_to_pdf.py
 
 以下教學與本指南示範的技術密切相關，能進一步擴充您的能力。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – 在 Java 中將 DOCX 轉換為 PDF](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [如何使用 Aspose.Words for Java 載入 HTML 並儲存為 DOCX](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/zh-hant/java/document-converting/using-document-converting/)
+- [aspose word to pdf – 在 Java 中將 DOCX 轉換為 PDF](/words/zh-hant/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [如何使用 Aspose.Words for Java 載入 HTML 並儲存為 DOCX](/words/zh-hant/java/document-loading-and-saving/loading-and-saving-html-documents/)

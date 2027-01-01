@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Jak uložit DOCX jako TXT pomocí Aspose.Words – naučte se převádět docx
   na txt, exportovat matematiku do LaTeXu a zachovat formátování během několika sekund.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

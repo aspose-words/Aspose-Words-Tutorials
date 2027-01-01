@@ -208,6 +208,6 @@ Vous savez maintenant comment **activer le mode de récupération** dans Aspose.
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Récupérer un DOCX corrompu – Guide complet pour activer le mode de récupération et obtenir la page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Récupérer un DOCX corrompu – Ouvrir et charger le document Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [récupérer un docx endommagé avec Aspose.Words – définir le mode de récupération et les options de chargement](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Récupérer un DOCX corrompu – Guide complet pour activer le mode de récupération et obtenir la page](/words/fr/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Récupérer un DOCX corrompu – Ouvrir et charger le document Word](/words/fr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [récupérer un docx endommagé avec Aspose.Words – définir le mode de récupération et les options de chargement](/words/fr/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

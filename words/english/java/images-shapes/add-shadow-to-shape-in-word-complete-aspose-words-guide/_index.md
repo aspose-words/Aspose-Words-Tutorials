@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Add shadow to shape in Word using Aspose.Words. Learn how to change shadow
   color in Word, set offsets, blur and opacity in just a few lines.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

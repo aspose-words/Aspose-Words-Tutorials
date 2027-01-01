@@ -255,5 +255,5 @@ Chúng tôi đã bao phủ **
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách triển khai bình luận và trả lời trong tài liệu Word bằng Aspose.Words cho Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
-- [Cách quản lý biến tài liệu với Aspose.Words trong Python: Hướng dẫn đầy đủ](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Cách triển khai bình luận và trả lời trong tài liệu Word bằng Aspose.Words cho Python](/words/vi/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Cách quản lý biến tài liệu với Aspose.Words trong Python: Hướng dẫn đầy đủ](/words/vi/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

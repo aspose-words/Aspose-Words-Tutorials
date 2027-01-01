@@ -239,6 +239,6 @@ Bạn có thể thoải mái thử nghiệm màu sắc, chú giải và hiệu �
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [cách chèn biểu đồ tròn trong Word – thêm nhãn dữ liệu phần trăm](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Cách tách lát cắt biểu đồ tròn trong Java – hướng dẫn biểu đồ Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Chèn biểu đồ tròn trong Java – Tách, Xoay & Đánh dấu các lát cắt](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [cách chèn biểu đồ tròn trong Word – thêm nhãn dữ liệu phần trăm](/words/vi/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Cách tách lát cắt biểu đồ tròn trong Java – hướng dẫn biểu đồ Aspose.Words](/words/vi/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Chèn biểu đồ tròn trong Java – Tách, Xoay & Đánh dấu các lát cắt](/words/vi/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

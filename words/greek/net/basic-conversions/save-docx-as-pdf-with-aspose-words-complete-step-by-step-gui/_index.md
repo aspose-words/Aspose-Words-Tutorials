@@ -253,5 +253,5 @@ public void ConvertDocxToPdf_ShouldCreateValidPdf()
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [αποθήκευση docx ως pdf με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [αποθήκευση docx ως pdf με Aspose.Words – Πλήρης Οδηγός C#](/words/el/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης Οδηγός C#](/words/el/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

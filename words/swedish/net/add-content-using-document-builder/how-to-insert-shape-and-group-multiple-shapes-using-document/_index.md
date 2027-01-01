@@ -209,6 +209,6 @@ Känn dig fri att experimentera med olika formtyper, färger och grupptransforma
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Infoga former i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Hur man skapar och infogar ellips‑ och rektangelformer i en gruppform i ett Word-dokument med Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Hur man grupperar former i ett Word-dokument med Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
+- [Infoga former i Word-dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/insert-shape/)
+- Hur man skapar och infogar ellips‑ och rektangelformer i en gruppform i ett Word-dokument med Aspose.Words
+- [Hur man grupperar former i ett Word-dokument med Aspose.Words](/words/sv/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

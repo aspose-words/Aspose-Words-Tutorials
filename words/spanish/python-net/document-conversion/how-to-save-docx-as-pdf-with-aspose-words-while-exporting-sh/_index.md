@@ -193,6 +193,6 @@ A continuación, explore temas relacionados como **adding watermarks to PDFs**, 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo guardar docx como pdf con Aspose.Words en Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [Guardar Word como PDF en C# – Guía completa para Convertir DOCX a PDF con exportación de formas](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Guardar docx como pdf y detectar fuentes faltantes usando Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [Cómo guardar docx como pdf con Aspose.Words en Python](/words/es/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [Guardar Word como PDF en C# – Guía completa para Convertir DOCX a PDF con exportación de formas](/words/es/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Guardar docx como pdf y detectar fuentes faltantes usando Aspose.Words](/words/es/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

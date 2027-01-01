@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: DOCX फ़ाइल से सुलभ PDF जल्दी बनाएं। docx to pdf रूपांतरण, export word
   to pdf, और PDF/UA‑1 अनुपालन के साथ दस्तावेज़ को PDF के रूप में सहेजना सीखें।
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

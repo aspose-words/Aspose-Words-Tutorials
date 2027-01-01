@@ -180,6 +180,6 @@ public class DoughnutAndPieDemo {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在此基础上进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [如何在 Word 文档中使用 Java 创建环形图](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [在 Java 中编辑环形图后保存 Word 文档](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [在 Java 中插入饼图 – 爆炸、旋转与突出切片](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [如何在 Word 文档中使用 Java 创建环形图](/words/zh/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [在 Java 中编辑环形图后保存 Word 文档](/words/zh/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [在 Java 中插入饼图 – 爆炸、旋转与突出切片](/words/zh/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

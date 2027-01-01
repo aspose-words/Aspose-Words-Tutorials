@@ -209,6 +209,6 @@ Hãy tự do thử nghiệm với các loại hình dạng, màu sắc và biế
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chèn các hình dạng trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Cách tạo và chèn các hình ellipse và hình chữ nhật vào trong một nhóm hình trong tài liệu Word bằng Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Cách nhóm các hình dạng trong tài liệu Word bằng Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
+- [Chèn các hình dạng trong tài liệu Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-shapes/insert-shape/)
+- Cách tạo và chèn các hình ellipse và hình chữ nhật vào trong một nhóm hình trong tài liệu Word bằng Aspose.Words
+- [Cách nhóm các hình dạng trong tài liệu Word bằng Aspose.Words](/words/vi/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

@@ -232,6 +232,6 @@ GroupDocs.Translation はセキュリティ上の理由でマクロを除去し�
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [DOCX をフランス語に翻訳し、ドキュメント翻訳を自動化する方法](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [空白の Word ドキュメントを作成し、フランス語に翻訳する](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [C# で AI を使用して docx をフランス語に翻訳する方法](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [DOCX をフランス語に翻訳し、ドキュメント翻訳を自動化する方法](/words/ja/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [空白の Word ドキュメントを作成し、フランス語に翻訳する](/words/ja/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [C# で AI を使用して docx をフランス語に翻訳する方法](/words/ja/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

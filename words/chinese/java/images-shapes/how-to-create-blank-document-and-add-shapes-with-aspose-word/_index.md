@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: 使用 Aspose.Words 在 C# 中创建空白文档并插入矩形、椭圆以及对多个形状进行分组。了解如何插入形状以及如何创建分组。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -176,6 +176,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方法。
 
-- [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
-- [使用 Aspose.Words for .NET 在 Word 文档中插入形状](/words/english/net/working-with-shapes/insert-shape/)
-- [使用 Aspose.Words 创建空白 Word 文档 – 步骤指南](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/zh/net/working-with-shapes/add-group-shape/)
+- [使用 Aspose.Words for .NET 在 Word 文档中插入形状](/words/zh/net/working-with-shapes/insert-shape/)
+- [使用 Aspose.Words 创建空白 Word 文档 – 步骤指南](/words/zh/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

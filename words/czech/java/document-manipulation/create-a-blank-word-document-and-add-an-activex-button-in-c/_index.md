@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Vytvořte prázdný dokument Word pomocí C# a naučte se, jak vložit ActiveX
   ovládací prvky, včetně tlačítka, pomocí Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,5 +212,5 @@ Odtud můžete zkoumat přidávání dalších typů ovládacích prvků, propoj
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přidat ActiveX tlačítko do dokumentu Word pomocí Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Vytvořit dokument Word s ActiveX tlačítkem – průvodce pro C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Jak přidat ActiveX tlačítko do dokumentu Word pomocí Aspose.Words](/words/cs/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [Vytvořit dokument Word s ActiveX tlačítkem – průvodce pro C#](/words/cs/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

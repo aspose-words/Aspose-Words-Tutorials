@@ -229,5 +229,5 @@ Document protectedDoc = new Document("protected.docx", loadOptions);
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง.
 
-- [วิธีตั้งค่า LoadOptions ใน Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [การใช้ Document Options และ Settings ใน Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [วิธีตั้งค่า LoadOptions ใน Aspose.Words for Java](/words/th/java/document-loading-and-saving/using-load-options/)
+- [การใช้ Document Options และ Settings ใน Aspose.Words for Java](/words/th/java/document-manipulation/using-document-options-and-settings/)

@@ -177,6 +177,6 @@ doc.save("YOUR_DIRECTORY/accessible.pdf", pdf_opts)
 
 以下教學與本指南的技術緊密相關，能進一步深化你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索不同的實作方式。
 
-- [使用 Aspose.Words for Python 優化 PDF 書籤](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [建立可存取的 PDF – PDF/UA 相容性逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [從 Word 建立可存取的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [使用 Aspose.Words for Python 優化 PDF 書籤](/words/zh-hant/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [建立可存取的 PDF – PDF/UA 相容性逐步指南](/words/zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [從 Word 建立可存取的 PDF – 完整指南](/words/zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

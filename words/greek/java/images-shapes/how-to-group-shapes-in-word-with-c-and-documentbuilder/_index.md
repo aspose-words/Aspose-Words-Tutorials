@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Μάθετε πώς να ομαδοποιείτε σχήματα στο Word χρησιμοποιώντας C#. Αυτός
   ο οδηγός δείχνει πώς να εισάγετε σχήμα ορθογωνίου, να ομαδοποιήσετε πολλαπλά σχήματα
   και να δημιουργήσετε ένα κενό αρχείο Word προγραμματιστικά.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -284,5 +284,5 @@ static Document CreateBlankWordFile()
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Εισαγωγή Σχημάτων σε έγγραφα Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Δημιουργία Group Shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words for .NET](/words/el/net/working-with-shapes/add-group-shape/)
+- [Εισαγωγή Σχημάτων σε έγγραφα Word χρησιμοποιώντας Aspose.Words for .NET](/words/el/net/working-with-shapes/insert-shape/)

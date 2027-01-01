@@ -250,6 +250,6 @@ All operations completed successfully.
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Aspose.Words로 docx 파일의 자리표시자를 교체하는 방법](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [C#에서 메일 병합 및 DOCX를 PDF로 변환하는 방법 – 완전한 Aspose 가이드](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Aspose.Words for Java를 사용하여 여러 DOCX 파일 병합하는 방법](/words/english/java/document-merging/using-document-merging/)
+- [Aspose.Words로 docx 파일의 자리표시자를 교체하는 방법](/words/ko/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [C#에서 메일 병합 및 DOCX를 PDF로 변환하는 방법 – 완전한 Aspose 가이드](/words/ko/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Aspose.Words for Java를 사용하여 여러 DOCX 파일 병합하는 방법](/words/ko/java/document-merging/using-document-merging/)

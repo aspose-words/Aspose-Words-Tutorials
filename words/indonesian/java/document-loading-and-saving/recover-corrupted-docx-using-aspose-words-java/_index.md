@@ -178,6 +178,6 @@ Punya pertanyaan atau file rumit yang masih tidak dapat dibuka? Tinggalkan komen
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Memulihkan docx yang rusak – Panduan Lengkap untuk Memperbaiki dan Memproses Dokumen](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Cara Mengonversi DOCX ke PNG di Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Memulihkan docx yang rusak – Panduan Lengkap untuk Memperbaiki dan Memproses Dokumen](/words/id/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cara Mengonversi DOCX ke PNG di Java – Aspose.Words](/words/id/java/document-converting/converting-documents-images/)

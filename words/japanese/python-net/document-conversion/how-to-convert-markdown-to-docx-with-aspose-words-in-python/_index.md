@@ -229,5 +229,5 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Mastering Aspose.Words for Python: Formatting Markdown Tables and Lists](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
+- [Convert Docx File To Markdown](/words/ja/net/basic-conversions/docx-to-markdown/)
+- [Mastering Aspose.Words for Python: Formatting Markdown Tables and Lists](/words/ja/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)

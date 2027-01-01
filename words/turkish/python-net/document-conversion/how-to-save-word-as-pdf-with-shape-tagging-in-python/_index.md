@@ -207,6 +207,6 @@ Betikle oynayın, isteğe bağlı ayarları deneyin ve belge‑işleme hattını
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Word'ü PDF Olarak Kaydet – Şekilleri Satır İçi Dönüştür Aspose.Words ile](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-- [Aspose.Words for Python ile Word'ü PDF Olarak Kaydetme](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
-- [Aspose.Words kullanarak Python’da DOCX’i PDF’e Dönüştürme](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Word'ü PDF Olarak Kaydet – Şekilleri Satır İçi Dönüştür Aspose.Words ile](/words/tr/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
+- [Aspose.Words for Python ile Word'ü PDF Olarak Kaydetme](/words/tr/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
+- [Aspose.Words kullanarak Python’da DOCX’i PDF’e Dönüştürme](/words/tr/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)

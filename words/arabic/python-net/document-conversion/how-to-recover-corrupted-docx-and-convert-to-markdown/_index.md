@@ -170,6 +170,6 @@ doc.save("YOUR_DIRECTORY/sample_modified.docx")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استعادة ملفات docx التالفة باستخدام Aspose.Words for Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
-- [كيفية تحويل DOCX إلى PDF في Python باستخدام Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [كيفية حفظ Word كـ PDF وتحويل DOCX إلى Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [كيفية استعادة ملفات docx التالفة باستخدام Aspose.Words for Python](/words/ar/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
+- [كيفية تحويل DOCX إلى PDF في Python باستخدام Aspose.Words](/words/ar/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [كيفية حفظ Word كـ PDF وتحويل DOCX إلى Markdown](/words/ar/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

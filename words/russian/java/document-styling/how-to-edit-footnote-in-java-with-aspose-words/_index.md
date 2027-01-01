@@ -211,6 +211,6 @@ public class FootnoteSeparatorDemo {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Установить позицию сноски и концевой сноски](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words для Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Как задать LoadOptions в Aspose.Words для Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Установить позицию сноски и концевой сноски](/words/ru/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words для Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Как задать LoadOptions в Aspose.Words для Java](/words/ru/java/document-loading-and-saving/using-load-options/)

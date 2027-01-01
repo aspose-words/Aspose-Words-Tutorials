@@ -215,6 +215,6 @@ Als de knop niet wordt weergegeven, controleer dan of de beveiligingsinstellinge
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Groepvorm in Word-document met Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Maak Word-document met kop‑ en voettekst met Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Voeg inline‑afbeelding in Word-document in met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Maak Groepvorm in Word-document met Aspose.Words for .NET](/words/nl/net/working-with-shapes/add-group-shape/)
+- [Maak Word-document met kop‑ en voettekst met Aspose.Words](/words/nl/net/header-footer-formatting/create-header-footer/)
+- [Voeg inline‑afbeelding in Word-document in met Aspose.Words](/words/nl/net/add-content-using-document-builder/insert-inline-image/)

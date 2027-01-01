@@ -199,4 +199,4 @@ for filename in os.listdir(input_folder):
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как экспортировать LaTeX из Word – Конвертировать Word в TXT](/words/english/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)
+- [Как экспортировать LaTeX из Word – Конвертировать Word в TXT](/words/ru/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)

@@ -197,5 +197,5 @@ Another paragraph without equations.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل docx إلى txt – دليل كامل لحفظ Word كنص عادي](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [حفظ docx كـ txt – تصدير معادلات Word إلى LaTeX باستخدام C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [تحويل docx إلى txt – دليل كامل لحفظ Word كنص عادي](/words/ar/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [حفظ docx كـ txt – تصدير معادلات Word إلى LaTeX باستخدام C#](/words/ar/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: 在 Java 中使用逐步程式碼建立可存取的 PDF。學習如何為 PDF 加上可存取標籤，並使用 PdfSaveOptions 啟用 PDF
   標籤功能。
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility
@@ -221,6 +221,6 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## 相關教學
 
-- [從 Word 建立可存取 PDF – 轉換為 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [從 DOCX 建立可存取 PDF – 完整指南](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [如何使用 Aspose.Words for Java 將文件另存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [從 Word 建立可存取 PDF – 轉換為 PDF/UA](/words/zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [從 DOCX 建立可存取 PDF – 完整指南](/words/zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [如何使用 Aspose.Words for Java 將文件另存為 PDF](/words/zh-hant/java/document-loading-and-saving/saving-documents-as-pdf/)

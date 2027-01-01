@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Aspose.Words를 사용하여 빈 Word 문서를 만들고, 사각형 도형을 추가한 뒤, Word에서 해당 도형을 숨깁니다.
   .NET 개발자를 위한 단계별 코드.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -189,6 +189,6 @@ You now know how to **create a blank Word document**, **add a rectangle shape**,
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Word 문서 만들기 – 사각형 도형 및 그림자 추가 방법](/words/english/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
-- [Aspose.Words for .NET을 사용한 Word 문서에서 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
-- [숨겨진 타원 도형이 있는 빈 Word 문서 만들기 – 전체 C# 가이드](/words/english/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)
+- [Word 문서 만들기 – 사각형 도형 및 그림자 추가 방법](/words/ko/net/programming-with-shapes/create-word-document-how-to-add-rectangle-shape-and-shadow/)
+- [Aspose.Words for .NET을 사용한 Word 문서에서 그룹 도형 만들기](/words/ko/net/working-with-shapes/add-group-shape/)
+- [숨겨진 타원 도형이 있는 빈 Word 문서 만들기 – 전체 C# 가이드](/words/ko/net/programming-with-shapes/create-a-blank-word-document-with-a-hidden-ellipse-shape-ful/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Insira um gráfico de pizza em um documento Word usando Aspose.Words.
   Aprenda a adicionar o gráfico, destacar fatias e exibir porcentagens em apenas alguns
   passos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,6 +221,6 @@ Feliz codificação, e que seus documentos sejam sempre tão claros quanto uma p
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Inserir Gráfico de Colunas no Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Inserir Gráfico de Área em Documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Criar Gráfico de Dispersão no Word Usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Inserir Gráfico de Colunas no Word Usando Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-column-chart/)
+- [Inserir Gráfico de Área em Documento Word | Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-area-chart/)
+- [Criar Gráfico de Dispersão no Word Usando Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-scatter-chart/)

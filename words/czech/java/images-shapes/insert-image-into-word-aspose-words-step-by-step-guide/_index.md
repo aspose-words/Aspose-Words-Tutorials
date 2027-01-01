@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Vložte obrázek do Wordu pomocí Aspose.Words a naučte se, jak skrýt obrázek
   v dokumentu. Kompletní Java příklad s podrobným krok za krokem vysvětlením.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Níže je kompletní, samostatná třída Java, kterou můžete zkopírovat a vl
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Vložení inline obrázku do dokumentu Word](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Vložení plovoucího obrázku do dokumentu Word](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Vkládání tvarů do dokumentů Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Vložení inline obrázku do dokumentu Word](/words/cs/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Vložení plovoucího obrázku do dokumentu Word](/words/cs/net/add-content-using-document-builder/insert-floating-image/)
+- [Vkládání tvarů do dokumentů Word pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/insert-shape/)

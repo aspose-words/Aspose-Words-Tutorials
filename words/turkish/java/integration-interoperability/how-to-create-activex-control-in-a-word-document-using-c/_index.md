@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: ActiveX denetimi oluşturmayı, düğme boyutunu ayarlamayı ve tam bir C#
   örneğiyle düğmeyi Word'e eklemeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -252,6 +252,6 @@ Farklı boyutlarla denemeler yapmaktan çekinmeyin
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [.NET'te Yüzen Görsel ile Word Belgesi Oluşturma](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Aspose.Words Kullanarak Başlık ve Altbilgi ile Word Belgesi Oluşturma](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Word'den Erişilebilir PDF Oluşturma – Tam Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [.NET'te Yüzen Görsel ile Word Belgesi Oluşturma](/words/tr/net/add-content-using-document-builder/insert-floating-image/)
+- [Aspose.Words Kullanarak Başlık ve Altbilgi ile Word Belgesi Oluşturma](/words/tr/net/header-footer-formatting/create-header-footer/)
+- [Word'den Erişilebilir PDF Oluşturma – Tam Kılavuz](/words/tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

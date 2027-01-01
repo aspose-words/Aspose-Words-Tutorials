@@ -145,6 +145,6 @@ Dále prozkoumejte související témata, jako je **vazba obsahových ovládací
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Přidání obsahu pomocí Document Builder v Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/)
-- [Přidání rozbalovacího seznamu (Combo Box) do formulářového pole v dokumentu Word s Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Přidání zaškrtávacího políčka (Check Box) do formulářového pole v dokumentu Word s Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Přidání obsahu pomocí Document Builder v Aspose.Words pro .NET](/words/cs/net/add-content-using-document-builder/)
+- [Přidání rozbalovacího seznamu (Combo Box) do formulářového pole v dokumentu Word s Aspose.Words pro .NET](/words/cs/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Přidání zaškrtávacího políčka (Check Box) do formulářového pole v dokumentu Word s Aspose.Words pro .NET](/words/cs/net/add-content-using-documentbuilder/insert-check-box/)

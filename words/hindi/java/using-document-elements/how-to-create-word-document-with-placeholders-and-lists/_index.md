@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Words का उपयोग करके C# में वर्ड दस्तावेज़ बनाना, प्लेसहोल्डर टेक्स्ट
   सेट करना, सूची आइटम जोड़ना, और समृद्ध वर्ड ऑटोमेशन के लिए SDT कंट्रोल्स का उपयोग
   करना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,6 +221,6 @@ namespace WordSdtDemo
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दर्शाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [Aspose.Words for .NET के साथ Word डॉक्यूमेंट बनाएं](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words का उपयोग करके हेडर और फुटर के साथ Word डॉक्यूमेंट बनाएं](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Aspose.Words for .NET का उपयोग करके Word डॉक्यूमेंट में स्टाइल्ड टेबल बनाएं](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Aspose.Words for .NET के साथ Word डॉक्यूमेंट बनाएं](/words/hi/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words का उपयोग करके हेडर और फुटर के साथ Word डॉक्यूमेंट बनाएं](/words/hi/net/header-footer-formatting/create-header-footer/)
+- [Aspose.Words for .NET का उपयोग करके Word डॉक्यूमेंट में स्टाइल्ड टेबल बनाएं](/words/hi/net/working-with-table-styles-and-formatting/create-table-style/)

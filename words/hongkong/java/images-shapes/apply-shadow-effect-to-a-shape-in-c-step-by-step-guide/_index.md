@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: 在 C# 中使用 Aspose.Words 為形狀套用陰影效果。快速學習如何為形狀添加陰影、調整陰影透明度以及設定陰影顏色。
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

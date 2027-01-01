@@ -205,6 +205,6 @@ Ahora sabes cómo **convertir docx a markdown** usando Aspose.Words para Python,
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to export markdown from a Word document with Aspose.Words](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
-- [How to save docx as markdown with LaTeX using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [How to convert markdown to docx with Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+- [How to export markdown from a Word document with Aspose.Words](/words/es/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
+- [How to save docx as markdown with LaTeX using Aspose.Words](/words/es/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [How to convert markdown to docx with Aspose.Words in Python](/words/es/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)

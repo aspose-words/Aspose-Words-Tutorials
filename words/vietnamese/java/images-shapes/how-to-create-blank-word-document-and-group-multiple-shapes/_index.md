@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Tạo một tài liệu Word trống trong C# và học cách chèn một nhóm hình dạng,
   sau đó thêm một hình chữ nhật vào nhóm. Hướng dẫn này trình bày cách nhóm nhiều
   hình dạng từng bước một.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -152,5 +152,5 @@ Hãy tự do điều chỉnh mã cho nhu cầu báo cáo hoặc tạo sơ đồ 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to create blank Word document and group shapes in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [How to group shapes in Word and add shapes to Word document](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [How to create blank Word document and group shapes in C#](/words/vi/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [How to group shapes in Word and add shapes to Word document](/words/vi/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

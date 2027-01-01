@@ -206,6 +206,6 @@ Du har nu ett komplett, produktionsklart skript som **save word as pdf** med Asp
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa PDF från Word – Komplett Python‑guide med Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Word till PDF‑handledning: Konvertera DOCX till PDF med Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Spara Word som PDF med Aspose.Words – Steg‑för‑steg Java‑guide](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [Skapa PDF från Word – Komplett Python‑guide med Aspose.Words](/words/sv/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Word till PDF‑handledning: Konvertera DOCX till PDF med Aspose.Words](/words/sv/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Spara Word som PDF med Aspose.Words – Steg‑för‑steg Java‑guide](/words/sv/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

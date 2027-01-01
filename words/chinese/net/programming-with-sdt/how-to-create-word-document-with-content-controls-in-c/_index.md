@@ -231,6 +231,6 @@ class Program
 
 以下教程与本指南紧密相关，涵盖了进一步的 API 功能和替代实现方式，每篇都提供完整的可运行代码示例和逐步说明，帮助您在项目中熟练运用。
 
-- [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [使用 Aspose.Words 创建带表格的 Word 文档](/words/english/net/add-content-using-document-builder/build-table/)
-- [使用 Aspose.Words 创建带页眉页脚的 Word 文档](/words/english/net/header-footer-formatting/create-header-footer/)
+- [使用 Aspose.Words for .NET 创建 Word 文档](/words/zh/net/add-content-using-document-builder/insert-paragraph/)
+- [使用 Aspose.Words 创建带表格的 Word 文档](/words/zh/net/add-content-using-document-builder/build-table/)
+- [使用 Aspose.Words 创建带页眉页脚的 Word 文档](/words/zh/net/header-footer-formatting/create-header-footer/)

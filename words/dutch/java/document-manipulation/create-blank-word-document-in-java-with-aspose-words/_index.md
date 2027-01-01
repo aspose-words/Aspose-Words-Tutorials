@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Maak een leeg Word‑document met Aspose.Words voor Java – leer placeholder‑tekst
   in te stellen, een platte‑tekstbesturing toe te voegen en het document op te slaan
   als docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -181,5 +181,5 @@ Het document is verder leeg, wat bevestigt dat je succesvol **create blank word 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word-document maken in Java – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Hoe een platte‑tekst‑bestand te maken met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Word-document maken in Java – Rechthoekvorm toevoegen met schaduweffect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hoe een platte‑tekst‑bestand te maken met Aspose.Words for Java](/words/nl/java/document-loading-and-saving/saving-documents-as-text-files/)

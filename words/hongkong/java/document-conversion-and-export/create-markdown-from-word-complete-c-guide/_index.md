@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: 在 C# 中快速將 Word 轉換為 Markdown – 了解如何將 docx 轉換為 Markdown，包括公式，並提供逐步程式碼與最佳實踐。
-draft: false
 keywords:
 - create markdown from word
 - convert docx to markdown

@@ -229,6 +229,6 @@ Rendered HTML snippet:
 
 以下教學與本指南示範的技巧緊密相關，並提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [如何在 Java 中使用自訂匯入選項載入 markdown 文件](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [如何在 Java 中使用 Aspose.Words 讀取並載入 Markdown 檔案](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [如何在 Java 中載入 Markdown – 完整指南](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [如何在 Java 中使用自訂匯入選項載入 markdown 文件](/words/zh-hant/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [如何在 Java 中使用 Aspose.Words 讀取並載入 Markdown 檔案](/words/zh-hant/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [如何在 Java 中載入 Markdown – 完整指南](/words/zh-hant/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

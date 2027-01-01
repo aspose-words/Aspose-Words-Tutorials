@@ -220,6 +220,6 @@ Düğmenin boyutu, konumu ve başlığıyla UI tasarımınıza uygun şekilde de
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Word Belgesinde VBA Projesi Oluşturma](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Yeni Word Belgesi Oluşturma](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Word Belgesinde VBA Projesi Oluşturma](/words/tr/net/working-with-vba-macros/create-vba-project/)
+- [Yeni Word Belgesi Oluşturma](/words/tr/net/add-content-using-documentbuilder/create-new-document/)

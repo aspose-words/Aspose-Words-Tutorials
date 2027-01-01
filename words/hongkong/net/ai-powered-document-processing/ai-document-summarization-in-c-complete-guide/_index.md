@@ -244,6 +244,6 @@ namespace DocumentSummarizerDemo
 
 以下教學涵蓋與本指南緊密相關的主題，延伸所示技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [在 Word 文件中取得範圍文字](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [將文件另存為 TXT – 完整 C# 教學：將 DOCX 轉換為純文字](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [在 Word 文件中以編碼載入](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [在 Word 文件中取得範圍文字](/words/zh-hant/net/programming-with-ranges/ranges-get-text/)
+- [將文件另存為 TXT – 完整 C# 教學：將 DOCX 轉換為純文字](/words/zh-hant/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [在 Word 文件中以編碼載入](/words/zh-hant/net/programming-with-loadoptions/load-with-encoding/)

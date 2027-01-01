@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: สร้างเอกสาร Word ว่างใน C# และเรียนรู้วิธีแทรกกลุ่มรูปทรง จากนั้นเพิ่มรูปสี่เหลี่ยมลงในกลุ่ม
   คู่มือนี้ครอบคลุมการจัดกลุ่มหลายรูปทรงแบบขั้นตอน‑โดย‑ขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -151,5 +151,5 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
 
-- [วิธีสร้างเอกสาร Word ว่างและจัดกลุ่มรูปทรงใน C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [วิธีจัดกลุ่มรูปทรงใน Word และเพิ่มรูปทรงลงในเอกสาร Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [วิธีสร้างเอกสาร Word ว่างและจัดกลุ่มรูปทรงใน C#](/words/th/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [วิธีจัดกลุ่มรูปทรงใน Word และเพิ่มรูปทรงลงในเอกสาร Word](/words/th/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

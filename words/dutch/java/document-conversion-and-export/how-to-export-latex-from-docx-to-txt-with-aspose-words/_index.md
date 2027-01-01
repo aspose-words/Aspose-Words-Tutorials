@@ -222,6 +222,6 @@ Heb je meer vragen? Laat gerust een reactie achter of open een issue op de Aspos
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een platte‑tekstbestand maken met Aspose.Words voor Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Docx naar markdown converteren – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Hoe LaTeX exporteren vanuit Word: Docx naar Markdown & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Hoe een platte‑tekstbestand maken met Aspose.Words voor Java](/words/nl/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Docx naar markdown converteren – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/nl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hoe LaTeX exporteren vanuit Word: Docx naar Markdown & opslaan als PDF](/words/nl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

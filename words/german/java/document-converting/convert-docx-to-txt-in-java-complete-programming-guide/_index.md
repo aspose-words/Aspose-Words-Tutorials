@@ -252,5 +252,5 @@ Viel Spaß beim Programmieren!
 
 ## Was Sie als Nächstes lernen sollten?
 
-- [Wie man eine reine Textdatei mit Aspose.Words für Java erstellt](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Wie man DOCX in PNG mit Java konvertiert – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Wie man eine reine Textdatei mit Aspose.Words für Java erstellt](/words/de/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Wie man DOCX in PNG mit Java konvertiert – Aspose.Words](/words/de/java/document-converting/converting-documents-images/)

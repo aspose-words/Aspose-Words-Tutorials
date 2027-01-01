@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: एक आकृति पर शीघ्रता से छाया कैसे सेट करें। सीखें कि कैसे आकृति की छाया
   जोड़ें, छाया का रंग सेट करें, और Aspose.Words for .NET के साथ आकृति की छाया को अनुकूलित
   करें।
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

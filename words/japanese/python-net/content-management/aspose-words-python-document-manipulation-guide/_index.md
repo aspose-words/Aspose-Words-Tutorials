@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-03-29"
 "description": "Aspose.Wordsを使ってPythonでドキュメント操作をマスターする方法を学びましょう。このガイドでは、図形の変換、エンコーディングの設定などについて説明します。"
 "title": "Aspose.Words for Python によるドキュメント操作の習得 - 総合ガイド"

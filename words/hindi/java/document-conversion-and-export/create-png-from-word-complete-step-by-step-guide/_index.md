@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: सी# के साथ वर्ड से तेज़ी से PNG बनाएं। जानिए कैसे वर्ड को PNG में बदलें,
   PNG पेज निर्यात करें, और Aspose.Words का उपयोग करके DOCX को PNG के रूप में सहेजें।
-draft: false
 keywords:
 - create png from word
 - convert word to png

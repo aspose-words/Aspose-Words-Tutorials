@@ -211,6 +211,6 @@ doc.save(output_path, pdf_opts)
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [从 Word 创建 PDF – 完整的 Python 指南（使用 Aspose.Words）](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Word 转 PDF 教程：使用 Aspose.Words 将 DOCX 转换为 PDF](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [使用 Aspose.Words 将 Word 保存为 PDF – 步骤详解 Java 指南](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [从 Word 创建 PDF – 完整的 Python 指南（使用 Aspose.Words）](/words/zh/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Word 转 PDF 教程：使用 Aspose.Words 将 DOCX 转换为 PDF](/words/zh/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [使用 Aspose.Words 将 Word 保存为 PDF – 步骤详解 Java 指南](/words/zh/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

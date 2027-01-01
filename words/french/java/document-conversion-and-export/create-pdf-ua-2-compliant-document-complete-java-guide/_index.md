@@ -241,6 +241,6 @@ Tous ces scénarios s’appuient sur le schéma de base que nous venons de couvr
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Créer un PDF accessible depuis Word – Convertir en PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Comment enregistrer un document en PDF avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Comment convertir Word en PDF avec Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Créer un PDF accessible depuis Word – Convertir en PDF/UA](/words/fr/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Comment enregistrer un document en PDF avec Aspose.Words for Java](/words/fr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Comment convertir Word en PDF avec Aspose.Words for Java](/words/fr/java/document-converting/using-document-converting/)

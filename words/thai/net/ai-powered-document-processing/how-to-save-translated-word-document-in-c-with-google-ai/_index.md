@@ -272,6 +272,6 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจคของคุณ
 
-- [วิธีบันทึกเอกสาร Word ด้วย SDT โดยใช้ Aspose.Words ใน C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [แทรกวันที่หัวเรื่องแบบไดนามิกในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [เพิ่มลายน้ำข้อความในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [วิธีบันทึกเอกสาร Word ด้วย SDT โดยใช้ Aspose.Words ใน C#](/words/th/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [แทรกวันที่หัวเรื่องแบบไดนามิกในเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-headers-and-footers/insert-header-date/)
+- [เพิ่มลายน้ำข้อความในเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-watermark/add-text-watermark/)

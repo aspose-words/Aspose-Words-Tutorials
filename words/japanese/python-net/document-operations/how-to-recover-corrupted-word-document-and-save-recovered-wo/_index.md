@@ -242,5 +242,5 @@ for filename in os.listdir(source_folder):
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自プロジェクトで試したりするのに役立ちます。
 
-- [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Aspose.Words を使用した Python での Word ドキュメントを PostScript として保存する完全ガイド](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
+- [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/ja/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Aspose.Words を使用した Python での Word ドキュメントを PostScript として保存する完全ガイド](/words/ja/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)

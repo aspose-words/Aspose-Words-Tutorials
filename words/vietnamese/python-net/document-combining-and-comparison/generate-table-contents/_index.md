@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Tạo mục lục thân thiện với người đọc bằng Aspose.Words for Python. Học cách tạo, tùy chỉnh và cập nhật cấu trúc tài liệu của bạn một cách liền mạch."
 "linktitle": "Tạo mục lục toàn diện cho tài liệu Word"
 "second_title": "API quản lý tài liệu Python Aspose.Words"

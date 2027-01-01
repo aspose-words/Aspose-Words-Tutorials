@@ -172,6 +172,6 @@ Tyto rozšíření vám umožní vytvořit sofistikované pipeline pro generová
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vložit inline obrázek do Word dokumentu pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Vložit plovoucí obrázek do Word dokumentu](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
-- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Vložit inline obrázek do Word dokumentu pomocí Aspose.Words](/words/cs/net/add-content-using-document-builder/insert-inline-image/)
+- [Vložit plovoucí obrázek do Word dokumentu](/words/cs/net/add-content-using-documentbuilder/insert-floating-image/)
+- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

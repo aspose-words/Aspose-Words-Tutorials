@@ -214,6 +214,6 @@ Java를 사용해 DOCX 파일에서 **각주 간격을 변경**하는 방법을 
 
 다음 튜토리얼들은 이 가이드에서 사용한 기술을 확장하여 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 API 기능을 더욱 깊이 익히고 다양한 구현 방식을 프로젝트에 적용할 수 있습니다.
 
-- [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Change Asian Paragraph Spacing And Indents](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Change Asian Paragraph Spacing And Indents](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents In Word Document](/words/ko/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents](/words/ko/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents](/words/ko/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

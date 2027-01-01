@@ -225,4 +225,4 @@ Sonra, **positioning shapes relative to text**, **applying text wrapping**, ve *
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word Belgesinde Grup Şekli Oluşturma – Aspose.Words for .NET Kullanarak](/words/english/net/working-with-shapes/add-group-shape/)
+- [Word Belgesinde Grup Şekli Oluşturma – Aspose.Words for .NET Kullanarak](/words/tr/net/working-with-shapes/add-group-shape/)

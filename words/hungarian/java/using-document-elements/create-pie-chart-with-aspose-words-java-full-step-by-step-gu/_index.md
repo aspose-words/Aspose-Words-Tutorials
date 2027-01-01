@@ -194,6 +194,6 @@ Ha érdekelnek más diagramtípusok – oszlop, sáv, vonal – egyszerűen cser
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hogyan hozzunk létre PDF dokumentumokat az Aspose.Words for Java‑val | Document Processing API](/words/english/java/)
-- [Hogyan adjunk hozzá vízjelet a dokumentumokhoz az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Hogyan hozzunk létre PDF dokumentumokat az Aspose.Words for Java‑val | Document Processing API](/words/hu/java/)
+- [Hogyan adjunk hozzá vízjelet a dokumentumokhoz az Aspose.Words for Java használatával](/words/hu/java/document-conversion-and-export/using-watermarks-to-documents/)

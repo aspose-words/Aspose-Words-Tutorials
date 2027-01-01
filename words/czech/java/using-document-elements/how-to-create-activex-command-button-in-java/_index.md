@@ -224,6 +224,6 @@ Neváhejte experimentovat s velikostí, popiskem a umístěním, aby odpovídaly
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vkládání OLE objektů a ActiveX ovládacích prvků do dokumentů Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Vytvoření obdélníkového tvaru ve Wordu pomocí Javy – Kompletní průvodce](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Vkládání OLE objektů a ActiveX ovládacích prvků do dokumentů Word](/words/cs/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Vytvoření obdélníkového tvaru ve Wordu pomocí Javy – Kompletní průvodce](/words/cs/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

@@ -233,6 +233,6 @@ Hãy tự do thử nghiệm với các kích thước, màu sắc và các loạ
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chèn hình chữ nhật trong Java – Nhóm và Định vị Hình](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
-- [Cách tạo và chèn hình ellipse và hình chữ nhật bên trong một nhóm hình trong tài liệu Word bằng Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Tạo hình chữ nhật trong tài liệu Word bằng Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
+- [Chèn hình chữ nhật trong Java – Nhóm và Định vị Hình](/words/vi/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
+- Cách tạo và chèn hình ellipse và hình chữ nhật bên trong một nhóm hình trong tài liệu Word bằng Aspose.Words
+- [Tạo hình chữ nhật trong tài liệu Word bằng Java](/words/vi/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)

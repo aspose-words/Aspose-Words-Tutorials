@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Alakzat beszúrása a DocumentBuilder segítségével C#-ban, csoportosított
   alakzatok létrehozása egy DOCX fájlban. Kövesse ezt a lépésről‑lépésre Aspose.Words
   útmutatót teljes kóddal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,6 +249,6 @@ Most már tudja, hogyan **alakzatot szúrjon be a DocumentBuilder segítségéve
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan szúrjunk be alakzatot és csoportosítsunk több alakzatot az Aspose.Words DocumentBuilder segítségével C#-ban](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-- [Tartalom beszúrása DocumentBuilder segítségével az Aspose.Words for .NET-ben](/words/english/net/add-content-using-document-builder/)
+- [Hogyan szúrjunk be alakzatot és csoportosítsunk több alakzatot az Aspose.Words DocumentBuilder segítségével C#-ban](/words/hu/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/add-group-shape/)
+- [Tartalom beszúrása DocumentBuilder segítségével az Aspose.Words for .NET-ben](/words/hu/net/add-content-using-document-builder/)

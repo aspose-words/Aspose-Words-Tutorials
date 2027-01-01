@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-01
 description: वर्ड दस्तावेज़ को मार्कडाउन में बदलते समय छवियों को क्लाउड पर अपलोड करें।
   जानिए कैसे docx से छवियों को निकालें और उन्हें Azure Blob स्टोरेज में संग्रहित करें।
-draft: false
 keywords:
 - upload images to cloud
 - convert word to markdown

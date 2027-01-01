@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: تعلم كيفية إنشاء شكل مستطيل في مستند Word باستخدام C#. يغطي الدليل أيضًا
   ضبط حجم الشكل، وضبط موضع الشكل، وتجميع الأشكال في Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -239,4 +239,4 @@ class ShapeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-shapes/add-group-shape/)

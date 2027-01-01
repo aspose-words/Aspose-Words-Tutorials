@@ -198,6 +198,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [docx को txt में बदलें और Word से समीकरणों को LaTeX के रूप में निर्यात करें – पूर्ण गाइड](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [docx को txt के रूप में सहेजें – Python के साथ Word Math को LaTeX में निर्यात करें](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [docx को txt के रूप में सहेजें – Word समीकरणों को निर्यात करने के लिए पूर्ण गाइड](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [docx को txt में बदलें और Word से समीकरणों को LaTeX के रूप में निर्यात करें – पूर्ण गाइड](/words/hi/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [docx को txt के रूप में सहेजें – Python के साथ Word Math को LaTeX में निर्यात करें](/words/hi/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [docx को txt के रूप में सहेजें – Word समीकरणों को निर्यात करने के लिए पूर्ण गाइड](/words/hi/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

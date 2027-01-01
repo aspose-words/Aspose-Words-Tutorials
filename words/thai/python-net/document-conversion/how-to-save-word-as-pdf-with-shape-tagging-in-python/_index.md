@@ -205,6 +205,6 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [บันทึก Word เป็น PDF – แปลงรูปทรงเป็นอินไลน์ด้วย Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-- [วิธีบันทึก Word เป็น PDF ด้วย Aspose.Words สำหรับ Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
-- [วิธีแปลง DOCX เป็น PDF ใน Python ด้วย Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [บันทึก Word เป็น PDF – แปลงรูปทรงเป็นอินไลน์ด้วย Aspose.Words](/words/th/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
+- [วิธีบันทึก Word เป็น PDF ด้วย Aspose.Words สำหรับ Python](/words/th/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
+- [วิธีแปลง DOCX เป็น PDF ใน Python ด้วย Aspose.Words](/words/th/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)

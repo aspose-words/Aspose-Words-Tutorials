@@ -232,6 +232,6 @@ Haben Sie Fragen oder eine knifflige Datei, die Sie nicht knacken können? Hinte
 
 ## Verwandte Tutorials
 
-- [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/de/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/de/java/document-converting/converting-documents-images/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/de/java/document-loading-and-saving/loading-and-saving-html-documents/)

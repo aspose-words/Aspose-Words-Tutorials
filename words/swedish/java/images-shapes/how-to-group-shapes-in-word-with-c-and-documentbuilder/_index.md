@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Lär dig hur du grupperar former i Word med C#. Den här guiden visar hur
   du infogar en rektangel, grupperar flera former och skapar en tom Word‑fil programatiskt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -280,5 +280,5 @@ Du kan sedan ersätta raden `new Document()` i huvudprogrammet med `CreateBlankW
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/add-group-shape/)
+- [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/insert-shape/)

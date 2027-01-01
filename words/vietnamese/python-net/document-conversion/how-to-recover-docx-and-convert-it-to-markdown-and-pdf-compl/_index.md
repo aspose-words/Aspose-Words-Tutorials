@@ -221,4 +221,4 @@ Nếu PDF mở mà không có lỗi và Markdown hiển thị đúng, bạn đã
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/vi/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

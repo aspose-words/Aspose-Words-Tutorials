@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Aprende a agrupar formas en Word usando C#. Esta guía muestra cómo insertar
   una forma de rectángulo, agrupar múltiples formas y crear un archivo de Word en
   blanco de forma programática.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -282,5 +282,5 @@ Luego puede reemplazar la línea `new Document()` en el programa principal con `
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Crear forma de grupo en documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insertar formas en documentos Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Crear forma de grupo en documento Word usando Aspose.Words para .NET](/words/es/net/working-with-shapes/add-group-shape/)
+- [Insertar formas en documentos Word usando Aspose.Words para .NET](/words/es/net/working-with-shapes/insert-shape/)

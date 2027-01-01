@@ -221,4 +221,4 @@ Als de PDF zonder fouten opent en de Markdown correct wordt gerenderd, heb je me
 
 ## Wat kun je hierna leren?
 
-- [DOCX opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [DOCX opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/nl/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

@@ -206,6 +206,6 @@ if __name__ == "__main__":
 
 ## 接下来您应该学习什么？
 
-- [恢复损坏的 DOCX – 打开并加载 Word 文档](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [恢复损坏的 DOCX 并将 Word 转换为 Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [如何使用 Aspose.Words for Python 在 Word 文档中实现评论和回复](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [恢复损坏的 DOCX – 打开并加载 Word 文档](/words/zh/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [恢复损坏的 DOCX 并将 Word 转换为 Markdown](/words/zh/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [如何使用 Aspose.Words for Python 在 Word 文档中实现评论和回复](/words/zh/python-net/annotations-comments/aspose-words-python-comments-replies/)

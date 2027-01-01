@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Bir DOCX dosyasından erişilebilir PDF oluşturun – Word'ü PDF'ye dönüştürün,
   docx'i PDF olarak kaydedin, docx'i PDF'ye dışa aktarın ve PDF'yi erişilebilir hâle
   getirmenin yollarını öğrenin.
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

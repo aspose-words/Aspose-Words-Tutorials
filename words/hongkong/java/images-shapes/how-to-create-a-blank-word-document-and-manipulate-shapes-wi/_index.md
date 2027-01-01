@@ -207,6 +207,6 @@ public class GroupShapeDemo {
 
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Java 建立空白 Word 文件並分組圖形](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [如何在 Word 文件的群組圖形中建立並插入橢圓與矩形圖形（使用 Aspose.Words）](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [以程式方式建立 Word 文件、加入並隱藏圖形（使用 Java 與 Aspose.Words）](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [如何使用 Java 建立空白 Word 文件並分組圖形](/words/zh-hant/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- 如何在 Word 文件的群組圖形中建立並插入橢圓與矩形圖形（使用 Aspose.Words）
+- [以程式方式建立 Word 文件、加入並隱藏圖形（使用 Java 與 Aspose.Words）](/words/zh-hant/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

@@ -231,6 +231,6 @@ Exécutez le programme, ouvrez `vf.pdf`, et vous verrez la nouvelle police appli
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Incorporer des sous‑ensembles de polices dans un document PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Incorporer des polices dans un document PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/fr/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Incorporer des sous‑ensembles de polices dans un document PDF](/words/fr/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Incorporer des polices dans un document PDF](/words/fr/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

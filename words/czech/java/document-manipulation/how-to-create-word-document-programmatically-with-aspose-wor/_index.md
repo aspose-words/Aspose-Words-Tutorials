@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Naučte se, jak programově vytvořit dokument Word, přidat obsahový ovládací
   prvek a uložit dokument jako docx pomocí Aspose.Words v C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -238,6 +238,6 @@ Neváhejte experimentovat s různými hodnotami `SdtType`, vlastními mapování
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Přidat rozbalovací seznam (Combo Box) do Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Přidat zaškrtávací políčko (Check Box) do Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Vytvořit Word dokument pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Přidat rozbalovací seznam (Combo Box) do Word dokumentu pomocí Aspose.Words pro .NET](/words/cs/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Přidat zaškrtávací políčko (Check Box) do Word dokumentu pomocí Aspose.Words pro .NET](/words/cs/net/add-content-using-documentbuilder/insert-check-box/)
+- [Vytvořit Word dokument pomocí Aspose.Words pro .NET](/words/cs/net/add-content-using-document-builder/insert-paragraph/)

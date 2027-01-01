@@ -234,6 +234,6 @@ Lycka till med kodandet, och känn dig fri att experimentera med andra språk el
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man översätter DOCX till franska och automatiserar dokumentöversättning](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Skapa ett tomt Word‑dokument och översätt det till franska](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [Hur man översätter docx till franska med AI i C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Hur man översätter DOCX till franska och automatiserar dokumentöversättning](/words/sv/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Skapa ett tomt Word‑dokument och översätt det till franska](/words/sv/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [Hur man översätter docx till franska med AI i C#](/words/sv/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

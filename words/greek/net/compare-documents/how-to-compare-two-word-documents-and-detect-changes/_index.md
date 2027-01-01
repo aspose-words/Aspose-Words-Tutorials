@@ -231,6 +231,6 @@ Comparison complete. Result saved to: C:\Docs\ComparisonResult.docx
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες λειτουργίες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Επιλογές Σύγκρισης σε Έγγραφο Word](/words/english/net/compare-documents/compare-options/)
-- [Σύγκριση για Ισότητα σε Έγγραφο Word](/words/english/net/compare-documents/compare-for-equal/)
-- [Πώς να Φορτώσετε Έγγραφα Word χρησιμοποιώντας Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
+- [Επιλογές Σύγκρισης σε Έγγραφο Word](/words/el/net/compare-documents/compare-options/)
+- [Σύγκριση για Ισότητα σε Έγγραφο Word](/words/el/net/compare-documents/compare-for-equal/)
+- [Πώς να Φορτώσετε Έγγραφα Word χρησιμοποιώντας Aspose.Words LoadOptions](/words/el/net/programming-with-loadoptions/)

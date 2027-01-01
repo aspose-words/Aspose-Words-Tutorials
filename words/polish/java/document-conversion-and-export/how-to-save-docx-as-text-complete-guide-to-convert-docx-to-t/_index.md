@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Dowiedz się, jak zapisać plik docx jako czysty tekst, przekonwertować
   docx na txt i wyeksportować równania do LaTeX. Zawiera szczegółowy kod C# do wyodrębniania
   tekstu z docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

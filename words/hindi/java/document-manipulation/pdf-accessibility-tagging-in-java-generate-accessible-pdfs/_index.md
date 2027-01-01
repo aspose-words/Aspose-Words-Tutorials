@@ -261,6 +261,6 @@ public class AccessiblePdfDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करेंगे।
 
-- [Word से एक्सेसिबल PDF बनाएं – PDF/UA में कन्वर्ट करें](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [DOCX से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में सहेजना कैसे करें](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Word से एक्सेसिबल PDF बनाएं – PDF/UA में कन्वर्ट करें](/words/hi/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [DOCX से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/hi/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में सहेजना कैसे करें](/words/hi/java/document-loading-and-saving/saving-documents-as-pdf/)

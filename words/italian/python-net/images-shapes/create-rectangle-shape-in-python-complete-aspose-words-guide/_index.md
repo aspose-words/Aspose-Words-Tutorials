@@ -258,4 +258,4 @@ Hai provato una variante? Condividila nei commenti, o poni le tue domande rimast
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea Documento Word Java – Aggiungi Forma Rettangolare con Effetto Ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Crea Documento Word Java – Aggiungi Forma Rettangolare con Effetto Ombra](/words/it/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

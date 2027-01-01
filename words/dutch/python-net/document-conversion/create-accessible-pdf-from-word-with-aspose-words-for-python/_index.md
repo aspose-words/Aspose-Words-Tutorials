@@ -244,6 +244,6 @@ Klaar om je nieuwe kennis in de praktijk te brengen? Voer het script uit, open d
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak toegankelijke PDF van DOCX met Aspose.Words](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
-- [Hoe een toegankelijke PDF te maken van een Word‑document met Python](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
-- [Maak PDF toegankelijk met Aspose.Words – Complete stap‑voor‑stap‑gids](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
+- [Maak toegankelijke PDF van DOCX met Aspose.Words](/words/nl/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
+- [Hoe een toegankelijke PDF te maken van een Word‑document met Python](/words/nl/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
+- [Maak PDF toegankelijk met Aspose.Words – Complete stap‑voor‑stap‑gids](/words/nl/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)

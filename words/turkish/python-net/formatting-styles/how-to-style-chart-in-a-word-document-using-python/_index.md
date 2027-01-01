@@ -205,6 +205,6 @@ Farklı `ChartStyle` değerleriyle denemeler yapmaktan çekinmeyin ve bu betiği
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Word Belgesine Sütun Grafiği Ekle](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Word Belgesine Basit Sütun Grafiği Ekle](/words/english/net/programming-with-charts/insert-simple-column-chart/)
-- [Word Belgesine Alan Grafiği Ekle](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Word Belgesine Sütun Grafiği Ekle](/words/tr/net/programming-with-charts/insert-column-chart/)
+- [Word Belgesine Basit Sütun Grafiği Ekle](/words/tr/net/programming-with-charts/insert-simple-column-chart/)
+- [Word Belgesine Alan Grafiği Ekle](/words/tr/net/programming-with-charts/insert-area-chart/)

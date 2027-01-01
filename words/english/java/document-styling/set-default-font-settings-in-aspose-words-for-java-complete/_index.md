@@ -220,6 +220,6 @@ Got questions or a tricky font‑substitution scenario? Drop a comment below, an
 
 ## Related Tutorials
 
-- [Set Font Fallback Settings](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Set Font Fallback Settings](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Set Font Fallback Settings](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Set Font Fallback Settings](/words/net/working-with-fonts/set-font-fallback-settings/)
+- [Set Font Fallback Settings](/words/net/working-with-fonts/set-font-fallback-settings/)
+- [Set Font Fallback Settings](/words/net/working-with-fonts/set-font-fallback-settings/)

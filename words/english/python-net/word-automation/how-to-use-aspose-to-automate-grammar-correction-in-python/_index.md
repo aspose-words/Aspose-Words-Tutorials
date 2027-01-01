@@ -226,5 +226,5 @@ We’ve covered **how to use aspose** to perform a full grammar
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

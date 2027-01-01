@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-10
 description: Μάθετε πώς να αποθηκεύσετε το Word ως Markdown σε C# με βήμα‑βήμα κώδικα,
   καλύπτοντας την αντιγραφή ροής σε αρχείο C# και την εξαγωγή ενσωματωμένων πόρων
   C# για άψογη εξαγωγή.
-draft: false
 keywords:
 - how to save word as markdown
 - copy stream to file c#

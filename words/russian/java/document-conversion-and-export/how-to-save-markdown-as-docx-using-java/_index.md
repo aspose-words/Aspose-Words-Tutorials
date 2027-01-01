@@ -199,6 +199,6 @@ loadOptions.setPreserveFootnotes(true);
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Сохранить документ как DOCX – Конвертировать Markdown в Word с Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Как сохранить Markdown как DOCX с помощью Java – полное руководство](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Конвертировать DOCX в Markdown с Aspose.Words for Java – Сохранить DOCX как Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Сохранить документ как DOCX – Конвертировать Markdown в Word с Java](/words/ru/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Как сохранить Markdown как DOCX с помощью Java – полное руководство](/words/ru/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Конвертировать DOCX в Markdown с Aspose.Words for Java – Сохранить DOCX как Markdown](/words/ru/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)

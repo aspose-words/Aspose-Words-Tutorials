@@ -224,5 +224,5 @@ for filename in os.listdir(source_folder):
 
 以下教學與本指南所示技術密切相關，能進一步擴充您的能力。每個資源皆包含完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [復原損毀的 DOCX – 開啟與載入 Word 文件](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [在 Python 中使用 Aspose.Words 將 Word 文件儲存為 PostScript：完整指南](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
+- [復原損毀的 DOCX – 開啟與載入 Word 文件](/words/zh-hant/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [在 Python 中使用 Aspose.Words 將 Word 文件儲存為 PostScript：完整指南](/words/zh-hant/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)

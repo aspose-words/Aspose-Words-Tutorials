@@ -183,6 +183,6 @@ commandButton.setCaption("Accept Terms");
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方案。每个资源都提供完整的可运行代码示例以及逐步解释。
 
-- [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [使用 Aspose.Words for Java 添加 Word 书签 – 插入、更新、删除](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [如何使用 Aspose.Words for Java 为文档添加水印](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [使用 Aspose.Words for Java 添加 Word 书签 – 插入、更新、删除](/words/zh/java/content-management/aspose-words-java-manage-bookmarks/)
+- [如何使用 Aspose.Words for Java 为文档添加水印](/words/zh/java/document-conversion-and-export/using-watermarks-to-documents/)

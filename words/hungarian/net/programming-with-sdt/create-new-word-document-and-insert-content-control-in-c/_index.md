@@ -222,6 +222,6 @@ Nyugodtan kísérletezz különböző SDT típusokkal, zárolási beállítások
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Új Word dokumentum létrehozása](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Szöveges bemeneti űrlapmező beszúrása Word dokumentumban](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Word dokumentum létrehozása Aspose.Words for .NET használatával](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Új Word dokumentum létrehozása](/words/hu/net/add-content-using-documentbuilder/create-new-document/)
+- [Szöveges bemeneti űrlapmező beszúrása Word dokumentumban](/words/hu/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Word dokumentum létrehozása Aspose.Words for .NET használatával](/words/hu/net/add-content-using-documentbuilder/insert-paragraph/)

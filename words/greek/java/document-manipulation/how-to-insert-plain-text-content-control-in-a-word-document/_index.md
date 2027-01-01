@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Μάθετε πώς να εισάγετε έλεγχο περιεχομένου απλού κειμένου χρησιμοποιώντας
   το Aspose.Words σε C#. Οδηγός βήμα‑βήμα που καλύπτει το StructuredDocumentTag, τους
   τίτλους και τα IDs ετικετών.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -247,6 +247,6 @@ namespace InsertPlainTextContentControl
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε έλεγχο περιεχομένου σε C# με Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Δημιουργία νέου εγγράφου Word και εισαγωγή ελέγχου περιεχομένου σε C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Προσθήκη περιεχομένου χρησιμοποιώντας Document Builder στο Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [Πώς να δημιουργήσετε έλεγχο περιεχομένου σε C# με Aspose.Words](/words/el/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Δημιουργία νέου εγγράφου Word και εισαγωγή ελέγχου περιεχομένου σε C#](/words/el/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Προσθήκη περιεχομένου χρησιμοποιώντας Document Builder στο Aspose.Words for .NET](/words/el/net/add-content-using-document-builder/)

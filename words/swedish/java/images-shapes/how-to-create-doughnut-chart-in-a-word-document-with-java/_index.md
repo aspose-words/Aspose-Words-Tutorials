@@ -203,6 +203,6 @@ Känn dig fri att experimentera med färger, delexplosioner och legender för at
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/sv/java/document-conversion-and-export/using-charts/)
+- [Insert Column Chart In A Word Document](/words/sv/net/programming-with-charts/insert-column-chart/)
+- [Insert Scatter Chart in Word Document](/words/sv/net/programming-with-charts/insert-scatter-chart/)

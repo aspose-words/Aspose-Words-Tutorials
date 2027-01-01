@@ -248,5 +248,5 @@ Hãy để lại bình luận nếu bạn gặp khó khăn, hoặc chia sẻ cá
 
 Các hướng dẫn dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [lưu docx thành pdf với Aspose.Words – Hướng dẫn C# đầy đủ](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Lưu Word thành PDF với Aspose.Words – Hướng dẫn C# đầy đủ](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [lưu docx thành pdf với Aspose.Words – Hướng dẫn C# đầy đủ](/words/vi/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Lưu Word thành PDF với Aspose.Words – Hướng dẫn C# đầy đủ](/words/vi/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

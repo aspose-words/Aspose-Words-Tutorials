@@ -289,6 +289,6 @@ Footnote ID 3 separator: -
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움을 줍니다.
 
-- [Aspose.Words Java로 Word 문서 로드하기: 종합 가이드](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose.Words for Java를 사용해 Word 문서에서 머리글/바닥글 제거하기](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words for Java로 Word를 PDF로 변환하기](/words/english/java/document-converting/using-document-converting/)
+- [Aspose.Words Java로 Word 문서 로드하기: 종합 가이드](/words/ko/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java를 사용해 Word 문서에서 머리글/바닥글 제거하기](/words/ko/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words for Java로 Word를 PDF로 변환하기](/words/ko/java/document-converting/using-document-converting/)

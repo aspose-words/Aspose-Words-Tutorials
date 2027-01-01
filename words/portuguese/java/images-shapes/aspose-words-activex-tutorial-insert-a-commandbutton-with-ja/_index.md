@@ -220,6 +220,6 @@ A partir daqui você pode explorar tipos de controle adicionais, automatizar a i
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Usando objetos OLE e controles ActiveX no Aspose.Words para Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Converter Word para RTF com tutorial Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
+- [Usando objetos OLE e controles ActiveX no Aspose.Words para Java](/words/pt/java/using-document-elements/using-ole-objects-and-activex/)
+- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words para Java](/words/pt/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Converter Word para RTF com tutorial Aspose.Words para Java](/words/pt/java/document-loading-and-saving/saving-documents-as-rtf-format/)

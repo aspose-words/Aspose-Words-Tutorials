@@ -210,6 +210,6 @@ cmdBtn.Top = 200;    // points from the top margin
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [使用 Aspose.Words 建立含頁首與頁尾的 Word 文件](/words/english/net/header-footer-formatting/create-header-footer/)
-- [使用 Aspose.Words for .NET 在 Word 文件中建立群組圖形](/words/english/net/working-with-shapes/add-group-shape/)
-- [使用 Aspose.Words 建立含表格的 Word 文件](/words/english/net/add-content-using-document-builder/build-table/)
+- [使用 Aspose.Words 建立含頁首與頁尾的 Word 文件](/words/zh-hant/net/header-footer-formatting/create-header-footer/)
+- [使用 Aspose.Words for .NET 在 Word 文件中建立群組圖形](/words/zh-hant/net/working-with-shapes/add-group-shape/)
+- [使用 Aspose.Words 建立含表格的 Word 文件](/words/zh-hant/net/add-content-using-document-builder/build-table/)

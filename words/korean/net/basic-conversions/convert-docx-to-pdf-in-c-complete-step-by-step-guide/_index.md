@@ -267,4 +267,4 @@ public IActionResult Convert(IFormFile file)
 
 ## 다음에 배울 내용
 
-- [Word 파일을 PDF로 변환](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Word 파일을 PDF로 변환](/words/ko/net/basic-conversions/docx-to-pdf/)

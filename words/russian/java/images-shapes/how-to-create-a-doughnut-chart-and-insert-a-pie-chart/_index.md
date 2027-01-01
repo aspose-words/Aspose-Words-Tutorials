@@ -170,6 +170,6 @@ public class DoughnutAndPieDemo {
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать кольцевую диаграмму в документе Word с помощью Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Сохранить документ Word после редактирования кольцевой диаграммы в Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Вставить круговую диаграмму в Java – Взрыв, Поворот и Выделение секторов](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Как создать кольцевую диаграмму в документе Word с помощью Java](/words/ru/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Сохранить документ Word после редактирования кольцевой диаграммы в Java](/words/ru/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Вставить круговую диаграмму в Java – Взрыв, Поворот и Выделение секторов](/words/ru/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

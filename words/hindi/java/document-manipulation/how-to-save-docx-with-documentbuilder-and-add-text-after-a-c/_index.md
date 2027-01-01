@@ -266,6 +266,6 @@ public class DocxBuilderDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन दृष्टिकोणों का पता लगाने में मदद करेंगे।
 
-- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना कैसे करें](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Java के साथ docx को pdf में सहेजें – पूर्ण चरण‑दर‑चरण गाइड](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
-- [Java में docx को markdown में सहेजें – पूर्ण चरण‑दर‑चरण गाइड](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
+- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना कैसे करें](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Java के साथ docx को pdf में सहेजें – पूर्ण चरण‑दर‑चरण गाइड](/words/hi/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
+- [Java में docx को markdown में सहेजें – पूर्ण चरण‑दर‑चरण गाइड](/words/hi/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)

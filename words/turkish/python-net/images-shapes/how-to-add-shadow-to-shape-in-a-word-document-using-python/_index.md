@@ -189,6 +189,6 @@ Kodlamanın tadını çıkarın ve basit bir gölgenin otomatik Word belgelerini
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Python kullanarak bir Word belgesinde dikdörtgen şekil oluşturma](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [Python’da Şekle Gölge Ekle – Tam Aspose.Words Öğreticisi](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Boş Word Belgesi Oluşturma ve Şekle Gölge Ekle – Tam Python Kılavuzu](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Python kullanarak bir Word belgesinde dikdörtgen şekil oluşturma](/words/tr/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [Python’da Şekle Gölge Ekle – Tam Aspose.Words Öğreticisi](/words/tr/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Boş Word Belgesi Oluşturma ve Şekle Gölge Ekle – Tam Python Kılavuzu](/words/tr/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

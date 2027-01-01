@@ -223,5 +223,5 @@ namespace MarkdownToDocxDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [حفظ docx كـ markdown – دليل C# كامل مع استخراج الصور](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [تحويل ملف Docx إلى Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [حفظ docx كـ markdown – دليل C# كامل مع استخراج الصور](/words/ar/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [تحويل ملف Docx إلى Markdown](/words/ar/net/basic-conversions/docx-to-markdown/)

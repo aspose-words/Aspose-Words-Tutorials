@@ -222,4 +222,4 @@ Het uitvoeren van dit script levert exact hetzelfde document op als eerder bespr
 
 ## Wat moet je hierna leren?
 
-- [Word‑document maken Java – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Word‑document maken Java – Rechthoekvorm toevoegen met schaduweffect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

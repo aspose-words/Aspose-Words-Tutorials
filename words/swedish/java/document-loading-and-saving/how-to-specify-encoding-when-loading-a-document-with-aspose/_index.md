@@ -262,6 +262,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar RTF‑text med UTF-8‑kodning i Java med Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Hur man ställer in alternativ i Aspose.Words för Java – komplett guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Återställ korrupt DOCX‑Word‑dokument med Aspose.Words LoadOptions – Java‑guide](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [Hur man konverterar RTF‑text med UTF-8‑kodning i Java med Aspose.Words](/words/sv/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Hur man ställer in alternativ i Aspose.Words för Java – komplett guide](/words/sv/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Återställ korrupt DOCX‑Word‑dokument med Aspose.Words LoadOptions – Java‑guide](/words/sv/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

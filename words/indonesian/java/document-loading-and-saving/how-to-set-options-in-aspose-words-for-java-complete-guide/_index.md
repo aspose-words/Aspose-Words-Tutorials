@@ -231,5 +231,5 @@ Langkah selanjutnya meliputi menjelajahi format output lain seperti PDF, mengint
 
 Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Menggunakan Opsi dan Pengaturan Dokumen di Aspose.Words untuk Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/using-load-options/)
+- [Menggunakan Opsi dan Pengaturan Dokumen di Aspose.Words untuk Java](/words/id/java/document-manipulation/using-document-options-and-settings/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: 以程式方式建立 Word 文件，並學習如何使用 DocumentBuilder 來儲存 Word 文件的按鈕、插入指令按鈕文字，以及設定指令按鈕標題。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ class Program
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [建立新 Word 文件](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [使用 Aspose.Words for .NET 建立 Word 文件](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [在 Word 文件中插入內嵌影像](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [建立新 Word 文件](/words/zh-hant/net/add-content-using-documentbuilder/create-new-document/)
+- [使用 Aspose.Words for .NET 建立 Word 文件](/words/zh-hant/net/add-content-using-document-builder/insert-paragraph/)
+- [在 Word 文件中插入內嵌影像](/words/zh-hant/net/add-content-using-document-builder/insert-inline-image/)

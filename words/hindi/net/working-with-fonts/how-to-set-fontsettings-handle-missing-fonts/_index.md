@@ -199,4 +199,4 @@ Document processed and saved successfully.
 
 ## आगे आप क्या सीखें?
 
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/hi/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

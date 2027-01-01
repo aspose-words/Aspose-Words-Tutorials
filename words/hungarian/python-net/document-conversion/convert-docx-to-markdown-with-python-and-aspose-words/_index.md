@@ -257,6 +257,6 @@ Boldog kódolást, és élvezd, ahogy a Word fájljaid tiszta, megosztható mark
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [DOCX mentése markdown‑ként – Teljes útmutató a Word markdown‑ra konvertálásához](/words/english/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
-- [Hogyan mentsük a Word‑ot PDF‑ként és konvertáljuk a DOCX‑et markdown‑ra](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-- [Hogyan mentsük a Word‑ot markdown‑ként LaTeX egyenletekkel az Aspose.Words for Python használatával](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+- [DOCX mentése markdown‑ként – Teljes útmutató a Word markdown‑ra konvertálásához](/words/hu/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
+- [Hogyan mentsük a Word‑ot PDF‑ként és konvertáljuk a DOCX‑et markdown‑ra](/words/hu/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Hogyan mentsük a Word‑ot markdown‑ként LaTeX egyenletekkel az Aspose.Words for Python használatával](/words/hu/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)

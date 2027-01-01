@@ -261,6 +261,6 @@ Bon codage, et que vos documents s’affichent toujours exactement comme vous le
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Maîtriser les options de chargement Markdown d’Aspose.Words en Python pour un traitement de documents amélioré](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Optimiser le chargement de documents avec les options HTML, RTF et TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Utiliser les options et paramètres de document dans Aspose.Words pour Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Maîtriser les options de chargement Markdown d’Aspose.Words en Python pour un traitement de documents amélioré](/words/fr/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Optimiser le chargement de documents avec les options HTML, RTF et TXT](/words/fr/java/word-processing/optimizing-document-loading-options/)
+- [Utiliser les options et paramètres de document dans Aspose.Words pour Java](/words/fr/java/document-manipulation/using-document-options-and-settings/)

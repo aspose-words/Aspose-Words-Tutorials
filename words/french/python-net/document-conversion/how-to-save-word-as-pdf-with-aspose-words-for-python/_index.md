@@ -209,6 +209,6 @@ Vous disposez maintenant d’un script complet, prêt pour la production, qui **
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un PDF à partir de Word – Guide complet Python avec Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Tutoriel Word vers PDF : Convertir DOCX en PDF avec Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Enregistrer Word en PDF avec Aspose.Words – Guide Java étape par étape](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [Créer un PDF à partir de Word – Guide complet Python avec Aspose.Words](/words/fr/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Tutoriel Word vers PDF : Convertir DOCX en PDF avec Aspose.Words](/words/fr/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Enregistrer Word en PDF avec Aspose.Words – Guide Java étape par étape](/words/fr/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

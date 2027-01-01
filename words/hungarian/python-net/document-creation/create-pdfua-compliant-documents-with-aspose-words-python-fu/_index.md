@@ -252,6 +252,6 @@ Van egy bonyolult szituáció? Írj kommentet vagy nyiss egy issue‑t az Aspose
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás tartalmaz teljes, működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Haladó PDF manipuláció az Aspose.Words for Python segítségével: Átfogó útmutató](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [PDF könyvjelzők optimalizálása az Aspose.Words for Python használatával](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [PDF betöltés optimalizálása Pythonban az Aspose Words segítségével – Képek kihagyása](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Haladó PDF manipuláció az Aspose.Words for Python segítségével: Átfogó útmutató](/words/hu/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [PDF könyvjelzők optimalizálása az Aspose.Words for Python használatával](/words/hu/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [PDF betöltés optimalizálása Pythonban az Aspose Words segítségével – Képek kihagyása](/words/hu/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)

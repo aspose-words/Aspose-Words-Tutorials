@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Μάθετε πώς να αποθηκεύετε docx ως απλό κείμενο, να μετατρέπετε docx σε
   txt και να εξάγετε μαθηματικά σε LaTeX. Περιλαμβάνει βήμα‑βήμα κώδικα C# για την
   εξαγωγή κειμένου από docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

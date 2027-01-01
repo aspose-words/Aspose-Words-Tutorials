@@ -269,4 +269,4 @@ Masz scenariusz, którego tutaj nie omówiono? Dodaj komentarz, a wspólnie rozw
 
 ## Co warto się nauczyć dalej?
 
-- [Konwertuj plik Word do PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Konwertuj plik Word do PDF](/words/pl/net/basic-conversions/docx-to-pdf/)

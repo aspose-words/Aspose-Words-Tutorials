@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Lär dig hur du bäddar in bilder i markdown när du konverterar Word till
   Markdown med Aspose.Words. Konvertera docx till markdown och exportera Word-markdown
   effektivt.
-draft: false
 keywords:
 - how to embed images
 - convert docx to markdown

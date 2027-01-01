@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Tìm hiểu cách tạo nhóm hình dạng trong docx, chèn nút lệnh ActiveX và
   tải Markdown vào tài liệu Word với một ví dụ C# đầy đủ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -290,5 +290,5 @@ Các mở rộng này cho phép bạn xây dựng quy trình tài liệu hoàn t
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Group Shape trong Tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Tạo markdown từ Word – Hướng dẫn C# đầy đủ](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [Tạo Group Shape trong Tài liệu Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-shapes/add-group-shape/)
+- [Tạo markdown từ Word – Hướng dẫn C# đầy đủ](/words/vi/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

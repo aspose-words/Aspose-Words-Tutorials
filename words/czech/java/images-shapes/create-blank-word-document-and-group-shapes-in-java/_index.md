@@ -227,6 +227,6 @@ Neváhejte upravit rozměry, barvy nebo typy tvarů tak, aby odpovídaly brandin
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Jak uložit dokument jako pdf pomocí Aspose.Words pro Javu](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Používání tvarů dokumentu v Aspose.Words pro Javu](/words/english/java/document-conversion-and-export/using-document-shapes/)
+- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar s efektem stínu](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak uložit dokument jako pdf pomocí Aspose.Words pro Javu](/words/cs/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Používání tvarů dokumentu v Aspose.Words pro Javu](/words/cs/java/document-conversion-and-export/using-document-shapes/)

@@ -188,6 +188,6 @@ Conversion complete. DOCX saved to: YOUR_DIRECTORY/MarkdownWithUnderline.docx
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [แปลง DOCX เป็น Markdown พร้อมส่งออกสมการคณิตศาสตร์ – คู่มือ Java ฉบับเต็ม](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [บันทึก docx เป็น markdown ด้วย Aspose.Words – คู่มือครบถ้วน](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
+- [แปลง docx เป็น markdown – ส่งออกสมการคณิตศาสตร์เป็น LaTeX ด้วย Aspose.Words](/words/th/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [แปลง DOCX เป็น Markdown พร้อมส่งออกสมการคณิตศาสตร์ – คู่มือ Java ฉบับเต็ม](/words/th/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [บันทึก docx เป็น markdown ด้วย Aspose.Words – คู่มือครบถ้วน](/words/th/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)

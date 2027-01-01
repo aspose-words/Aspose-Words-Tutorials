@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Συνοψίστε ένα έγγραφο Word χρησιμοποιώντας το OpenAI σε C#. Μάθετε πώς
   να φορτώνετε ένα μεγάλο έγγραφο, να δημιουργείτε μια σύνοψη και να γράφετε το αρχείο
   σύνοψης αυτόματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -237,4 +237,4 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Σύνοψη εγγράφου Word σε C# – βήμα‑βήμα οδηγός με χρήση AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Σύνοψη εγγράφου Word σε C# – βήμα‑βήμα οδηγός με χρήση AI](/words/el/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

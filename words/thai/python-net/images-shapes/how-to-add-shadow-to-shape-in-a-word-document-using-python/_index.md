@@ -185,6 +185,6 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [วิธีสร้างรูปสี่เหลี่ยมในเอกสาร Word ด้วย Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [เพิ่มเงาให้รูปทรงใน Python – บทแนะนำ Aspose.Words อย่างครบถ้วน](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [สร้างเอกสาร Word เปล่าและเพิ่มเงาให้รูปทรง – คู่มือ Python ฉบับเต็ม](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [วิธีสร้างรูปสี่เหลี่ยมในเอกสาร Word ด้วย Python](/words/th/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [เพิ่มเงาให้รูปทรงใน Python – บทแนะนำ Aspose.Words อย่างครบถ้วน](/words/th/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [สร้างเอกสาร Word เปล่าและเพิ่มเงาให้รูปทรง – คู่มือ Python ฉบับเต็ม](/words/th/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

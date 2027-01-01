@@ -226,6 +226,6 @@ Vyzkoušejte kód, upravte rozostření, úhel a vzdálenost a sledujte, jak se 
 
 ## Související tutoriály
 
-- [Vytvořit Word dokument Java – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Vytvořit PDF z Wordu s generováním čárových kódů – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
+- [Vytvořit Word dokument Java – Přidat obdélníkový tvar se stínovým efektem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Vytvořit PDF z Wordu s generováním čárových kódů – Aspose.Words for Java](/words/cs/java/document-conversion-and-export/using-barcode-generation/)

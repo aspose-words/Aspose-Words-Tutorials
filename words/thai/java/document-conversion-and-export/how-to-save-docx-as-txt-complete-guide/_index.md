@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: วิธีบันทึก DOCX เป็น TXT ด้วย Aspose.Words – เรียนรู้วิธีแปลง docx เป็น
   txt, ส่งออกสูตรคณิตศาสตร์เป็น LaTeX, และรักษาการจัดรูปแบบในไม่กี่วินาที
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

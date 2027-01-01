@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: تعلم كيفية إدراج عنصر تحكم محتوى نص عادي باستخدام Aspose.Words في C#.
   دليل خطوة بخطوة يغطي StructuredDocumentTag والعناوين ومعرفات العلامات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -243,6 +243,6 @@ namespace InsertPlainTextContentControl
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء عنصر تحكم محتوى في C# باستخدام Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [إنشاء مستند Word جديد وإدراج عنصر تحكم محتوى في C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [إضافة محتوى باستخدام Document Builder في Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [كيفية إنشاء عنصر تحكم محتوى في C# باستخدام Aspose.Words](/words/ar/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [إنشاء مستند Word جديد وإدراج عنصر تحكم محتوى في C#](/words/ar/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [إضافة محتوى باستخدام Document Builder في Aspose.Words for .NET](/words/ar/net/add-content-using-document-builder/)

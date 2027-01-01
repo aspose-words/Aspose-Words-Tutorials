@@ -200,4 +200,4 @@ Heb je vragen over edge‑cases, zoals het afhandelen van rechts‑naar‑links 
 
 ## Wat moet je hierna leren?
 
-- [Hoe lettertypen te detecteren in Aspose.Words – Waarschuwingen & instellingen afhandelen](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Hoe lettertypen te detecteren in Aspose.Words – Waarschuwingen & instellingen afhandelen](/words/nl/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

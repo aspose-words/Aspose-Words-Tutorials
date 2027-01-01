@@ -262,6 +262,6 @@ Vous savez maintenant **comment charger un docx**, effectuer une opération *tra
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment traduire un docx en français avec l'IA en C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [Comment charger un DOCX en C# – Guide complet](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
+- [Comment traduire un docx en français avec l'IA en C#](/words/fr/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Comment charger un DOCX en C# – Guide complet](/words/fr/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Comment réécrire un document en C# – Charger, extraire et modifier un DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)

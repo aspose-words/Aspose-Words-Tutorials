@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Aspose.Words を使用して C# で空白のドキュメントを作成し、長方形、楕円形を挿入し、複数の図形をグループ化します。図形の挿入方法とグループの作成方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -178,6 +178,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Words for .NET を使用して Word 文書にグループシェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words for .NET を使用して Word 文書にシェイプを挿入する](/words/english/net/working-with-shapes/insert-shape/)
-- [Aspose.Words で空白の Word 文書を作成する – ステップバイステップ ガイド](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Aspose.Words for .NET を使用して Word 文書にグループシェイプを作成する](/words/ja/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET を使用して Word 文書にシェイプを挿入する](/words/ja/net/working-with-shapes/insert-shape/)
+- [Aspose.Words で空白の Word 文書を作成する – ステップバイステップ ガイド](/words/ja/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

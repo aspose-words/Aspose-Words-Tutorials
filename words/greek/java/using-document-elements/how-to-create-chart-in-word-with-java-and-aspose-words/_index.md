@@ -200,6 +200,6 @@ public class RadialChartDemo {
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε column chart χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Δημιουργία κενής Word εγγράφου με Aspose.Words – Οδηγός βήμα‑βήμα](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-- [Δημιουργία Word Document Java – Προσθήκη Rectangle Shape με Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Πώς να δημιουργήσετε column chart χρησιμοποιώντας Aspose.Words for Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Δημιουργία κενής Word εγγράφου με Aspose.Words – Οδηγός βήμα‑βήμα](/words/el/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Δημιουργία Word Document Java – Προσθήκη Rectangle Shape με Shadow Effect](/words/el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

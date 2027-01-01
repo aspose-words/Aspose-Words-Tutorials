@@ -232,5 +232,5 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir un fichier Docx en Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Maîtriser Aspose.Words pour Python : formatage des tableaux et listes Markdown](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
+- [Convertir un fichier Docx en Markdown](/words/fr/net/basic-conversions/docx-to-markdown/)
+- [Maîtriser Aspose.Words pour Python : formatage des tableaux et listes Markdown](/words/fr/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)

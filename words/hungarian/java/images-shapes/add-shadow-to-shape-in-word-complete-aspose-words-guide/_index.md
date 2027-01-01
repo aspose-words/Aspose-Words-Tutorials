@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Árnyék hozzáadása alakzathoz a Wordben az Aspose.Words segítségével.
   Tanulja meg, hogyan változtathatja meg az árnyék színét a Wordben, állíthatja be
   az eltolásokat, az elmosódást és az átlátszóságot csak néhány sorral.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

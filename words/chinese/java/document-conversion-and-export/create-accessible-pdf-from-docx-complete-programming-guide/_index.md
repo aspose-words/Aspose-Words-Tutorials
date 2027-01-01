@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: 快速从 DOCX 文件创建可访问的 PDF。了解如何将 docx 转换为 pdf、将 Word 导出为 pdf，并在符合 PDF/UA‑1
   标准的情况下将文档保存为 pdf。
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

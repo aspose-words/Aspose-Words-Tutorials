@@ -285,6 +285,6 @@ public class InsertSDTDemo {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Использование Structured Document Tags (SDT) в Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
-- [Как создать structured document tag в Java с помощью Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
-- [Как добавить элемент управления контентом в документ Word с помощью Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
+- [Использование Structured Document Tags (SDT) в Aspose.Words for Java](/words/ru/java/document-manipulation/using-structured-document-tags/)
+- [Как создать structured document tag в Java с помощью Aspose.Words](/words/ru/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
+- [Как добавить элемент управления контентом в документ Word с помощью Aspose.Words](/words/ru/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)

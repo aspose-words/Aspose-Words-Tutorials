@@ -266,6 +266,6 @@ A: 在大型檔案上通常慢 2‑3 倍，但差異多在秒級，而非分鐘�
 
 以下教學涵蓋與本指南緊密相關的主題，進一步延伸本篇示範的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [修復損毀的 docx – 完整指南：修復與處理文件](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [如何在 Java 中將 DOCX 轉換為 PNG – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [如何使用 Aspose.Words for Java 合併多個 DOCX 檔案](/words/english/java/document-merging/using-document-merging/)
+- [修復損毀的 docx – 完整指南：修復與處理文件](/words/zh-hant/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [如何在 Java 中將 DOCX 轉換為 PNG – Aspose.Words](/words/zh-hant/java/document-converting/converting-documents-images/)
+- [如何使用 Aspose.Words for Java 合併多個 DOCX 檔案](/words/zh-hant/java/document-merging/using-document-merging/)

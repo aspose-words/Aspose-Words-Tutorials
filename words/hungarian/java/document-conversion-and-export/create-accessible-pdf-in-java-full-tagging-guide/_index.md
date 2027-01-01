@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Hozzon létre hozzáférhető PDF-et Java-ban lépésről‑lépésre kóddal. Tanulja
   meg, hogyan címkézze meg a PDF-et a hozzáférhetőség érdekében, és hogyan engedélyezze
   a PDF‑címkézést a PdfSaveOptions használatával.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility
@@ -211,6 +211,6 @@ Ha bármelyik elem hiányzik, ellenőrizze újra a fenti lépéseket – külön
 
 ## Kapcsolódó útmutatók
 
-- [Hozzon létre hozzáférhető PDF-et Word-ből – PDF/UA konvertálás](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Hozzon létre hozzáférhető PDF-et DOCX-ből – Teljes útmutató](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Hogyan mentse a dokumentumot PDF-ként az Aspose.Words for Java segítségével](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hozzon létre hozzáférhető PDF-et Word-ből – PDF/UA konvertálás](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Hozzon létre hozzáférhető PDF-et DOCX-ből – Teljes útmutató](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Hogyan mentse a dokumentumot PDF-ként az Aspose.Words for Java segítségével](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)

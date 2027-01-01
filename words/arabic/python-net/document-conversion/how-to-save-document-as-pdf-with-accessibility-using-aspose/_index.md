@@ -196,6 +196,6 @@ Successfully saved accessible PDF to YOUR_DIRECTORY/accessible.pdf
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذية بديلة في مشاريعك.
 
-- [إنشاء PDF يمكن الوصول إليه باستخدام Python – دليل خطوة بخطوة كامل](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-- [كيفية تصدير Word إلى PDF وإنشاء PDF/UA يمكن الوصول إليه](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-- [إنشاء PDF من مستند Word باستخدام Python – دليل خطوة بخطوة](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
+- [إنشاء PDF يمكن الوصول إليه باستخدام Python – دليل خطوة بخطوة كامل](/words/ar/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
+- [كيفية تصدير Word إلى PDF وإنشاء PDF/UA يمكن الوصول إليه](/words/ar/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
+- [إنشاء PDF من مستند Word باستخدام Python – دليل خطوة بخطوة](/words/ar/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)

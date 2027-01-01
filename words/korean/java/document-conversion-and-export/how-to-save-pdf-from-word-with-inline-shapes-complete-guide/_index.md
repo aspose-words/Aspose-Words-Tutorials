@@ -248,6 +248,6 @@ public class InlineShapePdfExporter {
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하고, 여러분의 프로젝트에 다양한 API 기능을 적용할 수 있도록 도와줍니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가적인 기능을 빠르게 습득할 수 있습니다.
 
-- [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [aspose word to pdf – Convert DOCX to PDF in Java](/words/ko/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/ko/java/document-converting/using-document-converting/)
+- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/ko/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

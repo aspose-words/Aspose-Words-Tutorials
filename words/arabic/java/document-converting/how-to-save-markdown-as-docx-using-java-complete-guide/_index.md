@@ -188,6 +188,6 @@ Conversion complete. DOCX saved to: YOUR_DIRECTORY/MarkdownWithUnderline.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل docx إلى markdown – تصدير معادلات الرياضيات إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [تحويل DOCX إلى Markdown مع تصدير الرياضيات – دليل Java كامل](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [حفظ docx كـ markdown باستخدام Aspose.Words – دليل كامل](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
+- [تحويل docx إلى markdown – تصدير معادلات الرياضيات إلى LaTeX باستخدام Aspose.Words](/words/ar/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [تحويل DOCX إلى Markdown مع تصدير الرياضيات – دليل Java كامل](/words/ar/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [حفظ docx كـ markdown باستخدام Aspose.Words – دليل كامل](/words/ar/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)

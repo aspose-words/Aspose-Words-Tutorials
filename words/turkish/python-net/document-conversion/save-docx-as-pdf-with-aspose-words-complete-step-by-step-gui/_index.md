@@ -229,6 +229,6 @@ Kodlamanın tadını çıkarın ve ekstra seçeneklerle denemeler yapın—PDF'l
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve birbirine yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Word'den LaTeX'i Dışa Aktarma: DOCX'i Markdown'a Dönüştürme ve PDF Olarak Kaydet](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Aspose.Words for Java ile Word'ü PDF'e Dönüştürme](/words/english/java/document-converting/using-document-converting/)
-- [Aspose.Words for Java ile HTML'yi Yükleme ve DOCX Olarak Kaydetme](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Word'den LaTeX'i Dışa Aktarma: DOCX'i Markdown'a Dönüştürme ve PDF Olarak Kaydet](/words/tr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Aspose.Words for Java ile Word'ü PDF'e Dönüştürme](/words/tr/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java ile HTML'yi Yükleme ve DOCX Olarak Kaydetme](/words/tr/java/document-loading-and-saving/loading-and-saving-html-documents/)

@@ -280,5 +280,5 @@ A: Ketika `PdfCompliance.PDF_UA_2` diatur, Aspose.Words membuat struktur pohon y
 ## Tutorial Terkait
 
 - [Simpan Docx Sebagai Pdf Dengan Panduan Lengkap Aspose Words Java](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Ekspor Docx Ke Pdf Panduan Lengkap Membuat Pdf yang Dapat Diakses](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Ekspor Docx Ke Pdf Panduan Lengkap Membuat Pdf yang Dapat Diakses
 - [Konversi Docx Ke Pdf Di Java Panduan Langkah demi Langkah](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)

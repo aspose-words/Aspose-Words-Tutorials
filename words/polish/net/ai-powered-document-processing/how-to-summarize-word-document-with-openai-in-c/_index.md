@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Podsumuj dokument Word przy użyciu OpenAI w C#. Dowiedz się, jak wczytać
   duży dokument, wygenerować podsumowanie i automatycznie zapisać plik z podsumowaniem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -237,4 +237,4 @@ Gdy uruchomisz program (np. `dotnet run`), powinieneś zobaczyć coś podobnego 
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Summarize word document in C# – step‑by‑step guide using AI](/words/pl/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

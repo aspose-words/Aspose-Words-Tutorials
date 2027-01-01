@@ -210,6 +210,6 @@ Nyugodtan kísérletezzen különböző címketípusokkal, címekkel és fájlhe
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden erőforrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Create New Word Document – Step‑by‑Step Guide to Adding a Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [Create word document with a plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Create New Word Document – Step‑by‑Step Guide to Adding a Structured Tag
+- [Create word document with a plain text content control](/words/hu/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- Add content control in Word document with Aspose.Words

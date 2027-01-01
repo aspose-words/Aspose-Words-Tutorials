@@ -223,6 +223,6 @@ Viel Spaß beim Programmieren, und möge Ihre Textdateien stets Unicode‑reich 
 
 ## Verwandte Tutorials
 
-- [Docx nach Txt konvertieren](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – DOCX nach PDF in Java konvertieren](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Docx nach Markdown konvertieren – Mathegleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Docx nach Txt konvertieren](/words/de/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – DOCX nach PDF in Java konvertieren](/words/de/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Docx nach Markdown konvertieren – Mathegleichungen nach LaTeX exportieren mit Aspose.Words](/words/de/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

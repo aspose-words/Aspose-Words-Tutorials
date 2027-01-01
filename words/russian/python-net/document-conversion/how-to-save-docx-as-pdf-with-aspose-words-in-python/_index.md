@@ -205,6 +205,6 @@ print(f"PDF page count: {pdf_doc.page_count}")
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Сохранить docx как pdf с Aspose.Words – Полное руководство для Java](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [save docx as pdf с Aspose.Words – Полное руководство для C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Как сохранить документ как pdf с Aspose.Words для Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Сохранить docx как pdf с Aspose.Words – Полное руководство для Java](/words/ru/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [save docx as pdf с Aspose.Words – Полное руководство для C#](/words/ru/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Как сохранить документ как pdf с Aspose.Words для Java](/words/ru/java/document-loading-and-saving/saving-documents-as-pdf/)

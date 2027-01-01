@@ -225,6 +225,6 @@ public class DocxToMarkdown {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή και αποθήκευση εικόνων Word – Μετατροπή DOCX σε Markdown χρησιμοποιώντας το Aspose.Words for Java API](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
-- [Μετατροπή DOCX σε Markdown με Aspose.Words for Java – Αποθήκευση DOCX ως Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-- [Αποθήκευση Word ως Markdown – Εξαγωγή πινάκων σε HTML με Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
+- [Εξαγωγή και αποθήκευση εικόνων Word – Μετατροπή DOCX σε Markdown χρησιμοποιώντας το Aspose.Words for Java API](/words/el/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [Μετατροπή DOCX σε Markdown με Aspose.Words for Java – Αποθήκευση DOCX ως Markdown](/words/el/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Αποθήκευση Word ως Markdown – Εξαγωγή πινάκων σε HTML με Aspose.Words](/words/el/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)

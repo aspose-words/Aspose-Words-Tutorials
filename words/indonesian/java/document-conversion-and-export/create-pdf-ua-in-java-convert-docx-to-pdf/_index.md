@@ -259,5 +259,5 @@ A: Ya, Aspose.Words mempertahankan font, tabel, header/footer, dan gaya khusus s
 ## Tutorial Terkait
 
 - [Buat Panduan Langkah demi Langkah PDF yang Dapat Diakses untuk Mengonversi Word Ke](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Ekspor Docx ke Pdf Panduan Lengkap Membuat PDF yang Dapat Diakses](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Ekspor Docx ke Pdf Panduan Lengkap Membuat PDF yang Dapat Diakses
 - [Hasilkan PDF yang Dapat Diakses dari Word dengan Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

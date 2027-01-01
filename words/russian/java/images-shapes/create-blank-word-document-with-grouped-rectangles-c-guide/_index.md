@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Создайте пустой документ Word и добавьте прямоугольную форму в C#. Узнайте,
   как вставлять формы и группировать формы в Word с помощью Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -251,5 +251,5 @@ Aspose.Words абстрагирует формат файла, поэтому т
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Вставка форм в документы Word с помощью Aspose.Words для .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Создание групповой формы в документе Word с помощью Aspose.Words для .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Вставка форм в документы Word с помощью Aspose.Words для .NET](/words/ru/net/working-with-shapes/insert-shape/)
+- [Создание групповой формы в документе Word с помощью Aspose.Words для .NET](/words/ru/net/working-with-shapes/add-group-shape/)

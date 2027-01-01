@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Infoga ett cirkeldiagram i ett Word‑dokument med Aspose.Words. Lär dig
   hur du lägger till diagram, exploderar en del och visar procentsatser på bara några
   steg.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,6 +223,6 @@ Lycka till med kodandet, och må dina dokument alltid vara lika tydliga som en p
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Infoga kolumndiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Infoga areadiagram i Word‑dokument \| Aspose.Words för .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Skapa spridningsdiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Infoga kolumndiagram i Word med Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-column-chart/)
+- [Infoga areadiagram i Word‑dokument \| Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-area-chart/)
+- [Skapa spridningsdiagram i Word med Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-scatter-chart/)

@@ -250,6 +250,6 @@ Desde aquí puedes explorar temas relacionados como **Aspose.Words PDF/UA**, **P
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Manipulación avanzada de PDF con Aspose.Words para Python: Guía completa](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Optimizar marcadores PDF usando Aspose.Words para Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Optimizar carga de PDF en Python Aspose Words omitiendo imágenes](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Manipulación avanzada de PDF con Aspose.Words para Python: Guía completa](/words/es/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimizar marcadores PDF usando Aspose.Words para Python](/words/es/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Optimizar carga de PDF en Python Aspose Words omitiendo imágenes](/words/es/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)

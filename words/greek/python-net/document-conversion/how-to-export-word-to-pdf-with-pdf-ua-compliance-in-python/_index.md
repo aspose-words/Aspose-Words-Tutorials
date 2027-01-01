@@ -150,5 +150,5 @@ print("Is PDF/UA compliant?", pdf_doc.is_compliant(ap.pdf.PdfCompliance.PDF_UA_1
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία PDF από Word – Πλήρης Οδηγός Python με Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Δημιουργία Προσβάσιμου PDF από Word με Python – Οδηγός βήμα‑βήμα](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [Δημιουργία PDF από Word – Πλήρης Οδηγός Python με Aspose.Words](/words/el/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Δημιουργία Προσβάσιμου PDF από Word με Python – Οδηγός βήμα‑βήμα](/words/el/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

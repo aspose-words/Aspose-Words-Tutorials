@@ -274,6 +274,6 @@ doc.save("YOUR_DIRECTORY/shadowed.pdf", pdf_opts)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استعادة DOCX، تصدير إلى Markdown & PDF/UA – دليل Java كامل](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
-- [كيفية تصدير markdown من DOCX باستخدام Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [كيفية حفظ Word كـ PDF وتحويل DOCX إلى Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [كيفية استعادة DOCX، تصدير إلى Markdown & PDF/UA – دليل Java كامل](/words/ar/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
+- [كيفية تصدير markdown من DOCX باستخدام Aspose.Words for Python](/words/ar/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [كيفية حفظ Word كـ PDF وتحويل DOCX إلى Markdown](/words/ar/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

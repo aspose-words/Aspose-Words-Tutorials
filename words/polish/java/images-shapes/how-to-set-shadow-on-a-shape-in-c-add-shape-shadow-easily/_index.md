@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Jak szybko ustawić cień na kształcie. Dowiedz się, jak dodać cień do
   kształtu, ustawić kolor cienia i dostosować cień kształtu za pomocą Aspose.Words
   dla .NET.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

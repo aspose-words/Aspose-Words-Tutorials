@@ -213,6 +213,6 @@ Máte otázky nebo obtížný soubor, který se vám nedaří opravit? Zanechte 
 
 ## Související tutoriály
 
-- [Obnovit poškozený docx – Kompletní průvodce opravou a zpracováním dokumentů](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Obnovit poškozený docx – Kompletní průvodce opravou a zpracováním dokumentů](/words/cs/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/cs/java/document-converting/converting-documents-images/)
+- [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/loading-and-saving-html-documents/)

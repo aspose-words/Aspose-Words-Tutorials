@@ -202,6 +202,6 @@ signatureOptions.setXmlDsigLevel(XmlDsigLevel.XADES_T);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ανίχνευση ψηφιακής υπογραφής σε έγγραφο Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Επαλήθευση ψηφιακής υπογραφής με Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Διαχείριση ψηφιακής υπογραφής Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Ανίχνευση ψηφιακής υπογραφής σε έγγραφο Word](/words/el/net/programming-with-fileformat/detect-document-signatures/)
+- [Επαλήθευση ψηφιακής υπογραφής με Aspose.Words for Java](/words/el/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Διαχείριση ψηφιακής υπογραφής Aspose Words Java](/words/el/java/security-protection/aspose-words-java-digital-signature-management/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Buat dokumen Word kosong dengan C# dan pelajari cara menyisipkan bentuk
   grup, lalu tambahkan bentuk persegi panjang ke dalam grup. Panduan ini mencakup
   cara mengelompokkan beberapa bentuk langkah demi langkah.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -153,5 +153,5 @@ Silakan sesuaikan kode untuk kebutuhan pelaporan atau pembuatan diagram Anda sen
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat dokumen Word kosong dan mengelompokkan bentuk di C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [Cara mengelompokkan bentuk di Word dan menambahkan bentuk ke dokumen Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [Cara membuat dokumen Word kosong dan mengelompokkan bentuk di C#](/words/id/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [Cara mengelompokkan bentuk di Word dan menambahkan bentuk ke dokumen Word](/words/id/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

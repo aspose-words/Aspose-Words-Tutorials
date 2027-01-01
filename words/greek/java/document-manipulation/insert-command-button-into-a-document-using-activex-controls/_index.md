@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Εισαγάγετε κουμπί εντολής σε ένα έγγραφο με ActiveX. Μάθετε πώς να προσθέσετε
   διαδραστικό κουμπί, να ορίσετε το κείμενο του κουμπιού και να προσθέσετε έλεγχο
   ActiveX σε λίγα βήματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -191,6 +191,6 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα-βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εισαγάγετε κουμπί ActiveX στο Word – Ορισμός λεζάντας κουμπιού](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [Πώς να ορίσετε τη θέση του κουμπιού σε έγγραφο Word με Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Δημιουργία κενό έγγραφο Word και προσθήκη κουμπιού ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Πώς να εισαγάγετε κουμπί ActiveX στο Word – Ορισμός λεζάντας κουμπιού](/words/el/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Πώς να ορίσετε τη θέση του κουμπιού σε έγγραφο Word με Java](/words/el/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Δημιουργία κενό έγγραφο Word και προσθήκη κουμπιού ActiveX (Java)](/words/el/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

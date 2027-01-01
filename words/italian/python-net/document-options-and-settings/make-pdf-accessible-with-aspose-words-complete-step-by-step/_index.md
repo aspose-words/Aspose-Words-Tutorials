@@ -243,6 +243,6 @@ Provalo, adatta le opzioni al tuo progetto e lascia che i tuoi PDF parlino a tut
 
 ## Cosa Dovresti Imparare Dopo?
 
-- [Crea PDF Accessibile – Guida Passo‑Passo per la Conformità PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Manipolazione Avanzata di PDF con Aspose.Words per Python: Guida Completa](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Ottimizza i Segnalibri PDF Usando Aspose.Words per Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Crea PDF Accessibile – Guida Passo‑Passo per la Conformità PDF/UA](/words/it/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Manipolazione Avanzata di PDF con Aspose.Words per Python: Guida Completa](/words/it/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Ottimizza i Segnalibri PDF Usando Aspose.Words per Python](/words/it/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

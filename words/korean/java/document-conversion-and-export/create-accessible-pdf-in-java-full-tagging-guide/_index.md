@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Java에서 단계별 코드로 접근성 PDF 만들기. 접근성을 위해 PDF에 태그를 추가하는 방법과 PdfSaveOptions를
   사용하여 PDF 태깅을 활성화하는 방법을 배웁니다.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility
@@ -209,6 +209,6 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## 관련 튜토리얼
 
-- [Word에서 접근 가능한 PDF 만들기 – PDF/UA로 변환](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [DOCX에서 접근 가능한 PDF 만들기 – 완전 가이드](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Aspose.Words for Java로 문서를 PDF로 저장하는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Word에서 접근 가능한 PDF 만들기 – PDF/UA로 변환](/words/ko/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [DOCX에서 접근 가능한 PDF 만들기 – 완전 가이드](/words/ko/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Aspose.Words for Java로 문서를 PDF로 저장하는 방법](/words/ko/java/document-loading-and-saving/saving-documents-as-pdf/)

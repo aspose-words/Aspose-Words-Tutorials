@@ -257,6 +257,6 @@ La consola imprimirá `hidden: true` para el logotipo, demostrando que la bander
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo ocultar una imagen en Word en un documento usando Java](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Crear documento Word Java – Insertar y ocultar imágenes con Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Ocultar imagen en Word – guía paso a paso en Java con Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Cómo ocultar una imagen en Word en un documento usando Java](/words/es/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Crear documento Word Java – Insertar y ocultar imágenes con Aspose.Words](/words/es/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Ocultar imagen en Word – guía paso a paso en Java con Aspose](/words/es/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

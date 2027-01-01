@@ -255,6 +255,6 @@ Konsola wypisze `hidden: true` dla logo, co potwierdza, że flaga została popra
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ukryć obraz w dokumencie Word przy użyciu Javy](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Utwórz dokument Word Java – wstaw i ukryj obrazy z Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Ukryj obraz w Word – przewodnik krok po kroku w Javie z Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Jak ukryć obraz w dokumencie Word przy użyciu Javy](/words/pl/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Utwórz dokument Word Java – wstaw i ukryj obrazy z Aspose.Words](/words/pl/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Ukryj obraz w Word – przewodnik krok po kroku w Javie z Aspose](/words/pl/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

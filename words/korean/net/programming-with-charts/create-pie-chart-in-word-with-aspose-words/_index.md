@@ -258,6 +258,6 @@ lic.SetLicense("Aspose.Words.lic");
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방법을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Words를 사용하여 Word 문서에 원형 차트 만드는 방법](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [Aspose.Words로 원형 차트 Word 문서 만들기](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [Java를 사용하여 Word 문서에 원형 차트 추가하는 방법](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [Aspose.Words를 사용하여 Word 문서에 원형 차트 만드는 방법](/words/ko/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [Aspose.Words로 원형 차트 Word 문서 만들기](/words/ko/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [Java를 사용하여 Word 문서에 원형 차트 추가하는 방법](/words/ko/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

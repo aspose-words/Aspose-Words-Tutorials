@@ -224,6 +224,6 @@ Boyut, başlık ve konumlandırma ile deneyler yaparak UI tasarımınıza uygun 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Word Belgelerinde OLE Nesneleri ve ActiveX Kontrolleri Gömme](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Aspose.Words for Java'da DocumentBuilder ile form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Java ile Word'de dikdörtgen şekil oluşturma – Tam Kılavuz](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Word Belgelerinde OLE Nesneleri ve ActiveX Kontrolleri Gömme](/words/tr/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Aspose.Words for Java'da DocumentBuilder ile form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Java ile Word'de dikdörtgen şekil oluşturma – Tam Kılavuz](/words/tr/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

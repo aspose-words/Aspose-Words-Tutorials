@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Créer un document Word de façon programmatique et apprendre comment enregistrer
   le bouton du document Word, insérer le bouton de commande Word, et définir la légende
   du bouton de commande à l'aide de DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ Maintenant que vous savez comment **créer un document Word programmatique**, **
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un nouveau document Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Créer un document Word avec Aspose.Words pour .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Créer un nouveau document Word](/words/fr/net/add-content-using-documentbuilder/create-new-document/)
+- [Créer un document Word avec Aspose.Words pour .NET](/words/fr/net/add-content-using-document-builder/insert-paragraph/)
+- [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/fr/net/add-content-using-document-builder/insert-inline-image/)

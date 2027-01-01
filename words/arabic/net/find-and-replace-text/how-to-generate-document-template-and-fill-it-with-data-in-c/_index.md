@@ -216,6 +216,6 @@ Verification – name found: True
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [مستند Word - البحث والاستبدال النص](/words/english/net/find-and-replace-text/)
-- [إنشاء مستند Word](/words/english/java/word-processing/generate-word-document/)
-- [استعادة DOCX تالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [مستند Word - البحث والاستبدال النص](/words/ar/net/find-and-replace-text/)
+- [إنشاء مستند Word](/words/ar/java/word-processing/generate-word-document/)
+- [استعادة DOCX تالف – فتح وتحميل مستند Word](/words/ar/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

@@ -229,6 +229,6 @@ Silakan bereksperimen dengan dimensi, data seri, dan opsi styling untuk membuat 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Sisipkan Diagram Area ke Dokumen Word](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/id/java/document-conversion-and-export/using-charts/)
+- [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Sisipkan Diagram Area ke Dokumen Word](/words/id/net/programming-with-charts/insert-area-chart/)

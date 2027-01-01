@@ -197,6 +197,6 @@ Flaggan `export_floating_shapes_as_inline_tag` bestämmer om former blir en del 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown & Spara som PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Spara Word som PDF i C# – Fullständig guide för att konvertera DOCX till PDF med formexport](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Hur man exporterar LaTeX från Word och konverterar DOCX till Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
+- [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown & Spara som PDF](/words/sv/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Spara Word som PDF i C# – Fullständig guide för att konvertera DOCX till PDF med formexport](/words/sv/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Hur man exporterar LaTeX från Word och konverterar DOCX till Markdown](/words/sv/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)

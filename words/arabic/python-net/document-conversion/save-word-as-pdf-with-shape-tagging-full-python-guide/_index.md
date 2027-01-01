@@ -226,5 +226,5 @@ python convert_to_accessible_pdf.py
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [إنشاء PDF قابل للوصول من Word – التحويل إلى PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [حفظ Word كملف PDF باستخدام Aspose.Words – دليل C# كامل](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [إنشاء PDF قابل للوصول من Word – التحويل إلى PDF/UA](/words/ar/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [حفظ Word كملف PDF باستخدام Aspose.Words – دليل C# كامل](/words/ar/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

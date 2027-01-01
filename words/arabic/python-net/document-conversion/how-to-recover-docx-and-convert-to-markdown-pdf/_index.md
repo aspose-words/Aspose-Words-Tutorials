@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: كيفية استعادة DOCX باستخدام Aspose.Words وتحويل DOCX إلى Markdown وPDF
   في بايثون. اتبع هذا الدليل خطوة بخطوة لحفظ ملفات Markdown بسهولة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -171,4 +171,4 @@ print(f"PDF saved to {pdf_output}")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [استعادة DOCX تالف وتحويل Word إلى Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [استعادة DOCX تالف وتحويل Word إلى Markdown](/words/ar/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

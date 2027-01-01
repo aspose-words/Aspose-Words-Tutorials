@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Вставьте прямоугольную форму в документ Word с помощью C#. Узнайте, как
   группировать формы в Word, сохранять документ в формате docx и использовать DocumentBuilder
   для сложных макетов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -217,6 +217,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать групповую форму в документе Word с использованием Aspose.Words для .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Вставка фигур в документы Word с использованием Aspose.Words для .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Создание прямоугольной фигуры в Word с Aspose.Words – пошаговое руководство](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Создать групповую форму в документе Word с использованием Aspose.Words для .NET](/words/ru/net/working-with-shapes/add-group-shape/)
+- [Вставка фигур в документы Word с использованием Aspose.Words для .NET](/words/ru/net/working-with-shapes/insert-shape/)
+- [Создание прямоугольной фигуры в Word с Aspose.Words – пошаговое руководство](/words/ru/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

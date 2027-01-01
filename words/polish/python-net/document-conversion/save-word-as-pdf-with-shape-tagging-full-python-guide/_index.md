@@ -229,5 +229,5 @@ Właśnie omówiliśmy, jak **save Word as PDF** zapewniając, że unoszące si�
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Utwórz dostępny PDF z Worda – Konwersja do PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Zapisz Word jako PDF z Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Utwórz dostępny PDF z Worda – Konwersja do PDF/UA](/words/pl/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Zapisz Word jako PDF z Aspose.Words – Kompletny przewodnik C#](/words/pl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

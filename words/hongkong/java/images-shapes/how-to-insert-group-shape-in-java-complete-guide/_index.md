@@ -219,6 +219,6 @@ doc.save("GroupShapeDemo.pdf", SaveFormat.PDF);
 
 以下教學與本篇內容密切相關，能進一步深化你對 API 的運用，並提供其他實作方式供你在專案中參考：
 
-- [建立 Word 文件 Java – 新增帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並新增內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [在 Word 中使用 Aspose.Words 建立矩形形狀 – 步驟指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [建立 Word 文件 Java – 新增帶陰影效果的矩形形狀](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [如何使用 Aspose.Words for Java 的 DocumentBuilder 建立表單欄位並新增內容](/words/zh-hant/java/document-manipulation/adding-content-using-documentbuilder/)
+- [在 Word 中使用 Aspose.Words 建立矩形形狀 – 步驟指南](/words/zh-hant/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

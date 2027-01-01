@@ -239,5 +239,5 @@ Loaded font sources:
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 확장하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [시스템 및 사용자 정의 폴더에 글꼴 폴더 설정](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [Aspose.Words에서 글꼴 감지 – 경고 및 설정 처리](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [시스템 및 사용자 정의 폴더에 글꼴 폴더 설정](/words/ko/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [Aspose.Words에서 글꼴 감지 – 경고 및 설정 처리](/words/ko/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

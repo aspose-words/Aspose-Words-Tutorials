@@ -186,6 +186,6 @@ Artık Java'da **Word'ü markdown olarak kaydetme** ve **tabloları html olarak 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Word'ten LaTeX Dışa Aktarma: DOCX'i Markdown'a Dönüştür & PDF Olarak Kaydet](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Word'ü HTML'e Dönüştür ve Belgeleri HTML Sayfalarına Böl Aspose.Words for Java ile](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
-- [HTML'i Yükle ve Aspose.Words for Java ile DOCX Olarak Kaydet](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Word'ten LaTeX Dışa Aktarma: DOCX'i Markdown'a Dönüştür & PDF Olarak Kaydet](/words/tr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Word'ü HTML'e Dönüştür ve Belgeleri HTML Sayfalarına Böl Aspose.Words for Java ile](/words/tr/java/document-manipulation/splitting-documents-into-html-pages/)
+- [HTML'i Yükle ve Aspose.Words for Java ile DOCX Olarak Kaydet](/words/tr/java/document-loading-and-saving/loading-and-saving-html-documents/)

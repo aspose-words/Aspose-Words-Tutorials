@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Vytvořte prázdný dokument Word a naučte se, jak vložit radarový graf
   do souboru Word pomocí DocumentBuilder – krok za krokem průvodce.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -263,6 +263,6 @@ Neváhejte experimentovat s kódem, upravit rozměry nebo nahradit ukázková da
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vložení sloupcového grafu do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Vytvoření rozptylového grafu ve Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Vložení bublinového grafu do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Vložení sloupcového grafu do Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-column-chart/)
+- [Vytvoření rozptylového grafu ve Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-scatter-chart/)
+- [Vložení bublinového grafu do Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-bubble-chart/)

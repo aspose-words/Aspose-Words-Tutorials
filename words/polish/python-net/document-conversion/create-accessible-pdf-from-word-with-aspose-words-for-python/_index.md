@@ -246,6 +246,6 @@ Gotowy, aby zastosować nową wiedzę w praktyce? Uruchom skrypt, otwórz powsta
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz dostępny PDF z DOCX przy użyciu Aspose.Words](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
-- [Jak utworzyć dostępny PDF z dokumentu Word przy użyciu Pythona](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
-- [Uczyń PDF dostępnym z Aspose.Words – Kompletny przewodnik krok po kroku](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
+- [Utwórz dostępny PDF z DOCX przy użyciu Aspose.Words](/words/pl/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
+- [Jak utworzyć dostępny PDF z dokumentu Word przy użyciu Pythona](/words/pl/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
+- [Uczyń PDF dostępnym z Aspose.Words – Kompletny przewodnik krok po kroku](/words/pl/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)

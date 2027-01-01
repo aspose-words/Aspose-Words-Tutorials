@@ -205,6 +205,6 @@ Känn dig fri att experimentera med koden, justera platshållaren eller kedja yt
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Hur man skapar en vanlig textfil med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Hur man lägger till vattenstämpel – Dokumentkonvertering och export med Aspose.Words för Java](/words/english/java/document-conversion-and-export/)
+- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hur man skapar en vanlig textfil med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Hur man lägger till vattenstämpel – Dokumentkonvertering och export med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/)

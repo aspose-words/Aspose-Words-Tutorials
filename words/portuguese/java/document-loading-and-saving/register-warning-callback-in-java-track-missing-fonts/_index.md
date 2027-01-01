@@ -246,6 +246,6 @@ Happy coding, and may your documents always render exactly as you intended!
 
 ## O que você deve aprender a seguir?
 
-- [Callback de Aviso em Documento Word](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Personalizar Cores de Tema & Fontes no Aspose.Words Java: Um Guia Abrangente](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Rastrear Alterações em Documentos Word Usando Aspose.Words Java: Um Guia Completo sobre Revisões de Documentos](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Callback de Aviso em Documento Word](/words/pt/net/programming-with-loadoptions/warning-callback/)
+- [Personalizar Cores de Tema & Fontes no Aspose.Words Java: Um Guia Abrangente](/words/pt/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Rastrear Alterações em Documentos Word Usando Aspose.Words Java: Um Guia Completo sobre Revisões de Documentos](/words/pt/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

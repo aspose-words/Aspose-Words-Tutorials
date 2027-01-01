@@ -146,6 +146,6 @@ doc.save("YOUR_DIRECTORY/output.docx")
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Добавить тень к фигуре в Python с Aspose.Words – Полное руководство](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [Как применить эффект тени к фигуре Word с Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [Создание документа Word на Python – Руководство по добавлению тени к фигуре](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [Добавить тень к фигуре в Python с Aspose.Words – Полное руководство](/words/ru/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [Как применить эффект тени к фигуре Word с Aspose.Words](/words/ru/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [Создание документа Word на Python – Руководство по добавлению тени к фигуре](/words/ru/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

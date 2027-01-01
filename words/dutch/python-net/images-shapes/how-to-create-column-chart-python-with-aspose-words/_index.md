@@ -175,6 +175,6 @@ Vervolgens kun je de **Aspose.Words chart**‑API verkennen om legenda’s, as�
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een kolomgrafiek maken met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Kolomgrafiek invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Een eenvoudige kolomgrafiek invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [Hoe een kolomgrafiek maken met Aspose.Words voor Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Kolomgrafiek invoegen in Word met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-column-chart/)
+- [Een eenvoudige kolomgrafiek invoegen in Word met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-simple-column-chart/)

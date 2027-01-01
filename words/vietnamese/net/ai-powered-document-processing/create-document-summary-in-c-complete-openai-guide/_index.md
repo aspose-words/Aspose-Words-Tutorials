@@ -299,6 +299,6 @@ Trong thư mục `SummaryOutput` bạn sẽ thấy:
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu Tài Liệu dưới dạng TXT – Hướng Dẫn C# Toàn Diện để Chuyển DOCX sang Văn Bản Thuần](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Lưu Tài Liệu dưới dạng Txt – Xuất Công Thức Toán Word sang LaTeX trong C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Tạo Tài Liệu Word Mới](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Lưu Tài Liệu dưới dạng TXT – Hướng Dẫn C# Toàn Diện để Chuyển DOCX sang Văn Bản Thuần](/words/vi/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Lưu Tài Liệu dưới dạng Txt – Xuất Công Thức Toán Word sang LaTeX trong C#](/words/vi/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Tạo Tài Liệu Word Mới](/words/vi/net/add-content-using-documentbuilder/create-new-document/)

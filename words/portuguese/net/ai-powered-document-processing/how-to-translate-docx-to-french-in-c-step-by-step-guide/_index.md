@@ -234,6 +234,6 @@ Feliz codificação, e sinta‑se à vontade para experimentar outros idiomas ou
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como traduzir DOCX para francês e automatizar a tradução de documentos](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Criar um documento Word em branco e traduzi‑lo para francês](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [Como traduzir docx para francês com IA em C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Como traduzir DOCX para francês e automatizar a tradução de documentos](/words/pt/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Criar um documento Word em branco e traduzi‑lo para francês](/words/pt/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [Como traduzir docx para francês com IA em C#](/words/pt/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

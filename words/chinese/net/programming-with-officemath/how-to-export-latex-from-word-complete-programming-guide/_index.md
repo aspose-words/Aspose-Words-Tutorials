@@ -210,4 +210,4 @@ dotnet run
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [将文档保存为 Txt – 在 C# 中导出 Word 公式为 LaTeX](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [将文档保存为 Txt – 在 C# 中导出 Word 公式为 LaTeX](/words/zh/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

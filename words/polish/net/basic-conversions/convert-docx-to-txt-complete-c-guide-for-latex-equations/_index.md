@@ -214,5 +214,5 @@ Masz pytania lub chcesz podzielić się własnymi usprawnieniami? zostaw komenta
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz docx jako txt – Eksportuj równania Word do LaTeX w C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Zapisz dokument jako TXT – Kompletny przewodnik C# do konwersji DOCX na zwykły tekst](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Zapisz docx jako txt – Eksportuj równania Word do LaTeX w C#](/words/pl/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Zapisz dokument jako TXT – Kompletny przewodnik C# do konwersji DOCX na zwykły tekst](/words/pl/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

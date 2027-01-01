@@ -206,6 +206,6 @@ doc.save("plain.pdf", plainOpts);
 
 ## Related Tutorials
 
-- [สร้าง PDF ที่เข้าถึงได้ – คู่มือขั้นตอนเต็มสำหรับการปฏิบัติตาม PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [วิธีสร้างเอกสาร PDF ด้วย Aspose.Words สำหรับ Java | Document Processing API](/words/english/java/)
-- [วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown และบันทึกเป็น PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [สร้าง PDF ที่เข้าถึงได้ – คู่มือขั้นตอนเต็มสำหรับการปฏิบัติตาม PDF/UA Compliance](/words/th/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [วิธีสร้างเอกสาร PDF ด้วย Aspose.Words สำหรับ Java | Document Processing API](/words/th/java/)
+- [วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown และบันทึกเป็น PDF](/words/th/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

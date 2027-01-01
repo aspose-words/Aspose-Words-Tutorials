@@ -230,6 +230,6 @@ public class FootnoteStyler {
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Words for Java を使用して文書を PDF として保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [テーブルのセル枠線を変更する方法 – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
-- [透かしを追加する方法 – Aspose.Words for Java を使用した文書変換とエクスポート](/words/english/java/document-conversion-and-export/)
+- [Aspose.Words for Java を使用して文書を PDF として保存する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [テーブルのセル枠線を変更する方法 – Aspose.Words for Java](/words/ja/java/document-conversion-and-export/formatting-tables-and-table-styles/)
+- [透かしを追加する方法 – Aspose.Words for Java を使用した文書変換とエクスポート](/words/ja/java/document-conversion-and-export/)

@@ -181,6 +181,6 @@ public class DoughnutAndPieDemo {
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [How to create doughnut chart in a Word document with Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Save Word document after editing doughnut chart in Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [How to create doughnut chart in a Word document with Java](/words/ja/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Save Word document after editing doughnut chart in Java](/words/ja/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/ja/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

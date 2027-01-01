@@ -317,5 +317,5 @@ Byt ut de stub‑ade `Summarize`‑metoderna mot riktiga HTTP‑anrop till respe
 
 Följande tutorials täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Create markdown from word – Complete C# Guide](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- Create markdown from word – Complete C# Guide
+- [Create a Word Document with Table Using Aspose.Words](/words/sv/net/add-content-using-document-builder/build-table/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Buat PDF yang dapat diakses di Java dengan kode langkah demi langkah.
   Pelajari cara menandai PDF untuk aksesibilitas dan mengaktifkan penandaan PDF menggunakan
   PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility
@@ -223,6 +223,6 @@ Jika salah satu dari item tersebut tidak ada, periksa kembali langkah-langkah di
 
 ## Tutorial Terkait
 
-- [Buat PDF yang Aksesibel dari Word – Konversi ke PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Buat PDF yang Aksesibel dari DOCX – Panduan Lengkap](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Cara menyimpan dokumen sebagai PDF dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Buat PDF yang Aksesibel dari Word – Konversi ke PDF/UA](/words/id/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Buat PDF yang Aksesibel dari DOCX – Panduan Lengkap](/words/id/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Cara menyimpan dokumen sebagai PDF dengan Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/saving-documents-as-pdf/)

@@ -204,6 +204,6 @@ Als Nächstes erkunden Sie verwandte Themen wie **extracting text from accessibl
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Barrierefreies PDF aus DOCX erstellen – Vollständiger Aspose‑Leitfaden](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [Barrierefreies PDF aus DOCX erstellen – Vollständiger Leitfaden](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Barrierefreies PDF – Schritt‑für‑Schritt‑Leitfaden für PDF/UA‑Konformität](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Barrierefreies PDF aus DOCX erstellen – Vollständiger Aspose‑Leitfaden](/words/de/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [Barrierefreies PDF aus DOCX erstellen – Vollständiger Leitfaden](/words/de/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Barrierefreies PDF – Schritt‑für‑Schritt‑Leitfaden für PDF/UA‑Konformität](/words/de/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Erfahren Sie, wie Sie Formen in Word mit C# gruppieren. Dieser Leitfaden
   zeigt, wie man ein Rechteck einfügt, mehrere Formen gruppiert und programmgesteuert
   eine leere Word‑Datei erstellt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -282,5 +282,5 @@ Sie können dann die Zeile `new Document()` im Hauptprogramm durch `CreateBlankW
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Gruppierte Form in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
-- [Formen in Word‑Dokumenten mit Aspose.Words für .NET einfügen](/words/english/net/working-with-shapes/insert-shape/)
+- [Gruppierte Form in Word‑Dokument mit Aspose.Words für .NET erstellen](/words/de/net/working-with-shapes/add-group-shape/)
+- [Formen in Word‑Dokumenten mit Aspose.Words für .NET einfügen](/words/de/net/working-with-shapes/insert-shape/)

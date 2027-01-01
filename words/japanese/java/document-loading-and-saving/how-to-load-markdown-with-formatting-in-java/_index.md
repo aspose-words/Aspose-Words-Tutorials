@@ -225,6 +225,6 @@ Rendered HTML snippet:
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [カスタムインポートオプションで Java の markdown ドキュメントをロードする方法](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [Aspose.Words を使用して Java で Markdown ファイルを読み込み・ロードする方法](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Java で Markdown をロードする方法 – 完全ガイド](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [カスタムインポートオプションで Java の markdown ドキュメントをロードする方法](/words/ja/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [Aspose.Words を使用して Java で Markdown ファイルを読み込み・ロードする方法](/words/ja/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Java で Markdown をロードする方法 – 完全ガイド](/words/ja/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

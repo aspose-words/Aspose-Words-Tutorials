@@ -288,6 +288,6 @@ public class RecoveryModeDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استعادة docx تالف – دليل كامل لإصلاح ومعالجة المستندات](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [كيفية دمج ملفات DOCX متعددة باستخدام Aspose.Words for Java](/words/english/java/document-merging/using-document-merging/)
+- [استعادة docx تالف – دليل كامل لإصلاح ومعالجة المستندات](/words/ar/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/ar/java/document-converting/converting-documents-images/)
+- [كيفية دمج ملفات DOCX متعددة باستخدام Aspose.Words for Java](/words/ar/java/document-merging/using-document-merging/)

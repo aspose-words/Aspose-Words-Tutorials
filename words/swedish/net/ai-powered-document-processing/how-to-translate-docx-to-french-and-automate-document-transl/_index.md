@@ -248,6 +248,6 @@ Känn dig fri att experimentera med koden, anpassa den till dina egna filstruktu
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Java‑textsammanfattning & översättning med Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [AI‑sammanfattning & översättning i Python: Aspose.Words och OpenAI‑guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Hur man skapar en vanlig textfil med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Java‑textsammanfattning & översättning med Aspose.Words & AI](/words/sv/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [AI‑sammanfattning & översättning i Python: Aspose.Words och OpenAI‑guide](/words/sv/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Hur man skapar en vanlig textfil med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/saving-documents-as-text-files/)

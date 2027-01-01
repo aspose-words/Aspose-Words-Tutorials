@@ -277,6 +277,6 @@ class Program
 
 以下教學與本指南緊密相關，能在此基礎上進一步深化技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索不同的實作方式。
 
-- [在 Word 中使用 Aspose.Words for .NET 插入直條圖](/words/english/net/working-with-charts/insert-column-chart/)
-- [使用 Aspose.Words for .NET 建立 Word 散點圖](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [在 Word 文件中插入區域圖 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [在 Word 中使用 Aspose.Words for .NET 插入直條圖](/words/zh-hant/net/working-with-charts/insert-column-chart/)
+- [使用 Aspose.Words for .NET 建立 Word 散點圖](/words/zh-hant/net/working-with-charts/insert-scatter-chart/)
+- [在 Word 文件中插入區域圖 | Aspose.Words for .NET](/words/zh-hant/net/working-with-charts/insert-area-chart/)

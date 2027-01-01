@@ -181,6 +181,6 @@ public class DoughnutAndPieDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مخطط دونات في مستند Word باستخدام Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [حفظ مستند Word بعد تعديل مخطط الدونات في Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [إدراج مخطط دائري في Java – تفجير، تدوير وتحديد الشرائح](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [كيفية إنشاء مخطط دونات في مستند Word باستخدام Java](/words/ar/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [حفظ مستند Word بعد تعديل مخطط الدونات في Java](/words/ar/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [إدراج مخطط دائري في Java – تفجير، تدوير وتحديد الشرائح](/words/ar/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

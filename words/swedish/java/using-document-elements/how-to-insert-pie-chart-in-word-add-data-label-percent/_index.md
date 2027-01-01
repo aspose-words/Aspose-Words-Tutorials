@@ -203,6 +203,6 @@ Känn dig fri att justera dimensioner, färger eller datakälla (t.ex. en databa
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Infoga områdesdiagram i Word‑dokument \| Aspose.Words för .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Infoga ett bubbeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-column-chart/)
+- [Infoga områdesdiagram i Word‑dokument \| Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-area-chart/)
+- [Infoga ett bubbeldiagram i Word med Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-bubble-chart/)

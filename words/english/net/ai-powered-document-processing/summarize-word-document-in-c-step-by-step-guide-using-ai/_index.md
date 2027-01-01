@@ -281,6 +281,6 @@ By following this guide you now know how to **summarize word document** files ef
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Use Temp Folder In Word Document](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Load With Encoding In Word Document](/words/net/programming-with-loadoptions/load-with-encoding/)
+- [Load Encrypted In Word Document](/words/net/programming-with-loadoptions/load-encrypted-document/)
+- [Use Temp Folder In Word Document](/words/net/programming-with-loadoptions/use-temp-folder/)

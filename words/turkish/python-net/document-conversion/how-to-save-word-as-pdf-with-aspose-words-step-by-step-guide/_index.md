@@ -204,5 +204,5 @@ Buradan, **aspose word to pdf** toplu işleme, `PdfSaveOptions` ile filigran ekl
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words ile Word'ü PDF olarak kaydetme – Tam C# Rehberi](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Aspose Words ile Word'ü PDF olarak kaydetme – Tam C# Rehberi](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words ile Word'ü PDF olarak kaydetme – Tam C# Rehberi](/words/tr/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose Words ile Word'ü PDF olarak kaydetme – Tam C# Rehberi](/words/tr/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

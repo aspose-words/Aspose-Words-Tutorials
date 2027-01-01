@@ -208,6 +208,6 @@ public class SDTDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर सीख सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java के साथ plain text फ़ाइल कैसे बनाएं](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Aspose.Words for Java में Watermark जोड़ना – दस्तावेज़ रूपांतरण और निर्यात](/words/english/java/document-conversion-and-export/)
+- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java के साथ plain text फ़ाइल कैसे बनाएं](/words/hi/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Aspose.Words for Java में Watermark जोड़ना – दस्तावेज़ रूपांतरण और निर्यात](/words/hi/java/document-conversion-and-export/)

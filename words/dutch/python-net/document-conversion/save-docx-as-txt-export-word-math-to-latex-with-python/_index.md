@@ -268,5 +268,5 @@ Probeer het script, pas het aan je eigen pipelines aan, en laat de **export word
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Document opslaan als TXT – Snelle gids voor het exporteren van Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [Docx converteren naar markdown – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Document opslaan als TXT – Snelle gids voor het exporteren van Word Math](/words/nl/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [Docx converteren naar markdown – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/nl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

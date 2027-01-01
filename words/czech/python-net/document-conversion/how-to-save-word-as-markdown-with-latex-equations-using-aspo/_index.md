@@ -240,6 +240,6 @@ Neváhejte experimentovat s volitelnými nastaveními, integrovat registraci fon
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit Word jako Markdown – Kompletní průvodce převodem DOCX na Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [Uložit Word jako markdown – Exportovat matematiku do LaTeXu s Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [Uložit docx jako markdown – Exportovat Word Math do LaTeXu s Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [Uložit Word jako Markdown – Kompletní průvodce převodem DOCX na Markdown](/words/cs/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [Uložit Word jako markdown – Exportovat matematiku do LaTeXu s Java](/words/cs/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [Uložit docx jako markdown – Exportovat Word Math do LaTeXu s Aspose.Words](/words/cs/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

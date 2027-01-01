@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Words for C#'de şekil gizli özelliğini nasıl ayarlayacağınızı
   öğrenin. Bu kılavuz, bir resim eklemeyi ve şekli UI'da veya yazdırma çıktısında
   hiç görünmeyecek şekilde gizlemeyi gösterir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -190,6 +190,6 @@ Farklı görüntü formatları, belge düzenleri ve dışa aktarma hedefleriyle 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Word'de dikdörtgen şekil oluşturma – Adım adım rehber](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Aspose.Words for .NET kullanarak Word belgesinde Grup Şekli oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words kullanarak Word belgesine Satır İçi Görüntü ekleme](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Word'de dikdörtgen şekil oluşturma – Adım adım rehber](/words/tr/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Aspose.Words for .NET kullanarak Word belgesinde Grup Şekli oluşturma](/words/tr/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words kullanarak Word belgesine Satır İçi Görüntü ekleme](/words/tr/net/add-content-using-document-builder/insert-inline-image/)

@@ -196,5 +196,5 @@ A: Aspose.Words `SaveFormat.MARKDOWN` को सपोर्ट करता ह
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Convert docx to txt – Word को साधारण टेक्स्ट के रूप में सहेजने का पूर्ण गाइड](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Save docx as txt – C# के साथ Word Math को LaTeX में निर्यात](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Convert docx to txt – Word को साधारण टेक्स्ट के रूप में सहेजने का पूर्ण गाइड](/words/hi/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Save docx as txt – C# के साथ Word Math को LaTeX में निर्यात](/words/hi/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

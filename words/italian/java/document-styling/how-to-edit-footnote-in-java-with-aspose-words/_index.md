@@ -212,6 +212,6 @@ Ognuna di queste estensioni si basa sulla stessa superficie API che hai usato pe
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Imposta la posizione di Note a piè di pagina e Note di chiusura](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Come creare campi modulo e aggiungere contenuti usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Come impostare LoadOptions in Aspose.Words per Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Imposta la posizione di Note a piè di pagina e Note di chiusura](/words/it/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Come creare campi modulo e aggiungere contenuti usando DocumentBuilder in Aspose.Words per Java](/words/it/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Come impostare LoadOptions in Aspose.Words per Java](/words/it/java/document-loading-and-saving/using-load-options/)

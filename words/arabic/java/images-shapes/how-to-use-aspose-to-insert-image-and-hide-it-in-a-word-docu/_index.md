@@ -205,6 +205,6 @@ public class InsertAndHideImage {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إدراج صورة في docx وإخفاء الصورة في Word باستخدام Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [إنشاء مستند Word بصورة مخفية في Java باستخدام Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [إخفاء صورة في Word – دليل Java خطوة بخطوة مع Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [كيفية إدراج صورة في docx وإخفاء الصورة في Word باستخدام Java](/words/ar/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [إنشاء مستند Word بصورة مخفية في Java باستخدام Aspose.Words](/words/ar/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [إخفاء صورة في Word – دليل Java خطوة بخطوة مع Aspose](/words/ar/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

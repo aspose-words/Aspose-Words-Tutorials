@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Aspose.Words for Java を使用して空白の Word 文書を作成 – プレースホルダー テキストの設定方法、プレーンテキスト
   コントロールの追加方法、そして文書を docx として保存する方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -200,5 +200,5 @@ public class SDTDemo {
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [JavaでWord文書を作成 – 影付き長方形シェイプを追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Javaでプレーンテキストファイルを作成する方法](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [JavaでWord文書を作成 – 影付き長方形シェイプを追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Javaでプレーンテキストファイルを作成する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-text-files/)

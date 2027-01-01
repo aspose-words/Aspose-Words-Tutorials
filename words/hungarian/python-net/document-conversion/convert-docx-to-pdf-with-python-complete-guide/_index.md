@@ -270,6 +270,6 @@ Van még kérdésed a **convert word document to pdf python** témában, vagy sz
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-- [Word fájl konvertálása PDF‑re](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Hozzáférhető PDF létrehozása Word‑ból – Konvertálás PDF/UA‑ra](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)
+- [Word fájl konvertálása PDF‑re](/words/hu/net/basic-conversions/docx-to-pdf/)
+- [Hozzáférhető PDF létrehozása Word‑ból – Konvertálás PDF/UA‑ra](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Dowiedz się, jak zapisać dokument Word w .NET, tworząc kształt prostokąta,
   dodając efekt cienia i eksportując plik przy użyciu Aspose.Words dla C#. Postępuj
   zgodnie z przewodnikiem krok po kroku.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

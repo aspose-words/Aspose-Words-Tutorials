@@ -273,5 +273,5 @@ Ahora puedes **convertir docx a markdown** con confianza, elegir la estrategia a
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Cómo guardar Markdown desde Word – Guía completa de Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Cómo guardar Markdown desde Word – Guía completa de Python](/words/es/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/es/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

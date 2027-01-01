@@ -210,6 +210,6 @@ public class GroupShapeDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का पता लगाने में मदद करेंगे।
 
-- [Java में ब्लैंक Word दस्तावेज़ बनाना और शैप्स को ग्रुप करना कैसे करें](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Aspose.Words का उपयोग करके Word दस्तावेज़ में ग्रुप शैप के अंदर एलिप्स और आयताकार शैप्स बनाना और डालना कैसे करें](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Aspose.Words का उपयोग करके Java में प्रोग्रामेटिकली Word दस्तावेज़ बनाना, शैप जोड़ना और छुपाना](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Java में ब्लैंक Word दस्तावेज़ बनाना और शैप्स को ग्रुप करना कैसे करें](/words/hi/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- Aspose.Words का उपयोग करके Word दस्तावेज़ में ग्रुप शैप के अंदर एलिप्स और आयताकार शैप्स बनाना और डालना कैसे करें
+- [Aspose.Words का उपयोग करके Java में प्रोग्रामेटिकली Word दस्तावेज़ बनाना, शैप जोड़ना और छुपाना](/words/hi/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

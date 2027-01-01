@@ -178,6 +178,6 @@ Et ensuite ? Essayez de changer le mode de récupération à `RECOVER_WITHOUT_
 
 ## Tutoriels associés
 
-- [Aspose.Words Java : Guide complet du traitement de documents Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/english/java/document-converting/using-document-converting/)
-- [Comment comparer deux fichiers Word avec Aspose.Words pour Java](/words/english/java/document-manipulation/comparing-documents/)
+- [Aspose.Words Java : Guide complet du traitement de documents Word](/words/fr/java/document-operations/aspose-words-java-master-word-processing/)
+- [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/fr/java/document-converting/using-document-converting/)
+- [Comment comparer deux fichiers Word avec Aspose.Words pour Java](/words/fr/java/document-manipulation/comparing-documents/)

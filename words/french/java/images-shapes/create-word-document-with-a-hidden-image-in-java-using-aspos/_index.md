@@ -172,6 +172,6 @@ Ces extensions vous permettent de créer des pipelines de génération de docume
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Insérer une image flottante dans un document Word](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
-- [Créer un document Word Java – Ajouter une forme rectangle avec effet d'ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/fr/net/add-content-using-document-builder/insert-inline-image/)
+- [Insérer une image flottante dans un document Word](/words/fr/net/add-content-using-documentbuilder/insert-floating-image/)
+- [Créer un document Word Java – Ajouter une forme rectangle avec effet d'ombre](/words/fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

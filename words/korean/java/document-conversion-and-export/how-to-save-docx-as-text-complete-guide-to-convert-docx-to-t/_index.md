@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: docx를 일반 텍스트로 저장하는 방법, docx를 txt로 변환하는 방법, 수식을 LaTeX로 내보내는 방법을 배웁니다.
   docx에서 텍스트를 추출하기 위한 단계별 C# 코드가 포함되어 있습니다.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

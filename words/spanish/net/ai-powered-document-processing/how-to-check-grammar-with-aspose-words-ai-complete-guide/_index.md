@@ -230,5 +230,5 @@ Ahora tienes una **solución completa, de extremo a extremo, para comprobar la g
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo integrar IA con Aspose.Words para Java – IA y ML](/words/english/java/ai-machine-learning-integration/)
-- [Cómo cargar HTML y guardar como DOCX usando Aspose.Words para Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cómo integrar IA con Aspose.Words para Java – IA y ML](/words/es/java/ai-machine-learning-integration/)
+- [Cómo cargar HTML y guardar como DOCX usando Aspose.Words para Java](/words/es/java/document-loading-and-saving/loading-and-saving-html-documents/)

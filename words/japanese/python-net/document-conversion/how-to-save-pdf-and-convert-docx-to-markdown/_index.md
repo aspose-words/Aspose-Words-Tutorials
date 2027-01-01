@@ -178,4 +178,4 @@ print(f"PDF size: {os.path.getsize(pdf_path)} bytes")
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.Words for Java を使用した Word から PDF への変換方法](/words/english/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java を使用した Word から PDF への変換方法](/words/ja/java/document-converting/using-document-converting/)

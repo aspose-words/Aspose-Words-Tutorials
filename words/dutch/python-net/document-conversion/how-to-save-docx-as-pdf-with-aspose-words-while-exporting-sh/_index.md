@@ -191,6 +191,6 @@ Veel programmeerplezier, en geniet van de naadloze PDF‑resultaten!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe docx op te slaan als pdf met Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [Word opslaan als PDF in C# – Volledige gids om DOCX naar PDF te converteren met vormexport](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Docx opslaan als pdf & ontbrekende lettertypen detecteren met Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [Hoe docx op te slaan als pdf met Aspose.Words in Python](/words/nl/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [Word opslaan als PDF in C# – Volledige gids om DOCX naar PDF te converteren met vormexport](/words/nl/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Docx opslaan als pdf & ontbrekende lettertypen detecteren met Aspose.Words](/words/nl/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

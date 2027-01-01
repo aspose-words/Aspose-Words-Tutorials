@@ -225,6 +225,6 @@ Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar. Viel Spa�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, die Ihnen helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man LoadOptions in Aspose.Words für Java festlegt](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Wie man Fußzeilen aus Word‑Dokumenten mit Aspose.Words für Java entfernt](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java&#58; Umfassender Leitfaden zur Word‑Dokumentenverarbeitung](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Wie man LoadOptions in Aspose.Words für Java festlegt](/words/de/java/document-loading-and-saving/using-load-options/)
+- [Wie man Fußzeilen aus Word‑Dokumenten mit Aspose.Words für Java entfernt](/words/de/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java&#58; Umfassender Leitfaden zur Word‑Dokumentenverarbeitung](/words/de/java/document-operations/aspose-words-java-master-word-processing/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: تعلم كيفية إنشاء عنصر تحكم ActiveX، ضبط حجم الزر، وإضافة زر إلى Word
   مع مثال كامل بلغة C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -251,6 +251,6 @@ for (int i = 0; i < 3; i++)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word مع صورة عائمة في .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [إنشاء مستند Word مع رأس وتذييل باستخدام Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [إنشاء PDF قابل للوصول من Word – دليل كامل](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [إنشاء مستند Word مع صورة عائمة في .NET](/words/ar/net/add-content-using-document-builder/insert-floating-image/)
+- [إنشاء مستند Word مع رأس وتذييل باستخدام Aspose.Words](/words/ar/net/header-footer-formatting/create-header-footer/)
+- [إنشاء PDF قابل للوصول من Word – دليل كامل](/words/ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

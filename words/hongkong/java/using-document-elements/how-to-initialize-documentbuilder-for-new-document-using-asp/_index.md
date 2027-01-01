@@ -196,6 +196,6 @@ Document saved to output/ActiveXButton.docx
 
 以下教學與本指南所示技術緊密相關，提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [如何使用 Aspose.Words for Java 將文件另存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [使用 Aspose.Words for Java 為文件加入浮水印](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並加入內容](/words/zh-hant/java/document-manipulation/adding-content-using-documentbuilder/)
+- [如何使用 Aspose.Words for Java 將文件另存為 PDF](/words/zh-hant/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [使用 Aspose.Words for Java 為文件加入浮水印](/words/zh-hant/java/document-conversion-and-export/using-watermarks-to-documents/)

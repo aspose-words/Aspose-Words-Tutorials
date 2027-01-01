@@ -202,5 +202,5 @@ A: Aspose PDF（`aspose-pdf`）を使用して生成された PDF を連結す
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words で Word を PDF に保存 – 完全 C# ガイド](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Aspose Words で Word を PDF に保存 – 完全 C# ガイド](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words で Word を PDF に保存 – 完全 C# ガイド](/words/ja/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose Words で Word を PDF に保存 – 完全 C# ガイド](/words/ja/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

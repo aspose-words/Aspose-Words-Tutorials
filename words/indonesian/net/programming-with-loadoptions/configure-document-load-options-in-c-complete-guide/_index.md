@@ -259,6 +259,6 @@ Selamat coding, semoga dokumen Anda selalu tampil persis seperti yang Anda ingin
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menguasai Opsi Muat Markdown Aspose.Words di Python untuk Pemrosesan Dokumen yang Ditingkatkan](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Mengoptimalkan Pemuatan Dokumen dengan Opsi HTML, RTF, dan TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Menggunakan Opsi Dokumen dan Pengaturan di Aspose.Words untuk Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Menguasai Opsi Muat Markdown Aspose.Words di Python untuk Pemrosesan Dokumen yang Ditingkatkan](/words/id/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Mengoptimalkan Pemuatan Dokumen dengan Opsi HTML, RTF, dan TXT](/words/id/java/word-processing/optimizing-document-loading-options/)
+- [Menggunakan Opsi Dokumen dan Pengaturan di Aspose.Words untuk Java](/words/id/java/document-manipulation/using-document-options-and-settings/)

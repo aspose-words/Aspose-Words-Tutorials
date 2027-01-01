@@ -185,6 +185,6 @@ A: もちろんです。Markdown を読み込んだ後、`doc.save("output.pdf")
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説とともに完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [DOCX を Markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [DOCX を Markdown に変換（数式エクスポート付き） – 完全な Java ガイド](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [DOCX を Markdown として保存 – Aspose.Words 完全ガイド](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
+- [DOCX を Markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/ja/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [DOCX を Markdown に変換（数式エクスポート付き） – 完全な Java ガイド](/words/ja/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [DOCX を Markdown として保存 – Aspose.Words 完全ガイド](/words/ja/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)

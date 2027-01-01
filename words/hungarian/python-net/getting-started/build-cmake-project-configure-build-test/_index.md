@@ -155,4 +155,4 @@ Boldog építést, és legyenek a CMake építéseid mindig reprodukálhatóak!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan jelenítsük meg az Aspose.Words verziót Pythonban és .NET‑ben&#58; Lépésről‑lépésre útmutató](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
+- [Hogyan jelenítsük meg az Aspose.Words verziót Pythonban és .NET‑ben&#58; Lépésről‑lépésre útmutató](/words/hu/python-net/document-properties-metadata/display-aspose-words-version-python-net/)

@@ -223,5 +223,5 @@ Siap mengotomatisasi alur kerja dokumentasi Anda? Cobalah mengonversi sekumpulan
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [save docx as markdown – Panduan C# Lengkap dengan Ekstraksi Gambar](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Konversi File Docx ke Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [save docx as markdown – Panduan C# Lengkap dengan Ekstraksi Gambar](/words/id/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Konversi File Docx ke Markdown](/words/id/net/basic-conversions/docx-to-markdown/)

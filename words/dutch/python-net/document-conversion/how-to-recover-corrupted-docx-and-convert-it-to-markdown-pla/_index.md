@@ -239,5 +239,5 @@ Experimenteer met de opties die Aspose.Words biedt om beeldverwerking, lettertyp
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe LaTeX uit Word exporteren – DOCX naar Markdown converteren](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [hoe docx te herstellen – herstelmodus instellen & corrupte Word‑bestanden openen](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Hoe LaTeX uit Word exporteren – DOCX naar Markdown converteren](/words/nl/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [hoe docx te herstellen – herstelmodus instellen & corrupte Word‑bestanden openen](/words/nl/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

@@ -268,6 +268,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحسين إشارات PDF باستخدام Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [معالجة PDF المتقدمة باستخدام Aspose.Words for Python: دليل شامل](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [معالجة PDF باستخدام Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [تحسين إشارات PDF باستخدام Aspose.Words for Python](/words/ar/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [معالجة PDF المتقدمة باستخدام Aspose.Words for Python: دليل شامل](/words/ar/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [معالجة PDF باستخدام Aspose Words Python](/words/ar/python-net/document-operations/aspose-words-python-pdf-manipulation/)

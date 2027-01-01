@@ -243,5 +243,5 @@ Nous avons couvert **comment charger des polices** dans .NET en :
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Définir les dossiers de polices système et personnalisé](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [Comment détecter les polices dans Aspose.Words – Gérer les avertissements & paramètres](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Définir les dossiers de polices système et personnalisé](/words/fr/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [Comment détecter les polices dans Aspose.Words – Gérer les avertissements & paramètres](/words/fr/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

@@ -204,6 +204,6 @@ Word에서 파일을 열어 구분선이 더 촘촘해졌는지(또는 설정값
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Words for Java에서 옵션 설정 방법 – 완전 가이드](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Aspose.Words for Java에서 LoadOptions 설정 방법](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Word 문서에서 아시아 단락 간격 및 들여쓰기 변경](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Aspose.Words for Java에서 옵션 설정 방법 – 완전 가이드](/words/ko/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Aspose.Words for Java에서 LoadOptions 설정 방법](/words/ko/java/document-loading-and-saving/using-load-options/)
+- [Word 문서에서 아시아 단락 간격 및 들여쓰기 변경](/words/ko/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

@@ -282,6 +282,6 @@ Van kérdésed, szélsőséges esetekkel kapcsolatos szituációid, vagy ötlete
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Markdown betöltési beállítások mestersége Aspose.Words for Java használatával](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Markdown betöltési beállítások mestersége – Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Markdown betöltési beállítások mestersége – Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Markdown betöltési beállítások mestersége Aspose.Words for Java használatával](/words/hu/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Markdown betöltési beállítások mestersége – Aspose Words Java](/words/hu/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Markdown betöltési beállítások mestersége – Aspose Words Java](/words/hu/java/document-operations/master-markdown-load-options-aspose-words-java/)

@@ -218,6 +218,6 @@ Da qui potresti esplorare:
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Save DOCX as TXT – Export Word Equations to LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [Convert docx to txt – Export Word Equations as LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [How to Convert Equations in Word to LaTeX – Save as TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Save DOCX as TXT – Export Word Equations to LaTeX](/words/it/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [Convert docx to txt – Export Word Equations as LaTeX](/words/it/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [How to Convert Equations in Word to LaTeX – Save as TXT](/words/it/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

@@ -190,6 +190,6 @@ footnoteSeparator.appendChild(customRun);
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานได้ครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณ
 
-- [การประมวลผลคำด้วยเชิงอรรถและอ้างอิงท้ายหน้า](/words/english/net/working-with-footnote-and-endnote/)
-- [ตั้งตำแหน่งเชิงอรรถและอ้างอิงท้ายหน้า](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [วิธีแสดงข้อมูลเวอร์ชันของ Aspose.Words ใน Java: คู่มือฉบับสมบูรณ์](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [การประมวลผลคำด้วยเชิงอรรถและอ้างอิงท้ายหน้า](/words/th/net/working-with-footnote-and-endnote/)
+- [ตั้งตำแหน่งเชิงอรรถและอ้างอิงท้ายหน้า](/words/th/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [วิธีแสดงข้อมูลเวอร์ชันของ Aspose.Words ใน Java: คู่มือฉบับสมบูรณ์](/words/th/java/getting-started/aspose-words-java-version-info/)

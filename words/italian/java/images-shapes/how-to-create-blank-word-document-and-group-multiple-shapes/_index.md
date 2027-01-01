@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Crea un documento Word vuoto in C# e impara come inserire una forma di
   gruppo, quindi aggiungi una forma rettangolare al gruppo. Questa guida copre la
   creazione di gruppi di più forme passo dopo passo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -153,5 +153,5 @@ Sentiti libero di adattare il codice alle tue esigenze di reporting o generazion
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un documento Word vuoto e raggruppare forme in C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [Come raggruppare forme in Word e aggiungere forme al documento Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [Come creare un documento Word vuoto e raggruppare forme in C#](/words/it/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [Come raggruppare forme in Word e aggiungere forme al documento Word](/words/it/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

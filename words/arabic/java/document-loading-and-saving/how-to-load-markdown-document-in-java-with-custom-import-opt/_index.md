@@ -198,6 +198,6 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحميل تسطير markdown في Java – دليل برمجة كامل](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
-- [كيفية تحميل Markdown في Java – دليل كامل](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-- [كيفية قراءة وتحميل ملف Markdown في Java باستخدام Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [تحميل تسطير markdown في Java – دليل برمجة كامل](/words/ar/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
+- [كيفية تحميل Markdown في Java – دليل كامل](/words/ar/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [كيفية قراءة وتحميل ملف Markdown في Java باستخدام Aspose.Words](/words/ar/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)

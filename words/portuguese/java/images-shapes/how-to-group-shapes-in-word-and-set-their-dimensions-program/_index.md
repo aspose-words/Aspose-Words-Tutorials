@@ -214,5 +214,5 @@ Sinta‑se à vontade para experimentar diferentes tipos de formas, tamanhos e p
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar um documento Word em branco e agrupar formas em Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Como agrupar formas no Word com Java – guia completo](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
+- [Como criar um documento Word em branco e agrupar formas em Java](/words/pt/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- [Como agrupar formas no Word com Java – guia completo](/words/pt/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)

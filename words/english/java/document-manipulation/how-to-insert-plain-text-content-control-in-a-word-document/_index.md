@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Learn to insert plain text content control using Aspose.Words in C#.
   Step‑by‑step guide covering StructuredDocumentTag, titles, and tag IDs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

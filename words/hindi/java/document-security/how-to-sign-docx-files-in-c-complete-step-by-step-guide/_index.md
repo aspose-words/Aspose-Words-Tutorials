@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: C# का उपयोग करके docx को जल्दी कैसे साइन करें। प्रमाणपत्र के साथ वर्ड
   दस्तावेज़ को डिजिटल रूप से साइन करना सीखें, सिग्नेचर लागू करें और एक मजबूत उदाहरण
   में pfx का उपयोग करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -231,6 +231,6 @@ doc.LoadOptions.Password = "docPassword";
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फ़ीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/hi/net/programming-with-digital-signatures/sign-document/)
+- [Word Document - How to Remove Content](/words/hi/net/remove-content/)
+- [Sign Document](/words/hi/net/programming-with-digital-signatures/sign-document/)

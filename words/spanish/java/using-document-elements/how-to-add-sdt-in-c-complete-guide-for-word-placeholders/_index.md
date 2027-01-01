@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Cómo agregar SDT rápidamente con Aspose.Words. Aprende a crear un marcador
   de posición de Word e insertar un control de texto plano en un archivo .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ A continuación, explora temas relacionados como **insert rich text control**, *
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Cómo crear rangos editables en documentos de solo lectura usando Aspose.Words para Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Agregar marcadores en Word con Aspose.Words para Java – Insertar, actualizar, eliminar](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/es/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cómo crear rangos editables en documentos de solo lectura usando Aspose.Words para Java](/words/es/java/security-protection/editable-ranges-aspose-words-java/)
+- [Agregar marcadores en Word con Aspose.Words para Java – Insertar, actualizar, eliminar](/words/es/java/content-management/aspose-words-java-manage-bookmarks/)

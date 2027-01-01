@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Crear un documento Word en blanco usando C# y establecer texto de marcador
   de posición, luego guardar el documento como docx. Aprender a insertar un control
   de texto sin formato y añadir el nombre del marcador de posición.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -233,6 +233,6 @@ Siéntete libre de experimentar con otros tipos de controles, combinar múltiple
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Insertar campo de formulario de entrada de texto en documento Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Crear un documento Word con tabla usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Crear documento Word con encabezado y pie de página usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Insertar campo de formulario de entrada de texto en documento Word](/words/es/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Crear un documento Word con tabla usando Aspose.Words](/words/es/net/add-content-using-document-builder/build-table/)
+- [Crear documento Word con encabezado y pie de página usando Aspose.Words](/words/es/net/header-footer-formatting/create-header-footer/)

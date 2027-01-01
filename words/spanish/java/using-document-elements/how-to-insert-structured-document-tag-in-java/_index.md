@@ -286,6 +286,6 @@ A continuación, explora temas relacionados como la validación de **controles d
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Uso de etiquetas de documento estructurado (SDT) en Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
-- [Cómo crear una etiqueta de documento estructurado en Java usando Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
-- [Cómo añadir un control de contenido en un documento Word usando Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
+- [Uso de etiquetas de documento estructurado (SDT) en Aspose.Words for Java](/words/es/java/document-manipulation/using-structured-document-tags/)
+- [Cómo crear una etiqueta de documento estructurado en Java usando Aspose.Words](/words/es/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
+- [Cómo añadir un control de contenido en un documento Word usando Aspose.Words](/words/es/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)

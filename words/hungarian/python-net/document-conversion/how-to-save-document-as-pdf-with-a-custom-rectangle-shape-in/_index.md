@@ -214,4 +214,4 @@ Ezek a kiterjesztések ugyanazt a mintát követik: alakzat létrehozása, tulaj
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Dokumentum mentése PDF‑ként az Aspose.Words segítségével – Teljes C# útmutató](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
+- [Dokumentum mentése PDF‑ként az Aspose.Words segítségével – Teljes C# útmutató](/words/hu/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)

@@ -206,6 +206,6 @@ Feliz codificação!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Salvar documento como TXT – Guia completo em C# para converter DOCX em texto simples](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Usando temas e estilos em documento Word](/words/english/net/programming-with-styles-and-themes/)
-- [Definir propriedades de tema em documento Word](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [Salvar documento como TXT – Guia completo em C# para converter DOCX em texto simples](/words/pt/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Usando temas e estilos em documento Word](/words/pt/net/programming-with-styles-and-themes/)
+- [Definir propriedades de tema em documento Word](/words/pt/net/programming-with-styles-and-themes/set-theme-properties/)

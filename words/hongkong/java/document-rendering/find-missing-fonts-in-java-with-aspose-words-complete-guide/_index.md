@@ -187,6 +187,6 @@ for (String missingFont : missingFontsSet) {
 
 以下教學與本指南所示技術緊密相關，能幫助你進一步掌握 API 功能，並在專案中探索其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [在 Aspose.Words for Java 中使用字型](/words/english/java/using-document-elements/using-fonts/)
-- [在 Java 中使用 Aspose.Words 捕捉字型替換警告 – 完整指南](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [如何在 Aspose.Words 中偵測字型 – 處理警告與設定](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [在 Aspose.Words for Java 中使用字型](/words/zh-hant/java/using-document-elements/using-fonts/)
+- [在 Java 中使用 Aspose.Words 捕捉字型替換警告 – 完整指南](/words/zh-hant/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [如何在 Aspose.Words 中偵測字型 – 處理警告與設定](/words/zh-hant/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

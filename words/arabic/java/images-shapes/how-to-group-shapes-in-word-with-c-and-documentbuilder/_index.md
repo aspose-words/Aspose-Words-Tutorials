@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: تعلم كيفية تجميع الأشكال في Word باستخدام C#. يوضح هذا الدليل كيفية إدراج
   شكل مستطيل، تجميع عدة أشكال، وإنشاء ملف Word فارغ برمجيًا.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -280,5 +280,5 @@ static Document CreateBlankWordFile()
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [إدراج أشكال في مستندات Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [إنشاء شكل مجموعة في مستند Word باستخدام Aspose.Words لـ .NET](/words/ar/net/working-with-shapes/add-group-shape/)
+- [إدراج أشكال في مستندات Word باستخدام Aspose.Words لـ .NET](/words/ar/net/working-with-shapes/insert-shape/)

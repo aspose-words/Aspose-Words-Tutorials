@@ -190,6 +190,6 @@ Happy coding, and may your documents always render with the fonts you intended!
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Använda teckensnitt i Aspose.Words för Java](/words/english/java/using-document-elements/using-fonts/)
-- [Fånga varningar för teckensnittssubstitution i Java med Aspose.Words – Komplett guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Hur man upptäcker teckensnitt i Aspose.Words – Hantera varningar & inställningar](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Använda teckensnitt i Aspose.Words för Java](/words/sv/java/using-document-elements/using-fonts/)
+- [Fånga varningar för teckensnittssubstitution i Java med Aspose.Words – Komplett guide](/words/sv/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Hur man upptäcker teckensnitt i Aspose.Words – Hantera varningar & inställningar](/words/sv/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

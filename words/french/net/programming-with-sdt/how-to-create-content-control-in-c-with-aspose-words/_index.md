@@ -218,6 +218,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Contrôle de zone de texte enrichi](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Contrôle de zone de texte enrichi](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Contrôle de zone de texte enrichi](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Contrôle de zone de texte enrichi](/words/fr/net/programming-with-sdt/rich-text-box-content-control/)
+- [Contrôle de zone de texte enrichi](/words/fr/net/programming-with-sdt/rich-text-box-content-control/)
+- [Contrôle de zone de texte enrichi](/words/fr/net/programming-with-sdt/rich-text-box-content-control/)

@@ -229,4 +229,4 @@ Vous savez maintenant comment **exporter Word en PDF** et produire un fichier PD
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Exporter la structure du document Word vers un document PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Exporter la structure du document Word vers un document PDF](/words/fr/net/programming-with-pdfsaveoptions/export-document-structure/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Μάθετε πώς να υπογράψετε ένα έγγραφο Word με ψηφιακή υπογραφή για αρχεία
   συμβάσεων. Αυτός ο οδηγός καλύπτει τη φόρτωση του πιστοποιητικού x509 από ένα αρχείο
   PFX και τη δημιουργία της υπογραφής.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,6 +214,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ανίχνευση Ψηφιακής Υπογραφής σε Έγγραφο Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Πρόσβαση Και Επαλήθευση Υπογραφής Σε Έγγραφο Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Υπογραφή Υπάρχουσας Γραμμής Υπογραφής Σε Έγγραφο Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Ανίχνευση Ψηφιακής Υπογραφής σε Έγγραφο Word](/words/el/net/programming-with-fileformat/detect-document-signatures/)
+- [Πρόσβαση Και Επαλήθευση Υπογραφής Σε Έγγραφο Word](/words/el/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Υπογραφή Υπάρχουσας Γραμμής Υπογραφής Σε Έγγραφο Word](/words/el/net/programming-with-digital-signatures/signing-existing-signature-line/)

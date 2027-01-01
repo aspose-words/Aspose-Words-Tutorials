@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Сводка Word‑документа с помощью OpenAI на C#. Научитесь загружать большой
   документ, генерировать резюме и автоматически сохранять файл резюме.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,4 +236,4 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Summarize word document in C# – step‑by‑step guide using AI](/words/ru/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

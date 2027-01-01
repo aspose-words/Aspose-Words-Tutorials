@@ -188,4 +188,4 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Word から PDF を作成 – Aspose.Words を使用した完全な Python ガイド](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Word から PDF を作成 – Aspose.Words を使用した完全な Python ガイド](/words/ja/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)

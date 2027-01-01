@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: C#에서 ActiveX 컨트롤을 추가하는 방법을 배우세요—ActiveX 컨트롤 삽입, 명령 버튼 추가, 그리고 문서를 DOCX
   형식으로 저장합니다. 인터랙티브 워드 파일을 위한 단계별 가이드.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -229,6 +229,6 @@ Document created successfully: ActiveXExample.docx
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [C#를 사용하여 Word에 ActiveX 컨트롤 추가하는 방법](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
+- [C#를 사용하여 Word에 ActiveX 컨트롤 추가하는 방법](/words/ko/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [Word 문서에 명령 버튼을 프로그래밍 방식으로 추가하는 방법](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
-- [프로그램matically Word 문서를 만들고 ActiveX 버튼 추가](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [프로그램matically Word 문서를 만들고 ActiveX 버튼 추가](/words/ko/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

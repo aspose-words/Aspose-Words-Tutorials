@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Tạo PDF có khả năng truy cập trong Java với mã từng bước. Tìm hiểu cách
   gắn thẻ PDF để hỗ trợ khả năng truy cập và bật tính năng gắn thẻ PDF bằng PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility
@@ -211,6 +211,6 @@ Nếu bất kỳ mục nào trong số này bị thiếu, hãy kiểm tra lại 
 
 ## Các hướng dẫn liên quan
 
-- [Tạo PDF Truy cập được từ Word – Chuyển đổi sang PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Tạo PDF Truy cập được từ DOCX – Hướng dẫn đầy đủ](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Cách lưu tài liệu dưới dạng PDF với Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Tạo PDF Truy cập được từ Word – Chuyển đổi sang PDF/UA](/words/vi/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Tạo PDF Truy cập được từ DOCX – Hướng dẫn đầy đủ](/words/vi/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Cách lưu tài liệu dưới dạng PDF với Aspose.Words for Java](/words/vi/java/document-loading-and-saving/saving-documents-as-pdf/)

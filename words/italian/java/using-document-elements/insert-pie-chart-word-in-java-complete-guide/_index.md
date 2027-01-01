@@ -212,6 +212,6 @@ Buon coding!
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Utilizzare l'API dei grafici Word](/words/english/net/programming-with-charts/)
-- [Inserire un grafico a bolle in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/it/java/document-conversion-and-export/using-charts/)
+- [Utilizzare l'API dei grafici Word](/words/it/net/programming-with-charts/)
+- [Inserire un grafico a bolle in Word usando Aspose.Words per .NET](/words/it/net/working-with-charts/insert-bubble-chart/)

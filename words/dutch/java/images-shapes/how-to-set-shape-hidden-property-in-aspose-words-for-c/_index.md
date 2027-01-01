@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Leer hoe u de verborgen‑eigenschap van een vorm instelt in Aspose.Words
   voor C#. Deze gids toont het invoegen van een afbeelding en het verbergen van de
   vorm zodat deze nooit verschijnt in de UI of bij afdrukoutput.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -192,6 +192,6 @@ Voel je vrij om te experimenteren met verschillende afbeeldingsformaten, documen
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Rechthoekige vorm maken in Word met Aspose.Words – Stapsgewijze gids](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Groepvorm maken in Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Inline‑afbeelding invoegen in Word‑document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Rechthoekige vorm maken in Word met Aspose.Words – Stapsgewijze gids](/words/nl/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Groepvorm maken in Word‑document met Aspose.Words voor .NET](/words/nl/net/working-with-shapes/add-group-shape/)
+- [Inline‑afbeelding invoegen in Word‑document met Aspose.Words](/words/nl/net/add-content-using-document-builder/insert-inline-image/)

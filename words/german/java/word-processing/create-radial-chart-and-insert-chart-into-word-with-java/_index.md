@@ -229,6 +229,6 @@ Fühlen Sie sich frei, mit den Abmessungen, Serien‑Daten und Stiloptionen zu e
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Säulendiagramm mit Aspose.Words for Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word‑Dokument mit Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Flächendiagramm in ein Word‑Dokument einfügen](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Wie man ein Säulendiagramm mit Aspose.Words for Java erstellt](/words/de/java/document-conversion-and-export/using-charts/)
+- [Word‑Dokument mit Java erstellen – Rechteckform mit Schatteneffekt hinzufügen](/words/de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Flächendiagramm in ein Word‑Dokument einfügen](/words/de/net/programming-with-charts/insert-area-chart/)

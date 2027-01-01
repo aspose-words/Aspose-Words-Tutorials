@@ -245,6 +245,6 @@ Probieren Sie es aus, passen Sie die Optionen an Ihr Projekt an und lassen Sie I
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Barrierefreies PDF erstellen – Schritt‑für‑Schritt‑Anleitung für PDF/UA‑Konformität](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Fortgeschrittene PDF‑Manipulation mit Aspose.Words für Python: Ein umfassender Leitfaden](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [PDF‑Lesezeichen mit Aspose.Words für Python optimieren](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Barrierefreies PDF erstellen – Schritt‑für‑Schritt‑Anleitung für PDF/UA‑Konformität](/words/de/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Fortgeschrittene PDF‑Manipulation mit Aspose.Words für Python: Ein umfassender Leitfaden](/words/de/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [PDF‑Lesezeichen mit Aspose.Words für Python optimieren](/words/de/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

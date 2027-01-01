@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Xuất DOCX thành markdown trong C# với mã từng bước. Tìm hiểu cách chuyển
   đổi Word sang markdown, giữ nguyên các đoạn trống và lưu tài liệu dưới dạng markdown.
-draft: false
 keywords:
 - export docx as markdown
 - convert word to markdown

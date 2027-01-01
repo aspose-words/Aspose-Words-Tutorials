@@ -167,5 +167,5 @@ Wenn Sie `GroupShape.docx` in Microsoft Word öffnen, sehen Sie ein Rechteck und
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Word‑Dokument erstellen – Rechteck‑Shape & Schatten einfügen in C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
-- [Word‑Dokument programmatisch erstellen und Shapes gruppieren in C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
+- [Word‑Dokument programmatisch erstellen und Shapes gruppieren in C#](/words/de/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programmatisch ein Word‑Dokument mit einem Group‑Shape erstellen](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)

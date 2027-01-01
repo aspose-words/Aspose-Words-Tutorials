@@ -176,5 +176,5 @@ Após a execução, você encontrará três novos arquivos — `output.md`, `out
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Recuperar DOCX corrompido e converter Word para Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Como exportar LaTeX do Word – Converter DOCX para Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Recuperar DOCX corrompido e converter Word para Markdown](/words/pt/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Como exportar LaTeX do Word – Converter DOCX para Markdown](/words/pt/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

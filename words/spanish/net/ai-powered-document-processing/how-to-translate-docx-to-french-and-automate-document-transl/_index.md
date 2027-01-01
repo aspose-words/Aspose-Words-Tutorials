@@ -249,6 +249,6 @@ Ahora tienes una solución completa, lista para producción, que **translate doc
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Resumen y traducción de texto en Java con Aspose.Words y AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [Resumen y traducción con IA en Python: Guía de Aspose.Words y OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Cómo crear un archivo de texto plano con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Resumen y traducción de texto en Java con Aspose.Words y AI](/words/es/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [Resumen y traducción con IA en Python: Guía de Aspose.Words y OpenAI](/words/es/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Cómo crear un archivo de texto plano con Aspose.Words para Java](/words/es/java/document-loading-and-saving/saving-documents-as-text-files/)

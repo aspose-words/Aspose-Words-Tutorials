@@ -208,6 +208,6 @@ Pokud narazíte na problémy, nezapomeňte ověřit, že používáte kompatibil
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Použití Word Chart API](/words/english/net/programming-with-charts/)
-- [Vložení bublinového grafu do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/cs/java/document-conversion-and-export/using-charts/)
+- [Použití Word Chart API](/words/cs/net/programming-with-charts/)
+- [Vložení bublinového grafu do Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-bubble-chart/)

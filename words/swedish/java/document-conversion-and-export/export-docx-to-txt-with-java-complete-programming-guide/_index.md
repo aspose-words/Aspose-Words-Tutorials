@@ -205,6 +205,6 @@ Lycklig kodning, och må dina textfiler alltid vara Unicode‑rika!
 
 ## Relaterade handledningar
 
-- [Konvertera Docx till Txt](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – Konvertera DOCX till PDF i Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Konvertera Docx till Txt](/words/sv/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – Konvertera DOCX till PDF i Java](/words/sv/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/sv/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

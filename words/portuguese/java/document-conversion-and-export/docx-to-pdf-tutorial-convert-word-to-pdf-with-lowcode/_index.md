@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: 'tutorial de docx para pdf: converta rapidamente um documento Word em
   PDF usando a API JavaScript da LowCode. Aprenda a exportar docx como pdf em apenas
   três linhas.'
-draft: false
 keywords:
 - docx to pdf tutorial
 - convert word to pdf

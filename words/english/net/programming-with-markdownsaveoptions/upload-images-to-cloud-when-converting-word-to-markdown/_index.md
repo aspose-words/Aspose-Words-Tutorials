@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-01
 description: Upload images to cloud while converting a Word document to markdown.
   Learn how to extract images from docx and store them in Azure Blob storage.
-draft: false
 keywords:
 - upload images to cloud
 - convert word to markdown

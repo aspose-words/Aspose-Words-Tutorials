@@ -212,6 +212,6 @@ Voel je vrij om te experimenteren met verschillende vormtypen, kleuren en groeps
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Vormen invoegen in Word‑documenten met Aspose.Words voor .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Hoe ellips‑ en rechthoekvormen te maken en in te voegen binnen een groepsvorm in een Word‑document met Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Hoe vormen te groeperen in een Word‑document met Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
+- [Vormen invoegen in Word‑documenten met Aspose.Words voor .NET](/words/nl/net/working-with-shapes/insert-shape/)
+- Hoe ellips‑ en rechthoekvormen te maken en in te voegen binnen een groepsvorm in een Word‑document met Aspose.Words
+- [Hoe vormen te groeperen in een Word‑document met Aspose.Words](/words/nl/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

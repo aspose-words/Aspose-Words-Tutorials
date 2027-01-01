@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: كيفية إضافة الظل في C# مع مثال شفرة بسيط. تعلم كيفية ضبط مسافة الظل،
   تخصيص اللون، وإنشاء عمق لرسوماتك.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

@@ -201,6 +201,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Detecteer digitale handtekening op Word‑document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Verifieer digitale handtekening met Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Aspose Words Java digitale handtekeningbeheer](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Detecteer digitale handtekening op Word‑document](/words/nl/net/programming-with-fileformat/detect-document-signatures/)
+- [Verifieer digitale handtekening met Aspose.Words for Java](/words/nl/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Aspose Words Java digitale handtekeningbeheer](/words/nl/java/security-protection/aspose-words-java-digital-signature-management/)

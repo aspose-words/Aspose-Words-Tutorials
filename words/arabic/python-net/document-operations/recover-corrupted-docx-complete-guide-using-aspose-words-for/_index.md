@@ -227,5 +227,5 @@ print("All operations completed successfully.")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية استعادة docx – دليل C# لملفات Word التالفة](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [تحويل docx إلى markdown – دليل C# خطوة بخطوة](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [كيفية استعادة docx – دليل C# لملفات Word التالفة](/words/ar/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [تحويل docx إلى markdown – دليل C# خطوة بخطوة](/words/ar/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

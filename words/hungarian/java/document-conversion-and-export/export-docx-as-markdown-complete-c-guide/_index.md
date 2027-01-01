@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Exportálja a DOCX-et markdown formátumba C#‑ban lépésről‑lépésre kóddal.
   Tanulja meg, hogyan konvertálja a Word‑et markdownra, hogyan őrizze meg az üres
   bekezdéseket, és hogyan mentse a dokumentumot markdownként.
-draft: false
 keywords:
 - export docx as markdown
 - convert word to markdown

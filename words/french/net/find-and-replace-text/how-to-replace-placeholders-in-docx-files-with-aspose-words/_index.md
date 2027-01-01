@@ -270,6 +270,6 @@ N’hésitez pas à expérimenter avec des espaces réservés supplémentaires, 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Insérer une date d’en-tête dynamique dans un document Word avec Aspose.Words pour .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Créer un document Word vierge avec Aspose.Words – Guide étape par étape](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/fr/net/add-content-using-document-builder/insert-inline-image/)
+- [Insérer une date d’en-tête dynamique dans un document Word avec Aspose.Words pour .NET](/words/fr/net/working-with-headers-and-footers/insert-header-date/)
+- [Créer un document Word vierge avec Aspose.Words – Guide étape par étape](/words/fr/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

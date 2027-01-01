@@ -259,6 +259,6 @@ Känn dig fri att experimentera med koden, anpassa titlarna och integrera lösni
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa ett tomt Word-dokument och infoga en plain text‑innehållskontroll med Aspose.Words för .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [Hur man infogar en plain text‑innehållskontroll i ett Word-dokument med Aspose.Words‑API för .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
-- [Hur man lägger till innehållskontroll och skapar Word-dokument med Aspose – Komplett](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- Skapa ett tomt Word-dokument och infoga en plain text‑innehållskontroll med Aspose.Words för .NET (C#)
+- Hur man infogar en plain text‑innehållskontroll i ett Word-dokument med Aspose.Words‑API för .NET (C#)
+- [Hur man lägger till innehållskontroll och skapar Word-dokument med Aspose – Komplett](/words/sv/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

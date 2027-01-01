@@ -209,6 +209,6 @@ public class SDTDemo {
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создавать поля формы и добавлять контент с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Как создавать текстовый файл plain text с помощью Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Как добавить водяной знак – конвертация и экспорт документов с Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
+- [Как создавать поля формы и добавлять контент с помощью DocumentBuilder в Aspose.Words for Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Как создавать текстовый файл plain text с помощью Aspose.Words for Java](/words/ru/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Как добавить водяной знак – конвертация и экспорт документов с Aspose.Words for Java](/words/ru/java/document-conversion-and-export/)

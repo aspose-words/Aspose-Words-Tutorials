@@ -197,6 +197,6 @@ Sinta-se à vontade para experimentar os parâmetros para adequá‑los à sua i
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Otimizar marcadores PDF usando Aspose.Words para Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Otimizar carregamento de PDF em Python com Aspose Words – pular imagens](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-- [Manipulação de PDF com Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Otimizar marcadores PDF usando Aspose.Words para Python](/words/pt/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Otimizar carregamento de PDF em Python com Aspose Words – pular imagens](/words/pt/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Manipulação de PDF com Aspose Words Python](/words/pt/python-net/document-operations/aspose-words-python-pdf-manipulation/)

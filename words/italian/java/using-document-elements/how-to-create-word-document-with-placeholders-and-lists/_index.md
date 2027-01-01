@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Scopri come creare un documento Word in C# usando Aspose.Words, impostare
   testo segnaposto, aggiungere elementi di elenco e utilizzare i controlli SDT per
   un'automazione avanzata di Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,6 +223,6 @@ Sentiti libero di sperimentare con diversi tipi di controllo, opzioni di stile e
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Creare documento Word con Aspose.Words per .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Creare documento Word con intestazione e piè di pagina usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Creare tabella stilizzata in documento Word usando Aspose.Words per .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Creare documento Word con Aspose.Words per .NET](/words/it/net/add-content-using-document-builder/insert-paragraph/)
+- [Creare documento Word con intestazione e piè di pagina usando Aspose.Words](/words/it/net/header-footer-formatting/create-header-footer/)
+- [Creare tabella stilizzata in documento Word usando Aspose.Words per .NET](/words/it/net/working-with-table-styles-and-formatting/create-table-style/)

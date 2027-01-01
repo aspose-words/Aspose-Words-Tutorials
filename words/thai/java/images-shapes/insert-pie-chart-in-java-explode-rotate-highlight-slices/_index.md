@@ -214,6 +214,6 @@ public class PieChartDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Insert Scatter Chart](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [Insert Area Chart](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/th/java/document-conversion-and-export/using-charts/)
+- [Insert Scatter Chart](/words/th/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Area Chart](/words/th/net/programming-with-charts/insert-area-chart/)

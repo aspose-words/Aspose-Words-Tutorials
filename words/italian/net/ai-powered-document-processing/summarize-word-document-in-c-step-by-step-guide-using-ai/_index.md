@@ -283,6 +283,6 @@ Seguendo questa guida ora sai come **riassumere documenti Word** in modo efficie
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Carica con codifica in documento Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Carica documento Word criptato](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Usa cartella temporanea in documento Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Carica con codifica in documento Word](/words/it/net/programming-with-loadoptions/load-with-encoding/)
+- [Carica documento Word criptato](/words/it/net/programming-with-loadoptions/load-encrypted-document/)
+- [Usa cartella temporanea in documento Word](/words/it/net/programming-with-loadoptions/use-temp-folder/)

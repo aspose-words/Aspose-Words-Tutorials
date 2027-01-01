@@ -202,6 +202,6 @@ Heb je vragen over het verwerken van tabellen, voetnoten of aangepaste lettertyp
 
 ## Gerelateerde tutorials
 
-- [Hoe Markdown exporteren met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Hoe LaTeX exporteren vanuit Word: Converteer DOCX naar Markdown & sla op als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Converteer docx naar markdown – Exporteer wiskundige vergelijkingen naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hoe Markdown exporteren met Aspose.Words for Java](/words/nl/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Hoe LaTeX exporteren vanuit Word: Converteer DOCX naar Markdown & sla op als PDF](/words/nl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Converteer docx naar markdown – Exporteer wiskundige vergelijkingen naar LaTeX met Aspose.Words](/words/nl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

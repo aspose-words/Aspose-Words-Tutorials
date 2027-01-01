@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Crea un documento Word programmaticamente usando C#. Scopri come creare
   un controllo di contenuto Word e salvare il percorso del file del documento in pochi
   minuti.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,6 +249,6 @@ Hai un'idea da condividere? Lascia un commento qui sotto e continuiamo la conver
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea nuovo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Crea un documento Word con tabella usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Crea un documento Word con indice in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Crea nuovo documento Word](/words/it/net/add-content-using-documentbuilder/create-new-document/)
+- [Crea un documento Word con tabella usando Aspose.Words](/words/it/net/add-content-using-document-builder/build-table/)
+- [Crea un documento Word con indice in .NET](/words/it/net/add-content-using-document-builder/insert-table-contents/)

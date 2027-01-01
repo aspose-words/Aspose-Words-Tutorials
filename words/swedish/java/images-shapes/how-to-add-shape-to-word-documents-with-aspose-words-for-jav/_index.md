@@ -218,6 +218,6 @@ Happy coding, and enjoy the flexibility that programmatic Word manipulation brin
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa ett Word‑dokument programatiskt, lägg till och dölj en form i Java med Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [Hur man döljer en form i ett Word‑dokument med Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Skapa ett tomt .docx‑Word‑dokument och lägg till en dold rektangulär form med Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Skapa ett Word‑dokument programatiskt, lägg till och dölj en form i Java med Aspose.Words](/words/sv/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Hur man döljer en form i ett Word‑dokument med Java](/words/sv/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- Skapa ett tomt .docx‑Word‑dokument och lägg till en dold rektangulär form med Aspose.Words

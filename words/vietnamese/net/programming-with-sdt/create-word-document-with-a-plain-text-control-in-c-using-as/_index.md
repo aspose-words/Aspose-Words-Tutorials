@@ -259,6 +259,6 @@ Hãy thoải mái thử nghiệm với mã, điều chỉnh tiêu đề, và tí
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
-- [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)
+- How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)
+- [How to Add Content Control and Create Word Document with Aspose – Complete](/words/vi/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

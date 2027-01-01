@@ -163,5 +163,5 @@ Har du frågor om specialfall eller behöver hjälp med att justera skriptet fö
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Tillgänglig PDF från Word – Komplett Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Konvertera Word‑fil till PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Skapa Tillgänglig PDF från Word – Komplett Guide](/words/sv/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Konvertera Word‑fil till PDF](/words/sv/net/basic-conversions/docx-to-pdf/)

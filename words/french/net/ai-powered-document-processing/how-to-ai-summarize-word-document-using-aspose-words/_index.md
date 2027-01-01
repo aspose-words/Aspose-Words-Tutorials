@@ -228,6 +228,6 @@ Bonne programmation, et profitez du gain de productivité que la summarisation p
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Résumer un document Word avec Aspose.Words AI – Guide complet](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [Comment résumer un document Word avec OpenAI en C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-- [Comment résumer un document Word avec des fournisseurs d'IA en C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [Résumer un document Word avec Aspose.Words AI – Guide complet](/words/fr/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- Comment résumer un document Word avec OpenAI en C#
+- [Comment résumer un document Word avec des fournisseurs d'IA en C#](/words/fr/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: C# ile bir Word içerik denetiminde yer tutucu metin ayarlayın. Özel bir
   etiket oluşturmayı, düz metin denetimi eklemeyi ve Aspose.Words kullanarak etikete
   yer tutucu eklemeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -225,6 +225,6 @@ Programı `dotnet run` ile çalıştırın. Çalıştırdıktan sonra, her iki d
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Programlı olarak Word belgesi oluşturma – içerik denetimi ve yer tutucu ekleme](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Programlı olarak Word belgesi oluşturma – içerik denetimi ve yer tutucu ekleme](/words/tr/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Aspose.Words'ta Yer Tutucu Metni Ayarlama – Tam C# Rehberi](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [Yeni Word belgesi oluşturma ve C#'ta içerik denetimi ekleme](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Yeni Word belgesi oluşturma ve C#'ta içerik denetimi ekleme](/words/tr/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

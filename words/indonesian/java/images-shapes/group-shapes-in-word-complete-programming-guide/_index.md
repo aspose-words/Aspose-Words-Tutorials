@@ -223,6 +223,6 @@ Silakan bereksperimen, menyesuaikan dimensi, atau menyematkan konten tambahan. K
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menggunakan Bentuk Dokumen di Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Membuat Dokumen Word Java – Menambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Membuat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Menggunakan Bentuk Dokumen di Aspose.Words untuk Java](/words/id/java/document-conversion-and-export/using-document-shapes/)
+- [Membuat Dokumen Word Java – Menambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Membuat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-shapes/add-group-shape/)

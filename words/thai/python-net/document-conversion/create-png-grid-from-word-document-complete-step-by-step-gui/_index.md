@@ -217,6 +217,6 @@ We’ve covered everything you need to **create PNG grid** from a Word document:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [วิธีแปลง DOCX เป็น PNG ใน Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [วิธีแปลง DOCX เป็น PNG ใน Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-- [วิธีแปลง DOCX เป็น PNG ใน Java – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
+- [วิธีแปลง DOCX เป็น PNG ใน Java – Aspose.Words](/words/th/java/document-converting/converting-documents-images/)
+- [วิธีแปลง DOCX เป็น PNG ใน Java – Aspose.Words](/words/th/java/document-converting/converting-documents-images/)
+- [วิธีแปลง DOCX เป็น PNG ใน Java – Aspose.Words](/words/th/java/document-converting/converting-documents-images/)

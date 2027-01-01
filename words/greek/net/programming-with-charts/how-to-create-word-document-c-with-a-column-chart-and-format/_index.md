@@ -201,6 +201,6 @@ label.Font.Color = System.Drawing.Color.DarkBlue;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή γραφήματος στήλης στο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Εισαγωγή απλού γραφήματος στήλης στο Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Εισαγωγή γραφήματος περιοχής σε έγγραφο Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Εισαγωγή γραφήματος στήλης στο Word χρησιμοποιώντας Aspose.Words for .NET](/words/el/net/working-with-charts/insert-column-chart/)
+- [Εισαγωγή απλού γραφήματος στήλης στο Word χρησιμοποιώντας Aspose.Words for .NET](/words/el/net/working-with-charts/insert-simple-column-chart/)
+- [Εισαγωγή γραφήματος περιοχής σε έγγραφο Word | Aspose.Words for .NET](/words/el/net/working-with-charts/insert-area-chart/)

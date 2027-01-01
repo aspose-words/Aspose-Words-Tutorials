@@ -218,6 +218,6 @@ Buradan şunları keşfedebilirsiniz:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [DOCX'i TXT olarak kaydet – Word Denklemlerini LaTeX'e Dışa Aktar](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [docx'i txt'ye dönüştür – Word Denklemlerini LaTeX Olarak Dışa Aktar](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [Word'deki Denklemleri LaTeX'e Dönüştürme – TXT Olarak Kaydet](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [DOCX'i TXT olarak kaydet – Word Denklemlerini LaTeX'e Dışa Aktar](/words/tr/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [docx'i txt'ye dönüştür – Word Denklemlerini LaTeX Olarak Dışa Aktar](/words/tr/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Word'deki Denklemleri LaTeX'e Dönüştürme – TXT Olarak Kaydet](/words/tr/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

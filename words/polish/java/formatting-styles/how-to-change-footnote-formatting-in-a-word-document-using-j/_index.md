@@ -192,6 +192,6 @@ Otwórz powstały plik w Microsoft Word lub LibreOffice Writer, aby zweryfikowa�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Przetwarzanie tekstu z przypisami i przypisami końcowymi](/words/english/net/working-with-footnote-and-endnote/)
-- [Ustaw pozycję przypisu i przypisu końcowego](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Jak wyświetlić informacje o wersji Aspose.Words w Javie: Kompletny przewodnik](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Przetwarzanie tekstu z przypisami i przypisami końcowymi](/words/pl/net/working-with-footnote-and-endnote/)
+- [Ustaw pozycję przypisu i przypisu końcowego](/words/pl/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Jak wyświetlić informacje o wersji Aspose.Words w Javie: Kompletny przewodnik](/words/pl/java/getting-started/aspose-words-java-version-info/)

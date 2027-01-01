@@ -224,5 +224,5 @@ Abordamos **como usar aspose** para executar uma correção gramatical completa
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Resumo e Tradução de IA em Python&#58; Guia Aspose.Words e OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Como Gerenciar Variáveis de Documento com Aspose.Words em Python&#58; Guia Completo](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Resumo e Tradução de IA em Python&#58; Guia Aspose.Words e OpenAI](/words/pt/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Como Gerenciar Variáveis de Documento com Aspose.Words em Python&#58; Guia Completo](/words/pt/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

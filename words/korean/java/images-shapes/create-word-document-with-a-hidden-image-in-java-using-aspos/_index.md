@@ -172,6 +172,6 @@ Word 용어에서는 그림과 도형 모두 **shape**로 취급됩니다. `setH
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Insert Inline Image In Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Insert Floating Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Insert Inline Image In Word Document using Aspose.Words](/words/ko/net/add-content-using-document-builder/insert-inline-image/)
+- [Insert Floating Image In Word Document](/words/ko/net/add-content-using-documentbuilder/insert-floating-image/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/ko/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

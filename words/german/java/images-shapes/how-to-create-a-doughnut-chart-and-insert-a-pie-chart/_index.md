@@ -183,6 +183,6 @@ Viel Spaß beim Diagramm‑Erstellen!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Donut‑Diagramm in einem Word‑Dokument mit Java erstellt](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Word‑Dokument nach dem Bearbeiten eines Donut‑Diagramms in Java speichern](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Kreisdiagramm in Java einfügen – Explodieren, Drehen & Scheiben hervorheben](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Wie man ein Donut‑Diagramm in einem Word‑Dokument mit Java erstellt](/words/de/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Word‑Dokument nach dem Bearbeiten eines Donut‑Diagramms in Java speichern](/words/de/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Kreisdiagramm in Java einfügen – Explodieren, Drehen & Scheiben hervorheben](/words/de/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: 學習如何使用 C# 建立空白 Word 文件，並插入帶有佔位符的純文字內容控制項 (SDT)。內含逐步說明程式碼。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -183,6 +183,6 @@ myDoc.Save("OrderForm.docx");
 
 以下教學與本指南緊密相關，並在此基礎上延伸技術。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 C# 中建立新 Word 文件並插入內容控制項](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [以程式方式建立 Word 文件 – 加入內容控制項與佔位文字](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [使用 Aspose 完整示範：加入內容控制項並建立 Word 文件](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [在 C# 中建立新 Word 文件並插入內容控制項](/words/zh-hant/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [以程式方式建立 Word 文件 – 加入內容控制項與佔位文字](/words/zh-hant/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [使用 Aspose 完整示範：加入內容控制項並建立 Word 文件](/words/zh-hant/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

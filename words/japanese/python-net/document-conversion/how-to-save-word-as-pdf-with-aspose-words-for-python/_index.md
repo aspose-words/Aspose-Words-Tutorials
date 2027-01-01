@@ -205,6 +205,6 @@ A: `pdf_opts.export_floating_shapes_as_inline_tag = False` に設定します。
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word から PDF を作成 – Aspose.Words 完全 Python ガイド](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Word to PDF チュートリアル: Aspose.Words で DOCX を PDF に変換](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Aspose.Words で Word を PDF に保存 – ステップバイステップ Java ガイド](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [Word から PDF を作成 – Aspose.Words 完全 Python ガイド](/words/ja/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Word to PDF チュートリアル: Aspose.Words で DOCX を PDF に変換](/words/ja/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Aspose.Words で Word を PDF に保存 – ステップバイステップ Java ガイド](/words/ja/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

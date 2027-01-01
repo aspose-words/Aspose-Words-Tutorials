@@ -203,6 +203,6 @@ Bon codage, et profitez de l’automatisation de vos documents Word !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un document Word vierge avec Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-- [Comment masquer une forme dans un document Word en Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Créer un document Word Java – Ajouter une forme rectangle avec effet d’ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Comment créer un document Word vierge avec Aspose.Words for Java](/words/fr/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Comment masquer une forme dans un document Word en Java](/words/fr/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Créer un document Word Java – Ajouter une forme rectangle avec effet d’ombre](/words/fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

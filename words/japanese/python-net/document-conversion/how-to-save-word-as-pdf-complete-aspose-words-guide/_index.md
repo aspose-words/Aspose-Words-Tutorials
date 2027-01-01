@@ -264,6 +264,6 @@ for filename in os.listdir(source_folder):
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、関連トピックを深く掘り下げるものです。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Words for Java を使用したドキュメントの PDF 保存方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words で Word を PDF に保存 – 完全な C# ガイド](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Aspose.Words で docx を pdf に保存 – 完全な C# ガイド](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words for Java を使用したドキュメントの PDF 保存方法](/words/ja/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words で Word を PDF に保存 – 完全な C# ガイド](/words/ja/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words で docx を pdf に保存 – 完全な C# ガイド](/words/ja/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

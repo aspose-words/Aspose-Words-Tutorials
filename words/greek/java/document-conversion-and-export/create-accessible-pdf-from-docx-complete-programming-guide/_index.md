@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Δημιουργήστε προσβάσιμο PDF από αρχείο DOCX γρήγορα. Μάθετε να μετατρέπετε
   docx σε pdf, να εξάγετε word σε pdf και να αποθηκεύετε το έγγραφο ως pdf με συμμόρφωση
   PDF/UA‑1.
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

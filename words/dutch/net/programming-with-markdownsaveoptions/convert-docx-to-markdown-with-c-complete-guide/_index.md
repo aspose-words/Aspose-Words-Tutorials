@@ -258,5 +258,5 @@ Heb je een eigen draai die je wilt delen? Laat een reactie achter, en happy codi
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [docx opslaan als markdown – Volledige C#‑gids met afbeeldingsextractie](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Docx naar markdown – Stapsgewijze C#‑gids](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [docx opslaan als markdown – Volledige C#‑gids met afbeeldingsextractie](/words/nl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Docx naar markdown – Stapsgewijze C#‑gids](/words/nl/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

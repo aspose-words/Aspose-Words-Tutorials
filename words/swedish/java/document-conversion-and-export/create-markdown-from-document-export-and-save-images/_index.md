@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Lär dig hur du konverterar docx till markdown, exporterar bilder till
   en undermapp och sparar resultatet med Aspose.Words för .NET. Steg‑för‑steg‑guide
   med bästa praxis‑tips.
-draft: false
 keywords:
 - convert docx to markdown
 - convert pdf to markdown

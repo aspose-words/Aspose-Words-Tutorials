@@ -189,6 +189,6 @@ Farklı DOCX kaynaklarıyla denemeler yapmaktan, dışa aktarma ayarlarını inc
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words (Python) ile docx'i markdown'a nasıl dönüştürülür](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [Aspose.Words for Python kullanarak bir DOCX'ten markdown nasıl dışa aktarılır](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Aspose.Words for Python ile Word'ü markdown olarak kaydetme ve denklemleri koruma](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
+- [Aspose.Words (Python) ile docx'i markdown'a nasıl dönüştürülür](/words/tr/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [Aspose.Words for Python kullanarak bir DOCX'ten markdown nasıl dışa aktarılır](/words/tr/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Aspose.Words for Python ile Word'ü markdown olarak kaydetme ve denklemleri koruma](/words/tr/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)

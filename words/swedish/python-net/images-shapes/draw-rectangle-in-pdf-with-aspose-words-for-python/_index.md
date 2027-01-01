@@ -197,6 +197,6 @@ Känn dig fri att experimentera med parametrarna för att matcha ditt varumärke
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Optimera PDF-bokmärken med Aspose.Words för Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Optimera PDF‑laddning i Python med Aspose Words – Hoppa över bilder](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-- [Aspose Words Python PDF‑manipulering](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimera PDF-bokmärken med Aspose.Words för Python](/words/sv/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Optimera PDF‑laddning i Python med Aspose Words – Hoppa över bilder](/words/sv/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Aspose Words Python PDF‑manipulering](/words/sv/python-net/document-operations/aspose-words-python-pdf-manipulation/)

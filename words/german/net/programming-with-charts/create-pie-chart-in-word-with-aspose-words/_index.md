@@ -258,6 +258,6 @@ Von hier aus können Sie folgendes erkunden:
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Kreisdiagramm in einem Word‑Dokument mit Aspose.Words erstellt](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [Kreisdiagramm‑Word‑Dokument mit Aspose.Words erstellen](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [Wie man ein Kreisdiagramm zu einem Word‑Dokument mit Java hinzufügt](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [Wie man ein Kreisdiagramm in einem Word‑Dokument mit Aspose.Words erstellt](/words/de/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [Kreisdiagramm‑Word‑Dokument mit Aspose.Words erstellen](/words/de/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [Wie man ein Kreisdiagramm zu einem Word‑Dokument mit Java hinzufügt](/words/de/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

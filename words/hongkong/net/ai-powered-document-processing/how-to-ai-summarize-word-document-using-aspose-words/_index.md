@@ -229,6 +229,6 @@ AI summarization quickly condenses Word files into concise overviews, helping re
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.Words AI 摘要 Word 文件 – 完整指南](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [如何在 C# 中使用 OpenAI 摘要 Word 文件](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-- [如何在 C# 中使用 AI 供應商摘要 Word 文件](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [使用 Aspose.Words AI 摘要 Word 文件 – 完整指南](/words/zh-hant/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- 如何在 C# 中使用 OpenAI 摘要 Word 文件
+- [如何在 C# 中使用 AI 供應商摘要 Word 文件](/words/zh-hant/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)

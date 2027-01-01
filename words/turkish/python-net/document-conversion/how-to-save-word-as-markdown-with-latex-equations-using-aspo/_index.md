@@ -243,6 +243,6 @@ Bundan sonra şunları yapabilirsiniz:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinleştiren örnekler içerir. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri sunar, böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Word dosyasını Markdown olarak kaydet – DOCX'ten Markdown'a tam kılavuz](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [Word dosyasını markdown olarak kaydet – Java ile Math'i LaTeX'e dışa aktar](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [docx'i markdown olarak kaydet – Aspose.Words ile Word Math'i LaTeX'e dışa aktar](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [Word dosyasını Markdown olarak kaydet – DOCX'ten Markdown'a tam kılavuz](/words/tr/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [Word dosyasını markdown olarak kaydet – Java ile Math'i LaTeX'e dışa aktar](/words/tr/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [docx'i markdown olarak kaydet – Aspose.Words ile Word Math'i LaTeX'e dışa aktar](/words/tr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

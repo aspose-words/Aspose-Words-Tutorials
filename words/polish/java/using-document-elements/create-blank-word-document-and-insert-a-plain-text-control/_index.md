@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Utwórz pusty dokument Word przy użyciu C# i ustaw tekst zastępczy, a
   następnie zapisz dokument jako docx. Dowiedz się, jak wstawić kontrolkę zwykłego
   tekstu i dodać nazwę zastępczą.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -231,6 +231,6 @@ Teraz wiesz, jak **create blank Word document**, **insert plain text control**, 
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Wstaw pole formularza tekstowego w dokumencie Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Wstaw pole formularza tekstowego w dokumencie Word](/words/pl/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/pl/net/add-content-using-document-builder/build-table/)
+- [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/pl/net/header-footer-formatting/create-header-footer/)

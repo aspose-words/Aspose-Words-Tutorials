@@ -237,6 +237,6 @@ Provalo, modifica la tabella di sostituzione per farla corrispondere ai font del
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Cattura gli Avvisi di Sostituzione dei Font in Java con Aspose.Words – Guida Completa](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Come Impostare LoadOptions in Aspose.Words per Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Come Caricare Documenti RTF Configurando le Opzioni di Caricamento RTF in Aspose.Words per Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Cattura gli Avvisi di Sostituzione dei Font in Java con Aspose.Words – Guida Completa](/words/it/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Come Impostare LoadOptions in Aspose.Words per Java](/words/it/java/document-loading-and-saving/using-load-options/)
+- [Come Caricare Documenti RTF Configurando le Opzioni di Caricamento RTF in Aspose.Words per Java](/words/it/java/document-loading-and-saving/configuring-rtf-load-options/)

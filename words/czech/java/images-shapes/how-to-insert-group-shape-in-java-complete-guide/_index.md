@@ -220,6 +220,6 @@ Změna `SaveFormat` stačí k vygenerování PDF verze stejného seskupeného d�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Javu](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Vytvořit obdélníkový tvar ve Wordu s Aspose.Words – Průvodce krok za krokem](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar s efektem stínu](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Javu](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Vytvořit obdélníkový tvar ve Wordu s Aspose.Words – Průvodce krok za krokem](/words/cs/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

@@ -189,6 +189,6 @@ Od tego miejsca możesz zbadać:
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wstawić wykres kołowy do dokumentu Word przy użyciu Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Jak zapisać Word jako PDF i utworzyć dostępny PDF w Javie](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [Jak utworzyć wykres w Wordzie przy użyciu Java i Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [Jak wstawić wykres kołowy do dokumentu Word przy użyciu Java](/words/pl/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Jak zapisać Word jako PDF i utworzyć dostępny PDF w Javie](/words/pl/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [Jak utworzyć wykres w Wordzie przy użyciu Java i Aspose.Words](/words/pl/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

@@ -292,4 +292,4 @@ Haben Sie weitere Szenarien im Kopf – zum Beispiel nur die Gleichungen extrahi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [docx nach Markdown konvertieren – Math‑Gleichungen nach LaTeX mit Aspose.Words exportieren](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [docx nach Markdown konvertieren – Math‑Gleichungen nach LaTeX mit Aspose.Words exportieren](/words/de/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

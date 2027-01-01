@@ -195,6 +195,6 @@ python convert_docx.py
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как конвертировать docx в markdown с помощью Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [Как конвертировать DOCX в PDF в Python с использованием Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [Как конвертировать markdown в docx с помощью Aspose.Words в Python](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+- [Как конвертировать docx в markdown с помощью Aspose.Words (Python)](/words/ru/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [Как конвертировать DOCX в PDF в Python с использованием Aspose.Words](/words/ru/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Как конвертировать markdown в docx с помощью Aspose.Words в Python](/words/ru/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)

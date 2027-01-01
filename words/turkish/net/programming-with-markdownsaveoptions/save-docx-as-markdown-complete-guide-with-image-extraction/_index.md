@@ -289,5 +289,5 @@ From here you can:
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [How to Embed Images in Markdown When Converting DOCX](/words/tr/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/tr/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

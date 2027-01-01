@@ -214,6 +214,6 @@ Máte další otázky ohledně **úpravy oddělovače poznámek pod čarou** neb
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Změna asijského řádkování a odsazení odstavců ve Word dokumentu](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Změna asijského řádkování a odsazení odstavců](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Změna asijského řádkování a odsazení odstavců](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Změna asijského řádkování a odsazení odstavců ve Word dokumentu](/words/cs/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Změna asijského řádkování a odsazení odstavců](/words/cs/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Změna asijského řádkování a odsazení odstavců](/words/cs/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

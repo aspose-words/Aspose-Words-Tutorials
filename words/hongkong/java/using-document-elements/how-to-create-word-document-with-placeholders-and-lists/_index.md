@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 學習如何在 C# 中使用 Aspose.Words 建立 Word 文件，設定佔位文字、加入清單項目，並使用 SDT 控制項進行豐富的 Word
   自動化。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -220,6 +220,6 @@ namespace WordSdtDemo
 
 以下教學與本指南緊密相關，能在此基礎上進一步擴展技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助您掌握更多 API 功能，並探索替代實作方式。
 
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create Styled Table in Word Document using Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Create Word Document with Aspose.Words for .NET](/words/zh-hant/net/add-content-using-document-builder/insert-paragraph/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/zh-hant/net/header-footer-formatting/create-header-footer/)
+- [Create Styled Table in Word Document using Aspose.Words for .NET](/words/zh-hant/net/working-with-table-styles-and-formatting/create-table-style/)

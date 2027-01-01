@@ -214,6 +214,6 @@ implementation 'com.aspose:aspose-words:24.9'
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικά θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αλλαγή απόστασης και εσοχών ασιατικών παραγράφων σε έγγραφο Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Αλλαγή απόστασης και εσοχών ασιατικών παραγράφων](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Αλλαγή απόστασης και εσοχών ασιατικών παραγράφων](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Αλλαγή απόστασης και εσοχών ασιατικών παραγράφων σε έγγραφο Word](/words/el/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Αλλαγή απόστασης και εσοχών ασιατικών παραγράφων](/words/el/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Αλλαγή απόστασης και εσοχών ασιατικών παραγράφων](/words/el/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

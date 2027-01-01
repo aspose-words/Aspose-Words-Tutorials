@@ -284,6 +284,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранить Markdown из Word – Полное руководство на Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Сохранение изображений Word – Конвертация Word в Markdown с Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Как сохранить Markdown из Word – Полное руководство на Python](/words/ru/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/ru/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Сохранение изображений Word – Конвертация Word в Markdown с Aspose](/words/ru/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

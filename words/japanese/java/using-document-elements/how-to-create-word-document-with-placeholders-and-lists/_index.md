@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Words を使用して C# で Word 文書を作成し、プレースホルダー テキストを設定し、リスト項目を追加し、SDT コントロールを使用してリッチな
   Word 自動化を行う方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,6 +221,6 @@ namespace WordSdtDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words を使用した ヘッダーとフッター付き Word ドキュメントの作成](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Aspose.Words for .NET を使用した Word ドキュメントのスタイル付きテーブル作成](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/ja/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words を使用した ヘッダーとフッター付き Word ドキュメントの作成](/words/ja/net/header-footer-formatting/create-header-footer/)
+- [Aspose.Words for .NET を使用した Word ドキュメントのスタイル付きテーブル作成](/words/ja/net/working-with-table-styles-and-formatting/create-table-style/)

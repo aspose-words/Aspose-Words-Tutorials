@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Tìm hiểu cách đặt thuộc tính ẩn cho hình dạng trong Aspose.Words cho
   C#. Hướng dẫn này cho thấy cách chèn hình ảnh và ẩn hình dạng sao cho nó không bao
   giờ xuất hiện trong giao diện người dùng hoặc đầu ra in.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -205,6 +205,6 @@ Bạn có thể thoải mái thử nghiệm với các định dạng hình ản
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo shape hình chữ nhật trong Word với Aspose.Words – Hướng dẫn từng bước](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Chèn hình ảnh Inline trong tài liệu Word sử dụng Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Tạo shape hình chữ nhật trong Word với Aspose.Words – Hướng dẫn từng bước](/words/vi/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-shapes/add-group-shape/)
+- [Chèn hình ảnh Inline trong tài liệu Word sử dụng Aspose.Words](/words/vi/net/add-content-using-document-builder/insert-inline-image/)

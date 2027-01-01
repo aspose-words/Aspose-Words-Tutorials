@@ -262,6 +262,6 @@ Happy coding!
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 연관된 주제를 자세히 설명합니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐구하는 데 도움이 됩니다.
 
-- [Aspose.Words를 사용한 Java에서 UTF‑8 인코딩으로 RTF 텍스트 변환 방법](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words for Java 옵션 설정 – 완전 가이드](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Aspose.Words LoadOptions를 활용한 손상된 DOCX Word 문서 복구 – Java 가이드](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [Aspose.Words를 사용한 Java에서 UTF‑8 인코딩으로 RTF 텍스트 변환 방법](/words/ko/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words for Java 옵션 설정 – 완전 가이드](/words/ko/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Aspose.Words LoadOptions를 활용한 손상된 DOCX Word 문서 복구 – Java 가이드](/words/ko/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

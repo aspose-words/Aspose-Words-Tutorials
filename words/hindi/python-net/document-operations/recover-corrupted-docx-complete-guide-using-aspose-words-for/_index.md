@@ -218,5 +218,5 @@ A: लोड करने के बाद, `doc.get_child_nodes(aw.NodeType.SHA
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [docx को पुनर्प्राप्त करने का तरीका – भ्रष्ट Word फ़ाइलों के लिए C# गाइड](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [docx को markdown में बदलें – चरण‑दर‑चरण C# गाइड](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [docx को पुनर्प्राप्त करने का तरीका – भ्रष्ट Word फ़ाइलों के लिए C# गाइड](/words/hi/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [docx को markdown में बदलें – चरण‑दर‑चरण C# गाइड](/words/hi/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

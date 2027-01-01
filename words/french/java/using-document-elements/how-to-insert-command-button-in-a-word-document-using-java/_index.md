@@ -214,6 +214,6 @@ Vous savez maintenant comment **insert command button** dans un document Word av
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Insérer un champ de formulaire Combo Box dans un document Word](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [Insérer un champ de formulaire Check Box dans un document Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Insérer un champ de formulaire Combo Box dans un document Word](/words/fr/net/working-with-form-fields/insert-form-fields/)
+- [Insérer un champ de formulaire Check Box dans un document Word](/words/fr/net/add-content-using-documentbuilder/insert-check-box-form-field/)

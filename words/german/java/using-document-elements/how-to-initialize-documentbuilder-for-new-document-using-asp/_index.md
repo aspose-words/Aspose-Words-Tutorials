@@ -200,6 +200,6 @@ Ab hier können Sie weitere Formularsteuerelemente erkunden (`Forms2OleControlTy
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Wie man ein Dokument als PDF mit Aspose.Words für Java speichert](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Wie man einem Dokument ein Wasserzeichen mit Aspose.Words für Java hinzufügt](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/de/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Wie man ein Dokument als PDF mit Aspose.Words für Java speichert](/words/de/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Wie man einem Dokument ein Wasserzeichen mit Aspose.Words für Java hinzufügt](/words/de/java/document-conversion-and-export/using-watermarks-to-documents/)

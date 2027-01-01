@@ -220,6 +220,6 @@ Känn dig fri att experimentera med knappens storlek, position och rubrik för a
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Skapa Vba‑projekt i Word‑dokument](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Skapa nytt Word‑dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Skapa Vba‑projekt i Word‑dokument](/words/sv/net/working-with-vba-macros/create-vba-project/)
+- [Skapa nytt Word‑dokument](/words/sv/net/add-content-using-documentbuilder/create-new-document/)

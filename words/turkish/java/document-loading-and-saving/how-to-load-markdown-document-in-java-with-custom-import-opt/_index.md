@@ -199,6 +199,6 @@ Buradan `setImportTables` gibi ek bayrakları keşfedebilir, yüklenen `Document
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da markdown alt çizgi yükleme – tam programlama rehberi](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
-- [Java'da Markdown Yükleme – Tam Rehber](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-- [Aspose.Words ile Java'da bir Markdown dosyasını okuma ve yükleme](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Java'da markdown alt çizgi yükleme – tam programlama rehberi](/words/tr/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
+- [Java'da Markdown Yükleme – Tam Rehber](/words/tr/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Aspose.Words ile Java'da bir Markdown dosyasını okuma ve yükleme](/words/tr/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)

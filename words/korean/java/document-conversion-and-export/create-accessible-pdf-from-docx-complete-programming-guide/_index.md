@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: DOCX 파일에서 접근성 PDF를 빠르게 만들세요. docx to pdf 변환, export word to pdf, 그리고
   PDF/UA‑1 준수로 문서를 PDF로 저장하는 방법을 배웁니다.
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

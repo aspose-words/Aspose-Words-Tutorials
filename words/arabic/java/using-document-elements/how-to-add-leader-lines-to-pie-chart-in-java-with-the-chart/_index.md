@@ -202,6 +202,6 @@ public class AddLeaderLinesDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [إضافة قيم التاريخ والوقت إلى محور المخطط](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-charts/)
+- [إضافة قيم التاريخ والوقت إلى محور المخطط](/words/ar/net/programming-with-charts/date-time-values-to-axis/)
+- [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-charts/insert-column-chart/)

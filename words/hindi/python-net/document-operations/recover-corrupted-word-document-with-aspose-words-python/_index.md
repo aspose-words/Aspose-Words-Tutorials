@@ -210,6 +210,6 @@ if __name__ == "__main__":
 
 ## आगे आप क्या सीखें
 
-- [क्षतिग्रस्त DOCX पुनर्प्राप्त करें – Word दस्तावेज़ खोलें और लोड करें](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [क्षतिग्रस्त DOCX पुनर्प्राप्त करें और Word को Markdown में बदलें](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Aspose.Words for Python का उपयोग करके Word दस्तावेज़ों में टिप्पणी और उत्तर कैसे लागू करें](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [क्षतिग्रस्त DOCX पुनर्प्राप्त करें – Word दस्तावेज़ खोलें और लोड करें](/words/hi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [क्षतिग्रस्त DOCX पुनर्प्राप्त करें और Word को Markdown में बदलें](/words/hi/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Aspose.Words for Python का उपयोग करके Word दस्तावेज़ों में टिप्पणी और उत्तर कैसे लागू करें](/words/hi/python-net/annotations-comments/aspose-words-python-comments-replies/)

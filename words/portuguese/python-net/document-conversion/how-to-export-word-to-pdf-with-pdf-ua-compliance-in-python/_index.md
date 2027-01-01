@@ -150,5 +150,5 @@ Sinta-se à vontade para experimentar diferentes opções de salvamento — como
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar PDF a partir do Word – Guia Python completo com Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Criar PDF acessível a partir do Word com Python – Guia passo a passo](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [Criar PDF a partir do Word – Guia Python completo com Aspose.Words](/words/pt/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Criar PDF acessível a partir do Word com Python – Guia passo a passo](/words/pt/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

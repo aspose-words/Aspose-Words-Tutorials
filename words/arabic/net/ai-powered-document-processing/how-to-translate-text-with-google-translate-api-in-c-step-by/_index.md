@@ -299,4 +299,4 @@ await policy.ExecuteAsync(() => client.TranslateTextAsync(...));
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ مستند Word مترجم في C# باستخدام Google AI](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
+- [كيفية حفظ مستند Word مترجم في C# باستخدام Google AI](/words/ar/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)

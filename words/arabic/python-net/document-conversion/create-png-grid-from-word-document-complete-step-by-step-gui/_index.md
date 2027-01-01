@@ -237,6 +237,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
+- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/ar/java/document-converting/converting-documents-images/)
+- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/ar/java/document-converting/converting-documents-images/)
+- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/ar/java/document-converting/converting-documents-images/)

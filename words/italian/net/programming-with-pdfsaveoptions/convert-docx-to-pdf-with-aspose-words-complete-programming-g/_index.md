@@ -200,6 +200,6 @@ Se hai incontrato difficoltà, lascia un commento qui sotto. Buona programmazion
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Come Convertire Word in PDF Usando Aspose.Words per Java](/words/english/java/document-converting/using-document-converting/)
-- [salva docx come pdf con Aspose.Words – Guida Completa C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Come Esportare LaTeX da Word: Converti DOCX in Markdown & Salva come PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Come Convertire Word in PDF Usando Aspose.Words per Java](/words/it/java/document-converting/using-document-converting/)
+- [salva docx come pdf con Aspose.Words – Guida Completa C#](/words/it/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Come Esportare LaTeX da Word: Converti DOCX in Markdown & Salva come PDF](/words/it/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

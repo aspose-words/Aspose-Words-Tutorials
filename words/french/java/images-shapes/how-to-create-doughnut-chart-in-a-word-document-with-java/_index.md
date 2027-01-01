@@ -202,6 +202,6 @@ N’hésitez pas à expérimenter avec les couleurs, les explosions de tranches 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un diagramme en colonnes avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Insérer un diagramme en colonnes dans un document Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insérer un diagramme en nuage de points dans un document Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Comment créer un diagramme en colonnes avec Aspose.Words for Java](/words/fr/java/document-conversion-and-export/using-charts/)
+- [Insérer un diagramme en colonnes dans un document Word](/words/fr/net/programming-with-charts/insert-column-chart/)
+- [Insérer un diagramme en nuage de points dans un document Word](/words/fr/net/programming-with-charts/insert-scatter-chart/)

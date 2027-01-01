@@ -177,6 +177,6 @@ commandButton.setCaption("Accept Terms");
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создавать поля формы и добавлять контент с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Добавление закладок в Word с Aspose.Words for Java – вставка, обновление, удаление](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [Как добавить водяной знак в документы с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Как создавать поля формы и добавлять контент с помощью DocumentBuilder в Aspose.Words for Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Добавление закладок в Word с Aspose.Words for Java – вставка, обновление, удаление](/words/ru/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Как добавить водяной знак в документы с помощью Aspose.Words for Java](/words/ru/java/document-conversion-and-export/using-watermarks-to-documents/)

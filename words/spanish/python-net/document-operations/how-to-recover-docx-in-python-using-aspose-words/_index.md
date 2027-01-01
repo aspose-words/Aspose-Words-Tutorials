@@ -249,6 +249,6 @@ Siéntete libre de experimentar con diferentes opciones de carga, como `LoadForm
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Recuperar DOCX corrupto – Abrir y cargar documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recuperar DOCX corrupto y convertir Word a Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Dominar las opciones de carga Markdown de Aspose.Words en Python para un procesamiento de documentos mejorado](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Recuperar DOCX corrupto – Abrir y cargar documento Word](/words/es/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recuperar DOCX corrupto y convertir Word a Markdown](/words/es/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Dominar las opciones de carga Markdown de Aspose.Words en Python para un procesamiento de documentos mejorado](/words/es/python-net/document-operations/aspose-words-markdown-load-options-python/)

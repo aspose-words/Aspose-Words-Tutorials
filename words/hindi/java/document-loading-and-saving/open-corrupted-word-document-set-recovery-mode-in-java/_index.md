@@ -177,6 +177,6 @@ try {
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.Words Java&#58; Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/english/java/document-converting/using-document-converting/)
-- [Aspose.Words for Java के साथ दो Word फ़ाइलों की तुलना कैसे करें](/words/english/java/document-manipulation/comparing-documents/)
+- [Aspose.Words Java&#58; Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/hi/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/hi/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java के साथ दो Word फ़ाइलों की तुलना कैसे करें](/words/hi/java/document-manipulation/comparing-documents/)

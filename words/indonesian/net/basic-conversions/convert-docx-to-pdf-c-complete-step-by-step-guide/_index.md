@@ -290,5 +290,5 @@ Cobalah di proyek Anda sendiri, sesuaikan `PdfSaveOptions` agar sesuai dengan ke
 
 ## Tutorial Terkait
 
-- [Konversi File Word ke PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Ekspor Penanda Buku Header Footer Dokumen Word ke Dokumen PDF](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Konversi File Word ke PDF](/words/id/net/basic-conversions/docx-to-pdf/)
+- [Ekspor Penanda Buku Header Footer Dokumen Word ke Dokumen PDF](/words/id/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

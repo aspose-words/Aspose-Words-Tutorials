@@ -168,6 +168,6 @@ public class HidePictureExample {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [Word दस्तावेज़ में चार्ट एक्सिस को छिपाएँ](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Word दस्तावेज़ में बुकमार्क्ड कंटेंट को दिखाएँ/छिपाएँ](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Aspose.Words का उपयोग करके Word दस्तावेज़ में इनलाइन इमेज डालें](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Word दस्तावेज़ में चार्ट एक्सिस को छिपाएँ](/words/hi/net/programming-with-charts/hide-chart-axis/)
+- [Word दस्तावेज़ में बुकमार्क्ड कंटेंट को दिखाएँ/छिपाएँ](/words/hi/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Aspose.Words का उपयोग करके Word दस्तावेज़ में इनलाइन इमेज डालें](/words/hi/net/add-content-using-document-builder/insert-inline-image/)

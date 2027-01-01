@@ -220,4 +220,4 @@ Si el PDF se abre sin errores y el Markdown se renderiza correctamente, has **re
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/es/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

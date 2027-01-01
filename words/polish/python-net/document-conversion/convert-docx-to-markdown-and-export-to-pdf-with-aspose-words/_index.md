@@ -203,5 +203,5 @@ Masz teraz solidne, kompleksowe rozwiązanie do **convert docx to markdown**, **
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki zaprezentowane w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Convert DOCX to Markdown – Complete Guide Using Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
-- [Convert docx to markdown and extract images with Aspose.Words – Complete C# guide](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/)
+- [Convert DOCX to Markdown – Complete Guide Using Aspose.Words](/words/pl/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
+- [Convert docx to markdown and extract images with Aspose.Words – Complete C# guide](/words/pl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-extract-images-c-guide/)

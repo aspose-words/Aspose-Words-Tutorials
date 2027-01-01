@@ -314,6 +314,6 @@ Happy coding, and enjoy the power of AI‑driven document summarization!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、関連するトピックを深く掘り下げたものです。すべてのリソースには、完全な動作コード例とステップバイステップの解説が含まれています。
 
-- [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [How to check grammar and summarize Word document with Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- [Summarize Word Document with Aspose.Words AI – Full Guide](/words/ja/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- [How to check grammar and summarize Word document with Aspose.Words AI](/words/ja/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
+- How to summarize Word document with OpenAI in C#

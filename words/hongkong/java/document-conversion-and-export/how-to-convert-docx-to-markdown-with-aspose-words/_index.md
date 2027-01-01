@@ -229,6 +229,6 @@ public class DocxToMarkdown {
 
 以下教學與本指南緊密相關，能進一步深化您對相關 API 功能的掌握，並探索在專案中使用的其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [Convert Word to Markdown – Complete Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/zh-hant/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Convert Word to Markdown – Complete Guide with Image Extraction](/words/zh-hant/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/zh-hant/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: सादा‑पाठ Structured Document Tag के साथ नया Word दस्तावेज़ बनाएं। Aspose.Words
   का उपयोग करके Word में नियंत्रण कैसे बनाएं, यह मिनटों में सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Successfully created new word document with a control at: C:\YourProject\output.
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [नया Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Aspose.Words for .NET के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words का उपयोग करके टेबल के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/build-table/)
+- [नया Word दस्तावेज़ बनाएं](/words/hi/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words for .NET के साथ Word दस्तावेज़ बनाएं](/words/hi/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words का उपयोग करके टेबल के साथ Word दस्तावेज़ बनाएं](/words/hi/net/add-content-using-document-builder/build-table/)

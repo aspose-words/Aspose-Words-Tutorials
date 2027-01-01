@@ -238,6 +238,6 @@ Daha fazlasını keşfetmeye hazır mısınız? Birden fazla seri ekleyin, koşu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Grafik Veri Etiketini Özelleştir](/words/english/net/programming-with-charts/chart-data-label/)
-- [Bir Grafikte Veri Etiketleri İçin Varsayılan Seçenekleri Ayarla](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-- [Bir Grafikte Tek Bir Veri Noktasını Özelleştir](/words/english/net/programming-with-charts/single-chart-data-point/)
+- [Grafik Veri Etiketini Özelleştir](/words/tr/net/programming-with-charts/chart-data-label/)
+- [Bir Grafikte Veri Etiketleri İçin Varsayılan Seçenekleri Ayarla](/words/tr/net/programming-with-charts/default-options-for-data-labels/)
+- [Bir Grafikte Tek Bir Veri Noktasını Özelleştir](/words/tr/net/programming-with-charts/single-chart-data-point/)

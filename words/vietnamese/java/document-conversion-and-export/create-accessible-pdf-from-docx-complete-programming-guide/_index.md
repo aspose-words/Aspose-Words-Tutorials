@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Tạo PDF có khả năng truy cập từ tệp DOCX nhanh chóng. Học cách chuyển
   docx sang pdf, xuất word sang pdf, và lưu tài liệu dưới dạng pdf tuân thủ PDF/UA‑1.
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

@@ -207,6 +207,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Simpan Dokumen sebagai TXT – Panduan C# Lengkap untuk Mengonversi DOCX ke Teks Biasa](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Menggunakan Tema dan Gaya dalam Dokumen Word](/words/english/net/programming-with-styles-and-themes/)
-- [Atur Properti Tema dalam Dokumen Word](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [Simpan Dokumen sebagai TXT – Panduan C# Lengkap untuk Mengonversi DOCX ke Teks Biasa](/words/id/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Menggunakan Tema dan Gaya dalam Dokumen Word](/words/id/net/programming-with-styles-and-themes/)
+- [Atur Properti Tema dalam Dokumen Word](/words/id/net/programming-with-styles-and-themes/set-theme-properties/)

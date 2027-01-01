@@ -199,6 +199,6 @@ Dále prozkoumejte další možnosti **chart data label positioning**, jako jsou
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
-- [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
+- [Customize Chart Data Label](/words/cs/net/programming-with-charts/chart-data-label/)
+- [Format Number Of Data Label In A Chart](/words/cs/net/programming-with-charts/format-number-of-data-label/)
+- [Chart Data Label](/words/cs/net/programming-with-charts/chart-data-label/)

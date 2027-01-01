@@ -226,5 +226,5 @@ Pokud narazíte na problémy nebo máte nápady na vylepšení, zanechte koment�
 
 ## Související tutoriály
 
-- [Uložit obrázky z Wordu – Převod Wordu na Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-- [Převod Wordu na Markdown v C# – Kompletní průvodce s extrakcí obrázků](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [Uložit obrázky z Wordu – Převod Wordu na Markdown s Aspose](/words/cs/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Převod Wordu na Markdown v C# – Kompletní průvodce s extrakcí obrázků](/words/cs/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)

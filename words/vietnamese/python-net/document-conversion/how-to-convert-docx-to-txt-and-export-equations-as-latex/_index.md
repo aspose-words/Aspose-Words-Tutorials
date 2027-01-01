@@ -200,6 +200,6 @@ Bạn có thể tự do điều chỉnh script cho quy trình làm việc của 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [chuyển đổi docx sang txt và xuất các phương trình từ Word dưới dạng LaTeX – Hướng dẫn đầy đủ](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [lưu docx dưới dạng txt – Xuất Word Math sang LaTeX bằng Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [lưu docx dưới dạng txt – Hướng dẫn đầy đủ để xuất các phương trình Word](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [chuyển đổi docx sang txt và xuất các phương trình từ Word dưới dạng LaTeX – Hướng dẫn đầy đủ](/words/vi/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [lưu docx dưới dạng txt – Xuất Word Math sang LaTeX bằng Python](/words/vi/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [lưu docx dưới dạng txt – Hướng dẫn đầy đủ để xuất các phương trình Word](/words/vi/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Exporteer DOCX als markdown in C# met stapsgewijze code. Leer hoe je
   Word naar markdown converteert, lege alinea’s behoudt en het document als markdown
   opslaat.
-draft: false
 keywords:
 - export docx as markdown
 - convert word to markdown

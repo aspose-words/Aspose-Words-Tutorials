@@ -231,5 +231,5 @@ Happy coding!
 
 Följande tutorials täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera Docx-fil till Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Mästra Aspose.Words för Python: Formatera Markdown‑tabeller och listor](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
+- [Konvertera Docx-fil till Markdown](/words/sv/net/basic-conversions/docx-to-markdown/)
+- [Mästra Aspose.Words för Python: Formatera Markdown‑tabeller och listor](/words/sv/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)

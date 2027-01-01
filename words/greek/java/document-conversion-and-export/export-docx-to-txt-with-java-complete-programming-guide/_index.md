@@ -206,6 +206,6 @@ public class BatchExport {
 
 ## Σχετικά Μαθήματα
 
-- [Μετατροπή Docx σε Txt](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – Μετατροπή DOCX σε PDF με Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Μετατροπή Docx σε Txt](/words/el/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – Μετατροπή DOCX σε PDF με Java](/words/el/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/el/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

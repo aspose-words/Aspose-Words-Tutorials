@@ -316,4 +316,4 @@ We hebben zojuist een volledig, end‑to‑end voorbeeld doorgenomen dat je laat
 
 ## Wat moet je hierna leren?
 
-- [Maak Word-document Java – Voeg rechthoekvorm met schaduweffect toe](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Maak Word-document Java – Voeg rechthoekvorm met schaduweffect toe](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

@@ -204,6 +204,6 @@ Bu varyasyonları keşfetmek, görsel karmaşayı son çıktıda tutmadan temel 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Java ile docx'e resim ekleme ve Word'de resmi gizleme nasıl yapılır](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Aspose.Words kullanarak Java'da gizli bir resimle Word belgesi oluşturma](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Word'de resmi gizleme – Aspose ile adım adım Java rehberi](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Java ile docx'e resim ekleme ve Word'de resmi gizleme nasıl yapılır](/words/tr/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Aspose.Words kullanarak Java'da gizli bir resimle Word belgesi oluşturma](/words/tr/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Word'de resmi gizleme – Aspose ile adım adım Java rehberi](/words/tr/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

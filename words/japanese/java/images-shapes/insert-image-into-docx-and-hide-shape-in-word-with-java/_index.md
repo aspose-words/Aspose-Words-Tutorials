@@ -252,6 +252,6 @@ for (Node node : (Iterable<Node>) shapes) {
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java を使用して Word 文書で画像を非表示にする方法](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Word Document Java 作成 – Aspose.Words で画像を挿入および非表示](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Word で画像を非表示にする – Aspose を使用したステップバイステップ Java ガイド](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Java を使用して Word 文書で画像を非表示にする方法](/words/ja/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Word Document Java 作成 – Aspose.Words で画像を挿入および非表示](/words/ja/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Word で画像を非表示にする – Aspose を使用したステップバイステップ Java ガイド](/words/ja/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

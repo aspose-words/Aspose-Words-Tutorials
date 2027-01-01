@@ -241,8 +241,8 @@ Exécutez le programme, ouvrez le fichier généré, et admirez le résultat. �
 
 ## Prochaines étapes et sujets associés
 
-- [Créer un document Word Java – Ajouter une forme rectangle avec effet d'ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Comment charger du HTML et enregistrer en DOCX avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Comment enregistrer un document en PDF avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Créer un document Word Java – Ajouter une forme rectangle avec effet d'ombre](/words/fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Comment charger du HTML et enregistrer en DOCX avec Aspose.Words pour Java](/words/fr/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Comment enregistrer un document en PDF avec Aspose.Words pour Java](/words/fr/java/document-loading-and-saving/saving-documents-as-pdf/)
 
 ![save document as docx example](alt="save document as docx example showing rectangle with shadow")

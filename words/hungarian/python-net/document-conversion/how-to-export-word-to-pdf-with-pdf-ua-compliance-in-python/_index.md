@@ -151,5 +151,5 @@ Nyugodtan kísérletezz különböző mentési beállításokkal – például b
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [PDF létrehozása Wordből – Teljes Python útmutató az Aspose.Words használatával](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Akadálymentes PDF létrehozása Wordből Python segítségével – Lépésről‑lépésre útmutató](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [PDF létrehozása Wordből – Teljes Python útmutató az Aspose.Words használatával](/words/hu/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Akadálymentes PDF létrehozása Wordből Python segítségével – Lépésről‑lépésre útmutató](/words/hu/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

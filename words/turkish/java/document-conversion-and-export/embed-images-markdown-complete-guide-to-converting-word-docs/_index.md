@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Aspose.Words ile Word'den Markdown'a dönüştürürken markdown'da resim
   eklemeyi öğrenin. docx dosyalarını markdown'a dönüştürün ve Word markdown'ını verimli
   bir şekilde dışa aktarın.
-draft: false
 keywords:
 - how to embed images
 - convert docx to markdown

@@ -214,6 +214,6 @@ Viel Spaß beim Programmieren!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word‑Dokument mit Kopf‑ und Fußzeile erstellen mit Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Gruppierungsform in Word‑Dokument erstellen mit Aspose.Words für .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Word‑Dokument mit Tabelle erstellen mit Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Word‑Dokument mit Kopf‑ und Fußzeile erstellen mit Aspose.Words](/words/de/net/header-footer-formatting/create-header-footer/)
+- [Gruppierungsform in Word‑Dokument erstellen mit Aspose.Words für .NET](/words/de/net/working-with-shapes/add-group-shape/)
+- [Word‑Dokument mit Tabelle erstellen mit Aspose.Words](/words/de/net/add-content-using-document-builder/build-table/)

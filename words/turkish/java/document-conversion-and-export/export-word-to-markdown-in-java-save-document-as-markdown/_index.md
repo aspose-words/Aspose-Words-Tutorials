@@ -264,6 +264,6 @@ Buradan itibaren daha fazla keşfedebilirsiniz—statik site jeneratörleri içi
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı eksiksiz çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Java ile Markdown Dışa Aktarma Nasıl Yapılır](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [docx'i markdown'a Dönüştür – Aspose.Words ile Matematik Denklemlerini LaTeX'e Dışa Aktarma](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [markdown'da görüntü ekleme – Word Belgelerini Dönüştürme Tam Kılavuzu](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- [Aspose.Words for Java ile Markdown Dışa Aktarma Nasıl Yapılır](/words/tr/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [docx'i markdown'a Dönüştür – Aspose.Words ile Matematik Denklemlerini LaTeX'e Dışa Aktarma](/words/tr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- markdown'da görüntü ekleme – Word Belgelerini Dönüştürme Tam Kılavuzu

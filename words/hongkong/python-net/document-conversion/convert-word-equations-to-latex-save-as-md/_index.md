@@ -295,5 +295,5 @@ python convert_word_to_latex_md.py
 
 以下教學與本指南緊密相關，能進一步深化你對相關 API 的運用，並提供其他實作方式的完整範例與步驟說明。
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/zh-hant/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

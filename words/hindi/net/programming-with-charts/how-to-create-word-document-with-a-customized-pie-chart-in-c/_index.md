@@ -162,6 +162,6 @@ Happy coding, and feel free to share your results or ask follow‑up questions i
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Column Chart In A Word Document](/words/hi/net/programming-with-charts/insert-column-chart/)
+- [Insert Area Chart Into A Word Document](/words/hi/net/programming-with-charts/insert-area-chart/)
+- [Insert Scatter Chart in Word Document](/words/hi/net/programming-with-charts/insert-scatter-chart/)

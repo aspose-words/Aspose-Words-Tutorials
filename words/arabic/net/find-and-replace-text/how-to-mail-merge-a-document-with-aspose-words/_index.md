@@ -250,6 +250,6 @@ All operations completed successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استبدال المتغيرات في ملفات docx باستخدام Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [كيفية دمج البريد وتحويل DOCX إلى PDF في C# – دليل Aspose الكامل](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [كيفية دمج ملفات DOCX متعددة باستخدام Aspose.Words للـ Java](/words/english/java/document-merging/using-document-merging/)
+- [كيفية استبدال المتغيرات في ملفات docx باستخدام Aspose.Words](/words/ar/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [كيفية دمج البريد وتحويل DOCX إلى PDF في C# – دليل Aspose الكامل](/words/ar/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [كيفية دمج ملفات DOCX متعددة باستخدام Aspose.Words للـ Java](/words/ar/java/document-merging/using-document-merging/)

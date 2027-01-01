@@ -272,4 +272,4 @@ Postępując zgodnie z powyższymi krokami, teraz wiesz, jak **tworzyć obrazy Q
 
 - [Utwórz PDF z Worda z generowaniem kodów kreskowych – Aspose.Words dla Javy](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Zapisz Word jako PDF z przewodnikiem Aspose Words krok po kroku – Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [Utwórz pusty dokument Word w Javie z Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Utwórz pusty dokument Word w Javie z Aspose Words

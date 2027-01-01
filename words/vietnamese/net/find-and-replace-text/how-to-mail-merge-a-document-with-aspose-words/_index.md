@@ -250,6 +250,6 @@ Bạn có thể tự do điều chỉnh mẫu cho các mẫu, mô hình dữ li�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thay thế placeholder trong tệp docx bằng Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [Cách Mail Merge và Chuyển đổi DOCX sang PDF trong C# – Hướng dẫn Aspose đầy đủ](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Cách hợp nhất nhiều tệp DOCX bằng Aspose.Words cho Java](/words/english/java/document-merging/using-document-merging/)
+- [Cách thay thế placeholder trong tệp docx bằng Aspose.Words](/words/vi/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [Cách Mail Merge và Chuyển đổi DOCX sang PDF trong C# – Hướng dẫn Aspose đầy đủ](/words/vi/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Cách hợp nhất nhiều tệp DOCX bằng Aspose.Words cho Java](/words/vi/java/document-merging/using-document-merging/)

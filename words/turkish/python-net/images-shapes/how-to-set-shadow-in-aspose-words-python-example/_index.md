@@ -255,5 +255,5 @@ Run the script, open `output.docx`, and you’ll see the shape sporting a neat s
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
-- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/tr/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/tr/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

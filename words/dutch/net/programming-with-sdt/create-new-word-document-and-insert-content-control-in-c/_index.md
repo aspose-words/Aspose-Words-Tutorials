@@ -222,6 +222,6 @@ Voel je vrij om te experimenteren met verschillende SDT‑typen, lock‑instelli
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Nieuw Word-document maken](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Tekstinvoerveld invoegen in Word-document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Word-document maken met Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Nieuw Word-document maken](/words/nl/net/add-content-using-documentbuilder/create-new-document/)
+- [Tekstinvoerveld invoegen in Word-document](/words/nl/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Word-document maken met Aspose.Words for .NET](/words/nl/net/add-content-using-documentbuilder/insert-paragraph/)

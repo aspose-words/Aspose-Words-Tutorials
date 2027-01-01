@@ -214,6 +214,6 @@ Klaar om je documentatie‑pipeline te automatiseren? Probeer een batch bestande
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe docx naar txt te converteren in Python met Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [docx naar txt converteren en vergelijkingen uit Word exporteren als LaTeX – Complete gids](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [Docx naar txt – Complete gids voor het opslaan van Word als plain text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Hoe docx naar txt te converteren in Python met Aspose.Words](/words/nl/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [docx naar txt converteren en vergelijkingen uit Word exporteren als LaTeX – Complete gids](/words/nl/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [Docx naar txt – Complete gids voor het opslaan van Word als plain text](/words/nl/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

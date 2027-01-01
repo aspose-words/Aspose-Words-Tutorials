@@ -205,6 +205,6 @@ Buona programmazione, e che i tuoi file di testo rimangano sempre ricchi di Unic
 
 ## Tutorial correlati
 
-- [Converti Docx in Txt](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – Converti DOCX in PDF con Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Converti docx in markdown – Esporta equazioni matematiche in LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Converti Docx in Txt](/words/it/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – Converti DOCX in PDF con Java](/words/it/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Converti docx in markdown – Esporta equazioni matematiche in LaTeX con Aspose.Words](/words/it/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Chuyển đổi docx sang markdown nhanh chóng. Tìm hiểu cách lưu Word dưới
   dạng markdown, xuất phương trình sang LaTeX và bảo tồn định dạng với Aspose.Words.
-draft: false
 keywords:
 - convert docx to markdown
 - save word as markdown

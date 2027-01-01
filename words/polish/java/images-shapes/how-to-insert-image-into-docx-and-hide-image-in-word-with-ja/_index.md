@@ -226,6 +226,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wstawianie obrazu w linii w dokumencie Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Tworzenie prostokątnego kształtu w Wordzie przy użyciu Java – pełny przewodnik](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Tworzenie dokumentu Word w Java – dodanie prostokątnego kształtu z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Wstawianie obrazu w linii w dokumencie Word przy użyciu Aspose.Words](/words/pl/net/add-content-using-document-builder/insert-inline-image/)
+- [Tworzenie prostokątnego kształtu w Wordzie przy użyciu Java – pełny przewodnik](/words/pl/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Tworzenie dokumentu Word w Java – dodanie prostokątnego kształtu z efektem cienia](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

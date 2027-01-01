@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Leer hoe je een cirkeldiagram maakt in Word, gegevensreeksen toevoegt
   en de grafiek opslaat als PNG met Java. Volg de stapsgewijze handleiding voor snelle
   resultaten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -167,6 +167,6 @@ Kopieer de volgende klasse naar je project, pas de bestands‑paden aan en voer 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een kolomdiagram met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Maak een Word Scatter Chart met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Voeg een kolomdiagram in Word in met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Hoe maak je een kolomdiagram met Aspose.Words voor Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Maak een Word Scatter Chart met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-scatter-chart/)
+- [Voeg een kolomdiagram in Word in met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-column-chart/)

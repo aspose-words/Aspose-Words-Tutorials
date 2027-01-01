@@ -225,4 +225,4 @@ A szkript futtatása pontosan ugyanazt a dokumentumot hozza létre, amiről kor�
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

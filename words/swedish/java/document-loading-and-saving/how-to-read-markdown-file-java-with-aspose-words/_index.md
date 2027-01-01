@@ -226,6 +226,6 @@ Härifrån kan du utforska vidare ämnen som att styla output, bädda in bilder 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Behärska Markdown Load Options med Aspose.Words för Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [konvertera markdown till docx med Aspose.Words för Java – steg‑för‑steg guide](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
-- [Behärska Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Behärska Markdown Load Options med Aspose.Words för Java](/words/sv/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- konvertera markdown till docx med Aspose.Words för Java – steg‑för‑steg guide
+- [Behärska Markdown Load Options Aspose Words Java](/words/sv/java/document-operations/master-markdown-load-options-aspose-words-java/)

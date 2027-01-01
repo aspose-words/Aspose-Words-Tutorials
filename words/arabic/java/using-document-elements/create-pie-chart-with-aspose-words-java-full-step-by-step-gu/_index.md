@@ -190,6 +190,6 @@ Aspose.Words تجعل إدراج المخطط سطرًا واحدًا. هنا ن
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [كيفية إنشاء مستندات PDF باستخدام Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [كيفية إضافة علامة مائية إلى المستندات باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-charts/)
+- [كيفية إنشاء مستندات PDF باستخدام Aspose.Words for Java | Document Processing API](/words/ar/java/)
+- [كيفية إضافة علامة مائية إلى المستندات باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-watermarks-to-documents/)

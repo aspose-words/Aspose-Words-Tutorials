@@ -211,6 +211,6 @@ public class InsertCommandButtonDemo {
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並新增內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [在 Word 文件中插入下拉式方塊表單欄位](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [在 Word 文件中插入核取方塊表單欄位](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並新增內容](/words/zh-hant/java/document-manipulation/adding-content-using-documentbuilder/)
+- [在 Word 文件中插入下拉式方塊表單欄位](/words/zh-hant/net/working-with-form-fields/insert-form-fields/)
+- [在 Word 文件中插入核取方塊表單欄位](/words/zh-hant/net/add-content-using-documentbuilder/insert-check-box-form-field/)

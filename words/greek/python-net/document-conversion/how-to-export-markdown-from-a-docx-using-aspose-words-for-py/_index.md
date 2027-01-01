@@ -209,6 +209,6 @@ for filename in os.listdir(input_folder):
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε docx ως markdown με LaTeX χρησιμοποιώντας το Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [Πώς να εξάγετε LaTeX από το Word – Μετατροπή DOCX σε Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [Πώς να αποθηκεύσετε PDF και να μετατρέψετε DOCX σε Markdown](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
+- [Πώς να αποθηκεύσετε docx ως markdown με LaTeX χρησιμοποιώντας το Aspose.Words](/words/el/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [Πώς να εξάγετε LaTeX από το Word – Μετατροπή DOCX σε Markdown](/words/el/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Πώς να αποθηκεύσετε PDF και να μετατρέψετε DOCX σε Markdown](/words/el/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)

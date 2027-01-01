@@ -170,5 +170,5 @@ A: ไลเซนส์ชั่วคราวเพียงพอสำห�
 ## บทเรียนที่เกี่ยวข้อง
 
 - [ระดับโครงร่างบุ๊กมาร์ก PDF ของ Aspose Words Java](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [สร้างเอกสาร Word ว่างใน Java ด้วย Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- สร้างเอกสาร Word ว่างใน Java ด้วย Aspose Words
 - [ดึงไฮเปอร์ลิงก์จาก Word Java – การจัดการไฮเปอร์ลิงก์ด้วย Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

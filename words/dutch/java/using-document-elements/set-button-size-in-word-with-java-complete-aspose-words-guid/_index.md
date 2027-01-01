@@ -224,6 +224,6 @@ Als je ergens tegenaan loopt, laat dan een reactie achter hieronder. Veel plezie
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe LoadOptions in te stellen in Aspose.Words voor Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Hoe voetteksten uit Word‑documenten te verwijderen met Aspose.Words voor Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java: Uitgebreide gids voor Word‑documentverwerking](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Hoe LoadOptions in te stellen in Aspose.Words voor Java](/words/nl/java/document-loading-and-saving/using-load-options/)
+- [Hoe voetteksten uit Word‑documenten te verwijderen met Aspose.Words voor Java](/words/nl/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java: Uitgebreide gids voor Word‑documentverwerking](/words/nl/java/document-operations/aspose-words-java-master-word-processing/)

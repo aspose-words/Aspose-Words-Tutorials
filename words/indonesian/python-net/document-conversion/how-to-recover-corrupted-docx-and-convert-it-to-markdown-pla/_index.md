@@ -239,5 +239,5 @@ Cobalah opsi yang disediakan oleh Aspose.Words untuk menyempurnakan penanganan g
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengekspor LaTeX dari Word – Mengonversi DOCX ke Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [cara memulihkan docx – mengatur mode pemulihan & membuka file Word yang rusak](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Cara Mengekspor LaTeX dari Word – Mengonversi DOCX ke Markdown](/words/id/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [cara memulihkan docx – mengatur mode pemulihan & membuka file Word yang rusak](/words/id/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

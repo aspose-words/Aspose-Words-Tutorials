@@ -316,6 +316,6 @@ mvn compile exec:java -Dexec.mainClass=GrammarCheckerDemo
 
 ## 関連チュートリアル
 
-- [Aspose.Words for Javaで方向を設定しテキストファイルをロードする方法](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [Aspose.Wordsを使用したJavaでUTF-8エンコーディングのRTFドキュメントのロード方法](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java：Wordドキュメント処理の包括的ガイド](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Javaで方向を設定しテキストファイルをロードする方法](/words/ja/java/document-loading-and-saving/loading-text-files/)
+- [Aspose.Wordsを使用したJavaでUTF-8エンコーディングのRTFドキュメントのロード方法](/words/ja/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java：Wordドキュメント処理の包括的ガイド](/words/ja/java/document-operations/aspose-words-java-master-word-processing/)

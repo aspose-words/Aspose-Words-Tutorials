@@ -233,4 +233,4 @@ Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a kód végezze a n
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Dokumentum mentése Txt‑ként – Word Math exportálása LaTeX‑be C#‑ben](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Dokumentum mentése Txt‑ként – Word Math exportálása LaTeX‑be C#‑ben](/words/hu/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

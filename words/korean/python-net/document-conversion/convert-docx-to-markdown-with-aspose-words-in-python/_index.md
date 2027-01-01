@@ -178,5 +178,5 @@ python convert_docx.py
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [손상된 DOCX 복구 및 Word를 Markdown으로 변환](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Word에서 LaTeX 내보내기 – DOCX를 Markdown으로 변환](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [손상된 DOCX 복구 및 Word를 Markdown으로 변환](/words/ko/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Word에서 LaTeX 내보내기 – DOCX를 Markdown으로 변환](/words/ko/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

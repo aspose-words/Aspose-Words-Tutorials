@@ -218,6 +218,6 @@ builder.write("Confidential");
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Создать документ Word программно, добавить и скрыть форму в Java с помощью Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [Как скрыть форму в документе Word с помощью Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Создать пустой документ .docx Word и добавить скрытую прямоугольную форму с Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Создать документ Word программно, добавить и скрыть форму в Java с помощью Aspose.Words](/words/ru/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Как скрыть форму в документе Word с помощью Java](/words/ru/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- Создать пустой документ .docx Word и добавить скрытую прямоугольную форму с Aspose.Words

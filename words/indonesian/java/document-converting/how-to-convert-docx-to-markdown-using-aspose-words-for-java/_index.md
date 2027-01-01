@@ -208,6 +208,6 @@ Cobalah contoh tersebut, sesuaikan opsi agar cocok dengan alur kerja Anda, dan n
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Mengonversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Mengonversi DOCX ke Markdown dengan Ekspor Matematika – Panduan Java Lengkap](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [Mengonversi Word ke Markdown dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Mengonversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/id/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Mengonversi DOCX ke Markdown dengan Ekspor Matematika – Panduan Java Lengkap](/words/id/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [Mengonversi Word ke Markdown dengan Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/saving-documents-as-markdown/)

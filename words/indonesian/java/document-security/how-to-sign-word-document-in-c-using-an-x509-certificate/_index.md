@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Pelajari cara menandatangani dokumen Word dengan tanda tangan digital
   untuk file kontrak. Panduan ini mencakup memuat sertifikat x509 dari PFX dan membuat
   tanda tangan.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,6 +214,6 @@ Silakan sesuaikan kode dengan struktur proyek Anda sendiri, dan selamat menandat
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Mendeteksi Tanda Tangan Digital pada Dokumen Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Mengakses dan Memverifikasi Tanda Tangan di Dokumen Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Menandatangani Garis Tanda Tangan yang Ada di Dokumen Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Mendeteksi Tanda Tangan Digital pada Dokumen Word](/words/id/net/programming-with-fileformat/detect-document-signatures/)
+- [Mengakses dan Memverifikasi Tanda Tangan di Dokumen Word](/words/id/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Menandatangani Garis Tanda Tangan yang Ada di Dokumen Word](/words/id/net/programming-with-digital-signatures/signing-existing-signature-line/)

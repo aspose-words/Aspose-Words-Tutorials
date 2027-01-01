@@ -252,6 +252,6 @@ Każda z tych idei opiera się na podstawowych koncepcjach omówionych w tym **l
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu wraz z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wczytaj z kodowaniem w dokumencie Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Wczytaj zaszyfrowany dokument Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Odzyskaj uszkodzony DOCX – otwórz i wczytaj dokument Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Wczytaj z kodowaniem w dokumencie Word](/words/pl/net/programming-with-loadoptions/load-with-encoding/)
+- [Wczytaj zaszyfrowany dokument Word](/words/pl/net/programming-with-loadoptions/load-encrypted-document/)
+- [Odzyskaj uszkodzony DOCX – otwórz i wczytaj dokument Word](/words/pl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

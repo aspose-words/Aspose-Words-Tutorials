@@ -213,4 +213,4 @@ Bu uzantılar aynı modeli izler: bir şekil oluşturun, özelliklerini yapılan
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words ile Belgeyi PDF Olarak Kaydet – Tam C# Kılavuzu](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words ile Belgeyi PDF Olarak Kaydet – Tam C# Kılavuzu](/words/tr/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)

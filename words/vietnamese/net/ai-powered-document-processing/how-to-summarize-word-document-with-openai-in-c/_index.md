@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Tóm tắt tài liệu Word bằng OpenAI trong C#. Học cách tải tài liệu lớn,
   tạo bản tóm tắt và tự động ghi file tóm tắt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -235,4 +235,4 @@ Khi bạn chạy chương trình (ví dụ, `dotnet run`), bạn sẽ thấy m�
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tóm tắt tài liệu Word trong C# – hướng dẫn từng bước sử dụng AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Tóm tắt tài liệu Word trong C# – hướng dẫn từng bước sử dụng AI](/words/vi/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

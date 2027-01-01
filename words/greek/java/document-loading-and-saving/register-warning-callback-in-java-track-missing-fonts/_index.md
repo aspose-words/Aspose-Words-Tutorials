@@ -245,6 +245,6 @@ Document saved successfully.
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
-- [Callback Προειδοποίησης Σε Έγγραφο Word](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Προσαρμογή Χρωμάτων Θέματος & Γραμματοσειρών στο Aspose.Words Java: Ένας Πλήρης Οδηγός](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Παρακολούθηση Αλλαγών σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words Java: Ένας Πλήρης Οδηγός για Αναθεωρήσεις Εγγράφων](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Callback Προειδοποίησης Σε Έγγραφο Word](/words/el/net/programming-with-loadoptions/warning-callback/)
+- [Προσαρμογή Χρωμάτων Θέματος & Γραμματοσειρών στο Aspose.Words Java: Ένας Πλήρης Οδηγός](/words/el/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Παρακολούθηση Αλλαγών σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words Java: Ένας Πλήρης Οδηγός για Αναθεωρήσεις Εγγράφων](/words/el/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

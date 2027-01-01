@@ -205,4 +205,4 @@ Haben Sie ein kniffliges Dokument oder Fragen zur Lizenzierung? Hinterlassen Sie
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in eigenen Projekten erkunden können.
 
-- [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Save docx as txt – Export Word Math to LaTeX with C#](/words/de/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

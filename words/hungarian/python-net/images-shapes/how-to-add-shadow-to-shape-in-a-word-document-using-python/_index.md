@@ -188,6 +188,6 @@ Boldog kódolást, és élvezd a vizuális mélységet, amelyet egy egyszerű á
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozz létre téglalap alakzatot egy Word dokumentumban Python segítségével](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [Árnyék hozzáadása alakzathoz Pythonban – Teljes Aspose.Words tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Üres Word dokumentum létrehozása és árnyék hozzáadása alakzathoz – Teljes Python útmutató](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Hogyan hozz létre téglalap alakzatot egy Word dokumentumban Python segítségével](/words/hu/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [Árnyék hozzáadása alakzathoz Pythonban – Teljes Aspose.Words tutorial](/words/hu/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Üres Word dokumentum létrehozása és árnyék hozzáadása alakzathoz – Teljes Python útmutató](/words/hu/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

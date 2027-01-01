@@ -261,6 +261,6 @@ public class WordSigner {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [اكتشاف التوقيع الرقمي على مستند Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [الوصول والتحقق من التوقيع في مستند Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [توقيع خط التوقيع الموجود في مستند Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [اكتشاف التوقيع الرقمي على مستند Word](/words/ar/net/programming-with-fileformat/detect-document-signatures/)
+- [الوصول والتحقق من التوقيع في مستند Word](/words/ar/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [توقيع خط التوقيع الموجود في مستند Word](/words/ar/net/programming-with-digital-signatures/signing-existing-signature-line/)

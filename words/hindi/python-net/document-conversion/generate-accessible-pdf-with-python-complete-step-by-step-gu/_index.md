@@ -266,6 +266,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Aspose.Words for Python का उपयोग करके PDF बुकमार्क्स को ऑप्टिमाइज़ करें](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Aspose.Words for Python के साथ उन्नत PDF हेरफेर: एक व्यापक गाइड](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python PDF हेरफेर](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose.Words for Python का उपयोग करके PDF बुकमार्क्स को ऑप्टिमाइज़ करें](/words/hi/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Aspose.Words for Python के साथ उन्नत PDF हेरफेर: एक व्यापक गाइड](/words/hi/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python PDF हेरफेर](/words/hi/python-net/document-operations/aspose-words-python-pdf-manipulation/)

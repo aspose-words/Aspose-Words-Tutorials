@@ -230,5 +230,5 @@ Känn dig fri att experimentera med olika `OfficeMathExportMode`‑värden, just
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Convert DOCX to Markdown – Complete Guide Using Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/sv/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Convert DOCX to Markdown – Complete Guide Using Aspose.Words](/words/sv/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)

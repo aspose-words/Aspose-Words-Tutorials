@@ -214,6 +214,6 @@ Heb je meer vragen over **voetnootseparator aanpassen** of andere Word‑automat
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Asian alinea‑spatiëring en inspringingen wijzigen in Word‑document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Asian alinea‑spatiëring en inspringingen wijzigen](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Asian alinea‑spatiëring en inspringingen wijzigen](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Asian alinea‑spatiëring en inspringingen wijzigen in Word‑document](/words/nl/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Asian alinea‑spatiëring en inspringingen wijzigen](/words/nl/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Asian alinea‑spatiëring en inspringingen wijzigen](/words/nl/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

@@ -225,6 +225,6 @@ for shp in doc.get_child_nodes(aw.NodeType.SHAPE, True):
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ
 
-- [เพิ่มเงาให้กับรูปร่างใน Python – บทแนะนำ Aspose.Words ฉบับสมบูรณ์](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [วิธีตั้งค่าเงาบนรูปร่างใน Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [วิธีบันทึก PNG และเพิ่มเงาให้กับรูปร่างด้วย Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [เพิ่มเงาให้กับรูปร่างใน Python – บทแนะนำ Aspose.Words ฉบับสมบูรณ์](/words/th/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [วิธีตั้งค่าเงาบนรูปร่างใน Aspose.Words for Python](/words/th/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [วิธีบันทึก PNG และเพิ่มเงาให้กับรูปร่างด้วย Aspose.Words](/words/th/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
