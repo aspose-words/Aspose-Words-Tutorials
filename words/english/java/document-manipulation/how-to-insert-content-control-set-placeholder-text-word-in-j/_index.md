@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: How to insert content control, set placeholder text word in Java using

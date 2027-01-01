@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: สร้างเอกสาร Word เปล่าและเรียนรู้วิธีแทรกแผนภูมิเรดาร์ในไฟล์ Word ด้วย

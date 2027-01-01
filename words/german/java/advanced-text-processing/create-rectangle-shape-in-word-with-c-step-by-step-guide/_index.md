@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Erfahren Sie, wie Sie ein Word-Dokument in .NET speichern, indem Sie

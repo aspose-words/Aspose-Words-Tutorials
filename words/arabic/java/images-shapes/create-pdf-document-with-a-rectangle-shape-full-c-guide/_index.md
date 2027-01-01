@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: إنشاء مستند PDF باستخدام C# وتعلم كيفية إضافة شكل مستطيل، وتعيين لون

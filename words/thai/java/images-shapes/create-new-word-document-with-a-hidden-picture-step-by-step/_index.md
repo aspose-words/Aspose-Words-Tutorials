@@ -175,5 +175,5 @@ anotherShape.setHidden(true);
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [Create rectangle shape in Word with Java – Full Guide](/words/th/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/th/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Add shadow to shape in Word – Complete Aspose.Words Guide
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/th/java/document-manipulation/adding-content-using-documentbuilder/)

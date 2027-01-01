@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Naucz się wstawiać kontrolkę treści zwykłego tekstu przy użyciu Aspose.Words

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Cách thêm SDT nhanh chóng với Aspose.Words. Tìm hiểu cách tạo trình giữ

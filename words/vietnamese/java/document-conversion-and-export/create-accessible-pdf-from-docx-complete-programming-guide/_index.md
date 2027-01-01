@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Tạo PDF có khả năng truy cập từ tệp DOCX nhanh chóng. Học cách chuyển

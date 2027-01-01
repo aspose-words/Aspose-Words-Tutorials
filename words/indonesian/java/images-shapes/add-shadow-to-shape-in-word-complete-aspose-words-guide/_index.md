@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Tambahkan bayangan ke bentuk di Word menggunakan Aspose.Words. Pelajari

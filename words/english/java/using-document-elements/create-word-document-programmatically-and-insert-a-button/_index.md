@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Create word document programmatically and learn how to save word document

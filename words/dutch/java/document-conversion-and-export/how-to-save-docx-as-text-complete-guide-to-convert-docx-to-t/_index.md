@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Leer hoe je docx als platte tekst opslaat, docx naar txt converteert

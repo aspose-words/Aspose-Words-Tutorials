@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Crea un documento Word en blanco y aprende cómo insertar un gráfico de

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Tạo PDF có khả năng truy cập trong Java với mã từng bước. Tìm hiểu cách

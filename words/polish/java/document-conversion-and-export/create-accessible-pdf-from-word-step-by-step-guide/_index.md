@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Tworzenie dostępnego PDF z pliku DOCX – konwertuj Word do PDF, zapisz

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Vytvořte dokument Word programově pomocí C#. Naučte se, jak vytvořit

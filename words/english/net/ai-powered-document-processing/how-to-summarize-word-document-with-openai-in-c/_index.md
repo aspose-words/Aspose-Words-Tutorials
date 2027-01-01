@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: summarize Word document using OpenAI in C#. Learn to load a large document,

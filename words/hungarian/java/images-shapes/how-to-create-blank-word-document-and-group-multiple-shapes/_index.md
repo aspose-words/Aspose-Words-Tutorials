@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Hozzon létre egy üres Word‑dokumentumot C#‑ban, és tanulja meg, hogyan

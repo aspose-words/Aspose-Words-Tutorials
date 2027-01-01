@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Вставьте прямоугольную форму в документ Word с помощью C#. Узнайте, как

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Vytvořte Word dokument programově a naučte se, jak uložit tlačítko pro

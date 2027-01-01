@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Crea rapidamente PDF accessibile da un file DOCX. Impara a convertire

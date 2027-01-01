@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Crie um documento Word em branco usando C# e defina um texto de espaço

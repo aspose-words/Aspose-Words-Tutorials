@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Δημιουργήστε προσβάσιμο PDF σε Java με βήμα‑βήμα κώδικα. Μάθετε πώς να

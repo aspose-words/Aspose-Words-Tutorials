@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: 在 C# 中快速将 docx 转换为 markdown，了解如何从 docx 导出图像以及在将 Word 保存为 markdown 时更改图像路径。

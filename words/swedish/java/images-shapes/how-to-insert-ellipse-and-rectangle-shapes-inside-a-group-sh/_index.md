@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Lär dig hur du infogar en ellips och hur du lägger till en rektangel

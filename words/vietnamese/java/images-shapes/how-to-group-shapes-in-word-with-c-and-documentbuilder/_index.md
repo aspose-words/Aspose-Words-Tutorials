@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Học cách nhóm các hình dạng trong Word bằng C#. Hướng dẫn này chỉ cách

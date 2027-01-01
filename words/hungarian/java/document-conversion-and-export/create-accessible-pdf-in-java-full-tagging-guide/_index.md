@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Hozzon létre hozzáférhető PDF-et Java-ban lépésről‑lépésre kóddal. Tanulja

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: 了解如何使用 Aspose.Words 创建空白 Word 文档、添加纯文本控件、设置占位符文本并保存为 docx 文件。

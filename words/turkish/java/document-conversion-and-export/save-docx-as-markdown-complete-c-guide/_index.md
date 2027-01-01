@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Aspose.Words ile docx'i hızlıca markdown olarak kaydedin. Docx'i markdown'a

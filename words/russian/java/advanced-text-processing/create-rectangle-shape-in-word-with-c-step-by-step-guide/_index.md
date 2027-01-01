@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Узнайте, как сохранить документ Word в .NET, создав rectangle shape,

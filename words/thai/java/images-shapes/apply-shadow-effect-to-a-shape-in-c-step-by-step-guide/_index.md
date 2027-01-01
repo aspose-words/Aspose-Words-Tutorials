@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: ใช้เอฟเฟกต์เงากับรูปร่างใน C# ด้วย Aspose.Words. เรียนรู้วิธีเพิ่มเงาให้กับรูปร่าง,

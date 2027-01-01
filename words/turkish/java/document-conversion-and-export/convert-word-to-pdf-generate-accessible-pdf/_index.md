@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Aspose.Words kullanarak Word'ü PDF'ye dönüştürün ve erişilebilir bir

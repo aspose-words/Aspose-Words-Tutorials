@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Vytvořte prázdný dokument Word v C# a naučte se vložit skupinu tvarů,

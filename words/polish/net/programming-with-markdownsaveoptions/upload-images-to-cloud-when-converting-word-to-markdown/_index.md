@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-01
 description: Przesyłaj obrazy do chmury, konwertując dokument Word na markdown. Dowiedz

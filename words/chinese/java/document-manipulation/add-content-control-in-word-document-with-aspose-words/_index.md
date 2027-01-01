@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: 使用 Aspose.Words 在 Word 文档中添加内容控件。请按照本分步指南以编程方式插入纯文本结构化文档标签（SDT）。

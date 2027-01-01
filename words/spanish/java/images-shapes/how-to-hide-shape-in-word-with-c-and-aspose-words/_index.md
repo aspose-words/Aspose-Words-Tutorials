@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Aprende cómo ocultar una forma en Word usando C#. Esta guía también muestra

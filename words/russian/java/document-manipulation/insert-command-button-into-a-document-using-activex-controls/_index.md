@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Вставьте кнопку команды в документ с помощью ActiveX. Узнайте, как добавить

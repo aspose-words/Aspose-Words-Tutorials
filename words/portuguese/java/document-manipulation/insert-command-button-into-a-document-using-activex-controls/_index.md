@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Insira um botão de comando em um documento com ActiveX. Aprenda como

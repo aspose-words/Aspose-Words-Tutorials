@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Create a blank Word document, add a rectangle shape, and hide the shape

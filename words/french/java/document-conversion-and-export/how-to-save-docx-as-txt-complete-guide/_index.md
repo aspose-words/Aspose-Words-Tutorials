@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Comment enregistrer un DOCX en TXT avec Aspose.Words – apprenez à convertir

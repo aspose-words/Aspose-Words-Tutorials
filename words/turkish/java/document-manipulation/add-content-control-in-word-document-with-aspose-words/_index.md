@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Aspose.Words kullanarak Word belgesine içerik denetimi ekleyin. Programlı

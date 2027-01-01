@@ -214,5 +214,5 @@ java -cp ".:aspose-words-23.12.jar" InsertGroupShapeDemo
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [在 Java 中添加矩形形状并对形状进行分组](/words/zh/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
-- [如何使用 Aspose.Words 在 Word 文档的组形状中创建并插入椭圆和矩形形状](/words/zh/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- 如何使用 Aspose.Words 在 Word 文档的组形状中创建并插入椭圆和矩形形状
 - [创建 Word 文档 Java – 隐藏形状并设置填充颜色](/words/zh/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

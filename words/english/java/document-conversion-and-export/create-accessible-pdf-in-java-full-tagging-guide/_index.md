@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Create accessible PDF in Java with step‑by‑step code. Learn how to tag

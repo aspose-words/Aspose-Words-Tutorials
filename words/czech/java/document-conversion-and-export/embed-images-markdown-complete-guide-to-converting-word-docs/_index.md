@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Naučte se, jak vkládat obrázky v markdown při převodu Wordu do Markdownu

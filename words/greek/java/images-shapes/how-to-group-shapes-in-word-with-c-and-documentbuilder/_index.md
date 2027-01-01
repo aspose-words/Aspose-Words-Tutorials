@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Μάθετε πώς να ομαδοποιείτε σχήματα στο Word χρησιμοποιώντας C#. Αυτός

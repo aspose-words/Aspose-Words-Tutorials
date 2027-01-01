@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Enregistrez rapidement un docx au format markdown avec Aspose.Words.

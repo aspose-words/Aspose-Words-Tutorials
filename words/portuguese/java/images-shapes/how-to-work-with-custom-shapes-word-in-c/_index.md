@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Aprenda a usar formas personalizadas do Word em C# para inserir uma forma

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Εφαρμόστε το εφέ σκιάς σε ένα σχήμα σε C# με το Aspose.Words. Μάθετε

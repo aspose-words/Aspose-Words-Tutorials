@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Προσθέστε σκιά σε σχήμα στο Word χρησιμοποιώντας το Aspose.Words. Μάθετε

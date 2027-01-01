@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Java แปลง Markdown เป็น Word อย่างรวดเร็วด้วย Aspose.Words เรียนรู้วิธีแปลง

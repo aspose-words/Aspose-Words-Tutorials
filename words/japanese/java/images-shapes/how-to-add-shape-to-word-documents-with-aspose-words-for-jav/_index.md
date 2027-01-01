@@ -220,4 +220,4 @@ Happy coding, and enjoy the flexibility that programmatic Word manipulation brin
 
 - [Aspose.Words を使用して Java でプログラム的に Word ドキュメントを作成し、シェイプを追加・非表示にする](/words/ja/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Java を使用して Word ドキュメントでシェイプを非表示にする方法](/words/ja/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [空白の .docx Word ドキュメントを作成し、Aspose.Words で非表示の長方形シェイプを追加する](/words/ja/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- 空白の .docx Word ドキュメントを作成し、Aspose.Words で非表示の長方形シェイプを追加する

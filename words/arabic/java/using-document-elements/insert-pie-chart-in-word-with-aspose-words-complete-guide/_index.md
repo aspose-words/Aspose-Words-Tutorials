@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: إدراج مخطط دائري في مستند Word باستخدام Aspose.Words. تعلّم كيفية إضافة

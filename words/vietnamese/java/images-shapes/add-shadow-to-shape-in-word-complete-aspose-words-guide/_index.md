@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Thêm bóng cho hình dạng trong Word bằng Aspose.Words. Tìm hiểu cách thay

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Tạo tài liệu Word mới với Thẻ tài liệu có cấu trúc dạng văn bản thuần.

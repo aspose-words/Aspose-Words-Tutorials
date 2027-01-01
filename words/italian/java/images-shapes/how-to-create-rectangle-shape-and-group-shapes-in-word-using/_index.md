@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Scopri come creare una forma rettangolare in un documento Word con C#.

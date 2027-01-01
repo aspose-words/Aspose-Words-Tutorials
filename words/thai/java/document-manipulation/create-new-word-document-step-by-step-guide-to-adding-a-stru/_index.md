@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: สร้างเอกสาร Word ใหม่พร้อม Structured Document Tag แบบข้อความธรรมดา เรียนรู้วิธีสร้างคอนโทรลใน

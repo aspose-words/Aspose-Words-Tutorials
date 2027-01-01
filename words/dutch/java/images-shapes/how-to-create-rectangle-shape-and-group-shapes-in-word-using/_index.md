@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Leer hoe je een rechthoekvorm maakt in een Word‑document met C#. De gids

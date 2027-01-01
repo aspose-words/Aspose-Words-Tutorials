@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Конвертировать Word в доступный PDF с помощью Aspose.Words на C#. Узнайте

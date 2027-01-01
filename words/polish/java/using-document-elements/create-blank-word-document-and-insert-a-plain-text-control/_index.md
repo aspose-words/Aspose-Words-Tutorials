@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Utwórz pusty dokument Word przy użyciu C# i ustaw tekst zastępczy, a

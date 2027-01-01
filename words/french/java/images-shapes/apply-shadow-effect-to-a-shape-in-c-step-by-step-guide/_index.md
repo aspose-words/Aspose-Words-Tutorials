@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Appliquer un effet d’ombre à une forme en C# avec Aspose.Words. Apprenez

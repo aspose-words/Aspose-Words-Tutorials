@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Pelajari cara menggunakan custom shapes di Word dengan C# untuk menyisipkan

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Μάθετε πώς να χρησιμοποιείτε προσαρμοσμένα σχήματα Word σε C# για να

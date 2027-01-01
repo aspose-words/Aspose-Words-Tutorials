@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: แทรกรูปสี่เหลี่ยมในเอกสาร Word ด้วย C# เรียนรู้วิธีจัดกลุ่มรูปใน Word

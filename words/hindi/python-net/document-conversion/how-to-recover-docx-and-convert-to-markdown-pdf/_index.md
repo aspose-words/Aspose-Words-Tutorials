@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Aspose.Words के साथ DOCX को पुनर्प्राप्त करने और Python में DOCX को Markdown

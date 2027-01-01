@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: تعلم كيفية تعيين خاصية الإخفاء للشكل في Aspose.Words للغة C#. يوضح هذا

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Hoe onderteken je docx snel met C#. Leer hoe je een Word‑document digitaal

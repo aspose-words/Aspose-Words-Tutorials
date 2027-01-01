@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Adicione sombra a forma no Word usando Aspose.Words. Aprenda como mudar

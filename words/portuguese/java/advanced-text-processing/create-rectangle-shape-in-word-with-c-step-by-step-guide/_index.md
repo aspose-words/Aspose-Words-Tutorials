@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Aprenda a salvar documento Word .NET criando uma forma retangular, adicionando

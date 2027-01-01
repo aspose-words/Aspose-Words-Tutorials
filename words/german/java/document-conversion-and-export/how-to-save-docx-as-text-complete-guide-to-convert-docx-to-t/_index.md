@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Erfahren Sie, wie Sie docx als Nur‑Text speichern, docx in txt konvertieren

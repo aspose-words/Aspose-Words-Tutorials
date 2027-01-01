@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Tạo tài liệu Word trống bằng Aspose.Words cho Java – học cách đặt văn

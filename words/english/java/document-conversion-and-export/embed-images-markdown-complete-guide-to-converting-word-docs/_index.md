@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Learn how to embed images markdown when converting Word to Markdown with

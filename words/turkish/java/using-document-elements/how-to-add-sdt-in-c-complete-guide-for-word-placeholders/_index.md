@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Aspose.Words ile SDT'yi hızlıca nasıl eklenir. Word yer tutucusunu oluşturmayı

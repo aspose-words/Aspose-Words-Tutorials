@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Como inserir controle de conteúdo, definir texto de espaço reservado

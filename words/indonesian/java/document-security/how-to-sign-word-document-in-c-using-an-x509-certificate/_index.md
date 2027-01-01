@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Pelajari cara menandatangani dokumen Word dengan tanda tangan digital

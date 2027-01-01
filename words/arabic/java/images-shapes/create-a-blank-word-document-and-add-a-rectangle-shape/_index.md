@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: إنشاء مستند Word فارغ، إضافة شكل مستطيل، وإخفاء الشكل في Word باستخدام

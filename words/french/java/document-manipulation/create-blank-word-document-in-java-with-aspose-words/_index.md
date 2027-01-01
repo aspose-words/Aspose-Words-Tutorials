@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Créer un document Word vierge avec Aspose.Words pour Java – apprendre

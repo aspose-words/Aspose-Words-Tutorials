@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Chuyển đổi docx sang markdown nhanh chóng. Tìm hiểu cách lưu Word dưới

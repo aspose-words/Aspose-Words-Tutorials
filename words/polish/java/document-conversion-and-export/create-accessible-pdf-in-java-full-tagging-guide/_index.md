@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Utwórz dostępny PDF w Javie z kodem krok po kroku. Dowiedz się, jak oznaczyć

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Đặt văn bản chỗ giữ trong một điều khiển nội dung Word bằng C#. Tìm hiểu

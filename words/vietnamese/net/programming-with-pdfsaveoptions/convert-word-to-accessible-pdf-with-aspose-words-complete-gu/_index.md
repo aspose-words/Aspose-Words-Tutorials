@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Chuyển đổi Word sang PDF có khả năng truy cập bằng Aspose.Words trong

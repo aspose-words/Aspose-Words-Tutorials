@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Crear PDF accesible a partir de un archivo DOCX – convertir Word a PDF,

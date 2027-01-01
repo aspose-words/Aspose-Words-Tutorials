@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: 如何在將 DOCX 轉換為 Markdown 時重新命名圖片。學習更改圖片名稱，並以自訂圖片檔名將 Word 儲存為 Markdown。

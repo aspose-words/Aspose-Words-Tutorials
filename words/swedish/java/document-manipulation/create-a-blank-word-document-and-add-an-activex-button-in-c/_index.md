@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Skapa ett tomt Word‑dokument med C# och lär dig hur du infogar ActiveX‑kontroller,

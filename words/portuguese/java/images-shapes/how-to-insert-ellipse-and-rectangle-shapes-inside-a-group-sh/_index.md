@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Aprenda como inserir elipse e como adicionar forma de retângulo no Word

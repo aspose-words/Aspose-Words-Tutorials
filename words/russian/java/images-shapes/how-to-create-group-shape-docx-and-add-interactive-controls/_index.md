@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Узнайте, как создать групповой объект в docx, вставить кнопку ActiveX

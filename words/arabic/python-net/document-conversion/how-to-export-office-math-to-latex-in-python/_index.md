@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: تعلم كيفية تصدير معادلات Office Math إلى LaTeX في بايثون باستخدام Aspose.Words.

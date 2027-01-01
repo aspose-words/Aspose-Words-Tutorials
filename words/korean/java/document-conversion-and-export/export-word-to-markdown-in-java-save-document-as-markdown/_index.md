@@ -265,4 +265,4 @@ public class WordToMarkdown {
 
 - [Aspose.Words for Java로 Markdown 내보내기 방법](/words/ko/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [docx를 markdown으로 변환 – Aspose.Words로 수식(LaTeX) 내보내기](/words/ko/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [markdown에 이미지 삽입 – Word 문서 변환 완전 가이드](/words/ko/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- markdown에 이미지 삽입 – Word 문서 변환 완전 가이드

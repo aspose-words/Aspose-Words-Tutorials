@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Erfahren Sie, wie Sie mit C# ein Rechteck in einem Word‑Dokument erstellen.

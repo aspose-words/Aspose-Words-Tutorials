@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: إنشاء PDF قابل للوصول في Java مع كود خطوة بخطوة. تعلّم كيفية وضع علامات

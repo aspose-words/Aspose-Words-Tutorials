@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: C# का उपयोग करके खाली Word दस्तावेज़ बनाएं और प्लेसहोल्डर टेक्स्ट सेट

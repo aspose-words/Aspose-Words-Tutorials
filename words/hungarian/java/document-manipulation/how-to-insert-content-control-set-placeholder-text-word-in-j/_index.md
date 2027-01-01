@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Hogyan szúrjunk be tartalomvezérlőt, állítsunk be helyőrző szöveget Java-ban

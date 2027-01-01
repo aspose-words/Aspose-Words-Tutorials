@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Scopri come raggruppare le forme in Word usando C#. Questa guida mostra

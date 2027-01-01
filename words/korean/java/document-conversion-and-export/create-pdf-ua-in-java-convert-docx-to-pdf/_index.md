@@ -260,5 +260,5 @@ A: 예, Aspose.Words는 필요한 접근성 태그를 추가하면서도 글꼴,
 ## 관련 튜토리얼
 
 - [Word를 PDF로 변환하는 단계별 접근 가능한 PDF 만들기 가이드](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [접근 가능한 PDF 생성을 위한 Docx를 PDF로 내보내는 완전 가이드](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- 접근 가능한 PDF 생성을 위한 Docx를 PDF로 내보내는 완전 가이드
 - [Aspose Java를 사용하여 Word에서 접근 가능한 PDF 생성](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

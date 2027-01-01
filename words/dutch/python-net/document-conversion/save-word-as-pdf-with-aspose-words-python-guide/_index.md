@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Sla Word op als PDF met Aspose.Words in Python. Leer hoe je docx naar

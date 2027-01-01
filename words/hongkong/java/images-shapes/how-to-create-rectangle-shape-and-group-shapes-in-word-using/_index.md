@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: 學習如何使用 C# 在 Word 文件中建立矩形形狀。本指南亦涵蓋設定形狀大小、設定形狀位置，以及在 Word 中將形狀分組。

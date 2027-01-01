@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: 创建一个空白的 Word 文档，添加一个矩形形状，并使用 Aspose.Words 在 Word 中隐藏该形状。面向 .NET 开发者的逐步代码示例。

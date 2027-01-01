@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Comment appliquer rapidement une ombre à une forme. Apprenez comment

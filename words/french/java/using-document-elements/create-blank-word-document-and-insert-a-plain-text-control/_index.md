@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Créer un document Word vierge en C# et définir un texte de remplacement,

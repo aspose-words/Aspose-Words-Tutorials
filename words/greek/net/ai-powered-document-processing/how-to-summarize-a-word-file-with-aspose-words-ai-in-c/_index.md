@@ -317,4 +317,4 @@ A: Ενεργοποιήστε `options.PreserveNumberedLists = true`. Η σύν�
 
 - [Σύνοψη Εγγράφου Word με Aspose.Words AI – Πλήρης Οδηγός](/words/el/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [Πώς να ελέγξετε τη γραμματική και να συνοψίσετε έγγραφο Word με Aspose.Words AI](/words/el/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [Πώς να συνοψίσετε έγγραφο Word με OpenAI σε C#](/words/el/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- Πώς να συνοψίσετε έγγραφο Word με OpenAI σε C#

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: แปลงไฟล์ Word เป็น PDF และสร้าง PDF ที่เข้าถึงได้ (PDF/UA‑2) ด้วย Aspose.Words

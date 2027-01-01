@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: วิธีเปลี่ยนชื่อรูปภาพขณะแปลงไฟล์ DOCX เป็น markdown เรียนรู้การเปลี่ยนชื่อรูปภาพและบันทึกไฟล์

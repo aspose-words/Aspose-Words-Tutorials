@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Μάθετε πώς να δημιουργήσετε ένα διάγραμμα πίτας στο Word, να προσθέσετε

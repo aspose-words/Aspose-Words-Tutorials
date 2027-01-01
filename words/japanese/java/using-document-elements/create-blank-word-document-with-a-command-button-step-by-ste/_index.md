@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Aspose.Words を使用して空白の Word ドキュメントを作成し、コマンド ボタンを挿入します。C# でボタンのサイズを設定し、クリック可能なボタンを追加する方法を学びます。

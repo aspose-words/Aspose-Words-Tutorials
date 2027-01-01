@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: สร้าง PNG จาก Word อย่างรวดเร็วด้วย C# เรียนรู้วิธีแปลง Word เป็น PNG

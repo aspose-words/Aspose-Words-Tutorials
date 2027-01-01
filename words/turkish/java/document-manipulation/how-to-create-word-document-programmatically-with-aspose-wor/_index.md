@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Programlı olarak Word belgesi oluşturmayı, bir içerik denetimi eklemeyi

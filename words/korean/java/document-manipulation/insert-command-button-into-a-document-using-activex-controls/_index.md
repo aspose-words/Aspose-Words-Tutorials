@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: ActiveX를 사용하여 문서에 명령 버튼을 삽입합니다. 몇 단계만에 인터랙티브 버튼을 추가하고, 버튼 텍스트를 설정하며,

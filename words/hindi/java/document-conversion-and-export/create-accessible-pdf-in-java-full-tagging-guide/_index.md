@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: जावा में चरण‑दर‑चरण कोड के साथ सुलभ PDF बनाएं। जानें कि कैसे PDF को एक्सेसिबिलिटी

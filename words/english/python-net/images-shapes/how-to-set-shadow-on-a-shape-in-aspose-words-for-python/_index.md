@@ -209,4 +209,4 @@ You now have a complete, runnable solution for **how to set shadow** on a shape 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Add shadow to shape in Word – Complete Aspose.Words Guide

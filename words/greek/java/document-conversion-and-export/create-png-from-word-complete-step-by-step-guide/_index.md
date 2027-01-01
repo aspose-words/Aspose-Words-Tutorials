@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Δημιουργήστε PNG από Word γρήγορα με C#. Μάθετε πώς να μετατρέψετε Word

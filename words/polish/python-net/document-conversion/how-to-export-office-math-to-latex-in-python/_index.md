@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Dowiedz się, jak wyeksportować równania Office Math do LaTeX w Pythonie

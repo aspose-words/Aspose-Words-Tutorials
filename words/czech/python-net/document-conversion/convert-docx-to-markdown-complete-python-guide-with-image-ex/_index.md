@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Převod docx na markdown pomocí Pythonu. Naučte se extrahovat obrázky

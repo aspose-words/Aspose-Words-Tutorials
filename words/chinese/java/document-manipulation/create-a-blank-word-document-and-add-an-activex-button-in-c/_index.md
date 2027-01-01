@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: 使用 C# 创建空白 Word 文档，并学习如何使用 Aspose.Words 插入 ActiveX 控件，包括按钮。

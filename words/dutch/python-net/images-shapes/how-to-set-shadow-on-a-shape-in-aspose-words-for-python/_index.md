@@ -208,4 +208,4 @@ Je hebt nu een complete, uitvoerbare oplossing voor **hoe je schaduw instelt** o
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Schaduw toevoegen aan vorm in Word – Complete Aspose.Words‑gids](/words/nl/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Schaduw toevoegen aan vorm in Word – Complete Aspose.Words‑gids

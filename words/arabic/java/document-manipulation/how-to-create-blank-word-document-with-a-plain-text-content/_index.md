@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: تعلم كيفية إنشاء مستند Word فارغ وإدراج عنصر تحكم محتوى نص عادي (SDT)

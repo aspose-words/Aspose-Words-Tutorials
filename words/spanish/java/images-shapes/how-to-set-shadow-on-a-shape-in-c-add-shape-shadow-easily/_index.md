@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Cómo establecer sombra en una forma rápidamente. Aprende cómo agregar

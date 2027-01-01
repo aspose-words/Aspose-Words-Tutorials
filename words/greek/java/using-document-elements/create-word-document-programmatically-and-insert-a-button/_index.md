@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Δημιουργήστε έγγραφο Word προγραμματιστικά και μάθετε πώς να αποθηκεύσετε

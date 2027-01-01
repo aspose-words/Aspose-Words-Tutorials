@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Tìm hiểu cách xuất công thức Office sang LaTeX trong Python với Aspose.Words.

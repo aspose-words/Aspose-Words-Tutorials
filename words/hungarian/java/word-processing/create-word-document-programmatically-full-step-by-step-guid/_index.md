@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Word dokumentum létrehozása programozottan C#-ban. Tanulja meg, hogyan

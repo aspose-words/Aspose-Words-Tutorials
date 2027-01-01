@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: 了解如何使用 Aspose.Words for .NET 将 docx 转换为 markdown，导出图像到 subfolder 并保存结果。一步一步的指南，包含最佳实践技巧。

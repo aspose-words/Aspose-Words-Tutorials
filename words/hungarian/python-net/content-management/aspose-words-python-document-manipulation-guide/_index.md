@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-03-29"
 "description": "Tanuld meg, hogyan sajátíthatod el a dokumentumkezelést Pythonban az Aspose.Words használatával. Ez az útmutató az alakzatok konvertálását, a kódolások beállítását és egyebeket tárgyalja."
 "title": "Dokumentumkezelés elsajátítása az Aspose.Words for Python segítségével – Átfogó útmutató"

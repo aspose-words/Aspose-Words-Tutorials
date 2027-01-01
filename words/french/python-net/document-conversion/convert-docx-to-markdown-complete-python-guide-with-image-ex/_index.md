@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Convertir un docx en markdown avec Python. Apprenez à extraire les images

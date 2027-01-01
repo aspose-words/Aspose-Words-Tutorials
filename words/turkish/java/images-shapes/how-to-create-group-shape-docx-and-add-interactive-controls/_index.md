@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Tam bir C# örneğiyle grup şekilli docx oluşturmayı, ActiveX komut düğmesi

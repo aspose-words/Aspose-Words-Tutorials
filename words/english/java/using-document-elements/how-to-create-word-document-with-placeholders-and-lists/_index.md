@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Learn how to create word document in C# using Aspose.Words, set placeholder

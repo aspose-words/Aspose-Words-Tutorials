@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: 学习如何使用 C# 创建空白 Word 文档并插入带占位符的纯文本内容控件（SDT），包括逐步代码示例。

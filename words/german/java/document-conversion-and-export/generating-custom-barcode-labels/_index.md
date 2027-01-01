@@ -275,4 +275,4 @@ Durch die oben beschriebenen Schritte wissen Sie jetzt, wie Sie **QR‑Code‑Ja
 
 - [PDF aus Word mit Barcode-Generierung erstellen – Aspose.Words für Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Word als PDF speichern mit Aspose Words Schritt für Schritt Java-Anleitung](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [Leeres Word-Dokument in Java mit Aspose Words erstellen](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Leeres Word-Dokument in Java mit Aspose Words erstellen

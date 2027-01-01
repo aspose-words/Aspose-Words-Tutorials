@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Create blank word document and add rectangle shape in C#. Learn how to

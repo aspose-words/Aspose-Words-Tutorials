@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Ismerje meg, hogyan ágyazzunk be képeket markdownban a Word Markdownra

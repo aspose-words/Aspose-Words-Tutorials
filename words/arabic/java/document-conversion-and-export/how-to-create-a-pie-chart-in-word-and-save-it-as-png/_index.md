@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: تعلم كيفية إنشاء مخطط دائري في Word، وإضافة سلاسل البيانات، وحفظ المخطط

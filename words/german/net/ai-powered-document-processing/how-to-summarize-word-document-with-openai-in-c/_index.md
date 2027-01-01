@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Word-Dokument mit OpenAI in C# zusammenfassen. Lernen Sie, ein großes

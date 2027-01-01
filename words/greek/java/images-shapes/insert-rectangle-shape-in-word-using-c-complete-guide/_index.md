@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Εισάγετε σχήμα ορθογωνίου σε έγγραφο Word με C#. Μάθετε πώς να ομαδοποιείτε

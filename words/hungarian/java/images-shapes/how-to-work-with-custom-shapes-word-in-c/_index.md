@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Tanulja meg, hogyan használja az egyéni Word‑alakzatokat C#‑ban a téglalap

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: C# kullanarak boş bir Word belgesi oluşturmayı ve yer tutucu içeren bir

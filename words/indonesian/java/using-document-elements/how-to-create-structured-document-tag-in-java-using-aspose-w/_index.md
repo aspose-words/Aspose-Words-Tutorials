@@ -207,6 +207,6 @@ Silakan bereksperimen dengan berbagai tipe tag, judul, dan lokasi file. API Aspo
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Create New Word Document – Panduan Langkah‑per‑Langkah Menambahkan Structured Tag](/words/id/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
+- Create New Word Document – Panduan Langkah‑per‑Langkah Menambahkan Structured Tag
 - [Create word document with a plain text content control](/words/id/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Add content control in Word document with Aspose.Words](/words/id/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Add content control in Word document with Aspose.Words

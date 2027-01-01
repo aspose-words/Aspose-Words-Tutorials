@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: DOCX को markdown में बदलते समय इमेज का नाम कैसे बदलें। इमेज के नाम बदलना

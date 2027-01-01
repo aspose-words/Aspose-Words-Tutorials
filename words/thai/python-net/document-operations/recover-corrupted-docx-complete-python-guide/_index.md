@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: กู้ไฟล์ DOCX ที่เสียหายใน Python ด้วย Aspose.Words. เรียนรู้วิธีเปิดไฟล์

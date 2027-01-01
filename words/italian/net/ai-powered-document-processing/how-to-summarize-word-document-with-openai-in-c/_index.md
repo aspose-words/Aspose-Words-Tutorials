@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Riassumi un documento Word usando OpenAI in C#. Impara a caricare un

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Aspose.Words를 사용하여 C#에서 빈 문서를 만들고 사각형 도형, 타원 및 여러 도형을 그룹화합니다. 도형 삽입 방법과

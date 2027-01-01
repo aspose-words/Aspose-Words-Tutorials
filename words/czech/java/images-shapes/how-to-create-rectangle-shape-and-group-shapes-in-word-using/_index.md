@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Naučte se, jak vytvořit obdélníkový tvar ve Word dokumentu pomocí C#.

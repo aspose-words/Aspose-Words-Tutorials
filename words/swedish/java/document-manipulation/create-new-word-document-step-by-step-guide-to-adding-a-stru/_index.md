@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Skapa ett nytt Word‑dokument med en ren‑text Structured Document Tag.

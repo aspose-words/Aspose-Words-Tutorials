@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Imposta il testo segnaposto in un controllo di contenuto Word con C#.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Lär dig hur du sparar docx som vanlig text, konverterar docx till txt

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: C# を使用して Word で図形をグループ化する方法を学びましょう。このガイドでは、長方形の図形の挿入、複数の図形のグループ化、そしてプログラムで空の

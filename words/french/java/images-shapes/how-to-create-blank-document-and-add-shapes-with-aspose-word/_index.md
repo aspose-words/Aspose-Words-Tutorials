@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Créer un document vierge et insérer une forme rectangulaire, une ellipse,

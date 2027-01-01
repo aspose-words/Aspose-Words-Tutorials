@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Comment ajouter des contrôles ActiveX et insérer un graphique circulaire

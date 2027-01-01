@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Aspose.Words kullanarak Python’da bozuk DOCX dosyalarını kurtarın. Bozuk

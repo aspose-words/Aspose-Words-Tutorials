@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Infoga ett cirkeldiagram i ett Word‑dokument med Aspose.Words. Lär dig

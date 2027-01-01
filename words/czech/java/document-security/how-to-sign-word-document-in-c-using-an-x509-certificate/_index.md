@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Naučte se, jak podepsat dokument Word digitálním podpisem pro smluvní

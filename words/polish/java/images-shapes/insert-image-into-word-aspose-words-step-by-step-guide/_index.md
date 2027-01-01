@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Wstaw obraz do dokumentu Word przy użyciu Aspose.Words i dowiedz się,

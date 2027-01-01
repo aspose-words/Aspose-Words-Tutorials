@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-03-29"
 "description": "Leer hoe je documenten in Python kunt bewerken met Aspose.Words. Deze handleiding behandelt het converteren van vormen, het instellen van coderingen en meer."
 "title": "Documentmanipulatie onder de knie krijgen met Aspose.Words voor Python: een uitgebreide handleiding"

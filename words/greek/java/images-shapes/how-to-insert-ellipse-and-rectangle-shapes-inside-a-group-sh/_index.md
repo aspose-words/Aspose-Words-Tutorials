@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Μάθετε πώς να εισάγετε έλλειψη και πώς να προσθέσετε σχήμα ορθογωνίου

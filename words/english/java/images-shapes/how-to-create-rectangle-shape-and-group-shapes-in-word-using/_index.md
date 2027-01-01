@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Learn how to create rectangle shape in a Word document with C#. The guide

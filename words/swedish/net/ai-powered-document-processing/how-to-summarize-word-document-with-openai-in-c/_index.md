@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Sammanfatta Word-dokument med OpenAI i C#. Lär dig att ladda ett stort

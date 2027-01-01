@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Cara memulihkan DOCX dengan Aspose.Words dan mengonversi DOCX ke Markdown

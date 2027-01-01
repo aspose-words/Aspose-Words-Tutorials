@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Créez un document Word vierge et ajoutez une forme rectangulaire en C#.

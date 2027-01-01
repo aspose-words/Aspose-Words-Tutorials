@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Быстро конвертировать docx в markdown. Узнайте, как сохранять Word в

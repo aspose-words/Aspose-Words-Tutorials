@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: C# kullanarak gizli bir elips içeren boş bir Word belgesi oluşturun.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: सी# के साथ वर्ड से तेज़ी से PNG बनाएं। जानिए कैसे वर्ड को PNG में बदलें,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Insertar forma de rectángulo en un documento de Word con C#. Aprende

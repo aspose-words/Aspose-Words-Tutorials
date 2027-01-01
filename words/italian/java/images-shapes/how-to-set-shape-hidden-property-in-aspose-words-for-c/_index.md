@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Scopri come impostare la proprietà nascosta di una forma in Aspose.Words

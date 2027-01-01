@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Pelajari cara membuat kontrol ActiveX, mengatur ukuran tombol, dan menambahkan

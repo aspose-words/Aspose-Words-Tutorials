@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Erstellen Sie ein leeres Word‑Dokument und fügen Sie eine Schaltfläche

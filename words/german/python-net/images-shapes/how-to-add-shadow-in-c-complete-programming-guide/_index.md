@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Wie man in C# Schatten hinzufügt – mit einem einfachen Codebeispiel.

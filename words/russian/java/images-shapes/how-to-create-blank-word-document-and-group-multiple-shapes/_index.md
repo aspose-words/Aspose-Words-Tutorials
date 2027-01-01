@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Создайте пустой документ Word на C# и узнайте, как вставить групповую

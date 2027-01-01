@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Học cách sử dụng custom shapes trong Word bằng C# để chèn hình chữ nhật,

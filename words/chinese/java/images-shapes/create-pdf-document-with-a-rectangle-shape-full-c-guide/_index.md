@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: 在 C# 中创建 PDF 文档，并学习如何添加矩形形状、设置填充颜色、调整形状大小以及设置形状透明度，只需几个步骤。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Aprende a crear un gráfico circular en Word, agregar series de datos

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Skapa PDF-dokument i C# och lär dig hur du lägger till en rektangel,

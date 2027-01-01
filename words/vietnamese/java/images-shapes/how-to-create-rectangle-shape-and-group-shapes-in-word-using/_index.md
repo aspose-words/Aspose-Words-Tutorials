@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Học cách tạo hình chữ nhật trong tài liệu Word bằng C#. Hướng dẫn cũng

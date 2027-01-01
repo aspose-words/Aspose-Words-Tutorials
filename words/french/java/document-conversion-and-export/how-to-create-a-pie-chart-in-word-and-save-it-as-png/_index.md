@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Apprenez à créer un diagramme circulaire dans Word, à ajouter des séries

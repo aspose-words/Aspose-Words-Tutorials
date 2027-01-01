@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Markdown aus Word in C# schnell erstellen – erfahren Sie, wie Sie docx

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Crea un documento Word en blanco y oculta una forma elíptica usando Aspose.Words.

@@ -177,5 +177,5 @@ Teraz wiesz, jak **utworzyć nowy dokument Word**, **wstawić kształt obrazu** 
 Następujące tutoriale obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Utwórz prostokątny kształt w Wordzie w Java – Pełny przewodnik](/words/pl/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Dodaj cień do kształtu w Wordzie – Kompletny przewodnik Aspose.Words](/words/pl/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Dodaj cień do kształtu w Wordzie – Kompletny przewodnik Aspose.Words
 - [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)

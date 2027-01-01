@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Words를 사용하여 C#에서 워드 문서를 만드는 방법, 자리표시자 텍스트 설정, 목록 항목 추가, 그리고 풍부한

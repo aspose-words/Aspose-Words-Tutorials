@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: C# を使用して、隠し楕円が入った空白の Word ドキュメントを作成します。Word で図形を非表示にする方法と、プログラムで非表示の図形を生成する方法を学びます。

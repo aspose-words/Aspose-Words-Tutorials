@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Создайте пустой документ Word и узнайте, как вставить радиальную диаграмму

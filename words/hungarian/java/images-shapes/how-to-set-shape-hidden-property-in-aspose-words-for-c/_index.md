@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Tanulja meg, hogyan állítsa be az alakzat rejtett tulajdonságát az Aspose.Words

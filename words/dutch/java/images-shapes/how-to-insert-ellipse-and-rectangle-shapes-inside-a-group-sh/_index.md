@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Leer hoe je een ellips invoegt en hoe je een rechthoekvorm toevoegt in

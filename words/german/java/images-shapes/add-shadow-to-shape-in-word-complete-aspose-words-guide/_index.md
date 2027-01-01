@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Fügen Sie einer Form in Word mit Aspose.Words einen Schatten hinzu. Erfahren

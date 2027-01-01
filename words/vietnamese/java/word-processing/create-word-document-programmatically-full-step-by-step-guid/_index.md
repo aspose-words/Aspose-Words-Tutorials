@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Tạo tài liệu Word bằng cách lập trình với C#. Tìm hiểu cách tạo điều

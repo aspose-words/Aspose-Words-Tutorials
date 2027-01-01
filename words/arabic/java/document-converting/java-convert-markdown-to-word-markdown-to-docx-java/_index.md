@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: 'جافا: تحويل ماركداون إلى وورد بسرعة باستخدام Aspose.Words. تعلّم كيفية

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Aprenda a salvar docx como texto simples, converter docx para txt e exportar

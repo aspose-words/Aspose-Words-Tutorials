@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Java에서 단계별 코드로 접근성 PDF 만들기. 접근성을 위해 PDF에 태그를 추가하는 방법과 PdfSaveOptions를

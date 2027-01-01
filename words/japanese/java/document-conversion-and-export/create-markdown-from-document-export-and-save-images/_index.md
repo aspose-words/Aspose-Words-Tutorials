@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Aspose.Words for .NET を使用して、docx を markdown に変換し、画像をサブフォルダーにエクスポートして結果を保存する方法を学びます。ベストプラクティスのヒントを含むステップバイステップガイドです。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Lär dig hur du skapar en rektangelform i ett Word‑dokument med C#. Guiden

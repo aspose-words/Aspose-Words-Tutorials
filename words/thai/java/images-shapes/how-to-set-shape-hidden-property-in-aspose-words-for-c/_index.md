@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: เรียนรู้วิธีตั้งค่าคุณสมบัติ “hidden” ของ shape ใน Aspose.Words สำหรับ

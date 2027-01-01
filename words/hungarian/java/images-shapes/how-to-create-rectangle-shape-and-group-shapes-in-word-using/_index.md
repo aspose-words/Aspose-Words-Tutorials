@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Tanulja meg, hogyan hozhat létre téglalap alakzatot egy Word dokumentumban

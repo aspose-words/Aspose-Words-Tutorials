@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: تصدير DOCX كملف markdown في C# مع كود خطوة بخطوة. تعلم كيفية تحويل Word

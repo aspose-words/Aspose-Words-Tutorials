@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: How to add ActiveX controls and insert a pie chart in a Word doc using

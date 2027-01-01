@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: How to save DOCX as TXT using Aspose.Words – learn how to convert docx

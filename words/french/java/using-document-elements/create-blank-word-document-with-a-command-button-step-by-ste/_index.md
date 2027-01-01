@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Créer un document Word vierge et insérer un bouton de commande à l'aide

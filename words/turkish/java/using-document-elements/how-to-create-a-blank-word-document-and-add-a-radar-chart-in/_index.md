@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Boş bir Word belgesi oluşturun ve DocumentBuilder kullanarak bir Word

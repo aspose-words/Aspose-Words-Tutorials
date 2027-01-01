@@ -228,5 +228,5 @@ A partir daqui, você pode explorar tópicos adicionais, como estilizar a saída
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Domine as Opções de Carregamento de Markdown com Aspose.Words para Java](/words/pt/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [converter markdown para docx com Aspose.Words para Java – guia passo a passo](/words/pt/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
+- converter markdown para docx com Aspose.Words para Java – guia passo a passo
 - [Domine as Opções de Carregamento de Markdown Aspose Words Java](/words/pt/java/document-operations/master-markdown-load-options-aspose-words-java/)

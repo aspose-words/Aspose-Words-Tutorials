@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Создайте пустой документ Word с помощью C# и задайте текст‑заполнитель,

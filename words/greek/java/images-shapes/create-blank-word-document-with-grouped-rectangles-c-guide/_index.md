@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Δημιουργήστε ένα κενό έγγραφο Word και προσθέστε σχήμα ορθογωνίου σε

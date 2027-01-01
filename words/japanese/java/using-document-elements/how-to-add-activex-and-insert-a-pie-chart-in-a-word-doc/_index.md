@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Words を使用して Word 文書に ActiveX コントロールを追加し、円グラフを挿入する方法。スライスを分割して

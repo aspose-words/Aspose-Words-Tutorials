@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Rechteckform in ein Word-Dokument mit C# einfügen. Erfahren Sie, wie

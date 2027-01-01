@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: ActiveX नियंत्रण बनाना, बटन का आकार सेट करना, और Word में बटन जोड़ना

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Utwórz pusty dokument Word w C# i dowiedz się, jak wstawić grupę kształtów,

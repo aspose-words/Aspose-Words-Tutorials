@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Leer hoe je afbeeldingen in markdown kunt insluiten bij het converteren

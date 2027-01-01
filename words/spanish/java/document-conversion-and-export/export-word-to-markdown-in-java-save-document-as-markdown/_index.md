@@ -265,4 +265,4 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Cómo exportar Markdown con Aspose.Words para Java](/words/es/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/es/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Incrustar imágenes markdown – Guía completa para convertir documentos Word](/words/es/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- Incrustar imágenes markdown – Guía completa para convertir documentos Word

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Leer hoe u ActiveX‑besturingselementen toevoegt in C#—voeg een ActiveX‑besturingselement

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Converteer Word naar PDF en genereer een toegankelijke PDF (PDF/UA‑2)

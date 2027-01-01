@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: إنشاء markdown من Word باستخدام C# بسرعة – تعلّم كيفية تحويل docx إلى

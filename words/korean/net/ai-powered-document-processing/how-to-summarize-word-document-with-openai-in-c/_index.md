@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: C#에서 OpenAI를 사용해 Word 문서를 요약합니다. 큰 문서를 로드하고 요약을 생성하며, 요약 파일을 자동으로 작성하는

@@ -217,5 +217,5 @@ Hãy thử nghiệm với các màu, kích thước và biến đổi nhóm khá
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Add rectangle shape and group shapes in Java](/words/vi/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
-- [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/vi/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words
 - [Create word document java – hide shape and set fill color](/words/vi/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

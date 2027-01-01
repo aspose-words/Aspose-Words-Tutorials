@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Crie PDFs acessíveis em Java com código passo a passo. Aprenda a marcar

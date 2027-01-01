@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Herstel corrupte DOCX‑bestanden in Python met Aspose.Words. Leer hoe

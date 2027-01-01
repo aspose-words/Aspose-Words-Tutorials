@@ -281,5 +281,5 @@ A: Ha a `PdfCompliance.PDF_UA_2` be van állítva, az Aspose.Words létrehoz egy
 ## Kapcsolódó útmutatók
 
 - [DOCX mentése PDF‑ként Aspose Words teljes Java útmutatóval](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [DOCX exportálása PDF‑be – Teljes útmutató a hozzáférhető PDF létrehozásához](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- DOCX exportálása PDF‑be – Teljes útmutató a hozzáférhető PDF létrehozásához
 - [DOCX konvertálása PDF‑be Java‑ban – Lépésről lépésre útmutató](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)

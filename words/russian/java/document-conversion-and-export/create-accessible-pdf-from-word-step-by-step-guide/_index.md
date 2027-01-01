@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Создайте доступный PDF из файла DOCX – конвертируйте Word в PDF, сохраните

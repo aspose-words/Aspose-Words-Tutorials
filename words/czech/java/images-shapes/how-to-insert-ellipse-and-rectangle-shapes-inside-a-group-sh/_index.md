@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Naučte se, jak vložit elipsu a jak přidat obdélníkový tvar ve Wordu pomocí

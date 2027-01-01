@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Konversi docx ke markdown dengan cepat. Pelajari cara menyimpan Word

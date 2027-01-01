@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Erstellen Sie ein leeres Dokument und fügen Sie ein Rechteck, eine Ellipse

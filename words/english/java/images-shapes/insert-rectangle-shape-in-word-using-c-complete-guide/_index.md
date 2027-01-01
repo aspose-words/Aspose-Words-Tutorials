@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Insert rectangle shape in a Word document with C#. Learn how to group

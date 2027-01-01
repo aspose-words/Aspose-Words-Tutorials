@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Crea un documento Word programmaticamente e impara come salvare il pulsante

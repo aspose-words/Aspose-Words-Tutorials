@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: تعلم كيفية إنشاء شكل مستطيل في مستند Word باستخدام C#. يغطي الدليل أيضًا

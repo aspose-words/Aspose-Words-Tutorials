@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: إنشاء مستند Word فارغ باستخدام Aspose.Words للغة Java – تعلم كيفية تعيين

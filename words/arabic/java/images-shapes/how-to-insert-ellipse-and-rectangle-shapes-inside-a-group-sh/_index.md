@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: تعلم كيفية إدراج إهليلج وكيفية إضافة شكل مستطيل في Word باستخدام Aspose.Words.

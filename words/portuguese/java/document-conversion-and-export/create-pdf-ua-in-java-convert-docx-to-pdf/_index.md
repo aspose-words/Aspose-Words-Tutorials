@@ -270,5 +270,5 @@ R: Sim, Aspose.Words preserva fontes, tabelas, cabeçalhos/rodapés e estilos pe
 ## Tutoriais Relacionados
 
 - [Criar PDF Acessível Guia Passo a Passo Para Converter Word Para](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Exportar Docx Para Pdf Guia Completo Para Criar PDF Acessível](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Exportar Docx Para Pdf Guia Completo Para Criar PDF Acessível
 - [Gerar PDF Acessível a Partir do Word com Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

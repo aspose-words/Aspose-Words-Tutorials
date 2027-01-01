@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Ορίστε κείμενο κράτησης θέσης σε έλεγχο περιεχομένου Word με C#. Μάθετε

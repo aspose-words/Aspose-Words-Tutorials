@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Erstellen Sie ein neues Word‑Dokument mit einem Plain‑Text Structured

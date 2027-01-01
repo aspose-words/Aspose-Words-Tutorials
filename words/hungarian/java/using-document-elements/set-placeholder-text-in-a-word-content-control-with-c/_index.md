@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Állíts be helyőrző szöveget egy Word tartalomvezérlőben C#-tel. Tanuld

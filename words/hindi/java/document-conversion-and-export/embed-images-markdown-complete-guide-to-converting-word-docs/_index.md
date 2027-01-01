@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Aspose.Words के साथ वर्ड को मार्कडाउन में कनवर्ट करते समय इमेज़ मार्कडाउन

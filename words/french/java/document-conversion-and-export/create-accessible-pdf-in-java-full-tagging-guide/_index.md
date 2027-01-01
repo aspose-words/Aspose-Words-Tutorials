@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Créer un PDF accessible en Java avec du code étape par étape. Apprenez

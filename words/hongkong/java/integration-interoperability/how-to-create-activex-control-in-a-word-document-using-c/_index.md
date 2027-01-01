@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 學習如何建立 ActiveX 控制項、設定按鈕大小，並以完整的 C# 範例將按鈕加入 Word。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Hur man sparar DOCX som TXT med Aspose.Words – lär dig hur du konverterar

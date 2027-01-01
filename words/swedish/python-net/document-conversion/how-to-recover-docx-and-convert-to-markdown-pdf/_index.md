@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Hur man återställer DOCX med Aspose.Words och konverterar DOCX till Markdown

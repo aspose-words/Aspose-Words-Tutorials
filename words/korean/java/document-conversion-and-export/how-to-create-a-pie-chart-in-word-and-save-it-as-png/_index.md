@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Word에서 파이 차트를 만드는 방법, 데이터 시리즈를 추가하는 방법, 그리고 Java를 사용해 차트를 PNG로 저장하는 방법을

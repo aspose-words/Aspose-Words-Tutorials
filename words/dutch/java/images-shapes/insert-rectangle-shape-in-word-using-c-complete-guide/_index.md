@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Voeg een rechthoekvorm in een Word‑document in met C#. Leer hoe je vormen

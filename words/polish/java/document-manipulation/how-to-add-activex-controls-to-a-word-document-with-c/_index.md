@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Dowiedz się, jak dodawać kontrolki ActiveX w C# — wstaw kontrolkę ActiveX,

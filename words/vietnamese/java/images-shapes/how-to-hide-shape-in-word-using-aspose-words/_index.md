@@ -283,4 +283,4 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 
 - [Tạo tài liệu Word bằng lập trình, thêm và ẩn một shape trong Java sử dụng Aspose.Words](/words/vi/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Cách ẩn shape trong tài liệu Word bằng Java](/words/vi/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Tạo tài liệu .docx trống và thêm một hình chữ nhật ẩn với Aspose.Words](/words/vi/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- Tạo tài liệu .docx trống và thêm một hình chữ nhật ẩn với Aspose.Words

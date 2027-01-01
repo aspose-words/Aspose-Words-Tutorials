@@ -250,6 +250,6 @@ Kísérletezz nyugodtan, és oszd meg az eredményeidet. Ha elakadsz, írj egy m
 
 ## Kapcsolódó oktatóanyagok
 
-- [Docx konvertálása Markdown‑re az Aspose Words teljes útmutatóval](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
+- Docx konvertálása Markdown‑re az Aspose Words teljes útmutatóval
 - [Dokumentum mentése Docx formátumba, Markdown konvertálása Word‑re Java‑val](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Word exportálása Markdown‑be Java útmutató az Aspose Words használatával](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)

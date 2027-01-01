@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Naučte se, jak uložit Word dokument .NET vytvořením rectangle shape,

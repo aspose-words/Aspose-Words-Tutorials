@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Aspose.Words के साथ Python में ऑफिस गणित को LaTeX में निर्यात करना सीखें।

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Chèn hình dạng bằng DocumentBuilder trong C# để tạo các hình dạng nhóm

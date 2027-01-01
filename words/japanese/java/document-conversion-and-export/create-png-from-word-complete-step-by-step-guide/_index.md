@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: C#でWordからPNGを高速に作成。WordをPNGに変換する方法、PNGページをエクスポートする方法、そしてAspose.Wordsを使用してDOCXをPNGとして保存する方法を学びましょう。

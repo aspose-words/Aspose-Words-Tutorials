@@ -259,5 +259,5 @@ A: Ja, Aspose.Words bewahrt Schriften, Tabellen, Kopf‑/Fußzeilen und benutzer
 ## Verwandte Tutorials
 
 - [Erstellen Sie ein barrierefreies PDF Schritt‑für‑Schritt‑Leitfaden zum Konvertieren von Word](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Exportieren Sie Docx nach Pdf – Vollständiger Leitfaden zur Erstellung barrierefreier PDFs](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Exportieren Sie Docx nach Pdf – Vollständiger Leitfaden zur Erstellung barrierefreier PDFs
 - [Generieren Sie ein barrierefreies PDF aus Word mit Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

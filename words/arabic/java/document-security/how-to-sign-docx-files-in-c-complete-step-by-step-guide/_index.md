@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: كيفية توقيع ملفات docx بسرعة باستخدام C#. تعلم كيفية توقيع مستند Word

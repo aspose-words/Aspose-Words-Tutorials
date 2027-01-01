@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Apprenez à enregistrer un docx en texte brut, à convertir un docx en

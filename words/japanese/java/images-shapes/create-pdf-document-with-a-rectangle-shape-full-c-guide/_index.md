@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: C#でPDFドキュメントを作成し、数ステップで矩形シェイプの追加、塗りつぶし色の設定、サイズ調整、透明度の設定方法を学びましょう。

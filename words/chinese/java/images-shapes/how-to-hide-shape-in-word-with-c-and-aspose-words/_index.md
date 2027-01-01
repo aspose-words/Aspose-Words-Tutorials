@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: 学习如何使用 C# 在 Word 中隐藏形状。本指南还展示了如何插入矩形形状以及使用 Aspose.Words 将形状插入 Word 文档。

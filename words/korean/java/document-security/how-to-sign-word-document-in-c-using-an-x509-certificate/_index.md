@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 계약 파일용 워드 문서를 디지털 서명으로 서명하는 방법을 배웁니다. 이 가이드는 PFX에서 x509 인증서를 로드하고 서명을

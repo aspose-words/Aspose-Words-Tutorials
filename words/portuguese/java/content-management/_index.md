@@ -174,5 +174,5 @@ A: Uma licença temporária serve para avaliação, mas uma licença comercial c
 ## Tutoriais relacionados
 
 - [Aspose Words Java Níveis de Contorno de Marcadores PDF](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Criar Documento Word em Branco em Java com Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Criar Documento Word em Branco em Java com Aspose Words
 - [extrair hyperlinks word java – Dominar o Gerenciamento de Hiperlinks com Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

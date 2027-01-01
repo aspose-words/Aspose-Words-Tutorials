@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: เรียนรู้วิธีแทรกการควบคุมเนื้อหาแบบข้อความธรรมดาโดยใช้ Aspose.Words ใน

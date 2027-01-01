@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Crea un documento PDF en C# y aprende cómo agregar una forma rectangular,

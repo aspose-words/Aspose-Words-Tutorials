@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Maak een leeg Word‑document met Aspose.Words voor Java – leer placeholder‑tekst

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: C#를 사용하여 빈 Word 문서를 만들고 자리 표시자 텍스트를 설정한 뒤 문서를 docx 형식으로 저장합니다. 일반 텍스트

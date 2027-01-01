@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Aprenda como criar um grupo de formas docx, inserir um botão de comando

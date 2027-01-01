@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Pelajari cara membuat forms2olecontrol dalam kode menggunakan Aspose.Words

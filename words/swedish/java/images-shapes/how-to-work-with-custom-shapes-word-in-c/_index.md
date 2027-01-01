@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Lär dig hur du använder anpassade former i Word med C# för att infoga

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Jak přidat ActiveX ovládací prvky a vložit koláčový graf do dokumentu

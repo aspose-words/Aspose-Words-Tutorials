@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: 'tutoriel docx vers pdf : convertissez rapidement un document Word en

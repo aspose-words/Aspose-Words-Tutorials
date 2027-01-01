@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Rychle převádějte docx na markdown v C#, naučte se exportovat obrázky

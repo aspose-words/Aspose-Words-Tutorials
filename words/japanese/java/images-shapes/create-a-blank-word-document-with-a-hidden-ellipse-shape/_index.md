@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Aspose.Words を使用して空白の Word 文書を作成し、楕円形の図形を非表示にします。Word で図形を非表示にする方法、楕円形を挿入する方法、そして非表示の図形をすばやく作成する方法を学びましょう。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: 學習如何以程式方式建立 Word 文件、加入內容控制項，並使用 Aspose.Words 在 C# 中將文件儲存為 docx。

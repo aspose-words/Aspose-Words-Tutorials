@@ -228,5 +228,5 @@ Từ đây bạn có thể khám phá các chủ đề tiếp theo như tạo ki
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Thành thạo tùy chọn tải Markdown với Aspose.Words cho Java](/words/vi/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [chuyển markdown sang docx với Aspose.Words cho Java – hướng dẫn từng bước](/words/vi/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
+- chuyển markdown sang docx với Aspose.Words cho Java – hướng dẫn từng bước
 - [Thành thạo tùy chọn tải Markdown Aspose Words Java](/words/vi/java/document-operations/master-markdown-load-options-aspose-words-java/)

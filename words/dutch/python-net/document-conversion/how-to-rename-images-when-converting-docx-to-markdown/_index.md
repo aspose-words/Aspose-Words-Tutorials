@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Hoe afbeeldingen te hernoemen tijdens het converteren van DOCX naar markdown.

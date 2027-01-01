@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: تحويل مستند Word إلى PDF سهل الوصول باستخدام Aspose.Words في C#. تعلم

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Crie markdown a partir do Word em C# rapidamente – aprenda como converter

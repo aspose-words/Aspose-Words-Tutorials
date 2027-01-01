@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Buat dokumen Word kosong menggunakan C# dan atur teks placeholder, kemudian

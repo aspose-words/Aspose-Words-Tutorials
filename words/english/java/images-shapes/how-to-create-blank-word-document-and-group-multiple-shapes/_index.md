@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Create a blank Word document in C# and learn how to insert a group shape,

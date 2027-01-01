@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Skapa ett tomt Word‑dokument med Aspose.Words för Java – lär dig att

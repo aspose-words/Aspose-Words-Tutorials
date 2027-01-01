@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Pulihkan file DOCX yang rusak di Python menggunakan Aspose.Words. Pelajari

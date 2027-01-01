@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: تعرّف على كيفية إنشاء مجموعة أشكال في ملف docx، وإدراج زر أمر ActiveX،

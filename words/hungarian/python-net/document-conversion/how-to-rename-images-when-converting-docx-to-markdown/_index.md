@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Hogyan nevezd át a képeket a DOCX markdown formátumba konvertálása során.

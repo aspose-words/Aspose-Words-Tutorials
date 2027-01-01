@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Buat dokumen Word kosong, tambahkan bentuk persegi panjang, dan sembunyikan

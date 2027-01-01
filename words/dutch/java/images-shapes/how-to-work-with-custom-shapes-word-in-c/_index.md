@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Leer hoe je aangepaste Word‑vormen in C# gebruikt om een rechthoekvorm

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Criar documento Word programaticamente e aprender como salvar o botão

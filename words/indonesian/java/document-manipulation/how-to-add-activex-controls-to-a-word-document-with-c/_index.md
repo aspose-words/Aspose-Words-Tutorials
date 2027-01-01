@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Pelajari cara menambahkan kontrol ActiveX di C#—menyisipkan kontrol ActiveX,

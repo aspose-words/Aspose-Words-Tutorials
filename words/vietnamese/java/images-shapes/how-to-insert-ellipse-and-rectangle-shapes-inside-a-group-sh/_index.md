@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Tìm hiểu cách chèn hình elip và cách thêm hình chữ nhật trong Word bằng

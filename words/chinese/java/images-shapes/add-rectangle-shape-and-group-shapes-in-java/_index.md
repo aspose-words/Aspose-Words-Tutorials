@@ -231,5 +231,5 @@ public class ShapeDemo {
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步深化对 API 的使用并探索替代实现方案：
 
 - [Insert Rectangle Shape in Java – Group and Position Shapes](/words/zh/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
-- [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/zh/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words
 - [Create rectangle shape in a Word document using Java](/words/zh/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)

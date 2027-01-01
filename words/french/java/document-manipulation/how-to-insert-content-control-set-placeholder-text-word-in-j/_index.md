@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Comment insérer un contrôle de contenu, définir le texte d’espace réservé

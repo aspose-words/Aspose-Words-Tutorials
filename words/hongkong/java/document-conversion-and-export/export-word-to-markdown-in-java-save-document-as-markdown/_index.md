@@ -263,4 +263,4 @@ public class WordToMarkdown {
 
 - [如何使用 Aspose.Words for Java 匯出 Markdown](/words/zh-hant/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [將 docx 轉換為 markdown – 使用 Aspose.Words 匯出數學方程式為 LaTeX](/words/zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [嵌入圖片至 markdown – 完整的 Word 文件轉換指南](/words/zh-hant/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- 嵌入圖片至 markdown – 完整的 Word 文件轉換指南

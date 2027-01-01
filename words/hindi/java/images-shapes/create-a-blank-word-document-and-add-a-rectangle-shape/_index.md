@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: एक खाली Word दस्तावेज़ बनाएं, उसमें एक आयताकार आकार जोड़ें, और Aspose.Words

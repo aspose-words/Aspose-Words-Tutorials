@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Konwertuj dokument Word na PDF i generuj dostępny PDF (PDF/UA‑2) przy

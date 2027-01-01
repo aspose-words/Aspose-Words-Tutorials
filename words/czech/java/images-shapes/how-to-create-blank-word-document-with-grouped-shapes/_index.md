@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Naučte se, jak vytvořit prázdný dokument Word, vložit obdélníkový tvar

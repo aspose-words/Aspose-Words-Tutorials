@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Aprende a insertar un control de contenido de texto sin formato usando

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Naučte se vkládat ovládací prvek prostého textu pomocí Aspose.Words v

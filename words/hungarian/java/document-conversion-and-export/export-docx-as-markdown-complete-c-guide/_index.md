@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Exportálja a DOCX-et markdown formátumba C#‑ban lépésről‑lépésre kóddal.

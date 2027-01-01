@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Tạo một tài liệu Word trống và ẩn một hình ellipse bằng Aspose.Words.

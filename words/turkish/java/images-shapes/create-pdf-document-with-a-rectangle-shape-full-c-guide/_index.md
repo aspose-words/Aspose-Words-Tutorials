@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: C# ile PDF belgesi oluşturun ve sadece birkaç adımda dikdörtgen şekli

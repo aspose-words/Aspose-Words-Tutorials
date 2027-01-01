@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Hoe ActiveX‑besturingselementen toe te voegen en een taartdiagram in

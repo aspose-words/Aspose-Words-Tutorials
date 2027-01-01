@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Guarda docx como markdown rápidamente con Aspose.Words. Aprende cómo

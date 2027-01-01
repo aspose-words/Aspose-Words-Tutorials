@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Words kullanarak C#'ta Word belgesi oluşturmayı, yer tutucu metin

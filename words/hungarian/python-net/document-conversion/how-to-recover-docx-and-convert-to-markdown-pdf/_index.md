@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Hogyan állítsuk helyre a DOCX-et az Aspose.Words segítségével, és konvertáljuk

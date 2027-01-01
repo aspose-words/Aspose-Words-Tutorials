@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: एक खाली Word दस्तावेज़ बनाएं और DocumentBuilder का उपयोग करके Word फ़ाइल

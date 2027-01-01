@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Learn how to create word document programmatically, add a content control,

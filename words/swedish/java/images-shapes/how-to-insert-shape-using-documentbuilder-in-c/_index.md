@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Infoga form med DocumentBuilder i C# för att skapa grupperade former

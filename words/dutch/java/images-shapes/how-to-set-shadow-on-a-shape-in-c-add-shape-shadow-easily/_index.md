@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Hoe je snel een schaduw op een vorm instelt. Leer hoe je een vormschaduw

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Python kullanarak docx'i markdown'a dönüştürün. Word'ten resimleri çıkarmayı

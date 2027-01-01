@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Java를 사용하여 Word에서 파이 차트를 만드는 방법. Aspose.Words를 활용해 파이 차트를 삽입하고 서식 지정하는

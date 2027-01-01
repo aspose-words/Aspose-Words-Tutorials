@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Python का उपयोग करके docx को markdown में बदलें। Word से छवियों को निकालना

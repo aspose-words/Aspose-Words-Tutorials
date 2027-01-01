@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Erstellen Sie ein leeres Word‑Dokument mit Aspose.Words für Java – lernen

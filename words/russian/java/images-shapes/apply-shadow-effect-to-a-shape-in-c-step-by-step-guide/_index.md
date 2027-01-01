@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Примените эффект тени к фигуре в C# с помощью Aspose.Words. Узнайте,

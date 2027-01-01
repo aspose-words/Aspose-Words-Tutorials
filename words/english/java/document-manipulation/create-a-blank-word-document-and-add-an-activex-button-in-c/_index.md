@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Create blank Word document with C# and learn how to insert ActiveX controls,

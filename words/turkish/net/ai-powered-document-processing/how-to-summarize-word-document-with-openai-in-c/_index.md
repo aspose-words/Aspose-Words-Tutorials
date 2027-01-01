@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: OpenAI kullanarak C#'de Word belgesini özetle. Büyük bir belgeyi nasıl

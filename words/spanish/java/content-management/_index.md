@@ -174,5 +174,5 @@ R: Una licencia temporal es suficiente para evaluación, pero se requiere una li
 ## Tutoriales relacionados
 
 - [Aspose Words Java Niveles de contorno de marcadores PDF](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Crear documento Word en blanco en Java con Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Crear documento Word en blanco en Java con Aspose Words
 - [extraer hipervínculos word java – Domina la gestión de hipervínculos con Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Lär dig hur du ställer in egenskapen “hidden” för en form i Aspose.Words

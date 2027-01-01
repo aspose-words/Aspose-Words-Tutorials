@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Aspose.Words for .NET kullanarak docx dosyalarını markdown'a dönüştürmeyi,

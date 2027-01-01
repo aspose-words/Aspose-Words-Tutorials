@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: 'Учебник по преобразованию docx в pdf: быстро конвертируйте документ

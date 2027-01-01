@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Hur man infogar innehållskontroll, ställer in platshållartext i Word

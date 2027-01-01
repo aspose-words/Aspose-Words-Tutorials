@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Aspose.Words를 사용하여 SDT를 빠르게 추가하는 방법. 워드 플레이스홀더를 만들고 .docx 파일에 일반 텍스트

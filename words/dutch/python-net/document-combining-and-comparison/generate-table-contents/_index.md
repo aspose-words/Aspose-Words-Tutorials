@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Maak een leesvriendelijke inhoudsopgave met Aspose.Words voor Python. Leer hoe je de structuur van je document naadloos kunt genereren, aanpassen en bijwerken."
 "linktitle": "Het opstellen van een uitgebreide inhoudsopgave voor Word-documenten"
 "second_title": "Aspose.Words Python Document Management API"

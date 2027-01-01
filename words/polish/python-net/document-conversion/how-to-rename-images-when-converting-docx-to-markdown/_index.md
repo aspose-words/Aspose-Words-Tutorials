@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Jak zmienić nazwy obrazów podczas konwertowania DOCX na markdown. Dowiedz

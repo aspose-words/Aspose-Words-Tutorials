@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Come salvare DOCX come TXT usando Aspose.Words – impara a convertire

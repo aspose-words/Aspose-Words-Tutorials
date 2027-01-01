@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Insert pie chart into a Word document using Aspose.Words. Learn how to

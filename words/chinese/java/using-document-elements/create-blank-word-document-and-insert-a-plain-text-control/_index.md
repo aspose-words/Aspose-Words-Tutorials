@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: 使用 C# 创建空白 Word 文档并设置占位符文本，然后将文档保存为 docx。学习插入纯文本内容控件并添加占位符名称。

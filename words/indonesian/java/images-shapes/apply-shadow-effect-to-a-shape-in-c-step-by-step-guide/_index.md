@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Terapkan efek bayangan pada bentuk di C# dengan Aspose.Words. Pelajari

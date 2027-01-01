@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-03-29"
 "description": "Aspose.Words kullanarak Python'da belge düzenlemede ustalaşmayı öğrenin. Bu kılavuz şekilleri dönüştürmeyi, kodlamaları ayarlamayı ve daha fazlasını kapsar."
 "title": "Aspose.Words for Python ile Belge İşlemede Ustalaşma: Kapsamlı Bir Kılavuz"

@@ -317,6 +317,6 @@ R : Aspose.Words pour Java prend en charge Java 8 à Java 17, y compris to
 
 ## Tutoriels associés
 
-- [Ajouter un contrôle de contenu dans un document Word avec Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Ajouter un contrôle de contenu dans un document Word avec Aspose Words
 - [extraire les hyperliens Word Java – Maîtriser la gestion des hyperliens avec Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words pour Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)

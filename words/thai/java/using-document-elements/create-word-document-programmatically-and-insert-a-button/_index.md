@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: สร้างเอกสาร Word อย่างอัตโนมัติและเรียนรู้วิธีใช้ปุ่มบันทึกเอกสาร Word,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Converteer docx naar markdown met Python. Leer afbeeldingen uit Word

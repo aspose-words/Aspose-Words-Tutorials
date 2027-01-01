@@ -223,4 +223,4 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Buat dokumen Word secara programatis, tambahkan dan sembunyikan shape di Java menggunakan Aspose.Words](/words/id/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Cara menyembunyikan shape dalam dokumen Word menggunakan Java](/words/id/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Buat dokumen Word .docx kosong dan tambahkan shape persegi panjang tersembunyi dengan Aspose.Words](/words/id/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- Buat dokumen Word .docx kosong dan tambahkan shape persegi panjang tersembunyi dengan Aspose.Words

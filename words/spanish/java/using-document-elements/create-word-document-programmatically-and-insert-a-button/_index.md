@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Crear documento de Word programáticamente y aprender cómo guardar el

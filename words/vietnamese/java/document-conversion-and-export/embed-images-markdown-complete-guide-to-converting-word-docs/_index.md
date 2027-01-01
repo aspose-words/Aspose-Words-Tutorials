@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Tìm hiểu cách nhúng hình ảnh markdown khi chuyển đổi Word sang Markdown

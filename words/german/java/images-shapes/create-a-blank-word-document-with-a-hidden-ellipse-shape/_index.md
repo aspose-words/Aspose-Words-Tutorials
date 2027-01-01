@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Erstellen Sie ein leeres Word‑Dokument und blenden Sie eine Ellipsen‑Form

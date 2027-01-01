@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Aprende a crear un documento Word programáticamente, agregar un control

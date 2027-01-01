@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: เรียนรู้วิธีเพิ่มคอนโทรล ActiveX ใน C# — แทรกคอนโทรล ActiveX, เพิ่มปุ่มคำสั่ง,

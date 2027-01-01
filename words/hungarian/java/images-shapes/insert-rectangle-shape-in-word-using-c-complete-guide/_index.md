@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Helyezzen be téglalap alakzatot egy Word-dokumentumba C#-val. Tanulja

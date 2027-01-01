@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Konwertuj markdown na docx przy użyciu Aspose.Words for Java. Dowiedz

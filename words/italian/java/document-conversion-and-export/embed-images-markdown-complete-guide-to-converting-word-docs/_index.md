@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Scopri come incorporare le immagini markdown durante la conversione da

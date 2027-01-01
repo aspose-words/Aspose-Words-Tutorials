@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: 'Hướng dẫn chuyển docx sang pdf: nhanh chóng chuyển đổi tài liệu Word

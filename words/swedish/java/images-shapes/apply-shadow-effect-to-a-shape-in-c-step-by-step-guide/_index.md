@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Applicera skuggeffekt på en form i C# med Aspose.Words. Lär dig hur du

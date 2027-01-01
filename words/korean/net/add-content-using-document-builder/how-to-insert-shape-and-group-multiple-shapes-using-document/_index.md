@@ -208,5 +208,5 @@ doc.Save("GroupedShapesDemo.docx");
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/ko/net/working-with-shapes/insert-shape/)
-- [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/ko/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words
 - [How to group shapes in a Word document using Aspose.Words](/words/ko/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

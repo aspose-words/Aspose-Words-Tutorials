@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: 建立空白 Word 文件，學習如何使用 DocumentBuilder 在 Word 檔案中插入雷達圖——一步一步的指南。

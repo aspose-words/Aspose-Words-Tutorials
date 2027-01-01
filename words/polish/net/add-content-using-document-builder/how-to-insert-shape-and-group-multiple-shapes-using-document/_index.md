@@ -211,5 +211,5 @@ Ten samouczek pokazał **jak wstawiać kształt** do dokumentu Word przy użyciu
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Wstawianie kształtów w dokumentach Word przy użyciu Aspose.Words dla .NET](/words/pl/net/working-with-shapes/insert-shape/)
-- [Jak tworzyć i wstawiać elipsy oraz prostokąty wewnątrz grupy kształtów w dokumencie Word przy użyciu Aspose.Words](/words/pl/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- Jak tworzyć i wstawiać elipsy oraz prostokąty wewnątrz grupy kształtów w dokumencie Word przy użyciu Aspose.Words
 - [Jak grupować kształty w dokumencie Word przy użyciu Aspose.Words](/words/pl/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

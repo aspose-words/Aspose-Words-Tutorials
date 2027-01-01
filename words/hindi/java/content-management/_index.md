@@ -166,5 +166,5 @@ A: मूल्यांकन के लिए अस्थायी लाइ�
 
 ## संबंधित ट्यूटोरियल
 - [Aspose Words Java PDF बुकमार्क आउटलाइन लेवल्स](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Aspose Words के साथ जावा में खाली Word डॉक्यूमेंट बनाएं](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Aspose Words के साथ जावा में खाली Word डॉक्यूमेंट बनाएं
 - [हाइपरलिंक एक्सट्रैक्ट Word Java – Aspose.Words के साथ हाइपरलिंक मैनेजमेंट में महारत](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

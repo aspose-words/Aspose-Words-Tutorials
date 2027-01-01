@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: C#에서 빈 Word 문서를 만들고 사각형 도형을 추가합니다. Aspose.Words를 사용하여 도형을 삽입하고 그룹화하는

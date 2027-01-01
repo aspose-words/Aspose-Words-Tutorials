@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Maak een leeg Word‑document, voeg een rechthoekvorm toe en verberg de

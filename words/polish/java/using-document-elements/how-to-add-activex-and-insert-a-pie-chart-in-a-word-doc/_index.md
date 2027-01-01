@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Jak dodać kontrolki ActiveX i wstawić wykres kołowy w dokumencie Word

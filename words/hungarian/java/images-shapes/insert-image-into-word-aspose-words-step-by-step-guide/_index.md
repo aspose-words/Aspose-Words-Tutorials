@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Kép beszúrása Word dokumentumba az Aspose.Words használatával, és megtanulni,

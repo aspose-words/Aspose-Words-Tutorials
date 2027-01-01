@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Words for C#'de şekil gizli özelliğini nasıl ayarlayacağınızı

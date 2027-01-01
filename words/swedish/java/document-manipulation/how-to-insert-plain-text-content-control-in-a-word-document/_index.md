@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Lär dig att infoga en enkeltext‑innehållskontroll med Aspose.Words i

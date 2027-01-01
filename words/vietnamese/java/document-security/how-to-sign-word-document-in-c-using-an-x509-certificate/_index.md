@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Tìm hiểu cách ký tài liệu Word bằng chữ ký số cho các tệp hợp đồng. Hướng

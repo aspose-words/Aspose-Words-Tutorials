@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Vytvořte přístupný PDF v Javě pomocí krok‑za‑krokem kódu. Naučte se,

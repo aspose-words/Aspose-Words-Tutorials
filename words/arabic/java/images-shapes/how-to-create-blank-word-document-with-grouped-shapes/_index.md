@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: تعلم كيفية إنشاء مستند Word فارغ، وإدراج شكل مستطيل، وتجميع أشكال متعددة

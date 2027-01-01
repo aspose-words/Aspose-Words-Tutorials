@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: C#에서 Aspose.Words를 사용하여 일반 텍스트 콘텐츠 컨트롤을 삽입하는 방법을 배웁니다. StructuredDocumentTag,

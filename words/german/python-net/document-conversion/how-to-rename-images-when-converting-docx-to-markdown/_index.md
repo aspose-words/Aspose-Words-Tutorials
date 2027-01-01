@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Wie man Bilder beim Konvertieren von DOCX zu Markdown umbenennt. Erfahren

@@ -220,4 +220,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Aspose.Words का उपयोग करके Java में प्रोग्रामेटिकली Word दस्तावेज़ बनाएं, shape जोड़ें और छिपाएँ](/words/hi/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Java का उपयोग करके Word दस्तावेज़ में shape को कैसे छिपाएँ](/words/hi/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Aspose.Words के साथ एक खाली .docx Word दस्तावेज़ बनाएं और छिपा हुआ आयताकार shape जोड़ें](/words/hi/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- Aspose.Words के साथ एक खाली .docx Word दस्तावेज़ बनाएं और छिपा हुआ आयताकार shape जोड़ें

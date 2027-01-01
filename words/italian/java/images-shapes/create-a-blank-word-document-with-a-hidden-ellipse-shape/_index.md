@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Crea un documento Word vuoto e nascondi una forma ellittica usando Aspose.Words.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Добавьте элемент управления содержимым в документ Word с помощью Aspose.Words.

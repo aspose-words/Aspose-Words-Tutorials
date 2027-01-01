@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Crea PDF accessibili in Java con codice passo‑passo. Scopri come etichettare

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: 學習如何使用 C# 建立空白 Word 文件，並插入帶有佔位符的純文字內容控制項 (SDT)。內含逐步說明程式碼。

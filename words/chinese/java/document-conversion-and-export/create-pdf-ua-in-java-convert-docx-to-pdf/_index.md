@@ -268,5 +268,5 @@ A: 会，Aspose.Words 在添加所需的可访问性标签的同时，保留字�
 ## 相关教程
 
 - [创建可访问 PDF 的分步指南，将 Word 转换为](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [导出 Docx 为 Pdf 的完整指南，创建可访问 PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- 导出 Docx 为 Pdf 的完整指南，创建可访问 PDF
 - [使用 Aspose Java 从 Word 生成可访问 PDF](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

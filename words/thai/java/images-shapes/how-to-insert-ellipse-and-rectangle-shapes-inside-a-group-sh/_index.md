@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: เรียนรู้วิธีแทรกรูปวงรีและวิธีเพิ่มรูปสี่เหลี่ยมใน Word โดยใช้ Aspose.Words

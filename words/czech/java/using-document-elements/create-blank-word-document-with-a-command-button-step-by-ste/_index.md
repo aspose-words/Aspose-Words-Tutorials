@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Vytvořte prázdný dokument Word a vložte příkazové tlačítko pomocí Aspose.Words.

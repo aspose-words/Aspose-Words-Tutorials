@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Aspose.Words를 사용하여 Word 문서에 원형 차트를 삽입합니다. 차트를 추가하고, 슬라이스를 분리하며, 백분율을

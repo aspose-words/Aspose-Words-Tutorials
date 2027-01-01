@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Bild in Word mit Aspose.Words einfügen und lernen, wie man das Bild im

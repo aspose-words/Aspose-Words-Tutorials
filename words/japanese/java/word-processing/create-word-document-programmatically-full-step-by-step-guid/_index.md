@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: C# を使用してプログラムで Word 文書を作成します。コンテンツコントロールの作成方法と、数分で文書のファイルパスを保存する方法を学びましょう。

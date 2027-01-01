@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: إدراج شكل مستطيل في مستند Word باستخدام C#. تعلّم كيفية تجميع الأشكال

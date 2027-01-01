@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Hur man signerar docx snabbt med C#. Lär dig att digitalt signera Word‑dokument

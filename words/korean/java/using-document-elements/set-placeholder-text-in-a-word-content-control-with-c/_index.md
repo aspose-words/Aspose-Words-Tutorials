@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: C#를 사용하여 Word 콘텐츠 컨트롤에 자리 표시자 텍스트를 설정합니다. 사용자 지정 태그를 만드는 방법, 일반 텍스트 컨트롤을

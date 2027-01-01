@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Erstellen Sie ein leeres Word‑Dokument und lernen Sie, wie Sie ein Radar‑Diagramm

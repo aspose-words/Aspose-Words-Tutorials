@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Crea un documento Word vuoto, aggiungi una forma rettangolare e nascondi

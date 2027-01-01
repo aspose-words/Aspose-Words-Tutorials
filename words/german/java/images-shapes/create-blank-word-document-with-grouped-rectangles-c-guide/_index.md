@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Erstelle ein leeres Word‑Dokument und füge in C# ein Rechteck‑Shape hinzu.

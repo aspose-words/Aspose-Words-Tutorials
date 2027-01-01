@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: C# में एक खाली Word दस्तावेज़ बनाएं और समूह आकार (group shape) कैसे डालें,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Aspose.Words を使用して Java で Markdown を Word に素早く変換します。数ステップで Markdown を

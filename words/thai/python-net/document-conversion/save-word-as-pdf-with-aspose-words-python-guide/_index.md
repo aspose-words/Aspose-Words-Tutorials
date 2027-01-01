@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: บันทึกไฟล์ Word เป็น PDF ด้วย Aspose.Words ใน Python. เรียนรู้วิธีแปลง

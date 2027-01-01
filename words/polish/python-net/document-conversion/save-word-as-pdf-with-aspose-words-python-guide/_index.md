@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Zapisz dokument Word jako PDF przy użyciu Aspose.Words w Pythonie. Dowiedz

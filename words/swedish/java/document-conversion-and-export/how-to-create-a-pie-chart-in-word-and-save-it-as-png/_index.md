@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Lär dig hur du skapar ett cirkeldiagram i Word, lägger till dataserier

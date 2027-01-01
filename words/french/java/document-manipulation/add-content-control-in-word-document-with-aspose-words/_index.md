@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Ajoutez un contrôle de contenu dans un document Word à l'aide d'Aspose.Words.

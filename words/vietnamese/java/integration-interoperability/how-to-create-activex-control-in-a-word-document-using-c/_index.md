@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Học cách tạo điều khiển ActiveX, thiết lập kích thước nút và thêm nút

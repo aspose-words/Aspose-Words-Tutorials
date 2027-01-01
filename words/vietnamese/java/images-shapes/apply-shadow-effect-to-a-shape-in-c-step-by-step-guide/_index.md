@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Áp dụng hiệu ứng bóng cho một hình dạng trong C# với Aspose.Words. Tìm

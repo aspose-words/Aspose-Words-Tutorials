@@ -172,5 +172,5 @@ template.save("FinalDocument.pdf", options);
 ## Похожие учебники
 
 - [Aspose Words Java PDF уровни контура закладок](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Создать пустой документ Word в Java с Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Создать пустой документ Word в Java с Aspose Words
 - [Извлечение гиперссылок Word Java – Освоение управления гиперссылками с Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

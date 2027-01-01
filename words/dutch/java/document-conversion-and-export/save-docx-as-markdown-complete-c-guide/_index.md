@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Sla docx snel op als markdown met Aspose.Words. Leer hoe je docx naar

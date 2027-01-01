@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Leer hoe je een platte‑tekst contentcontrol invoegt met Aspose.Words

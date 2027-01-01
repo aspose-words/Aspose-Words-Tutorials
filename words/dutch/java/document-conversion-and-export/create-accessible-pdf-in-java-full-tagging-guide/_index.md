@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Maak een toegankelijke PDF in Java met stapsgewijze code. Leer hoe je

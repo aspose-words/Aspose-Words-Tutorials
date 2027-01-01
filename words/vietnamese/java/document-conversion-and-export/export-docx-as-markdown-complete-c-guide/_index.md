@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Xuất DOCX thành markdown trong C# với mã từng bước. Tìm hiểu cách chuyển

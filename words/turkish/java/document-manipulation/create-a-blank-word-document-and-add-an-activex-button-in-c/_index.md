@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: C# ile boş bir Word belgesi oluşturun ve Aspose.Words kullanarak bir

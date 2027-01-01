@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Crea un documento Word en blanco en C# y aprende a insertar un grupo

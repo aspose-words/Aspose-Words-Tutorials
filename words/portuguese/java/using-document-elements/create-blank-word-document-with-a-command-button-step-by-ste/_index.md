@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Crie um documento Word em branco e insira um botão de comando usando

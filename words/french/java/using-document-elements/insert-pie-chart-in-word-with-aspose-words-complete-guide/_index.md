@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Insérez un diagramme circulaire dans un document Word à l'aide d'Aspose.Words.

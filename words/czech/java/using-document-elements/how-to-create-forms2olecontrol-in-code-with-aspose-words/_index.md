@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Naučte se, jak v kódu vytvořit forms2olecontrol pomocí Aspose.Words DocumentBuilder.

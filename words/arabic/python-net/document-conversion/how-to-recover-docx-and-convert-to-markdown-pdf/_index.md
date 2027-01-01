@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: كيفية استعادة DOCX باستخدام Aspose.Words وتحويل DOCX إلى Markdown وPDF

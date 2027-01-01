@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Como renomear imagens ao converter DOCX para markdown. Aprenda a mudar

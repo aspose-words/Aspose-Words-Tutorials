@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: 了解如何在 Python 中使用 Aspose.Words 将 Office 数学公式导出为 LaTeX。本分步指南将向您展示如何将 Word

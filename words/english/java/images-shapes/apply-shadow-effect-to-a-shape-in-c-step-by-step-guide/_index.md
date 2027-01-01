@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Apply shadow effect to a shape in C# with Aspose.Words. Learn how to

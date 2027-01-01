@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: C# を使用して Word 文書に長方形の図形を作成する方法を学びます。このガイドでは、図形のサイズ設定、位置設定、そして Word での図形のグループ化についても解説しています。

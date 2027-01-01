@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Utwórz pusty dokument Word i dowiedz się, jak wstawić wykres radarowy

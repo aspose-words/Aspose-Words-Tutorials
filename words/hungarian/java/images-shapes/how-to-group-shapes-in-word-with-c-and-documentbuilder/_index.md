@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Tanulja meg, hogyan csoportosíthatja a formákat a Wordben C#-al. Ez az

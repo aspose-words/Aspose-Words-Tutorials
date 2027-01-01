@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Δημιουργήστε προσβάσιμο PDF από αρχείο DOCX γρήγορα. Μάθετε να μετατρέπετε

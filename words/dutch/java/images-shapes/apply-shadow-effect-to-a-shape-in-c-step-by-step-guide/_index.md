@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Pas een schaduweffect toe op een vorm in C# met Aspose.Words. Leer hoe

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 学习如何使用 Aspose.Words 在 C# 中创建 Word 文档，设置占位符文本，添加列表项，并使用 SDT 控件实现丰富的 Word

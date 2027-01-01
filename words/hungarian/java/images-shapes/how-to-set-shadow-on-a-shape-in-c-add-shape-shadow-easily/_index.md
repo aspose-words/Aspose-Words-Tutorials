@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Hogyan állítsunk be gyorsan árnyékot egy alakzatra. Tanulja meg, hogyan

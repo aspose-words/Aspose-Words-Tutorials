@@ -213,5 +213,5 @@ Bu uzantıları keşfetmek, Word belge otomasyonu üzerindeki kontrolünüzü de
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Java ile Word'de dikdörtgen şekil oluşturma – Tam Kılavuz](/words/tr/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Word'de şekle gölge ekleme – Tam Aspose.Words Kılavuzu](/words/tr/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Word'de şekle gölge ekleme – Tam Aspose.Words Kılavuzu
 - [Java ile Word Belgesi Oluşturma – Dikdörtgen Şekil ve Gölge Efekti Ekleme](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

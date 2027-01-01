@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: 使用 Aspose.Words 将 Word 转换为 PDF 并生成可访问的 PDF（PDF/UA‑2）。了解如何在 C# 中导出符合规范的

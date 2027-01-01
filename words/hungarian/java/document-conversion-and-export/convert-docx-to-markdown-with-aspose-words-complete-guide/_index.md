@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Konvertálja gyorsan a docx-et markdownra. Ismerje meg, hogyan menthet

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Aspose.Words를 사용하여 C#에서 도형에 그림자 효과를 적용합니다. 도형에 그림자를 추가하고, 그림자 투명도를 변경하며,

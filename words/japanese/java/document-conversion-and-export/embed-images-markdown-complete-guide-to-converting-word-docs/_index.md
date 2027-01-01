@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Aspose.Words を使用して Word を Markdown に変換する際の画像埋め込み方法を学びましょう。docx を markdown

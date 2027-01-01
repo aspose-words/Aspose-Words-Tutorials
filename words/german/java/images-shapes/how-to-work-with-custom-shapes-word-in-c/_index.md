@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Erfahren Sie, wie Sie benutzerdefinierte Word‑Formen in C# verwenden,

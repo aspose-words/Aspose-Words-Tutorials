@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Cómo firmar rápidamente archivos docx usando C#. Aprende a firmar digitalmente

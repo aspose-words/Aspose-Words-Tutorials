@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Cách thêm bóng trong C# với ví dụ mã đơn giản. Tìm hiểu cách đặt khoảng

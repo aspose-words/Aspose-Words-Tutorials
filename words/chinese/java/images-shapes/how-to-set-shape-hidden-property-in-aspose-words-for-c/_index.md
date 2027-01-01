@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 了解如何在 Aspose.Words for C# 中设置形状的隐藏属性。本指南展示了插入图像并隐藏形状，使其在用户界面或打印输出中永不出现。

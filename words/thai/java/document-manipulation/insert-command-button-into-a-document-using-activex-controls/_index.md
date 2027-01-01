@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: แทรกปุ่มคำสั่งลงในเอกสารด้วย ActiveX. เรียนรู้วิธีเพิ่มปุ่มโต้ตอบ ตั้งข้อความบนปุ่ม

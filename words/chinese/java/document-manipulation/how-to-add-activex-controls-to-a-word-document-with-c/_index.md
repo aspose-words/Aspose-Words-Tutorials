@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: 学习如何在 C# 中添加 ActiveX 控件——插入 ActiveX 控件、添加命令按钮，并将文档保存为 DOCX。交互式 Word 文件的逐步指南。

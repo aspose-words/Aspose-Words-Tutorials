@@ -229,5 +229,5 @@ loadOptions.setEncoding(java.nio.charset.StandardCharsets.ISO_8859_1);
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步说明。
 
 - [Master Markdown Load Options with Aspose.Words for Java](/words/zh/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [convert markdown to docx with Aspose.Words for Java – step‑by‑step guide](/words/zh/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
+- convert markdown to docx with Aspose.Words for Java – step‑by‑step guide
 - [Master Markdown Load Options Aspose Words Java](/words/zh/java/document-operations/master-markdown-load-options-aspose-words-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Ajoutez une ombre à une forme dans Word avec Aspose.Words. Apprenez à

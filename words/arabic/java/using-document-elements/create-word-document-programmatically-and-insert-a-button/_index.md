@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: إنشاء مستند Word برمجيًا وتعلم كيفية حفظ زر مستند Word، وإدراج زر أمر

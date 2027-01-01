@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Create new word document with a plain‑text Structured Document Tag. Learn

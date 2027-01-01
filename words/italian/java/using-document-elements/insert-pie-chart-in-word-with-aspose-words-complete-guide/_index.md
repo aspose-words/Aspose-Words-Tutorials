@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Inserisci un grafico a torta in un documento Word usando Aspose.Words.

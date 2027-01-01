@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: เรียนรู้วิธีใช้ custom shapes ของ Word ใน C# เพื่อแทรกรูปสี่เหลี่ยม,

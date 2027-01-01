@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Cómo agregar controles ActiveX e insertar un gráfico circular en un documento

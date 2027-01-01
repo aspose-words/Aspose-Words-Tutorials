@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Apprenez comment définir la propriété « cachée » d’une forme dans Aspose.Words

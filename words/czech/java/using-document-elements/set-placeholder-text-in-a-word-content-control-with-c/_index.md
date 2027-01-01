@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Nastavte text zástupného místa v ovládacím prvku Word pomocí C#. Naučte

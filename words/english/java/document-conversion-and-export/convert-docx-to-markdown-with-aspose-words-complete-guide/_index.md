@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Discover how to quickly convert DOCX files to Markdown, save Word as Markdown, export equations to LaTeX, and preserve formatting using Aspose.Words.

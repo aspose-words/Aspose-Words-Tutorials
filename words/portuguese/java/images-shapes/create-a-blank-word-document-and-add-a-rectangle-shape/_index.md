@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Crie um documento Word em branco, adicione uma forma retangular e oculte

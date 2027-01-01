@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Установите текст‑заполнитель в элемент управления содержимым Word с помощью

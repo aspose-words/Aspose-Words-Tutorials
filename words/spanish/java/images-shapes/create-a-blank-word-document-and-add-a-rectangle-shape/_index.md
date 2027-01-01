@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Cree un documento Word en blanco, añada una forma rectangular y oculte

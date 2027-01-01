@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Utwórz pusty dokument Word, dodaj kształt prostokąta i ukryj go w Wordzie

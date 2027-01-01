@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Erstellen Sie ein leeres Word‑Dokument in C# und lernen Sie, wie Sie

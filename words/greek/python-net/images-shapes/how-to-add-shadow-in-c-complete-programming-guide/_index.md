@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Πώς να προσθέσετε σκιά σε C# με ένα απλό παράδειγμα κώδικα. Μάθετε πώς

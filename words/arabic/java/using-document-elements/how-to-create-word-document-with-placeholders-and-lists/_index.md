@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: تعلم كيفية إنشاء مستند Word باستخدام C# و Aspose.Words، وضبط نص العنصر

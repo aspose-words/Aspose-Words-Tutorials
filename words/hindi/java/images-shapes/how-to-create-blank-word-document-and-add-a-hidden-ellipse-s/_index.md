@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: C# का उपयोग करके एक छिपी हुई अंडाकार के साथ खाली Word दस्तावेज़ बनाएं।

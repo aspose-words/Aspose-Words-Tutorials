@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Créer un document Word vierge avec C# et apprendre à insérer des contrôles

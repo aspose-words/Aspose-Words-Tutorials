@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: C# ile bir Word içerik denetiminde yer tutucu metin ayarlayın. Özel bir

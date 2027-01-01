@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Créez rapidement un PDF accessible à partir d'un fichier DOCX. Apprenez

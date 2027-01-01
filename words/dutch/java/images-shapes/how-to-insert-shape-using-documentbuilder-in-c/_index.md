@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Vorm invoegen met DocumentBuilder in C# om gegroepeerde vormen te maken

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Odzyskaj uszkodzone pliki DOCX w Pythonie przy użyciu Aspose.Words. Dowiedz

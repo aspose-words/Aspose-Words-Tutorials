@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Inserisci una forma rettangolare in un documento Word con C#. Scopri

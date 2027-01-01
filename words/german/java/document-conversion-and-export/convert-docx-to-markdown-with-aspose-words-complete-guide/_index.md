@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: docx schnell in Markdown konvertieren. Erfahren Sie, wie Sie Word als

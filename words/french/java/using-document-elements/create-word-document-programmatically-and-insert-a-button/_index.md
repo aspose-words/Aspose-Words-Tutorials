@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Créer un document Word de façon programmatique et apprendre comment enregistrer

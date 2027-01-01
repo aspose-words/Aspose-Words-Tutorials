@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: كيفية إضافة عناصر تحكم ActiveX وإدراج مخطط دائري في مستند Word باستخدام

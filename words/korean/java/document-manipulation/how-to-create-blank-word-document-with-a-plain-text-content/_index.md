@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: C#를 사용하여 빈 Word 문서를 만들고 자리 표시자가 있는 일반 텍스트 콘텐츠 컨트롤(SDT)을 삽입하는 방법을 배웁니다.

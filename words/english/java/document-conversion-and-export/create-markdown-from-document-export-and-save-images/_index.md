@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Learn how to convert docx to markdown, export images to a sub‑folder

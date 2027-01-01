@@ -228,5 +228,5 @@ Veel plezier met coderen, en geniet van de productiviteitsboost die AI‑gedreve
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Samenvatten Word-document met Aspose.Words AI – Volledige gids](/words/nl/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [Hoe een Word-document samenvatten met OpenAI in C#](/words/nl/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- Hoe een Word-document samenvatten met OpenAI in C#
 - [Hoe een Word-document samenvatten met AI‑providers in C#](/words/nl/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)

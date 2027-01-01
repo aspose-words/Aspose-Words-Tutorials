@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Impara a firmare i documenti Word con una firma digitale per i file di

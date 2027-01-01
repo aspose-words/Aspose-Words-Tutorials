@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Aspose.Words kullanarak boş bir Word belgesi oluşturmayı, düz metin denetimi

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: สร้างเอกสาร Word เปล่า, เพิ่มรูปสี่เหลี่ยมผืนผ้า, และซ่อนรูปนั้นใน Word

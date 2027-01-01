@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Hozzon létre egy üres Word-dokumentumot, és rejtse el egy ellipszis alakzatot

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: ActiveX denetimi oluşturmayı, düğme boyutunu ayarlamayı ve tam bir C#

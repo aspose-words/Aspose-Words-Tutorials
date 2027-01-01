@@ -256,5 +256,5 @@ public class PdfUaDemo {
 ## संबंधित ट्यूटोरियल
 
 - [Word को PDF में बदलने के लिए चरण-दर-चरण एक्सेसिबल PDF बनाना](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [एक्सेसिबल PDF बनाने के लिए Docx को PDF में निर्यात करने की पूरी गाइड](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- एक्सेसिबल PDF बनाने के लिए Docx को PDF में निर्यात करने की पूरी गाइड
 - [Aspose Java के साथ Word से एक्सेसिबल PDF उत्पन्न करें](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

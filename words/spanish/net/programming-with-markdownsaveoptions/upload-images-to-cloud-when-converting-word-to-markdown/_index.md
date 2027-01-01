@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-01
 description: Sube imágenes a la nube mientras conviertes un documento Word a markdown.

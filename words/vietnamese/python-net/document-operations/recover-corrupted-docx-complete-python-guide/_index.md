@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Khôi phục các tệp DOCX bị hỏng trong Python bằng Aspose.Words. Tìm hiểu

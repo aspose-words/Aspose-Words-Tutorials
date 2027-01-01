@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-01
 description: قم بتحميل الصور إلى السحابة أثناء تحويل مستند Word إلى markdown. تعلم

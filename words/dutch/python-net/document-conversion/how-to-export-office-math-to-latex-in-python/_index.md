@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Leer hoe je Office‑wiskunde naar LaTeX kunt exporteren in Python met

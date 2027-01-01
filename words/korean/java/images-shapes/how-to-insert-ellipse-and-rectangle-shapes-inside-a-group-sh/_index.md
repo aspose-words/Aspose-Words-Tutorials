@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Aspose.Words를 사용하여 Word에 타원을 삽입하고 사각형 모양을 추가하는 방법을 배웁니다. 모양으로 커서를 이동하는

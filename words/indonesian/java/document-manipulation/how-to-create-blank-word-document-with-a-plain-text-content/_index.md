@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Pelajari cara membuat dokumen Word kosong dan menyisipkan kontrol konten

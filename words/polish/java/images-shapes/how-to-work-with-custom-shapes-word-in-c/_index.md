@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Dowiedz się, jak w C# używać niestandardowych kształtów w Wordzie, aby

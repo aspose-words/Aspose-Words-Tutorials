@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: บันทึกไฟล์ docx เป็น markdown อย่างรวดเร็วด้วย Aspose.Words. เรียนรู้วิธีแปลง

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: كيفية إعادة تسمية الصور أثناء تحويل DOCX إلى markdown. تعلّم تغيير أسماء

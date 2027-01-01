@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Hogyan menthetünk DOCX-et TXT formátumba az Aspose.Words segítségével

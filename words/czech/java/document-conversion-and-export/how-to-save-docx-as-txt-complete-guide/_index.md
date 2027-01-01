@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Jak uložit DOCX jako TXT pomocí Aspose.Words – naučte se převádět docx

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: 使用 C# 中的 DocumentBuilder 插入圖形，以在 DOCX 檔案中建立群組圖形。請參考此一步一步的 Aspose.Words

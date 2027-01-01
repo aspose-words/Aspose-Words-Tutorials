@@ -274,4 +274,4 @@ Yukarıdaki adımları izleyerek, Aspose.Words for Java kullanarak **create QR c
 
 - [Barkod Oluşturma ile Word'den PDF Oluşturma – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Aspose Words ile Word'ü PDF Olarak Kaydet – Adım Adım Java Rehberi](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [Java'da Aspose Words ile Boş Word Belgesi Oluşturma](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Java'da Aspose Words ile Boş Word Belgesi Oluşturma

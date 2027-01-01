@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Aspose.Words का उपयोग करके Word दस्तावेज़ में पाई चार्ट डालें। कुछ ही

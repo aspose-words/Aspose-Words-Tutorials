@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Создайте пустой документ Word, добавьте форму‑прямоугольник и скройте

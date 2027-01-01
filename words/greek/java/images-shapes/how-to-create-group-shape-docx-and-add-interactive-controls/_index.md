@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Μάθετε πώς να δημιουργήσετε ομάδα σχημάτων σε docx, να εισάγετε κουμπί

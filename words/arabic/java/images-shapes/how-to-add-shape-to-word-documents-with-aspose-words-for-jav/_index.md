@@ -222,4 +222,4 @@ builder.write("Confidential");
 
 - [إنشاء مستند Word برمجيًا، إضافة وإخفاء شكل في Java باستخدام Aspose.Words](/words/ar/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [كيفية إخفاء شكل في مستند Word باستخدام Java](/words/ar/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [إنشاء مستند Word .docx فارغ وإضافة شكل مستطيل مخفي باستخدام Aspose.Words](/words/ar/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- إنشاء مستند Word .docx فارغ وإضافة شكل مستطيل مخفي باستخدام Aspose.Words

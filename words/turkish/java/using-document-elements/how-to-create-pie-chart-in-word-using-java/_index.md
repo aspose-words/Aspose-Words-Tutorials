@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Java kullanarak Word’de pasta grafiği nasıl oluşturulur. Aspose.Words

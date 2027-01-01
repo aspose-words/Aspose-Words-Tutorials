@@ -318,4 +318,4 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Summarize Word Document with Aspose.Words AI – Full Guide](/words/es/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [How to check grammar and summarize Word document with Aspose.Words AI](/words/es/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [How to summarize Word document with OpenAI in C#](/words/es/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- How to summarize Word document with OpenAI in C#

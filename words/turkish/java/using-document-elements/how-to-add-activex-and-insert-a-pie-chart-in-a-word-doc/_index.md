@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Words kullanarak bir Word belgesine ActiveX denetimleri ekleme

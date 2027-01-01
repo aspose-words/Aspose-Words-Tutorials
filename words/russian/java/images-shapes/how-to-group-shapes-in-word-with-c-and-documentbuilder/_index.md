@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Узнайте, как группировать фигуры в Word с помощью C#. Это руководство

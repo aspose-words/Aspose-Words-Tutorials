@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: C# の DocumentBuilder を使用してシェイプを挿入し、DOCX ファイル内でグループ化されたシェイプを作成します。完全なコード付きのステップバイステップ

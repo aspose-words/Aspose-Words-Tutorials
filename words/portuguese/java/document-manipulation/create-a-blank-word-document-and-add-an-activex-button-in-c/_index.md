@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Crie um documento Word em branco com C# e aprenda a inserir controles

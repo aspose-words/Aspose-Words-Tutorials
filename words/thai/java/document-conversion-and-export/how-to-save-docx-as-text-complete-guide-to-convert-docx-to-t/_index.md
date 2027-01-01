@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: เรียนรู้วิธีบันทึกไฟล์ docx เป็นข้อความธรรมดา, แปลง docx เป็น txt, และส่งออกคณิตศาสตร์เป็น LaTeX.

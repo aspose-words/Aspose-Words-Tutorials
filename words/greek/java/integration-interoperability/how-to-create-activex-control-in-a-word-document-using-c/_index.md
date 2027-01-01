@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Μάθετε πώς να δημιουργήσετε έναν έλεγχο ActiveX, να ορίσετε το μέγεθος

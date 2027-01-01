@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: C#에서 Word를 빠르게 markdown으로 변환하기 – 단계별 코드와 best practices를 통해 equations

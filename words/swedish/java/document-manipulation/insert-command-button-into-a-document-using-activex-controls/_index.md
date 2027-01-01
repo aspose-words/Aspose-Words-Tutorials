@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Infoga en kommandoknapp i ett dokument med ActiveX. Lär dig hur du lägger

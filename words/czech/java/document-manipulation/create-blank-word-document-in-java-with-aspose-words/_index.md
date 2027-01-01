@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Vytvořte prázdný dokument Word pomocí Aspose.Words pro Java – naučte

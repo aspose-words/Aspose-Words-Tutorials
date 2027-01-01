@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Εισάγετε διάγραμμα πίτας σε έγγραφο Word χρησιμοποιώντας το Aspose.Words.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Leer hoe je vormen groepeert in Word met C#. Deze gids laat zien hoe

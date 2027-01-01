@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Utwórz pusty dokument Word i wstaw przycisk polecenia przy użyciu Aspose.Words.

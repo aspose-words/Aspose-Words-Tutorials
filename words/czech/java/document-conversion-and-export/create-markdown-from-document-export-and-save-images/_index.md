@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Naučte se, jak převést docx na markdown, exportovat obrázky do podsložky

@@ -234,5 +234,5 @@ Farklı boyutlar, renkler ve ek şekil tipleriyle denemeler yapmaktan çekinmeyi
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Insert Rectangle Shape in Java – Group and Position Shapes](/words/tr/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
-- [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/tr/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words
 - [Create rectangle shape in a Word document using Java](/words/tr/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)

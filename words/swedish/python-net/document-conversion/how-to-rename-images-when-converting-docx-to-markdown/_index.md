@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Hur du byter namn på bilder när du konverterar DOCX till markdown. Lär

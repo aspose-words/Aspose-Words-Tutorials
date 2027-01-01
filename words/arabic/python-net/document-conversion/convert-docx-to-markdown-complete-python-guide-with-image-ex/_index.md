@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: تحويل ملفات docx إلى markdown باستخدام Python. تعلم استخراج الصور من Word وحفظ

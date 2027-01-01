@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: C#를 사용해 프로그래밍으로 Word 문서를 만들고, 몇 분 안에 콘텐츠 컨트롤을 생성하고 문서 파일 경로를 저장하는 방법을

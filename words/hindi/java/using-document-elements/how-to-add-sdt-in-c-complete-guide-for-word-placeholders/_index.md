@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Aspose.Words के साथ SDT को जल्दी कैसे जोड़ें। शब्द प्लेसहोल्डर बनाना

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-01
 description: Upload afbeeldingen naar de cloud terwijl je een Word‑document naar markdown

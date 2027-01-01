@@ -213,5 +213,5 @@ Ezekkel a kiegészítésekkel kifinomult dokumentumsablonokat, automatizált jel
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy további API‑funkciókat saját projektjeidben is felfedezhess.
 
 - [How to create a blank Word document and group shapes in Java](/words/hu/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/hu/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/hu/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

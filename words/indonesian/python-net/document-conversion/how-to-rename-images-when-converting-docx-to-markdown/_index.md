@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Cara mengganti nama gambar saat mengonversi DOCX ke markdown. Pelajari

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Hoe DOCX te herstellen met Aspose.Words en DOCX te converteren naar Markdown

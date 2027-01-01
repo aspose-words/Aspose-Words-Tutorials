@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: أنشئ ملف PDF قابل للوصول من ملف DOCX بسرعة. تعلّم كيفية تحويل docx إلى

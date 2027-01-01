@@ -316,4 +316,4 @@ A: 将 `options.PreserveNumberedLists = true` 启用。摘要器将在适当的�
 
 - [使用 Aspose.Words AI 概括 Word 文档 – 完整指南](/words/zh/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [如何使用 Aspose.Words AI 检查语法并概括 Word 文档](/words/zh/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [如何在 C# 中使用 OpenAI 概括 Word 文档](/words/zh/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- 如何在 C# 中使用 OpenAI 概括 Word 文档

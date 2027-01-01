@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Aprende cómo guardar docx como texto plano, convertir docx a txt y exportar

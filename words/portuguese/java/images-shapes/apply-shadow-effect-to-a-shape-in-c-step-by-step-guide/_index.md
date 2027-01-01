@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Aplique efeito de sombra a uma forma em C# com Aspose.Words. Aprenda

@@ -210,4 +210,4 @@ Most már egy teljes, futtatható megoldással rendelkezel arra, **how to set sh
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/hu/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Add shadow to shape in Word – Complete Aspose.Words Guide

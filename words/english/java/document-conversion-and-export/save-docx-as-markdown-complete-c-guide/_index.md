@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Save docx as markdown quickly with Aspose.Words. Learn how to convert

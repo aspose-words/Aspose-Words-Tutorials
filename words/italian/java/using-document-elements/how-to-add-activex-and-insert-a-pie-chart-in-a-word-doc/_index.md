@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Come aggiungere controlli ActiveX e inserire un grafico a torta in un

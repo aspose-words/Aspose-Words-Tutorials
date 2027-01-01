@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Crea un documento Word vuoto in C# e impara come inserire una forma di

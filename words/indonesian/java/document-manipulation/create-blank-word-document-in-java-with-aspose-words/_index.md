@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Buat dokumen Word kosong menggunakan Aspose.Words untuk Java – pelajari

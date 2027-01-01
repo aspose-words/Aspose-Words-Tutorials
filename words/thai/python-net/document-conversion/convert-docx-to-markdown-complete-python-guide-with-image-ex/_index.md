@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: แปลงไฟล์ docx เป็น markdown ด้วย Python. เรียนรู้การดึงรูปภาพจาก Word

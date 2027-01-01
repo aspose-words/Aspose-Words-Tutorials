@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Utwórz dokument Word programowo przy użyciu C#. Dowiedz się, jak stworzyć

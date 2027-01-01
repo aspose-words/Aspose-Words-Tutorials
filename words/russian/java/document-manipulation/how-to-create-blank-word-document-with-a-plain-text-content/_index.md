@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Узнайте, как создать пустой документ Word и вставить простой текстовый

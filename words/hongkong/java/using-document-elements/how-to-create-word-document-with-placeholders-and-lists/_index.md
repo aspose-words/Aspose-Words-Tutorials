@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 學習如何在 C# 中使用 Aspose.Words 建立 Word 文件，設定佔位文字、加入清單項目，並使用 SDT 控制項進行豐富的 Word

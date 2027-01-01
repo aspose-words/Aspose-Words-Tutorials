@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: إنشاء مستند Word فارغ وتعلم كيفية إدراج مخطط رادار في ملف Word باستخدام

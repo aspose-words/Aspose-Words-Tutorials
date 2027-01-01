@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Apprenez à insérer un contrôle de contenu texte brut à l'aide d'Aspose.Words

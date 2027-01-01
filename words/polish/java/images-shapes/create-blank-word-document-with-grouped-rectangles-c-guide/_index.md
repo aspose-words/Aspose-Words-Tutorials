@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Utwórz pusty dokument Word i dodaj prostokątny kształt w C#. Dowiedz

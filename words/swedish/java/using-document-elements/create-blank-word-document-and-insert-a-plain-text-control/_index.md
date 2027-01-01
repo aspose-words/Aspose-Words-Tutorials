@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Skapa ett tomt Word‑dokument med C# och ange platshållartext, spara sedan

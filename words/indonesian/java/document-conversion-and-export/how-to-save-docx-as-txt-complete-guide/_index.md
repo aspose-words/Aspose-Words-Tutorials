@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Cara menyimpan DOCX sebagai TXT menggunakan Aspose.Words – pelajari cara

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: C#でステップバイステップのコードを使ってDOCXをMarkdownにエクスポートする。WordをMarkdownに変換する方法、空の段落を保持する方法、そしてドキュメントをMarkdownとして保存する方法を学びましょう。

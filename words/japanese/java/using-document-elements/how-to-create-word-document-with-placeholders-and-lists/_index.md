@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Words を使用して C# で Word 文書を作成し、プレースホルダー テキストを設定し、リスト項目を追加し、SDT コントロールを使用してリッチな

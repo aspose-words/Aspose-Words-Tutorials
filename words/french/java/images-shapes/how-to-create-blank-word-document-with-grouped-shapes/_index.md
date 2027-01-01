@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Apprenez à créer un document Word vierge, insérer une forme rectangle

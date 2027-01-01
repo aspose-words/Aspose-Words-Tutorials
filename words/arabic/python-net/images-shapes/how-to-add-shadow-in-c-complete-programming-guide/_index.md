@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: كيفية إضافة الظل في C# مع مثال شفرة بسيط. تعلم كيفية ضبط مسافة الظل،

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: 如何使用 Aspose.Words 在 Word 文档中添加 ActiveX 控件并插入饼图。拆分切片并在几步内保存为 DOCX。

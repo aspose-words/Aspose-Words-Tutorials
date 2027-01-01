@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Leer hoe je een leeg Word‑document maakt en een platte‑tekst content‑control

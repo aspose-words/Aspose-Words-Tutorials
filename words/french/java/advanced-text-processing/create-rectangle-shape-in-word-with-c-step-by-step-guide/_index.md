@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Apprenez à enregistrer un document Word .NET en créant une forme rectangulaire,

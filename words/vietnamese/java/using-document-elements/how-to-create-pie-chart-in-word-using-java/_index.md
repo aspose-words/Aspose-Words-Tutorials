@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Cách tạo biểu đồ tròn trong Word bằng Java. Hãy làm theo hướng dẫn chi

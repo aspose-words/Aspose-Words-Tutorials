@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: إضافة ظل إلى الشكل في Word باستخدام Aspose.Words. تعلّم كيفية تغيير لون

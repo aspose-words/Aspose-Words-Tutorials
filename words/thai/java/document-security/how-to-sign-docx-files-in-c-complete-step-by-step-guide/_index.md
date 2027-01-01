@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: วิธีเซ็นไฟล์ docx อย่างรวดเร็วด้วย C# เรียนรู้การเซ็นดิจิทัลเอกสาร Word

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: إنشاء PNG من مستند Word بسرعة باستخدام C#. تعلّم كيفية تحويل Word إلى

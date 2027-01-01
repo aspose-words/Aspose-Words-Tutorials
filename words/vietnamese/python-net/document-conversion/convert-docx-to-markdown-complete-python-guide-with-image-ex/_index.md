@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Chuyển đổi docx sang markdown bằng Python. Tìm hiểu cách trích xuất hình

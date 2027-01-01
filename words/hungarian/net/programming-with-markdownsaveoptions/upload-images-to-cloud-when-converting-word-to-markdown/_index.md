@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-01
 description: Tölts fel képeket a felhőbe, miközben egy Word dokumentumot markdown

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: C#で空白のWord文書を作成し、長方形の図形を追加します。Aspose.Words を使用して、図形の挿入方法と図形のグループ化方法を学びましょう。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: สรุปเอกสาร Word ด้วย OpenAI ใน C# เรียนรู้วิธีโหลดเอกสารขนาดใหญ่ สร้างสรุป

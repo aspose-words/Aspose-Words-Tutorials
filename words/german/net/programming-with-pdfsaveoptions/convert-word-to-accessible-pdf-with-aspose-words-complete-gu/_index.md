@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Word in ein barrierefreies PDF mit Aspose.Words in C# konvertieren. Erfahren

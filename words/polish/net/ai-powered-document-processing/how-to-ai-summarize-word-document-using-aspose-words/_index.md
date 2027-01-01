@@ -230,5 +230,5 @@ Miłego kodowania i ciesz się zwiększoną produktywnością, jaką przynosi po
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Summarize Word Document with Aspose.Words AI – Full Guide](/words/pl/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [How to summarize Word document with OpenAI in C#](/words/pl/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- How to summarize Word document with OpenAI in C#
 - [How to summarize Word document with AI providers in C#](/words/pl/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)

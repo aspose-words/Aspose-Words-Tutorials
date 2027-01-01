@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Erfahren Sie, wie Sie ein Gruppierungs‑Shape in einer DOCX-Datei erstellen,

@@ -160,5 +160,5 @@ A: Giấy phép tạm thời đủ cho việc đánh giá, nhưng cần một gi
 ## Hướng dẫn liên quan
 
 - [Aspose Words Java: Mức độ đề mục bookmark PDF](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Tạo tài liệu Word trống trong Java với Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Tạo tài liệu Word trống trong Java với Aspose Words
 - [trích xuất siêu liên kết word java – Quản lý siêu liên kết với Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

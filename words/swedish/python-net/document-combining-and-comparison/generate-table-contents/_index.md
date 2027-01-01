@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Skapa en läsvänlig innehållsförteckning med Aspose.Words för Python. Lär dig att generera, anpassa och uppdatera dokumentstrukturen sömlöst."
 "linktitle": "Skapa en omfattande innehållsförteckning för Word-dokument"
 "second_title": "Aspose.Words Python-dokumenthanterings-API"

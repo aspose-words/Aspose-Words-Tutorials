@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Naučte se, jak uložit docx jako prostý text, převést docx na txt a exportovat

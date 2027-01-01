@@ -315,4 +315,4 @@ dotnet run
 
 - [تلخيص مستند Word باستخدام Aspose.Words AI – الدليل الكامل](/words/ar/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [كيفية فحص القواعد وتلخيص مستند Word باستخدام Aspose.Words AI](/words/ar/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [كيفية تلخيص مستند Word باستخدام OpenAI في C#](/words/ar/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- كيفية تلخيص مستند Word باستخدام OpenAI في C#

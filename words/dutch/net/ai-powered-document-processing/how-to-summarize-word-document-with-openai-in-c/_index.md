@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Samenvatten van een Word‑document met OpenAI in C#. Leer hoe je een groot

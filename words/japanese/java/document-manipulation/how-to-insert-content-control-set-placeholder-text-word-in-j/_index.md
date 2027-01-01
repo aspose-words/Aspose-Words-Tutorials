@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Aspose.Words を使用して Java でコンテンツコントロールを挿入し、プレースホルダー文字列を設定する方法。Word 文書に編集可能なタグを追加するステップバイステップガイドをご覧ください。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: 如何使用 Aspose.Words 快速加入 SDT。學習在 .docx 檔案中建立 Word 佔位符並插入純文字控制項。

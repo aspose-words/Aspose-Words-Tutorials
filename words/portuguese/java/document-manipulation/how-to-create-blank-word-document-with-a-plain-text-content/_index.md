@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Aprenda a criar um documento Word em branco e inserir um controle de

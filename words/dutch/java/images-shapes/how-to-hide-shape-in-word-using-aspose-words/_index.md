@@ -282,4 +282,4 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Maak een Word‑document programmatisch, voeg een vorm toe en verberg deze in Java met Aspose.Words](/words/nl/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Hoe een vorm te verbergen in een Word‑document met Java](/words/nl/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Maak een leeg .docx Word‑document en voeg een verborgen rechthoekige vorm toe met Aspose.Words](/words/nl/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- Maak een leeg .docx Word‑document en voeg een verborgen rechthoekige vorm toe met Aspose.Words

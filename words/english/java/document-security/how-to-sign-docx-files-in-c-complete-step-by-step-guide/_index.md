@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: How to sign docx quickly using C#. Learn to digitally sign word document

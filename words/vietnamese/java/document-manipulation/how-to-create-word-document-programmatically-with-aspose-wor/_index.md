@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Tìm hiểu cách tạo tài liệu Word bằng lập trình, thêm một điều khiển nội

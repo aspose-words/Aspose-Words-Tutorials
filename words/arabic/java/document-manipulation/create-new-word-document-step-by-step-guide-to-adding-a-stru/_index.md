@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: إنشاء مستند Word جديد مع علامة مستند منسق نصية عادية. تعلّم كيفية إنشاء

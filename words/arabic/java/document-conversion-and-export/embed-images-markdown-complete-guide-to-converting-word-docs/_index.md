@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: تعلم كيفية تضمين الصور في Markdown عند تحويل Word إلى Markdown باستخدام

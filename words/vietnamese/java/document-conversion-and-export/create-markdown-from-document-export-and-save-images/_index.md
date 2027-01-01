@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Tìm hiểu cách chuyển đổi docx sang markdown, xuất hình ảnh ra một sub‑folder

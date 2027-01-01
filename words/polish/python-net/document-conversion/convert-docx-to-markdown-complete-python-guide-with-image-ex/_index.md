@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Konwertuj pliki docx na markdown przy użyciu Pythona. Dowiedz się, jak

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Infoga rektangelform i ett Word‑dokument med C#. Lär dig hur du grupperar

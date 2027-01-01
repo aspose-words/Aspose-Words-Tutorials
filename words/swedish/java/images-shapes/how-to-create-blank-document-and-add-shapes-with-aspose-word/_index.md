@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Skapa ett tomt dokument och infoga en rektangel, en ellips och gruppera

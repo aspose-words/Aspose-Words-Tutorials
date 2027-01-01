@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Vytvořte PDF dokument v C# a naučte se, jak přidat obdélníkový tvar,

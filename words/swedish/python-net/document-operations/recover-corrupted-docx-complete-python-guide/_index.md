@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Återställ korrupta DOCX‑filer i Python med Aspose.Words. Lär dig hur

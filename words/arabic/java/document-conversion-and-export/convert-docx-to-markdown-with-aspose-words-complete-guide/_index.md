@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: تحويل docx إلى markdown بسرعة. تعلّم كيفية حفظ Word كـ markdown، وتصدير

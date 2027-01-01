@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: 使用 C# 在 Word 文件中插入矩形形狀。了解如何在 Word 中對形狀進行分組、將文件另存為 docx，並使用 DocumentBuilder

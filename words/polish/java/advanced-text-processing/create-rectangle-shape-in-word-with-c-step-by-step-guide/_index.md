@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Dowiedz się, jak zapisać dokument Word w .NET, tworząc kształt prostokąta,

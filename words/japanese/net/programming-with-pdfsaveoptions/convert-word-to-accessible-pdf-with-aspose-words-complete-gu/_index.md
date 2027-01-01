@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Aspose.Words を使用して C# で Word をアクセシブルな PDF に変換します。PDF/UA 準拠、C# による PDF

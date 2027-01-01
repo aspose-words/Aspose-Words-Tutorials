@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Créez un document PDF en C# et apprenez comment ajouter une forme rectangulaire,

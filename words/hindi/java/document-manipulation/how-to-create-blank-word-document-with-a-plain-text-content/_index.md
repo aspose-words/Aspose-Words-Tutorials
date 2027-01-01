@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: सी# का उपयोग करके एक खाली Word दस्तावेज़ बनाना और प्लेसहोल्डर के साथ

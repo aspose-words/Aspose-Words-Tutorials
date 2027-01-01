@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Konvertieren Sie Word in PDF und erstellen Sie ein barrierefreies PDF

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: C#에서 docx를 markdown으로 빠르게 변환하고, docx에서 이미지를 내보내는 방법과 Word를 markdown으로

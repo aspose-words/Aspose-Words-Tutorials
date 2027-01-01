@@ -209,5 +209,5 @@ public class GroupShapeDemo {
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを探求したりするのに役立ちます。
 
 - [Javaで空白のWord文書を作成し、シェイプをグループ化する方法](/words/ja/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Aspose.Words を使用して Word 文書のグループシェイプ内に楕円形と矩形シェイプを作成・挿入する方法](/words/ja/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- Aspose.Words を使用して Word 文書のグループシェイプ内に楕円形と矩形シェイプを作成・挿入する方法
 - [Javaで Aspose.Words を使い、プログラムで Word 文書を作成しシェイプを追加・非表示にする方法](/words/ja/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

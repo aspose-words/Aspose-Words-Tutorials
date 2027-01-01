@@ -215,5 +215,5 @@ Ezeknek a kiterjesztéseknek a felfedezése elmélyíti a Word dokumentum automa
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Téglalap alakzat létrehozása Wordben Java‑val – Teljes útmutató](/words/hu/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Árnyék hozzáadása alakzathoz Wordben – Teljes Aspose.Words útmutató](/words/hu/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Árnyék hozzáadása alakzathoz Wordben – Teljes Aspose.Words útmutató
 - [Word dokumentum létrehozása Java‑val – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

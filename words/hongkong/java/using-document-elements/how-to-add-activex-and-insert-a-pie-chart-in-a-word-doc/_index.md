@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: 如何使用 Aspose.Words 在 Word 文件中加入 ActiveX 控制項並插入圓餅圖。將切片突出顯示並以 DOCX 格式儲存，簡單幾步完成。

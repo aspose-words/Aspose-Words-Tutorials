@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Создайте пустой документ Word и добавьте прямоугольную форму в C#. Узнайте,

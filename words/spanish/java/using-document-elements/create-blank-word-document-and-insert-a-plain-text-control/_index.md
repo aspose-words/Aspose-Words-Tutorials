@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Crear un documento Word en blanco usando C# y establecer texto de marcador

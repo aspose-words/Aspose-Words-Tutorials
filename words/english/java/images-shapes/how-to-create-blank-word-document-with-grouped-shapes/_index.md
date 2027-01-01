@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Learn how to create blank Word document, insert rectangle shape and group

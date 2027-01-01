@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Aprende a exportar matemáticas de Office a LaTeX en Python con Aspose.Words.

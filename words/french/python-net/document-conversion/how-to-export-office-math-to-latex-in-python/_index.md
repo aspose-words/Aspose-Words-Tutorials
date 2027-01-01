@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Apprenez à exporter les formules Office Math en LaTeX avec Python et

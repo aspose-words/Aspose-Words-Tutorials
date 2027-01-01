@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: 空白のWord文書を作成し、DocumentBuilderを使用してWordファイルにレーダーチャートを挿入する方法をステップバイステップで学びましょう。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Lưu Word thành PDF bằng Aspose.Words trong Python. Tìm hiểu cách chuyển

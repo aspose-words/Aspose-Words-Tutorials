@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Leer hoe je een Word-document .NET opslaat door een rechthoekvorm te

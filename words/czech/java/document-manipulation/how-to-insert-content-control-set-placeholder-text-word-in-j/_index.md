@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Jak vložit ovládací prvek obsahu a nastavit zástupný text ve Wordu v

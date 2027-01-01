@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: كيفية حفظ ملف DOCX كملف TXT باستخدام Aspose.Words – تعلم كيفية تحويل

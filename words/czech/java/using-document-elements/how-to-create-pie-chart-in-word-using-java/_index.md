@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Jak vytvořit koláčový graf ve Wordu pomocí Javy. Postupujte podle tohoto

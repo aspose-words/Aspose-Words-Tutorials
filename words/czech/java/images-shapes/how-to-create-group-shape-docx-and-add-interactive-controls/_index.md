@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Naučte se, jak vytvořit skupinový tvar v docx, vložit ActiveX příkazové

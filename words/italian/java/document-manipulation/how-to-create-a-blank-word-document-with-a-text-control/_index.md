@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Scopri come creare un documento Word vuoto, aggiungere un controllo di

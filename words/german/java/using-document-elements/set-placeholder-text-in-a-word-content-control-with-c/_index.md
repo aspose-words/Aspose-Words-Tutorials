@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Platzhaltertext in einem Word‑Inhaltssteuerelement mit C# festlegen.

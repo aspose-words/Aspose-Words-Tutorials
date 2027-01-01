@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Pelajari cara menyisipkan gambar markdown saat mengonversi Word ke Markdown

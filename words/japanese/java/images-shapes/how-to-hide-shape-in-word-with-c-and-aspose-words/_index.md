@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: C# を使用して Word で図形を非表示にする方法を学びます。このガイドでは、長方形の図形を挿入する方法と、Aspose.Words を使って図形を

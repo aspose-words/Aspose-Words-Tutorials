@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Jak rychle podepsat docx pomocí C#. Naučte se digitálně podepsat Word

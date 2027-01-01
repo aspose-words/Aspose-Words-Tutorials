@@ -316,5 +316,5 @@ namespace SummaryReportDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [Create markdown from word – Complete C# Guide](/words/zh/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- Create markdown from word – Complete C# Guide
 - [Create a Word Document with Table Using Aspose.Words](/words/zh/net/add-content-using-document-builder/build-table/)

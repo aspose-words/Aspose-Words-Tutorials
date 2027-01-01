@@ -261,6 +261,6 @@ Sentiti libero di sperimentare con il codice, adattare i titoli e integrare la s
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea un documento Word vuoto e inserisci un controllo di contenuto di testo semplice con Aspose.Words per .NET (C#)](/words/it/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [Come inserire un controllo di contenuto di testo semplice in un documento Word usando l'API Aspose.Words per .NET (C#)](/words/it/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
+- Crea un documento Word vuoto e inserisci un controllo di contenuto di testo semplice con Aspose.Words per .NET (C#)
+- Come inserire un controllo di contenuto di testo semplice in un documento Word usando l'API Aspose.Words per .NET (C#)
 - [Come aggiungere un controllo di contenuto e creare un documento Word con Aspose – Completo](/words/it/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

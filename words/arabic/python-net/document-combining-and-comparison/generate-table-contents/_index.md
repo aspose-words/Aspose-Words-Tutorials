@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "أنشئ جدول محتويات سهل القراءة باستخدام Aspose.Words للغة بايثون. تعلم كيفية إنشاء بنية مستندك وتخصيصها وتحديثها بسلاسة."
 "linktitle": "إنشاء جدول محتويات شامل لمستندات Word"
 "second_title": "Aspose.Words Python Document Management API"

@@ -177,5 +177,5 @@ anotherShape.setHidden(true);
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Создать прямоугольную форму в Word с Java – Полное руководство](/words/ru/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Добавить тень к фигуре в Word – Полное руководство Aspose.Words](/words/ru/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Добавить тень к фигуре в Word – Полное руководство Aspose.Words
 - [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)

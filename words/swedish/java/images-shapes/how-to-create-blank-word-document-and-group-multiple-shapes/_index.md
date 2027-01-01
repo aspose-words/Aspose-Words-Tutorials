@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Skapa ett tomt Word‑dokument i C# och lär dig hur du infogar en gruppform,

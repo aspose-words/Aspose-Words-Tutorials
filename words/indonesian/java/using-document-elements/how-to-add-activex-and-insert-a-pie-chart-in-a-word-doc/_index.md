@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Cara menambahkan kontrol ActiveX dan menyisipkan diagram lingkaran dalam

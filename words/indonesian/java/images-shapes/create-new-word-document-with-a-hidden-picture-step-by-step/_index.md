@@ -175,5 +175,5 @@ Silakan bereksperimen dengan berbagai ukuran gambar, posisi, dan pengaturan visi
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create rectangle shape in Word with Java – Full Guide](/words/id/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/id/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Add shadow to shape in Word – Complete Aspose.Words Guide
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)

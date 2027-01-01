@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Dowiedz się, jak wstawić elipsę i jak dodać kształt prostokąta w programie

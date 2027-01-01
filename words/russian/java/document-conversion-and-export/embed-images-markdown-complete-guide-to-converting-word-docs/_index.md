@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Узнайте, как вставлять изображения markdown при конвертации Word в Markdown

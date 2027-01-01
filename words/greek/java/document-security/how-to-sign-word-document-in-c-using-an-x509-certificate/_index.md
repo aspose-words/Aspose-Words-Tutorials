@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Μάθετε πώς να υπογράψετε ένα έγγραφο Word με ψηφιακή υπογραφή για αρχεία

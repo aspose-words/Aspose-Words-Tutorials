@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Tìm hiểu cách đặt thuộc tính ẩn cho hình dạng trong Aspose.Words cho

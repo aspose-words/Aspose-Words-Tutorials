@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Přidejte stín k tvaru ve Wordu pomocí Aspose.Words. Naučte se, jak změnit

@@ -175,5 +175,5 @@ Hãy thoải mái thử nghiệm với các kích thước, vị trí và cài �
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create rectangle shape in Word with Java – Full Guide](/words/vi/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/vi/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Add shadow to shape in Word – Complete Aspose.Words Guide
 - [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Добавьте тень к фигуре в Word с помощью Aspose.Words. Узнайте, как изменить

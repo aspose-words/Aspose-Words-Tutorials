@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: 在 C# 中快速创建 markdown 从 Word – 学习如何将 docx 转换为 markdown，包括公式，提供逐步代码和最佳实践。

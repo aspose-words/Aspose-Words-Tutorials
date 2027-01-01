@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: 学习如何使用 C# 中的 Aspose.Words 编程创建 Word 文档，添加内容控件，并将文档保存为 docx。

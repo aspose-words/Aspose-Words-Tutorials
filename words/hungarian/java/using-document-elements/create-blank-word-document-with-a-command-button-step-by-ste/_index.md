@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Hozzon létre üres Word-dokumentumot, és szúrjon be parancsgombot az Aspose.Words

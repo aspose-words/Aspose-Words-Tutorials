@@ -220,4 +220,4 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Utwórz dokument Word programowo, dodaj i ukryj kształt w Javie przy użyciu Aspose.Words](/words/pl/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Jak ukryć kształt w dokumencie Word przy użyciu Javy](/words/pl/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Utwórz pusty dokument .docx Word i dodaj ukryty prostokątny kształt przy użyciu Aspose.Words](/words/pl/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- Utwórz pusty dokument .docx Word i dodaj ukryty prostokątny kształt przy użyciu Aspose.Words

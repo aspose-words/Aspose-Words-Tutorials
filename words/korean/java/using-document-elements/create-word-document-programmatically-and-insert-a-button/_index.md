@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: 프로그래밍 방식으로 워드 문서를 생성하고 DocumentBuilder를 사용하여 워드 문서 저장 버튼, 명령 버튼 삽입 및

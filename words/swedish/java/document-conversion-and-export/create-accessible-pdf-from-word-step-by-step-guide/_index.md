@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Skapa tillgänglig PDF från en DOCX‑fil – konvertera Word till PDF, spara

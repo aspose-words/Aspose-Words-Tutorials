@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Parancsgomb beszúrása egy dokumentumba ActiveX-szel. Tanulja meg, hogyan

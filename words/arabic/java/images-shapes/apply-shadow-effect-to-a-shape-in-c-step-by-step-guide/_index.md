@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: تطبيق تأثير الظل على شكل في C# باستخدام Aspose.Words. تعلّم كيفية إضافة

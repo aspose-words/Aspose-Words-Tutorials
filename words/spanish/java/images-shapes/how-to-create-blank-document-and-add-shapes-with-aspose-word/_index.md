@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Crear un documento en blanco e insertar una forma rectangular, una elipse

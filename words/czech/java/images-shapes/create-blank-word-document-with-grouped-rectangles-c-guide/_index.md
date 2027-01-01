@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Vytvořte prázdný dokument Word a přidejte obdélníkový tvar v C#. Naučte

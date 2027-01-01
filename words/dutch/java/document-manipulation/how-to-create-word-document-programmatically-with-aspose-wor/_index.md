@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Leer hoe je een Word‑document via code maakt, een contentcontrol toevoegt

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Apprenez à créer un document Word vierge et à insérer un contrôle de

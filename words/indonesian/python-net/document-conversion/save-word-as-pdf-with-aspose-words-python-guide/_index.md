@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Simpan Word sebagai PDF menggunakan Aspose.Words di Python. Pelajari

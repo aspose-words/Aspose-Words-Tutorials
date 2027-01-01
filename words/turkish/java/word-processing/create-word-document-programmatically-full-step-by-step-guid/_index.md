@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: C# ile programlı olarak Word belgesi oluşturun. İçerik denetimi oluşturmayı

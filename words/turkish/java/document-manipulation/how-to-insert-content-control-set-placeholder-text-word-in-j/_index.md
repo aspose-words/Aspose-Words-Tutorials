@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Aspose.Words kullanarak Java'da içerik denetimi ekleme ve yer tutucu

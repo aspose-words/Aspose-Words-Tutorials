@@ -272,5 +272,5 @@ A: Да, Aspose.Words сохраняет шрифты, таблицы, коло�
 ## Связанные руководства
 
 - [Создать доступный PDF: пошаговое руководство по конвертации Word в](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Экспорт Docx в PDF: полное руководство по созданию доступного PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Экспорт Docx в PDF: полное руководство по созданию доступного PDF
 - [Создать доступный PDF из Word с помощью Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

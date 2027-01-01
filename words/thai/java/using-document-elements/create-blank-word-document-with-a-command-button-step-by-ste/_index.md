@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: สร้างเอกสาร Word เปล่าและแทรกปุ่มคำสั่งโดยใช้ Aspose.Words เรียนรู้การตั้งขนาดปุ่มและเพิ่มปุ่มที่คลิกได้ใน

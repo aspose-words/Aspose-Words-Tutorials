@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: C# में Aspose.Words के साथ किसी आकार पर छाया प्रभाव लागू करें। सीखें

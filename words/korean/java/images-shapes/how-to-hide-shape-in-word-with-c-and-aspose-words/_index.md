@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: C#를 사용하여 Word에서 도형을 숨기는 방법을 배웁니다. 이 가이드는 또한 사각형 도형을 삽입하고 Aspose.Words를

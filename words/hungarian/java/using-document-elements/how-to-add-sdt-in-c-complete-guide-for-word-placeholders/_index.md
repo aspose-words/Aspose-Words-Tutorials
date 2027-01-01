@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Hogyan adjon hozzá gyorsan SDT-t az Aspose.Words segítségével. Tanulja

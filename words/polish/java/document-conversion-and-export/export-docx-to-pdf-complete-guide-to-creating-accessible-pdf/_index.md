@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: Eksportuj DOCX do PDF natychmiast i dowiedz się, jak tworzyć dostępne

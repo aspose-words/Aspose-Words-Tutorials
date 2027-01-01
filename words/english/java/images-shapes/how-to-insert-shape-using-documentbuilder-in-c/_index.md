@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Insert shape using DocumentBuilder in C# to create grouped shapes in

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: تعلم كيفية حفظ مستند Word .NET بإنشاء شكل مستطيل، إضافة تأثير الظل، وتصدير

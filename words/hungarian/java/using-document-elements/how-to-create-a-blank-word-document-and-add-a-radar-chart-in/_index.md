@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Hozzon létre üres Word-dokumentumot, és tanulja meg, hogyan illesszen

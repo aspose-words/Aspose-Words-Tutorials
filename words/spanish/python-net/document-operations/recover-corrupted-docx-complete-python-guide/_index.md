@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Recupera archivos DOCX corruptos en Python usando Aspose.Words. Aprende

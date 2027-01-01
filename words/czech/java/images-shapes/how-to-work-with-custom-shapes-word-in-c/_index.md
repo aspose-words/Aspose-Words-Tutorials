@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Naučte se, jak v C# použít vlastní tvary ve Wordu k vložení obdélníkového

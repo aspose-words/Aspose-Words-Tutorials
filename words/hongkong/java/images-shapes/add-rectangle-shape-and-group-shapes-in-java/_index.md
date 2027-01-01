@@ -231,5 +231,5 @@ public class ShapeDemo {
 以下教學與本指南緊密相關，能進一步深化您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索替代實作方式。
 
 - [在 Java 中插入矩形形狀 – 分組與定位形狀](/words/zh-hant/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
-- [使用 Aspose.Words 在 Word 文件的群組形狀中建立並插入橢圓與矩形](/words/zh-hant/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- 使用 Aspose.Words 在 Word 文件的群組形狀中建立並插入橢圓與矩形
 - [使用 Java 在 Word 文件中建立矩形形狀](/words/zh-hant/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)

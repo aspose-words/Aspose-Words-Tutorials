@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Criar um novo documento Word com uma Tag de Documento Estruturado em

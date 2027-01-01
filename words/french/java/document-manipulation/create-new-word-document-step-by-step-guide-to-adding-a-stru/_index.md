@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Créez un nouveau document Word avec une balise de document structuré

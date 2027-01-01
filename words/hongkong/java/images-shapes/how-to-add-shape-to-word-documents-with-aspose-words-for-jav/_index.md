@@ -218,4 +218,4 @@ builder.write("Confidential");
 
 - [以程式方式建立 Word 文件，於 Java 中使用 Aspose.Words 新增與隱藏 shape](/words/zh-hant/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [如何在 Word 文件中使用 Java 隱藏 shape](/words/zh-hant/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [建立空白 .docx Word 文件，並使用 Aspose.Words 新增隱藏的矩形 shape](/words/zh-hant/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- 建立空白 .docx Word 文件，並使用 Aspose.Words 新增隱藏的矩形 shape

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Chuyển đổi Word sang PDF và tạo PDF có khả năng truy cập (PDF/UA‑2) bằng

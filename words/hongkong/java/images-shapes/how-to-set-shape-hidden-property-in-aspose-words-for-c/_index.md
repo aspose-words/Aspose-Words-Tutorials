@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 學習如何在 Aspose.Words for C# 中設定形狀的隱藏屬性。本指南示範插入圖片並隱藏形狀，使其在使用者介面或列印輸出中永不顯示。

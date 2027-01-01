@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Buat PDF yang dapat diakses di Java dengan kode langkah demi langkah.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Συνοψίστε ένα έγγραφο Word χρησιμοποιώντας το OpenAI σε C#. Μάθετε πώς

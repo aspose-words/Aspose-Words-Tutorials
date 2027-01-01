@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Apprenez à signer un document Word avec une signature numérique pour

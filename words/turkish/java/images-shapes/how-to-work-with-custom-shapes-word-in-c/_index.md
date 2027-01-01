@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: C#'ta Word'te özel şekilleri kullanarak dikdörtgen şekli eklemeyi, birden

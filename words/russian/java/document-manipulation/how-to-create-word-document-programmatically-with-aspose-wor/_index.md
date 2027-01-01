@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Узнайте, как программно создавать документ Word, добавлять элемент управления

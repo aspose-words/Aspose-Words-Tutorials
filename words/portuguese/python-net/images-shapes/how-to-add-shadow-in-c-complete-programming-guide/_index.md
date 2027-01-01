@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Como adicionar sombra em C# com um exemplo de código simples. Aprenda

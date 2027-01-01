@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: แปลงไฟล์ Word เป็น PDF ที่เข้าถึงได้โดยใช้ Aspose.Words ใน C# เรียนรู้การปฏิบัติตามมาตรฐาน

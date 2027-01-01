@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Vložte koláčový graf do dokumentu Word pomocí Aspose.Words. Naučte se,

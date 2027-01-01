@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Créez un document Word vierge, ajoutez une forme rectangle et masquez

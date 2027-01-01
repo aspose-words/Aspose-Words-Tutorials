@@ -228,5 +228,5 @@ AI summarization quickly condenses Word files into concise overviews, helping re
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات المعروضة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [تلخيص مستند Word باستخدام Aspose.Words AI – الدليل الكامل](/words/ar/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [كيفية تلخيص مستند Word باستخدام OpenAI في C#](/words/ar/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- كيفية تلخيص مستند Word باستخدام OpenAI في C#
 - [كيفية تلخيص مستند Word باستخدام مزودي الذكاء الاصطناعي في C#](/words/ar/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)

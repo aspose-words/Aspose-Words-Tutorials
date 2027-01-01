@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Buat dokumen Word kosong dengan C# dan pelajari cara menyisipkan bentuk

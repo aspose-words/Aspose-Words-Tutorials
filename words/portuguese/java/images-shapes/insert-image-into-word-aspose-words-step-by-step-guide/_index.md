@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Inserir imagem no Word usando Aspose.Words e aprender como ocultar a

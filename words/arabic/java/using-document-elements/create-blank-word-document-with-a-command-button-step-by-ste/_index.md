@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: إنشاء مستند Word فارغ وإدراج زر أمر باستخدام Aspose.Words. تعلم كيفية

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Как создать круговую диаграмму в Word с помощью Java. Следуйте этому

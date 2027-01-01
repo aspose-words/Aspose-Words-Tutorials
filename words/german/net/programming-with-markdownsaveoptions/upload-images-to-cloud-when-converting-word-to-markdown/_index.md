@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-01
 description: Bilder in die Cloud hochladen, während ein Word‑Dokument in Markdown

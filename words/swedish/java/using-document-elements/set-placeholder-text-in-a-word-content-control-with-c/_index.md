@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Ställ in platshållartext i en Word‑innehållskontroll med C#. Lär dig

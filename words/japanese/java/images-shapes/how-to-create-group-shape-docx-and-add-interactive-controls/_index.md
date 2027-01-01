@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: グループシェイプのdocxを作成し、ActiveXコマンドボタンを挿入し、MarkdownをWord文書に読み込む方法を、完全なC#サンプルと共に学びましょう。

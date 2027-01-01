@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Maak een leeg Word‑document in C# en leer hoe je een groepsvorm invoegt,

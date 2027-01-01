@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: 使用 C# 快速将 Word 转换为 PNG。了解如何将 Word 转换为 PNG、导出 PNG 页面，以及使用 Aspose.Words

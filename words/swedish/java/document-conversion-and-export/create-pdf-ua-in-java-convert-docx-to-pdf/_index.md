@@ -270,5 +270,5 @@ A: Ja, Aspose.Words bevarar typsnitt, tabeller, sidhuvuden/sidfötter och anpass
 ## Relaterade handledningar
 
 - [Skapa tillgänglig PDF steg‑för‑steg guide för att konvertera Word till](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Exportera Docx till PDF komplett guide för att skapa tillgänglig PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Exportera Docx till PDF komplett guide för att skapa tillgänglig PDF
 - [Generera tillgänglig PDF från Word med Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

@@ -259,6 +259,6 @@ Silakan bereksperimen dengan kode, sesuaikan judul, dan integrasikan solusi ke d
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat dokumen Word kosong dan sisipkan kontrol konten teks biasa dengan Aspose.Words untuk .NET (C#)](/words/id/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [Cara menyisipkan kontrol konten teks biasa dalam dokumen Word menggunakan API Aspose.Words untuk .NET (C#)](/words/id/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
+- Buat dokumen Word kosong dan sisipkan kontrol konten teks biasa dengan Aspose.Words untuk .NET (C#)
+- Cara menyisipkan kontrol konten teks biasa dalam dokumen Word menggunakan API Aspose.Words untuk .NET (C#)
 - [Cara Menambahkan Kontrol Konten dan Membuat Dokumen Word dengan Aspose – Lengkap](/words/id/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

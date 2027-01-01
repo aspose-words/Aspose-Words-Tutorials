@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: C# में कस्टम शेप्स वर्ड का उपयोग करके आयताकार आकार डालना, कई आकारों को

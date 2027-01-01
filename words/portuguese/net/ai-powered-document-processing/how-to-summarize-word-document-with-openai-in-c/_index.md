@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Resuma um documento Word usando OpenAI em C#. Aprenda a carregar um documento

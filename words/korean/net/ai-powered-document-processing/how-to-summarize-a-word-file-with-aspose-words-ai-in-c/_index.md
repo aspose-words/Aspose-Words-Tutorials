@@ -317,4 +317,4 @@ A: `options.PreserveNumberedLists = true`를 활성화하면 요약기가 의미
 
 - [Aspose.Words AI로 Word 문서 요약 – 전체 가이드](/words/ko/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [Aspose.Words AI로 문법 검사 및 Word 문서 요약하기](/words/ko/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [OpenAI를 사용해 C#에서 Word 문서 요약하기](/words/ko/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- OpenAI를 사용해 C#에서 Word 문서 요약하기

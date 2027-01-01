@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Hur man lägger till ActiveX‑kontroller och infogar ett cirkeldiagram

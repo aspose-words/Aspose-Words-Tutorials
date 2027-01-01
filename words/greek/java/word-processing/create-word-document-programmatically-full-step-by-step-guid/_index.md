@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Δημιουργήστε έγγραφο Word προγραμματιστικά χρησιμοποιώντας C#. Μάθετε

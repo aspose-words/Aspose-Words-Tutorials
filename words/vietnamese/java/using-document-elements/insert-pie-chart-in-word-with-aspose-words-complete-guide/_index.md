@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Chèn biểu đồ tròn vào tài liệu Word bằng Aspose.Words. Tìm hiểu cách

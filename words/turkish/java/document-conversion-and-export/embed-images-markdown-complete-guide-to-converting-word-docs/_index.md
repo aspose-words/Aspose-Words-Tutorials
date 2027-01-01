@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Aspose.Words ile Word'den Markdown'a dönüştürürken markdown'da resim

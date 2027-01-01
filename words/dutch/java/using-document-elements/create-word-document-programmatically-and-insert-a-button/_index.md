@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Maak een Word-document programmatisch aan en leer hoe je de knop ‘Word-document

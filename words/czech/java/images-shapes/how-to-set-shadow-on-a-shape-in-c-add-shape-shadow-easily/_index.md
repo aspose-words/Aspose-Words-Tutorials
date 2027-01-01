@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Jak rychle nastavit stín na tvar. Naučte se, jak přidat stín tvaru, nastavit

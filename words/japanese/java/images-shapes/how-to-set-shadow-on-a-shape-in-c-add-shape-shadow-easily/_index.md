@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: 形状に影を素早く設定する方法。Aspose.Words for .NET を使用して、形状の影を追加し、影の色を設定し、形状の影をカスタマイズする方法を学びましょう。

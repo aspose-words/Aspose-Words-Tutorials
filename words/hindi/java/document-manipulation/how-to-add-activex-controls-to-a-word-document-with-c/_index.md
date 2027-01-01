@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: C# में ActiveX नियंत्रण कैसे जोड़ें सीखें—ActiveX नियंत्रण डालें, कमांड

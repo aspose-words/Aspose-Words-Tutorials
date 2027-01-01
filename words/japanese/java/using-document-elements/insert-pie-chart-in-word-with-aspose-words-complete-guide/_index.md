@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Aspose.Words を使用して Word 文書に円グラフを挿入します。数ステップでグラフの追加、スライスの分割、パーセンテージの表示方法を学びましょう。

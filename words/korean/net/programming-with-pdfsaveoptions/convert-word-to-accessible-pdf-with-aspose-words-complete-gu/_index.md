@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: C#에서 Aspose.Words를 사용해 Word를 접근성 PDF로 변환합니다. PDF/UA 준수, C# PDF 변환 및 문서

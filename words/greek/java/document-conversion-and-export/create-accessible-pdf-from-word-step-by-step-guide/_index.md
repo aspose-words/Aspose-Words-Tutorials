@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Δημιουργία προσβάσιμου PDF από αρχείο DOCX – convert Word to PDF, save

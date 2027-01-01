@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Lär dig hur du skapar ett Word‑dokument programatiskt, lägger till en

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Javaでステップバイステップのコードを使用してアクセシブルなPDFを作成します。PDFをアクセシビリティ対応にタグ付けする方法と、PdfSaveOptionsを使ってPDFタグ付けを有効にする方法を学びます。

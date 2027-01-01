@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Ustaw tekst zastępczy w kontrolce zawartości Word przy użyciu C#. Dowiedz

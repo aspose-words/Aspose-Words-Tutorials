@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Mastering Document Manipulation with Aspose.Words for Python: A Comprehensive Guide"
 description: "Learn how to master document manipulation in Python using Aspose.Words. This guide covers converting shapes, setting encodings, and more."
 date: "2025-03-29"

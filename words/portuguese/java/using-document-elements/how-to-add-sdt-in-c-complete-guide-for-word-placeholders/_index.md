@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Como adicionar SDT rapidamente com Aspose.Words. Aprenda a criar um placeholder

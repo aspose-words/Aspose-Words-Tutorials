@@ -205,4 +205,4 @@ Buon coding, e sentiti libero di lasciare un commento se incontri difficoltà!
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API ed esplorare approcci alternativi nei tuoi progetti.
 
 - [How to Save Markdown from Word – Complete Python Guide](/words/it/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [How to Add Shadow in C# – Complete Programming Guide](/words/it/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
+- How to Add Shadow in C# – Complete Programming Guide

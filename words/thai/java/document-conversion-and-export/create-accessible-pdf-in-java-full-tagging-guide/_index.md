@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: สร้าง PDF ที่เข้าถึงได้ใน Java ด้วยโค้ดทีละขั้นตอน เรียนรู้วิธีการใส่แท็ก

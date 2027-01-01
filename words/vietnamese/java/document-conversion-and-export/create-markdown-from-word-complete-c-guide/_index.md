@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Tạo markdown từ Word trong C# nhanh chóng – học cách chuyển docx sang

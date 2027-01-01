@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Μάθετε πώς να δημιουργήσετε ένα έγγραφο Word προγραμματιστικά, να προσθέσετε

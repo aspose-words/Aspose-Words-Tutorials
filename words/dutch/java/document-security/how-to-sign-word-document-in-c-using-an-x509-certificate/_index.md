@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Leer hoe u een Word‑document ondertekent met een digitale handtekening

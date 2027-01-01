@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Apprenez comment masquer une forme dans Word en utilisant C#. Ce guide

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: วิธีแทรกคอนเทนต์คอนโทรลและตั้งค่าข้อความตัวอย่างใน Java ด้วย Aspose.Words.

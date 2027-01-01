@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: ส่งออก DOCX เป็น PDF ทันทีและเรียนรู้วิธีสร้างไฟล์ PDF/UA 2.0 ที่เข้าถึงได้

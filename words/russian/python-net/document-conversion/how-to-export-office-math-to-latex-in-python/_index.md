@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Узнайте, как экспортировать офисные формулы в LaTeX на Python с помощью

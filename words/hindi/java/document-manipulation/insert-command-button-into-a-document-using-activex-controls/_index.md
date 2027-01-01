@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: ActiveX के साथ दस्तावेज़ में कमांड बटन डालें। इंटरैक्टिव बटन जोड़ना,

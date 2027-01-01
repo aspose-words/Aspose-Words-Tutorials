@@ -271,4 +271,4 @@ A: 前往 [support forum](https://forum.aspose.com/c/words/8/) 取得 Aspose 社
 
 - [從 Word 建立 PDF 並產生條碼 – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [使用 Aspose Words 步驟式 Java 指南將 Word 儲存為 PDF](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [在 Java 中使用 Aspose Words 建立空白 Word 文件](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- 在 Java 中使用 Aspose Words 建立空白 Word 文件

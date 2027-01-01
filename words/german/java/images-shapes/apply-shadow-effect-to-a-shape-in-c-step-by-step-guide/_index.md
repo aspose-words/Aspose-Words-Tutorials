@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Wenden Sie den Schatteneffekt auf eine Form in C# mit Aspose.Words an.

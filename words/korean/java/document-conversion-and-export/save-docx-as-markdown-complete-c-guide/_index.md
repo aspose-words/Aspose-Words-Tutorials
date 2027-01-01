@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Aspose.Words를 사용해 docx를 빠르게 markdown으로 저장하세요. 몇 줄의 코드만으로 docx를 markdown으로

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Apprenez comment insérer une ellipse et comment ajouter une forme rectangulaire

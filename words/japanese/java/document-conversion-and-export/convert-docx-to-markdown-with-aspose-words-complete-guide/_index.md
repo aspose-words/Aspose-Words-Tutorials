@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: docxをmarkdownにすばやく変換します。Wordをmarkdownとして保存する方法、数式をLaTeXにエクスポートする方法、そしてAspose.Wordsで書式を保持する方法を学びましょう。

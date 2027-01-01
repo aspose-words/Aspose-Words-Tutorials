@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Crea un documento Word vuoto e impara come inserire un grafico radar

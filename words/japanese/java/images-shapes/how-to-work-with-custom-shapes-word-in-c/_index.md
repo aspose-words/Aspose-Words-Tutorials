@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: C#でカスタムシェイプ（Word）を使用して矩形シェイプを挿入し、複数のシェイプをグループ化し、Word文書内のシェイプを非表示にする方法を学びます。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: 如何使用 Aspose.Words 恢复 DOCX 并在 Python 中将 DOCX 转换为 Markdown 和 PDF。请按照本分步指南轻松保存

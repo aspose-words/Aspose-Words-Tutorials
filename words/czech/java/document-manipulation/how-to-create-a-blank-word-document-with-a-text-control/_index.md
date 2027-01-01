@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Naučte se, jak vytvořit prázdný dokument Word, přidat ovládací prvek

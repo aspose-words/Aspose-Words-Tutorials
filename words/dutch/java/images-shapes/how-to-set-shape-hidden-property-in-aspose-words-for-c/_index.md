@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Leer hoe u de verborgen‑eigenschap van een vorm instelt in Aspose.Words

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Tanulja meg, hogyan rejtheti el az alakzatot a Wordben C# használatával.

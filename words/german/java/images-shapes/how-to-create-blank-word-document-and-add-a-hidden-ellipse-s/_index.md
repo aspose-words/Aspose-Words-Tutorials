@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Erstelle ein leeres Word‑Dokument mit einer versteckten Ellipse in C#.

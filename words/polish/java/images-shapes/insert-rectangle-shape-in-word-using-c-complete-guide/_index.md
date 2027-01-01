@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Wstaw prostokątny kształt w dokumencie Word przy użyciu C#. Dowiedz się,

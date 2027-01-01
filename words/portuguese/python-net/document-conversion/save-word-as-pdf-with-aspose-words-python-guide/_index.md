@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Salvar Word como PDF usando Aspose.Words em Python. Aprenda como converter

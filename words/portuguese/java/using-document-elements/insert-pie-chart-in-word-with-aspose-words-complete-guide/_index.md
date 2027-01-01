@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Insira um gráfico de pizza em um documento Word usando Aspose.Words.

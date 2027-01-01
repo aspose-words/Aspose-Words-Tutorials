@@ -212,5 +212,5 @@ Sinta‑se à vontade para experimentar diferentes tipos de forma, cores e trans
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Inserir formas em documentos Word usando Aspose.Words para .NET](/words/pt/net/working-with-shapes/insert-shape/)
-- [Como criar e inserir formas elipse e retângulo dentro de um group shape em um documento Word usando Aspose.Words](/words/pt/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- Como criar e inserir formas elipse e retângulo dentro de um group shape em um documento Word usando Aspose.Words
 - [Como agrupar formas em um documento Word usando Aspose.Words](/words/pt/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

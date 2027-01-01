@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: C# में एक खाली वर्ड दस्तावेज़ बनाएं और उसमें आयताकार आकार जोड़ें। Aspose.Words

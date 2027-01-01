@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Rychle vytvořte markdown ze Wordu v C# – naučte se převádět docx na markdown,

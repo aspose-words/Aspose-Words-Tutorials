@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Lägg till innehållskontroll i Word‑dokument med Aspose.Words. Följ den

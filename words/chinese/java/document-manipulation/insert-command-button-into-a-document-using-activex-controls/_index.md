@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: 使用 ActiveX 将命令按钮插入文档。了解如何添加交互式按钮、设置按钮文本以及在几步内添加 ActiveX 控件。

@@ -257,6 +257,6 @@ Document doc = new Document("Template.docx");
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索替代实现方式。
 
-- [使用 Aspose.Words for .NET (C#) 创建空白 Word 文档并插入纯文本内容控件](/words/zh/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [使用 Aspose.Words API for .NET (C#) 在 Word 文档中插入纯文本内容控件](/words/zh/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
+- 使用 Aspose.Words for .NET (C#) 创建空白 Word 文档并插入纯文本内容控件
+- 使用 Aspose.Words API for .NET (C#) 在 Word 文档中插入纯文本内容控件
 - [使用 Aspose 添加内容控件并创建 Word 文档 – 完整示例](/words/zh/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

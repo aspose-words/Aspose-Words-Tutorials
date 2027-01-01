@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Set placeholder text in a Word content control with C#. Learn how to

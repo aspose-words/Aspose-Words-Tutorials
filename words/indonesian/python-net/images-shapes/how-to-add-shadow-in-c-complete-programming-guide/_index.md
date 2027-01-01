@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Cara menambahkan bayangan di C# dengan contoh kode sederhana. Pelajari

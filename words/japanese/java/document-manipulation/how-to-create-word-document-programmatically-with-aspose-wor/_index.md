@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: C# で Aspose.Words を使用して、プログラムで Word 文書を作成し、コンテンツ コントロールを追加し、docx として保存する方法を学びます。

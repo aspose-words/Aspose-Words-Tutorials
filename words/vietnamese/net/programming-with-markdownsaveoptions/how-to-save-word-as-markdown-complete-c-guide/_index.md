@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-10
 description: Tìm hiểu cách lưu Word thành Markdown trong C# với mã từng bước, bao

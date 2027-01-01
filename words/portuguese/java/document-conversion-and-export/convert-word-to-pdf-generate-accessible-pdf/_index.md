@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Converta Word para PDF e gere um PDF acessível (PDF/UA‑2) usando Aspose.Words.

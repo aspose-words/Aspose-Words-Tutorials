@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Docx'i C#'ta hızlı bir şekilde markdown'a dönüştürün, docx'ten resimleri

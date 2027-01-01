@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Crie documentos Word programaticamente usando C#. Aprenda como criar

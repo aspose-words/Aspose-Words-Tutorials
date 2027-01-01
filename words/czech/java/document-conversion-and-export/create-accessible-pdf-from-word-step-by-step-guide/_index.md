@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Vytvořte přístupný PDF z DOCX souboru – převod Wordu na PDF, uložení

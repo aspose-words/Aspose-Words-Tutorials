@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Aprenda a criar um documento Word em branco, inserir uma forma retangular

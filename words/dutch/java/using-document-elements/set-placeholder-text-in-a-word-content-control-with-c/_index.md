@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Stel placeholder‑tekst in een Word‑inhoudsbesturingselement in met C#.

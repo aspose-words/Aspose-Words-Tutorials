@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Aspose.Words を使用して Word 文書にコンテンツコントロールを追加します。このステップバイステップ ガイドに従い、プレーンテキストの構造化文書タグ

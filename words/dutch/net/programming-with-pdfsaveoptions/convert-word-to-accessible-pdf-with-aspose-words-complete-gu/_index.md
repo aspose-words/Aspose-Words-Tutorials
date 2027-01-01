@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Converteer Word naar toegankelijk PDF met Aspose.Words in C#. Leer over

@@ -216,5 +216,5 @@ Farklı renkler, boyutlar ve grup dönüşümleriyle denemeler yapmaktan çekinm
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Java'da dikdörtgen şekli ekleme ve şekilleri gruplama](/words/tr/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
-- [Aspose.Words kullanarak bir Word belgesinde grup şekli içinde elips ve dikdörtgen şekilleri oluşturma ve ekleme](/words/tr/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- Aspose.Words kullanarak bir Word belgesinde grup şekli içinde elips ve dikdörtgen şekilleri oluşturma ve ekleme
 - [Java ile Word belgesi oluşturma – şekli gizleme ve dolgu rengi ayarlama](/words/tr/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

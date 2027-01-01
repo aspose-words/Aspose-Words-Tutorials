@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: C#에서 단계별 코드로 DOCX를 마크다운으로 내보내기. Word를 마크다운으로 변환하고, 빈 단락을 보존하며, 문서를 마크다운으로

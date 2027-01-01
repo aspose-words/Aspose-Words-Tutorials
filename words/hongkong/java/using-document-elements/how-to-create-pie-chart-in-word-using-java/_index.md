@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: 如何使用 Java 在 Word 中建立餅圖。請依照本分步指南，使用 Aspose.Words 插入並格式化餅圖，包括切片爆炸效果。

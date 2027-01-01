@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Insérer une forme à l’aide de DocumentBuilder en C# pour créer des formes

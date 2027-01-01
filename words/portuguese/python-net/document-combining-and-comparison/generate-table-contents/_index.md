@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Crie um sumário de fácil leitura com o Aspose.Words para Python. Aprenda a gerar, personalizar e atualizar a estrutura do seu documento com facilidade."
 "linktitle": "Elaborando um Sumário Abrangente para Documentos do Word"
 "second_title": "API de gerenciamento de documentos Python Aspose.Words"

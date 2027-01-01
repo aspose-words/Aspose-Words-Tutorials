@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Konversi Word ke PDF yang dapat diakses menggunakan Aspose.Words dalam

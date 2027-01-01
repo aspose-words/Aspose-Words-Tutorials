@@ -234,5 +234,5 @@ Voel je vrij om te experimenteren met verschillende afmetingen, kleuren en extra
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
 - [Rechthoekvorm invoegen in Java – Groeperen en positioneren van vormen](/words/nl/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
-- [Hoe ellips‑ en rechthoekvormen te maken en in te voegen binnen een groepsvorm in een Word‑document met Aspose.Words](/words/nl/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- Hoe ellips‑ en rechthoekvormen te maken en in te voegen binnen een groepsvorm in een Word‑document met Aspose.Words
 - [Rechthoekvorm maken in een Word‑document met Java](/words/nl/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)

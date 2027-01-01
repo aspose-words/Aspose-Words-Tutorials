@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: DOCX फ़ाइल से सुलभ PDF जल्दी बनाएं। docx to pdf रूपांतरण, export word

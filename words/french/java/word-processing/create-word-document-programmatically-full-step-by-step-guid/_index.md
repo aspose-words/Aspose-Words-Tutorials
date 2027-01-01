@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Créer un document Word programmé en C#. Apprenez à créer un contrôle

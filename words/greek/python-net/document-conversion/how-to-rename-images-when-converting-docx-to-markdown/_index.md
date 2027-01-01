@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Πώς να μετονομάζετε τις εικόνες κατά τη μετατροπή DOCX σε markdown. Μάθετε

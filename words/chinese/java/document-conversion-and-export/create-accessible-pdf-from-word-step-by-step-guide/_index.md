@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: 从 DOCX 文件创建可访问的 PDF – 将 Word 转换为 PDF，将 docx 保存为 PDF，导出 docx 为 PDF，并学习如何使

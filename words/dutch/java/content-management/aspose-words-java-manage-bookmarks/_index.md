@@ -320,6 +320,6 @@ A: Aspose.Words for Java ondersteunt Java 8 tot en met Java 17, inclusief al
 
 ## Gerelateerde tutorials
 
-- [Inhoudsbesturingselement toevoegen in Word‑document met Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Inhoudsbesturingselement toevoegen in Word‑document met Aspose Words
 - [hyperlinks extraheren word java – Hyperlinkbeheer beheersen met Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Formuliervelden maken en inhoud toevoegen met DocumentBuilder in Aspose.Words voor Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)

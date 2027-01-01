@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Rychle vytvořte PNG z Wordu pomocí C#. Naučte se, jak převést Word na

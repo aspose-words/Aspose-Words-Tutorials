@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: เรียนรู้วิธีจัดกลุ่มรูปทรงใน Word ด้วย C# คู่มือนี้จะแสดงวิธีแทรกรูปสี่เหลี่ยม,

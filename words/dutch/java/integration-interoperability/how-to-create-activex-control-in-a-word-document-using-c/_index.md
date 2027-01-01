@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Leer hoe je een ActiveX‑besturingselement maakt, de knopgrootte instelt

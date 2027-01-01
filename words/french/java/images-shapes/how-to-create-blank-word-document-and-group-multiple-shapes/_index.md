@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Créez un document Word vierge en C# et apprenez à insérer une forme groupée,

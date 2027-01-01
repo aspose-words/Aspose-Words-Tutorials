@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Lägg till skugga på en form i Word med Aspose.Words. Lär dig hur du ändrar

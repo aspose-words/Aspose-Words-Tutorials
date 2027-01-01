@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Word'de bir pasta grafiği oluşturmayı, veri serisi eklemeyi ve grafiği

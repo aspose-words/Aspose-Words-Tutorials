@@ -234,5 +234,5 @@ Känn dig fri att experimentera med olika dimensioner, färger och ytterligare f
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Infoga rektangelform i Java – gruppera och positionera former](/words/sv/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
-- [Hur man skapar och infogar ellips- och rektangelformer i en gruppform i ett Word‑dokument med Aspose.Words](/words/sv/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- Hur man skapar och infogar ellips- och rektangelformer i en gruppform i ett Word‑dokument med Aspose.Words
 - [Skapa rektangelform i ett Word‑dokument med Java](/words/sv/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)

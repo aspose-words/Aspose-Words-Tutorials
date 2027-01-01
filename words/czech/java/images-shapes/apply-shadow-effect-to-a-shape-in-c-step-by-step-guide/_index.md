@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Aplikujte efekt stínu na tvar v C# s Aspose.Words. Naučte se, jak přidat

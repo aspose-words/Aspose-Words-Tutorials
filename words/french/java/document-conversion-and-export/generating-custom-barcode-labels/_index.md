@@ -269,4 +269,4 @@ En suivant les étapes ci‑dessus, vous savez maintenant comment **créer des i
 
 - [Créer un PDF à partir de Word avec génération de code-barres – Aspose.Words for Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Enregistrer Word en PDF avec le guide Aspose Words étape par étape Java](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [Créer un document Word vierge en Java avec Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Créer un document Word vierge en Java avec Aspose Words

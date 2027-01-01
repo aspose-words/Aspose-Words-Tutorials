@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Zastosuj efekt cienia do kształtu w C# z Aspose.Words. Dowiedz się, jak

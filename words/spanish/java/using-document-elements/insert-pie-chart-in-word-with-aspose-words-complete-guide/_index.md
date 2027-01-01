@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Inserte un gráfico circular en un documento de Word usando Aspose.Words.

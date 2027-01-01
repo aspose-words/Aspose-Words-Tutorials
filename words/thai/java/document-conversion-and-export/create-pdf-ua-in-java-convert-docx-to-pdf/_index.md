@@ -257,5 +257,5 @@ A: ใช่, Aspose.Words รักษาฟอนต์, ตาราง, ส�
 
 ## บทแนะนำที่เกี่ยวข้อง
 - [สร้าง PDF ที่เข้าถึงได้ขั้นตอนโดยขั้นตอนเพื่อแปลง Word เป็น](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [ส่งออก Docx เป็น Pdf คู่มือครบถ้วนสำหรับการสร้าง PDF ที่เข้าถึงได้](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- ส่งออก Docx เป็น Pdf คู่มือครบถ้วนสำหรับการสร้าง PDF ที่เข้าถึงได้
 - [สร้าง PDF ที่เข้าถึงได้จาก Word ด้วย Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

@@ -249,6 +249,6 @@ Deney yapmaktan ve sonuçlarınızı paylaşmaktan çekinmeyin. Bir sorunla kar�
 
 ## İlgili Öğreticiler
 
-- [Aspose Words ile Docx'i Markdown'a Dönüştürme Tam Kılavuz](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
+- Aspose Words ile Docx'i Markdown'a Dönüştürme Tam Kılavuz
 - [Belgeyi Docx Olarak Kaydet, Java ile Markdown'ı Word'e Dönüştür](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Aspose Words Kullanarak Word'ü Markdown'a Dışa Aktarma Java Rehberi](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)

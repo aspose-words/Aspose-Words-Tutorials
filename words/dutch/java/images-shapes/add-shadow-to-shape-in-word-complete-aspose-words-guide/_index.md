@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Voeg schaduw toe aan een vorm in Word met Aspose.Words. Leer hoe u de

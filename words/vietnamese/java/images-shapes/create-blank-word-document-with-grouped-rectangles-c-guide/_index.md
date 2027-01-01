@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Tạo tài liệu Word trống và thêm hình chữ nhật trong C#. Tìm hiểu cách

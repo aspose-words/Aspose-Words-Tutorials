@@ -212,5 +212,5 @@ Das Erkunden dieser Erweiterungen vertieft Ihre Kontrolle über die Word‑Dokum
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Rechteckige Form in Word mit Java erstellen – Vollständige Anleitung](/words/de/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Schatten zu Form in Word hinzufügen – Vollständige Aspose.Words-Anleitung](/words/de/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Schatten zu Form in Word hinzufügen – Vollständige Aspose.Words-Anleitung
 - [Word-Dokument mit Java erstellen – Rechteckige Form mit Schatteneffekt hinzufügen](/words/de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

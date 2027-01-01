@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Узнайте, как сохранять docx как обычный текст, конвертировать docx в

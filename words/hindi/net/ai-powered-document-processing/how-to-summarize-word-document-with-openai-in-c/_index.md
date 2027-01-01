@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: C# में OpenAI का उपयोग करके Word दस्तावेज़ का सारांश बनाएं। बड़े दस्तावेज़

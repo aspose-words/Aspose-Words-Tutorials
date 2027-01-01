@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Aspose.Words का उपयोग करके एक खाली Word दस्तावेज़ बनाएं और एक अण्डाकार

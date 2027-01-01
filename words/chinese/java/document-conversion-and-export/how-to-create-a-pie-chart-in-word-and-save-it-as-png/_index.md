@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: 学习如何在 Word 中创建饼图、添加数据系列，并使用 Java 将图表保存为 PNG。按照一步一步的指南快速获得结果。

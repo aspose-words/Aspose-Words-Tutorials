@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Học cách tạo tài liệu Word trong C# bằng Aspose.Words, đặt văn bản chỗ

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Convert Word to accessible PDF using Aspose.Words in C#. Learn PDF/UA

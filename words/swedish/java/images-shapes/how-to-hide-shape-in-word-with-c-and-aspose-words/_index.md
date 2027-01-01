@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Lär dig hur du döljer en form i Word med C#. Den här guiden visar också

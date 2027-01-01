@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Πώς να υπογράψετε γρήγορα ένα αρχείο docx χρησιμοποιώντας C#. Μάθετε

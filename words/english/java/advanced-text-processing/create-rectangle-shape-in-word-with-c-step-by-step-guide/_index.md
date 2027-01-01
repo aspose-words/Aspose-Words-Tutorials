@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Learn how to save Word document .NET by creating a rectangle shape, adding

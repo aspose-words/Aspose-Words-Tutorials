@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Как добавить тень в C# с простым примером кода. Узнайте, как установить

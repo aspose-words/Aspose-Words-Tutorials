@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Tanulja meg, hogyan adjon hozzá ActiveX vezérlőket C#-ban — ActiveX vezérlő

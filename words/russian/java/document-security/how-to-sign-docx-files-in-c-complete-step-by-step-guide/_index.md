@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Как быстро подписать docx с помощью C#. Узнайте, как цифрово подписать

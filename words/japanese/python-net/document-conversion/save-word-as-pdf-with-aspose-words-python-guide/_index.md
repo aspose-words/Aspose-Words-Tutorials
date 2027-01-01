@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: PythonでAspose.Wordsを使用してWordをPDFとして保存します。完全なコード例とオプションを使って、docxをPDFに変換する方法を学びましょう。

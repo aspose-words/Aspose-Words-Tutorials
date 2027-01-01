@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: C# का उपयोग करके प्रोग्रामेटिकली Word दस्तावेज़ बनाएं। केवल कुछ ही मिनटों

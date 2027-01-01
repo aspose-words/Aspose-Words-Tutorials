@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Come recuperare DOCX con Aspose.Words e convertire DOCX in Markdown e

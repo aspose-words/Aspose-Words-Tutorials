@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: إنشاء مستند Word فارغ في C# وتعلم كيفية إدراج مجموعة أشكال، ثم إضافة

@@ -281,5 +281,5 @@ A: Khi đặt `PdfCompliance.PDF_UA_2`, Aspose.Words tạo cây cấu trúc tuâ
 ## Các hướng dẫn liên quan
 
 - [Lưu Docx As Pdf Với Aspose Words Hướng Dẫn Java Toàn Diện](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Xuất Docx Sang Pdf Hướng Dẫn Toàn Diện Tạo Pdf Có Khả Năng Truy Cập](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Xuất Docx Sang Pdf Hướng Dẫn Toàn Diện Tạo Pdf Có Khả Năng Truy Cập
 - [Chuyển Đổi Docx Sang Pdf Trong Java Hướng Dẫn Từng Bước](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)

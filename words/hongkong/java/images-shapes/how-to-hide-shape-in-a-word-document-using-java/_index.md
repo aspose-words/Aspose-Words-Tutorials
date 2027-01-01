@@ -211,5 +211,5 @@ System.out.println("Shape hidden flag: " + hiddenShape.isHidden()); // prints tr
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆包含完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
 - [使用 Java 在 Word 中建立矩形 shape – 完整指南](/words/zh-hant/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [在 Word 中為 shape 加上陰影 – 完整 Aspose.Words 指南](/words/zh-hant/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- 在 Word 中為 shape 加上陰影 – 完整 Aspose.Words 指南
 - [使用 Java 建立 Word 文件 – 加入帶陰影效果的矩形 shape](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

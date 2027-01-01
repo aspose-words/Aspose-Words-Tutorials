@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Crea un nuovo documento Word con un Structured Document Tag di testo

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Export DOCX as markdown in C# with Aspose.Words step‑by‑step code. Learn how to convert Word to markdown, preserve empty paragraphs, and save the document as markdown using the Aspose.Words API.

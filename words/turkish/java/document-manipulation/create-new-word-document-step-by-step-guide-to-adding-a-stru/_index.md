@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Yeni bir Word belgesi oluşturun ve içinde düz metinli Yapılandırılmış

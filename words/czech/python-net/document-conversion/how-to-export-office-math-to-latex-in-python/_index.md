@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Naučte se, jak exportovat Office Math do LaTeXu v Pythonu pomocí Aspose.Words.

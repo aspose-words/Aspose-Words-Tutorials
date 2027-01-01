@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Erstellen Sie ein barrierefreies PDF in Java mit Schritt‑für‑Schritt‑Code.

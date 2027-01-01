@@ -226,5 +226,5 @@ Innen tovább felfedezheted a témákat, mint a kimenet stílusozása, képek be
 ## Mit érdemes legközelebb megtanulni?
 
 - [A Markdown betöltési beállítások mesterfokon az Aspose.Words for Java használatával](/words/hu/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [markdown konvertálása docx-re az Aspose.Words for Java segítségével – lépésről‑lépésre útmutató](/words/hu/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
+- markdown konvertálása docx-re az Aspose.Words for Java segítségével – lépésről‑lépésre útmutató
 - [A Markdown betöltési beállítások mesterfokon – Aspose Words Java](/words/hu/java/document-operations/master-markdown-load-options-aspose-words-java/)

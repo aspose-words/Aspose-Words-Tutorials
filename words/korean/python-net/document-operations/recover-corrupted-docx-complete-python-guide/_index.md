@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Aspose.Words를 사용하여 Python에서 손상된 DOCX 파일을 복구합니다. 손상된 DOCX를 안전하게 열고 최소한의

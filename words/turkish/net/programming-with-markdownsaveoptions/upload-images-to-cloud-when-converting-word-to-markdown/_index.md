@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-01
 description: Bir Word belgesini markdown’a dönüştürürken görüntüleri buluta yükleyin.

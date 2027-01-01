@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Tìm hiểu cách tạo tài liệu Word trống và chèn một điều khiển nội dung

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: เรียนรู้วิธีแปลง docx เป็น markdown, ส่งออกรูปภาพไปยังโฟลเดอร์ย่อยและบันทึกผลลัพธ์โดยใช้

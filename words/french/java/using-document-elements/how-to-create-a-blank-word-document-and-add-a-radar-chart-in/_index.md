@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Créez un document Word vierge et apprenez comment insérer un graphique

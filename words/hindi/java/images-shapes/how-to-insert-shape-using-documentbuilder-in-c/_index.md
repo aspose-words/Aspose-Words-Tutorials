@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: C# में DocumentBuilder का उपयोग करके DOCX फ़ाइल में समूहित आकार बनाने

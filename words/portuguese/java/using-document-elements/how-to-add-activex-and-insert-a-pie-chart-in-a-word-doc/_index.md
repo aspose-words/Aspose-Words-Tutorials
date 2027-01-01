@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Como adicionar controles ActiveX e inserir um gráfico de pizza em um

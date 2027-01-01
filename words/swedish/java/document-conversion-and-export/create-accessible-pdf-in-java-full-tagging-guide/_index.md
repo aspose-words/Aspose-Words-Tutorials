@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Skapa tillgänglig PDF i Java med steg‑för‑steg‑kod. Lär dig hur du taggar

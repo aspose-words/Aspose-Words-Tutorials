@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: إنشاء مستند Word فارغ باستخدام C# وتعلم كيفية إدراج عناصر تحكم ActiveX،

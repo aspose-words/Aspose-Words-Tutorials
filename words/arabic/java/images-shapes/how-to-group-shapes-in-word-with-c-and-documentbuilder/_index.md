@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: تعلم كيفية تجميع الأشكال في Word باستخدام C#. يوضح هذا الدليل كيفية إدراج

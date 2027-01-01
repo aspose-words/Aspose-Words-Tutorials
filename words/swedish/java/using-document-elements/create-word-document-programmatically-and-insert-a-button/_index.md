@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Skapa ett Word‑dokument programatiskt och lär dig hur du sparar Word‑dokument‑knappen,

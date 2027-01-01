@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Cách ký nhanh file docx bằng C#. Tìm hiểu cách ký số tài liệu Word bằng

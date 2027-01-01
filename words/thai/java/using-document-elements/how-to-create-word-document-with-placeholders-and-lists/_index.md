@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: เรียนรู้วิธีสร้างเอกสาร Word ด้วย C# โดยใช้ Aspose.Words ตั้งค่าข้อความตัวแทน

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Πώς να ανακτήσετε DOCX με το Aspose.Words και να μετατρέψετε DOCX σε

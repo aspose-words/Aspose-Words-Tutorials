@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Leer hoe je een leeg Word‑document maakt, een rechthoekvorm invoegt en

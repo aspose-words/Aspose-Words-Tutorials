@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Inserir forma usando DocumentBuilder em C# para criar formas agrupadas

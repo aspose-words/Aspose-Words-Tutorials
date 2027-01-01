@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: 使用 Aspose.Words 将图像插入 Word，并学习如何在文档中隐藏图像。完整的 Java 示例以及逐步说明。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: C# में docx को markdown में तेज़ी से बदलें, जानें कि docx से छवियों को

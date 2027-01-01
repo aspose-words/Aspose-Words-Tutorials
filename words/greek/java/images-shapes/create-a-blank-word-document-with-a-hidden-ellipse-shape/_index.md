@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Δημιουργήστε ένα κενό έγγραφο Word και κρύψτε ένα σχήμα έλλειψης χρησιμοποιώντας

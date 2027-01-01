@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Form mit DocumentBuilder in C# einfügen, um gruppierte Formen in einer

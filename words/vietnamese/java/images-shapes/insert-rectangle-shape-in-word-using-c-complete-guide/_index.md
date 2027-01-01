@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Chèn hình chữ nhật vào tài liệu Word bằng C#. Tìm hiểu cách nhóm các

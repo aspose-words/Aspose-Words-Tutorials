@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: 快速將 docx 轉換為 markdown。了解如何將 Word 儲存為 markdown、將方程式匯出為 LaTeX，並使用 Aspose.Words

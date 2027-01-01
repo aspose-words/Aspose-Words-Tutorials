@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Készíts könnyen olvasható tartalomjegyzéket az Aspose.Words Pythonhoz készült változatával. Tanuld meg, hogyan generálhatod, szabhatod testre és frissítheted zökkenőmentesen a dokumentumod szerkezetét."
 "linktitle": "Átfogó tartalomjegyzék készítése Word dokumentumokhoz"
 "second_title": "Aspose.Words Python dokumentumkezelő API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-28
 description: Aspose.Words ile C#'ta bir şekle gölge efekti uygulayın. Şekle gölge

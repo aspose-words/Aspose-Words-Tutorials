@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: احفظ مستند Word كملف PDF باستخدام Aspose.Words في Python. تعلم كيفية

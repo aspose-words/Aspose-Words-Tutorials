@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Masukkan gambar ke dalam Word menggunakan Aspose.Words dan pelajari cara

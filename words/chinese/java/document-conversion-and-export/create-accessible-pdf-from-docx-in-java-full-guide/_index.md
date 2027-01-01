@@ -279,5 +279,5 @@ A: 当设置 `PdfCompliance.PDF_UA_2` 时，Aspose.Words 会创建符合规范�
 ## 相关教程
 
 - [Save Docx As Pdf With Aspose Words Complete Java Guide](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Export Docx To Pdf Complete Guide To Creating Accessible Pdf](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Export Docx To Pdf Complete Guide To Creating Accessible Pdf
 - [Convert Docx To Pdf In Java Step By Step Guide](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)

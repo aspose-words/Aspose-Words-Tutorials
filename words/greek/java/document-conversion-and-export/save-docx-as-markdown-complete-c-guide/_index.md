@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Αποθηκεύστε το docx ως markdown γρήγορα με το Aspose.Words. Μάθετε πώς

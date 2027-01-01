@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Hozzon létre egy üres Word‑dokumentumot, adjon hozzá egy téglalap alakzatot,

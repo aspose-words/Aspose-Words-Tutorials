@@ -215,5 +215,5 @@ Fühlen Sie sich frei, mit verschiedenen Farben, Größen und Gruppentransformat
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Rechteckform hinzufügen und Formen in Java gruppieren](/words/de/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
-- [Wie man Ellipsen‑ und Rechteckformen in einer Gruppierung in einem Word‑Dokument mit Aspose.Words erstellt und einfügt](/words/de/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- Wie man Ellipsen‑ und Rechteckformen in einer Gruppierung in einem Word‑Dokument mit Aspose.Words erstellt und einfügt
 - [Word‑Dokument mit Java erstellen – Form ausblenden und Füllfarbe festlegen](/words/de/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

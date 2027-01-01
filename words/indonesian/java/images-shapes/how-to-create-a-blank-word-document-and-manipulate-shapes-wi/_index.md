@@ -212,5 +212,5 @@ Ekstensi ini memungkinkan Anda membangun templat dokumen yang canggih, generator
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Cara membuat dokumen Word kosong dan mengelompokkan shape di Java](/words/id/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Cara membuat dan menyisipkan shape elips dan persegi panjang di dalam grup shape dalam dokumen Word menggunakan Aspose.Words](/words/id/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- Cara membuat dan menyisipkan shape elips dan persegi panjang di dalam grup shape dalam dokumen Word menggunakan Aspose.Words
 - [Buat dokumen Word secara programatis, tambahkan dan sembunyikan shape di Java menggunakan Aspose.Words](/words/id/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

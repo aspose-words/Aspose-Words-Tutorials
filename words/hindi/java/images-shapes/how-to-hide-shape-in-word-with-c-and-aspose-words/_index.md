@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: C# का उपयोग करके Word में आकृति को छिपाना सीखें। यह गाइड यह भी दिखाता

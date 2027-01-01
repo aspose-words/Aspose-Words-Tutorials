@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Aspose.Words를 사용하여 빈 Word 문서를 만들고, 사각형 도형을 추가한 뒤, Word에서 해당 도형을 숨깁니다.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: 'บทเรียน docx เป็น pdf: แปลงเอกสาร Word เป็น PDF อย่างรวดเร็วด้วย JavaScript

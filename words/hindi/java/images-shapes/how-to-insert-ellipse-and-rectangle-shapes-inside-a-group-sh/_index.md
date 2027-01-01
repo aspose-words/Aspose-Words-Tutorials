@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Aspose.Words का उपयोग करके Word में एलिप्स कैसे डालें और आयताकार आकार

@@ -272,5 +272,5 @@ A: Tak, Aspose.Words zachowuje czcionki, tabele, nagłówki/stopki i własne sty
 ## Powiązane samouczki
 
 - [Utwórz dostępny PDF – przewodnik krok po kroku konwersji Word do](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Eksportuj Docx do PDF – kompletny przewodnik tworzenia dostępnego PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Eksportuj Docx do PDF – kompletny przewodnik tworzenia dostępnego PDF
 - [Generuj dostępny PDF z Worda przy użyciu Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

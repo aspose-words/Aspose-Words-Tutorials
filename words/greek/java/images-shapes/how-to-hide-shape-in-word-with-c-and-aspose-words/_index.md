@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Μάθετε πώς να κρύψετε σχήμα στο Word χρησιμοποιώντας C#. Αυτός ο οδηγός

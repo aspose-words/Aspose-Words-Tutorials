@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Utwórz pusty dokument Word przy użyciu Aspose.Words for Java – dowiedz

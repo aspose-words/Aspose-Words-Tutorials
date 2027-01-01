@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Définir le texte d’espace réservé dans un contrôle de contenu Word avec

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: 使用 Aspose.Words 将饼图插入 Word 文档。只需几步，即可学习如何添加图表、突出切片并显示百分比。

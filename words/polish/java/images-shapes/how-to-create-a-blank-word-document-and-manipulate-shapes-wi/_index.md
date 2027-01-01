@@ -211,5 +211,5 @@ Te rozszerzenia pozwolą Ci budować zaawansowane szablony dokumentów, automaty
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to create a blank Word document and group shapes in Java](/words/pl/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/pl/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/pl/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

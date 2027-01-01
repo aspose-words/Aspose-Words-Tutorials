@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Aspose.Words for C#를 사용하여 rectangle shape를 만들고 shadow effect를 추가한 뒤 파일을

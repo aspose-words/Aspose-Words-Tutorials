@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: C# का उपयोग करके Word में आकृतियों को समूहित करना सीखें। यह गाइड दिखाता

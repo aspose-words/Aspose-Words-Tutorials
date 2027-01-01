@@ -163,5 +163,5 @@ template.save("FinalDocument.pdf", options);
 
 ## 相关教程
 - [Aspose Words Java PDF 书签大纲层级](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [使用 Aspose Words 在 Java 中创建空白 Word 文档](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- 使用 Aspose Words 在 Java 中创建空白 Word 文档
 - [提取 Word 超链接 Java – 使用 Aspose.Words 的超链接管理](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

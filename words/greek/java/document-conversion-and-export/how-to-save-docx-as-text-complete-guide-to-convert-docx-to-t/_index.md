@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Μάθετε πώς να αποθηκεύετε docx ως απλό κείμενο, να μετατρέπετε docx σε

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Μάθετε πώς να προσθέτετε ελέγχους ActiveX σε C# — εισάγετε έλεγχο ActiveX,

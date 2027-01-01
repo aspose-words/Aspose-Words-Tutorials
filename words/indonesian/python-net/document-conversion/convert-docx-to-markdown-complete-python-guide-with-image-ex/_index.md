@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Konversi docx ke markdown menggunakan Python. Pelajari cara mengekstrak

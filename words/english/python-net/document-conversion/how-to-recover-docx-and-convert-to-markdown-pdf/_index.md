@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: How to recover DOCX with Aspose.Words and convert DOCX to Markdown and

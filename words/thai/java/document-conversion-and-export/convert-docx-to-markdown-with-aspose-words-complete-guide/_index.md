@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: แปลง docx เป็น markdown อย่างรวดเร็ว เรียนรู้วิธีบันทึก Word เป็น markdown,

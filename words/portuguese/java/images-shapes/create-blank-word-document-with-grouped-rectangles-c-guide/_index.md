@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Crie um documento Word em branco e adicione uma forma retangular em C#.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Inserisci un pulsante di comando in un documento con ActiveX. Scopri

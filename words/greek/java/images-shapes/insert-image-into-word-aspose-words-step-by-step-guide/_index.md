@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Εισαγωγή εικόνας σε έγγραφο Word χρησιμοποιώντας το Aspose.Words και

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-04
 description: Exportieren Sie DOCX sofort in PDF und lernen Sie, wie Sie barrierefreie

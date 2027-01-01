@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Lär dig hur du skapar ett tomt Word‑dokument, lägger till en enkel textkontroll,

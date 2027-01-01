@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Hozzon létre egy üres dokumentumot, és szúrjon be téglalap alakzatot,

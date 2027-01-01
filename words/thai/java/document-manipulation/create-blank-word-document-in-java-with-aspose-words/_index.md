@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: สร้างเอกสาร Word ว่างโดยใช้ Aspose.Words for Java – เรียนรู้การตั้งค่าข้อความตัวแทน,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Konversi Word ke PDF dan hasilkan PDF yang dapat diakses (PDF/UA‑2) menggunakan

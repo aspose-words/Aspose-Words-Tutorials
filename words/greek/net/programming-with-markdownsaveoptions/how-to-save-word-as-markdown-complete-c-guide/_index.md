@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-10
 description: Μάθετε πώς να αποθηκεύσετε το Word ως Markdown σε C# με βήμα‑βήμα κώδικα,

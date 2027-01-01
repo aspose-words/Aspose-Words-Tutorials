@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aprende cómo crear un control ActiveX, establecer el tamaño del botón

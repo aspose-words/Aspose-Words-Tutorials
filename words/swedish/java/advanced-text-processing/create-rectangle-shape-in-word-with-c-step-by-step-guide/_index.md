@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Lär dig hur du sparar Word-dokument .NET genom att skapa en rektangel,

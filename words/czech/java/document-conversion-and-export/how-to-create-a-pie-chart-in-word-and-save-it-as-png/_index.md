@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Naučte se, jak vytvořit koláčový graf ve Wordu, přidat datové řady a

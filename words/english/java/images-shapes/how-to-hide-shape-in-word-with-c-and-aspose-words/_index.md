@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Learn how to hide shape in Word using C#. This guide also shows how to

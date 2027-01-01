@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Vložte příkazové tlačítko do dokumentu pomocí ActiveX. Naučte se, jak

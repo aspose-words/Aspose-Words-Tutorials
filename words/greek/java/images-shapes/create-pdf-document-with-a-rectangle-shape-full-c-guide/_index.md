@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Δημιουργήστε έγγραφο PDF σε C# και μάθετε πώς να προσθέσετε σχήμα ορθογωνίου,

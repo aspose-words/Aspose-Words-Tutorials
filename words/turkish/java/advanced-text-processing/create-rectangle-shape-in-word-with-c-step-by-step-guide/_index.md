@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Word belgesini .NET ile kaydetmeyi, rectangle shape oluşturmayı, shadow

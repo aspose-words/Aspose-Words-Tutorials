@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 전체 C# 예제를 통해 ActiveX 컨트롤을 생성하고, 버튼 크기를 설정하며, Word에 버튼을 추가하는 방법을 배워보세요.

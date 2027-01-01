@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Naučte se, jak programově vytvořit dokument Word, přidat obsahový ovládací

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: 在 C# 中创建空白 Word 文档并添加矩形形状。学习如何使用 Aspose.Words 在 Word 中插入形状并对形状进行分组。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Hogyan adjunk hozzá árnyékot C#-ban egyszerű kódrészlettel. Tanulja meg,

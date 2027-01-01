@@ -211,5 +211,5 @@ Jangan ragu bereksperimen dengan berbagai tipe shape, warna, dan transformasi gr
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Menyisipkan Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-shapes/insert-shape/)
-- [Cara membuat dan menyisipkan shape elips dan persegi panjang di dalam shape grup dalam dokumen Word menggunakan Aspose.Words](/words/id/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- Cara membuat dan menyisipkan shape elips dan persegi panjang di dalam shape grup dalam dokumen Word menggunakan Aspose.Words
 - [Cara mengelompokkan shape dalam dokumen Word menggunakan Aspose.Words](/words/id/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

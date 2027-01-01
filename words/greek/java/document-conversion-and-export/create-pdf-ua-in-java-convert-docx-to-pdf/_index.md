@@ -270,5 +270,5 @@ public class PdfUaDemo {
 ## Σχετικά Tutorials
 
 - [Δημιουργία Προσβάσιμου PDF Βήμα‑Βήμα Οδηγός για τη Μετατροπή Word Σε](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Εξαγωγή Docx σε Pdf Πλήρης Οδηγός για τη Δημιουργία Προσβάσιμου Pdf](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Εξαγωγή Docx σε Pdf Πλήρης Οδηγός για τη Δημιουργία Προσβάσιμου Pdf
 - [Δημιουργία Προσβάσιμου Pdf από Word με Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

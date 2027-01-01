@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Создайте новый документ Word с простым текстовым тегом структурированного

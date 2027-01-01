@@ -173,5 +173,5 @@ A: Una licenza temporanea è sufficiente per la valutazione, ma è necessaria un
 ## Tutorial correlati
 
 - [Livelli di outline dei segnalibri PDF Aspose Words Java](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Crea documento Word vuoto in Java con Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Crea documento Word vuoto in Java con Aspose Words
 - [estrai collegamenti ipertestuali word java – Padroneggia la gestione dei collegamenti ipertestuali con Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

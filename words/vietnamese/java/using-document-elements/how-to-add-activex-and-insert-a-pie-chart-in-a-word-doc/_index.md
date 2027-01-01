@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Cách thêm các điều khiển ActiveX và chèn biểu đồ tròn vào tài liệu Word

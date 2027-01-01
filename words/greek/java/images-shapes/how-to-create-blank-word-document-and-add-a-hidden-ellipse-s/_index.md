@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Δημιουργήστε κενό έγγραφο Word με κρυφή έλλειψη χρησιμοποιώντας C#. Μάθετε

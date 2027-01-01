@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Apprenez à créer un groupe de formes dans un fichier docx, à insérer

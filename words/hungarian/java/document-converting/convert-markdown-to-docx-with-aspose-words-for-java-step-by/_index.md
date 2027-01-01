@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Markdown konvertálása DOCX formátumba az Aspose.Words for Java használatával.

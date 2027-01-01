@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: सीखें कि समूह आकार वाली docx कैसे बनाएं, ActiveX कमांड बटन डालें, और

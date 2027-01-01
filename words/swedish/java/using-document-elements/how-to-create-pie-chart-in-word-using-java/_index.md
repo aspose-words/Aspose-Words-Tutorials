@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Hur man skapar ett cirkeldiagram i Word med Java. Följ den här steg‑för‑steg‑guiden

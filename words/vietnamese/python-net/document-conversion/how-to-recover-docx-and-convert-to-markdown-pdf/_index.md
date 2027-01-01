@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Cách khôi phục DOCX bằng Aspose.Words và chuyển DOCX sang Markdown và

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: C# ile bir Word belgesine dikdörtgen şekli ekleyin. Word'de şekilleri

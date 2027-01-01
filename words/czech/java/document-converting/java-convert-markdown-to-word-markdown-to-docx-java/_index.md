@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: 'Java: rychle převádějte Markdown do Wordu pomocí Aspose.Words. Naučte

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Cách lưu DOCX thành TXT bằng Aspose.Words – tìm hiểu cách chuyển docx

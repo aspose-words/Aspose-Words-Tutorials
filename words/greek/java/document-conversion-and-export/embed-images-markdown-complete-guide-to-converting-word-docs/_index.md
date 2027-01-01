@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Μάθετε πώς να ενσωματώσετε εικόνες markdown κατά τη μετατροπή από Word

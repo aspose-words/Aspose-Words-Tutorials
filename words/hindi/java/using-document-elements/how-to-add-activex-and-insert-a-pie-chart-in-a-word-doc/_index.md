@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Aspose.Words का उपयोग करके Word दस्तावेज़ में ActiveX नियंत्रण कैसे जोड़ें

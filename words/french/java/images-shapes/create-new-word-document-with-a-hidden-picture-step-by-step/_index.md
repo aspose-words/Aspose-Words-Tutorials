@@ -175,5 +175,5 @@ N'hésitez pas à expérimenter avec différentes tailles d'image, positions et 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
 - [Créer une forme rectangulaire dans Word avec Java – Guide complet](/words/fr/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Ajouter une ombre à une forme dans Word – Guide complet Aspose.Words](/words/fr/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Ajouter une ombre à une forme dans Word – Guide complet Aspose.Words
 - [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)

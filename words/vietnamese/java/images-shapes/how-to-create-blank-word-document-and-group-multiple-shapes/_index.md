@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Tạo một tài liệu Word trống trong C# và học cách chèn một nhóm hình dạng,

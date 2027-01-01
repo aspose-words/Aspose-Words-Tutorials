@@ -257,5 +257,5 @@ A: `PdfCompliance.PDF_UA_2`를 설정하면 Aspose.Words가 준수 구조 트리
 
 ## 관련 튜토리얼
 - [Aspose Words 완전 Java 가이드로 Docx를 PDF로 저장](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [접근 가능한 PDF 만들기 완전 가이드로 Docx를 PDF로 내보내기](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- 접근 가능한 PDF 만들기 완전 가이드로 Docx를 PDF로 내보내기
 - [Java 단계별 가이드로 Docx를 PDF로 변환](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)

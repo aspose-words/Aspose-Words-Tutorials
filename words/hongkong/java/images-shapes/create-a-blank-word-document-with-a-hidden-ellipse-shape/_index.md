@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: 使用 Aspose.Words 建立空白 Word 文件並隱藏橢圓形狀。學習如何在 Word 中隱藏形狀、如何插入橢圓，以及如何快速建立隱藏形狀。

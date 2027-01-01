@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Crea un documento de Word en blanco y agrega una forma rectangular en

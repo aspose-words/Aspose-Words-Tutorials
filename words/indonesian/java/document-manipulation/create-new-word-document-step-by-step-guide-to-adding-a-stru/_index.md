@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Buat dokumen Word baru dengan Structured Document Tag berformat teks

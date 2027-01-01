@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: إضافة عنصر تحكم محتوى في مستند Word باستخدام Aspose.Words. اتبع هذا الدليل

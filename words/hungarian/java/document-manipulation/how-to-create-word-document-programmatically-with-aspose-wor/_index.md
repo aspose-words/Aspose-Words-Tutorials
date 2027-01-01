@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: Tanulja meg, hogyan hozhat létre Word-dokumentumot programozottan, adjon

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Markdown létrehozása Wordből C#-ban gyorsan – tanulja meg, hogyan konvertáljon

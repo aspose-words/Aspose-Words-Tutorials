@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: 学习如何使用 Aspose.Words DocumentBuilder 在代码中创建 forms2olecontrol。本分步指南涵盖 ActiveX

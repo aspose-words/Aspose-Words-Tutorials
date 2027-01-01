@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Crea PDF accessibile da un file DOCX – converti Word in PDF, salva DOCX

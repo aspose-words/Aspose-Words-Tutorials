@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Come impostare rapidamente l'ombra su una forma. Scopri come aggiungere

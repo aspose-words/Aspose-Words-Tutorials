@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Crea un documento Word vuoto e inserisci un pulsante di comando usando

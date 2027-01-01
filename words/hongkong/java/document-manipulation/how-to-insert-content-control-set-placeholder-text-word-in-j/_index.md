@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: 如何在 Java 中使用 Aspose.Words 插入內容控制項並設定佔位文字。請參考逐步指南，將可編輯標籤新增至 Word 文件。

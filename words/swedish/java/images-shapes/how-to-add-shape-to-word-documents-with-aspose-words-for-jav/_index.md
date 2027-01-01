@@ -220,4 +220,4 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 
 - [Skapa ett Word‑dokument programatiskt, lägg till och dölj en form i Java med Aspose.Words](/words/sv/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Hur man döljer en form i ett Word‑dokument med Java](/words/sv/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Skapa ett tomt .docx‑Word‑dokument och lägg till en dold rektangulär form med Aspose.Words](/words/sv/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- Skapa ett tomt .docx‑Word‑dokument och lägg till en dold rektangulär form med Aspose.Words

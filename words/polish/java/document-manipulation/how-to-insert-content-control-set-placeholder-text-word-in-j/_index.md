@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Jak wstawić kontrolkę zawartości, ustawić tekst zastępczy w Javie przy

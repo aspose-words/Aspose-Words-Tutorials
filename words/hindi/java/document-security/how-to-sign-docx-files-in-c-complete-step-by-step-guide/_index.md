@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: C# का उपयोग करके docx को जल्दी कैसे साइन करें। प्रमाणपत्र के साथ वर्ड

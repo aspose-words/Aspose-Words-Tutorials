@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Lär dig hur du skapar ett tomt Word‑dokument, infogar en rektangel och

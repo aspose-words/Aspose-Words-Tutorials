@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: Tanulja meg, hogyan mentse a docx fájlt egyszerű szövegként, konvertálja

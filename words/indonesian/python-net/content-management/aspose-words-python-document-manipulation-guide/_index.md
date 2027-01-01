@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-03-29"
 "description": "Pelajari cara menguasai manipulasi dokumen dalam Python menggunakan Aspose.Words. Panduan ini mencakup konversi bentuk, pengaturan penyandian, dan banyak lagi."
 "title": "Menguasai Manipulasi Dokumen dengan Aspose.Words untuk Python: Panduan Lengkap"

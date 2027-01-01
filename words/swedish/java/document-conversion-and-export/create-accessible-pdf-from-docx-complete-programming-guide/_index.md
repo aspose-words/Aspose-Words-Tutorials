@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Skapa en tillgänglig PDF från en DOCX‑fil snabbt. Lär dig konvertera

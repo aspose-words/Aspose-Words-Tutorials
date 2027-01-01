@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: 學習如何在 C# 中使用 Word 的自訂形狀來插入矩形形狀、將多個形狀分組，以及在 Word 文件中隱藏形狀。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Převod dokumentu Word do přístupného PDF pomocí Aspose.Words v C#. Naučte

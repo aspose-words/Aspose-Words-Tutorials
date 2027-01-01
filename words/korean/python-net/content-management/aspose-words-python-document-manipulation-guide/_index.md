@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-03-29"
 "description": "Aspose.Words를 사용하여 Python에서 문서 조작을 마스터하는 방법을 알아보세요. 이 가이드에서는 도형 변환, 인코딩 설정 등을 다룹니다."
 "title": "Aspose.Words for Python을 활용한 문서 조작 마스터하기: 종합 가이드"

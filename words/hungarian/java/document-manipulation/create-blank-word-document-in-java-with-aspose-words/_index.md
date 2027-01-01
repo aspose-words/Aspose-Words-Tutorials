@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Üres Word-dokumentum létrehozása az Aspose.Words for Java használatával

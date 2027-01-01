@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Konvertálja a docx-et markdownra Python használatával. Tanulja meg, hogyan

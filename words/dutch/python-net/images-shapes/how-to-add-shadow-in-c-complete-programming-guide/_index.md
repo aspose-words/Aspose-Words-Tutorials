@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Hoe je schaduw toevoegt in C# met een eenvoudig codevoorbeeld. Leer hoe

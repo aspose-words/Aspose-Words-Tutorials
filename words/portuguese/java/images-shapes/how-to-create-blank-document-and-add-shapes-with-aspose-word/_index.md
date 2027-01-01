@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Crie um documento em branco e insira uma forma retangular, elipse e agrupe

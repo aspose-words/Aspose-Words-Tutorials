@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: C#'ta gölge ekleme, basit bir kod örneği ile. Gölge mesafesini nasıl

@@ -319,6 +319,6 @@ J: Aspose.Words untuk Java mendukung Java 8 hingga Java 17, termasuk semua r
 
 ## Tutorial Terkait
 
-- [Menambahkan Kontrol Konten dalam Dokumen Word dengan Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Menambahkan Kontrol Konten dalam Dokumen Word dengan Aspose Words
 - [Ekstrak Hyperlink Word Java – Manajemen Hyperlink Master dengan Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Cara membuat field formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)

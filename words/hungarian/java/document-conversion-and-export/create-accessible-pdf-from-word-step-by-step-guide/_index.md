@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Hozzon létre akadálymentes PDF-et egy DOCX fájlból – convert Word to

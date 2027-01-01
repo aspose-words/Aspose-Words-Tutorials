@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Jak odzyskać plik DOCX przy użyciu Aspose.Words oraz konwertować DOCX

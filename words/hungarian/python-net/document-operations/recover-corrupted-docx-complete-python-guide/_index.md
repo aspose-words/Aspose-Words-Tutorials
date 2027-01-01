@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Helyreállítsa a sérült DOCX fájlokat Pythonban az Aspose.Words segítségével.

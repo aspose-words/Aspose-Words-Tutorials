@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: เรียนรู้วิธีสร้างคอนโทรล ActiveX ตั้งค่าขนาดปุ่ม และเพิ่มปุ่มลงใน Word

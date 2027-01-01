@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Aprenda cómo convertir docx a markdown, exportar imágenes a una sub‑carpeta

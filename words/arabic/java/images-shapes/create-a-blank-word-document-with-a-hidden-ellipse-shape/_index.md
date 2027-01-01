@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: إنشاء مستند Word فارغ وإخفاء شكل بيضاوي باستخدام Aspose.Words. تعلّم

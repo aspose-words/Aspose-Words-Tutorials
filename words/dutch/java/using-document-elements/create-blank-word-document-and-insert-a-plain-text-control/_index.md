@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Maak een leeg Word‑document met C# en stel placeholder‑tekst in, sla

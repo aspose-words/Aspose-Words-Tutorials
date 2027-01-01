@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Lär dig hur du bäddar in bilder i markdown när du konverterar Word till

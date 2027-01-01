@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Erstelle ein Word‑Dokument programmgesteuert und lerne, wie man die Schaltfläche

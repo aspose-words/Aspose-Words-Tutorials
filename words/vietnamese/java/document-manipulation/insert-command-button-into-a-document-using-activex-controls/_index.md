@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Chèn nút lệnh vào tài liệu bằng ActiveX. Tìm hiểu cách thêm nút tương

@@ -266,4 +266,4 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak eksportować Markdown przy użyciu Aspose.Words for Java](/words/pl/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [Konwertuj docx do markdown – Eksportuj równania matematyczne do LaTeX przy użyciu Aspose.Words](/words/pl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [osadzanie obrazów markdown – Kompletny przewodnik po konwersji dokumentów Word](/words/pl/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- osadzanie obrazów markdown – Kompletny przewodnik po konwersji dokumentów Word

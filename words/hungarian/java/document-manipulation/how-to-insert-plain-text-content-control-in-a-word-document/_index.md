@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Tanulja meg, hogyan szúrjon be egyszerű szöveges tartalomvezérlőt az

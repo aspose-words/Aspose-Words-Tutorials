@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: 如何在 C# 中添加阴影并提供简易代码示例。了解如何设置阴影距离、自定义颜色，以及为图形创建深度。

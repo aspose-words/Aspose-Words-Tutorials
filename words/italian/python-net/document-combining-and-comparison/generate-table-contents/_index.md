@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Crea un indice intuitivo con Aspose.Words per Python. Impara a generare, personalizzare e aggiornare la struttura del tuo documento in modo semplice e intuitivo."
 "linktitle": "Creazione di un indice completo per documenti Word"
 "second_title": "API di gestione dei documenti Python Aspose.Words"

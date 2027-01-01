@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Shrňte Word dokument pomocí OpenAI v C#. Naučte se načíst velký dokument,

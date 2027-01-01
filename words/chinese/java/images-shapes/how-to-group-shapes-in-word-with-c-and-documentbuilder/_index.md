@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: 学习如何使用 C# 在 Word 中对形状进行分组。本指南展示了如何插入矩形形状、将多个形状分组以及以编程方式创建空白 Word 文件。

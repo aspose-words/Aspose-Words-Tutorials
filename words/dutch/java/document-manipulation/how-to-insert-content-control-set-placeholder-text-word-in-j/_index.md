@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Hoe content controls in te voegen, placeholder‑tekst in te stellen in

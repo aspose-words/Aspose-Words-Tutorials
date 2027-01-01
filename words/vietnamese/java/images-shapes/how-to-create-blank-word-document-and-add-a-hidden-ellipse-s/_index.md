@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Tạo tài liệu Word trống có một hình ellipse ẩn bằng C#. Tìm hiểu cách

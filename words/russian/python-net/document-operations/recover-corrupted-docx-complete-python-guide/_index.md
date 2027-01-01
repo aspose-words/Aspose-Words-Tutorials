@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Восстановление повреждённых файлов DOCX в Python с помощью Aspose.Words.

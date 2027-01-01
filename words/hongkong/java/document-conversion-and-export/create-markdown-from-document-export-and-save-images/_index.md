@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: 了解如何將 docx 轉換為 markdown、將圖片匯出至子資料夾，並使用 Aspose.Words for .NET 儲存結果。逐步說明指南，提供最佳實踐技巧。

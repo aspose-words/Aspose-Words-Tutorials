@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Maak een nieuw Word‑document met een platte‑tekst Structured Document

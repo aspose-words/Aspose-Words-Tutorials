@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Jak dodać cień w C# przy użyciu prostego przykładu kodu. Dowiedz się,

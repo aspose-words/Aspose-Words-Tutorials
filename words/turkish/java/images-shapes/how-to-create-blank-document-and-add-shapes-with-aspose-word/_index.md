@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Aspose.Words kullanarak C#’ta boş bir belge oluşturun ve dikdörtgen şekli,

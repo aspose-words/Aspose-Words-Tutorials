@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Crea un documento vuoto e inserisci una forma rettangolare, un'ellisse

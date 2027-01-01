@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Konvertálja a Word dokumentumot PDF-re, és hozza létre a hozzáférhető

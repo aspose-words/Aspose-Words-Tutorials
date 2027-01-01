@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Aspose.Words를 사용하여 Python에서 Office 수식을 LaTeX로 내보내는 방법을 배워보세요. 이 단계별 가이드는

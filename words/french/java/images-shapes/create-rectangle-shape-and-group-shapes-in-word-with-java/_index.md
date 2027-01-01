@@ -219,5 +219,5 @@ N’hésitez pas à expérimenter avec différentes couleurs, tailles et transfo
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Add rectangle shape and group shapes in Java](/words/fr/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
-- [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/fr/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words
 - [Create word document java – hide shape and set fill color](/words/fr/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

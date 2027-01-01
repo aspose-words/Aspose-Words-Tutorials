@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Cómo agregar SDT rápidamente con Aspose.Words. Aprende a crear un marcador

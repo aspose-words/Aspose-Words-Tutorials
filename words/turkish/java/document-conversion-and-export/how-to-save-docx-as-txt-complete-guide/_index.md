@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-24
 description: Aspose.Words kullanarak DOCX'i TXT olarak kaydetme – docx'i txt'ye nasıl

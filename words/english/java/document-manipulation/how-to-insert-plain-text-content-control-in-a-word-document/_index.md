@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Learn to insert plain text content control using Aspose.Words in C#.

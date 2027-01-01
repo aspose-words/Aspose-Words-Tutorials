@@ -205,4 +205,4 @@ Selamat coding, dan jangan ragu meninggalkan komentar jika Anda menemui kendala!
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/id/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Cara Menambahkan Bayangan di C# – Panduan Pemrograman Lengkap](/words/id/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
+- Cara Menambahkan Bayangan di C# – Panduan Pemrograman Lengkap

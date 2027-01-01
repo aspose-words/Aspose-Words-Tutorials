@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: حوّل docx إلى markdown في C# بسرعة، وتعرّف على كيفية تصدير الصور من docx

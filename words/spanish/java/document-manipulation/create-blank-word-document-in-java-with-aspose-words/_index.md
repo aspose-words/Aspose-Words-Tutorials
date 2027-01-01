@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Crear un documento de Word en blanco usando Aspose.Words para Java –

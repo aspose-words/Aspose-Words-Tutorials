@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Scopri come salvare un documento Word .NET creando una forma rettangolare,

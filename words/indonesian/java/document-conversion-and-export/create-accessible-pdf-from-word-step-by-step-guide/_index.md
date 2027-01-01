@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Buat PDF yang dapat diakses dari file DOCX – konversi Word ke PDF, simpan

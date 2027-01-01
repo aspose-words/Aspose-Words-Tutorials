@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: docx를 일반 텍스트로 저장하는 방법, docx를 txt로 변환하는 방법, 수식을 LaTeX로 내보내는 방법을 배웁니다.

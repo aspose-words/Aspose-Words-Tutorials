@@ -279,5 +279,5 @@ A: Wenn `PdfCompliance.PDF_UA_2` gesetzt ist, erstellt Aspose.Words einen konfor
 ## Verwandte Tutorials
 
 - [DOCX als PDF mit Aspose Words vollständiger Java‑Leitfaden](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [DOCX nach PDF exportieren – vollständiger Leitfaden zur Erstellung barrierefreier PDFs](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- DOCX nach PDF exportieren – vollständiger Leitfaden zur Erstellung barrierefreier PDFs
 - [DOCX nach PDF in Java – Schritt‑für‑Schritt‑Leitfaden](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)

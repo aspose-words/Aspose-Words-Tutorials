@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: DOCX를 마크다운으로 변환하면서 이미지 이름을 바꾸는 방법. 이미지 이름을 변경하고 Word를 사용자 지정 이미지 파일명으로

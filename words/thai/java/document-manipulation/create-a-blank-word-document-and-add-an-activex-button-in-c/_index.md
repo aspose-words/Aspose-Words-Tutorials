@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: สร้างเอกสาร Word ว่างด้วย C# และเรียนรู้วิธีแทรกคอนโทรล ActiveX รวมถึงปุ่มโดยใช้

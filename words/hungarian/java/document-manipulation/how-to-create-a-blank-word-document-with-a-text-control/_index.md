@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Tanulja meg, hogyan hozhat létre egy üres Word-dokumentumot, adjon hozzá

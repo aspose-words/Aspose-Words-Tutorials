@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Maak snel een toegankelijke PDF van een DOCX‑bestand. Leer hoe je docx

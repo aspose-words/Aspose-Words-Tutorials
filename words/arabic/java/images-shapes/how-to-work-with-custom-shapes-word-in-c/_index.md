@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: تعلم كيفية استخدام الأشكال المخصصة في Word باستخدام C# لإدراج شكل مستطيل،

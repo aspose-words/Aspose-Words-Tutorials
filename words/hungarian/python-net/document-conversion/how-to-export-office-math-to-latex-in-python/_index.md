@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Tanulja meg, hogyan exportálhatja az Office matematikát LaTeX-be Pythonban

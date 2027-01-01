@@ -230,5 +230,5 @@ loadOptions.setEncoding(java.nio.charset.StandardCharsets.ISO_8859_1);
 निम्नलिखित ट्यूटोरियल्स इस गाइड में दिखाए गए तकनीकों पर आधारित निकट संबंधित विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
 - [Aspose.Words for Java के साथ Markdown लोड विकल्पों में महारत हासिल करें](/words/hi/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Aspose.Words for Java के साथ markdown को docx में बदलें – चरण‑दर‑चरण गाइड](/words/hi/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
+- Aspose.Words for Java के साथ markdown को docx में बदलें – चरण‑दर‑चरण गाइड
 - [Aspose Words Java के साथ Markdown लोड विकल्पों में महारत](/words/hi/java/document-operations/master-markdown-load-options-aspose-words-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Aspose.Words를 사용하여 Word에서 도형에 그림자를 추가합니다. 몇 줄만으로 Word에서 그림자 색상을 변경하고,

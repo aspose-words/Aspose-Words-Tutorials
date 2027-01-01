@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Ekspor DOCX menjadi markdown di C# dengan kode langkah demi langkah.

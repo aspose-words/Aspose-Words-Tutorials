@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: 使用 Aspose.Words for Java 创建空白 Word 文档——学习设置占位符文本、添加纯文本控件，并将文档保存为 docx。

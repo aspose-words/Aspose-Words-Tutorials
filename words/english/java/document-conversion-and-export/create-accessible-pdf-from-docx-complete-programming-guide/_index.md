@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Create accessible PDF from a DOCX file quickly. Learn to convert docx

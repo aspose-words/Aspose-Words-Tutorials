@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Rychle převádějte docx na markdown. Naučte se, jak uložit Word jako markdown,

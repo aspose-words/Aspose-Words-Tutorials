@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: C#でWordコンテンツコントロールにプレースホルダー テキストを設定します。カスタムタグの作成方法、プレーンテキスト コントロールの挿入方法、そして

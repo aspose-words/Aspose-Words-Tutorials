@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: 使用逐步代码在 Java 中创建可访问的 PDF。了解如何为可访问性标记 PDF，并使用 PdfSaveOptions 启用 PDF 标记。

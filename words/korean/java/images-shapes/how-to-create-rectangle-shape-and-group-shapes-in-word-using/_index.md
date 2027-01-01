@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: C#를 사용하여 Word 문서에 사각형 도형을 만드는 방법을 배웁니다. 이 가이드는 도형 크기 설정, 도형 위치 설정 및 Word에서

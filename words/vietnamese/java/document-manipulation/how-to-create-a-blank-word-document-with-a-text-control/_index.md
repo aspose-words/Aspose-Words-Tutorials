@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Tìm hiểu cách tạo tài liệu Word trống, chèn điều khiển văn bản thuần,

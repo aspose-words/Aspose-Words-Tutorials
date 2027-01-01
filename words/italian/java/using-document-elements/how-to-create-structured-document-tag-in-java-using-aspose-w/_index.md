@@ -208,6 +208,6 @@ Sperimenta con diversi tipi di tag, titoli e posizioni di file. L'API Aspose.Wor
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [Create New Word Document – Guida passo‑a‑passo per aggiungere un Structured Tag](/words/it/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
+- Create New Word Document – Guida passo‑a‑passo per aggiungere un Structured Tag
 - [Create word document with a plain text content control](/words/it/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Add content control in Word document with Aspose.Words](/words/it/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Add content control in Word document with Aspose.Words

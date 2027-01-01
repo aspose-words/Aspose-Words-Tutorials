@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Voeg een opdrachtknop toe aan een document met ActiveX. Leer hoe je een

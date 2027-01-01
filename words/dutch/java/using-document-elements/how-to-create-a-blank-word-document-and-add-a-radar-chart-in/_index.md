@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Maak een leeg Word‑document en leer hoe je een radardiagram in een Word‑bestand

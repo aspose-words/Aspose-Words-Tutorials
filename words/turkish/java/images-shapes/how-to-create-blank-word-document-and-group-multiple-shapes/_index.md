@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: C#'ta boş bir Word belgesi oluşturun ve bir grup şekil eklemeyi öğrenin,

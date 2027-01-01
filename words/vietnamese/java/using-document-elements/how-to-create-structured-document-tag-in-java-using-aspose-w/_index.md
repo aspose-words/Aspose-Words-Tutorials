@@ -207,6 +207,6 @@ Hãy tự do thử nghiệm các loại tag, tiêu đề và vị trí tệp kh�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create New Word Document – Step‑by‑Step Guide to Adding a Structured Tag](/words/vi/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
+- Create New Word Document – Step‑by‑Step Guide to Adding a Structured Tag
 - [Create word document with a plain text content control](/words/vi/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Add content control in Word document with Aspose.Words](/words/vi/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Add content control in Word document with Aspose.Words

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Cách đổi tên hình ảnh khi chuyển DOCX sang markdown. Tìm hiểu cách thay

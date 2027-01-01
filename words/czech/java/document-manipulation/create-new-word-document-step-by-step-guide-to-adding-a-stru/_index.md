@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Vytvořte nový dokument Word s prostým textovým Structured Document Tag.

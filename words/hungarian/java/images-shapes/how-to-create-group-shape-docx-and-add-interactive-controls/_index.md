@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Ismerje meg, hogyan hozhat létre csoportos alakzatot docx-ben, szúrjon

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Dowiedz się, jak ukryć kształt w programie Word przy użyciu C#. Ten przewodnik

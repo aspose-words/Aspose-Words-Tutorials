@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: 使用 Aspose.Words 在 Word 文件中新增內容控制項。請依照此逐步指南，以程式方式插入純文字結構化文件標記（SDT）。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Tanulja meg, hogyan hozhat létre Word-dokumentumot C#-ban az Aspose.Words

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Быстро создайте доступный PDF из файла DOCX. Узнайте, как конвертировать

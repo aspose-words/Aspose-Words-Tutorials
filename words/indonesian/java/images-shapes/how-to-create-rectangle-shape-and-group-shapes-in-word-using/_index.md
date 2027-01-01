@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Pelajari cara membuat bentuk persegi panjang dalam dokumen Word dengan

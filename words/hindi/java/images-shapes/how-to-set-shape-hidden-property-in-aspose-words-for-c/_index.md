@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Words for C# में शेप की हिडन प्रॉपर्टी सेट करना सीखें। यह गाइड

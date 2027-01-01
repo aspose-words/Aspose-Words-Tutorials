@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Créez un document Word vierge et masquez une forme d'ellipse à l'aide

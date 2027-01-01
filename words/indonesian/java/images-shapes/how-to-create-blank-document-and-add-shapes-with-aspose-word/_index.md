@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-30
 description: Buat dokumen kosong dan sisipkan bentuk persegi panjang, elips, serta

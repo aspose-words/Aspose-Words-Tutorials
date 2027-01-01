@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Fügen Sie eine Befehls-Schaltfläche mit ActiveX in ein Dokument ein.

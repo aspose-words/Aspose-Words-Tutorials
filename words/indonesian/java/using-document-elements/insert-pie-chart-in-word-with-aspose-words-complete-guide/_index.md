@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Masukkan diagram lingkaran ke dalam dokumen Word menggunakan Aspose.Words.

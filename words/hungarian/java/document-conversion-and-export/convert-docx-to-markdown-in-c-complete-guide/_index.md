@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Konvertálja a docx-et markdown formátumba C#-ban gyorsan, tanulja meg,

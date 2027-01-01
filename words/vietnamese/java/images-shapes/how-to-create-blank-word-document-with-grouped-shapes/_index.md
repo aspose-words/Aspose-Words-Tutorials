@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Tìm hiểu cách tạo tài liệu Word trống, chèn hình chữ nhật và nhóm nhiều

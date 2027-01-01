@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Vytvořte prázdný dokument Word a skryjte eliptický tvar pomocí Aspose.Words.

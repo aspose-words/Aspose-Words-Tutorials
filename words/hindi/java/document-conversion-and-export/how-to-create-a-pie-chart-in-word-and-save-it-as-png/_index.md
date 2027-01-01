@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: जावा का उपयोग करके वर्ड में पाई चार्ट बनाना, डेटा सीरीज़ जोड़ना और चार्ट

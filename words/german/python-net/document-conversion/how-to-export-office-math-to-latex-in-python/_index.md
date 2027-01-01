@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Erfahren Sie, wie Sie Office‑Mathematik in Python mit Aspose.Words nach

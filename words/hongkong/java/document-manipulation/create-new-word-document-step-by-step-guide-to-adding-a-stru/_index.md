@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: 使用純文字結構化文件標記建立新的 Word 文件。學習如何在幾分鐘內使用 Aspose.Words 在 Word 中建立控制項。

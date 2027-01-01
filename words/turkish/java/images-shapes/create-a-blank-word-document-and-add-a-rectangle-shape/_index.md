@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Boş bir Word belgesi oluşturun, bir dikdörtgen şekli ekleyin ve Aspose.Words

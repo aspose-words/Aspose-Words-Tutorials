@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-10
 description: Pelajari cara menyimpan Word sebagai Markdown di C# dengan kode langkah

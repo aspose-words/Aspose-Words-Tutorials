@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Tạo tài liệu PDF bằng C# và học cách thêm hình chữ nhật, đặt màu nền,

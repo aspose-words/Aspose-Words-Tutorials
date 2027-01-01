@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-26
 description: Java'da adım adım kodla erişilebilir PDF oluşturun. PDF'yi erişilebilirlik

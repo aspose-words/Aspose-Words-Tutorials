@@ -282,4 +282,4 @@ java -cp ".:aspose-words-24.10.jar" HideShapeExample
 
 - [สร้างเอกสาร Word อย่างโปรแกรมเมติก, เพิ่มและซ่อนรูปร่างใน Java ด้วย Aspose.Words](/words/th/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [วิธีซ่อนรูปร่างในเอกสาร Word ด้วย Java](/words/th/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [สร้างเอกสาร .docx ว่างและเพิ่มรูปสี่เหลี่ยมที่ซ่อนด้วย Aspose.Words](/words/th/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- สร้างเอกสาร .docx ว่างและเพิ่มรูปสี่เหลี่ยมที่ซ่อนด้วย Aspose.Words

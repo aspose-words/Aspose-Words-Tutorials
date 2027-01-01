@@ -316,6 +316,6 @@ doc.save(YOUR_OUTPUT_DIRECTORY + "RemovedBookmarks.docx");
 
 ## دروس مرتبطة
 
-- [إضافة عنصر تحكم محتوى في مستند Word باستخدام Aspose Words](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- إضافة عنصر تحكم محتوى في مستند Word باستخدام Aspose Words
 - [استخراج الروابط التشعبية في Word Java – إتقان إدارة الروابط التشعبية مع Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)

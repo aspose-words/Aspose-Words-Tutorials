@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Konvertera docx till markdown i C# snabbt, lär dig hur du exporterar

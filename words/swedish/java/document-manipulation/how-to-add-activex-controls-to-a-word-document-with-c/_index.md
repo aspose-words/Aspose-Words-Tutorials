@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Lär dig hur du lägger till ActiveX‑kontroller i C# — infoga ActiveX‑kontroll,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Wstaw przycisk polecenia do dokumentu za pomocą ActiveX. Dowiedz się,

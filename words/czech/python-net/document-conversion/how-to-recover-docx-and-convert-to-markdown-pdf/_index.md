@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Jak obnovit DOCX pomocí Aspose.Words a převést DOCX na Markdown a PDF

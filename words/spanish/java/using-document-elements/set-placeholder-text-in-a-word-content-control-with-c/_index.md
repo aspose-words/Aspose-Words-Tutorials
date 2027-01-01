@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: Establecer texto de marcador de posición en un control de contenido de

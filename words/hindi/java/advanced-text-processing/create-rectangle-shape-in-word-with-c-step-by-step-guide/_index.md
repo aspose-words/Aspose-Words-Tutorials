@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Word दस्तावेज़ .NET को सहेजना सीखें, जिसमें rectangle shape बनाना, shadow

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-10
 description: เรียนรู้วิธีบันทึกไฟล์ Word เป็น Markdown ด้วย C# พร้อมโค้ดขั้นตอนต่อขั้นตอน

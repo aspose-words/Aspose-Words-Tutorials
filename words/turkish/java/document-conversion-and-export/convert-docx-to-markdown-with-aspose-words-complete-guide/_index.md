@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: docx'i hızlı bir şekilde markdown'a dönüştürün. Word'ü markdown olarak

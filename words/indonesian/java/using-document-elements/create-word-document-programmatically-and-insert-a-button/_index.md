@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Buat dokumen Word secara programatis dan pelajari cara menyimpan tombol

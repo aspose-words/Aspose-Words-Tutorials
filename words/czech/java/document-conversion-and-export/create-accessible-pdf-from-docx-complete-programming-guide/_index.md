@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Rychle vytvořte přístupný PDF z DOCX souboru. Naučte se převádět docx

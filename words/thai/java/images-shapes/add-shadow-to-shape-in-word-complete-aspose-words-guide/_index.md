@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: เพิ่มเงาให้กับรูปทรงใน Word ด้วย Aspose.Words. เรียนรู้วิธีเปลี่ยนสีเงาใน

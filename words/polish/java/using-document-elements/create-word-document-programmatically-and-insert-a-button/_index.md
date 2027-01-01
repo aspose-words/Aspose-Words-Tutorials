@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Utwórz dokument Word programowo i dowiedz się, jak dodać przycisk zapisywania

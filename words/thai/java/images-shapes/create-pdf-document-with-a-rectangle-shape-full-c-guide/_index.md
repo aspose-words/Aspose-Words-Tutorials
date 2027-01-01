@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: สร้างเอกสาร PDF ด้วย C# และเรียนรู้วิธีเพิ่มรูปสี่เหลี่ยม ตั้งค่าสีเติม

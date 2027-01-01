@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Leer hoe je docx naar markdown converteert, afbeeldingen exporteert naar

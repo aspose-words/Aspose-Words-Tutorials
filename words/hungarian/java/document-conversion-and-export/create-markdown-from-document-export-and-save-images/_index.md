@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Ismerje meg, hogyan konvertálhat docx-et markdownra, exportálhatja a

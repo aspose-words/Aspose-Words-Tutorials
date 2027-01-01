@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Aprenda cómo insertar una elipse y cómo agregar una forma de rectángulo

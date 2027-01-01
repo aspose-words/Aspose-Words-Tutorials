@@ -317,6 +317,6 @@ A: Aspose.Words for Java는 Java 8부터 Java 17까지, 모든 LTS 릴리스
 
 ## 관련 튜토리얼
 
-- [Aspose Words를 사용한 Word 문서에 콘텐츠 컨트롤 추가](/words/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- Aspose Words를 사용한 Word 문서에 콘텐츠 컨트롤 추가
 - [Word Java 하이퍼링크 추출 – Aspose.Words와 함께하는 하이퍼링크 관리 마스터](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)
 - [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드 생성 및 콘텐츠 추가 방법](/words/java/document-manipulation/adding-content-using-documentbuilder/)

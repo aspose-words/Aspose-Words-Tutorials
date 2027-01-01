@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Tanulja meg, hogyan hozhat létre üres Word-dokumentumot, szúrjon be téglalap

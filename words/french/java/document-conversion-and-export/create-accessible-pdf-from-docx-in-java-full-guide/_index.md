@@ -282,5 +282,5 @@ A : Lorsque `PdfCompliance.PDF_UA_2` est défini, Aspose.Words crée un arbre de
 ## Tutoriels associés
 
 - [Enregistrer Docx en Pdf avec le guide complet Aspose Words Java](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Exporter Docx en Pdf – Guide complet pour créer un PDF accessible](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Exporter Docx en Pdf – Guide complet pour créer un PDF accessible
 - [Convertir Docx en Pdf en Java – Guide étape par étape](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)

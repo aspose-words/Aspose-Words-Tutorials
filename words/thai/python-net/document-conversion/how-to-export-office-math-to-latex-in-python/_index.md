@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: เรียนรู้วิธีส่งออก Office Math ไปยัง LaTeX ด้วย Python และ Aspose.Words

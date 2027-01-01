@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Cách chèn điều khiển nội dung, đặt văn bản chỗ giữ chỗ trong Java bằng

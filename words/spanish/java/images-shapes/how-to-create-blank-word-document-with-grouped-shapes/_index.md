@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Aprende a crear un documento Word en blanco, insertar una forma de rectángulo

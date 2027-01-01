@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Aspose.Words kullanarak Word'de elips eklemeyi ve dikdörtgen şekli eklemeyi

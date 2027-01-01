@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Как восстановить DOCX с помощью Aspose.Words и конвертировать DOCX в

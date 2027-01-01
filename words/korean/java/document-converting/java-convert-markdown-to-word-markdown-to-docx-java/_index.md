@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Java와 Aspose.Words를 사용해 마크다운을 빠르게 Word로 변환하세요. 몇 단계만으로 마크다운을 docx(Java)

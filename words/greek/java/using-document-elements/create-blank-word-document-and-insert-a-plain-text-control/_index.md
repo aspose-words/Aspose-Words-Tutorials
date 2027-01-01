@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Δημιουργήστε κενό έγγραφο Word χρησιμοποιώντας C# και ορίστε κείμενο

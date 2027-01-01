@@ -260,6 +260,6 @@ Neváhejte experimentovat s kódem, upravovat názvy a integrovat řešení do v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit prázdný Word dokument a vložit ovládací prvek prostého textu pomocí Aspose.Words pro .NET (C#)](/words/cs/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [Jak vložit ovládací prvek prostého textu do Word dokumentu pomocí Aspose.Words API pro .NET (C#)](/words/cs/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
+- Vytvořit prázdný Word dokument a vložit ovládací prvek prostého textu pomocí Aspose.Words pro .NET (C#)
+- Jak vložit ovládací prvek prostého textu do Word dokumentu pomocí Aspose.Words API pro .NET (C#)
 - [Jak přidat ovládací prvek a vytvořit Word dokument s Aspose – kompletní](/words/cs/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: जानें कि कैसे docx को साधारण टेक्स्ट के रूप में सहेजें, docx को txt में

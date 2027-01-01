@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Converteer docx snel naar markdown. Leer hoe je Word opslaat als markdown,

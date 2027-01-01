@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Преобразуйте Word в PDF и создайте доступный PDF (PDF/UA‑2) с помощью

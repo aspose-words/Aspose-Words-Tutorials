@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Tóm tắt tài liệu Word bằng OpenAI trong C#. Học cách tải tài liệu lớn,

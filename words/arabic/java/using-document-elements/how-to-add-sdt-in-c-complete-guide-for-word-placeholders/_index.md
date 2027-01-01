@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: كيفية إضافة SDT بسرعة باستخدام Aspose.Words. تعلّم إنشاء عنصر نائب للكلمة

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-07
 description: Δημιουργήστε κενό έγγραφο Word χρησιμοποιώντας το Aspose.Words for Java

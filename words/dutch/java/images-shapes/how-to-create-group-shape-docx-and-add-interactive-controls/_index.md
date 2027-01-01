@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-05
 description: Leer hoe je een groepsvorm‑docx maakt, een ActiveX‑commando‑knop invoegt

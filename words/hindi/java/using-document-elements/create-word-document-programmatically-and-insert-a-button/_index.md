@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: प्रोग्रामेटिकली वर्ड दस्तावेज़ बनाएं और सीखें कि कैसे वर्ड दस्तावेज़

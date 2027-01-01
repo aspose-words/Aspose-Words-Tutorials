@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Tạo tài liệu Word bằng lập trình và học cách lưu tài liệu Word bằng nút,

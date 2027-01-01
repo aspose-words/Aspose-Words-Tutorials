@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-10
 description: Apprenez à enregistrer Word au format Markdown en C# avec un code étape

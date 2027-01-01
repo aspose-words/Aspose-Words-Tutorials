@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Crear un documento de Word en blanco con una elipse oculta usando C#.

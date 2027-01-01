@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Erfahren Sie, wie Sie ein Word‑Dokument in C# mit Aspose.Words erstellen,

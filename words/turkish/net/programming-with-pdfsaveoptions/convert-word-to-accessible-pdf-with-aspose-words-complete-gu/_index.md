@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Aspose.Words kullanarak C#’ta Word belgesini erişilebilir PDF’ye dönüştürün.

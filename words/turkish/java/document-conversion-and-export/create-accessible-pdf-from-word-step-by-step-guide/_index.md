@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Bir DOCX dosyasından erişilebilir PDF oluşturun – Word'ü PDF'ye dönüştürün,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: สร้างเอกสาร Word ด้วยโปรแกรมโดยใช้ C#. เรียนรู้วิธีสร้างคอนเทนต์คอนโทรลใน

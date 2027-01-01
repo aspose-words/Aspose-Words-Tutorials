@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Skapa ett tomt Word‑dokument med en dold ellips med C#. Lär dig hur du

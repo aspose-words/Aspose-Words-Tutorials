@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Leer hoe je een vorm in Word kunt verbergen met C#. Deze gids laat ook

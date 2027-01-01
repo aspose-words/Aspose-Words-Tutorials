@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: Aspose.Words for C# を使用して、rectangle shape を作成し、shadow effect を追加し、ファイルをエクスポートすることで、.NET

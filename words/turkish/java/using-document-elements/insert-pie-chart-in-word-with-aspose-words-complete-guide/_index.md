@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Aspose.Words kullanarak bir Word belgesine pasta grafiği ekleyin. Sadece

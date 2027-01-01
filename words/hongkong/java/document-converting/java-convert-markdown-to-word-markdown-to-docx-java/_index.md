@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: 使用 Aspose.Words，Java 快速將 Markdown 轉換為 Word。了解如何在幾個步驟內將 markdown 轉換為 docx（Java），並取得可直接使用的

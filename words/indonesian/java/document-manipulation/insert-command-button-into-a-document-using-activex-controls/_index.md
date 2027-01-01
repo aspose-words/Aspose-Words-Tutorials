@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Masukkan tombol perintah ke dalam dokumen dengan ActiveX. Pelajari cara

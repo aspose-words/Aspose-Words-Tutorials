@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: C#를 사용해 docx를 빠르게 서명하는 방법. 인증서를 이용해 워드 문서를 디지털 서명하고, 서명을 적용하며, pfx를 활용한

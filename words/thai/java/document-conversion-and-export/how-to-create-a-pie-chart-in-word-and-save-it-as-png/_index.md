@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: เรียนรู้วิธีสร้างแผนภูมิวงกลมใน Word, เพิ่มชุดข้อมูล, และบันทึกแผนภูมิเป็น

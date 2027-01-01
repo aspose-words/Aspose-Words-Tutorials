@@ -1,4 +1,5 @@
 ---
+draft: true
 "description": "Aspose.Words for Python を使って、読みやすい目次を作成しましょう。ドキュメントの構造をシームレスに生成、カスタマイズ、更新する方法を学びましょう。"
 "linktitle": "Word文書の包括的な目次を作成する"
 "second_title": "Aspose.Words Python ドキュメント管理 API"

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Сохраните Word в PDF с помощью Aspose.Words в Python. Узнайте, как конвертировать

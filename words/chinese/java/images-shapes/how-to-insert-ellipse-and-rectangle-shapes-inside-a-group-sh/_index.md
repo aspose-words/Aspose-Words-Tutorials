@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: 学习如何使用 Aspose.Words 在 Word 中插入椭圆以及添加矩形形状。包括将光标移动到形状以及如何创建组合形状。

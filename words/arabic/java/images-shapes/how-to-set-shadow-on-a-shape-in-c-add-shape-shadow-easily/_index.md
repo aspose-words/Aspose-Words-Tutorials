@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: كيفية تعيين الظل على شكل بسرعة. تعلّم كيفية إضافة ظل للشكل، وتعيين لون

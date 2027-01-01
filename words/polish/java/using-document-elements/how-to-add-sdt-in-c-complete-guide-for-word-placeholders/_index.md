@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Jak szybko dodać SDT przy użyciu Aspose.Words. Dowiedz się, jak utworzyć

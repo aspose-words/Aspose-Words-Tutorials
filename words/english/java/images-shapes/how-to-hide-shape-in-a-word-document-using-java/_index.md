@@ -215,5 +215,5 @@ Exploring these extensions will deepen your control over Word document automatio
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create rectangle shape in Word with Java – Full Guide](/words/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Add shadow to shape in Word – Complete Aspose.Words Guide
 - [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

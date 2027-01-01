@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Thêm điều khiển nội dung vào tài liệu Word bằng Aspose.Words. Thực hiện

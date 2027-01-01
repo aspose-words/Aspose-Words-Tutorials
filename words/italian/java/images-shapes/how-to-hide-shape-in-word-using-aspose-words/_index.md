@@ -281,4 +281,4 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Crea un documento Word programmaticamente, aggiungi e nascondi una forma in Java usando Aspose.Words](/words/it/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Come nascondere una forma in un documento Word usando Java](/words/it/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Crea un documento Word .docx vuoto e aggiungi una forma rettangolare nascosta con Aspose.Words](/words/it/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- Crea un documento Word .docx vuoto e aggiungi una forma rettangolare nascosta con Aspose.Words

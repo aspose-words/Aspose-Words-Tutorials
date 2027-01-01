@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-10
 description: C# में चरण‑दर‑चरण कोड के साथ Word को Markdown के रूप में सहेजना सीखें,

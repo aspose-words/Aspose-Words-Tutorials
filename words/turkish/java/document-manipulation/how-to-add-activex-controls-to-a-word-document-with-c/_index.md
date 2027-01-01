@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: C#'de ActiveX denetimlerini eklemeyi öğrenin—ActiveX denetimi ekleyin,

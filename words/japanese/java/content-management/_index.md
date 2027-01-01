@@ -176,5 +176,5 @@ A: 評価には一時ライセンスで問題ありませんが、本番環境�
 ## 関連チュートリアル
 
 - [Aspose Words Java PDF ブックマークアウトラインレベル](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Aspose Words を使用した Java の空白 Word ドキュメント作成](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Aspose Words を使用した Java の空白 Word ドキュメント作成
 - [Word のハイパーリンク抽出 – Aspose.Words でハイパーリンク管理をマスター](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

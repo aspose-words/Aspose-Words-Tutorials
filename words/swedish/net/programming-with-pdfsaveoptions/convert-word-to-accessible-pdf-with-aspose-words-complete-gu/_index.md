@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Konvertera Word till tillgänglig PDF med Aspose.Words i C#. Lär dig PDF/UA‑efterlevnad,

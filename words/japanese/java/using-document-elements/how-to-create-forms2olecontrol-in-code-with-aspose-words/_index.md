@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Aspose.Words DocumentBuilder を使用してコードで forms2olecontrol を作成する方法を学びます。このステップバイステップガイドでは、ActiveX

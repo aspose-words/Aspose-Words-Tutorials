@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Masukkan bentuk persegi panjang dalam dokumen Word dengan C#. Pelajari

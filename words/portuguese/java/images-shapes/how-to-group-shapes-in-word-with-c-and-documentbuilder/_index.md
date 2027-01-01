@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Aprenda como agrupar formas no Word usando C#. Este guia mostra como

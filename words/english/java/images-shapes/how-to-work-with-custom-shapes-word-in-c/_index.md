@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Learn how to use custom shapes word in C# to insert rectangle shape,

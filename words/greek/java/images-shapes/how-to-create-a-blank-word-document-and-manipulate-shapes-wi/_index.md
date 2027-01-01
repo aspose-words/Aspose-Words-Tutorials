@@ -211,5 +211,5 @@ public class GroupShapeDemo {
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Πώς να δημιουργήσετε ένα κενό έγγραφο Word και να ομαδοποιήσετε σχήματα σε Java](/words/el/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Πώς να δημιουργήσετε και να εισάγετε σχήματα έλλειψης και ορθογωνίου μέσα σε ένα group shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/el/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- Πώς να δημιουργήσετε και να εισάγετε σχήματα έλλειψης και ορθογωνίου μέσα σε ένα group shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words
 - [Δημιουργία εγγράφου Word προγραμματιστικά, προσθήκη και απόκρυψη σχήματος σε Java χρησιμοποιώντας Aspose.Words](/words/el/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

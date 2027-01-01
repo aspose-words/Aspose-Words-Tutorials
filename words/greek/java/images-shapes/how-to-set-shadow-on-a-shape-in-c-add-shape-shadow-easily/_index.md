@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: Πώς να ορίσετε σκιά σε ένα σχήμα γρήγορα. Μάθετε πώς να προσθέσετε σκιά

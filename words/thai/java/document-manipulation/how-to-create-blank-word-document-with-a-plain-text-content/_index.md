@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: เรียนรู้วิธีสร้างเอกสาร Word เปล่าและแทรกการควบคุมเนื้อหาแบบข้อความธรรมดา

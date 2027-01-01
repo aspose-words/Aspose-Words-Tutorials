@@ -248,6 +248,6 @@ txtOptions.PreserveTableLayout = true; // Keeps table structures in plain text
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [แปลง Docx เป็น Markdown ด้วย Aspose Words คู่มือเต็ม](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
+- แปลง Docx เป็น Markdown ด้วย Aspose Words คู่มือเต็ม
 - [บันทึกเอกสารเป็น Docx แปลง Markdown เป็น Word ด้วย Java](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [ส่งออก Word เป็น Markdown คู่มือ Java ด้วย Aspose Words](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)

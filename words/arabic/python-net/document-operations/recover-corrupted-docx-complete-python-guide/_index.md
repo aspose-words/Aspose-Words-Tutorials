@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: استعادة ملفات DOCX التالفة في بايثون باستخدام Aspose.Words. تعلم كيفية

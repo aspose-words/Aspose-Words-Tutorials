@@ -274,4 +274,4 @@ Genom att följa stegen ovan vet du nu hur du **create QR code Java**‑bilder o
 
 - [Skapa PDF från Word med streckkodsgenerering – Aspose.Words för Java](/words/java/document-conversion-and-export/using-barcode-generation/)
 - [Spara Word som PDF med Aspose Words steg‑för‑steg Java‑guide](/words/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
-- [Skapa tomt Word‑dokument i Java med Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Skapa tomt Word‑dokument i Java med Aspose Words

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Java konwertuj Markdown na Word szybko przy użyciu Aspose.Words. Dowiedz

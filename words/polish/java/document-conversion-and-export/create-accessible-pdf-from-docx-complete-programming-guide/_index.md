@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Utwórz dostępny PDF z pliku DOCX szybko. Dowiedz się, jak konwertować

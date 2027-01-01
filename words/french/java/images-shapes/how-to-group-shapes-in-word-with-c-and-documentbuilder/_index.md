@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Apprenez à regrouper des formes dans Word avec C#. Ce guide montre comment

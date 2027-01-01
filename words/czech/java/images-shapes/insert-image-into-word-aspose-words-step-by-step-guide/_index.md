@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Vložte obrázek do Wordu pomocí Aspose.Words a naučte se, jak skrýt obrázek

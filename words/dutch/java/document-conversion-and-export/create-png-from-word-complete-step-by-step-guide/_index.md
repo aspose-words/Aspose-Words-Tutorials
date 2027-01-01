@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Maak snel PNG's van Word met C#. Leer hoe je Word naar PNG converteert,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: DOCX'i markdown'a dönüştürürken resimlerin adını nasıl değiştireceğinizi

@@ -266,4 +266,4 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [Aspose.Words for Java ile Markdown Dışa Aktarma Nasıl Yapılır](/words/tr/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [docx'i markdown'a Dönüştür – Aspose.Words ile Matematik Denklemlerini LaTeX'e Dışa Aktarma](/words/tr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [markdown'da görüntü ekleme – Word Belgelerini Dönüştürme Tam Kılavuzu](/words/tr/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- markdown'da görüntü ekleme – Word Belgelerini Dönüştürme Tam Kılavuzu

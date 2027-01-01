@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: Dowiedz się, jak utworzyć prostokątny kształt w dokumencie Word przy

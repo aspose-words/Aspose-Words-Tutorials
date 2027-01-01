@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-11
 description: Uložte Word jako PDF pomocí Aspose.Words v Pythonu. Naučte se, jak převést

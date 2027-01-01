@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: สร้าง markdown จาก Word ด้วย C# อย่างรวดเร็ว – เรียนรู้วิธีแปลง docx

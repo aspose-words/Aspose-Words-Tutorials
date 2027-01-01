@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Tạo tài liệu Word trống bằng C# và đặt văn bản giữ chỗ, sau đó lưu tài

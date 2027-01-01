@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Buat dokumen Word kosong dan tambahkan bentuk persegi panjang di C#.

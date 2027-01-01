@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: How to add shadow in C# with a simple code example. Learn how to set

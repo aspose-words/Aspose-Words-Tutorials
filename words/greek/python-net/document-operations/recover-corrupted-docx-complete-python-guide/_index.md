@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: Ανακτήστε κατεστραμμένα αρχεία DOCX σε Python χρησιμοποιώντας το Aspose.Words.

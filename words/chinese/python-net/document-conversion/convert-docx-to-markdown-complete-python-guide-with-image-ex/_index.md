@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: 使用 Python 将 docx 转换为 markdown。学习从 Word 中提取图片，并使用自定义回调保存 markdown 输出。

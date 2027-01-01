@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: सादा‑पाठ Structured Document Tag के साथ नया Word दस्तावेज़ बनाएं। Aspose.Words

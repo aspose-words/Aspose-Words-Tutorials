@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Utwórz dokument PDF w C# i dowiedz się, jak dodać kształt prostokąta,

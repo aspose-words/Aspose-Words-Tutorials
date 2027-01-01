@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Hur man lägger till skugga i C# med ett enkelt kodexempel. Lär dig hur

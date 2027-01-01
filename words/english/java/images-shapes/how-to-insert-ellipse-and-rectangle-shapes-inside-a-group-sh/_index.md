@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Learn how to insert ellipse and how to add rectangle shape in Word using

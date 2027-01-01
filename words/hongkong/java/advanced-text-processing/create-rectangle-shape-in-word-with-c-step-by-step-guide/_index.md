@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-28
 description: 了解如何透過建立矩形形狀、加入陰影效果，並使用 Aspose.Words for C# 匯出檔案，以在 .NET 中儲存 Word 文件。請依循步驟說明指南。

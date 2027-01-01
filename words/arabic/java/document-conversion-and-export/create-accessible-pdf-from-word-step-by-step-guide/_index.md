@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: إنشاء ملف PDF قابل للوصول من ملف DOCX – تحويل Word إلى PDF، حفظ DOCX

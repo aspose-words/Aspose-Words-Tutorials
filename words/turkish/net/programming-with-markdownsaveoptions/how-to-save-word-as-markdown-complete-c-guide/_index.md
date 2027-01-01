@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-10
 description: C# ile Word'ü Markdown olarak kaydetmeyi adım adım kod örnekleriyle öğrenin;

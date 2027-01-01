@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: เรียนรู้วิธีฝังรูปภาพ markdown เมื่อแปลง Word เป็น Markdown ด้วย Aspose.Words.

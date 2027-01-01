@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-19
 description: 學習如何將 docx 儲存為純文字、將 docx 轉換為 txt，並將數學公式匯出為 LaTeX。內含一步一步的 C# 程式碼，示範從 docx

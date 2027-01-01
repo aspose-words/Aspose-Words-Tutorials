@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-15
 description: Cara menyisipkan kontrol konten, mengatur teks placeholder di Word menggunakan

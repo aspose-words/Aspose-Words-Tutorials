@@ -272,5 +272,5 @@ public class PdfUaDemo {
 ## Související tutoriály
 
 - [Vytvoření přístupného PDF krok za krokem – průvodce převodem Wordu na](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Export Docx do PDF – kompletní průvodce tvorbou přístupného PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Export Docx do PDF – kompletní průvodce tvorbou přístupného PDF
 - [Generování přístupného PDF z Wordu s Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aprenda como definir a propriedade Hidden de uma forma no Aspose.Words

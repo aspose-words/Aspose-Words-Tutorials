@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Konvertera Word till PDF och skapa en tillgänglig PDF (PDF/UA‑2) med

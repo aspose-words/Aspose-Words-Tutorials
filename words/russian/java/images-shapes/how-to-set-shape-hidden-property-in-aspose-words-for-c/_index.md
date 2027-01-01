@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Узнайте, как установить свойство скрытия формы в Aspose.Words для C#.

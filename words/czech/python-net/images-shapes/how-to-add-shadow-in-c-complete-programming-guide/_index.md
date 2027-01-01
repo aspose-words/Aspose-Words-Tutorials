@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Jak přidat stín v C# pomocí jednoduchého příkladu kódu. Naučte se nastavit

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: إدراج شكل باستخدام DocumentBuilder في C# لإنشاء أشكال مجمعة في ملف DOCX.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Создайте документ Word программно и изучите, как сохранить кнопку сохранения

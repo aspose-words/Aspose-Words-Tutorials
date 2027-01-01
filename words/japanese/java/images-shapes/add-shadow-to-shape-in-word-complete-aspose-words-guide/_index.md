@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Aspose.Words を使用して Word の図形に影を追加します。数行のコードで、Word の影の色を変更し、オフセット、ぼかし、透明度を設定する方法を学びましょう。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Naučte se, jak přidávat ActiveX ovládací prvky v C# — vložit ActiveX

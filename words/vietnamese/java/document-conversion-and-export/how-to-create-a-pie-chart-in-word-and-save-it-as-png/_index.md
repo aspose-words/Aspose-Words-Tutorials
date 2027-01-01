@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Học cách tạo biểu đồ tròn trong Word, thêm chuỗi dữ liệu và lưu biểu

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Erstellen Sie schnell ein barrierefreies PDF aus einer DOCX-Datei. Lernen

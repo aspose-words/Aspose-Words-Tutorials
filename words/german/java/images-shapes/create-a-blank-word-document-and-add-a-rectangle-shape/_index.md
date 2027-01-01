@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Erstellen Sie ein leeres Word‑Dokument, fügen Sie eine Rechteckform hinzu

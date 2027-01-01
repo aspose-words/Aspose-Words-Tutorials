@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: How to set shadow on a shape quickly. Learn how to add shape shadow,

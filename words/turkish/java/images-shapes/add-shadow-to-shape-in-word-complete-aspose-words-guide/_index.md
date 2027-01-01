@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Aspose.Words kullanarak Word’de şekle gölge ekleyin. Word’de gölge rengini

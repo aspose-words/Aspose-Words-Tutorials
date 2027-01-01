@@ -250,6 +250,6 @@ N’hésitez pas à expérimenter et à partager vos résultats. Si vous rencont
 
 ## Tutoriels associés
 
-- [Convertir Docx en Markdown avec Aspose Words – Guide complet](/words/java/document-conversion-and-export/convert-docx-to-markdown-with-aspose-words-complete-guide/)
+- Convertir Docx en Markdown avec Aspose Words – Guide complet
 - [Enregistrer le document en Docx – Convertir Markdown en Word avec Java](/words/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
 - [Exporter Word en Markdown – Guide Java utilisant Aspose Words](/words/java/document-conversion-and-export/export-word-to-markdown-java-guide-using-aspose-words/)

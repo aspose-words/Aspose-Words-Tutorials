@@ -277,5 +277,5 @@ A: Když je nastaveno `PdfCompliance.PDF_UA_2`, Aspose.Words vytvoří shodný s
 ## Související tutoriály
 
 - [Uložit Docx jako PDF s kompletním průvodcem Aspose Words pro Java](/words/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Export Docx do PDF – kompletní průvodce tvorbou přístupného PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Export Docx do PDF – kompletní průvodce tvorbou přístupného PDF
 - [Převod Docx na PDF v Javě – krok za krokem průvodce](/words/java/document-converting/convert-docx-to-pdf-in-java-step-by-step-guide/)

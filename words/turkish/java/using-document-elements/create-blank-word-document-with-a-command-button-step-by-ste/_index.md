@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Aspose.Words kullanarak boş bir Word belgesi oluşturun ve komut düğmesi

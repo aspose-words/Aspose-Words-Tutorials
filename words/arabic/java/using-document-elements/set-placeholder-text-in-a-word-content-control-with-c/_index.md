@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: تعيين نص العنصر النائب في عنصر تحكم محتوى Word باستخدام C#. تعلّم كيفية

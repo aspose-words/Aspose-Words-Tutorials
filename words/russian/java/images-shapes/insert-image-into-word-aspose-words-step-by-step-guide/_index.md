@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Вставьте изображение в Word с помощью Aspose.Words и узнайте, как скрыть

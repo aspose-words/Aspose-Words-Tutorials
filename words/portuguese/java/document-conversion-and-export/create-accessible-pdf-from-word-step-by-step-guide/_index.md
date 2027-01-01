@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: Criar PDF acessível a partir de um arquivo DOCX – converter Word para

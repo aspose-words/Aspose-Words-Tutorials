@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: C# के साथ Word कंटेंट कंट्रोल में प्लेसहोल्डर टेक्स्ट सेट करें। जानें

@@ -209,5 +209,5 @@ Bu genişletmeler, karmaşık belge şablonları, otomatik rapor oluşturucular 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [How to create a blank Word document and group shapes in Java](/words/tr/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/tr/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words
 - [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/tr/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

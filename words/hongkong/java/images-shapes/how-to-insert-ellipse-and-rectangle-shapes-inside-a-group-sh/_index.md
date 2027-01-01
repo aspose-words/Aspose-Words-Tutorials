@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: 學習如何使用 Aspose.Words 在 Word 中插入橢圓形以及添加矩形形狀。包括將游標移至形狀以及如何建立群組形狀。

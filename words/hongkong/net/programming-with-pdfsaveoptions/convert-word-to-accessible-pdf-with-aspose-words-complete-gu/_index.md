@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: 使用 Aspose.Words 於 C# 將 Word 轉換為可存取的 PDF。了解 PDF/UA 合規性、C# PDF 轉換以及文件可存取性的最佳實踐。

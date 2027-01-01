@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-25
 description: Exportiere DOCX als Markdown in C# mit Schritt‑für‑Schritt‑Code. Erfahre,

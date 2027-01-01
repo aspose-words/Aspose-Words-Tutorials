@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Wie man DOCX mit Aspose.Words wiederherstellt und DOCX in Markdown und

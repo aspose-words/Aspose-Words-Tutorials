@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Πώς να προσθέσετε ελέγχους ActiveX και να εισαγάγετε ένα διάγραμμα πίτας

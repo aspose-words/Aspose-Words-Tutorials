@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: ActiveX ile bir belgeye komut düğmesi ekleyin. Etkileşimli düğme eklemeyi,

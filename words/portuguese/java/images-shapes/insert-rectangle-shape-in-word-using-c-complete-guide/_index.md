@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Inserir forma retangular em um documento Word com C#. Aprenda como agrupar

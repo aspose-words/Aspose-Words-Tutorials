@@ -315,4 +315,4 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Word dokumentum összefoglalása Aspose.Words AI‑val – Teljes útmutató](/words/hu/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
 - [Hogyan ellenőrizze a nyelvtant és összefoglalja a Word dokumentumot az Aspose.Words AI‑val](/words/hu/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [Hogyan összefoglalja a Word dokumentumot OpenAI-val C#‑ban](/words/hu/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- Hogyan összefoglalja a Word dokumentumot OpenAI-val C#‑ban

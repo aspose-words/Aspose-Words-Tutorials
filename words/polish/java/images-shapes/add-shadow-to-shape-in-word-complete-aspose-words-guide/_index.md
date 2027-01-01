@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-18
 description: Dodaj cień do kształtu w Wordzie przy użyciu Aspose.Words. Dowiedz się,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Tanulja meg, hogyan szúrjon be ellipszist, és hogyan adjon hozzá téglalap

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-22
 description: 使用 C# 在 Word 內容控制項中設定佔位文字。了解如何建立自訂標籤、插入純文字控制項，並使用 Aspose.Words 為標籤加入佔位文字。

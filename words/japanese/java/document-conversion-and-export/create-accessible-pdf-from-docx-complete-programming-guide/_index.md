@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-17
 description: DOCXファイルからアクセシブルPDFを迅速に作成します。docx to pdf の変換、word の export to pdf、PDF/UA‑1

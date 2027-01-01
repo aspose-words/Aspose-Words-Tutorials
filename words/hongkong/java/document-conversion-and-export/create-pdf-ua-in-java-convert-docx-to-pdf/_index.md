@@ -268,5 +268,5 @@ A: 會，Aspose.Words 在加入必要的可及性標記的同時，保留字型�
 ## 相關教學
 
 - [建立可及性 PDF 步驟指南：將 Word 轉換為](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [匯出 Docx 為 Pdf 完整指南：建立可及性 PDF](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- 匯出 Docx 為 Pdf 完整指南：建立可及性 PDF
 - [使用 Aspose Java 從 Word 產生可及性 PDF](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

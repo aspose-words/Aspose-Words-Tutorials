@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Tạo tài liệu Word trống và chèn nút lệnh bằng Aspose.Words. Học cách

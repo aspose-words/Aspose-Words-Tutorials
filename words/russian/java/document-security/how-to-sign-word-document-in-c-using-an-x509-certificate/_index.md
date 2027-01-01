@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Узнайте, как подписать документ Word цифровой подписью для контрактных

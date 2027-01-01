@@ -259,6 +259,6 @@ Document doc = new Document("Template.docx");
 
 以下教學與本指南緊密相關，提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能並探索其他實作方式。
 
-- [Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)](/words/zh-hant/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)](/words/zh-hant/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
+- Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)
+- How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)
 - [How to Add Content Control and Create Word Document with Aspose – Complete](/words/zh-hant/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

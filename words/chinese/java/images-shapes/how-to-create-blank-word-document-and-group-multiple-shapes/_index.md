@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: 在 C# 中创建一个空白的 Word 文档，学习如何插入组合形状，然后向该组合中添加矩形形状。本指南逐步讲解如何对多个形状进行组合。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-17
 description: Hogyan adjunk hozzá ActiveX vezérlőket és illesszünk be egy kördiagramot

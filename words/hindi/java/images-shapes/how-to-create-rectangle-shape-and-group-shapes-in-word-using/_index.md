@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-18
 description: C# के साथ Word दस्तावेज़ में आयताकार आकार कैसे बनाएं, सीखें। यह गाइड

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: Lernen Sie, ein Nur‑Text‑Inhaltssteuerelement mit Aspose.Words in C#

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-01
 description: Insert command button into a document with ActiveX. Learn how to add

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Aprenda como incorporar imagens markdown ao converter Word para Markdown

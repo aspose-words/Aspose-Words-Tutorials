@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Dowiedz się, jak stworzyć kontrolkę ActiveX, ustawić rozmiar przycisku

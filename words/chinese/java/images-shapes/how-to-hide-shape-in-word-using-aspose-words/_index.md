@@ -280,4 +280,4 @@ java -cp ".:aspose-words-24.10.jar" HideShapeExample
 
 - [使用 Aspose.Words 在 Java 中以编程方式创建 Word 文档，添加并隐藏形状](/words/zh/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [如何在 Java 中使用 Word 文档隐藏形状](/words/zh/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [使用 Aspose.Words 创建空白 .docx Word 文档并添加隐藏的矩形形状](/words/zh/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- 使用 Aspose.Words 创建空白 .docx Word 文档并添加隐藏的矩形形状

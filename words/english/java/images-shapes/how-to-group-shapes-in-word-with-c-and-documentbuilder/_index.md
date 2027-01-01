@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: Learn how to group shapes in Word using C#. This guide shows how to insert

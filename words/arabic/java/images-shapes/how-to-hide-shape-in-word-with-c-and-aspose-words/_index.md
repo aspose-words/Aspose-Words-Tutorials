@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: تعلم كيفية إخفاء الشكل في Word باستخدام C#. يوضح هذا الدليل أيضًا كيفية

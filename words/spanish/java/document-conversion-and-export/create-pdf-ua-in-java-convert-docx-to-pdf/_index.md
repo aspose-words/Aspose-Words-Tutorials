@@ -268,5 +268,5 @@ A: Sí, Aspose.Words preserva fuentes, tablas, encabezados/pies de página y est
 ## Tutoriales relacionados
 
 - [Crear PDF accesible Guía paso a paso para convertir Word a](/words/java/document-conversion-and-export/create-accessible-pdf-step-by-step-guide-to-convert-word-to/)
-- [Exportar Docx a Pdf Guía completa para crear PDF accesible](/words/java/document-conversion-and-export/export-docx-to-pdf-complete-guide-to-creating-accessible-pdf/)
+- Exportar Docx a Pdf Guía completa para crear PDF accesible
 - [Generar PDF accesible desde Word con Aspose Java](/words/java/document-conversion-and-export/generate-accessible-pdf-from-word-with-aspose-java/)

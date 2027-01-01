@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word, να προσθέσετε έναν

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Comment créer un graphique circulaire dans Word avec Java. Suivez ce

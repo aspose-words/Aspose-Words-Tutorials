@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-11
 description: Convert docx to markdown in C# quickly, learn how to export images from

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-18
 description: Create a blank Word document and hide an ellipse shape using Aspose.Words.

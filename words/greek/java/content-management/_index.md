@@ -171,5 +171,5 @@ A: Μια προσωρινή άδεια είναι επαρκής για αξι�
 ## Σχετικά tutorials
 
 - [Aspose Words Java Pdf Bookmark Outline Levels](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Δημιουργία Κεντρικού Εγγράφου Word σε Java με το Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Δημιουργία Κεντρικού Εγγράφου Word σε Java με το Aspose Words
 - [Εξαγωγή υπερσυνδέσμων Word Java – Master Hyperlink Management with Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Узнайте, как конвертировать docx в markdown, экспортировать изображения

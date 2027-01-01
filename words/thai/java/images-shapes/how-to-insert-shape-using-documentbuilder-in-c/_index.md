@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: แทรกรูปร่างโดยใช้ DocumentBuilder ใน C# เพื่อสร้างรูปทรงที่จัดกลุ่มในไฟล์

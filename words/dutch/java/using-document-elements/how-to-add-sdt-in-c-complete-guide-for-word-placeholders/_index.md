@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-14
 description: Hoe voeg je snel een SDT toe met Aspose.Words. Leer hoe je een woordplaceholder

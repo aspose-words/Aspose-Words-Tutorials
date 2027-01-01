@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Erfahren Sie, wie Sie ein leeres Word‑Dokument erstellen, ein Rechteck

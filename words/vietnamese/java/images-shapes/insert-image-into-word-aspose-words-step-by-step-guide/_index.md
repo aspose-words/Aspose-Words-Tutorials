@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Chèn hình ảnh vào Word bằng Aspose.Words và tìm hiểu cách ẩn hình ảnh

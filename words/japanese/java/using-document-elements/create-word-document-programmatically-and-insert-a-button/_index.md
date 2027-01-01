@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: DocumentBuilder を使用してプログラムで Word 文書を作成し、Word 文書を保存するボタン、コマンド ボタン（Word）を挿入する方法、およびコマンド

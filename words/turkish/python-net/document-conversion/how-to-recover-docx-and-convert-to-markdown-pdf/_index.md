@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-23
 description: Aspose.Words ile DOCX nasıl kurtarılır ve Python’da DOCX’i Markdown ve

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-27
 description: Python을 사용하여 docx를 markdown으로 변환합니다. Word에서 이미지를 추출하고 사용자 정의 콜백으로 markdown

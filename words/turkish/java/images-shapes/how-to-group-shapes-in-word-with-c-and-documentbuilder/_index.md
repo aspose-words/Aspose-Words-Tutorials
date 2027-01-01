@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-04
 description: C# kullanarak Word’de şekilleri nasıl gruplayacağınızı öğrenin. Bu kılavuz,

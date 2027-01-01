@@ -222,4 +222,4 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Ein Word‑Dokument programmgesteuert erstellen, eine Form hinzufügen und ausblenden in Java mit Aspose.Words](/words/de/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
 - [Wie man eine Form in einem Word‑Dokument mit Java ausblendet](/words/de/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Ein leeres .docx‑Word‑Dokument erstellen und ein verstecktes Rechteck mit Aspose.Words hinzufügen](/words/de/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- Ein leeres .docx‑Word‑Dokument erstellen und ein verstecktes Rechteck mit Aspose.Words hinzufügen

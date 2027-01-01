@@ -267,4 +267,4 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [How to Export Markdown with Aspose.Words for Java](/words/hu/java/document-loading-and-saving/saving-documents-as-markdown/)
 - [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [embed images markdown – Complete Guide to Converting Word Docs](/words/hu/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- embed images markdown – Complete Guide to Converting Word Docs

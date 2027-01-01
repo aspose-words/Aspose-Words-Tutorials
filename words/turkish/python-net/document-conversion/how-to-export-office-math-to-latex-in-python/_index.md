@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Aspose.Words ile Python’da Office matematiğini LaTeX’e nasıl dışa aktaracağınızı

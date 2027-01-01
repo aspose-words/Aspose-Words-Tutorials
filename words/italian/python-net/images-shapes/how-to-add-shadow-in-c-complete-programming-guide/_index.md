@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2025-12-25
 description: Come aggiungere l'ombra in C# con un semplice esempio di codice. Scopri

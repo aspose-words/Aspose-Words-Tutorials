@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Impara come inserire un'ellisse e come aggiungere una forma rettangolare

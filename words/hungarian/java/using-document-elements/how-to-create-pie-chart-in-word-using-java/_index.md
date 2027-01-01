@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-12-20
 description: Hogyan készítsünk kördiagramot Wordben Java használatával. Kövesse ezt

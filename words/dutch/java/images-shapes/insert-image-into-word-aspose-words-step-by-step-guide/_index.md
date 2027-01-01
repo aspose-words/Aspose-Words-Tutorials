@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Afbeelding invoegen in Word met Aspose.Words en leren hoe je een afbeelding

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-27
 description: تعلم كيفية إنشاء مستند Word برمجيًا، وإضافة عنصر تحكم محتوى، وحفظ المستند

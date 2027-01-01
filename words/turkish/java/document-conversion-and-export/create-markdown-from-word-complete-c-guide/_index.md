@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: C# ile Word'den markdown hızlı bir şekilde oluştur – docx'i markdown'a

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-30
 description: Come rinominare le immagini durante la conversione da DOCX a markdown.

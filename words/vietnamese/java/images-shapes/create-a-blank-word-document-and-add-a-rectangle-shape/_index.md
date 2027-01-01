@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-23
 description: Tạo một tài liệu Word trống, thêm một hình chữ nhật và ẩn hình trong

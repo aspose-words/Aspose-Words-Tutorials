@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-21
 description: 빈 Word 문서를 만들고 DocumentBuilder를 사용하여 Word 파일에 레이더 차트를 삽입하는 방법을 단계별로 배워보세요.

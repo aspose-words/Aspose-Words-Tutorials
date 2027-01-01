@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: Skapa ett tomt Word‑dokument och infoga en kommandoknapp med Aspose.Words.

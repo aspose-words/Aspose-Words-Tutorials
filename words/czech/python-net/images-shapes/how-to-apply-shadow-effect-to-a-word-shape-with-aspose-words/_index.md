@@ -185,5 +185,5 @@ Happy coding!
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/cs/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- Add shadow to shape in Word – Complete Aspose.Words Guide
 - [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/cs/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

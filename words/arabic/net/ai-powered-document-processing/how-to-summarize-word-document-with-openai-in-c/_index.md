@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-26
 description: تلخيص مستند Word باستخدام OpenAI في C#. تعلم كيفية تحميل مستند كبير،

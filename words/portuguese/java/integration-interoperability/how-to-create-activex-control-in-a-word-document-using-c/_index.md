@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aprenda a criar um controle ActiveX, definir o tamanho do botão e adicionar

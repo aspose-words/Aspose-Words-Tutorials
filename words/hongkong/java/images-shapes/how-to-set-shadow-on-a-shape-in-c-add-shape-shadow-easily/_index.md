@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-28
 description: 快速設定圖形陰影。了解如何為圖形添加陰影、設定陰影顏色，以及使用 Aspose.Words for .NET 自訂圖形陰影。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-20
 description: 创建一个带有纯文本结构化文档标签的新 Word 文档。了解如何在几分钟内使用 Aspose.Words 在 Word 中创建控件。

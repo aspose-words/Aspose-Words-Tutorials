@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Learn how to set shape hidden property in Aspose.Words for C#. This guide

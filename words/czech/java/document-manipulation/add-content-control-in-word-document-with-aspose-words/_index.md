@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-11
 description: Přidejte ovládací prvek obsahu do dokumentu Word pomocí Aspose.Words.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-26
 description: Maak een Word-document programmatically met C#. Leer hoe je een content

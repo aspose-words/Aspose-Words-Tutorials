@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Vložte tvar pomocí DocumentBuilder v C# pro vytvoření seskupených tvarů

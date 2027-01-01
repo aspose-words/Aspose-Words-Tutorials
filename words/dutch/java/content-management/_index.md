@@ -170,5 +170,5 @@ A: Een tijdelijke licentie is voldoende voor evaluatie, maar een volledige comme
 ## Gerelateerde tutorials
 
 - [Aspose Words Java PDF‑bladwijzer‑overzichtsniveaus](/words/java/content-management/aspose-words-java-pdf-bookmark-outline-levels/)
-- [Leeg Word‑document maken in Java met Aspose Words](/words/java/document-manipulation/create-blank-word-document-in-java-with-aspose-words/)
+- Leeg Word‑document maken in Java met Aspose Words
 - [hyperlinks extraheren word java – Beheers hyperlinkbeheer met Aspose.Words](/words/java/content-management/master-hyperlink-management-word-aspose-words-java/)

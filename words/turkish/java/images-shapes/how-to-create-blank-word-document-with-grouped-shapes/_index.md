@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: C# kullanarak boş bir Word belgesi oluşturmayı, dikdörtgen şekli eklemeyi

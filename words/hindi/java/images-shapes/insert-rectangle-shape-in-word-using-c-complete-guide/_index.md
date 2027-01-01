@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-04
 description: C# के साथ Word दस्तावेज़ में आयताकार आकार डालें। Word में आकारों को समूहित
