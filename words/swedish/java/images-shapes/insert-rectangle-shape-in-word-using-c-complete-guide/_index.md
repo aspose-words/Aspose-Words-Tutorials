@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Infoga rektangelform i ett Word‑dokument med C#. Lär dig hur du grupperar
   former i Word, sparar dokumentet som docx och använder DocumentBuilder för avancerade
   layouter.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

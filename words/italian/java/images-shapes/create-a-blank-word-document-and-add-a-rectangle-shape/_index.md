@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Crea un documento Word vuoto, aggiungi una forma rettangolare e nascondi
   la forma in Word usando Aspose.Words. Codice passo‑passo per gli sviluppatori .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

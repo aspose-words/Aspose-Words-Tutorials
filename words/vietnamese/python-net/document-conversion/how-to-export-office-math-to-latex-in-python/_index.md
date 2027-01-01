@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Tìm hiểu cách xuất công thức Office sang LaTeX trong Python với Aspose.Words.
   Hướng dẫn từng bước này cho bạn biết cách xuất các phương trình từ Word sang định
   dạng LaTeX.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-12-20
 description: Как создать круговую диаграмму в Word с помощью Java. Следуйте этому
   пошаговому руководству, чтобы вставить и отформатировать круговую диаграмму с Aspose.Words,
   включая взрыв срезов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

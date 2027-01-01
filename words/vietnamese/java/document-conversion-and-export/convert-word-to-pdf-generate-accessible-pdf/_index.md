@@ -4,7 +4,6 @@ category: general
 date: 2026-03-25
 description: Chuyển đổi Word sang PDF và tạo PDF có khả năng truy cập (PDF/UA‑2) bằng
   Aspose.Words. Tìm hiểu cách xuất Word sang PDF tuân thủ trong C#.
-draft: false
 keywords:
 - convert word to pdf
 - generate accessible pdf

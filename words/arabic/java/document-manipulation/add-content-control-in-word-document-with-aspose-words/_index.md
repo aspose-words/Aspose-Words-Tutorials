@@ -4,7 +4,6 @@ category: general
 date: 2026-09-11
 description: إضافة عنصر تحكم محتوى في مستند Word باستخدام Aspose.Words. اتبع هذا الدليل
   خطوة بخطوة لإدراج علامة مستند منسقة (SDT) نصية بسيطة برمجيًا.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

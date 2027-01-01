@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Skapa ett tomt dokument och infoga en rektangel, en ellips och gruppera
   flera former i C# med Aspose.Words. Lär dig hur du infogar former och hur du skapar
   en grupp.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

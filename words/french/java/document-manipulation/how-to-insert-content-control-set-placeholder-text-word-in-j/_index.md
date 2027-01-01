@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Comment insérer un contrôle de contenu, définir le texte d’espace réservé
   dans Word en Java avec Aspose.Words. Suivez un guide étape par étape pour ajouter
   des balises éditables à un document Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

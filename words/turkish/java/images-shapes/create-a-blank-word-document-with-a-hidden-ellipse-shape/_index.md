@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Aspose.Words kullanarak boş bir Word belgesi oluşturun ve bir elips şekli
   gizleyin. Word'de şekli nasıl gizleyeceğinizi, elipsi nasıl ekleyeceğinizi ve gizli
   şekli nasıl hızlı bir şekilde oluşturacağınızı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

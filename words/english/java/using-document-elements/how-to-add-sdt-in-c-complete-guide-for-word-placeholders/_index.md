@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: How to add SDT quickly with Aspose.Words. Learn to create word placeholder
   and insert plain text control in a .docx file.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Erfahren Sie, wie Sie ein leeres Word‑Dokument erstellen, ein Plain‑Text‑Steuerelement
   hinzufügen, Platzhaltertext festlegen und die DOCX‑Datei mit Aspose.Words speichern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

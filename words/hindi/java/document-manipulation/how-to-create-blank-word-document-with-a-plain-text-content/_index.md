@@ -5,7 +5,6 @@ date: 2026-10-23
 description: सी# का उपयोग करके एक खाली Word दस्तावेज़ बनाना और प्लेसहोल्डर के साथ
   एक प्लेन टेक्स्ट कंटेंट कंट्रोल (SDT) सम्मिलित करना सीखें। इसमें चरण‑दर‑चरण कोड
   शामिल है।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

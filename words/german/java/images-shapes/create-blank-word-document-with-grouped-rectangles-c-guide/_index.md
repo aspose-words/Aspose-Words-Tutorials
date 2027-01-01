@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: Erstelle ein leeres Word‑Dokument und füge in C# ein Rechteck‑Shape hinzu.
   Lerne, wie man Formen einfügt und Formen in Word mit Aspose.Words gruppiert.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

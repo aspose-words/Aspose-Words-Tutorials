@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Inserisci un pulsante di comando in un documento con ActiveX. Scopri
   come aggiungere un pulsante interattivo, impostare il testo del pulsante e aggiungere
   il controllo ActiveX in pochi passaggi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

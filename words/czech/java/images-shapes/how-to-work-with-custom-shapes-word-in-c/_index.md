@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: Naučte se, jak v C# použít vlastní tvary ve Wordu k vložení obdélníkového
   tvaru, seskupení více tvarů a skrytí tvaru ve Word dokumentu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

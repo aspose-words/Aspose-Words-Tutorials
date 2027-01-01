@@ -4,7 +4,6 @@ category: general
 date: 2026-12-11
 description: Convert docx to markdown in C# quickly, learn how to export images from
   docx and change image path while saving Word as markdown.
-draft: false
 images:
 - /java/document-conversion-and-export/convert-docx-to-markdown-in-c-complete-guide/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-07
 description: 學習如何在 Word 中建立圓餅圖、加入資料系列，並使用 Java 將圖表儲存為 PNG。遵循一步一步的指引，即可快速得到結果。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

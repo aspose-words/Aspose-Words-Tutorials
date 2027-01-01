@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: Inserisci una forma usando DocumentBuilder in C# per creare forme raggruppate
   in un file DOCX. Segui questa guida passo‑passo di Aspose.Words con il codice completo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

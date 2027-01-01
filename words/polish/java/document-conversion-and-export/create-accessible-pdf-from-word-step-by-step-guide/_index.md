@@ -4,7 +4,6 @@ category: general
 date: 2026-12-17
 description: Tworzenie dostępnego PDF z pliku DOCX – konwertuj Word do PDF, zapisz
   DOCX jako PDF, eksportuj DOCX do PDF i dowiedz się, jak uczynić PDF dostępnym.
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

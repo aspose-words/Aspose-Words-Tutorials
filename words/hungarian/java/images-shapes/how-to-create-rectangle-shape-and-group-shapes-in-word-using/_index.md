@@ -5,7 +5,6 @@ date: 2026-11-18
 description: Tanulja meg, hogyan hozhat létre téglalap alakzatot egy Word dokumentumban
   C#-vel. Az útmutató a forma méretének beállítását, a forma pozíciójának beállítását
   és a formák csoportosítását is lefedi a Wordben.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

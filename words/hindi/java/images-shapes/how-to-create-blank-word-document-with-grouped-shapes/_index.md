@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: C# का उपयोग करके खाली Word दस्तावेज़ बनाना, आयताकार आकार डालना और कई
   आकारों को समूहित करना सीखें। इस चरण‑दर‑चरण गाइड का पालन करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

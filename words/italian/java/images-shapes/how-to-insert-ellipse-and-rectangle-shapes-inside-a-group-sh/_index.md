@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Impara come inserire un'ellisse e come aggiungere una forma rettangolare
   in Word usando Aspose.Words. Include lo spostamento del cursore sulla forma e come
   creare una forma di gruppo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

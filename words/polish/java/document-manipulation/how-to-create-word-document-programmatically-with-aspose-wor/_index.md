@@ -4,7 +4,6 @@ category: general
 date: 2026-09-27
 description: Dowiedz się, jak programowo tworzyć dokument Word, dodać kontrolkę zawartości
   i zapisać dokument jako docx przy użyciu Aspose.Words w C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

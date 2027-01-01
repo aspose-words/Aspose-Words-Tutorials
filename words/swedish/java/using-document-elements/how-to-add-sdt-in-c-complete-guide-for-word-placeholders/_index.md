@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Hur man snabbt lägger till SDT med Aspose.Words. Lär dig att skapa en
   ordplatshållare och infoga en enkeltextkontroll i en .docx‑fil.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

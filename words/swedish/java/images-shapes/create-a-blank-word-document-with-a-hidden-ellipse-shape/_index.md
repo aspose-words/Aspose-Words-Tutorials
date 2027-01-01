@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Skapa ett tomt Word‑dokument och dölj en ellipsform med Aspose.Words.
   Lär dig hur du döljer en form i Word, hur du infogar en ellips och hur du snabbt
   skapar en dold form.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

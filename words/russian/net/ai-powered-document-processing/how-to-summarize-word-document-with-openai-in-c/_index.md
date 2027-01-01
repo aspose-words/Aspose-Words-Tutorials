@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Сводка Word‑документа с помощью OpenAI на C#. Научитесь загружать большой
   документ, генерировать резюме и автоматически сохранять файл резюме.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: เรียนรู้วิธีฝังรูปภาพ markdown เมื่อแปลง Word เป็น Markdown ด้วย Aspose.Words.
   แปลงไฟล์ docx เป็น markdown และส่งออก word markdown อย่างมีประสิทธิภาพ
-draft: false
 keywords:
 - how to embed images
 - convert docx to markdown

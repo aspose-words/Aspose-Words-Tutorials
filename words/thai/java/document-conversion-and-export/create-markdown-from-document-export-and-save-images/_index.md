@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: เรียนรู้วิธีแปลง docx เป็น markdown, ส่งออกรูปภาพไปยังโฟลเดอร์ย่อยและบันทึกผลลัพธ์โดยใช้
   Aspose.Words for .NET. Step‑by‑step guide with best‑practice tips.
-draft: false
 keywords:
 - convert docx to markdown
 - convert pdf to markdown

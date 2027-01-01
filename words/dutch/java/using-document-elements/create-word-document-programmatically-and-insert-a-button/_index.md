@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Maak een Word-document programmatisch aan en leer hoe je de knop ‘Word-document
   opslaan’, de opdrachtknop ‘Word’ invoegt en de bijschrift van de opdrachtknop instelt
   met DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

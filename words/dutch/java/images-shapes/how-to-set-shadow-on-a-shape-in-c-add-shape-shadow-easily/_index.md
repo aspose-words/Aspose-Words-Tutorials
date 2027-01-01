@@ -5,7 +5,6 @@ date: 2026-04-28
 description: Hoe je snel een schaduw op een vorm instelt. Leer hoe je een vormschaduw
   toevoegt, de schaduwkleur instelt en de vormschaduw aanpast met Aspose.Words voor
   .NET.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

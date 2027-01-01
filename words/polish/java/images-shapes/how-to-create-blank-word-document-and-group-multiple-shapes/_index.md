@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Utwórz pusty dokument Word w C# i dowiedz się, jak wstawić grupę kształtów,
   a następnie dodać do grupy prostokąt. Ten przewodnik krok po kroku opisuje grupowanie
   wielu kształtów.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

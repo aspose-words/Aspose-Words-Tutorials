@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Crea un documento vuoto e inserisci una forma rettangolare, un'ellisse
   e raggruppa più forme in C# usando Aspose.Words. Scopri come inserire le forme e
   come creare un gruppo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

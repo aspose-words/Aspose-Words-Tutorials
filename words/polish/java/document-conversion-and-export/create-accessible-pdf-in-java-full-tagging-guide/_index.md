@@ -4,7 +4,6 @@ category: general
 date: 2026-05-26
 description: Utwórz dostępny PDF w Javie z kodem krok po kroku. Dowiedz się, jak oznaczyć
   PDF pod kątem dostępności i włączyć tagowanie PDF przy użyciu PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

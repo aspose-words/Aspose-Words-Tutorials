@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Wstaw kształt przy użyciu DocumentBuilder w C#, aby utworzyć grupowane
   kształty w pliku DOCX. Postępuj zgodnie z tym szczegółowym przewodnikiem Aspose.Words
   z pełnym kodem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

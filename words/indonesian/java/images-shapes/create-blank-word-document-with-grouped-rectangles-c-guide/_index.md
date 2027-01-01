@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: Buat dokumen Word kosong dan tambahkan bentuk persegi panjang di C#.
   Pelajari cara menyisipkan bentuk dan mengelompokkan bentuk di Word menggunakan Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

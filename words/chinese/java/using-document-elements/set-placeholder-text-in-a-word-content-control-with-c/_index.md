@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-11-22
 description: 使用 C# 在 Word 内容控件中设置占位符文本。了解如何创建自定义标签、插入纯文本控件以及使用 Aspose.Words 为标签添加占位符。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Inserisci un grafico a torta in un documento Word usando Aspose.Words.
   Scopri come aggiungere il grafico, far esplodere una fetta e mostrare le percentuali
   in pochi passaggi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

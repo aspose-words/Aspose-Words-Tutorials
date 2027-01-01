@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Học cách tạo tài liệu Word trong C# bằng Aspose.Words, đặt văn bản chỗ
   giữ chỗ, thêm các mục danh sách và sử dụng các điều khiển SDT để tự động hoá Word
   phong phú.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

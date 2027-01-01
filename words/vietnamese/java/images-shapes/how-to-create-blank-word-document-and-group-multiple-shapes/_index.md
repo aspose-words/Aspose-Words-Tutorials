@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Tạo một tài liệu Word trống trong C# và học cách chèn một nhóm hình dạng,
   sau đó thêm một hình chữ nhật vào nhóm. Hướng dẫn này trình bày cách nhóm nhiều
   hình dạng từng bước một.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

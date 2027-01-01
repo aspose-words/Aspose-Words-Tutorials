@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Crea un documento Word en blanco y oculta una forma elíptica usando Aspose.Words.
   Aprende cómo ocultar una forma en Word, cómo insertar una elipse y crear una forma
   oculta rápidamente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

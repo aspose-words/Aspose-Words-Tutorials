@@ -5,7 +5,6 @@ date: 2026-05-26
 description: Hozzon létre hozzáférhető PDF-et Java-ban lépésről‑lépésre kóddal. Tanulja
   meg, hogyan címkézze meg a PDF-et a hozzáférhetőség érdekében, és hogyan engedélyezze
   a PDF‑címkézést a PdfSaveOptions használatával.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

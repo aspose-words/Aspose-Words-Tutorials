@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Készítsen üres Word-dokumentumot C#-ban, és állítson be helyőrző szöveget,
   majd mentse a dokumentumot docx formátumban. Tanulja meg, hogyan szúrjon be egyszerű
   szövegvezérlőt és adjon hozzá helyőrző nevet.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

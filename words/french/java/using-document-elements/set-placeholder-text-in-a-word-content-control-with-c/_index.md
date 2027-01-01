@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Définir le texte d’espace réservé dans un contrôle de contenu Word avec
   C#. Apprenez à créer une balise personnalisée, insérer un contrôle de texte brut
   et ajouter un espace réservé à la balise à l’aide d’Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

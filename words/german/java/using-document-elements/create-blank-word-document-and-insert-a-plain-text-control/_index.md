@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Erstelle ein leeres Word‑Dokument mit C# und setze Platzhaltertext, dann
   speichere das Dokument als docx. Lerne, ein Textsteuerelement einzufügen und einen
   Platzhalternamen hinzuzufügen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

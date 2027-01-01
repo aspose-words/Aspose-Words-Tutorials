@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: Lär dig hur du skapar ett tomt Word‑dokument, infogar en rektangel och
   grupperar flera former med C#. Följ den här steg‑för‑steg‑guiden.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

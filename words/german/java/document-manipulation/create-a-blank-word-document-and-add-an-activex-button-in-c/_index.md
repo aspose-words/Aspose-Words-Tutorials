@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Erstellen Sie ein leeres Word‑Dokument mit C# und lernen Sie, wie Sie
   ActiveX‑Steuerelemente, einschließlich eines Buttons, mit Aspose.Words einfügen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

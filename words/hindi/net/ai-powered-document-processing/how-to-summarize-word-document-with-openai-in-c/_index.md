@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: C# में OpenAI का उपयोग करके Word दस्तावेज़ का सारांश बनाएं। बड़े दस्तावेज़
   को लोड करना, सारांश उत्पन्न करना, और स्वचालित रूप से सारांश फ़ाइल लिखना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Utwórz pusty dokument Word i ukryj kształt elipsy przy użyciu Aspose.Words.
   Dowiedz się, jak ukryć kształt w Wordzie, jak wstawić elipsę oraz jak szybko utworzyć
   ukryty kształt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

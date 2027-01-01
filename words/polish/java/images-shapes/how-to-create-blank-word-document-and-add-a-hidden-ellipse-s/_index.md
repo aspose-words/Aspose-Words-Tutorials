@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Utwórz pusty dokument Word z ukrytą elipsą przy użyciu C#. Dowiedz się,
   jak ukryć kształt w Wordzie i generować ukryty kształt programowo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

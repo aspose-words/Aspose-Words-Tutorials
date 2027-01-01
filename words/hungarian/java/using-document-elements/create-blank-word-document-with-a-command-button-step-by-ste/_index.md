@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Hozzon létre üres Word-dokumentumot, és szúrjon be parancsgombot az Aspose.Words
   segítségével. Tanulja meg beállítani a gomb méretét, és hozzáadni egy kattintható
   gombot C#-ban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

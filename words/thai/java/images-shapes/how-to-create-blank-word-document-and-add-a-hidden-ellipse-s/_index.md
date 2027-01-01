@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: สร้างเอกสาร Word เปล่าพร้อมวงรีที่ซ่อนอยู่โดยใช้ C# เรียนรู้วิธีซ่อนรูปทรงใน
   Word และสร้างรูปทรงที่ซ่อนโดยอัตโนมัติ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

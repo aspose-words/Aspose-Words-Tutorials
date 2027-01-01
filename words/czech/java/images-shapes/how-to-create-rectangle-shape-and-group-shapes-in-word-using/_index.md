@@ -5,7 +5,6 @@ date: 2026-11-18
 description: Naučte se, jak vytvořit obdélníkový tvar ve Word dokumentu pomocí C#.
   Průvodce také pokrývá nastavení velikosti tvaru, nastavení pozice tvaru a seskupování
   tvarů ve Wordu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

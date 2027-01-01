@@ -4,7 +4,6 @@ category: general
 date: 2026-05-26
 description: 在 Java 中使用逐步程式碼建立可存取的 PDF。學習如何為 PDF 加上可存取標籤，並使用 PdfSaveOptions 啟用 PDF
   標籤功能。
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

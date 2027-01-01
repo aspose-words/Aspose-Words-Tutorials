@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Aspose.Words ile SDT'yi hızlıca nasıl eklenir. Word yer tutucusunu oluşturmayı
   ve bir .docx dosyasına düz metin kontrolü eklemeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

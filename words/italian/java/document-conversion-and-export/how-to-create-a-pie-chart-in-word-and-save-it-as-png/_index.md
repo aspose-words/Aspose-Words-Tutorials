@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Scopri come creare un grafico a torta in Word, aggiungere serie di dati
   e salvare il grafico come PNG usando Java. Segui la guida passo‑passo per risultati
   rapidi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-27
 description: Convert docx to markdown using Python. Learn to extract images from Word
   and save markdown output with a custom callback.
-draft: false
 keywords:
 - convert docx to markdown
 - extract images from word

@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Erfahren Sie, wie Sie die Eigenschaft „Hidden“ für Formen in Aspose.Words
   für C# festlegen. Diese Anleitung zeigt das Einfügen eines Bildes und das Ausblenden
   der Form, sodass sie weder in der Benutzeroberfläche noch im Druckausgabe erscheint.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

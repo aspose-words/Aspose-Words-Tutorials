@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Maak een leeg Word‑document in C# en leer hoe je een groepsvorm invoegt,
   vervolgens een rechthoekvorm aan de groep toevoegt. Deze gids behandelt stap‑voor‑stap
   het groeperen van meerdere vormen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

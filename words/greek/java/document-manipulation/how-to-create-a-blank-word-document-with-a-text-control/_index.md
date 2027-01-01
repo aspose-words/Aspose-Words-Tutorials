@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Μάθετε πώς να δημιουργήσετε ένα κενό έγγραφο Word, να προσθέσετε έναν
   έλεγχο απλού κειμένου, να ορίσετε κείμενο κράτησης θέσης και να αποθηκεύσετε το
   αρχείο docx χρησιμοποιώντας το Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

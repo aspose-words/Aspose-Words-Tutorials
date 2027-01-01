@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Pelajari cara membuat diagram lingkaran di Word, menambahkan seri data,
   dan menyimpan diagram sebagai PNG menggunakan Java. Ikuti panduan langkah demi langkah
   untuk hasil cepat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

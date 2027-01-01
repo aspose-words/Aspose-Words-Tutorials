@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Create blank Word document and learn how to insert radar chart in a Word
   file using DocumentBuilder – step‑by‑step guide.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

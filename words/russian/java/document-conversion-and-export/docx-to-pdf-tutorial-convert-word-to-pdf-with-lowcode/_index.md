@@ -5,7 +5,6 @@ date: 2026-03-04
 description: 'Учебник по преобразованию docx в pdf: быстро конвертируйте документ
   Word в PDF с помощью JavaScript API LowCode. Узнайте, как экспортировать docx в
   pdf всего в три строки.'
-draft: false
 keywords:
 - docx to pdf tutorial
 - convert word to pdf

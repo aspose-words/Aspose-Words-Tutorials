@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Vytvořte prázdný dokument Word se skrytou elipsou pomocí C#. Naučte se,
   jak v Wordu skrýt tvar a programově vytvořit skrytý tvar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

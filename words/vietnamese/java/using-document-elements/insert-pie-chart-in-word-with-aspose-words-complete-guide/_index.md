@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Chèn biểu đồ tròn vào tài liệu Word bằng Aspose.Words. Tìm hiểu cách
   thêm biểu đồ, tách miếng và hiển thị phần trăm chỉ trong vài bước.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

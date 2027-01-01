@@ -4,7 +4,6 @@ category: general
 date: 2026-12-17
 description: Создайте доступный PDF из файла DOCX – конвертируйте Word в PDF, сохраните
   docx как PDF, экспортируйте docx в PDF и узнайте, как сделать PDF доступным.
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-26
 description: 在 C# 中建立一個空白的 Word 文件，學習如何插入群組形狀，然後向群組中加入矩形形狀。本指南逐步說明如何將多個形狀群組。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

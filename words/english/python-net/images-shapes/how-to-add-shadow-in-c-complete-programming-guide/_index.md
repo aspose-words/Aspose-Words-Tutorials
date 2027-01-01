@@ -4,7 +4,6 @@ category: general
 date: 2025-12-25
 description: How to add shadow in C# with a simple code example. Learn how to set
   shadow distance, customize color, and create depth for your graphics.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

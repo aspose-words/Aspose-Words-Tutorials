@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Skapa ett Word‑dokument programatiskt och lär dig hur du sparar Word‑dokument‑knappen,
   infogar en kommandoknapp för ord och ställer in kommandoknappens rubrik med DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

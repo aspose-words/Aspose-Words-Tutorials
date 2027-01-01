@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Δημιουργήστε ένα κενό έγγραφο Word και εισάγετε κουμπί εντολής χρησιμοποιώντας
   το Aspose.Words. Μάθετε πώς να ορίσετε το μέγεθος του κουμπιού και να προσθέσετε
   ένα κλικ-δυνατό κουμπί σε C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

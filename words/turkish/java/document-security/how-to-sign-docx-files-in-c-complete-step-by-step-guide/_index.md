@@ -5,7 +5,6 @@ date: 2026-07-26
 description: C# kullanarak docx dosyasını hızlıca nasıl imzalarsınız. Bir sertifika
   ile Word belgesini dijital olarak imzalamayı öğrenin, imzayı uygulayın ve sağlam
   bir örnekte pfx kullanın.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

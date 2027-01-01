@@ -5,7 +5,6 @@ date: 2026-04-24
 description: Πώς να αποθηκεύσετε DOCX ως TXT χρησιμοποιώντας το Aspose.Words – μάθετε
   πώς να μετατρέψετε docx σε txt, να εξάγετε μαθηματικά σε LaTeX και να διατηρήσετε
   τη μορφοποίηση σε δευτερόλεπτα.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

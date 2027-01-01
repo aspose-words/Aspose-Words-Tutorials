@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Tanulja meg, hogyan szúrjon be egyszerű szöveges tartalomvezérlőt az
   Aspose.Words használatával C#-ban. Lépésről‑lépésre útmutató a StructuredDocumentTag,
   a címek és a címkeazonosítók bemutatásával.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

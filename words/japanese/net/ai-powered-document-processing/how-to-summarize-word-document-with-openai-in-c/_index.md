@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-26
 description: C#でOpenAIを使用してWord文書を要約する。大きな文書の読み込み、要約の生成、要約ファイルの自動書き込みを学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

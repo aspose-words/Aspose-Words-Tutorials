@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Leer hoe je een ellips invoegt en hoe je een rechthoekvorm toevoegt in
   Word met Aspose.Words. Inclusief het verplaatsen van de cursor naar de vorm en hoe
   je een groepsvorm maakt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

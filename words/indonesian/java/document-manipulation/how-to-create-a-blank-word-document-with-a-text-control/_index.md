@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Pelajari cara membuat dokumen Word kosong, menambahkan kontrol teks biasa,
   mengatur teks placeholder, dan menyimpan file docx menggunakan Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

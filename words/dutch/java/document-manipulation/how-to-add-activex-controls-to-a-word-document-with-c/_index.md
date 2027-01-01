@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Leer hoe u ActiveX‑besturingselementen toevoegt in C#—voeg een ActiveX‑besturingselement
   in, voeg een opdrachtknop toe en sla het document op als DOCX. Stapsgewijze handleiding
   voor interactieve Word‑bestanden.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

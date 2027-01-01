@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Infoga en kommandoknapp i ett dokument med ActiveX. Lär dig hur du lägger
   till en interaktiv knapp, ställer in knapptexten och lägger till en ActiveX‑kontroll
   på några få steg.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

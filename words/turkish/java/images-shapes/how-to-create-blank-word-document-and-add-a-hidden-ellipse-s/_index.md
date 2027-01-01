@@ -5,7 +5,6 @@ date: 2026-09-21
 description: C# kullanarak gizli bir elips içeren boş bir Word belgesi oluşturun.
   Word’de şekli nasıl gizleyeceğinizi öğrenin ve programlı olarak gizli bir şekil
   oluşturun.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

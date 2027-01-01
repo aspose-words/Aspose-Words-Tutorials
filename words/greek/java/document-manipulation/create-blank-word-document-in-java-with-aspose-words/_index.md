@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Δημιουργήστε κενό έγγραφο Word χρησιμοποιώντας το Aspose.Words for Java
   – μάθετε πώς να ορίσετε κείμενο κράτησης θέσης, να προσθέσετε έλεγχο απλού κειμένου
   και να αποθηκεύσετε το έγγραφο ως docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

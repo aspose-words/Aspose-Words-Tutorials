@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Buat dokumen Word kosong menggunakan Aspose.Words untuk Java – pelajari
   cara mengatur teks placeholder, menambahkan kontrol teks biasa, dan menyimpan dokumen
   sebagai docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

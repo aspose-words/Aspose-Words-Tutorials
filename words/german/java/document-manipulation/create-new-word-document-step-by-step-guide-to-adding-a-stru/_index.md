@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Erstellen Sie ein neues Word‑Dokument mit einem Plain‑Text Structured
   Document Tag. Erfahren Sie, wie Sie in Word in wenigen Minuten ein Steuerelement
   mit Aspose.Words erstellen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

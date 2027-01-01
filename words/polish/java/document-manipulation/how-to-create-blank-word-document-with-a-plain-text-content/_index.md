@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Naucz się tworzyć pusty dokument Word i wstawiać kontrolkę zawartości
   zwykłego tekstu (SDT) z tekstem zastępczym przy użyciu C#. Zawiera kod krok po kroku.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

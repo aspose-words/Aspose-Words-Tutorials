@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Aprende a crear documentos Word en C# usando Aspose.Words, establecer
   texto de marcador de posición, agregar elementos de lista y usar controles SDT para
   una automatización avanzada de Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

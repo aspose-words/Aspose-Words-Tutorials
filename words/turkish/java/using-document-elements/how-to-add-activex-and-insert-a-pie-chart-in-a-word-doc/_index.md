@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: Aspose.Words kullanarak bir Word belgesine ActiveX denetimleri ekleme
   ve bir pasta grafiği ekleme. Bir dilimi patlatıp birkaç adımda DOCX olarak kaydetme.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

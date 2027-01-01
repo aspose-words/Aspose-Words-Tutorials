@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Tìm hiểu cách ký tài liệu Word bằng chữ ký số cho các tệp hợp đồng. Hướng
   dẫn này bao gồm việc tải chứng chỉ x509 từ tệp PFX và tạo chữ ký.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

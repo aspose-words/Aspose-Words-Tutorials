@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Maak een leeg Word‑document met C# en leer hoe je ActiveX‑besturingselementen,
   inclusief een knop, kunt invoegen met Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Erfahren Sie, wie Sie benutzerdefinierte Word‑Formen in C# verwenden,
   um ein Rechteck einzufügen, mehrere Formen zu gruppieren und Word‑Formen in einem
   Word‑Dokument auszublenden.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

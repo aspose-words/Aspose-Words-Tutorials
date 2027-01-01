@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: एक खाली Word दस्तावेज़ बनाएं, उसमें एक आयताकार आकार जोड़ें, और Aspose.Words
   का उपयोग करके Word में उस आकार को छिपाएँ। .NET डेवलपर्स के लिए चरण‑दर‑चरण कोड।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

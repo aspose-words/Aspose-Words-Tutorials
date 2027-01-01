@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Come inserire un controllo contenuto, impostare il testo segnaposto in
   Java usando Aspose.Words. Segui una guida passo‑passo per aggiungere tag modificabili
   a un documento Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

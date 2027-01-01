@@ -4,7 +4,6 @@ category: general
 date: 2026-09-18
 description: สร้างเอกสาร Word ว่างและซ่อนรูปวงรีโดยใช้ Aspose.Words. เรียนรู้วิธีซ่อนรูปใน
   Word, วิธีแทรกรูปวงรี, และสร้างรูปที่ซ่อนอย่างรวดเร็ว.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-11
 description: เรียนรู้วิธีซ่อนรูปร่างใน Word ด้วย C# คู่มือนี้ยังแสดงวิธีแทรกรูปสี่เหลี่ยมและแทรกรูปร่างลงในเอกสาร
   Word ด้วย Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

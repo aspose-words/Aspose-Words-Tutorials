@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: Jak přidat ActiveX ovládací prvky a vložit koláčový graf do dokumentu
   Word pomocí Aspose.Words. Rozbalit výseč a uložit jako DOCX během několika kroků.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

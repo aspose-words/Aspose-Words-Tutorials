@@ -4,7 +4,6 @@ category: general
 date: 2026-11-15
 description: Aspose.Words를 사용하여 Java에서 콘텐츠 컨트롤을 삽입하고 자리 표시자 텍스트를 설정하는 방법. 단계별 가이드를
   따라 Word 문서에 편집 가능한 태그를 추가하세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

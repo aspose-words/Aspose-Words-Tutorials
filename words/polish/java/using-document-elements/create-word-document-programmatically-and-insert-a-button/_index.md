@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Utwórz dokument Word programowo i dowiedz się, jak dodać przycisk zapisywania
   dokumentu Word, wstawić przycisk polecenia Word oraz ustawić podpis przycisku polecenia
   przy użyciu DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Leer hoe u een leeg Word‑document maakt, een platte‑tekstbesturingselement
   toevoegt, placeholder‑tekst instelt en het docx‑bestand opslaat met Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

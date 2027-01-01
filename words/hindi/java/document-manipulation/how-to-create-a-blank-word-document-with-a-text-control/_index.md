@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Aspose.Words का उपयोग करके एक खाली Word दस्तावेज़ बनाना, एक प्लेन टेक्स्ट
   कंट्रोल जोड़ना, प्लेसहोल्डर टेक्स्ट सेट करना और docx फ़ाइल को सहेजना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

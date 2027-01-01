@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Leer hoe je een ActiveX‑besturingselement maakt, de knopgrootte instelt
   en een knop toevoegt aan Word met een compleet C#‑voorbeeld.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

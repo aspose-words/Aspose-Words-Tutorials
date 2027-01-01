@@ -4,7 +4,6 @@ category: general
 date: 2026-12-20
 description: كيفية إنشاء مخطط دائري في Word باستخدام Java. اتبع هذا الدليل خطوة بخطوة
   لإدراج وتنسيق مخطط دائري باستخدام Aspose.Words، بما في ذلك تفجير القطاعات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

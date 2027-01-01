@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Tartalomvezérlő hozzáadása Word-dokumentumba az Aspose.Words használatával.
   Kövesse ezt a lépésről‑lépésre útmutatót, hogy programozottan beszúrjon egy egyszerű
   szöveges Strukturált Dokumentum Címkét (SDT).
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

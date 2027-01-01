@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Scopri come nascondere una forma in Word usando C#. Questa guida mostra
   anche come inserire una forma rettangolare e inserire una forma in un documento
   Word con Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Ismerje meg, hogyan konvertálhat docx-et markdownra, exportálhatja a
   képeket egy alkönyvtárba, és mentheti az eredményt az Aspose.Words for .NET használatával.
   Lépésről‑lépésre útmutató a legjobb gyakorlatok tippekkel.
-draft: false
 keywords:
 - convert docx to markdown
 - convert pdf to markdown

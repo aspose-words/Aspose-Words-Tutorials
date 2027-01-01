@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Δημιουργήστε νέο έγγραφο Word με μια δομημένη ετικέτα εγγράφου απλού
   κειμένου. Μάθετε πώς να δημιουργήσετε έλεγχο στο Word χρησιμοποιώντας το Aspose.Words
   σε λίγα λεπτά.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

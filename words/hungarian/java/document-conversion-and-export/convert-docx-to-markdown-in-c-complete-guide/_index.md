@@ -5,7 +5,6 @@ date: 2026-12-11
 description: Konvertálja a docx-et markdown formátumba C#-ban gyorsan, tanulja meg,
   hogyan exportálja a képeket a docx-ből, és hogyan változtassa meg a kép útvonalát
   a Word markdownként történő mentése közben.
-draft: false
 keywords:
 - docx to markdown c#
 - how to export images

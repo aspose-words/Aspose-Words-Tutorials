@@ -5,7 +5,6 @@ date: 2026-10-17
 description: Scopri come incorporare le immagini markdown durante la conversione da
   Word a Markdown con Aspose.Words. Converti docx in markdown ed esporta markdown
   di Word in modo efficiente.
-draft: false
 keywords:
 - how to embed images
 - convert docx to markdown

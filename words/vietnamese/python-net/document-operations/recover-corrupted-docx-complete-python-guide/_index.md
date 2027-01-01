@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: Khôi phục các tệp DOCX bị hỏng trong Python bằng Aspose.Words. Tìm hiểu
   cách mở DOCX bị hỏng một cách an toàn và khôi phục nội dung với ít mã nhất.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

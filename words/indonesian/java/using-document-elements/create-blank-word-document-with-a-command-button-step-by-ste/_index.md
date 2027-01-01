@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Buat dokumen Word kosong dan sisipkan tombol perintah menggunakan Aspose.Words.
   Pelajari cara mengatur ukuran tombol dan menambahkan tombol yang dapat diklik di
   C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

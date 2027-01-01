@@ -5,7 +5,6 @@ date: 2026-03-25
 description: C# ile PDF belgesi oluşturun ve sadece birkaç adımda dikdörtgen şekli
   eklemeyi, dolgu rengini ayarlamayı, şekil boyutunu düzenlemeyi ve şekil şeffaflığını
   ayarlamayı öğrenin.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

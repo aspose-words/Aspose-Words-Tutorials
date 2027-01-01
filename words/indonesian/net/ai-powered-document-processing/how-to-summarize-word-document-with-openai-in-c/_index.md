@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Ringkas dokumen Word menggunakan OpenAI di C#. Pelajari cara memuat dokumen
   besar, menghasilkan ringkasan, dan menulis file ringkasan secara otomatis.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

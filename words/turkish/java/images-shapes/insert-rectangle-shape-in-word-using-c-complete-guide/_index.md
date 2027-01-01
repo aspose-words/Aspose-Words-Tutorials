@@ -5,7 +5,6 @@ date: 2026-08-04
 description: C# ile bir Word belgesine dikdörtgen şekli ekleyin. Word'de şekilleri
   nasıl gruplayacağınızı öğrenin, belgeyi docx olarak kaydedin ve gelişmiş düzenler
   için DocumentBuilder'ı kullanın.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

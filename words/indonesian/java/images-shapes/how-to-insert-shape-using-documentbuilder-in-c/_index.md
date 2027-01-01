@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Sisipkan bentuk menggunakan DocumentBuilder di C# untuk membuat bentuk
   yang dikelompokkan dalam file DOCX. Ikuti panduan Aspose.Words langkah demi langkah
   dengan kode lengkap.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

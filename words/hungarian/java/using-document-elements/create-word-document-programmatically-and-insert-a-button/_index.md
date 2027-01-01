@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Word dokumentum programozott létrehozása, valamint a Word dokumentum
   mentése gomb, a parancsgomb beszúrása a Wordben és a parancsgomb feliratának beállítása
   a DocumentBuilder segítségével.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

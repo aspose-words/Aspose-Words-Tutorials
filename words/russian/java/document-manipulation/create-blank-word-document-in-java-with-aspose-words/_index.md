@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Создайте пустой документ Word с помощью Aspose.Words для Java — узнайте,
   как установить текст‑заполнитель, добавить элемент управления простым текстом и
   сохранить документ в формате docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

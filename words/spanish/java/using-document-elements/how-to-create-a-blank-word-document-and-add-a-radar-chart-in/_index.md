@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Crea un documento Word en blanco y aprende cómo insertar un gráfico de
   radar en un archivo Word usando DocumentBuilder – guía paso a paso.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

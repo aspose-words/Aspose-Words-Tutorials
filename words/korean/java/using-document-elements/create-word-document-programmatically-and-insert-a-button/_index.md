@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: 프로그래밍 방식으로 워드 문서를 생성하고 DocumentBuilder를 사용하여 워드 문서 저장 버튼, 명령 버튼 삽입 및
   명령 버튼 캡션 설정 방법을 배웁니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

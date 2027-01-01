@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Vložte koláčový graf do dokumentu Word pomocí Aspose.Words. Naučte se,
   jak přidat graf, rozdělit výseč a zobrazit procenta během několika kroků.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Aspose.Words kullanarak C#’ta boş bir belge oluşturun ve dikdörtgen şekli,
   elips ekleyin, birden fazla şekli gruplayın. Şekilleri nasıl ekleyeceğinizi ve grubu
   nasıl oluşturacağınızı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

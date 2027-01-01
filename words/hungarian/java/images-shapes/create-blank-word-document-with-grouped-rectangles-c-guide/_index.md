@@ -5,7 +5,6 @@ date: 2026-07-23
 description: Hozzon létre egy üres Word-dokumentumot, és adjon hozzá egy téglalap
   alakzatot C#-ban. Tanulja meg, hogyan szúrjon be alakzatokat és csoportosítsa az
   alakzatokat a Wordben az Aspose.Words használatával.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

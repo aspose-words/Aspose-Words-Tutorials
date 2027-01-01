@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Crear un documento de Word en blanco con una elipse oculta usando C#.
   Aprende cómo ocultar una forma en Word y generar una forma oculta programáticamente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

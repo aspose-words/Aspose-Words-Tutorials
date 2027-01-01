@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Создайте пустой документ Word со скрытым эллипсом с помощью C#. Узнайте,
   как скрыть фигуру в Word и программно создать скрытую фигуру.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

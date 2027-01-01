@@ -5,7 +5,6 @@ date: 2025-12-25
 description: Come aggiungere l'ombra in C# con un semplice esempio di codice. Scopri
   come impostare la distanza dell'ombra, personalizzare il colore e creare profondità
   per i tuoi grafici.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

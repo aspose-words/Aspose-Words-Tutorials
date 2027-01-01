@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Naučte se, jak vkládat obrázky v markdown při převodu Wordu do Markdownu
   s Aspose.Words. Převádějte docx do markdown a efektivně exportujte Word markdown.
-draft: false
 keywords:
 - how to embed images
 - convert docx to markdown

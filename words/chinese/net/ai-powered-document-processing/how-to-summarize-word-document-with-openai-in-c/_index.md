@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-26
 description: 使用 OpenAI 在 C# 中对 Word 文档进行摘要。学习如何加载大型文档、生成摘要，并自动写入摘要文件。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Word belgesini programlı olarak oluşturun ve DocumentBuilder kullanarak
   Word belgesini kaydet düğmesini, komut düğmesi kelimesini eklemeyi ve komut düğmesi
   başlığını ayarlamayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: تعلم كيفية إنشاء مستند Word فارغ وإدراج عنصر تحكم محتوى نص عادي (SDT)
   مع عنصر نائب باستخدام C#. يتضمن كودًا خطوة بخطوة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

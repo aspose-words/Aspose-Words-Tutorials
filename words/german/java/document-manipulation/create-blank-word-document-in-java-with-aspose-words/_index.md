@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Erstellen Sie ein leeres Word‑Dokument mit Aspose.Words für Java – lernen
   Sie, Platzhaltertext festzulegen, ein Plain‑Text‑Steuerelement hinzuzufügen und
   das Dokument als DOCX zu speichern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

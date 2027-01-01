@@ -5,7 +5,6 @@ date: 2026-07-23
 description: Δημιουργήστε ένα κενό έγγραφο Word και προσθέστε σχήμα ορθογωνίου σε
   C#. Μάθετε πώς να εισάγετε σχήματα και να ομαδοποιείτε σχήματα στο Word χρησιμοποιώντας
   το Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-27
 description: Konwertuj dokument Word na dostępny PDF przy użyciu Aspose.Words w C#.
   Dowiedz się o zgodności z PDF/UA, konwersji PDF w C# oraz najlepszych praktykach
   dostępności dokumentów.
-draft: false
 keywords:
 - convert word to accessible pdf
 - Aspose.Words PDF/UA

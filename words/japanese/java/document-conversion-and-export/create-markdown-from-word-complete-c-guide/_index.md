@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-12
 description: C# で Word から markdown を素早く作成 – docx を markdown に変換し、equations を含める手順とベストプラクティスをコード付きで学びましょう。
-draft: false
 keywords:
 - create markdown from word
 - convert docx to markdown

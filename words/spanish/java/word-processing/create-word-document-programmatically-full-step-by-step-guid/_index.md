@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Crea un documento de Word programáticamente usando C#. Aprende cómo crear
   un control de contenido en Word y guardar la ruta del archivo del documento en solo
   minutos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

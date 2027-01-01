@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: C#를 사용하여 빈 Word 문서를 만들고 Aspose.Words를 이용해 버튼을 포함한 ActiveX 컨트롤을 삽입하는 방법을
   배웁니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

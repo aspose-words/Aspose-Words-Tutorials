@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Học cách tạo biểu đồ tròn trong Word, thêm chuỗi dữ liệu và lưu biểu
   đồ dưới dạng PNG bằng Java. Thực hiện theo hướng dẫn từng bước để có kết quả nhanh
   chóng.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

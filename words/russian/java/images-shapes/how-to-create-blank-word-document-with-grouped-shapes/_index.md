@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: Узнайте, как создать пустой документ Word, вставить прямоугольник и сгруппировать
   несколько фигур с помощью C#. Следуйте этому пошаговому руководству.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

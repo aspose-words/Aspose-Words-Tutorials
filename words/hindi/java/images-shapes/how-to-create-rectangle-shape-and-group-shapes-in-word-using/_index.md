@@ -5,7 +5,6 @@ date: 2026-11-18
 description: C# के साथ Word दस्तावेज़ में आयताकार आकार कैसे बनाएं, सीखें। यह गाइड
   आकार का आकार निर्धारित करने, आकार की स्थिति सेट करने और Word में आकारों को समूहित
   करने को भी कवर करता है।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

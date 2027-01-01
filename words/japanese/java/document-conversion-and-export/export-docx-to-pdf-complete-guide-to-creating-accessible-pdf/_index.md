@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-04
 description: DOCXを即座にPDFへエクスポートし、アクセシブルなPDF/UA 2.0ファイルの作り方を学びましょう。WordをPDFに変換するコツやPDF UAとして保存する手順も含まれています。
-draft: false
 keywords:
 - export docx to pdf
 - convert word to pdf

@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Créer un document Word vierge en C# et définir un texte de remplacement,
   puis enregistrer le document au format docx. Apprenez à insérer un contrôle de texte
   brut et à ajouter un nom de remplacement.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

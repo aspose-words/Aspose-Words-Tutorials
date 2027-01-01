@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: Infoga form med DocumentBuilder i C# för att skapa grupperade former
   i en DOCX‑fil. Följ denna steg‑för‑steg Aspose.Words‑guide med fullständig kod.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Erfahren Sie, wie Sie ein leeres Word‑Dokument erstellen und mit C# ein
   Nur‑Text‑Inhaltssteuerelement (SDT) mit Platzhalter einfügen. Enthält Schritt‑für‑Schritt‑Code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

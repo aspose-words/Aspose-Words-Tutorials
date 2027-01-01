@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Crea un documento Word vuoto e inserisci un pulsante di comando usando
   Aspose.Words. Impara a impostare le dimensioni del pulsante e ad aggiungere un pulsante
   cliccabile in C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

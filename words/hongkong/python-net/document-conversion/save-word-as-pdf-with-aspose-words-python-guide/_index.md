@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-11
 description: 使用 Aspose.Words 在 Python 中將 Word 儲存為 PDF。了解如何將 docx 轉換為 PDF，並提供完整的程式碼範例與選項。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-23
 description: 使用 C# 建立空白 Word 文件，並學習如何使用 Aspose.Words 插入 ActiveX 控制項（包括按鈕）。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

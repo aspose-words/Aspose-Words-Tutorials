@@ -4,7 +4,6 @@ category: general
 date: 2026-03-19
 description: เรียนรู้วิธีบันทึกไฟล์ docx เป็นข้อความธรรมดา, แปลง docx เป็น txt, และส่งออกคณิตศาสตร์เป็น LaTeX.
   รวมโค้ด C# ทีละขั้นตอนสำหรับการดึงข้อความจาก docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

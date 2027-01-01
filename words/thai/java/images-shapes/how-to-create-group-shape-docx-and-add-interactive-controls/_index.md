@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: เรียนรู้วิธีสร้างกลุ่มรูปร่างในไฟล์ docx, แทรกปุ่มคำสั่ง ActiveX, และโหลด
   Markdown ลงในเอกสาร Word พร้อมตัวอย่าง C# ที่สมบูรณ์.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

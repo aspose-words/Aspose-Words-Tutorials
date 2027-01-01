@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Leer hoe je Office‑wiskunde naar LaTeX kunt exporteren in Python met
   Aspose.Words. Deze stapsgewijze handleiding laat zien hoe je vergelijkingen vanuit
   Word naar LaTeX‑formaat exporteert.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Aspose.Words를 사용하여 빈 Word 문서를 만들고, 일반 텍스트 컨트롤을 추가하고, 자리 표시자 텍스트를 설정한
   다음 docx 파일을 저장하는 방법을 배웁니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

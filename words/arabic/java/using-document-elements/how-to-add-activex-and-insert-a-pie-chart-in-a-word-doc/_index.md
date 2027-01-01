@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: كيفية إضافة عناصر تحكم ActiveX وإدراج مخطط دائري في مستند Word باستخدام
   Aspose.Words. تفجير شريحة وحفظه كملف DOCX في بضع خطوات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

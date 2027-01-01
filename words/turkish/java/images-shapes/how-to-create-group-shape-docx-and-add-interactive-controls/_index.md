@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Tam bir C# örneğiyle grup şekilli docx oluşturmayı, ActiveX komut düğmesi
   eklemeyi ve bir Word belgesine Markdown yüklemeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

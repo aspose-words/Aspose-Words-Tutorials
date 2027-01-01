@@ -4,7 +4,6 @@ category: general
 date: 2026-05-26
 description: Vytvořte přístupný PDF v Javě pomocí krok‑za‑krokem kódu. Naučte se,
   jak označit PDF pro přístupnost a povolit označování PDF pomocí PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

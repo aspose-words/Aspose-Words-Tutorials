@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Dowiedz się, jak stworzyć kontrolkę ActiveX, ustawić rozmiar przycisku
   i dodać przycisk do Worda przy użyciu pełnego przykładu w C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

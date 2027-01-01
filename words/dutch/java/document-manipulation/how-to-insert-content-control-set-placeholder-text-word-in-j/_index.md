@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Hoe content controls in te voegen, placeholder‑tekst in te stellen in
   Java met Aspose.Words. Volg een stapsgewijze handleiding om bewerkbare tags aan
   een Word‑document toe te voegen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-04
 description: C#를 사용하여 Word에서 도형을 그룹화하는 방법을 배웁니다. 이 가이드는 사각형 도형 삽입, 여러 도형을 그룹화 및 프로그래밍
   방식으로 빈 Word 파일을 만드는 방법을 보여줍니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

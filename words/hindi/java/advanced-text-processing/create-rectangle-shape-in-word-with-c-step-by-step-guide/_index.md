@@ -5,7 +5,6 @@ date: 2026-12-28
 description: Word दस्तावेज़ .NET को सहेजना सीखें, जिसमें rectangle shape बनाना, shadow
   effect जोड़ना, और Aspose.Words for C# का उपयोग करके फ़ाइल निर्यात करना शामिल है।
   चरण‑दर‑चरण मार्गदर्शिका का पालन करें।
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

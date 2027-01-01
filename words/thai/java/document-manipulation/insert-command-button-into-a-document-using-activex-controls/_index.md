@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: แทรกปุ่มคำสั่งลงในเอกสารด้วย ActiveX. เรียนรู้วิธีเพิ่มปุ่มโต้ตอบ ตั้งข้อความบนปุ่ม
   และเพิ่มคอนโทรล ActiveX ในไม่กี่ขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

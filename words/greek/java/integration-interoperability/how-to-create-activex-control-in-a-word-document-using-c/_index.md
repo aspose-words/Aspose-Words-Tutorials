@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Μάθετε πώς να δημιουργήσετε έναν έλεγχο ActiveX, να ορίσετε το μέγεθος
   του κουμπιού και να προσθέσετε κουμπί στο Word με ένα πλήρες παράδειγμα C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

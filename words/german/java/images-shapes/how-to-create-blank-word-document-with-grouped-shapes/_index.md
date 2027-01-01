@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: Erfahren Sie, wie Sie ein leeres Word‑Dokument erstellen, ein Rechteck
   einfügen und mehrere Formen mit C# gruppieren. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

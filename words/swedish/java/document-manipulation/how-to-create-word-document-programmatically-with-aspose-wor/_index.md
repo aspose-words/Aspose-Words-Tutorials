@@ -4,7 +4,6 @@ category: general
 date: 2026-09-27
 description: Lär dig hur du skapar ett Word‑dokument programatiskt, lägger till en
   innehållskontroll och sparar dokumentet som docx med Aspose.Words i C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

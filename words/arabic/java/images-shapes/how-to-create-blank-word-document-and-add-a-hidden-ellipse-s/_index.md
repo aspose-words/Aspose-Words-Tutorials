@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: إنشاء مستند Word فارغ يحتوي على إهليلج مخفي باستخدام C#. تعلم كيفية إخفاء
   الشكل في Word وإنشاء شكل مخفي برمجياً.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

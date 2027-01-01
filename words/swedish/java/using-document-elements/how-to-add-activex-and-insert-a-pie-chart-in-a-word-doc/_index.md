@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Hur man lägger till ActiveX‑kontroller och infogar ett cirkeldiagram
   i ett Word‑dokument med Aspose.Words. Explodera en del och spara som DOCX på några
   få steg.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

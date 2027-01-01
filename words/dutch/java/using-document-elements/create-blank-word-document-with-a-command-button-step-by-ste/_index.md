@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: Maak een leeg Word‑document en voeg een opdrachtknop toe met Aspose.Words.
   Leer hoe je de knopgrootte instelt en een klikbare knop toevoegt in C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

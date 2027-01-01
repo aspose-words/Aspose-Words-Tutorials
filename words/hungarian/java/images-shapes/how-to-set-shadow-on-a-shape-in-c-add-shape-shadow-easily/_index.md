@@ -5,7 +5,6 @@ date: 2026-04-28
 description: Hogyan állítsunk be gyorsan árnyékot egy alakzatra. Tanulja meg, hogyan
   adjon árnyékot az alakzathoz, állítsa be az árnyék színét, és testreszabja az alakzat
   árnyékát az Aspose.Words for .NET segítségével.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

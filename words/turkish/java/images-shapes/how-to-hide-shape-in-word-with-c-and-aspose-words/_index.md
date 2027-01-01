@@ -5,7 +5,6 @@ date: 2026-09-11
 description: C# kullanarak Word’de şekli nasıl gizleyeceğinizi öğrenin. Bu kılavuz
   ayrıca bir dikdörtgen şekli nasıl ekleyeceğinizi ve Aspose.Words ile Word belgesine
   şekil eklemeyi gösterir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

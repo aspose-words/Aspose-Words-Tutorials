@@ -5,7 +5,6 @@ date: 2026-11-18
 description: Dowiedz się, jak utworzyć prostokątny kształt w dokumencie Word przy
   użyciu C#. Poradnik obejmuje także ustawianie rozmiaru kształtu, ustawianie pozycji
   kształtu oraz grupowanie kształtów w Wordzie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

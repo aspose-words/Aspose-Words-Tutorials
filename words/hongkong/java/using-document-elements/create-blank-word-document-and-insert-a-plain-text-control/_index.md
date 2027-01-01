@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-18
 description: 使用 C# 建立空白 Word 文件並設定佔位文字，然後儲存為 docx。學習插入純文字內容控制項並加入佔位名稱。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

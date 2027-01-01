@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Πώς να προσθέσετε γρήγορα SDT με το Aspose.Words. Μάθετε πώς να δημιουργήσετε
   πλαίσιο κράτησης λέξης και να εισάγετε έλεγχο απλού κειμένου σε αρχείο .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

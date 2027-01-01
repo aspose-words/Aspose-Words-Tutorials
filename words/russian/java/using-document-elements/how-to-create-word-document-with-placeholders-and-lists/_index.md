@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Узнайте, как создать документ Word на C# с помощью Aspose.Words, установить
   текст‑заполнитель, добавить элементы списка и использовать элементы управления SDT
   для расширенной автоматизации Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

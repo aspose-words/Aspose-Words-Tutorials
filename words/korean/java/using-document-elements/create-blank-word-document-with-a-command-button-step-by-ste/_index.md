@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: Aspose.Words를 사용하여 빈 워드 문서를 만들고 명령 버튼을 삽입합니다. C#에서 버튼 크기를 설정하고 클릭 가능한
   버튼을 추가하는 방법을 배웁니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

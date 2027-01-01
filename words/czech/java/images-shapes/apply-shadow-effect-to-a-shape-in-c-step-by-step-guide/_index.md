@@ -4,7 +4,6 @@ category: general
 date: 2026-02-28
 description: Aplikujte efekt stínu na tvar v C# s Aspose.Words. Naučte se, jak přidat
   stín k tvaru, změnit průhlednost stínu a rychle nastavit barvu stínu.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

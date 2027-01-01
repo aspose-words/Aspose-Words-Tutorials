@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Infoga bild i Word med Aspose.Words och lär dig hur du döljer bilden
   i dokumentet. Komplett Java‑exempel med steg‑för‑steg‑förklaring.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

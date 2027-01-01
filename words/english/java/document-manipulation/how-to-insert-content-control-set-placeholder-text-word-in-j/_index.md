@@ -4,7 +4,6 @@ category: general
 date: 2026-11-15
 description: How to insert content control, set placeholder text word in Java using
   Aspose.Words. Follow a step‑by‑step guide to add editable tags to a Word document.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

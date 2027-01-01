@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Узнайте, как создать круговую диаграмму в Word, добавить серии данных
   и сохранить её в формате PNG с помощью Java. Следуйте пошаговому руководству для
   быстрого результата.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-04-28
 description: Speichern Sie docx schnell als Markdown mit Aspose.Words. Erfahren Sie,
   wie Sie docx in Markdown konvertieren und Word‑Gleichungen nach LaTeX exportieren
   – in wenigen Codezeilen.
-draft: false
 keywords:
 - save docx as markdown
 - convert docx to markdown

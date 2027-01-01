@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: احفظ مستند Word كملف PDF باستخدام Aspose.Words في Python. تعلم كيفية
   تحويل docx إلى PDF مع أمثلة شاملة للكود وخيارات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

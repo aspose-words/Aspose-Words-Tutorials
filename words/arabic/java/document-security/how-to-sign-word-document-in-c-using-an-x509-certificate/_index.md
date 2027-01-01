@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: تعلم كيفية توقيع مستند Word بتوقيع رقمي لملفات العقود. يغطي هذا الدليل
   تحميل شهادة X509 من ملف PFX وإنشاء التوقيع.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

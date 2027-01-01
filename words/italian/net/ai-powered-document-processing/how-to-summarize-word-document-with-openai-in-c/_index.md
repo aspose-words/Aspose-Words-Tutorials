@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Riassumi un documento Word usando OpenAI in C#. Impara a caricare un
   documento grande, generare un riassunto e scrivere automaticamente il file del riassunto.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

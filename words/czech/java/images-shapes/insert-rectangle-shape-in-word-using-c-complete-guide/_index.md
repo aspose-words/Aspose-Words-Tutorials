@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Vložte obdélníkový tvar do dokumentu Word pomocí C#. Naučte se, jak seskupovat
   tvary ve Wordu, uložit dokument jako docx a použít DocumentBuilder pro pokročilé
   rozvržení.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

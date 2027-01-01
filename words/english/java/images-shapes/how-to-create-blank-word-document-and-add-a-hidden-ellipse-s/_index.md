@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Create blank Word document with a hidden ellipse using C#. Learn how
   to hide shape in Word and generate a hidden shape programmatically.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

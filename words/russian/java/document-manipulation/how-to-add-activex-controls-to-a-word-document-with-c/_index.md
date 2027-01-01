@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Узнайте, как добавить элементы управления ActiveX в C# — вставить элемент
   управления ActiveX, добавить кнопку‑команду и сохранить документ в формате DOCX.
   Пошаговое руководство по созданию интерактивных файлов Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

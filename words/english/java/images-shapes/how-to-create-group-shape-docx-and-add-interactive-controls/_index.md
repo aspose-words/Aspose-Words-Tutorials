@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Learn how to create group shape docx, insert ActiveX command button,
   and load Markdown into a Word document with a complete C# example.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-21
 description: 使用 C# 创建带有隐藏椭圆的空白 Word 文档。学习如何在 Word 中隐藏形状并以编程方式生成隐藏形状。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

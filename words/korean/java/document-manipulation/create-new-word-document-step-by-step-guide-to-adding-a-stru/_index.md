@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: 플레인 텍스트 구조화 문서 태그가 포함된 새 Word 문서를 만드세요. Aspose.Words를 사용하여 몇 분 안에 Word에서
   컨트롤을 만드는 방법을 배우세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

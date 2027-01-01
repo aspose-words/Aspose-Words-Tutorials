@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Insérez un diagramme circulaire dans un document Word à l'aide d'Aspose.Words.
   Apprenez à ajouter un graphique, à éclater une tranche et à afficher les pourcentages
   en quelques étapes seulement.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

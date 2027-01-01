@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Crea un documento Word en blanco en C# y aprende a insertar un grupo
   de formas, luego agrega una forma rectangular al grupo. Esta guía cubre cómo agrupar
   múltiples formas paso a paso.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Maak een leeg Word‑document en verberg een ellipsvorm met Aspose.Words.
   Leer hoe je een vorm in Word verbergt, hoe je een ellips invoegt en hoe je snel
   een verborgen vorm maakt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

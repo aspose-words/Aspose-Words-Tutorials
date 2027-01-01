@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Crie documentos Word programaticamente usando C#. Aprenda como criar
   controles de conteúdo no Word e salvar o caminho do arquivo do documento em apenas
   alguns minutos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

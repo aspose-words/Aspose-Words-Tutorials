@@ -4,7 +4,6 @@ category: general
 date: 2026-11-22
 description: C#でWordコンテンツコントロールにプレースホルダー テキストを設定します。カスタムタグの作成方法、プレーンテキスト コントロールの挿入方法、そして
   Aspose.Words を使用してタグにプレースホルダーを追加する方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

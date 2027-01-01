@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Μάθετε πώς να δημιουργήσετε έγγραφο Word σε C# χρησιμοποιώντας το Aspose.Words,
   ορίστε κείμενο κράτησης θέσης, προσθέστε στοιχεία λίστας και χρησιμοποιήστε ελέγχους
   SDT για πλούσια αυτοματοποίηση του Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

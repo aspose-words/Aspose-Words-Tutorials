@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Erfahren Sie, wie Sie in Word mit Aspose.Words eine Ellipse einfügen
   und ein Rechteck hinzufügen. Enthält das Verschieben des Cursors zur Form und das
   Erstellen einer Gruppierung von Formen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

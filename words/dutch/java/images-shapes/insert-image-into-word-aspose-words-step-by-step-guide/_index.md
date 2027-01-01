@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Afbeelding invoegen in Word met Aspose.Words en leren hoe je een afbeelding
   in het document verbergt. Volledig Java‑voorbeeld met stapsgewijze uitleg.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

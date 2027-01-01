@@ -4,7 +4,6 @@ category: general
 date: 2025-12-25
 description: Cách thêm bóng trong C# với ví dụ mã đơn giản. Tìm hiểu cách đặt khoảng
   cách bóng, tùy chỉnh màu sắc và tạo độ sâu cho đồ họa của bạn.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

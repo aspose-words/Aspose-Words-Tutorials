@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Wie man docx schnell mit C# signiert. Lernen Sie, ein Word-Dokument digital
   mit einem Zertifikat zu signieren, die Signatur anzuwenden und ein PFX in einem
   robusten Beispiel zu verwenden.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

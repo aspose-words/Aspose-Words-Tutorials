@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Dowiedz się, jak wstawić elipsę i jak dodać kształt prostokąta w programie
   Word przy użyciu Aspose.Words. Zawiera informacje o przenoszeniu kursora do kształtu
   oraz o tworzeniu grupy kształtów.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

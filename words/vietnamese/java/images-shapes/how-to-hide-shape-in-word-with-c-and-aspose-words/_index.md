@@ -4,7 +4,6 @@ category: general
 date: 2026-09-11
 description: Tìm hiểu cách ẩn hình dạng trong Word bằng C#. Hướng dẫn này cũng chỉ
   cách chèn hình chữ nhật và chèn hình dạng vào tài liệu Word bằng Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

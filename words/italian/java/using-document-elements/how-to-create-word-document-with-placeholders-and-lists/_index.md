@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Scopri come creare un documento Word in C# usando Aspose.Words, impostare
   testo segnaposto, aggiungere elementi di elenco e utilizzare i controlli SDT per
   un'automazione avanzata di Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

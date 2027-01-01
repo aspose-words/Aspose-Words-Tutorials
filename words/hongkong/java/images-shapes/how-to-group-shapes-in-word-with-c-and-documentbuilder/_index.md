@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-04
 description: 學習如何使用 C# 在 Word 中對形狀進行群組。此指南展示如何插入矩形形狀、將多個形狀群組，以及以程式方式建立空白的 Word 檔案。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

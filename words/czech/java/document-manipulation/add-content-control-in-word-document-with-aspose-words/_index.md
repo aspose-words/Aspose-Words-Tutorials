@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Přidejte ovládací prvek obsahu do dokumentu Word pomocí Aspose.Words.
   Postupujte podle tohoto krok‑za‑krokem návodu a programově vložte prostý textový
   Structured Document Tag (SDT).
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

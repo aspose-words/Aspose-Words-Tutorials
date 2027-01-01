@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: เรียนรู้วิธีแทรกรูปวงรีและวิธีเพิ่มรูปสี่เหลี่ยมใน Word โดยใช้ Aspose.Words
   รวมถึงการย้ายเคอร์เซอร์ไปยังรูปและวิธีสร้างรูปกลุ่ม
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

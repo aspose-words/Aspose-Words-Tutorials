@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Skapa ett tomt Word‑dokument med C# och lär dig hur du infogar ActiveX‑kontroller,
   inklusive en knapp, med Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

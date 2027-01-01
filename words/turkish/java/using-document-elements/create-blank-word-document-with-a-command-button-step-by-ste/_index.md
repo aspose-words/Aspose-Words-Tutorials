@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: Aspose.Words kullanarak boş bir Word belgesi oluşturun ve komut düğmesi
   ekleyin. C#'ta düğme boyutunu ayarlamayı ve tıklanabilir bir düğme eklemeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

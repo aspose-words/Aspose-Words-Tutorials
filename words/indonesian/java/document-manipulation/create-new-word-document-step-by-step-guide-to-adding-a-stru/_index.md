@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Buat dokumen Word baru dengan Structured Document Tag berformat teks
   biasa. Pelajari cara membuat kontrol di Word menggunakan Aspose.Words dalam hitungan
   menit.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

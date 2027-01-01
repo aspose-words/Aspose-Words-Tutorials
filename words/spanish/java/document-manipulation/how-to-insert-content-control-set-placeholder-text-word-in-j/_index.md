@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Cómo insertar un control de contenido, establecer texto de marcador de
   posición en Java usando Aspose.Words. Sigue una guía paso a paso para agregar etiquetas
   editables a un documento de Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

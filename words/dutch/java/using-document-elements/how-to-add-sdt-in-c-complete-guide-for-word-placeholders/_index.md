@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Hoe voeg je snel een SDT toe met Aspose.Words. Leer hoe je een woordplaceholder
   maakt en een platte‑tekst besturingselement invoegt in een .docx‑bestand.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

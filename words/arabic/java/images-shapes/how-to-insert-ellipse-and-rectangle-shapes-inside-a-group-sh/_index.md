@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: تعلم كيفية إدراج إهليلج وكيفية إضافة شكل مستطيل في Word باستخدام Aspose.Words.
   يتضمن نقل المؤشر إلى الشكل وكيفية إنشاء مجموعة أشكال.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

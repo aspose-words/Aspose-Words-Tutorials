@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Maak een Word-document programmatically met C#. Leer hoe je een content
   control in Word maakt en het bestandspad van het document opslaat in slechts enkele
   minuten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

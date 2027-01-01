@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Buat dokumen Word kosong menggunakan C# dan atur teks placeholder, kemudian
   simpan dokumen sebagai docx. Pelajari cara menyisipkan kontrol teks biasa dan menambahkan
   nama placeholder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

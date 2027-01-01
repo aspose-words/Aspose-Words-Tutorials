@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-04-24
 description: 如何使用 Aspose.Words 將 DOCX 另存為 TXT – 學習如何將 docx 轉換為 txt、將數學公式匯出為 LaTeX，並在秒內保留格式。
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

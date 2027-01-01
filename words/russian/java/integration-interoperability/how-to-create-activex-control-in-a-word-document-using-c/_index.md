@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Узнайте, как создать ActiveX‑элемент, задать размер кнопки и добавить
   кнопку в Word с полным примером на C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

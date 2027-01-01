@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Tanulja meg, hogyan állítsa be az alakzat rejtett tulajdonságát az Aspose.Words
   for C#-ban. Ez az útmutató bemutatja egy kép beszúrását és az alakzat elrejtését,
   hogy az soha ne jelenjen meg a felhasználói felületen vagy a nyomtatási kimeneten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Hozzon létre egy üres Word‑dokumentumot, adjon hozzá egy téglalap alakzatot,
   és rejtse el az alakzatot a Wordben az Aspose.Words használatával. Lépésről‑lépésre
   kód .NET fejlesztőknek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Aprende a usar formas personalizadas de Word en C# para insertar una
   forma rectangular, agrupar varias formas y ocultar la forma de Word en un documento
   de Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

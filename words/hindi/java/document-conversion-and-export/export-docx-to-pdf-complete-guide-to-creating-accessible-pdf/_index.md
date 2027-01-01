@@ -5,7 +5,6 @@ date: 2026-03-04
 description: DOCX को तुरंत PDF में निर्यात करें और सीखें कि कैसे सुलभ PDF/UA 2.0 फ़ाइलें
   बनाएं। इसमें Word को PDF में बदलने के टिप्स और PDF UA के रूप में सहेजने के चरण शामिल
   हैं।
-draft: false
 keywords:
 - export docx to pdf
 - convert word to pdf

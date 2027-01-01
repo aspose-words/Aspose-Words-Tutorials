@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: C# में Word से मार्कडाउन जल्दी बनाएँ – सीखें कैसे docx को मार्कडाउन में
   बदलें, समीकरणों सहित, चरण‑दर‑चरण कोड और सर्वोत्तम प्रथाएँ।
-draft: false
 keywords:
 - create markdown from word
 - convert docx to markdown

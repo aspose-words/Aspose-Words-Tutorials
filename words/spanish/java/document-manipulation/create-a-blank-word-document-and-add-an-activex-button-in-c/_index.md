@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Crea un documento Word en blanco con C# y aprende cómo insertar controles
   ActiveX, incluido un botón, usando Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

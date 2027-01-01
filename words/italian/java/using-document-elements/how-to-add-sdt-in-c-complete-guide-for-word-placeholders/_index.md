@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Come aggiungere rapidamente SDT con Aspose.Words. Impara a creare un
   segnaposto Word e inserire un controllo di testo semplice in un file .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

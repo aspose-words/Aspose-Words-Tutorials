@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Tanulja meg, hogyan rejtheti el az alakzatot a Wordben C# használatával.
   Ez az útmutató bemutatja, hogyan szúrjon be téglalap alakzatot, és hogyan illesszen
   be alakzatot a Word dokumentumba az Aspose.Words segítségével.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

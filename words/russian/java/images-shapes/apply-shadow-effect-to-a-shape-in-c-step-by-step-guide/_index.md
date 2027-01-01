@@ -4,7 +4,6 @@ category: general
 date: 2026-02-28
 description: Примените эффект тени к фигуре в C# с помощью Aspose.Words. Узнайте,
   как быстро добавить тень к фигуре, изменить её прозрачность и задать цвет тени.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

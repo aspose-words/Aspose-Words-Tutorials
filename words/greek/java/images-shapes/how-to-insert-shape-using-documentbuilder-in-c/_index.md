@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Εισαγωγή σχήματος χρησιμοποιώντας το DocumentBuilder σε C# για τη δημιουργία
   ομαδοποιημένων σχημάτων σε αρχείο DOCX. Ακολουθήστε αυτόν τον οδηγό Aspose.Words
   βήμα‑βήμα με πλήρη κώδικα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

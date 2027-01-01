@@ -4,7 +4,6 @@ category: general
 date: 2026-08-07
 description: สร้างเอกสาร Word ว่างโดยใช้ Aspose.Words for Java – เรียนรู้การตั้งค่าข้อความตัวแทน,
   เพิ่มการควบคุมข้อความธรรมดา, และบันทึกเอกสารเป็นไฟล์ docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-11-18
 description: Leer hoe je een rechthoekvorm maakt in een Word‑document met C#. De gids
   behandelt ook het instellen van de vormgrootte, het instellen van de vormpositie
   en het groeperen van vormen in Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

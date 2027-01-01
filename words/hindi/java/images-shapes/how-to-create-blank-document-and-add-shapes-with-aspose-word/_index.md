@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Aspose.Words का उपयोग करके C# में एक खाली दस्तावेज़ बनाएं और आयताकार
   आकार, दीर्घवृत्त, तथा कई आकारों को समूहित करें। सीखें कि आकार कैसे डालें और समूह
   कैसे बनाएं।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

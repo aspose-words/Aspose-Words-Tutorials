@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Μάθετε πώς να εισάγετε έλεγχο περιεχομένου απλού κειμένου χρησιμοποιώντας
   το Aspose.Words σε C#. Οδηγός βήμα‑βήμα που καλύπτει το StructuredDocumentTag, τους
   τίτλους και τα IDs ετικετών.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

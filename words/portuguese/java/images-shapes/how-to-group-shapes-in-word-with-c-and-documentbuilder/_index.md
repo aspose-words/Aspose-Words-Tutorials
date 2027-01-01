@@ -5,7 +5,6 @@ date: 2026-10-04
 description: Aprenda como agrupar formas no Word usando C#. Este guia mostra como
   inserir uma forma de retângulo, agrupar várias formas e criar um arquivo Word em
   branco programaticamente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

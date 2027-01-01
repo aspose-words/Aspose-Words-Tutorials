@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Agregar control de contenido en un documento Word usando Aspose.Words.
   Sigue esta guía paso a paso para insertar una etiqueta de documento estructurado
   (SDT) de texto plano de forma programática.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

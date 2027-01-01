@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Hozzon létre új Word-dokumentumot egyszerű szöveges Structured Document
   Tag-gel. Tanulja meg, hogyan hozhat létre vezérlőt a Wordben az Aspose.Words segítségével
   percek alatt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

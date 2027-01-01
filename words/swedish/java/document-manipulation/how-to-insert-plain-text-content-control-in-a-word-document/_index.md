@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Lär dig att infoga en enkeltext‑innehållskontroll med Aspose.Words i
   C#. Steg‑för‑steg‑guide som täcker StructuredDocumentTag, titlar och tagg‑ID:n.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

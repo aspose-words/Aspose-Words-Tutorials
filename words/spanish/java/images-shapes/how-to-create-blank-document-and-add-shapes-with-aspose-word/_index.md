@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Crear un documento en blanco e insertar una forma rectangular, una elipse
   y agrupar varias formas en C# usando Aspose.Words. Aprende cómo insertar formas
   y cómo crear un grupo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

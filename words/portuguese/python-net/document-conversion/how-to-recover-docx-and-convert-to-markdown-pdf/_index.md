@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: Como recuperar DOCX com Aspose.Words e converter DOCX para Markdown e
   PDF em Python. Siga este guia passo a passo para salvar arquivos markdown facilmente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

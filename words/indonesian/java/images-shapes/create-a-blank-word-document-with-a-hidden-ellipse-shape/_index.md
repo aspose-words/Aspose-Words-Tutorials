@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Buat dokumen Word kosong dan sembunyikan bentuk elips menggunakan Aspose.Words.
   Pelajari cara menyembunyikan bentuk di Word, cara menyisipkan elips, dan membuat
   bentuk tersembunyi dengan cepat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

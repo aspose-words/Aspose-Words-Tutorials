@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: 了解在使用 Aspose.Words 将 Word 转换为 Markdown 时，如何嵌入图像 markdown。将 docx 转换为 markdown
   并高效导出 word markdown。
-draft: false
 keywords:
 - how to embed images
 - convert docx to markdown

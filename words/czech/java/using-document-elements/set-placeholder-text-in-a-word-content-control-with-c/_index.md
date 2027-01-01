@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Nastavte text zástupného místa v ovládacím prvku Word pomocí C#. Naučte
   se, jak vytvořit vlastní značku, vložit ovládací prvek prostého textu a přidat zástupný
   text ke značce pomocí Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

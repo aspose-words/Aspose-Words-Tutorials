@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Word'de bir pasta grafiği oluşturmayı, veri serisi eklemeyi ve grafiği
   Java kullanarak PNG olarak kaydetmeyi öğrenin. Hızlı sonuçlar için adım adım rehberi
   izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

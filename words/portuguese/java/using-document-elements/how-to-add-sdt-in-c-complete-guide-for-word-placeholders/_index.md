@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Como adicionar SDT rapidamente com Aspose.Words. Aprenda a criar um placeholder
   de Word e inserir um controle de texto simples em um arquivo .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

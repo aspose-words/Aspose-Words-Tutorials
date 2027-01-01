@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Vytvořte prázdný dokument Word pomocí C# a nastavte zástupný text, poté
   dokument uložte jako docx. Naučte se vložit ovládací prvek prostého textu a přidat
   název zástupného textu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

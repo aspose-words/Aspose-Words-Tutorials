@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Comment signer rapidement un docx avec C#. Apprenez à signer numériquement
   un document Word avec un certificat, appliquer la signature et utiliser un pfx dans
   un exemple robuste.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

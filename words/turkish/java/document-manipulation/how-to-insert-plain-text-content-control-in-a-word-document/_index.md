@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Aspose.Words kullanarak C#'te düz metin içerik denetimi eklemeyi öğrenin.
   StructuredDocumentTag, başlıklar ve etiket kimliklerini kapsayan adım adım bir rehber.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

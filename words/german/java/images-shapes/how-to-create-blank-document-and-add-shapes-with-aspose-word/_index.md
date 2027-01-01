@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Erstellen Sie ein leeres Dokument und fügen Sie ein Rechteck, eine Ellipse
   und mehrere Formen als Gruppe in C# mit Aspose.Words ein. Erfahren Sie, wie Sie
   Formen einfügen und wie Sie eine Gruppe erstellen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

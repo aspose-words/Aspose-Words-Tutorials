@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Aspose.Words kullanarak Word belgesine içerik denetimi ekleyin. Programlı
   olarak düz metin Structured Document Tag (SDT) eklemek için bu adım‑adım kılavuzu
   izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

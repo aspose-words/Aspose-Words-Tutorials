@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Δημιουργήστε ένα κενό έγγραφο Word με C# και μάθετε πώς να εισάγετε ελέγχους
   ActiveX, συμπεριλαμβανομένου ενός κουμπιού, χρησιμοποιώντας το Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

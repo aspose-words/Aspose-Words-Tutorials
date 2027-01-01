@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Δημιουργήστε έγγραφο Word προγραμματιστικά και μάθετε πώς να αποθηκεύσετε
   το κουμπί αποθήκευσης εγγράφου Word, να εισάγετε το κουμπί εντολής Word και να ορίσετε
   τη λεζάντα του κουμπιού εντολής χρησιμοποιώντας το DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

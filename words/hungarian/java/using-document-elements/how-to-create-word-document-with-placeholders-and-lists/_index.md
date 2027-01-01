@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Tanulja meg, hogyan hozhat létre Word-dokumentumot C#-ban az Aspose.Words
   használatával, állítson be helyettesítő szöveget, adjon hozzá listatelemet, és használjon
   SDT vezérlőket a fejlett Word-automatizáláshoz.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

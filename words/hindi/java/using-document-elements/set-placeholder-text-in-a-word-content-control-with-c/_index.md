@@ -5,7 +5,6 @@ date: 2026-11-22
 description: C# के साथ Word कंटेंट कंट्रोल में प्लेसहोल्डर टेक्स्ट सेट करें। जानें
   कैसे कस्टम टैग बनाएं, प्लेन टेक्स्ट कंट्रोल डालें, और Aspose.Words का उपयोग करके
   टैग में प्लेसहोल्डर जोड़ें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

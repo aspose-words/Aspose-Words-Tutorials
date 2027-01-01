@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Tanulja meg, hogyan exportálhatja az Office matematikát LaTeX-be Pythonban
   az Aspose.Words segítségével. Ez a lépésről‑lépésre útmutató megmutatja, hogyan
   exportálhatja a képleteket a Wordből LaTeX formátumba.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

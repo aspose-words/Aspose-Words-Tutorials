@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Python에서 Aspose.Words를 사용하여 Word를 PDF로 저장합니다. 전체 코드 예제와 옵션을 통해 docx를
   PDF로 변환하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

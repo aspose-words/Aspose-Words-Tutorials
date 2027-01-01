@@ -4,7 +4,6 @@ category: general
 date: 2026-09-11
 description: Aspose.Words を使用して Word 文書にコンテンツコントロールを追加します。このステップバイステップ ガイドに従い、プレーンテキストの構造化文書タグ
   (SDT) をプログラムで挿入してください。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

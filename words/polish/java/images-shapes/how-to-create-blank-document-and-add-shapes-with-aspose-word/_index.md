@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Utwórz pusty dokument i wstaw kształt prostokąta, elipsę oraz grupuj
   wiele kształtów w C# przy użyciu Aspose.Words. Dowiedz się, jak wstawiać kształty
   i jak tworzyć grupę.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

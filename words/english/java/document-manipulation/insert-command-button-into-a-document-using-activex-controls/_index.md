@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: Insert command button into a document with ActiveX. Learn how to add
   interactive button, set button text, and add activex control in a few steps.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Создайте новый документ Word с простым текстовым тегом структурированного
   документа. Узнайте, как за несколько минут создать элемент управления в Word с помощью
   Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

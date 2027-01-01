@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: Crea un nuovo documento Word con un Structured Document Tag di testo
   semplice. Scopri come creare un controllo in Word usando Aspose.Words in pochi minuti.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

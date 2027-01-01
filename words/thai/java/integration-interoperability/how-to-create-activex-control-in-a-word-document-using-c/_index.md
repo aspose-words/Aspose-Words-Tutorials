@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: เรียนรู้วิธีสร้างคอนโทรล ActiveX ตั้งค่าขนาดปุ่ม และเพิ่มปุ่มลงใน Word
   ด้วยตัวอย่าง C# ที่สมบูรณ์
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

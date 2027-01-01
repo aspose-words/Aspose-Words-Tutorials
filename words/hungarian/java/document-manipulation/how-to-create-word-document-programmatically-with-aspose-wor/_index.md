@@ -5,7 +5,6 @@ date: 2026-09-27
 description: Tanulja meg, hogyan hozhat létre Word-dokumentumot programozottan, adjon
   hozzá tartalomvezérlőt, és mentse a dokumentumot docx formátumban az Aspose.Words
   C#-ban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

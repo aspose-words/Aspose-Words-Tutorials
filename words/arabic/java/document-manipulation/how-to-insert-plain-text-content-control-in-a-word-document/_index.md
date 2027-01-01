@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: تعلم كيفية إدراج عنصر تحكم محتوى نص عادي باستخدام Aspose.Words في C#.
   دليل خطوة بخطوة يغطي StructuredDocumentTag والعناوين ومعرفات العلامات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

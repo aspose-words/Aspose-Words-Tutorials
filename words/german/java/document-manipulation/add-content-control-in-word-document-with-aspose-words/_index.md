@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Fügen Sie ein Inhaltssteuerelement in ein Word‑Dokument mit Aspose.Words
   hinzu. Befolgen Sie diese Schritt‑für‑Schritt‑Anleitung, um programmgesteuert ein
   Nur‑Text‑Structured‑Document‑Tag (SDT) einzufügen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

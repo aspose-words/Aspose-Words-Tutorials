@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-14
 description: 如何使用 Aspose.Words 快速添加 SDT。学习在 .docx 文件中创建 Word 占位符并插入纯文本控件。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

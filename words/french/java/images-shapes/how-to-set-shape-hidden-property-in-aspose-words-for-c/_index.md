@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Apprenez comment définir la propriété « cachée » d’une forme dans Aspose.Words
   pour C#. Ce guide montre comment insérer une image et masquer la forme afin qu’elle
   n’apparaisse jamais dans l’interface utilisateur ou la sortie imprimée.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

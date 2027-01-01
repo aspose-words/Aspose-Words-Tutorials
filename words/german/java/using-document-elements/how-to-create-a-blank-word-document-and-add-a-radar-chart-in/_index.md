@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Erstellen Sie ein leeres Word‑Dokument und lernen Sie, wie Sie ein Radar‑Diagramm
   in eine Word‑Datei mit DocumentBuilder einfügen – Schritt‑für‑Schritt‑Anleitung.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

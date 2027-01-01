@@ -4,7 +4,6 @@ category: general
 date: 2026-09-18
 description: C#를 사용하여 빈 Word 문서를 만들고 자리 표시자 텍스트를 설정한 뒤 문서를 docx 형식으로 저장합니다. 일반 텍스트
   콘텐츠 컨트롤을 삽입하고 자리 표시자 이름을 추가하는 방법을 배웁니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

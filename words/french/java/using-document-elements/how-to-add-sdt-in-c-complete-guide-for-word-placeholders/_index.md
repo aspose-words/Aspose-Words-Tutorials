@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Comment ajouter rapidement un SDT avec Aspose.Words. Apprenez à créer
   un espace réservé Word et à insérer un contrôle de texte brut dans un fichier .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

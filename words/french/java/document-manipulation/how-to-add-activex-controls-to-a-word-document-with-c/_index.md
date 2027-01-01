@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Apprenez à ajouter des contrôles ActiveX en C# — insérer un contrôle
   ActiveX, ajouter un bouton de commande et enregistrer le document au format DOCX.
   Guide étape par étape pour des fichiers Word interactifs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

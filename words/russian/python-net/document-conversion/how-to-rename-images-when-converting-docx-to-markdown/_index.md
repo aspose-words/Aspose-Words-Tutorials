@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Как переименовывать изображения при конвертации DOCX в markdown. Узнайте,
   как менять имена изображений и сохранять Word в markdown с пользовательскими именами
   файлов изображений.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown

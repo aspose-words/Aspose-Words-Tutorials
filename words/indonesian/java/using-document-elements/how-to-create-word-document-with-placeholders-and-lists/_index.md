@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Pelajari cara membuat dokumen Word di C# menggunakan Aspose.Words, mengatur
   teks placeholder, menambahkan item daftar, dan menggunakan kontrol SDT untuk otomatisasi
   Word yang kaya.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

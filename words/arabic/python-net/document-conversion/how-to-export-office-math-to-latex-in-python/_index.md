@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: تعلم كيفية تصدير معادلات Office Math إلى LaTeX في بايثون باستخدام Aspose.Words.
   يوضح لك هذا الدليل خطوة بخطوة كيفية تصدير المعادلات من Word إلى تنسيق LaTeX.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

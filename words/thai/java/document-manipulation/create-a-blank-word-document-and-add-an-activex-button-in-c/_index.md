@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: สร้างเอกสาร Word ว่างด้วย C# และเรียนรู้วิธีแทรกคอนโทรล ActiveX รวมถึงปุ่มโดยใช้
   Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

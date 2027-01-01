@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Cara menyisipkan kontrol konten, mengatur teks placeholder di Word menggunakan
   Java dengan Aspose.Words. Ikuti panduan langkah demi langkah untuk menambahkan tag
   yang dapat diedit ke dokumen Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

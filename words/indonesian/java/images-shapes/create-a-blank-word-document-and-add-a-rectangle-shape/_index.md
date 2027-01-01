@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Buat dokumen Word kosong, tambahkan bentuk persegi panjang, dan sembunyikan
   bentuk tersebut di Word menggunakan Aspose.Words. Kode langkah demi langkah untuk
   pengembang .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

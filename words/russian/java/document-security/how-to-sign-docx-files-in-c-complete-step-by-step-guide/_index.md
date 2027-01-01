@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Как быстро подписать docx с помощью C#. Узнайте, как цифрово подписать
   документ Word с сертификатом, применить подпись и использовать pfx в надёжном примере.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Học cách chèn điều khiển nội dung văn bản thuần bằng Aspose.Words trong
   C#. Hướng dẫn từng bước bao gồm StructuredDocumentTag, tiêu đề và ID thẻ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

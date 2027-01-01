@@ -5,7 +5,6 @@ date: 2026-10-17
 description: Tìm hiểu cách nhúng hình ảnh markdown khi chuyển đổi Word sang Markdown
   với Aspose.Words. Chuyển đổi docx sang markdown và xuất word markdown một cách hiệu
   quả.
-draft: false
 keywords:
 - how to embed images
 - convert docx to markdown

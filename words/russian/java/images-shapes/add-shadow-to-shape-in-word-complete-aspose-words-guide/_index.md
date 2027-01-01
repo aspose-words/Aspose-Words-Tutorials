@@ -5,7 +5,6 @@ date: 2026-02-18
 description: Добавьте тень к фигуре в Word с помощью Aspose.Words. Узнайте, как изменить
   цвет тени в Word, установить смещения, размытие и непрозрачность всего за несколько
   строк.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

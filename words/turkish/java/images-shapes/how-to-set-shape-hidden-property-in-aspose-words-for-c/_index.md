@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Aspose.Words for C#'de şekil gizli özelliğini nasıl ayarlayacağınızı
   öğrenin. Bu kılavuz, bir resim eklemeyi ve şekli UI'da veya yazdırma çıktısında
   hiç görünmeyecek şekilde gizlemeyi gösterir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

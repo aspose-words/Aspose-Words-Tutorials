@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-05
 description: 學習如何建立群組形狀的 docx、插入 ActiveX 命令按鈕，並以完整的 C# 範例將 Markdown 載入 Word 文件。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

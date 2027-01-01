@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Créer un document Word vierge avec une ellipse cachée en C#. Apprenez
   à masquer une forme dans Word et à générer une forme cachée par programmation.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

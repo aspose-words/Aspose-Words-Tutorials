@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Узнайте, как использовать пользовательские фигуры Word в C# для вставки
   прямоугольной фигуры, группировки нескольких фигур и скрытия фигур Word в документе
   Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

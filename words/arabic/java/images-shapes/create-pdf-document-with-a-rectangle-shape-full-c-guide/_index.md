@@ -4,7 +4,6 @@ category: general
 date: 2026-03-25
 description: إنشاء مستند PDF باستخدام C# وتعلم كيفية إضافة شكل مستطيل، وتعيين لون
   التعبئة، وضبط حجم الشكل، وتعيين شفافية الشكل في بضع خطوات فقط.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

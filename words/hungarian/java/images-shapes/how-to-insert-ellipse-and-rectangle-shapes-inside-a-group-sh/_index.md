@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Tanulja meg, hogyan szúrjon be ellipszist, és hogyan adjon hozzá téglalap
   alakzatot a Wordben az Aspose.Words használatával. Tartalmazza a kurzor áthelyezését
   az alakzatra, valamint a csoport alakzat létrehozásának módját.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

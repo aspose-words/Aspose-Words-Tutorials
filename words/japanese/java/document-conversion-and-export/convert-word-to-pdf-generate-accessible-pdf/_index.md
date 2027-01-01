@@ -4,7 +4,6 @@ category: general
 date: 2026-03-25
 description: Aspose.Words を使用して Word を PDF に変換し、アクセシブルな PDF（PDF/UA‑2）を生成します。C# でコンプライアンスに準拠した
   Word から PDF へのエクスポート方法を学びましょう。
-draft: false
 keywords:
 - convert word to pdf
 - generate accessible pdf

@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: Lär dig hur du använder anpassade former i Word med C# för att infoga
   en rektangel, gruppera flera former och dölja en Word-form i ett Word‑dokument.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

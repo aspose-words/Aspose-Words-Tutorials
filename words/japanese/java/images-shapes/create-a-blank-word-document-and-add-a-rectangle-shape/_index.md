@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-23
 description: 空白のWord文書を作成し、長方形の図形を追加し、Aspose.Words を使用して Word 内で図形を非表示にします。.NET 開発者向けのステップバイステップコード。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: 使用 C# 在 Word 文档中插入矩形形状。学习如何在 Word 中对形状进行分组，将文档保存为 docx，并使用 DocumentBuilder
   实现高级布局。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

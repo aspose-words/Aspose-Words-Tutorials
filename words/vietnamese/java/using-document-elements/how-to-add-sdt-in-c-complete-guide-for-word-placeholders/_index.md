@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Cách thêm SDT nhanh chóng với Aspose.Words. Tìm hiểu cách tạo trình giữ
   chỗ Word và chèn điều khiển văn bản thuần trong tệp .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Crie um documento Word em branco, adicione uma forma retangular e oculte
   a forma no Word usando Aspose.Words. Código passo a passo para desenvolvedores .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

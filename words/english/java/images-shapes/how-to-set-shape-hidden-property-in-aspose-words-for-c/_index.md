@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Learn how to set shape hidden property in Aspose.Words for C#. This guide
   shows inserting an image and hiding the shape so it never appears in the UI or print
   output.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

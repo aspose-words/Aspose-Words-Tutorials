@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Wstaw prostokątny kształt w dokumencie Word przy użyciu C#. Dowiedz się,
   jak grupować kształty w Wordzie, zapisać dokument jako docx oraz używać DocumentBuilder
   do zaawansowanych układów.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-02-28
 description: Alkalmazzon árnyékhatást egy alakzatra C#-ban az Aspose.Words segítségével.
   Tanulja meg, hogyan adhat árnyékot az alakzathoz, hogyan változtathatja meg az árnyék
   átlátszóságát, és hogyan állíthatja be gyorsan az árnyék színét.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

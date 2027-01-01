@@ -5,7 +5,6 @@ date: 2026-03-04
 description: 'docx naar pdf tutorial: converteer snel een Word-document naar PDF met
   de JavaScript‑API van LowCode. Leer hoe je docx exporteert als pdf in slechts drie
   regels.'
-draft: false
 keywords:
 - docx to pdf tutorial
 - convert word to pdf

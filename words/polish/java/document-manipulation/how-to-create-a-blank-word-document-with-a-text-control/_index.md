@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Dowiedz się, jak utworzyć pusty dokument Word, dodać kontrolkę zwykłego
   tekstu, ustawić tekst zastępczy i zapisać plik docx przy użyciu Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

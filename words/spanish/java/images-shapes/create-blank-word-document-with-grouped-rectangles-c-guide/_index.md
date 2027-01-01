@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: Crea un documento de Word en blanco y agrega una forma rectangular en
   C#. Aprende cómo insertar formas y agrupar formas en Word usando Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

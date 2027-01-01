@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Naučte se, jak podepsat dokument Word digitálním podpisem pro smluvní
   soubory. Tento průvodce popisuje načtení certifikátu X.509 z PFX a vytvoření podpisu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

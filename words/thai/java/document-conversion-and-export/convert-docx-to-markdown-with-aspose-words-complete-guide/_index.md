@@ -4,7 +4,6 @@ category: general
 date: 2026-12-11
 description: แปลง docx เป็น markdown อย่างรวดเร็ว เรียนรู้วิธีบันทึก Word เป็น markdown,
   ส่งออกสมการเป็น LaTeX, และรักษาการจัดรูปแบบด้วย Aspose.Words.
-draft: false
 keywords:
 - convert docx to markdown
 - save word as markdown

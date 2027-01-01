@@ -5,7 +5,6 @@ date: 2026-12-20
 description: Java kullanarak Word’de pasta grafiği nasıl oluşturulur. Aspose.Words
   ile bir pasta grafiği eklemek ve biçimlendirmek, dilim patlamasını da dahil etmek
   için bu adım‑adım rehberi izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

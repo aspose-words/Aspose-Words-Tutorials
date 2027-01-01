@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Μάθετε πώς να δημιουργήσετε ομάδα σχημάτων σε docx, να εισάγετε κουμπί
   εντολής ActiveX και να φορτώσετε Markdown σε έγγραφο Word με ένα πλήρες παράδειγμα
   C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

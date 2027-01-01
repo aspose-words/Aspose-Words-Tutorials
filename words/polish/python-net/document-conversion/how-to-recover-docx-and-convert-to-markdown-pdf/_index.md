@@ -5,7 +5,6 @@ date: 2026-07-23
 description: Jak odzyskać plik DOCX przy użyciu Aspose.Words oraz konwertować DOCX
   na Markdown i PDF w Pythonie. Postępuj zgodnie z tym przewodnikiem krok po kroku,
   aby łatwo zapisywać pliki markdown.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

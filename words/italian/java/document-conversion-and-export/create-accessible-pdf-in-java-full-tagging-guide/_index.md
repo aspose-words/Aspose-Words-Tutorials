@@ -4,7 +4,6 @@ category: general
 date: 2026-05-26
 description: Crea PDF accessibili in Java con codice passo‑passo. Scopri come etichettare
   i PDF per l'accessibilità e abilitare il tagging dei PDF usando PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

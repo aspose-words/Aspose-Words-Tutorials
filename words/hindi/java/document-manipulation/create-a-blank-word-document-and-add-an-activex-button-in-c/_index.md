@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: C# का उपयोग करके एक खाली Word दस्तावेज़ बनाएं और Aspose.Words का उपयोग
   करके ActiveX नियंत्रण, जिसमें एक बटन भी शामिल है, कैसे डालें, सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

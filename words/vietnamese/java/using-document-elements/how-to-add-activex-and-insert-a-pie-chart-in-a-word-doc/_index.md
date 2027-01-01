@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: Cách thêm các điều khiển ActiveX và chèn biểu đồ tròn vào tài liệu Word
   bằng Aspose.Words. Bóc một lát và lưu dưới dạng DOCX trong vài bước.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

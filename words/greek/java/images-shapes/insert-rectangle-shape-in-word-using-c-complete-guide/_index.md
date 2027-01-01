@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Εισάγετε σχήμα ορθογωνίου σε έγγραφο Word με C#. Μάθετε πώς να ομαδοποιείτε
   σχήματα στο Word, να αποθηκεύετε το έγγραφο ως docx και να χρησιμοποιείτε το DocumentBuilder
   για προχωρημένες διατάξεις.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

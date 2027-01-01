@@ -5,7 +5,6 @@ date: 2026-05-26
 description: Buat PDF yang dapat diakses di Java dengan kode langkah demi langkah.
   Pelajari cara menandai PDF untuk aksesibilitas dan mengaktifkan penandaan PDF menggunakan
   PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

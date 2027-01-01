@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: เรียนรู้วิธีเพิ่มคอนโทรล ActiveX ใน C# — แทรกคอนโทรล ActiveX, เพิ่มปุ่มคำสั่ง,
   และบันทึกเอกสารเป็น DOCX คู่มือแบบขั้นตอนต่อขั้นตอนสำหรับไฟล์ Word ที่โต้ตอบได้
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

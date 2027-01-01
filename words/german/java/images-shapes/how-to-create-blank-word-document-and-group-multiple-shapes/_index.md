@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Erstellen Sie ein leeres Word‑Dokument in C# und lernen Sie, wie Sie
   eine Gruppierung von Formen einfügen und anschließend ein Rechteck zur Gruppe hinzufügen.
   Dieser Leitfaden behandelt das Gruppieren mehrerer Formen Schritt für Schritt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

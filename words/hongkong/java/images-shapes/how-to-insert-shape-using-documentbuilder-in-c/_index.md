@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: 使用 C# 中的 DocumentBuilder 插入圖形，以在 DOCX 檔案中建立群組圖形。請參考此一步一步的 Aspose.Words
   教學，內含完整程式碼。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-12-20
 description: Jak vytvořit koláčový graf ve Wordu pomocí Javy. Postupujte podle tohoto
   krok‑za‑krokem průvodce pro vložení a formátování koláčového grafu pomocí Aspose.Words,
   včetně vystřelení výseč.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

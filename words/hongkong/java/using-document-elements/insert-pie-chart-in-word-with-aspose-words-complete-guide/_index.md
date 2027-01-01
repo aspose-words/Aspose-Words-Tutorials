@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-26
 description: 使用 Aspose.Words 在 Word 文件中插入餅圖。只需幾個步驟，即可學會如何加入圖表、將切片分離以及顯示百分比。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

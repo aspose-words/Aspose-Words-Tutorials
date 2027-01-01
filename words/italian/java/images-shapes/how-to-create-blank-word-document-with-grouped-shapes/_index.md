@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: Impara a creare un documento Word vuoto, inserire una forma rettangolare
   e raggruppare più forme usando C#. Segui questa guida passo‑passo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

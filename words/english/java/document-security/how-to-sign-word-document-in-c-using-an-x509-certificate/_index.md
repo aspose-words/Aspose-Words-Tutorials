@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Learn how to sign word document with a digital signature for contract
   files. This guide covers loading x509 certificate from a PFX and creating the signature.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

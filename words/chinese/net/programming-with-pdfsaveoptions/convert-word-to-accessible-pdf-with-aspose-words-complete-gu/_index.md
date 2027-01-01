@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-27
 description: 使用 Aspose.Words 在 C# 中将 Word 转换为可访问的 PDF。了解 PDF/UA 合规性、C# PDF 转换以及文档可访问性最佳实践。
-draft: false
 keywords:
 - convert word to accessible pdf
 - Aspose.Words PDF/UA

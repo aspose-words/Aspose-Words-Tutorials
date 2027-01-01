@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Vytvořte prázdný dokument Word v C# a naučte se vložit skupinu tvarů,
   poté přidejte do skupiny obdélníkový tvar. Tento průvodce krok za krokem popisuje
   seskupování více tvarů.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

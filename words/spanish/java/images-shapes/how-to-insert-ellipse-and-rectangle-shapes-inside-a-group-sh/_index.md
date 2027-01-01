@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Aprenda cómo insertar una elipse y cómo agregar una forma de rectángulo
   en Word usando Aspose.Words. Incluye mover el cursor a la forma y cómo crear una
   forma grupal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

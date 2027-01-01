@@ -5,7 +5,6 @@ date: 2026-07-26
 description: 'Java: Markdown gyors átalakítása Word-dokumentummá az Aspose.Words segítségével.
   Tanulja meg, hogyan konvertálhatja a markdownot docx formátumba Java-ban néhány
   lépésben, és kap egy azonnal használható DOCX fájlt.'
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

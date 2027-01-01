@@ -5,7 +5,6 @@ date: 2026-04-28
 description: Aspose.Words ile docx'i hızlıca markdown olarak kaydedin. Docx'i markdown'a
   nasıl dönüştüreceğinizi ve kelime denklemlerini LaTeX'e birkaç satır kodla nasıl
   dışa aktaracağınızı öğrenin.
-draft: false
 keywords:
 - save docx as markdown
 - convert docx to markdown

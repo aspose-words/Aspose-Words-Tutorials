@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Buat dokumen Word secara programatis menggunakan C#. Pelajari cara membuat
   kontrol konten Word dan menyimpan jalur file dokumen dalam hitungan menit.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

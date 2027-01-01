@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Aspose.Words kullanarak bir Word belgesine pasta grafiği ekleyin. Sadece
   birkaç adımda grafiği nasıl ekleyeceğinizi, dilimi nasıl patlatacağınızı ve yüzde
   değerlerini nasıl göstereceğinizi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

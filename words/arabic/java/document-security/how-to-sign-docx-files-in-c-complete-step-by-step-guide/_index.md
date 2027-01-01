@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: كيفية توقيع ملفات docx بسرعة باستخدام C#. تعلم كيفية توقيع مستند Word
   رقميًا باستخدام شهادة، وتطبيق التوقيع واستخدام ملف pfx في مثال قوي.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

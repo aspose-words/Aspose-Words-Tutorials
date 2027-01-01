@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Hogyan szúrjunk be tartalomvezérlőt, állítsunk be helyőrző szöveget Java-ban
   az Aspose.Words használatával. Kövesse a lépésről‑lépésre útmutatót, hogy szerkeszthető
   címkéket adjon egy Word-dokumentumhoz.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

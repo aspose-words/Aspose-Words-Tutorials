@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-20
 description: 学习如何创建 ActiveX 控件，设置按钮大小，并使用完整的 C# 示例将按钮添加到 Word 中。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

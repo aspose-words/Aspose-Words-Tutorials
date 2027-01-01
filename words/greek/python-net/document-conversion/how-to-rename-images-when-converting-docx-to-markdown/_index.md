@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Πώς να μετονομάζετε τις εικόνες κατά τη μετατροπή DOCX σε markdown. Μάθετε
   πώς να αλλάζετε τα ονόματα των εικόνων και να αποθηκεύετε το Word ως markdown με
   προσαρμοσμένα ονόματα αρχείων εικόνας.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown

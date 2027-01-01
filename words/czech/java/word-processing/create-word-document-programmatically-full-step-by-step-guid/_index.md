@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Vytvořte dokument Word programově pomocí C#. Naučte se, jak vytvořit
   obsahový ovládací prvek a uložit cestu k souboru dokumentu během několika minut.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Platzhaltertext in einem Word‑Inhaltssteuerelement mit C# festlegen.
   Erfahren Sie, wie Sie ein benutzerdefiniertes Tag erstellen, ein Nur‑Text‑Steuerelement
   einfügen und dem Tag mithilfe von Aspose.Words einen Platzhalter hinzufügen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

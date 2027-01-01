@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Como inserir controle de conteúdo, definir texto de espaço reservado
   em Java usando Aspose.Words. Siga um guia passo a passo para adicionar tags editáveis
   a um documento Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

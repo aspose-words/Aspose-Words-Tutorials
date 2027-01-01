@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Ανακτήστε κατεστραμμένα αρχεία DOCX σε Python χρησιμοποιώντας το Aspose.Words.
   Μάθετε πώς να ανοίγετε ασφαλώς κατεστραμμένα DOCX και να επαναφέρετε το περιεχόμενο
   με ελάχιστο κώδικα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

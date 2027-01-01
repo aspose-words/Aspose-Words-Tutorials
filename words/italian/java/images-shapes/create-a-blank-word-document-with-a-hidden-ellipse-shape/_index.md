@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Crea un documento Word vuoto e nascondi una forma ellittica usando Aspose.Words.
   Scopri come nascondere una forma in Word, come inserire un'ellisse e creare rapidamente
   una forma nascosta.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

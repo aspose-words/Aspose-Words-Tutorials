@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-12-01
 description: 使用 ActiveX 在文件中插入命令按鈕。學習如何新增互動按鈕、設定按鈕文字，以及在幾個步驟內加入 ActiveX 控制項。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

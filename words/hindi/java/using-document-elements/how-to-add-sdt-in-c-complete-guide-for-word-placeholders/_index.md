@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Aspose.Words के साथ SDT को जल्दी कैसे जोड़ें। शब्द प्लेसहोल्डर बनाना
   और .docx फ़ाइल में प्लेन टेक्स्ट कंट्रोल डालना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

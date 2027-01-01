@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: إنشاء مستند Word فارغ وتعلم كيفية إدراج مخطط رادار في ملف Word باستخدام
   DocumentBuilder – دليل خطوة بخطوة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

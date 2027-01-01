@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-26
 description: 如何使用 C# 快速签署 docx。学习使用证书对 Word 文档进行数字签名，应用签名并在稳健的示例中使用 pfx。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

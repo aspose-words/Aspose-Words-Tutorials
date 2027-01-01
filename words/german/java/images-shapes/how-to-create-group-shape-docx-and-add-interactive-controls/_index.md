@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Erfahren Sie, wie Sie ein Gruppierungs‑Shape in einer DOCX-Datei erstellen,
   einen ActiveX‑Befehlsschalter einfügen und Markdown in ein Word‑Dokument laden –
   mit einem vollständigen C#‑Beispiel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

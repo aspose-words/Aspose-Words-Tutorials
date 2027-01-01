@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: วิธีเพิ่ม SDT อย่างรวดเร็วด้วย Aspose.Words เรียนรู้การสร้างตัวแทนคำและแทรกการควบคุมข้อความธรรมดาในไฟล์
   .docx
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

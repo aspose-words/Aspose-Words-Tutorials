@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Lär dig hur du infogar en ellips och hur du lägger till en rektangel
   i Word med Aspose.Words. Inkluderar att flytta markören till formen och hur du skapar
   en gruppform.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

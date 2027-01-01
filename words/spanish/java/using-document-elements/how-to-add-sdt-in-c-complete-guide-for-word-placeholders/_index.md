@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Cómo agregar SDT rápidamente con Aspose.Words. Aprende a crear un marcador
   de posición de Word e insertar un control de texto plano en un archivo .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

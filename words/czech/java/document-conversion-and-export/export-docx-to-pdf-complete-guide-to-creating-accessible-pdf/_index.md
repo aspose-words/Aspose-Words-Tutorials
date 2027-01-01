@@ -4,7 +4,6 @@ category: general
 date: 2026-03-04
 description: Okamžitě exportujte DOCX do PDF a naučte se, jak vytvořit přístupné soubory
   PDF/UA 2.0. Obsahuje tipy na převod Wordu do PDF a kroky pro uložení jako PDF UA.
-draft: false
 keywords:
 - export docx to pdf
 - convert word to pdf

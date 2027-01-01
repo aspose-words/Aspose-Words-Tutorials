@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Jak rychle přidat SDT pomocí Aspose.Words. Naučte se vytvořit zástupný
   znak slova a vložit ovládací prvek prostého textu do souboru .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

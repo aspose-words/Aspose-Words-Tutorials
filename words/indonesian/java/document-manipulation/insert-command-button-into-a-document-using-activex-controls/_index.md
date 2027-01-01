@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Masukkan tombol perintah ke dalam dokumen dengan ActiveX. Pelajari cara
   menambahkan tombol interaktif, mengatur teks tombol, dan menambahkan kontrol ActiveX
   dalam beberapa langkah.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

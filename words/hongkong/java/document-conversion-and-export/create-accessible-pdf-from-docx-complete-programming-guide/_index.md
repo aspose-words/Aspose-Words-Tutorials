@@ -4,7 +4,6 @@ category: general
 date: 2026-12-17
 description: 快速從 DOCX 檔案建立符合無障礙標準的 PDF。了解如何將 docx 轉換為 pdf、將 Word 匯出為 pdf，以及在符合 PDF/UA‑1
   標準的情況下儲存文件為 pdf。
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

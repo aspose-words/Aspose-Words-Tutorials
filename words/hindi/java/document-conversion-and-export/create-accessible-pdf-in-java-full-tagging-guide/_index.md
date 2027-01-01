@@ -4,7 +4,6 @@ category: general
 date: 2026-05-26
 description: जावा में चरण‑दर‑चरण कोड के साथ सुलभ PDF बनाएं। जानें कि कैसे PDF को एक्सेसिबिलिटी
   के लिए टैग किया जाए और PdfSaveOptions का उपयोग करके PDF टैगिंग सक्षम करें।
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

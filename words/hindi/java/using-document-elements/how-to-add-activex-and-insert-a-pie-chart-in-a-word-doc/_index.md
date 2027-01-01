@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Aspose.Words का उपयोग करके Word दस्तावेज़ में ActiveX नियंत्रण कैसे जोड़ें
   और पाई चार्ट डालें। एक स्लाइस को एक्सप्लोड करें और कुछ चरणों में DOCX के रूप में
   सहेजें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: How to add ActiveX controls and insert a pie chart in a Word doc using
   Aspose.Words. Explode a slice and save as DOCX in a few steps.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

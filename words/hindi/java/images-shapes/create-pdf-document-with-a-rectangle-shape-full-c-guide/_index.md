@@ -5,7 +5,6 @@ date: 2026-03-25
 description: C# में PDF दस्तावेज़ बनाएं और सीखें कि कैसे आयताकार आकार जोड़ें, भरने
   का रंग सेट करें, आकार का आकार समायोजित करें और कुछ ही चरणों में आकार की पारदर्शिता
   सेट करें।
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

@@ -5,7 +5,6 @@ date: 2026-03-25
 description: Szybko twórz pliki PNG z dokumentów Word przy użyciu C#. Dowiedz się,
   jak konwertować Word na PNG, eksportować strony jako PNG oraz zapisywać pliki DOCX
   jako PNG przy użyciu Aspose.Words.
-draft: false
 keywords:
 - create png from word
 - convert word to png

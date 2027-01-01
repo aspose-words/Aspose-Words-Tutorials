@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Dowiedz się, jak dodawać kontrolki ActiveX w C# — wstaw kontrolkę ActiveX,
   dodaj przycisk polecenia i zapisz dokument jako DOCX. Przewodnik krok po kroku po
   interaktywnych plikach Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

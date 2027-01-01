@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Aprenda a criar um gráfico de pizza no Word, adicionar séries de dados
   e salvar o gráfico como PNG usando Java. Siga o guia passo a passo para obter resultados
   rápidos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-20
 description: プレーンテキストの構造化ドキュメントタグで新しい Word 文書を作成します。Aspose.Words を使用して、数分で Word にコントロールを作成する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

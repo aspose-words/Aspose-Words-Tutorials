@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Ajoutez un contrôle de contenu dans un document Word à l'aide d'Aspose.Words.
   Suivez ce guide étape par étape pour insérer programmétiquement une balise de document
   structuré (SDT) en texte brut.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Voeg een opdrachtknop toe aan een document met ActiveX. Leer hoe je een
   interactieve knop toevoegt, de knoptekst instelt en een ActiveX‑besturingselement
   toevoegt in enkele stappen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

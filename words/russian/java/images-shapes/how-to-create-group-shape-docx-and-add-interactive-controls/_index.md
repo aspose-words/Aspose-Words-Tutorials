@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Узнайте, как создать групповой объект в docx, вставить кнопку ActiveX
   и загрузить Markdown в документ Word с полным примером на C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

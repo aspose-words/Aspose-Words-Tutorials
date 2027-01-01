@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Masukkan bentuk persegi panjang dalam dokumen Word dengan C#. Pelajari
   cara mengelompokkan bentuk di Word, menyimpan dokumen sebagai docx, dan menggunakan
   DocumentBuilder untuk tata letak lanjutan.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

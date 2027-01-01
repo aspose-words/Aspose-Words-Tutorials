@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Imposta il testo segnaposto in un controllo di contenuto Word con C#.
   Scopri come creare un tag personalizzato, inserire un controllo di testo semplice
   e aggiungere un segnaposto al tag usando Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-11-28
 description: 使用 C# 中的 DocumentBuilder 插入形状，以在 DOCX 文件中创建分组形状。请按照此分步 Aspose.Words 指南进行操作，附带完整代码。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: C#를 사용하여 Word 문서에 사각형 도형을 삽입합니다. Word에서 도형을 그룹화하는 방법, 문서를 docx 형식으로 저장하는
   방법, 그리고 고급 레이아웃을 위해 DocumentBuilder를 사용하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

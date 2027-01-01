@@ -5,7 +5,6 @@ date: 2026-08-04
 description: C# के साथ Word दस्तावेज़ में आयताकार आकार डालें। Word में आकारों को समूहित
   करना सीखें, दस्तावेज़ को docx के रूप में सहेजें, और उन्नत लेआउट के लिए DocumentBuilder
   का उपयोग करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

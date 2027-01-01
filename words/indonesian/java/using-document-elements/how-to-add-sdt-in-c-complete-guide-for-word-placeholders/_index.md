@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Cara menambahkan SDT dengan cepat menggunakan Aspose.Words. Pelajari
   cara membuat placeholder kata dan menyisipkan kontrol teks biasa dalam file .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

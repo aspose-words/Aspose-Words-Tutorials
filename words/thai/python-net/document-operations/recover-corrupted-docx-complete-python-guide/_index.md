@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: กู้ไฟล์ DOCX ที่เสียหายใน Python ด้วย Aspose.Words. เรียนรู้วิธีเปิดไฟล์
   DOCX ที่เสียหายอย่างปลอดภัยและกู้คืนเนื้อหาโดยใช้โค้ดเพียงเล็กน้อย.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

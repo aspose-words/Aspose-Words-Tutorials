@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Fügen Sie ein Kreisdiagramm in ein Word‑Dokument mit Aspose.Words ein.
   Erfahren Sie, wie Sie ein Diagramm hinzufügen, ein Segment hervorheben und Prozentsätze
   anzeigen – in nur wenigen Schritten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

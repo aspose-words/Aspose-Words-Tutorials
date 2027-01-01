@@ -4,7 +4,6 @@ category: general
 date: 2026-11-18
 description: تعلم كيفية إنشاء شكل مستطيل في مستند Word باستخدام C#. يغطي الدليل أيضًا
   ضبط حجم الشكل، وضبط موضع الشكل، وتجميع الأشكال في Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

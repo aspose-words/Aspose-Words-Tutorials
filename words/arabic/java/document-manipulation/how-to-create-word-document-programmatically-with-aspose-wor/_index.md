@@ -4,7 +4,6 @@ category: general
 date: 2026-09-27
 description: تعلم كيفية إنشاء مستند Word برمجيًا، وإضافة عنصر تحكم محتوى، وحفظ المستند
   بصيغة docx باستخدام Aspose.Words في C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

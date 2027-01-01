@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Вставьте кнопку команды в документ с помощью ActiveX. Узнайте, как добавить
   интерактивную кнопку, установить её текст и добавить элемент управления ActiveX
   за несколько шагов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

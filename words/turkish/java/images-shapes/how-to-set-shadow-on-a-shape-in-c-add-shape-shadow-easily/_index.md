@@ -4,7 +4,6 @@ category: general
 date: 2026-04-28
 description: Bir şekle hızlıca gölge ayarlama. Aspose.Words for .NET ile şekil gölgesi
   eklemeyi, gölge rengini ayarlamayı ve şekil gölgesini özelleştirmeyi öğrenin.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

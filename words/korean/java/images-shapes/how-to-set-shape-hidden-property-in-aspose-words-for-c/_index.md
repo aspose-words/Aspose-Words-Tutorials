@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Aspose.Words for C#에서 도형의 숨김 속성을 설정하는 방법을 배웁니다. 이 가이드는 이미지를 삽입하고 도형을
   숨겨 UI나 인쇄 출력에 절대 표시되지 않도록 하는 방법을 보여줍니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Chèn hình dạng bằng DocumentBuilder trong C# để tạo các hình dạng nhóm
   trong tệp DOCX. Thực hiện theo hướng dẫn chi tiết từng bước của Aspose.Words kèm
   mã nguồn đầy đủ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

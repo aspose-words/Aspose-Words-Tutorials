@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Maak een leeg Word‑document, voeg een rechthoekvorm toe en verberg de
   vorm in Word met Aspose.Words. Stap‑voor‑stap code voor .NET‑ontwikkelaars.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

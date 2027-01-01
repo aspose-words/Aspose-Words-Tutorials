@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Create a blank Word document and hide an ellipse shape using Aspose.Words.
   Learn how to hide shape in Word, how to insert ellipse, and create hidden shape
   quickly.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

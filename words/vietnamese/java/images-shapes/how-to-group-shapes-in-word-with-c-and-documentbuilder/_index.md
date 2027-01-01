@@ -5,7 +5,6 @@ date: 2026-10-04
 description: Học cách nhóm các hình dạng trong Word bằng C#. Hướng dẫn này chỉ cách
   chèn hình chữ nhật, nhóm nhiều hình dạng và tạo một tệp Word trống một cách lập
   trình.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

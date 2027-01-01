@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Tanulja meg, hogyan hozhat létre egy üres Word-dokumentumot, és szúrjon
   be egy egyszerű szöveges tartalomvezérlőt (SDT) helykitöltővel C#-ban. Lépésről‑lépésre
   kódot tartalmaz.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

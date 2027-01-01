@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Erfahren Sie, wie Sie ActiveX‑Steuerelemente in C# hinzufügen – ActiveX‑Steuerelement
   einfügen, Befehls‑Schaltfläche hinzufügen und das Dokument als DOCX speichern. Schritt‑für‑Schritt‑Anleitung
   für interaktive Word‑Dateien.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

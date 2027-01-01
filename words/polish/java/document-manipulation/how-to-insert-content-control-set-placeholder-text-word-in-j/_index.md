@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Jak wstawić kontrolkę zawartości, ustawić tekst zastępczy w Javie przy
   użyciu Aspose.Words. Postępuj zgodnie z instrukcją krok po kroku, aby dodać edytowalne
   znaczniki do dokumentu Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

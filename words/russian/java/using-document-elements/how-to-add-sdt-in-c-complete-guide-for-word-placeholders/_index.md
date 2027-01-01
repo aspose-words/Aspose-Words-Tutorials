@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: Как быстро добавить SDT с помощью Aspose.Words. Узнайте, как создать
   заполнитель Word и вставить элемент управления простым текстом в файл .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

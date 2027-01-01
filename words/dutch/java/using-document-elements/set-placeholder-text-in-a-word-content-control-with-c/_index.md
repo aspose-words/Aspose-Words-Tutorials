@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Stel placeholder‑tekst in een Word‑inhoudsbesturingselement in met C#.
   Leer hoe je een aangepast label maakt, een platte‑tekst besturingselement invoegt
   en een placeholder aan het label toevoegt met Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

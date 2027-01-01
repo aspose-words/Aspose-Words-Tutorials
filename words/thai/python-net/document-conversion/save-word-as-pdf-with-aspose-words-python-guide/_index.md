@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: บันทึกไฟล์ Word เป็น PDF ด้วย Aspose.Words ใน Python. เรียนรู้วิธีแปลง
   docx เป็น PDF พร้อมตัวอย่างโค้ดเต็มและตัวเลือกต่าง ๆ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

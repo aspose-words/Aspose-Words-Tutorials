@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Naučte se, jak vytvořit dokument Word v C# pomocí Aspose.Words, nastavit
   zástupný text, přidat položky seznamu a použít SDT ovládací prvky pro bohatou automatizaci
   Wordu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

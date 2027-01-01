@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Pelajari cara menggunakan custom shapes di Word dengan C# untuk menyisipkan
   bentuk persegi panjang, mengelompokkan beberapa bentuk, dan menyembunyikan bentuk
   Word dalam dokumen Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

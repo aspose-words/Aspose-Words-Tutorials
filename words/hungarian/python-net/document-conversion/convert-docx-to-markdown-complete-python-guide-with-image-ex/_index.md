@@ -4,7 +4,6 @@ category: general
 date: 2026-06-27
 description: Konvertálja a docx-et markdownra Python használatával. Tanulja meg, hogyan
   vonjon ki képeket a Wordből, és mentse a markdown kimenetet egy egyedi visszahívással.
-draft: false
 keywords:
 - convert docx to markdown
 - extract images from word

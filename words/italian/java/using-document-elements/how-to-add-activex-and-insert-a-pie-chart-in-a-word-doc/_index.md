@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Come aggiungere controlli ActiveX e inserire un grafico a torta in un
   documento Word usando Aspose.Words. Esplodere una fetta e salvare come DOCX in pochi
   passaggi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-04
 description: เรียนรู้วิธีจัดกลุ่มรูปทรงใน Word ด้วย C# คู่มือนี้จะแสดงวิธีแทรกรูปสี่เหลี่ยม,
   จัดกลุ่มหลายรูปทรง, และสร้างไฟล์ Word เปล่าโดยอัตโนมัติ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

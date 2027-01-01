@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Helyreállítsa a sérült DOCX fájlokat Pythonban az Aspose.Words segítségével.
   Tanulja meg, hogyan nyithatja meg biztonságosan a sérült DOCX-et, és állítsa vissza
   a tartalmat minimális kóddal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

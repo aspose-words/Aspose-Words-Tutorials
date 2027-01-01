@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-21
 description: 使用 DocumentBuilder 编程创建 Word 文档，并学习如何保存 Word 文档按钮、插入命令按钮文字以及设置命令按钮标题。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

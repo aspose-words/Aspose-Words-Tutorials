@@ -4,7 +4,6 @@ category: general
 date: 2026-09-18
 description: Создайте пустой документ Word и скройте эллипс с помощью Aspose.Words.
   Узнайте, как скрыть форму в Word, как вставить эллипс и быстро создать скрытую форму.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Learn how to create a blank Word document, add a plain text control,
   set placeholder text, and save the docx file using Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

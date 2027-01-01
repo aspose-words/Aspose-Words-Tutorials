@@ -5,7 +5,6 @@ date: 2026-04-24
 description: Jak zapisać DOCX jako TXT przy użyciu Aspose.Words – dowiedz się, jak
   konwertować docx na txt, eksportować równania do LaTeX i zachować formatowanie w
   kilka sekund.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

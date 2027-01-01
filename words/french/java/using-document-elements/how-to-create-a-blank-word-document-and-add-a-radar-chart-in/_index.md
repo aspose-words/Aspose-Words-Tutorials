@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Créez un document Word vierge et apprenez comment insérer un graphique
   radar dans un fichier Word à l’aide de DocumentBuilder – guide étape par étape.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

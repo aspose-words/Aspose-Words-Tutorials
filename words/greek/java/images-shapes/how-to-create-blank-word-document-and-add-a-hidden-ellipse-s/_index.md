@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Δημιουργήστε κενό έγγραφο Word με κρυφή έλλειψη χρησιμοποιώντας C#. Μάθετε
   πώς να κρύψετε σχήμα στο Word και να δημιουργήσετε ένα κρυφό σχήμα προγραμματιστικά.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

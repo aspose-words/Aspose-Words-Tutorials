@@ -5,7 +5,6 @@ date: 2026-08-20
 description: تعلم كيفية تعيين خاصية الإخفاء للشكل في Aspose.Words للغة C#. يوضح هذا
   الدليل طريقة إدراج صورة وإخفاء الشكل بحيث لا يظهر أبداً في واجهة المستخدم أو في
   مخرجات الطباعة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-12-17
 description: DOCX ファイルからアクセシブルな PDF を作成 – Word を PDF に変換し、docx を PDF として保存、docx を
   PDF にエクスポートし、PDF をアクセシブルにする方法を学びましょう。
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

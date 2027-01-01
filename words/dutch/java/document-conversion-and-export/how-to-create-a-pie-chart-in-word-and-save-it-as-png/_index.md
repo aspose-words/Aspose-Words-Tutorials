@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Leer hoe je een cirkeldiagram maakt in Word, gegevensreeksen toevoegt
   en de grafiek opslaat als PNG met Java. Volg de stapsgewijze handleiding voor snelle
   resultaten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-11
 description: Add content control in Word document using Aspose.Words. Follow this
   step‑by‑step guide to insert a plain‑text Structured Document Tag (SDT) programmatically.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

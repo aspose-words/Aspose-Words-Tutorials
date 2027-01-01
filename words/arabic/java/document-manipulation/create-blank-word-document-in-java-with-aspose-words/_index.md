@@ -4,7 +4,6 @@ category: general
 date: 2026-08-07
 description: إنشاء مستند Word فارغ باستخدام Aspose.Words للغة Java – تعلم كيفية تعيين
   نص العنصر النائب، إضافة عنصر تحكم نص عادي، وحفظ المستند بصيغة docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

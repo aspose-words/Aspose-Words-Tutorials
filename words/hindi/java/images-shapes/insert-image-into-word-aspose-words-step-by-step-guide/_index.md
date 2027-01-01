@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Aspose.Words का उपयोग करके Word में छवि डालें और दस्तावेज़ में छवि को
   छिपाने का तरीका सीखें। चरण‑दर‑चरण व्याख्या के साथ पूर्ण Java उदाहरण।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

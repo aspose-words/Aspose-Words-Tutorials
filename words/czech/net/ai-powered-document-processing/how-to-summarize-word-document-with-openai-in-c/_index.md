@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Shrňte Word dokument pomocí OpenAI v C#. Naučte se načíst velký dokument,
   vygenerovat shrnutí a automaticky vytvořit soubor se shrnutím.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

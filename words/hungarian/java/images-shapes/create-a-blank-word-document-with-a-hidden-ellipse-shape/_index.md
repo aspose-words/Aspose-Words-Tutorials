@@ -6,7 +6,6 @@ description: Hozzon létre egy üres Word-dokumentumot, és rejtse el egy ellips
   az Aspose.Words segítségével. Tanulja meg, hogyan lehet elrejteni egy alakzatot
   a Wordben, hogyan illesszen be ellipszist, és hogyan hozzon létre gyorsan rejtett
   alakzatot.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Naučte se, jak vložit elipsu a jak přidat obdélníkový tvar ve Wordu pomocí
   Aspose.Words. Zahrnuje přesunutí kurzoru k tvaru a jak vytvořit skupinový tvar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

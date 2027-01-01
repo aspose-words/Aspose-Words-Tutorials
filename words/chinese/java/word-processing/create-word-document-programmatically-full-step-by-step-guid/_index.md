@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-26
 description: 使用 C# 编程创建 Word 文档。学习如何创建内容控件并在几分钟内保存文档文件路径。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

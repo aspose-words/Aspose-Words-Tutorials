@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Dowiedz się, jak wyeksportować równania Office Math do LaTeX w Pythonie
   przy użyciu Aspose.Words. Ten przewodnik krok po kroku pokazuje, jak wyeksportować
   równania z Worda do formatu LaTeX.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

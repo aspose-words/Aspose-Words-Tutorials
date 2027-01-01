@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Créez un document Word vierge et masquez une forme d'ellipse à l'aide
   d'Aspose.Words. Apprenez comment masquer une forme dans Word, comment insérer une
   ellipse et créer rapidement une forme masquée.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

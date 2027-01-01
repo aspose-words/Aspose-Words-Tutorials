@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: DOCX を Markdown に変換しながら画像の名前を変更する方法。画像名の変更方法と、カスタム画像ファイル名で Word を Markdown
   として保存する方法を学びましょう。
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown

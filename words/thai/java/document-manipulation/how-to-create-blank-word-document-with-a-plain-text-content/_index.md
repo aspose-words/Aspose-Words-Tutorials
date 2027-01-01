@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: เรียนรู้วิธีสร้างเอกสาร Word เปล่าและแทรกการควบคุมเนื้อหาแบบข้อความธรรมดา
   (SDT) พร้อมตัวแสดงตำแหน่งโดยใช้ C#. รวมโค้ดทีละขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

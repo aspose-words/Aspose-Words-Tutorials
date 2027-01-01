@@ -4,7 +4,6 @@ category: general
 date: 2026-02-10
 description: เรียนรู้วิธีบันทึกไฟล์ Word เป็น Markdown ด้วย C# พร้อมโค้ดขั้นตอนต่อขั้นตอน
   ครอบคลุมการคัดลอกสตรีมไปยังไฟล์ใน C# และการดึงทรัพยากรที่ฝังอยู่ใน C# เพื่อการส่งออกที่สมบูรณ์แบบ
-draft: false
 keywords:
 - how to save word as markdown
 - copy stream to file c#

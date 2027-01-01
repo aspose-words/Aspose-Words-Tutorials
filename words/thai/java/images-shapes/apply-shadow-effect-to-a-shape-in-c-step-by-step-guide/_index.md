@@ -4,7 +4,6 @@ category: general
 date: 2026-02-28
 description: ใช้เอฟเฟกต์เงากับรูปร่างใน C# ด้วย Aspose.Words. เรียนรู้วิธีเพิ่มเงาให้กับรูปร่าง,
   ปรับความโปร่งใสของเงา, และตั้งค่าสีเงาอย่างรวดเร็ว.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

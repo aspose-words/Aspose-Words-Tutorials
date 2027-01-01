@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Vytvořte Word dokument programově a naučte se, jak uložit tlačítko pro
   uložení dokumentu Word, vložit příkazové tlačítko Word a nastavit popisek příkazového
   tlačítka pomocí DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

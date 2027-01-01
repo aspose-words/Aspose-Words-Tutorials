@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Aprenda como inserir elipse e como adicionar forma de retângulo no Word
   usando Aspose.Words. Inclui mover o cursor para a forma e como criar forma de grupo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

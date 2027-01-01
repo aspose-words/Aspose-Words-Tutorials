@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Pelajari cara menyisipkan elips dan menambahkan bentuk persegi panjang
   di Word menggunakan Aspose.Words. Termasuk memindahkan kursor ke bentuk dan cara
   membuat grup bentuk.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

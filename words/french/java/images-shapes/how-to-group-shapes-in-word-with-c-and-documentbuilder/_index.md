@@ -5,7 +5,6 @@ date: 2026-10-04
 description: Apprenez à regrouper des formes dans Word avec C#. Ce guide montre comment
   insérer une forme rectangle, regrouper plusieurs formes et créer un fichier Word
   vierge par programmation.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

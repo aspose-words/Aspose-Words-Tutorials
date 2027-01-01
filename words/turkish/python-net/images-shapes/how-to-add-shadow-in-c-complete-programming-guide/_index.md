@@ -5,7 +5,6 @@ date: 2025-12-25
 description: C#'ta gölge ekleme, basit bir kod örneği ile. Gölge mesafesini nasıl
   ayarlayacağınızı, rengi nasıl özelleştireceğinizi ve grafiklerinizde derinlik oluşturmayı
   öğrenin.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

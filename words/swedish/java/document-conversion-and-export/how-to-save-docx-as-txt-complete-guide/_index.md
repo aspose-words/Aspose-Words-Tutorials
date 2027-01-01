@@ -4,7 +4,6 @@ category: general
 date: 2026-04-24
 description: Hur man sparar DOCX som TXT med Aspose.Words – lär dig hur du konverterar
   docx till txt, exporterar matematik till LaTeX och bevarar formatering på sekunder.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

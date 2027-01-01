@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Word-Dokument mit OpenAI in C# zusammenfassen. Lernen Sie, ein großes
   Dokument zu laden, eine Zusammenfassung zu erstellen und die Zusammenfassungsdatei
   automatisch zu schreiben.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

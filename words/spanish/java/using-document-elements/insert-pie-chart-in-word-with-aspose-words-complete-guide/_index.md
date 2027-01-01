@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Inserte un gráfico circular en un documento de Word usando Aspose.Words.
   Aprenda cómo agregar el gráfico, separar una porción y mostrar los porcentajes en
   solo unos pocos pasos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

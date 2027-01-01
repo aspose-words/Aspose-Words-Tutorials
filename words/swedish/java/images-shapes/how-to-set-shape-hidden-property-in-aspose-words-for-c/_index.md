@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Lär dig hur du ställer in egenskapen “hidden” för en form i Aspose.Words
   för C#. Den här guiden visar hur du infogar en bild och döljer formen så att den
   aldrig visas i användargränssnittet eller utskriftsresultatet.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

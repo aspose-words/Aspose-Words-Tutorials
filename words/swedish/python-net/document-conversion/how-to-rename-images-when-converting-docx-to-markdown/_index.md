@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Hur du byter namn på bilder när du konverterar DOCX till markdown. Lär
   dig att ändra bildnamn och spara Word som markdown med egna bildfilnamn.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown

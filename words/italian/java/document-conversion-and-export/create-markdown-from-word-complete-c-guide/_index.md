@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: Crea markdown da Word in C# rapidamente – scopri come convertire docx
   in markdown, incluse le equazioni, con codice passo‑a‑passo e le migliori pratiche.
-draft: false
 keywords:
 - create markdown from word
 - convert docx to markdown

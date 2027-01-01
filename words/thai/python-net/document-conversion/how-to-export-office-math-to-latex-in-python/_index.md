@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: เรียนรู้วิธีส่งออก Office Math ไปยัง LaTeX ด้วย Python และ Aspose.Words
   คู่มือขั้นตอนต่อขั้นตอนนี้จะแสดงวิธีส่งออกสมการจาก Word ไปยังรูปแบบ LaTeX.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

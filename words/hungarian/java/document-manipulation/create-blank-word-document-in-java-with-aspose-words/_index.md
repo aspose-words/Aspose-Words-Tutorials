@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Üres Word-dokumentum létrehozása az Aspose.Words for Java használatával
   – tanulja meg, hogyan állíthat be helyőrző szöveget, adjon hozzá egyszerű szövegvezérlőt,
   és mentse a dokumentumot docx formátumban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Maak een nieuw Word‑document met een platte‑tekst Structured Document
   Tag. Leer hoe je een besturingselement in Word maakt met Aspose.Words in enkele
   minuten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

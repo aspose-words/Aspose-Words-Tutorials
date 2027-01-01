@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Créer un document vierge et insérer une forme rectangulaire, une ellipse,
   puis regrouper plusieurs formes en C# avec Aspose.Words. Apprenez comment insérer
   des formes et comment créer un groupe.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

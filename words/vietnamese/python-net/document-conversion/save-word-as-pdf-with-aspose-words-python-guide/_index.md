@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Lưu Word thành PDF bằng Aspose.Words trong Python. Tìm hiểu cách chuyển
   đổi docx sang PDF với các ví dụ mã đầy đủ và các tùy chọn.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

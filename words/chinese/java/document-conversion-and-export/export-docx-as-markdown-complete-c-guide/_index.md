@@ -4,7 +4,6 @@ category: general
 date: 2026-03-25
 description: 在 C# 中使用逐步代码将 DOCX 导出为 Markdown。学习如何将 Word 转换为 Markdown，保留空段落，并将文档保存为
   Markdown。
-draft: false
 keywords:
 - export docx as markdown
 - convert word to markdown

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Δημιουργήστε ένα κενό έγγραφο Word και μάθετε πώς να εισάγετε διάγραμμα
   ραντάρ σε ένα αρχείο Word χρησιμοποιώντας το DocumentBuilder – βήμα‑βήμα οδηγός.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Erfahren Sie, wie Sie ein ActiveX‑Steuerelement erstellen, die Button‑Größe
   festlegen und einen Button zu Word hinzufügen – mit einem vollständigen C#‑Beispiel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

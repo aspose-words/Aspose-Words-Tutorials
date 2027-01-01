@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Apprenez comment insérer une ellipse et comment ajouter une forme rectangulaire
   dans Word en utilisant Aspose.Words. Inclut le déplacement du curseur vers la forme
   et comment créer une forme groupée.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

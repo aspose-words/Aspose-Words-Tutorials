@@ -5,7 +5,6 @@ date: 2026-09-18
 description: C# kullanarak boş bir Word belgesi oluşturun ve yer tutucu metni ayarlayın,
   ardından belgeyi docx olarak kaydedin. Düz metin denetimi eklemeyi ve yer tutucu
   adını eklemeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-30
 description: إنشاء مستند فارغ وإدراج شكل مستطيل، وإهليلج، وتجميع أشكال متعددة في C#
   باستخدام Aspose.Words. تعلّم كيفية إدراج الأشكال وكيفية إنشاء مجموعة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

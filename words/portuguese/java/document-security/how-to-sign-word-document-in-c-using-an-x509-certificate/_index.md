@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Aprenda a assinar documentos Word com uma assinatura digital para arquivos
   de contrato. Este guia aborda o carregamento de certificado X509 a partir de um
   PFX e a criação da assinatura.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

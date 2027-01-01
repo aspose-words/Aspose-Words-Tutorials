@@ -5,7 +5,6 @@ date: 2026-07-23
 description: Hoe DOCX te herstellen met Aspose.Words en DOCX te converteren naar Markdown
   en PDF in Python. Volg deze stapsgewijze handleiding om eenvoudig markdown‑bestanden
   op te slaan.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

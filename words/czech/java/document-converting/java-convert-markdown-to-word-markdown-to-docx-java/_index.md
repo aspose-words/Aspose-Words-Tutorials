@@ -5,7 +5,6 @@ date: 2026-07-26
 description: 'Java: rychle převádějte Markdown do Wordu pomocí Aspose.Words. Naučte
   se, jak v několika krocích převést markdown na DOCX v Javě a získat připravený soubor
   DOCX.'
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

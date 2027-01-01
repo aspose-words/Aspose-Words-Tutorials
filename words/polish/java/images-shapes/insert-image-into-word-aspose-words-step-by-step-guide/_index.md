@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Wstaw obraz do dokumentu Word przy użyciu Aspose.Words i dowiedz się,
   jak ukryć obraz w dokumencie. Pełny przykład w Javie z krok‑po‑kroku wyjaśnieniem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: เรียนรู้วิธีใช้ custom shapes ของ Word ใน C# เพื่อแทรกรูปสี่เหลี่ยม,
   จัดกลุ่มหลายรูป, และซ่อนรูปในเอกสาร Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

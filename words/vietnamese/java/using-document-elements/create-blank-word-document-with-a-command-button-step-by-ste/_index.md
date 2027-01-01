@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: Tạo tài liệu Word trống và chèn nút lệnh bằng Aspose.Words. Học cách
   đặt kích thước nút và thêm nút có thể nhấp trong C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Aspose.Words kullanarak Python’da bozuk DOCX dosyalarını kurtarın. Bozuk
   DOCX’i güvenli bir şekilde nasıl açacağınızı ve minimum kodla içeriği nasıl geri
   getireceğinizi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

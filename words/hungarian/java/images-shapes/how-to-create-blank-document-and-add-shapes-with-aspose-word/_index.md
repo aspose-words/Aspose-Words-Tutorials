@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Hozzon létre egy üres dokumentumot, és szúrjon be téglalap alakzatot,
   ellipszist, valamint csoportosítson több alakzatot C#-ban az Aspose.Words használatával.
   Tanulja meg, hogyan szúrjon be alakzatokat és hogyan hozzon létre csoportot.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

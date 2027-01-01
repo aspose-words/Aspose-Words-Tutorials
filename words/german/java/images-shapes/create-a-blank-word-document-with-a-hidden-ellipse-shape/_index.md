@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Erstellen Sie ein leeres Word‑Dokument und blenden Sie eine Ellipsen‑Form
   mit Aspose.Words aus. Erfahren Sie, wie Sie Formen in Word ausblenden, wie Sie eine
   Ellipse einfügen und wie Sie schnell eine versteckte Form erstellen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

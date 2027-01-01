@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: วิธีเซ็นไฟล์ docx อย่างรวดเร็วด้วย C# เรียนรู้การเซ็นดิจิทัลเอกสาร Word
   ด้วยใบรับรอง ใส่ลายเซ็นและใช้ไฟล์ pfx ในตัวอย่างที่ครบถ้วนและมั่นคง.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

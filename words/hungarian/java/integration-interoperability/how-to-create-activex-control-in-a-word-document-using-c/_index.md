@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Tanulja meg, hogyan hozhat létre ActiveX‑vezérlőt, állíthatja be a gomb
   méretét, és adhat hozzá gombot a Wordhöz egy teljes C# példával.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

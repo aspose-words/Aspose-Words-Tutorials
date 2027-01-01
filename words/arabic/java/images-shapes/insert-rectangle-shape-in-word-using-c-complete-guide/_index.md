@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: إدراج شكل مستطيل في مستند Word باستخدام C#. تعلّم كيفية تجميع الأشكال
   في Word، حفظ المستند بصيغة docx، واستخدام DocumentBuilder لتصاميم متقدمة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

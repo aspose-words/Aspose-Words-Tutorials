@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Crea un documento Word vuoto usando Aspose.Words per Java – impara a
   impostare il testo segnaposto, aggiungere un controllo di testo semplice e salvare
   il documento come docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

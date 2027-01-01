@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Leer hoe je een platte‑tekst contentcontrol invoegt met Aspose.Words
   in C#. Stapsgewijze handleiding over StructuredDocumentTag, titels en tag‑ID’s.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

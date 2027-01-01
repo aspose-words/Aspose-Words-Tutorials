@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Word-dokumentum összefoglalása OpenAI-val C#-ban. Tanulja meg, hogyan
   töltsön be egy nagy dokumentumot, generáljon egy összefoglalót, és automatikusan
   írja ki az összefoglaló fájlt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

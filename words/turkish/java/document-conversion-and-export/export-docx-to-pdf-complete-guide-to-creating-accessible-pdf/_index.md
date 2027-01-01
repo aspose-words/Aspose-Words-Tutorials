@@ -5,7 +5,6 @@ date: 2026-03-04
 description: DOCX'i anında PDF'ye dışa aktarın ve erişilebilir PDF/UA 2.0 dosyaları
   oluşturmayı öğrenin. Word'ü PDF'ye dönüştürme ipuçları ve PDF UA olarak kaydetme
   adımları içerir.
-draft: false
 keywords:
 - export docx to pdf
 - convert word to pdf

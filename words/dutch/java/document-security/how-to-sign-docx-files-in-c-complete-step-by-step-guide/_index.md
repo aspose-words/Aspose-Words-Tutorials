@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Hoe onderteken je docx snel met C#. Leer hoe je een Word‑document digitaal
   ondertekent met een certificaat, een handtekening toepast en een pfx gebruikt in
   een robuust voorbeeld.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

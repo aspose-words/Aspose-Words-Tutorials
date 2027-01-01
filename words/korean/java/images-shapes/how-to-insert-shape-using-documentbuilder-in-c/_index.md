@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: C#에서 DocumentBuilder를 사용하여 도형을 삽입하고 DOCX 파일에 그룹화된 도형을 만듭니다. 전체 코드가 포함된
   단계별 Aspose.Words 가이드를 따라하세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

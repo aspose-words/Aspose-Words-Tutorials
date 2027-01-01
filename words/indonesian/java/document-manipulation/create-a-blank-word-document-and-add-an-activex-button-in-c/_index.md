@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Buat dokumen Word kosong dengan C# dan pelajari cara menyisipkan kontrol
   ActiveX, termasuk tombol, menggunakan Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

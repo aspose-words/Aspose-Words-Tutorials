@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Inserir forma retangular em um documento Word com C#. Aprenda como agrupar
   formas no Word, salvar o documento como docx e usar DocumentBuilder para layouts
   avançados.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

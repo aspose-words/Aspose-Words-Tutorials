@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Create blank document and insert rectangle shape, ellipse, and group
   multiple shapes in C# using Aspose.Words. Learn how to insert shapes and how to
   create group.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

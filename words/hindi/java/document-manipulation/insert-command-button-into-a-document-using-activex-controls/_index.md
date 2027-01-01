@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: ActiveX के साथ दस्तावेज़ में कमांड बटन डालें। इंटरैक्टिव बटन जोड़ना,
   बटन टेक्स्ट सेट करना, और कुछ चरणों में ActiveX नियंत्रण जोड़ना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

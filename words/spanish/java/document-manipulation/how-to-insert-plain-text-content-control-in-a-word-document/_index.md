@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Aprende a insertar un control de contenido de texto sin formato usando
   Aspose.Words en C#. Guía paso a paso que cubre StructuredDocumentTag, títulos e
   IDs de etiqueta.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

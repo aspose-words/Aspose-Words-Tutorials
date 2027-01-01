@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Pelajari cara menyisipkan kontrol konten teks biasa menggunakan Aspose.Words
   dalam C#. Panduan langkah demi langkah yang mencakup StructuredDocumentTag, judul,
   dan ID tag.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

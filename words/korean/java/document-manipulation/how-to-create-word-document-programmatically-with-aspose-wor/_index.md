@@ -4,7 +4,6 @@ category: general
 date: 2026-09-27
 description: C#에서 Aspose.Words를 사용하여 워드 문서를 프로그래밍 방식으로 생성하고, 콘텐츠 컨트롤을 추가한 뒤, 문서를 docx
   형식으로 저장하는 방법을 배웁니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

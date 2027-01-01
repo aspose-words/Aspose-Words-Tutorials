@@ -5,7 +5,6 @@ date: 2026-02-18
 description: Thêm bóng cho hình dạng trong Word bằng Aspose.Words. Tìm hiểu cách thay
   đổi màu bóng trong Word, thiết lập độ dịch chuyển, độ mờ và độ trong suốt chỉ trong
   vài dòng.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

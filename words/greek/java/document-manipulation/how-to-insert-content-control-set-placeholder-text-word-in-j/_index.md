@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Πώς να εισαγάγετε έλεγχο περιεχομένου, να ορίσετε κείμενο κράτησης θέσης
   σε Word με Java χρησιμοποιώντας το Aspose.Words. Ακολουθήστε έναν οδηγό βήμα‑βήμα
   για να προσθέσετε επεξεργάσιμες ετικέτες σε ένα έγγραφο Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

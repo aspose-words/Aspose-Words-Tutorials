@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Chèn hình ảnh vào Word bằng Aspose.Words và tìm hiểu cách ẩn hình ảnh
   trong tài liệu. Ví dụ Java hoàn chỉnh với hướng dẫn chi tiết từng bước.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

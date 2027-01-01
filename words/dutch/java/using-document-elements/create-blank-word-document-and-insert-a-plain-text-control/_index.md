@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Maak een leeg Word‑document met C# en stel placeholder‑tekst in, sla
   het document vervolgens op als docx. Leer een platte‑tekst‑inhoudsbesturingselement
   in te voegen en een placeholder‑naam toe te voegen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

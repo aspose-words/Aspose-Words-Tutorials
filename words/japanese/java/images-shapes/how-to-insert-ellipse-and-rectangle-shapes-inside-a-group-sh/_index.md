@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-23
 description: Aspose.Words を使用して Word に楕円を挿入し、長方形の図形を追加する方法を学びます。図形へのカーソル移動やグループ図形の作成方法も含まれます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

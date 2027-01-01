@@ -4,7 +4,6 @@ category: general
 date: 2026-09-11
 description: เพิ่มคอนเทนต์คอนโทรลในเอกสาร Word ด้วย Aspose.Words. ทำตามคำแนะนำขั้นตอนต่อขั้นตอนนี้เพื่อแทรก
   Structured Document Tag (SDT) แบบข้อความธรรมดาโดยโปรแกรม.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

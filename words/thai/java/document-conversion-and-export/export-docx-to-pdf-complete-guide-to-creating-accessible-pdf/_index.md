@@ -4,7 +4,6 @@ category: general
 date: 2026-03-04
 description: ส่งออก DOCX เป็น PDF ทันทีและเรียนรู้วิธีสร้างไฟล์ PDF/UA 2.0 ที่เข้าถึงได้
   รวมเคล็ดลับการแปลง Word เป็น PDF และขั้นตอนการบันทึกเป็น PDF UA
-draft: false
 keywords:
 - export docx to pdf
 - convert word to pdf

@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Научитесь вставлять элемент управления простым текстом с помощью Aspose.Words
   в C#. Пошаговое руководство, охватывающее StructuredDocumentTag, заголовки и идентификаторы
   тегов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

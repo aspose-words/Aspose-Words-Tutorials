@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Aspose.Words를 사용하여 Python에서 Office 수식을 LaTeX로 내보내는 방법을 배워보세요. 이 단계별 가이드는
   Word에서 수식을 LaTeX 형식으로 내보내는 방법을 보여줍니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

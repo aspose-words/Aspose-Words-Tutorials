@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-27
 description: 使用 Python 將 docx 轉換為 markdown。學習從 Word 中提取圖片，並使用自訂回呼函式儲存 markdown 輸出。
-draft: false
 keywords:
 - convert docx to markdown
 - extract images from word

@@ -5,7 +5,6 @@ date: 2026-10-04
 description: C# kullanarak Word’de şekilleri nasıl gruplayacağınızı öğrenin. Bu kılavuz,
   dikdörtgen şekli eklemeyi, birden fazla şekli gruplamayı ve programlı olarak boş
   bir Word dosyası oluşturmayı gösterir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Erfahren Sie, wie Sie in Word ein Kreisdiagramm erstellen, Datenreihen
   hinzufügen und das Diagramm mit Java als PNG speichern. Folgen Sie der Schritt‑für‑Schritt‑Anleitung
   für schnelle Ergebnisse.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

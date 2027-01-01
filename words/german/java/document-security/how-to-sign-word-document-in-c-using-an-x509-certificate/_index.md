@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Erfahren Sie, wie Sie ein Word‑Dokument mit einer digitalen Signatur
   für Vertragsdateien signieren. Dieser Leitfaden behandelt das Laden eines X509‑Zertifikats
   aus einer PFX‑Datei und das Erstellen der Signatur.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

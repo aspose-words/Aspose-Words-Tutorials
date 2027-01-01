@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Dowiedz się, jak podpisać dokument Word cyfrowym podpisem dla plików
   umów. Ten przewodnik obejmuje ładowanie certyfikatu x509 z pliku PFX oraz tworzenie
   podpisu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

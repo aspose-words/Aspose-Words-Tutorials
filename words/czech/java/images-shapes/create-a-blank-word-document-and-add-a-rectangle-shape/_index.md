@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Vytvořte prázdný dokument Word, přidejte obdélníkový tvar a skryjte tvar
   ve Wordu pomocí Aspose.Words. Krok za krokem kód pro vývojáře .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

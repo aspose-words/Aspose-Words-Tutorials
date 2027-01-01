@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: تعلم كيفية إنشاء مستند Word باستخدام C# و Aspose.Words، وضبط نص العنصر
   النائب، وإضافة عناصر قائمة، واستخدام عناصر تحكم SDT لأتمتة Word المتقدمة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

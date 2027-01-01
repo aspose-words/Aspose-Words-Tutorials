@@ -5,7 +5,6 @@ date: 2026-03-04
 description: 'samouczek docx do pdf: szybko konwertuj dokument Word na PDF za pomocą
   API JavaScript LowCode. Dowiedz się, jak wyeksportować docx jako PDF w zaledwie
   trzech linijkach.'
-draft: false
 keywords:
 - docx to pdf tutorial
 - convert word to pdf

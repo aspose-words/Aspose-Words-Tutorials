@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Tạo tài liệu Word trống bằng C# và học cách chèn các điều khiển ActiveX,
   bao gồm một nút, bằng Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

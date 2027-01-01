@@ -4,7 +4,6 @@ category: general
 date: 2026-09-18
 description: Create blank Word document using C# and set placeholder text, then save
   document as docx. Learn to insert plain text control and add placeholder name.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

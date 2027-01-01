@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Skapa ett tomt Word‑dokument i C# och lär dig hur du infogar en gruppform,
   sedan lägger du till en rektangelform i gruppen. Denna guide täcker hur du grupperar
   flera former steg för steg.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

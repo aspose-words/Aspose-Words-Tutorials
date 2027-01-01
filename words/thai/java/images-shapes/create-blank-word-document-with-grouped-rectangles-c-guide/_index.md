@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: สร้างเอกสาร Word เปล่าและเพิ่มรูปสี่เหลี่ยมใน C# เรียนรู้วิธีแทรกรูปและจัดกลุ่มรูปใน
   Word โดยใช้ Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

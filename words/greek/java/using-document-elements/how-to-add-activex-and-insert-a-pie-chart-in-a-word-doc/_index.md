@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Πώς να προσθέσετε ελέγχους ActiveX και να εισαγάγετε ένα διάγραμμα πίτας
   σε έγγραφο Word χρησιμοποιώντας το Aspose.Words. Αποσπάστε ένα τμήμα και αποθηκεύστε
   το ως DOCX σε λίγα βήματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

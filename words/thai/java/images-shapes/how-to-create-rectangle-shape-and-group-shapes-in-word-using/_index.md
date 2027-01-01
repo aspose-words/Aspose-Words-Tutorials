@@ -4,7 +4,6 @@ category: general
 date: 2026-11-18
 description: เรียนรู้วิธีสร้างรูปสี่เหลี่ยมผืนผ้าในเอกสาร Word ด้วย C# คู่มือนี้ยังครอบคลุมการตั้งค่าขนาดรูป,
   การตั้งค่าตำแหน่งรูป, และการจัดกลุ่มรูปใน Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

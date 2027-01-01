@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Insertar botón de comando en un documento con ActiveX. Aprende cómo agregar
   un botón interactivo, establecer el texto del botón y añadir el control ActiveX
   en unos pocos pasos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

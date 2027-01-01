@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Leer hoe u een Word‑document ondertekent met een digitale handtekening
   voor contractbestanden. Deze gids behandelt het laden van een x509‑certificaat uit
   een PFX en het creëren van de handtekening.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

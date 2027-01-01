@@ -5,7 +5,6 @@ date: 2026-10-04
 description: Naučte se, jak seskupovat tvary ve Wordu pomocí C#. Tento průvodce ukazuje,
   jak vložit obdélníkový tvar, seskupit více tvarů a programově vytvořit prázdný soubor
   Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

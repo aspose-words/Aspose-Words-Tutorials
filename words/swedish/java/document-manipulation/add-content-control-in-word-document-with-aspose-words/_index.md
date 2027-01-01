@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Lägg till innehållskontroll i Word‑dokument med Aspose.Words. Följ den
   här steg‑för‑steg‑guiden för att programatiskt infoga en vanlig‑text Structured
   Document Tag (SDT).
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

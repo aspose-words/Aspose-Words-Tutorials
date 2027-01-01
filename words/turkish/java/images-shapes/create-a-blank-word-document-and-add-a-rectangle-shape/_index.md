@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Boş bir Word belgesi oluşturun, bir dikdörtgen şekli ekleyin ve Aspose.Words
   kullanarak Word’de şekli gizleyin. .NET geliştiricileri için adım adım kod.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

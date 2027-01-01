@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Maak een leeg Word‑document met Aspose.Words voor Java – leer placeholder‑tekst
   in te stellen, een platte‑tekstbesturing toe te voegen en het document op te slaan
   als docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

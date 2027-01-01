@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Scopri come aggiungere controlli ActiveX in C# — inserisci un controllo
   ActiveX, aggiungi un pulsante di comando e salva il documento come DOCX. Guida passo‑passo
   per file Word interattivi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

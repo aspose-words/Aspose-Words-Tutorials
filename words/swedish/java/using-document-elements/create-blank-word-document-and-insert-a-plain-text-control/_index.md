@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Skapa ett tomt Word‑dokument med C# och ange platshållartext, spara sedan
   dokumentet som docx. Lär dig att infoga en vanlig textkontroll och lägga till ett
   platshållarnamn.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

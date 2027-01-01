@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Establecer texto de marcador de posición en un control de contenido de
   Word con C#. Aprende cómo crear una etiqueta personalizada, insertar un control
   de texto sin formato y agregar un marcador de posición a la etiqueta usando Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

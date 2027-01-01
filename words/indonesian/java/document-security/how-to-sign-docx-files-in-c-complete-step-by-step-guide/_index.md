@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Cara menandatangani docx dengan cepat menggunakan C#. Pelajari cara menandatangani
   dokumen Word secara digital dengan sertifikat, menerapkan tanda tangan, dan menggunakan
   pfx dalam contoh yang kuat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-12-28
 description: Узнайте, как сохранить документ Word в .NET, создав rectangle shape,
   добавив shadow effect и экспортировав файл с помощью Aspose.Words for C#. Следуйте
   пошаговому руководству.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Utwórz pusty dokument Word przy użyciu Aspose.Words for Java – dowiedz
   się, jak ustawić tekst zastępczy, dodać kontrolkę zwykłego tekstu i zapisać dokument
   jako docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-27
 description: تحويل مستند Word إلى PDF سهل الوصول باستخدام Aspose.Words في C#. تعلم
   توافق PDF/UA، تحويل PDF باستخدام C#، وأفضل ممارسات إتاحة المستندات.
-draft: false
 keywords:
 - convert word to accessible pdf
 - Aspose.Words PDF/UA

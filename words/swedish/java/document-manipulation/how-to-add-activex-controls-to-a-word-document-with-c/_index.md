@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Lär dig hur du lägger till ActiveX‑kontroller i C# — infoga ActiveX‑kontroll,
   lägga till kommandoknapp och spara dokumentet som DOCX. Steg‑för‑steg‑guide för
   interaktiva Word‑filer.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

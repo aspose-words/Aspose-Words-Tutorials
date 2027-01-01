@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: Chèn nút lệnh vào tài liệu bằng ActiveX. Tìm hiểu cách thêm nút tương
   tác, đặt văn bản cho nút và thêm điều khiển ActiveX trong vài bước.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

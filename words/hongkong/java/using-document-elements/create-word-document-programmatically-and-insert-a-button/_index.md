@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-21
 description: 以程式方式建立 Word 文件，並學習如何使用 DocumentBuilder 來儲存 Word 文件的按鈕、插入指令按鈕文字，以及設定指令按鈕標題。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

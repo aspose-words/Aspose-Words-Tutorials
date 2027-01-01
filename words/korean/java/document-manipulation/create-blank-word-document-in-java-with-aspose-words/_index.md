@@ -4,7 +4,6 @@ category: general
 date: 2026-08-07
 description: Aspose.Words for Java를 사용하여 빈 워드 문서를 만들기 – 자리표시자 텍스트 설정, 일반 텍스트 컨트롤 추가,
   그리고 문서를 docx 형식으로 저장하는 방법을 배우세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

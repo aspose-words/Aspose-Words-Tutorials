@@ -5,7 +5,6 @@ date: 2026-09-08
 description: Tanulja meg, hogyan hozhat létre üres Word-dokumentumot, szúrjon be téglalap
   alakzatot, és csoportosítson több alakzatot C#‑ban. Kövesse ezt a lépésről‑lépésre
   útmutatót.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

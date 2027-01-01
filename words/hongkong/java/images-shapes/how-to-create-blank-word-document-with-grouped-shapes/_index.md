@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-08
 description: 學習如何使用 C# 建立空白 Word 文件、插入矩形形狀以及將多個形狀群組。請跟隨本逐步指南。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

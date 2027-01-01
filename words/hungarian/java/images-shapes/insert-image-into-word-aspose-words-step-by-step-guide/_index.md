@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Kép beszúrása Word dokumentumba az Aspose.Words használatával, és megtanulni,
   hogyan lehet elrejteni a képet a dokumentumban. Teljes Java példa lépésről lépésre
   magyarázattal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

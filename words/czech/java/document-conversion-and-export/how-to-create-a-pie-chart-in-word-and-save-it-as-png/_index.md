@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Naučte se, jak vytvořit koláčový graf ve Wordu, přidat datové řady a
   uložit graf jako PNG pomocí Javy. Postupujte podle krok‑za‑krokem průvodce pro rychlé
   výsledky.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

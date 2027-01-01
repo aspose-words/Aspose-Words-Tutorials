@@ -4,7 +4,6 @@ category: general
 date: 2026-11-22
 description: ตั้งค่าข้อความตัวแทนในคอนเทนต์คอนโทรลของ Word ด้วย C# เรียนรู้วิธีสร้างแท็กแบบกำหนดเอง,
   แทรกคอนโทรลข้อความธรรมดา, และเพิ่มข้อความตัวแทนให้กับแท็กโดยใช้ Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

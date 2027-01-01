@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Parancsgomb beszúrása egy dokumentumba ActiveX-szel. Tanulja meg, hogyan
   adjon hozzá interaktív gombot, állítsa be a gomb szövegét, és néhány lépésben helyezzen
   el ActiveX vezérlőt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

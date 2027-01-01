@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-26
 description: C# を使って docx を素早く署名する方法。証明書で Word 文書にデジタル署名を行い、署名を適用し、pfx を使用した堅牢な例を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

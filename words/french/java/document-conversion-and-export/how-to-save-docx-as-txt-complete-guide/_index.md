@@ -5,7 +5,6 @@ date: 2026-04-24
 description: Comment enregistrer un DOCX en TXT avec Aspose.Words – apprenez à convertir
   docx en txt, exporter les formules en LaTeX et préserver la mise en forme en quelques
   secondes.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

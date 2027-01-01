@@ -5,7 +5,6 @@ date: 2026-06-30
 description: DOCX'i markdown'a dönüştürürken resimlerin adını nasıl değiştireceğinizi
   öğrenin. Resim adlarını değiştirin ve Word belgesini özel resim dosya adlarıyla
   markdown olarak kaydedin.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown

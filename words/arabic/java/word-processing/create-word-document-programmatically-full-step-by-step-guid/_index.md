@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: إنشاء مستند Word برمجيًا باستخدام C#. تعلم كيفية إنشاء عنصر تحكم المحتوى
   في Word وحفظ مسار ملف المستند في دقائق قليلة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

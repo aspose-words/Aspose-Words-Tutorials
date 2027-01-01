@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Aspose.Words를 사용하여 Word에 이미지를 삽입하고 문서에서 이미지를 숨기는 방법을 배웁니다. 단계별 설명이 포함된
   완전한 Java 예제.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: C#'ta boş bir Word belgesi oluşturun ve dikdörtgen şekil ekleyin. Aspose.Words
   kullanarak şekilleri eklemeyi ve şekilleri gruplamayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

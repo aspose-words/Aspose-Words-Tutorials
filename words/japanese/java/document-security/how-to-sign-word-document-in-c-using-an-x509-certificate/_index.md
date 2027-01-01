@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-20
 description: 契約書類にデジタル署名でWord文書に署名する方法を学びましょう。このガイドでは、PFXからx509証明書を読み込み、署名を作成する手順を解説しています。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

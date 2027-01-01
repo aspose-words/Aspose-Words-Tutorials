@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: تعلم كيفية إنشاء عنصر تحكم ActiveX، ضبط حجم الزر، وإضافة زر إلى Word
   مع مثال كامل بلغة C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

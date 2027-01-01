@@ -5,7 +5,6 @@ date: 2026-02-18
 description: Přidejte stín k tvaru ve Wordu pomocí Aspose.Words. Naučte se, jak změnit
   barvu stínu ve Wordu, nastavit posuny, rozostření a průhlednost pomocí několika
   řádků.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

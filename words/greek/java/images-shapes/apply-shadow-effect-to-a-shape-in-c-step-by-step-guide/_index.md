@@ -5,7 +5,6 @@ date: 2026-02-28
 description: Εφαρμόστε το εφέ σκιάς σε ένα σχήμα σε C# με το Aspose.Words. Μάθετε
   πώς να προσθέσετε σκιά σε σχήμα, να αλλάξετε τη διαφάνεια της σκιάς και να ορίσετε
   γρήγορα το χρώμα της σκιάς.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

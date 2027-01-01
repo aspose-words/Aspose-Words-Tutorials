@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-11-28
 description: C#でActiveXコントロールを追加する方法を学びましょう—ActiveXコントロールの挿入、コマンドボタンの追加、そして文書をDOCXとして保存します。インタラクティブなWordファイルのためのステップバイステップガイド。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: Create blank word document and add rectangle shape in C#. Learn how to
   insert shapes and group shapes word using Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

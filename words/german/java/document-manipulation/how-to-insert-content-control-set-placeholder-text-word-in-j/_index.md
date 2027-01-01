@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Wie man in Java mit Aspose.Words ein Inhaltssteuerelement einfügt und
   Platzhaltertext festlegt. Folgen Sie einer Schritt‑für‑Schritt‑Anleitung, um editierbare
   Tags zu einem Word‑Dokument hinzuzufügen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

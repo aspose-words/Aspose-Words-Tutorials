@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Cómo firmar rápidamente archivos docx usando C#. Aprende a firmar digitalmente
   un documento de Word con un certificado, aplicar la firma y usar pfx en un ejemplo
   robusto.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

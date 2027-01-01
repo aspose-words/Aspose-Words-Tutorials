@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Naučte se, jak vytvořit ActiveX ovládací prvek, nastavit velikost tlačítka
   a přidat tlačítko do Wordu pomocí kompletního příkladu v C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

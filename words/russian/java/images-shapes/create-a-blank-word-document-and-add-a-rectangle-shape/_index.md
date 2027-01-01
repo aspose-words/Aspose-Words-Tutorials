@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Создайте пустой документ Word, добавьте форму‑прямоугольник и скройте
   её в Word с помощью Aspose.Words. Пошаговый код для разработчиков .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

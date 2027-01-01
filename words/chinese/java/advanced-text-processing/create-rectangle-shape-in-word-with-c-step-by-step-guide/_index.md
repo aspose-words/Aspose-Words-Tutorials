@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-12-28
 description: 了解如何通过创建矩形形状、添加阴影效果，并使用 Aspose.Words for C# 导出文件，在 .NET 中保存 Word 文档。请遵循分步指南。
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: C#에서 ActiveX 컨트롤을 추가하는 방법을 배우세요—ActiveX 컨트롤 삽입, 명령 버튼 추가, 그리고 문서를 DOCX
   형식으로 저장합니다. 인터랙티브 워드 파일을 위한 단계별 가이드.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

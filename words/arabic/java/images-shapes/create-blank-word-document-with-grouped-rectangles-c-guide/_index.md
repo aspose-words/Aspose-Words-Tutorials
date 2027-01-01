@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: إنشاء مستند Word فارغ وإضافة شكل مستطيل باستخدام C#. تعلم كيفية إدراج
   الأشكال وتجميعها في Word باستخدام Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

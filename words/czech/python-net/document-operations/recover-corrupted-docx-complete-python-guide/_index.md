@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: Obnovte poškozené soubory DOCX v Pythonu pomocí Aspose.Words. Naučte
   se, jak bezpečně otevřít poškozený DOCX a obnovit obsah s minimálním kódem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

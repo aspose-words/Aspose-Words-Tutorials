@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Maak een leeg document en voeg een rechthoekvorm, ellips en een groep
   meerdere vormen toe in C# met Aspose.Words. Leer hoe je vormen invoegt en hoe je
   een groep maakt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

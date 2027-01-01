@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Pelajari cara mengatur properti tersembunyi shape di Aspose.Words untuk
   C#. Panduan ini menunjukkan cara menyisipkan gambar dan menyembunyikan shape sehingga
   tidak pernah muncul di UI atau output cetak.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

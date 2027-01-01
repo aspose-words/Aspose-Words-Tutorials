@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Tìm hiểu cách thêm điều khiển ActiveX trong C# — chèn điều khiển ActiveX,
   thêm nút lệnh và lưu tài liệu dưới dạng DOCX. Hướng dẫn từng bước cho các tệp Word
   tương tác.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

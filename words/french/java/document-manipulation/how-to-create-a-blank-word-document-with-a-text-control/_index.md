@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Apprenez à créer un document Word vierge, à ajouter un contrôle de texte
   brut, à définir un texte d’espace réservé et à enregistrer le fichier docx à l’aide
   d’Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

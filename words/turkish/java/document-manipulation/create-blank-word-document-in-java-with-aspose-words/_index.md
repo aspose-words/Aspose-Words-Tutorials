@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Aspose.Words for Java kullanarak boş bir Word belgesi oluşturun – yer
   tutucu metni ayarlamayı, düz metin kontrolü eklemeyi öğrenin ve belgeyi docx olarak
   kaydedin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Naučte se, jak v kódu vytvořit forms2olecontrol pomocí Aspose.Words DocumentBuilder.
   Tento krok‑za‑krokem průvodce pokrývá vložení ActiveX tlačítka příkazu, použití setOleClassName a
   nastavení velikosti.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

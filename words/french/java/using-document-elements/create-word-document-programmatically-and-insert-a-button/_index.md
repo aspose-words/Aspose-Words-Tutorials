@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Créer un document Word de façon programmatique et apprendre comment enregistrer
   le bouton du document Word, insérer le bouton de commande Word, et définir la légende
   du bouton de commande à l'aide de DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

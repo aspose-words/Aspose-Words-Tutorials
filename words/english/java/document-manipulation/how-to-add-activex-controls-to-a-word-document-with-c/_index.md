@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: Learn how to add ActiveX controls in C#—insert ActiveX control, add command
   button, and save document as DOCX. Step‑by‑step guide for interactive Word files.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-04-28
 description: كيفية تعيين الظل على شكل بسرعة. تعلّم كيفية إضافة ظل للشكل، وتعيين لون
   الظل، وتخصيص ظل الشكل باستخدام Aspose.Words لـ .NET.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

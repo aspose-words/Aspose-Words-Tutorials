@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Utwórz pusty dokument Word, dodaj kształt prostokąta i ukryj go w Wordzie
   przy użyciu Aspose.Words. Krok po kroku kod dla programistów .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-05
 description: 学习如何创建组形状的 docx、插入 ActiveX 命令按钮，并使用完整的 C# 示例将 Markdown 加载到 Word 文档中。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

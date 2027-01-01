@@ -4,7 +4,6 @@ category: general
 date: 2026-12-11
 description: C#에서 docx를 markdown으로 빠르게 변환하고, docx에서 이미지를 내보내는 방법과 Word를 markdown으로
   저장할 때 이미지 경로를 변경하는 방법을 배웁니다.
-draft: false
 keywords:
 - docx to markdown c#
 - how to export images

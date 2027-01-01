@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-20
 description: 学习如何为合同文件使用数字签名对 Word 文档进行签名。本指南涵盖从 PFX 加载 X509 证书以及创建签名的过程。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

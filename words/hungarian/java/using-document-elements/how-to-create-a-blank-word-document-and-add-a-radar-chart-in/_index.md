@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Hozzon létre üres Word-dokumentumot, és tanulja meg, hogyan illesszen
   be radar diagramot egy Word-fájlba a DocumentBuilder segítségével – lépésről lépésre
   útmutató.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

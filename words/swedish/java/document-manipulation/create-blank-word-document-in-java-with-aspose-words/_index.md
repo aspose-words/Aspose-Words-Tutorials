@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Skapa ett tomt Word‑dokument med Aspose.Words för Java – lär dig att
   ange platshållartext, lägga till en enkel textkontroll och spara dokumentet som
   docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Создайте пустой документ Word и вставьте кнопку управления с помощью
   Aspose.Words. Узнайте, как задать размер кнопки и добавить кликабельную кнопку на
   C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

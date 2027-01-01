@@ -4,7 +4,6 @@ category: general
 date: 2026-12-17
 description: Rychle vytvořte přístupný PDF z DOCX souboru. Naučte se převádět docx
   na pdf, exportovat Word do pdf a uložit dokument jako pdf s kompatibilitou PDF/UA‑1.
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

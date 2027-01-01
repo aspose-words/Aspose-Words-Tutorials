@@ -4,7 +4,6 @@ category: general
 date: 2026-05-26
 description: Создайте доступный PDF на Java с пошаговым кодом. Узнайте, как добавить
   теги в PDF для обеспечения доступности и включить тегирование PDF с помощью PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

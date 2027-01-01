@@ -5,7 +5,6 @@ date: 2026-10-26
 description: C# में एक खाली Word दस्तावेज़ बनाएं और समूह आकार (group shape) कैसे डालें,
   यह सीखें, फिर समूह में एक आयताकार आकार जोड़ें। यह गाइड कई आकारों को समूहित करने
   की प्रक्रिया को चरण‑दर‑चरण कवर करता है।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

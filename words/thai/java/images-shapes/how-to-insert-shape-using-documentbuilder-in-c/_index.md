@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: แทรกรูปร่างโดยใช้ DocumentBuilder ใน C# เพื่อสร้างรูปทรงที่จัดกลุ่มในไฟล์
   DOCX ทำตามคู่มือ Aspose.Words แบบขั้นตอนต่อขั้นตอนพร้อมโค้ดเต็ม
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

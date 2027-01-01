@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-20
 description: 完全なC#サンプルを使って、ActiveXコントロールの作成方法、ボタンサイズの設定方法、そしてWordへのボタン追加方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

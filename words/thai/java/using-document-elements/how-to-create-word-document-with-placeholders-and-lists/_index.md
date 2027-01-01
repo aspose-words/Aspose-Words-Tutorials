@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: เรียนรู้วิธีสร้างเอกสาร Word ด้วย C# โดยใช้ Aspose.Words ตั้งค่าข้อความตัวแทน
   เพิ่มรายการในรายการ และใช้การควบคุม SDT เพื่อการทำอัตโนมัติ Word อย่างเต็มรูปแบบ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

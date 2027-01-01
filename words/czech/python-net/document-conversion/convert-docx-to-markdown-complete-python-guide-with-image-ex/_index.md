@@ -4,7 +4,6 @@ category: general
 date: 2026-06-27
 description: Převod docx na markdown pomocí Pythonu. Naučte se extrahovat obrázky
   z Wordu a uložit výstup v markdownu pomocí vlastního callbacku.
-draft: false
 keywords:
 - convert docx to markdown
 - extract images from word

@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Как добавить элементы управления ActiveX и вставить круговую диаграмму
   в документ Word с помощью Aspose.Words. Выделить отдельный сектор и сохранить как
   DOCX за несколько шагов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-04-28
 description: วิธีตั้งเงาบนรูปร่างอย่างรวดเร็ว เรียนรู้วิธีเพิ่มเงารูปร่าง ตั้งค่าสีเงา
   และปรับแต่งเงารูปร่างด้วย Aspose.Words for .NET.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: ActiveX를 사용하여 문서에 명령 버튼을 삽입합니다. 몇 단계만에 인터랙티브 버튼을 추가하고, 버튼 텍스트를 설정하며,
   ActiveX 컨트롤을 추가하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

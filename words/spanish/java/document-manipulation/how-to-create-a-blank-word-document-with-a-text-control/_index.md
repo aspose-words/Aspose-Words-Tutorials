@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Aprende cómo crear un documento Word en blanco, agregar un control de
   texto sin formato, establecer texto de marcador de posición y guardar el archivo docx
   usando Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

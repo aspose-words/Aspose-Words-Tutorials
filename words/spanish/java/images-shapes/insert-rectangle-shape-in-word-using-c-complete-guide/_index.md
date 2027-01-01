@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Insertar forma de rectángulo en un documento de Word con C#. Aprende
   cómo agrupar formas en Word, guardar el documento como docx y usar DocumentBuilder
   para diseños avanzados.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

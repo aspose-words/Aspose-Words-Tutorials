@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: تعلم كيفية إنشاء مستند Word فارغ، وإدراج شكل مستطيل، وتجميع أشكال متعددة
   باستخدام C#. اتبع هذا الدليل خطوة بخطوة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: Aspose.Words를 사용하여 Word 문서에 ActiveX 컨트롤을 추가하고 파이 차트를 삽입하는 방법. 슬라이스를 분리하고
   몇 단계만에 DOCX로 저장합니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

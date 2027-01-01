@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Apprenez comment masquer une forme dans Word en utilisant C#. Ce guide
   montre également comment insérer une forme rectangulaire et insérer une forme dans
   un document Word avec Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

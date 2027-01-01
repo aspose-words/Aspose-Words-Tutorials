@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: Dowiedz się, jak w C# używać niestandardowych kształtów w Wordzie, aby
   wstawiać prostokąt, grupować wiele kształtów i ukrywać kształt w dokumencie Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

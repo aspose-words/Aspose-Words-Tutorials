@@ -4,7 +4,6 @@ category: general
 date: 2026-03-19
 description: Aprende cómo guardar docx como texto plano, convertir docx a txt y exportar
   matemáticas a LaTeX. Incluye código C# paso a paso para extraer texto de docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

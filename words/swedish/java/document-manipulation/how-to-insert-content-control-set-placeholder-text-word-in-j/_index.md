@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Hur man infogar innehållskontroll, ställer in platshållartext i Word
   med Java och Aspose.Words. Följ en steg‑för‑steg‑guide för att lägga till redigerbara
   taggar i ett Word‑dokument.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

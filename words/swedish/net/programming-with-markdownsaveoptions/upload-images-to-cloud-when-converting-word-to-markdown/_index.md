@@ -4,7 +4,6 @@ category: general
 date: 2026-05-01
 description: Ladda upp bilder till molnet medan du konverterar ett Word‑dokument till
   markdown. Lär dig hur du extraherar bilder från docx och lagrar dem i Azure Blob‑lagring.
-draft: false
 keywords:
 - upload images to cloud
 - convert word to markdown

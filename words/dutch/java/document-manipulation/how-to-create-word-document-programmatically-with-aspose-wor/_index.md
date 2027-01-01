@@ -4,7 +4,6 @@ category: general
 date: 2026-09-27
 description: Leer hoe je een Word‑document via code maakt, een contentcontrol toevoegt
   en het document opslaat als docx met Aspose.Words in C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

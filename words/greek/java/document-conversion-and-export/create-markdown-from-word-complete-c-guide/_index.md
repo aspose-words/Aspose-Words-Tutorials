@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Δημιουργήστε markdown από Word σε C# γρήγορα – μάθετε πώς να μετατρέψετε
   docx σε markdown, συμπεριλαμβανομένων των εξισώσεων, με κώδικα βήμα‑βήμα και βέλτιστες
   πρακτικές.
-draft: false
 keywords:
 - create markdown from word
 - convert docx to markdown

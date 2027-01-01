@@ -5,7 +5,6 @@ date: 2026-12-28
 description: Leer hoe je een Word-document .NET opslaat door een rechthoekvorm te
   maken, een schaduweffect toe te voegen en het bestand te exporteren met Aspose.Words
   voor C#. Volg de stapsgewijze handleiding.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

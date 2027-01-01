@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Crear un documento de Word en blanco usando Aspose.Words para Java –
   aprender a establecer texto de marcador de posición, agregar un control de texto
   sin formato y guardar el documento como docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

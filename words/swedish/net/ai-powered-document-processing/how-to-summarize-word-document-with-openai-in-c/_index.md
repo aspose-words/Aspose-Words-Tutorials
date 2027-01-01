@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Sammanfatta Word-dokument med OpenAI i C#. Lär dig att ladda ett stort
   dokument, generera en sammanfattning och automatiskt skriva sammanfattningsfilen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

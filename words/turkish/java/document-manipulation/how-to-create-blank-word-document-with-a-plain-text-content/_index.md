@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: C# kullanarak boş bir Word belgesi oluşturmayı ve yer tutucu içeren bir
   düz metin içerik denetimi (SDT) eklemeyi öğrenin. Adım adım kod içerir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

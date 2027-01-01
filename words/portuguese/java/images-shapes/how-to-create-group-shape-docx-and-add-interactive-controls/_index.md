@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Aprenda como criar um grupo de formas docx, inserir um botão de comando
   ActiveX e carregar Markdown em um documento Word com um exemplo completo em C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

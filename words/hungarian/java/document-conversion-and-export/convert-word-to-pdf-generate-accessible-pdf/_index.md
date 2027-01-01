@@ -5,7 +5,6 @@ date: 2026-03-25
 description: Konvertálja a Word dokumentumot PDF-re, és hozza létre a hozzáférhető
   PDF-et (PDF/UA‑2) az Aspose.Words segítségével. Ismerje meg, hogyan exportálhatja
   a Word-et PDF-be megfelelőség mellett C#‑ban.
-draft: false
 keywords:
 - convert word to pdf
 - generate accessible pdf

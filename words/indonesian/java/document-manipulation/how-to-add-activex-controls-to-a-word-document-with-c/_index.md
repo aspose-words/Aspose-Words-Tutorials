@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Pelajari cara menambahkan kontrol ActiveX di C#—menyisipkan kontrol ActiveX,
   menambahkan tombol perintah, dan menyimpan dokumen sebagai DOCX. Panduan langkah
   demi langkah untuk file Word interaktif.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

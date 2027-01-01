@@ -4,7 +4,6 @@ category: general
 date: 2026-12-20
 description: Java를 사용하여 Word에서 파이 차트를 만드는 방법. Aspose.Words를 활용해 파이 차트를 삽입하고 서식 지정하는
   단계별 가이드를 따라보세요. 슬라이스 폭발(조각 강조)도 포함됩니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

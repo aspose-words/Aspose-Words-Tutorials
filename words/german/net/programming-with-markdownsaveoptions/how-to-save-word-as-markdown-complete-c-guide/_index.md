@@ -5,7 +5,6 @@ date: 2026-02-10
 description: Erfahren Sie, wie Sie Word in C# als Markdown speichern, mit Schritt‑für‑Schritt‑Code,
   der das Kopieren von Streams in Dateien in C# und das Extrahieren eingebetteter
   Ressourcen in C# für einen fehlerlosen Export abdeckt.
-draft: false
 keywords:
 - how to save word as markdown
 - copy stream to file c#

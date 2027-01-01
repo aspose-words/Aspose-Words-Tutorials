@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Wstaw wykres kołowy do dokumentu Word przy użyciu Aspose.Words. Dowiedz
   się, jak dodać wykres, oddzielić fragment i wyświetlić procenty w kilku prostych
   krokach.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

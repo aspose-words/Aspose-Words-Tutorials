@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Создайте документ Word программно с помощью C#. Узнайте, как создать
   элемент управления содержимым Word и сохранить путь к файлу документа за считанные
   минуты.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

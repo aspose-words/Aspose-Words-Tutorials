@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Créez un document Word vierge en C# et apprenez à insérer une forme groupée,
   puis ajoutez une forme rectangle au groupe. Ce guide explique comment regrouper
   plusieurs formes pas à pas.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

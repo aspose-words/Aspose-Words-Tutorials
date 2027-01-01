@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Создайте документ Word программно и изучите, как сохранить кнопку сохранения
   документа Word, вставить кнопку команды Word и установить подпись кнопки команды
   с помощью DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

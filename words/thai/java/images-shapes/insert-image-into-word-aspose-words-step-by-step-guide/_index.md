@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: แทรกรูปภาพลงใน Word ด้วย Aspose.Words และเรียนรู้วิธีซ่อนรูปภาพในเอกสาร
   ตัวอย่าง Java ครบถ้วนพร้อมคำอธิบายทีละขั้นตอน
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

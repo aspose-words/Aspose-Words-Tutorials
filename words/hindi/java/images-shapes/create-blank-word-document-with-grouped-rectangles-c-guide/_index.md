@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: C# में एक खाली वर्ड दस्तावेज़ बनाएं और उसमें आयताकार आकार जोड़ें। Aspose.Words
   का उपयोग करके आकार डालना और समूहित करना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

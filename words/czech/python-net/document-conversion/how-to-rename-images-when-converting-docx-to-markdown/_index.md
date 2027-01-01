@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Jak přejmenovat obrázky při převodu DOCX na markdown. Naučte se měnit
   názvy obrázků a uložit Word jako markdown s vlastními názvy souborů obrázků.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown

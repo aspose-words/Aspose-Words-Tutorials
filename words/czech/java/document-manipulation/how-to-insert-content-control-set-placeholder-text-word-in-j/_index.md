@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Jak vložit ovládací prvek obsahu a nastavit zástupný text ve Wordu v
   Javě pomocí Aspose.Words. Postupujte podle krok‑za‑krokem průvodce a přidejte editovatelné
   značky do dokumentu Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

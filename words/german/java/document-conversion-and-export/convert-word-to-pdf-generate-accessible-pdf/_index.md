@@ -5,7 +5,6 @@ date: 2026-03-25
 description: Konvertieren Sie Word in PDF und erstellen Sie ein barrierefreies PDF
   (PDF/UA‑2) mit Aspose.Words. Erfahren Sie, wie Sie Word in PDF mit Konformität in
   C# exportieren.
-draft: false
 keywords:
 - convert word to pdf
 - generate accessible pdf

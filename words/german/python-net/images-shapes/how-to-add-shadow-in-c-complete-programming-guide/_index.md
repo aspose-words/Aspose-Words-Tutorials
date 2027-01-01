@@ -5,7 +5,6 @@ date: 2025-12-25
 description: Wie man in C# Schatten hinzufügt – mit einem einfachen Codebeispiel.
   Erfahren Sie, wie Sie den Schattenabstand einstellen, die Farbe anpassen und Tiefe
   für Ihre Grafiken erzeugen.
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: C#에서 빈 Word 문서를 만들고 그룹 도형을 삽입하는 방법을 배운 다음, 그 그룹에 사각형 도형을 추가합니다. 이 가이드는
   여러 도형을 그룹화하는 과정을 단계별로 다룹니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: Learn how to use custom shapes word in C# to insert rectangle shape,
   group multiple shapes, and hide word shape in a Word document.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

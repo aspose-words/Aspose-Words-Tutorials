@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Como assinar docx rapidamente usando C#. Aprenda a assinar digitalmente
   um documento Word com um certificado, aplicar a assinatura e usar pfx em um exemplo
   robusto.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

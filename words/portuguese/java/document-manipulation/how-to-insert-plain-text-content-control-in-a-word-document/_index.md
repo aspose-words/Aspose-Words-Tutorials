@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Aprenda a inserir controle de conteúdo de texto simples usando Aspose.Words
   em C#. Guia passo a passo que cobre StructuredDocumentTag, títulos e IDs de tags.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

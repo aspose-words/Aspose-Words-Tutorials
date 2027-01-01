@@ -5,7 +5,6 @@ date: 2026-03-19
 description: Apprenez à enregistrer un docx en texte brut, à convertir un docx en
   txt et à exporter les formules en LaTeX. Inclut du code C# étape par étape pour
   extraire le texte d’un docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

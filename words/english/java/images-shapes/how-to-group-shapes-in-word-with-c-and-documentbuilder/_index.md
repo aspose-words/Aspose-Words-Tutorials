@@ -4,7 +4,6 @@ category: general
 date: 2026-10-04
 description: Learn how to group shapes in Word using C#. This guide shows how to insert
   rectangle shape, group multiple shapes, and create a blank Word file programmatically.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

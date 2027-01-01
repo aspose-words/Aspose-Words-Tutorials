@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Erstellen Sie ein leeres Word‑Dokument, fügen Sie eine Rechteckform hinzu
   und blenden Sie die Form in Word mit Aspose.Words aus. Schritt‑für‑Schritt‑Code
   für .NET‑Entwickler.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

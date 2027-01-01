@@ -5,7 +5,6 @@ date: 2026-07-23
 description: Hogyan állítsuk helyre a DOCX-et az Aspose.Words segítségével, és konvertáljuk
   a DOCX-et Markdownra és PDF-re Pythonban. Kövesse ezt a lépésről‑lépésre útmutatót
   a markdown fájlok egyszerű mentéséhez.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

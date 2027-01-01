@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Aspose.Words kullanarak Word belgesine resim ekleyin ve belgede resmi
   nasıl gizleyeceğinizi öğrenin. Adım adım açıklamalı tam Java örneği.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

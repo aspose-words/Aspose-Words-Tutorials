@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Learn how to create word document in C# using Aspose.Words, set placeholder
   text, add list items, and use SDT controls for rich Word automation.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

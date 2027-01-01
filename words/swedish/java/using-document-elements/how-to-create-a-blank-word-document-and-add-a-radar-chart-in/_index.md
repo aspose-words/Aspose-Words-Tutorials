@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Skapa ett tomt Word‑dokument och lär dig hur du infogar ett radardiagram
   i en Word‑fil med DocumentBuilder – steg‑för‑steg‑guide.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Skapa Word-dokument programatiskt med C#. Lär dig hur du skapar innehållskontroller
   i Word och sparar dokumentets filsökväg på bara några minuter.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

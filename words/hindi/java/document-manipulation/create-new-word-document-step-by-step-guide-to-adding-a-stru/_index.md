@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: सादा‑पाठ Structured Document Tag के साथ नया Word दस्तावेज़ बनाएं। Aspose.Words
   का उपयोग करके Word में नियंत्रण कैसे बनाएं, यह मिनटों में सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

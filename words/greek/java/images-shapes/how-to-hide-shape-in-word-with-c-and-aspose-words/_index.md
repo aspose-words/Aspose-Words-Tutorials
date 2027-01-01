@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Μάθετε πώς να κρύψετε σχήμα στο Word χρησιμοποιώντας C#. Αυτός ο οδηγός
   δείχνει επίσης πώς να εισάγετε σχήμα ορθογωνίου και πώς να εισάγετε σχήμα σε έγγραφο
   Word με το Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

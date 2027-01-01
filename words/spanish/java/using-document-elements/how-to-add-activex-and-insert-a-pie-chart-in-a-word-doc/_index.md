@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Cómo agregar controles ActiveX e insertar un gráfico circular en un documento
   de Word usando Aspose.Words. Explotar una porción y guardar como DOCX en unos pocos
   pasos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

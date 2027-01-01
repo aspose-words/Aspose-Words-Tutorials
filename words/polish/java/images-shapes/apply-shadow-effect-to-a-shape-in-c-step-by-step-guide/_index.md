@@ -4,7 +4,6 @@ category: general
 date: 2026-02-28
 description: Zastosuj efekt cienia do kształtu w C# z Aspose.Words. Dowiedz się, jak
   dodać cień do kształtu, zmienić przezroczystość cienia i szybko ustawić kolor cienia.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

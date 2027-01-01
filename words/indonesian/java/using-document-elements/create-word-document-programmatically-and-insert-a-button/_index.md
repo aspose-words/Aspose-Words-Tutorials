@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Buat dokumen Word secara programatis dan pelajari cara menyimpan tombol
   dokumen Word, menyisipkan tombol perintah Word, serta mengatur caption tombol perintah
   menggunakan DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

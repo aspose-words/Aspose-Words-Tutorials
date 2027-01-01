@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Set placeholder text in a Word content control with C#. Learn how to
   create a custom tag, insert a plain text control, and add placeholder to tag using
   Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

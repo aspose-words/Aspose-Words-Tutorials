@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Insert image into Word using Aspose.Words and learn how to hide image
   word in the document. Complete Java example with step-by-step explanation.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

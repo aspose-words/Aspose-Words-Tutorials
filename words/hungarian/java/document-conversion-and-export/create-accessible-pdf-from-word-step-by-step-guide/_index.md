@@ -5,7 +5,6 @@ date: 2026-12-17
 description: Hozzon létre akadálymentes PDF-et egy DOCX fájlból – convert Word to
   PDF, save docx as PDF, export docx to PDF, és tanulja meg, hogyan teheti a PDF-et
   accessible.
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

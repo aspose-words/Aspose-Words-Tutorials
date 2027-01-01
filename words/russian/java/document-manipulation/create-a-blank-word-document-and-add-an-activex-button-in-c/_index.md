@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Создайте пустой документ Word с помощью C# и изучите, как вставлять элементы
   управления ActiveX, включая кнопку, используя Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

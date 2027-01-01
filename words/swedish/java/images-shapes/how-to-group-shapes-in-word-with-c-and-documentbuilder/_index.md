@@ -4,7 +4,6 @@ category: general
 date: 2026-10-04
 description: Lär dig hur du grupperar former i Word med C#. Den här guiden visar hur
   du infogar en rektangel, grupperar flera former och skapar en tom Word‑fil programatiskt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

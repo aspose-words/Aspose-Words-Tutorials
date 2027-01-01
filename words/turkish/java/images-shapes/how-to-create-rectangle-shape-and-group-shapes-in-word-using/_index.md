@@ -5,7 +5,6 @@ date: 2026-11-18
 description: C# ile bir Word belgesinde dikdörtgen şekli oluşturmayı öğrenin. Kılavuz
   ayrıca şekil boyutunu ayarlamayı, şekil konumunu ayarlamayı ve Word’de şekilleri
   gruplayıp birleştirmeyi kapsar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

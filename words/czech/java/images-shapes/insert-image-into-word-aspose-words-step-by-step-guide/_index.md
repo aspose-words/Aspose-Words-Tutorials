@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Vložte obrázek do Wordu pomocí Aspose.Words a naučte se, jak skrýt obrázek
   v dokumentu. Kompletní Java příklad s podrobným krok za krokem vysvětlením.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

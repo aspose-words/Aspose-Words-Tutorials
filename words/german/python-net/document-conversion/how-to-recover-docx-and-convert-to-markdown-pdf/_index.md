@@ -5,7 +5,6 @@ date: 2026-07-23
 description: Wie man DOCX mit Aspose.Words wiederherstellt und DOCX in Markdown und
   PDF in Python konvertiert. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung, um Markdown‑Dateien
   einfach zu speichern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

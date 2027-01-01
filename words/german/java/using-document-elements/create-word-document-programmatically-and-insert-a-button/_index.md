@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Erstelle ein Word‑Dokument programmgesteuert und lerne, wie man die Schaltfläche
   zum Speichern des Word‑Dokuments, die Schaltfläche zum Einfügen von Befehlen und
   die Beschriftung der Befehls‑Schaltfläche mit DocumentBuilder festlegt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

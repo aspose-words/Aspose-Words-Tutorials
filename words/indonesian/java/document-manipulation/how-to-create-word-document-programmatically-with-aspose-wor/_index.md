@@ -4,7 +4,6 @@ category: general
 date: 2026-09-27
 description: Pelajari cara membuat dokumen Word secara programatis, menambahkan kontrol
   konten, dan menyimpan dokumen sebagai docx menggunakan Aspose.Words dalam C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

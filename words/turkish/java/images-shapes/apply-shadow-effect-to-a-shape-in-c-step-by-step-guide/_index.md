@@ -4,7 +4,6 @@ category: general
 date: 2026-02-28
 description: Aspose.Words ile C#'ta bir şekle gölge efekti uygulayın. Şekle gölge
   eklemeyi, gölge şeffaflığını değiştirmeyi ve gölge rengini hızlıca ayarlamayı öğrenin.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

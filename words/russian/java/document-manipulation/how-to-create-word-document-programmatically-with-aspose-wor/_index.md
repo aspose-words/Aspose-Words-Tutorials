@@ -4,7 +4,6 @@ category: general
 date: 2026-09-27
 description: Узнайте, как программно создавать документ Word, добавлять элемент управления
   содержимым и сохранять документ в формате docx с помощью Aspose.Words на C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

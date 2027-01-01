@@ -5,7 +5,6 @@ date: 2026-03-25
 description: Maak een PDF-document in C# en leer hoe je een rechthoekvorm toevoegt,
   de vulkleur instelt, de vormgrootte aanpast en de transparantie van de vorm instelt
   in slechts een paar stappen.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

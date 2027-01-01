@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Scopri come creare un controllo ActiveX, impostare le dimensioni del
   pulsante e aggiungere il pulsante a Word con un esempio completo in C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

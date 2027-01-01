@@ -5,7 +5,6 @@ date: 2026-05-26
 description: Δημιουργήστε προσβάσιμο PDF σε Java με βήμα‑βήμα κώδικα. Μάθετε πώς να
   ετικετοποιήσετε το PDF για προσβασιμότητα και να ενεργοποιήσετε την ετικετοποίηση
   PDF χρησιμοποιώντας το PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Defina texto de espaço reservado em um controle de conteúdo do Word com
   C#. Aprenda como criar uma tag personalizada, inserir um controle de texto simples
   e adicionar um espaço reservado à tag usando Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

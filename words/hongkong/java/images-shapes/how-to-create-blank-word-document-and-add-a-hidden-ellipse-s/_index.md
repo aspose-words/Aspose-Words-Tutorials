@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-21
 description: 使用 C# 建立空白 Word 文件，內含隱藏的橢圓形。學習如何在 Word 中隱藏形狀，並以程式方式產生隱藏形狀。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

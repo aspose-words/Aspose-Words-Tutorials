@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-04
 description: C#でWord文書に長方形の図形を挿入します。Wordで図形をグループ化する方法、文書をdocxとして保存する方法、そして高度なレイアウトのためにDocumentBuilderを使用する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

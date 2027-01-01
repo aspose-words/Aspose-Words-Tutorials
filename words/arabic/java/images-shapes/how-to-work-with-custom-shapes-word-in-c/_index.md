@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: تعلم كيفية استخدام الأشكال المخصصة في Word باستخدام C# لإدراج شكل مستطيل،
   وتجميع عدة أشكال، وإخفاء شكل Word في مستند Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

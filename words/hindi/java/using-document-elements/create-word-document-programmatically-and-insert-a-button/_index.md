@@ -5,7 +5,6 @@ date: 2026-09-21
 description: प्रोग्रामेटिकली वर्ड दस्तावेज़ बनाएं और सीखें कि कैसे वर्ड दस्तावेज़
   को सहेजने का बटन, कमांड बटन शब्द डालें, और DocumentBuilder का उपयोग करके कमांड बटन
   का कैप्शन सेट करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

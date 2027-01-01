@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Scopri come impostare la proprietà nascosta di una forma in Aspose.Words
   per C#. Questa guida mostra come inserire un'immagine e nascondere la forma in modo
   che non compaia mai nell'interfaccia utente o nell'output di stampa.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

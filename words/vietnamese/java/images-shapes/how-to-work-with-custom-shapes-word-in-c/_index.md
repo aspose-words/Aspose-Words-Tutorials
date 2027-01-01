@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: Học cách sử dụng custom shapes trong Word bằng C# để chèn hình chữ nhật,
   nhóm nhiều hình lại và ẩn hình trong tài liệu Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

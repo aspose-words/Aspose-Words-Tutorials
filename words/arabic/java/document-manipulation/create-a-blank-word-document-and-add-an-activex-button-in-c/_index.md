@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: إنشاء مستند Word فارغ باستخدام C# وتعلم كيفية إدراج عناصر تحكم ActiveX،
   بما في ذلك زر، باستخدام Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

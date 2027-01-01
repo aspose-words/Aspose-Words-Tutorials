@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Узнайте, как создать пустой документ Word, добавить элемент управления
   простым текстом, установить текст‑заполнитель и сохранить файл docx с помощью Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

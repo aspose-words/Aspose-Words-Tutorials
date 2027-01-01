@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: Aspose.Words का उपयोग करके एक खाली वर्ड दस्तावेज़ बनाएं और कमांड बटन
   डालें। बटन का आकार सेट करना और C# में क्लिक करने योग्य बटन जोड़ना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

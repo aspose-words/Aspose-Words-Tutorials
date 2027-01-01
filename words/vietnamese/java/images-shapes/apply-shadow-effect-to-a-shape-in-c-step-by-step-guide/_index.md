@@ -5,7 +5,6 @@ date: 2026-02-28
 description: Áp dụng hiệu ứng bóng cho một hình dạng trong C# với Aspose.Words. Tìm
   hiểu cách thêm bóng cho hình dạng, thay đổi độ trong suốt của bóng và thiết lập
   màu bóng một cách nhanh chóng.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-11-15
 description: 如何在 Java 中使用 Aspose.Words 插入内容控件并设置占位文本。请按照分步指南向 Word 文档添加可编辑标签。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

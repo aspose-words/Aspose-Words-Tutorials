@@ -5,7 +5,6 @@ date: 2026-04-28
 description: Como definir sombra em uma forma rapidamente. Aprenda a adicionar sombra
   à forma, definir a cor da sombra e personalizar a sombra da forma com Aspose.Words
   para .NET.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

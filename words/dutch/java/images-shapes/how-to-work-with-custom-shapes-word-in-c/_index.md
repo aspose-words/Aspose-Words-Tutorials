@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Leer hoe je aangepaste Word‑vormen in C# gebruikt om een rechthoekvorm
   in te voegen, meerdere vormen te groeperen en een Word‑vorm te verbergen in een
   Word‑document.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

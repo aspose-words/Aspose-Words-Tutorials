@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: Create new word document with a plain‑text Structured Document Tag. Learn
   how to create control in Word using Aspose.Words in minutes.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

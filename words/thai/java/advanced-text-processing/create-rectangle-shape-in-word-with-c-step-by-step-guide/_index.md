@@ -4,7 +4,6 @@ category: general
 date: 2026-12-28
 description: เรียนรู้วิธีบันทึก Word document .NET โดยการสร้าง rectangle shape, เพิ่ม
   shadow effect, และส่งออกไฟล์โดยใช้ Aspose.Words for C#. ปฏิบัติตามคู่มือขั้นตอนต่อขั้นตอน.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

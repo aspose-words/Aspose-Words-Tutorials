@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Naučte se, jak nastavit vlastnost skrytí tvaru v Aspose.Words pro C#.
   Tento průvodce ukazuje, jak vložit obrázek a skrýt tvar tak, aby se nikdy neobjevil
   v uživatelském rozhraní ani v tisku.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

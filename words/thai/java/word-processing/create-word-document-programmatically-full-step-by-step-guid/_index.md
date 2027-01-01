@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: สร้างเอกสาร Word ด้วยโปรแกรมโดยใช้ C#. เรียนรู้วิธีสร้างคอนเทนต์คอนโทรลใน
   Word และบันทึกเส้นทางไฟล์เอกสารได้ในเวลาไม่กี่นาที.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

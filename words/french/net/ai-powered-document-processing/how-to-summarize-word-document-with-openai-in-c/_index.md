@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Résumer un document Word avec OpenAI en C#. Apprenez à charger un gros
   document, générer un résumé et écrire le fichier de résumé automatiquement.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Scopri come creare un documento Word vuoto, aggiungere un controllo di
   testo semplice, impostare il testo segnaposto e salvare il file docx utilizzando
   Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

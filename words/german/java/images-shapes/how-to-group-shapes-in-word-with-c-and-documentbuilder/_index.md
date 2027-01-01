@@ -5,7 +5,6 @@ date: 2026-10-04
 description: Erfahren Sie, wie Sie Formen in Word mit C# gruppieren. Dieser Leitfaden
   zeigt, wie man ein Rechteck einfügt, mehrere Formen gruppiert und programmgesteuert
   eine leere Word‑Datei erstellt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

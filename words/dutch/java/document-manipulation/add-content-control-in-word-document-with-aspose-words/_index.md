@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Voeg een contentcontrol toe in een Word‑document met Aspose.Words. Volg
   deze stapsgewijze handleiding om een platte‑tekst Structured Document Tag (SDT)
   programmeermatig in te voegen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

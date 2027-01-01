@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Aspose.Words का उपयोग करके Python में भ्रष्ट DOCX फ़ाइलों को पुनर्प्राप्त
   करें। सीखें कि कैसे सुरक्षित रूप से भ्रष्ट DOCX को खोलें और न्यूनतम कोड के साथ सामग्री
   को पुनर्स्थापित करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

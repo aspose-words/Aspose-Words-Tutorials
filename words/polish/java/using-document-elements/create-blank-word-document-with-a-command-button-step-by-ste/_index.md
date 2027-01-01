@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: Utwórz pusty dokument Word i wstaw przycisk polecenia przy użyciu Aspose.Words.
   Dowiedz się, jak ustawić rozmiar przycisku i dodać przycisk klikalny w C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Naučte se vkládat ovládací prvek prostého textu pomocí Aspose.Words v
   C#. Podrobný průvodce krok za krokem, který zahrnuje StructuredDocumentTag, názvy
   a ID značek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

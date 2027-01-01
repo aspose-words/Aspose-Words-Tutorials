@@ -4,7 +4,6 @@ category: general
 date: 2026-05-26
 description: Maak een toegankelijke PDF in Java met stapsgewijze code. Leer hoe je
   PDF kunt taggen voor toegankelijkheid en PDF‑tagging kunt inschakelen met PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: C# में कस्टम शेप्स वर्ड का उपयोग करके आयताकार आकार डालना, कई आकारों को
   समूहित करना, और वर्ड दस्तावेज़ में वर्ड आकार को छिपाना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

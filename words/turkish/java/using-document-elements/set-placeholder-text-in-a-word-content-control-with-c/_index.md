@@ -5,7 +5,6 @@ date: 2026-11-22
 description: C# ile bir Word içerik denetiminde yer tutucu metin ayarlayın. Özel bir
   etiket oluşturmayı, düz metin denetimi eklemeyi ve Aspose.Words kullanarak etikete
   yer tutucu eklemeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

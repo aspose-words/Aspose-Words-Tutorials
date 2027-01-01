@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Buat dokumen Word kosong dengan elips tersembunyi menggunakan C#. Pelajari
   cara menyembunyikan bentuk di Word dan menghasilkan bentuk tersembunyi secara programatis.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

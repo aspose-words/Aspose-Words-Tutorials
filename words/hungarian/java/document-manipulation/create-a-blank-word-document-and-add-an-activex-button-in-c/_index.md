@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Üres Word-dokumentum létrehozása C#-vel, és megtanulni, hogyan szúrjunk
   be ActiveX vezérlőket, többek között egy gombot, az Aspose.Words segítségével.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

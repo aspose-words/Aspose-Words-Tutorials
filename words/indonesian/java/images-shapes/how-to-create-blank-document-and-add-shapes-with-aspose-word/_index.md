@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Buat dokumen kosong dan sisipkan bentuk persegi panjang, elips, serta
   grup beberapa bentuk dalam C# menggunakan Aspose.Words. Pelajari cara menyisipkan
   bentuk dan cara membuat grup.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

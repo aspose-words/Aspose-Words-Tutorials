@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: إنشاء مستند Word برمجيًا وتعلم كيفية حفظ زر مستند Word، وإدراج زر أمر
   Word، وتعيين تسمية زر الأمر باستخدام DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

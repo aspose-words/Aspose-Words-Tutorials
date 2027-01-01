@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Aspose.Words kullanarak Java'da içerik denetimi ekleme ve yer tutucu
   metni ayarlama. Word belgesine düzenlenebilir etiketler eklemek için adım adım bir
   kılavuzu izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

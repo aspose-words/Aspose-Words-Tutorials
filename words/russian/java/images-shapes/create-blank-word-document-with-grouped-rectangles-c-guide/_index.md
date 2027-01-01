@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: Создайте пустой документ Word и добавьте прямоугольную форму в C#. Узнайте,
   как вставлять формы и группировать формы в Word с помощью Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

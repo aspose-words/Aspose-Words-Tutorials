@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Εισαγωγή εικόνας σε έγγραφο Word χρησιμοποιώντας το Aspose.Words και
   μάθετε πώς να κρύψετε την εικόνα στο έγγραφο. Πλήρες παράδειγμα Java με βήμα‑βήμα
   εξήγηση.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

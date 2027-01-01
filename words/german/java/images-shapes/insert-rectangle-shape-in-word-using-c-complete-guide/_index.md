@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Rechteckform in ein Word-Dokument mit C# einfügen. Erfahren Sie, wie
   Sie Formen in Word gruppieren, das Dokument als docx speichern und DocumentBuilder
   für erweiterte Layouts verwenden.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

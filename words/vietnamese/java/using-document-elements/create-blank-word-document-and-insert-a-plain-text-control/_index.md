@@ -4,7 +4,6 @@ category: general
 date: 2026-09-18
 description: Tạo tài liệu Word trống bằng C# và đặt văn bản giữ chỗ, sau đó lưu tài
   liệu dưới dạng docx. Học cách chèn điều khiển văn bản thuần và thêm tên giữ chỗ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

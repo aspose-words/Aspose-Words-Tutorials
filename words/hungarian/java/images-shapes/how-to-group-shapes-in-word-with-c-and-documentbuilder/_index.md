@@ -5,7 +5,6 @@ date: 2026-10-04
 description: Tanulja meg, hogyan csoportosíthatja a formákat a Wordben C#-al. Ez az
   útmutató bemutatja, hogyan szúrjon be téglalap alakzatot, hogyan csoportosítson
   több alakzatot, és hogyan hozzon létre programozottan egy üres Word-fájlt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

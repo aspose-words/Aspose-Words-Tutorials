@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Docx gyors aláírása C#-vel. Tanulja meg, hogyan lehet digitálisan aláírni
   Word-dokumentumot tanúsítvánnyal, alkalmazni az aláírást és használni a pfx-et egy
   robusztus példában.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-02-18
 description: Adicione sombra a forma no Word usando Aspose.Words. Aprenda como mudar
   a cor da sombra no Word, definir deslocamentos, desfoque e opacidade em apenas algumas
   linhas.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

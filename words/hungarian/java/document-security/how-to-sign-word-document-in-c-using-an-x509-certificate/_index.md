@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Tanulja meg, hogyan lehet digitális aláírással aláírni Word dokumentumot
   szerződésfájlokhoz. Ez az útmutató bemutatja az x509 tanúsítvány PFX-ből történő
   betöltését és az aláírás létrehozását.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

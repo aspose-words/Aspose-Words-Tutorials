@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Aggiungi un controllo contenuto in un documento Word usando Aspose.Words.
   Segui questa guida passo passo per inserire programmaticamente un Structured Document
   Tag (SDT) di testo semplice.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

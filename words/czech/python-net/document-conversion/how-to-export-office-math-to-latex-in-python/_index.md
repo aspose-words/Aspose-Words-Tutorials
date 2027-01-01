@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Naučte se, jak exportovat Office Math do LaTeXu v Pythonu pomocí Aspose.Words.
   Tento krok‑za‑krokem průvodce vám ukáže, jak exportovat rovnice z Wordu do formátu
   LaTeX.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

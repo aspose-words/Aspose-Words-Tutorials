@@ -4,7 +4,6 @@ category: general
 date: 2026-03-25
 description: Maak snel PNG's van Word met C#. Leer hoe je Word naar PNG converteert,
   PNG‑pagina's exporteert en DOCX opslaat als PNG met Aspose.Words.
-draft: false
 keywords:
 - create png from word
 - convert word to png

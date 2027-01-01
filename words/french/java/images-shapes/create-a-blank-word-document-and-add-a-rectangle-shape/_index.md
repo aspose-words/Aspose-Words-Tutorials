@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Créez un document Word vierge, ajoutez une forme rectangle et masquez
   la forme dans Word à l’aide d’Aspose.Words. Code étape par étape pour les développeurs
   .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

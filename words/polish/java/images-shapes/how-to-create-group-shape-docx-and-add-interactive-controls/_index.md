@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Poznaj, jak stworzyć grupowy kształt w pliku docx, wstawić przycisk ActiveX
   oraz wczytać Markdown do dokumentu Word, korzystając z kompletnego przykładu w C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-11-18
 description: Lär dig hur du skapar en rektangelform i ett Word‑dokument med C#. Guiden
   täcker också hur du ställer in formens storlek, formens position och grupperar former
   i Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

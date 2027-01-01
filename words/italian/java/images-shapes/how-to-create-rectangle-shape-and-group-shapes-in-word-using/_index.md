@@ -5,7 +5,6 @@ date: 2026-11-18
 description: Scopri come creare una forma rettangolare in un documento Word con C#.
   La guida copre anche come impostare le dimensioni della forma, la posizione della
   forma e raggruppare le forme in Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

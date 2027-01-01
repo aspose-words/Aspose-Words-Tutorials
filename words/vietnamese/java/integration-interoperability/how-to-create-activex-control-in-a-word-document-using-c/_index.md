@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Học cách tạo điều khiển ActiveX, thiết lập kích thước nút và thêm nút
   vào Word với một ví dụ C# đầy đủ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

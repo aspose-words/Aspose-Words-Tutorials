@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Crea un documento Word vuoto con un'ellisse nascosta usando C#. Scopri
   come nascondere una forma in Word e generare una forma nascosta programmaticamente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

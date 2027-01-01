@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Tạo một tài liệu Word trống, thêm một hình chữ nhật và ẩn hình trong
   Word bằng Aspose.Words. Mã từng bước cho các nhà phát triển .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

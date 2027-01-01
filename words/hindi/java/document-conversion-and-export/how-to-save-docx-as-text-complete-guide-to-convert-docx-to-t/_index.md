@@ -5,7 +5,6 @@ date: 2026-03-19
 description: जानें कि कैसे docx को साधारण टेक्स्ट के रूप में सहेजें, docx को txt में
   बदलें, और गणित को LaTeX में निर्यात करें। इसमें docx से टेक्स्ट निकालने के लिए चरण‑दर‑चरण
   C# कोड शामिल है।
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

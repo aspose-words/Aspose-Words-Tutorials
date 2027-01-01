@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Tanulja meg, hogyan használja az egyéni Word‑alakzatokat C#‑ban a téglalap
   alakzat beszúrásához, több alakzat csoportosításához és a Word‑alakzat elrejtéséhez
   egy Word‑dokumentumban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-23
 description: 建立空白 Word 文件並在 C# 中加入矩形形狀。了解如何使用 Aspose.Words 在 Word 中插入形狀與群組形狀。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

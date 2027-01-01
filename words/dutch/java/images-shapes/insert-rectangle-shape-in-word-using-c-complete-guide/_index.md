@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Voeg een rechthoekvorm in een Word‑document in met C#. Leer hoe je vormen
   in Word groepeert, het document opslaat als docx, en DocumentBuilder gebruikt voor
   geavanceerde lay‑outs.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

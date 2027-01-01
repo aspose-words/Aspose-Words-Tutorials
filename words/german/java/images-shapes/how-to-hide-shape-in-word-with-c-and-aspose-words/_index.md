@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Erfahren Sie, wie Sie Formen in Word mit C# ausblenden. Dieser Leitfaden
   zeigt außerdem, wie Sie ein Rechteck einfügen und Formen in ein Word‑Dokument mit
   Aspose.Words einfügen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

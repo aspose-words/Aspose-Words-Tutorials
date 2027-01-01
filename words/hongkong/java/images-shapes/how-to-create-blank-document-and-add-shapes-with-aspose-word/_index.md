@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-30
 description: 使用 Aspose.Words 在 C# 中建立空白文件，插入矩形、橢圓形，並將多個形狀分組。了解如何插入形狀以及如何建立分組。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

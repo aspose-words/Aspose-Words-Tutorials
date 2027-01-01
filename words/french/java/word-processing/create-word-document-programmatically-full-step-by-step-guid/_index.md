@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Créer un document Word programmé en C#. Apprenez à créer un contrôle
   de contenu Word et à enregistrer le chemin du fichier du document en quelques minutes.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-11
 description: 學習如何使用 C# 在 Word 中隱藏圖形。本指南亦示範如何插入矩形圖形以及使用 Aspose.Words 將圖形插入 Word 文件。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

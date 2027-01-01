@@ -5,7 +5,6 @@ date: 2026-07-23
 description: Aspose.Words ile DOCX nasıl kurtarılır ve Python’da DOCX’i Markdown ve
   PDF’ye dönüştürülür. Markdown dosyalarını kolayca kaydetmek için bu adım adım rehberi
   izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

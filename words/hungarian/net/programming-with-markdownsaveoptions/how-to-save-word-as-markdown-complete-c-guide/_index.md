@@ -5,7 +5,6 @@ date: 2026-02-10
 description: Tanulja meg, hogyan mentse a Word dokumentumot Markdown formátumban C#‑ban
   lépésről‑lépésre kóddal, beleértve a stream fájlba másolását C#‑ban és a beágyazott
   erőforrások kinyerését C#‑ban a hibátlan export érdekében.
-draft: false
 keywords:
 - how to save word as markdown
 - copy stream to file c#

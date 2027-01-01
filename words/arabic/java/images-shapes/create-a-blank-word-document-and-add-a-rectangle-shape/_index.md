@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: إنشاء مستند Word فارغ، إضافة شكل مستطيل، وإخفاء الشكل في Word باستخدام
   Aspose.Words. كود خطوة بخطوة لمطوري .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-11-18
 description: Learn how to create rectangle shape in a Word document with C#. The guide
   also covers set shape size, set shape position, and group shapes in Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

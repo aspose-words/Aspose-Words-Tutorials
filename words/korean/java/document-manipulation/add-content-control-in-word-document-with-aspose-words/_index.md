@@ -4,7 +4,6 @@ category: general
 date: 2026-09-11
 description: Aspose.Words를 사용하여 Word 문서에 콘텐츠 컨트롤을 추가합니다. 단계별 가이드를 따라 프로그래밍 방식으로 일반
   텍스트 구조화 문서 태그(SDT)를 삽입하세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

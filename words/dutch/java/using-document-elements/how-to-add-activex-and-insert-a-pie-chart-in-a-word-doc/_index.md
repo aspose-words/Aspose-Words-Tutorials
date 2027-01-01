@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Hoe ActiveX‑besturingselementen toe te voegen en een taartdiagram in
   een Word‑document in te voegen met Aspose.Words. Een part laten exploderen en opslaan
   als DOCX in enkele stappen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

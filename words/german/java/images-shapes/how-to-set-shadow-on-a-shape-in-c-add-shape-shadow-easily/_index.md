@@ -5,7 +5,6 @@ date: 2026-04-28
 description: Wie man schnell einen Schatten auf eine Form setzt. Erfahren Sie, wie
   Sie einer Form einen Schatten hinzufügen, die Schattenfarbe festlegen und den Formschatten
   mit Aspose.Words für .NET anpassen.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

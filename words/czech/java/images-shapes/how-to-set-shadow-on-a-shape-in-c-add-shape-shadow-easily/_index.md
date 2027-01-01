@@ -4,7 +4,6 @@ category: general
 date: 2026-04-28
 description: Jak rychle nastavit stín na tvar. Naučte se, jak přidat stín tvaru, nastavit
   barvu stínu a přizpůsobit stín tvaru pomocí Aspose.Words pro .NET.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

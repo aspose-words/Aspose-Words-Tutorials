@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Erstelle ein leeres Word‑Dokument mit einer versteckten Ellipse in C#.
   Erfahre, wie man eine Form in Word ausblendet und programmgesteuert eine versteckte
   Form erzeugt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

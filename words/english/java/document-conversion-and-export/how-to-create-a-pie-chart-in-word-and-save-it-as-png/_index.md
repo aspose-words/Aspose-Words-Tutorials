@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Learn how to create a pie chart in Word, add data series, and save the
   chart as PNG using Java. Follow the step‑by‑step guide for quick results.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

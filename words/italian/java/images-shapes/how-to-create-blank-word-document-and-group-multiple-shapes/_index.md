@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Crea un documento Word vuoto in C# e impara come inserire una forma di
   gruppo, quindi aggiungi una forma rettangolare al gruppo. Questa guida copre la
   creazione di gruppi di più forme passo dopo passo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Create word document programmatically and learn how to save word document
   button, insert command button word, and set command button caption using DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-20
 description: 使用 Aspose.Words 在 Python 中恢復受損的 DOCX 檔案。學習如何安全開啟受損的 DOCX，並以最少的程式碼還原內容。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

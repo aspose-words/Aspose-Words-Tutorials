@@ -5,7 +5,6 @@ date: 2026-12-20
 description: Comment créer un graphique circulaire dans Word avec Java. Suivez ce
   guide étape par étape pour insérer et formater un graphique circulaire avec Aspose.Words,
   y compris l'explosion des parts.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

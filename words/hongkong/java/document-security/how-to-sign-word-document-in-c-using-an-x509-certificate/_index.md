@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-20
 description: 學習如何使用數位簽署為合約檔案的 Word 文件簽署。本指南說明如何從 PFX 載入 x509 憑證並建立簽章。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

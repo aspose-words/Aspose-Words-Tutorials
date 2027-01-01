@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Aspose.Words का उपयोग करके एक खाली Word दस्तावेज़ बनाएं और एक अण्डाकार
   आकार को छिपाएँ। Word में आकार को छिपाना, अण्डाकार कैसे डालें, और जल्दी से छिपा हुआ
   आकार बनाना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

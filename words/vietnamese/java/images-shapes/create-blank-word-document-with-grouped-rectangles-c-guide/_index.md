@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: Tạo tài liệu Word trống và thêm hình chữ nhật trong C#. Tìm hiểu cách
   chèn hình dạng và nhóm các hình dạng trong Word bằng Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

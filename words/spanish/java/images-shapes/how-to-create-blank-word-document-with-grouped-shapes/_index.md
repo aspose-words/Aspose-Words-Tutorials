@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: Aprende a crear un documento Word en blanco, insertar una forma de rectángulo
   y agrupar varias formas usando C#. Sigue esta guía paso a paso.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

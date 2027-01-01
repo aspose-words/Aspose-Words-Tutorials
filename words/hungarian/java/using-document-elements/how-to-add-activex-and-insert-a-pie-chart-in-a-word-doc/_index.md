@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Hogyan adjunk hozzá ActiveX vezérlőket és illesszünk be egy kördiagramot
   egy Word dokumentumba az Aspose.Words segítségével. Egy szelet kiemelése és mentése
   DOCX formátumban néhány lépésben.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

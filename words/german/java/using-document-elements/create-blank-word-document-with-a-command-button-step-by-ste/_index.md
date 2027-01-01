@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Erstellen Sie ein leeres Word‑Dokument und fügen Sie eine Schaltfläche
   mit Aspose.Words ein. Erfahren Sie, wie Sie die Größe der Schaltfläche festlegen
   und eine anklickbare Schaltfläche in C# hinzufügen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

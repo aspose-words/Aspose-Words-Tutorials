@@ -5,7 +5,6 @@ date: 2026-03-25
 description: Utwórz dokument PDF w C# i dowiedz się, jak dodać kształt prostokąta,
   ustawić kolor wypełnienia, dostosować rozmiar kształtu oraz ustawić przezroczystość
   kształtu w kilku prostych krokach.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: استعادة ملفات DOCX التالفة في بايثون باستخدام Aspose.Words. تعلم كيفية
   فتح ملفات DOCX التالفة بأمان واستعادة المحتوى بأقل قدر من الكود.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

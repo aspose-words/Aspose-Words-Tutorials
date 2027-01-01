@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Word dokumentum létrehozása programozottan C#-ban. Tanulja meg, hogyan
   hozhat létre tartalomvezérlőket, és mentse el a dokumentum fájlútvonalát percek
   alatt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

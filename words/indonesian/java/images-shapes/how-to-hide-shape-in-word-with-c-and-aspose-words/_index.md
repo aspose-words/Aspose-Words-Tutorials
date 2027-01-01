@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Pelajari cara menyembunyikan bentuk di Word menggunakan C#. Panduan ini
   juga menunjukkan cara menyisipkan bentuk persegi panjang dan menyisipkan bentuk
   ke dalam dokumen Word dengan Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

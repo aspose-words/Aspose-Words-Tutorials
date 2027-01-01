@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Apprenez à créer un diagramme circulaire dans Word, à ajouter des séries
   de données et à enregistrer le graphique au format PNG en utilisant Java. Suivez
   le guide étape par étape pour des résultats rapides.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

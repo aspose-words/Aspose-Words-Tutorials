@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: تعلم كيفية إنشاء مستند Word فارغ، وإضافة عنصر تحكم نص عادي، وتعيين نص
   العنصر النائب، وحفظ ملف docx باستخدام Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

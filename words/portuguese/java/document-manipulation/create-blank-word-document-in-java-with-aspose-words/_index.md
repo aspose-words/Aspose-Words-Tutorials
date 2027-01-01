@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Criar documento Word em branco usando Aspose.Words para Java – aprenda
   a definir texto de espaço reservado, adicionar controle de texto simples e salvar
   o documento como docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

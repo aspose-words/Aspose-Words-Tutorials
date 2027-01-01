@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-26
 description: 使用 C# 程式化建立 Word 文件。學習如何建立內容控制項並在幾分鐘內儲存文件檔案路徑。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

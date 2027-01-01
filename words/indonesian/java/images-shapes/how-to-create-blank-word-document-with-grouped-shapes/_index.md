@@ -5,7 +5,6 @@ date: 2026-09-08
 description: Pelajari cara membuat dokumen Word kosong, menyisipkan bentuk persegi
   panjang, dan mengelompokkan beberapa bentuk menggunakan C#. Ikuti panduan langkah
   demi langkah ini.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

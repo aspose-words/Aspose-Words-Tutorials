@@ -4,7 +4,6 @@ category: general
 date: 2026-12-28
 description: Lär dig hur du sparar Word-dokument .NET genom att skapa en rektangel,
   lägga till en skuggeffekt och exportera filen med Aspose.Words för C#. Följ steg‑för‑steg‑guiden.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

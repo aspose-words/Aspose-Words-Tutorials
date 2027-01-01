@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Save Word as PDF using Aspose.Words in Python. Learn how to convert docx
   to PDF with full code examples and options.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

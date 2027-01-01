@@ -5,7 +5,6 @@ date: 2026-09-08
 description: Dowiedz się, jak utworzyć pusty dokument Word, wstawić kształt prostokąta
   i grupować wiele kształtów przy użyciu C#. Postępuj zgodnie z tym przewodnikiem
   krok po kroku.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

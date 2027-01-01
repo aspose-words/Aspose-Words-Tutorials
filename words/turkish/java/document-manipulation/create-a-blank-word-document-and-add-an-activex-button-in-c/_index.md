@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: C# ile boş bir Word belgesi oluşturun ve Aspose.Words kullanarak bir
   düğme dahil ActiveX denetimlerini nasıl ekleyeceğinizi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: C#에서 사용자 정의 도형을 사용하여 사각형 도형을 삽입하고, 여러 도형을 그룹화하며, Word 문서에서 도형을 숨기는 방법을
   배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

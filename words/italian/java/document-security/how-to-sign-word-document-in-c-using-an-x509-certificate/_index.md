@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Impara a firmare i documenti Word con una firma digitale per i file di
   contratto. Questa guida copre il caricamento del certificato X509 da un PFX e la
   creazione della firma.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

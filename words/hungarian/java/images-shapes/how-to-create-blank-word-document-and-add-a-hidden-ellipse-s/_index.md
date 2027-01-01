@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Hozzon létre egy üres Word-dokumentumot egy rejtett ellipszissel C#-ban.
   Tanulja meg, hogyan lehet elrejteni a formát a Wordben, és hogyan generáljon programozottan
   rejtett alakzatot.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

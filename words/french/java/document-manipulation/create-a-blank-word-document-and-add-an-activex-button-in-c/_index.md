@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Créer un document Word vierge avec C# et apprendre à insérer des contrôles
   ActiveX, y compris un bouton, à l'aide d'Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-27
 description: Tìm hiểu cách tạo tài liệu Word bằng lập trình, thêm một điều khiển nội
   dung và lưu tài liệu dưới dạng docx bằng Aspose.Words trong C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

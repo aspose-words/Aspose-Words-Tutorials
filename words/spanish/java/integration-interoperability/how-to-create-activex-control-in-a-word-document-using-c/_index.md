@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Aprende cómo crear un control ActiveX, establecer el tamaño del botón
   y agregar el botón a Word con un ejemplo completo en C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

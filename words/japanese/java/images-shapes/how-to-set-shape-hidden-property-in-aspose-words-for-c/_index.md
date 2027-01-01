@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Aspose.Words for C#でシェイプの非表示プロパティを設定する方法を学びましょう。このガイドでは画像を挿入し、シェイプを非表示にして
   UI や印刷出力に決して表示されないようにする手順を示します。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

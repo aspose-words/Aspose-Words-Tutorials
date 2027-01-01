@@ -5,7 +5,6 @@ date: 2026-02-28
 description: Pas een schaduweffect toe op een vorm in C# met Aspose.Words. Leer hoe
   je een schaduw aan een vorm toevoegt, de transparantie van de schaduw wijzigt en
   de schaduwkleur snel instelt.
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

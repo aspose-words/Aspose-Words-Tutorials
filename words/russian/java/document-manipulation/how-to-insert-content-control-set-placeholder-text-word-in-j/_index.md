@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Как вставить элемент управления содержимым, установить текст‑заполнитель
   в Java с помощью Aspose.Words. Следуйте пошаговому руководству, чтобы добавить редактируемые
   теги в документ Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

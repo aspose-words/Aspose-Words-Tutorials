@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Alakzat beszúrása a DocumentBuilder segítségével C#-ban, csoportosított
   alakzatok létrehozása egy DOCX fájlban. Kövesse ezt a lépésről‑lépésre Aspose.Words
   útmutatót teljes kóddal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

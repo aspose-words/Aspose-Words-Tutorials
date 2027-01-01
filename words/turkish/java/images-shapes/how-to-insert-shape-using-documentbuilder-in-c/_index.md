@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: C#'ta DocumentBuilder kullanarak şekil ekleyin ve bir DOCX dosyasında
   gruplanmış şekiller oluşturun. Tam kodlu bu adım adım Aspose.Words rehberini izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

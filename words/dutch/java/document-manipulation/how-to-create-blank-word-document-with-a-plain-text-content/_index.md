@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Leer hoe je een leeg Word‑document maakt en een platte‑tekst content‑control
   (SDT) met een tijdelijke aanduiding invoegt met C#. Inclusief stap‑voor‑stap code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

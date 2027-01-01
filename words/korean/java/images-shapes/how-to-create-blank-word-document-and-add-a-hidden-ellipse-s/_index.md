@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: C#를 사용하여 숨겨진 타원이 포함된 빈 Word 문서를 만들기. Word에서 도형을 숨기는 방법과 프로그래밍으로 숨겨진 도형을
   생성하는 방법을 배우세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

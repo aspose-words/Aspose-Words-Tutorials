@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Đặt văn bản chỗ giữ trong một điều khiển nội dung Word bằng C#. Tìm hiểu
   cách tạo thẻ tùy chỉnh, chèn điều khiển văn bản thuần và thêm chỗ giữ vào thẻ bằng
   Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

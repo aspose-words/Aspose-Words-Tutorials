@@ -4,7 +4,6 @@ category: general
 date: 2026-08-07
 description: Aspose.Words for Java를 사용하여 마크다운을 DOCX로 변환합니다. 마크다운을 워드 문서에 가져오고, 서식을
   처리하며, DOCX로 저장하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

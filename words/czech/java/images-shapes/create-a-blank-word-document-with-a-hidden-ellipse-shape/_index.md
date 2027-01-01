@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Vytvořte prázdný dokument Word a skryjte eliptický tvar pomocí Aspose.Words.
   Naučte se, jak v aplikaci Word skrýt tvar, jak vložit elipsu a jak rychle vytvořit
   skrytý tvar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

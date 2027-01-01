@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Hogyan nevezd át a képeket a DOCX markdown formátumba konvertálása során.
   Tanuld meg a képek neveinek módosítását, és mentsd a Word dokumentumot markdownként
   egyedi képfájlnevekkel.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown

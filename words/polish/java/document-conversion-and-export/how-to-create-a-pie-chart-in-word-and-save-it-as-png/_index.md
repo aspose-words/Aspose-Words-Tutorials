@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Dowiedz się, jak stworzyć wykres kołowy w programie Word, dodać serię
   danych i zapisać wykres jako PNG przy użyciu Javy. Postępuj zgodnie z przewodnikiem
   krok po kroku, aby uzyskać szybkie rezultaty.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

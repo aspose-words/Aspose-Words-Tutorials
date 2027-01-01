@@ -5,7 +5,6 @@ date: 2026-04-28
 description: Come impostare rapidamente l'ombra su una forma. Scopri come aggiungere
   l'ombra alla forma, impostare il colore dell'ombra e personalizzare l'ombra della
   forma con Aspose.Words per .NET.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

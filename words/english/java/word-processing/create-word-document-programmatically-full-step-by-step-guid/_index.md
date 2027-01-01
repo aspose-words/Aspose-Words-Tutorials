@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Create Word document programmatically using C#. Learn how to create content
   control word and save document file path in just minutes.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

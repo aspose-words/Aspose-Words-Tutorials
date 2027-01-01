@@ -4,7 +4,6 @@ category: general
 date: 2026-02-18
 description: إضافة ظل إلى الشكل في Word باستخدام Aspose.Words. تعلّم كيفية تغيير لون
   الظل في Word، وتعيين الإزاحات، والضبابية، والشفافية في بضع أسطر فقط.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

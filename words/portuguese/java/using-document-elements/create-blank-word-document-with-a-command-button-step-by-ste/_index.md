@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Crie um documento Word em branco e insira um botão de comando usando
   Aspose.Words. Aprenda a definir o tamanho do botão e adicionar um botão clicável
   em C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

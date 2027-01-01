@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-18
 description: C# を使用して空白の Word 文書を作成し、プレースホルダー テキストを設定してから docx として保存します。プレーンテキスト コントロールの挿入方法とプレースホルダー名の追加方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

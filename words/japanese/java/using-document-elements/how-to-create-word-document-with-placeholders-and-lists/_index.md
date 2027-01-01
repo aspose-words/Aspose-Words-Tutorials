@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Aspose.Words を使用して C# で Word 文書を作成し、プレースホルダー テキストを設定し、リスト項目を追加し、SDT コントロールを使用してリッチな
   Word 自動化を行う方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

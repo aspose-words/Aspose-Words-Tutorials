@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Hozzon létre egy üres Word‑dokumentumot C#‑ban, és tanulja meg, hogyan
   szúrjon be egy csoport alakzatot, majd adjon egy téglalap alakzatot a csoporthoz.
   Ez az útmutató lépésről lépésre bemutatja több alakzat csoportosítását.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

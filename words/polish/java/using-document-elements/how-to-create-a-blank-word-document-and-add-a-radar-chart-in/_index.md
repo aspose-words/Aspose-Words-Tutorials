@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Utwórz pusty dokument Word i dowiedz się, jak wstawić wykres radarowy
   w pliku Word przy użyciu DocumentBuilder – przewodnik krok po kroku.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

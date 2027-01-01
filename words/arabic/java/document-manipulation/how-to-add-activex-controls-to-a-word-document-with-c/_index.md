@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: تعلم كيفية إضافة عناصر تحكم ActiveX في C# — إدراج عنصر تحكم ActiveX،
   إضافة زر أمر، وحفظ المستند بصيغة DOCX. دليل خطوة بخطوة لإنشاء ملفات Word تفاعلية.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

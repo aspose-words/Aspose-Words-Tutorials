@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: Utwórz pusty dokument Word i dodaj prostokątny kształt w C#. Dowiedz
   się, jak wstawiać kształty i grupować je w Wordzie przy użyciu Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

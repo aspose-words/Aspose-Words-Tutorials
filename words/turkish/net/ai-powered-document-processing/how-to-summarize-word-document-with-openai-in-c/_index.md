@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: OpenAI kullanarak C#'de Word belgesini özetle. Büyük bir belgeyi nasıl
   yükleyeceğinizi, bir özet oluşturmayı ve özeti otomatik olarak dosyaya yazmayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

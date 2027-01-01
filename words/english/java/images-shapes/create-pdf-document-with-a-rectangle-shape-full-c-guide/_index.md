@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-03-25
 description: Create PDF document in C# using Aspose.Words and learn how to add a rectangle shape, set fill color, adjust shape size, and set shape transparency in just a few steps.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

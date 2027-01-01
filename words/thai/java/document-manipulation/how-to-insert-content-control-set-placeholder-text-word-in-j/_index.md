@@ -4,7 +4,6 @@ category: general
 date: 2026-11-15
 description: วิธีแทรกคอนเทนต์คอนโทรลและตั้งค่าข้อความตัวอย่างใน Java ด้วย Aspose.Words.
   ทำตามคู่มือขั้นตอนต่อขั้นตอนเพื่อเพิ่มแท็กที่แก้ไขได้ในเอกสาร Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

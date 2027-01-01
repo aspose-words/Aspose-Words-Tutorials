@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2025-12-25
 description: 如何在 C# 中加入陰影，附簡單程式範例。了解如何設定陰影距離、客製化顏色，並為您的圖形創造深度。
-draft: false
 keywords:
 - how to add shadow
 - how to set shadow distance

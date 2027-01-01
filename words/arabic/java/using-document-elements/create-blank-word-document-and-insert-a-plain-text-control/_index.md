@@ -4,7 +4,6 @@ category: general
 date: 2026-09-18
 description: إنشاء مستند Word فارغ باستخدام C# وتعيين نص العنصر النائب، ثم حفظ المستند
   بصيغة docx. تعلم إدراج عنصر تحكم نص عادي وإضافة اسم العنصر النائب.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-03-19
 description: Aprenda a salvar docx como texto simples, converter docx para txt e exportar
   fórmulas para LaTeX. Inclui código C# passo a passo para extrair texto de docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

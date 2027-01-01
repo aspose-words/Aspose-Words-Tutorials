@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: 學習如何在 Python 中使用 Aspose.Words 將 Office 數學公式匯出為 LaTeX。此一步一步的指南將向您展示如何將
   Word 中的方程式匯出為 LaTeX 格式。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

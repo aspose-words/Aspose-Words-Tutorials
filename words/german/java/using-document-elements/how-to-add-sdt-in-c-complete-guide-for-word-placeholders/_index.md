@@ -5,7 +5,6 @@ date: 2026-08-14
 description: Wie man SDT schnell mit Aspose.Words hinzufügt. Erfahren Sie, wie Sie
   einen Word‑Platzhalter erstellen und ein Nur‑Text‑Steuerelement in einer .docx‑Datei
   einfügen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

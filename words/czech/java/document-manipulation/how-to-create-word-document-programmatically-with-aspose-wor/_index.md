@@ -4,7 +4,6 @@ category: general
 date: 2026-09-27
 description: Naučte se, jak programově vytvořit dokument Word, přidat obsahový ovládací
   prvek a uložit dokument jako docx pomocí Aspose.Words v C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

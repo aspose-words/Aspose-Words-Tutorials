@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Utwórz nowy dokument Word z tagiem Structured Document Tag w formacie
   zwykłego tekstu. Dowiedz się, jak w kilka minut utworzyć kontrolkę w Wordzie przy
   użyciu Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

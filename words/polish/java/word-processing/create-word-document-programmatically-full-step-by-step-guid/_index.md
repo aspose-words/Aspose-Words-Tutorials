@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Utwórz dokument Word programowo przy użyciu C#. Dowiedz się, jak stworzyć
   kontrolkę zawartości w Wordzie i zapisać ścieżkę pliku dokumentu w zaledwie kilka
   minut.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

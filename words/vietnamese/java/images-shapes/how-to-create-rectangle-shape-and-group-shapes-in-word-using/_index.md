@@ -4,7 +4,6 @@ category: general
 date: 2026-11-18
 description: Học cách tạo hình chữ nhật trong tài liệu Word bằng C#. Hướng dẫn cũng
   bao gồm cách đặt kích thước hình, đặt vị trí hình và nhóm các hình trong Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Wie man ActiveX‑Steuerelemente hinzufügt und ein Kreisdiagramm in ein
   Word‑Dokument mit Aspose.Words einfügt. Ein Segment herauslösen und das Dokument
   in wenigen Schritten als DOCX speichern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

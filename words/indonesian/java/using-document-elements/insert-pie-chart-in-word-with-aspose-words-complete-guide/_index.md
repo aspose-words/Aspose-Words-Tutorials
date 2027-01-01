@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Masukkan diagram lingkaran ke dalam dokumen Word menggunakan Aspose.Words.
   Pelajari cara menambahkan diagram, memisahkan irisan, dan menampilkan persentase
   dalam beberapa langkah saja.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

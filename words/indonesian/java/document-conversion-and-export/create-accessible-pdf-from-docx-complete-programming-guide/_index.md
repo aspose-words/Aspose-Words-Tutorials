@@ -5,7 +5,6 @@ date: 2026-12-17
 description: Buat PDF yang dapat diakses dari file DOCX dengan cepat. Pelajari cara
   mengonversi docx ke pdf, mengekspor Word ke pdf, dan menyimpan dokumen sebagai pdf
   dengan kepatuhan PDF/UA‑1.
-draft: false
 keywords:
 - create accessible pdf
 - convert docx to pdf

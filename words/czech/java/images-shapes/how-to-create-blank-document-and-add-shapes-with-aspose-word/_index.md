@@ -5,7 +5,6 @@ date: 2026-09-30
 description: Vytvořte prázdný dokument a vložte obdélníkový tvar, elipsu a seskupte
   více tvarů v C# pomocí Aspose.Words. Naučte se, jak vkládat tvary a jak vytvořit
   skupinu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

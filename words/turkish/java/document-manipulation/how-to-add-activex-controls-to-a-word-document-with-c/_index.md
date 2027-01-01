@@ -5,7 +5,6 @@ date: 2026-11-28
 description: C#'de ActiveX denetimlerini eklemeyi öğrenin—ActiveX denetimi ekleyin,
   komut düğmesi ekleyin ve belgeyi DOCX olarak kaydedin. Etkileşimli Word dosyaları
   için adım adım rehber.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

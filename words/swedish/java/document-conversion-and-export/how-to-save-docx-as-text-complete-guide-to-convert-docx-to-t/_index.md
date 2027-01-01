@@ -5,7 +5,6 @@ date: 2026-03-19
 description: Lär dig hur du sparar docx som vanlig text, konverterar docx till txt
   och exporterar matematik till LaTeX. Inkluderar steg‑för‑steg C#‑kod för att extrahera
   text från docx.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

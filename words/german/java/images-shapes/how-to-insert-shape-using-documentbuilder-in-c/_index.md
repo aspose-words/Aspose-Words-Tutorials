@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Form mit DocumentBuilder in C# einfügen, um gruppierte Formen in einer
   DOCX‑Datei zu erstellen. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung von Aspose.Words
   mit vollständigem Code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

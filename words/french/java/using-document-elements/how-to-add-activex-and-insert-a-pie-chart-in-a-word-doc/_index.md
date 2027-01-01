@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Comment ajouter des contrôles ActiveX et insérer un graphique circulaire
   dans un document Word avec Aspose.Words. Exploser une tranche et enregistrer au
   format DOCX en quelques étapes.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

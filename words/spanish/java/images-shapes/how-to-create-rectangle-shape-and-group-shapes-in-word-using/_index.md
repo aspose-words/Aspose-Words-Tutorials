@@ -5,7 +5,6 @@ date: 2026-11-18
 description: Aprende a crear una forma rectangular en un documento de Word con C#.
   La guía también cubre cómo establecer el tamaño de la forma, la posición de la forma
   y agrupar formas en Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

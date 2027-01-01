@@ -5,7 +5,6 @@ date: 2026-10-17
 description: Ismerje meg, hogyan ágyazzunk be képeket markdownban a Word Markdownra
   konvertálása során az Aspose.Words segítségével. Konvertáljon docx-et markdownba,
   és exportálja a Word markdown-t hatékonyan.
-draft: false
 keywords:
 - how to embed images
 - convert docx to markdown

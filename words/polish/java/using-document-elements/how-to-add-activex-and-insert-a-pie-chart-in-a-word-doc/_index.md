@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: Jak dodać kontrolki ActiveX i wstawić wykres kołowy w dokumencie Word
   przy użyciu Aspose.Words. Oddziel kawałek i zapisz jako DOCX w kilku krokach.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

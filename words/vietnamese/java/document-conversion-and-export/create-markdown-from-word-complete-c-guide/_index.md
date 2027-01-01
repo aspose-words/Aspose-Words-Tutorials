@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: Tạo markdown từ Word trong C# nhanh chóng – học cách chuyển docx sang
   markdown, bao gồm cả phương trình, với mã từng bước và các thực tiễn tốt nhất.
-draft: false
 keywords:
 - create markdown from word
 - convert docx to markdown

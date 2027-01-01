@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Scopri come creare un documento Word vuoto e inserire un controllo di
   contenuto di testo semplice (SDT) con un segnaposto usando C#. Include codice passo‑passo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

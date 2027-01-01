@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: सीखें कि समूह आकार वाली docx कैसे बनाएं, ActiveX कमांड बटन डालें, और
   एक पूर्ण C# उदाहरण के साथ Markdown को Word दस्तावेज़ में लोड करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

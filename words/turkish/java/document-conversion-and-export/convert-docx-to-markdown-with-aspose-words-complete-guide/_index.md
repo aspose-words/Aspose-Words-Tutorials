@@ -5,7 +5,6 @@ date: 2026-12-11
 description: docx'i hızlı bir şekilde markdown'a dönüştürün. Word'ü markdown olarak
   kaydetmeyi, denklemleri LaTeX'e aktarmayı ve Aspose.Words ile biçimlendirmeyi korumayı
   öğrenin.
-draft: false
 keywords:
 - convert docx to markdown
 - save word as markdown

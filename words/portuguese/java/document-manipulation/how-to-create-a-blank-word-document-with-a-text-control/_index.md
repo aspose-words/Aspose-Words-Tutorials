@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Aprenda a criar um documento Word em branco, adicionar um controle de
   texto simples, definir texto de espaço reservado e salvar o arquivo docx usando
   o Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

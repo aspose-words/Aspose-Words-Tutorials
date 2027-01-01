@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: Skapa ett nytt Word‑dokument med en ren‑text Structured Document Tag.
   Lär dig hur du skapar en kontroll i Word med Aspose.Words på några minuter.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

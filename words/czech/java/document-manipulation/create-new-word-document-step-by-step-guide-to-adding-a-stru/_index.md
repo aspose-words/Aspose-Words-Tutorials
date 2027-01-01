@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: Vytvořte nový dokument Word s prostým textovým Structured Document Tag.
   Naučte se, jak během několika minut vytvořit ovládací prvek ve Wordu pomocí Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

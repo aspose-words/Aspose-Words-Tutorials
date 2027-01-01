@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Créer un document Word vierge avec Aspose.Words pour Java – apprendre
   à définir du texte de substitution, ajouter un contrôle de texte brut et enregistrer
   le document au format docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

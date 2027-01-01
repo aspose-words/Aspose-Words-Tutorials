@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Leer hoe u de verborgen‑eigenschap van een vorm instelt in Aspose.Words
   voor C#. Deze gids toont het invoegen van een afbeelding en het verbergen van de
   vorm zodat deze nooit verschijnt in de UI of bij afdrukoutput.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

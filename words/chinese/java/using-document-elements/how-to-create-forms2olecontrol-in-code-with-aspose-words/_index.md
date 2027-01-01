@@ -4,7 +4,6 @@ category: general
 date: 2026-09-11
 description: 学习如何使用 Aspose.Words DocumentBuilder 在代码中创建 forms2olecontrol。本分步指南涵盖 ActiveX
   命令按钮的插入、setOleClassName 的使用以及尺寸设置。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

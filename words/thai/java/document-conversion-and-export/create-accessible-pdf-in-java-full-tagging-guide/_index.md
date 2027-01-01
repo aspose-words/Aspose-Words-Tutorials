@@ -4,7 +4,6 @@ category: general
 date: 2026-05-26
 description: สร้าง PDF ที่เข้าถึงได้ใน Java ด้วยโค้ดทีละขั้นตอน เรียนรู้วิธีการใส่แท็ก
   PDF เพื่อการเข้าถึงและเปิดใช้งานการแท็ก PDF ด้วย PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

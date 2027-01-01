@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Maak een leeg Word‑document met een verborgen ellips met C#. Leer hoe
   je een vorm in Word verbergt en hoe je via code een verborgen vorm genereert.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-01
 description: Загружайте изображения в облако при конвертации документа Word в markdown.
   Узнайте, как извлекать изображения из docx и сохранять их в Azure Blob storage.
-draft: false
 keywords:
 - upload images to cloud
 - convert word to markdown

@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Dowiedz się, jak ustawić właściwość ukrycia kształtu w Aspose.Words dla
   C#. Ten przewodnik pokazuje, jak wstawić obraz i ukryć kształt, aby nigdy nie pojawił
   się w interfejsie użytkownika ani w wydruku.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

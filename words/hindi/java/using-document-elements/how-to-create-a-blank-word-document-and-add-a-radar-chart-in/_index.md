@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: एक खाली Word दस्तावेज़ बनाएं और DocumentBuilder का उपयोग करके Word फ़ाइल
   में रडार चार्ट कैसे डालें, यह सीखें – चरण‑दर‑चरण गाइड।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

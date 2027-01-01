@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Helyezzen be téglalap alakzatot egy Word-dokumentumba C#-val. Tanulja
   meg, hogyan csoportosíthatók az alakzatok Wordben, hogyan menthető a dokumentum
   docx formátumban, és hogyan használható a DocumentBuilder fejlett elrendezésekhez.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

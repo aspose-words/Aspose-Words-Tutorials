@@ -4,7 +4,6 @@ category: general
 date: 2026-09-11
 description: Learn how to hide shape in Word using C#. This guide also shows how to
   insert rectangle shape and insert shape into Word document with Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

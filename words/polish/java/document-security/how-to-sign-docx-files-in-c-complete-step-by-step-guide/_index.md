@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Jak szybko podpisać plik docx przy użyciu C#. Dowiedz się, jak cyfrowo
   podpisać dokument Word przy użyciu certyfikatu, zastosować podpis i użyć pliku pfx
   w solidnym przykładzie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

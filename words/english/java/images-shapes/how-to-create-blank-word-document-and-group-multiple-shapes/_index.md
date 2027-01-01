@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Create a blank Word document in C# and learn how to insert a group shape,
   then add a rectangle shape to the group. This guide covers group multiple shapes
   step‑by‑step.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

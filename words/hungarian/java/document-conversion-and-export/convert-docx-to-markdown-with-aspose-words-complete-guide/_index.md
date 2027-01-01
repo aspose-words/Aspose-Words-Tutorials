@@ -5,7 +5,6 @@ date: 2026-12-11
 description: Konvertálja gyorsan a docx-et markdownra. Ismerje meg, hogyan menthet
   Word dokumentumot markdown formátumban, exportálhatja az egyenleteket LaTeX-be,
   és őrizheti meg a formázást az Aspose.Words segítségével.
-draft: false
 keywords:
 - convert docx to markdown
 - save word as markdown

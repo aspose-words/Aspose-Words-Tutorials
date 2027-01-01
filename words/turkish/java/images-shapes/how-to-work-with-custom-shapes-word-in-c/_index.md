@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: C#'ta Word'te özel şekilleri kullanarak dikdörtgen şekli eklemeyi, birden
   fazla şekli gruplamayı ve bir Word belgesinde şekli gizlemeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

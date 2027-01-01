@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: जावा का उपयोग करके वर्ड में पाई चार्ट बनाना, डेटा सीरीज़ जोड़ना और चार्ट
   को PNG के रूप में सहेजना सीखें। तेज़ परिणामों के लिए चरण‑दर‑चरण गाइड का पालन करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

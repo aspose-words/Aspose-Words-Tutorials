@@ -5,7 +5,6 @@ date: 2026-05-26
 description: Créer un PDF accessible en Java avec du code étape par étape. Apprenez
   comment baliser un PDF pour l’accessibilité et activer le balisage PDF à l’aide
   de PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

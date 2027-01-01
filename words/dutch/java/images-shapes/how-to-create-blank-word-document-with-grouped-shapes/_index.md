@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: Leer hoe je een leeg Word‑document maakt, een rechthoekvorm invoegt en
   meerdere vormen groepeert met C#. Volg deze stapsgewijze handleiding.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-03-25
 description: Konversi Word ke PDF dan hasilkan PDF yang dapat diakses (PDF/UA‑2) menggunakan
   Aspose.Words. Pelajari cara mengekspor Word ke PDF dengan kepatuhan di C#.
-draft: false
 keywords:
 - convert word to pdf
 - generate accessible pdf

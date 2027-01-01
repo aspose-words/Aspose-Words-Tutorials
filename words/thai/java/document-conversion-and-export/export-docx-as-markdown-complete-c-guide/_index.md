@@ -4,7 +4,6 @@ category: general
 date: 2026-03-25
 description: ส่งออก DOCX เป็น markdown ใน C# ด้วยโค้ดแบบทีละขั้นตอน เรียนรู้วิธีแปลง
   Word เป็น markdown รักษาวรรคเปล่าไว้ และบันทึกเอกสารเป็น markdown.
-draft: false
 keywords:
 - export docx as markdown
 - convert word to markdown

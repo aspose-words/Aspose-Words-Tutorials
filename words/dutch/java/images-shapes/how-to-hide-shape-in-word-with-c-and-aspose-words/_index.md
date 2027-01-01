@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Leer hoe je een vorm in Word kunt verbergen met C#. Deze gids laat ook
   zien hoe je een rechthoekvorm invoegt en een vorm in een Word‑document plaatst met
   Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

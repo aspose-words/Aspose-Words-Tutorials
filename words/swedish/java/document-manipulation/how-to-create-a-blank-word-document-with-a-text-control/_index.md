@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Lär dig hur du skapar ett tomt Word‑dokument, lägger till en enkel textkontroll,
   anger platshållartext och sparar docx‑filen med Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

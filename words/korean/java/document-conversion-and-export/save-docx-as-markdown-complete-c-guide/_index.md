@@ -4,7 +4,6 @@ category: general
 date: 2026-04-28
 description: Aspose.Words를 사용해 docx를 빠르게 markdown으로 저장하세요. 몇 줄의 코드만으로 docx를 markdown으로
   변환하고 워드 수식을 LaTeX로 내보내는 방법을 배워보세요.
-draft: false
 keywords:
 - save docx as markdown
 - convert docx to markdown

@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Узнайте, как скрыть фигуру в Word с помощью C#. В этом руководстве также
   показано, как вставить прямоугольную фигуру и как добавить её в документ Word с
   помощью Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

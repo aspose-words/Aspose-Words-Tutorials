@@ -5,7 +5,6 @@ date: 2026-12-28
 description: Pelajari cara menyimpan dokumen Word .NET dengan membuat bentuk persegi
   panjang, menambahkan efek bayangan, dan mengekspor file menggunakan Aspose.Words
   untuk C#. Ikuti panduan langkah demi langkah.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

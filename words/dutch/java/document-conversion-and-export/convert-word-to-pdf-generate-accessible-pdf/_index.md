@@ -4,7 +4,6 @@ category: general
 date: 2026-03-25
 description: Converteer Word naar PDF en genereer een toegankelijke PDF (PDF/UA‑2)
   met Aspose.Words. Leer hoe je Word naar PDF exporteert met naleving in C#.
-draft: false
 keywords:
 - convert word to pdf
 - generate accessible pdf

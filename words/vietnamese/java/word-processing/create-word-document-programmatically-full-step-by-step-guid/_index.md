@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Tạo tài liệu Word bằng cách lập trình với C#. Tìm hiểu cách tạo điều
   khiển nội dung trong Word và lưu đường dẫn tệp tài liệu chỉ trong vài phút.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

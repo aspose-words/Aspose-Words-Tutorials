@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: Insert rectangle shape in a Word document with C#. Learn how to group
   shapes in Word, save document as docx, and use DocumentBuilder for advanced layouts.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

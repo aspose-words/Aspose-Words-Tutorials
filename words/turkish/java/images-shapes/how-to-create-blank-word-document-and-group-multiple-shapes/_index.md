@@ -5,7 +5,6 @@ date: 2026-10-26
 description: C#'ta boş bir Word belgesi oluşturun ve bir grup şekil eklemeyi öğrenin,
   ardından gruba bir dikdörtgen şekli ekleyin. Bu rehber, birden fazla şekli gruplamayı
   adım adım ele alır.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

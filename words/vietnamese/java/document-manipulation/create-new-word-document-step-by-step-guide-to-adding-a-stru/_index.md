@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: Tạo tài liệu Word mới với Thẻ tài liệu có cấu trúc dạng văn bản thuần.
   Tìm hiểu cách tạo điều khiển trong Word bằng Aspose.Words trong vài phút.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

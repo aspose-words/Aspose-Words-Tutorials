@@ -4,7 +4,6 @@ category: general
 date: 2026-08-07
 description: Aspose.Words for Java を使用して空白の Word 文書を作成 – プレースホルダー テキストの設定方法、プレーンテキスト
   コントロールの追加方法、そして文書を docx として保存する方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

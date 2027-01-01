@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Atur teks placeholder dalam kontrol konten Word dengan C#. Pelajari cara
   membuat tag khusus, menyisipkan kontrol teks biasa, dan menambahkan placeholder
   ke tag menggunakan Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-11
 description: C# का उपयोग करके Word में आकृति को छिपाना सीखें। यह गाइड यह भी दिखाता
   है कि कैसे आयताकार आकृति डालें और Aspose.Words के साथ Word दस्तावेज़ में आकृति डालें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

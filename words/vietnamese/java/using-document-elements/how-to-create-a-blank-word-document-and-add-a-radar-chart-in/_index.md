@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Tạo tài liệu Word trống và học cách chèn biểu đồ radar vào tệp Word bằng
   DocumentBuilder – hướng dẫn từng bước.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

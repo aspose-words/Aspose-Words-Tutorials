@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: إنشاء مستند Word فارغ في C# وتعلم كيفية إدراج مجموعة أشكال، ثم إضافة
   شكل مستطيل إلى المجموعة. يغطي هذا الدليل تجميع أشكال متعددة خطوة بخطوة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

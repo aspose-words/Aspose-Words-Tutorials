@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Узнайте, как вставлять эллипс и как добавлять прямоугольную форму в Word
   с помощью Aspose.Words. Включает перемещение курсора к форме и создание групповой
   формы.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

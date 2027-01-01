@@ -5,7 +5,6 @@ date: 2026-05-26
 description: Java'da adım adım kodla erişilebilir PDF oluşturun. PDF'yi erişilebilirlik
   için nasıl etiketleyeceğinizi öğrenin ve PdfSaveOptions kullanarak PDF etiketlemeyi
   etkinleştirin.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

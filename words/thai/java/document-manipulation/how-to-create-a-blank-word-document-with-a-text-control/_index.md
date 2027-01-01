@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: เรียนรู้วิธีสร้างเอกสาร Word ว่าง, เพิ่มคอนโทรลข้อความธรรมดา, ตั้งค่าข้อความตัวอย่าง,
   และบันทึกไฟล์ docx ด้วย Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

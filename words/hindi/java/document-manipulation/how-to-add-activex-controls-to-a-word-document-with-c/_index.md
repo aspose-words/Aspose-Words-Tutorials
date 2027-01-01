@@ -5,7 +5,6 @@ date: 2026-11-28
 description: C# में ActiveX नियंत्रण कैसे जोड़ें सीखें—ActiveX नियंत्रण डालें, कमांड
   बटन जोड़ें, और दस्तावेज़ को DOCX के रूप में सहेजें। इंटरैक्टिव Word फ़ाइलों के लिए
   चरण‑दर‑चरण गाइड।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

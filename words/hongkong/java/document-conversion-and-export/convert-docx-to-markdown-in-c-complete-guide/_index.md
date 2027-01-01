@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-12-11
 description: 在 C# 中快速將 docx 轉換為 markdown，了解如何從 docx 匯出圖片以及在將 Word 儲存為 markdown 時變更圖片路徑。
-draft: false
 keywords:
 - docx to markdown c#
 - how to export images

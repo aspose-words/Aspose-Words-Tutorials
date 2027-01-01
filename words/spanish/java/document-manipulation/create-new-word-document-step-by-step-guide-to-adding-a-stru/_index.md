@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: Crea un nuevo documento de Word con una etiqueta de documento estructurado
   de texto plano. Aprende cómo crear un control en Word usando Aspose.Words en minutos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

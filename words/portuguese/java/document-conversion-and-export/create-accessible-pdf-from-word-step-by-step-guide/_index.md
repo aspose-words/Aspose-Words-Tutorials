@@ -4,7 +4,6 @@ category: general
 date: 2026-12-17
 description: Criar PDF acessível a partir de um arquivo DOCX – converter Word para
   PDF, salvar DOCX como PDF, exportar DOCX para PDF e aprender como tornar o PDF acessível.
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

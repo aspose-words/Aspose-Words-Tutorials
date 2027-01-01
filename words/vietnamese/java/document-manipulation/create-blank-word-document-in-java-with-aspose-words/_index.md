@@ -4,7 +4,6 @@ category: general
 date: 2026-08-07
 description: Tạo tài liệu Word trống bằng Aspose.Words cho Java – học cách đặt văn
   bản chỗ giữ chỗ, thêm điều khiển văn bản thuần và lưu tài liệu dưới dạng docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

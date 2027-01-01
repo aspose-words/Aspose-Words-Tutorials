@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Lär dig hur du skapar en gruppform i docx, infogar en ActiveX‑kommandoknapp
   och laddar Markdown i ett Word‑dokument med ett komplett C#‑exempel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

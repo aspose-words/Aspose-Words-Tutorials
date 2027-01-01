@@ -5,7 +5,6 @@ date: 2026-12-20
 description: Hogyan készítsünk kördiagramot Wordben Java használatával. Kövesse ezt
   a lépésről‑lépésre útmutatót a kördiagram beszúrásához és formázásához az Aspose.Words
   segítségével, beleértve a szelet kibontását.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

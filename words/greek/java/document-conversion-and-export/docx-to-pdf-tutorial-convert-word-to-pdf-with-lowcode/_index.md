@@ -5,7 +5,6 @@ date: 2026-03-04
 description: 'Μάθημα docx σε pdf: μετατρέψτε γρήγορα ένα έγγραφο Word σε PDF χρησιμοποιώντας
   το JavaScript API της LowCode. Μάθετε πώς να εξάγετε docx ως pdf σε μόλις τρεις
   γραμμές.'
-draft: false
 keywords:
 - docx to pdf tutorial
 - convert word to pdf

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: Skapa ett tomt Word‑dokument och infoga en kommandoknapp med Aspose.Words.
   Lär dig att ställa in knappens storlek och lägga till en klickbar knapp i C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

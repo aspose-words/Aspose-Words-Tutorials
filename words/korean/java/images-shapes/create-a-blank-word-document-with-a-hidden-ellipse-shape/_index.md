@@ -4,7 +4,6 @@ category: general
 date: 2026-09-18
 description: Aspose.Words를 사용하여 빈 Word 문서를 만들고 타원 모양을 숨깁니다. Word에서 모양을 숨기는 방법, 타원을
   삽입하는 방법, 그리고 숨겨진 모양을 빠르게 만드는 방법을 배우세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

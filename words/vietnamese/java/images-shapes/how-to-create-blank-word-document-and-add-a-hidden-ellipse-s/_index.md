@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Tạo tài liệu Word trống có một hình ellipse ẩn bằng C#. Tìm hiểu cách
   ẩn hình trong Word và tạo hình ẩn một cách lập trình.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

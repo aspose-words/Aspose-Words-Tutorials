@@ -4,7 +4,6 @@ category: general
 date: 2026-03-25
 description: C#에서 PDF 문서를 만들고, 사각형 도형을 추가하고, 채우기 색상을 설정하며, 도형 크기를 조정하고, 투명도를 설정하는
   방법을 몇 단계만에 배워보세요.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

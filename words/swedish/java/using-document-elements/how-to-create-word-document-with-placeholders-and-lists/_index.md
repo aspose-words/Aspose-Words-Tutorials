@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Lär dig hur du skapar ett Word‑dokument i C# med Aspose.Words, sätter
   platshållartext, lägger till listobjekt och använder SDT‑kontroller för avancerad
   Word‑automation.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

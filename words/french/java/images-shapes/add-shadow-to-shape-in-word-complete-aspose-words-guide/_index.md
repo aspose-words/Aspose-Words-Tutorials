@@ -5,7 +5,6 @@ date: 2026-02-18
 description: Ajoutez une ombre à une forme dans Word avec Aspose.Words. Apprenez à
   modifier la couleur de l'ombre dans Word, à définir les décalages, le flou et l'opacité
   en quelques lignes seulement.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

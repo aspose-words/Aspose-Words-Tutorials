@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Odzyskaj uszkodzone pliki DOCX w Pythonie przy użyciu Aspose.Words. Dowiedz
   się, jak bezpiecznie otworzyć uszkodzony plik DOCX i przywrócić jego zawartość przy
   minimalnym kodzie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

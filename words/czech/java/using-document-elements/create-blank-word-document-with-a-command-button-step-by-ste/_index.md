@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: Vytvořte prázdný dokument Word a vložte příkazové tlačítko pomocí Aspose.Words.
   Naučte se nastavit velikost tlačítka a přidat klikatelné tlačítko v C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

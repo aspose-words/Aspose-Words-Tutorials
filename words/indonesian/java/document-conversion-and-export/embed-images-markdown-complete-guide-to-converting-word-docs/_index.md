@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Pelajari cara menyisipkan gambar markdown saat mengonversi Word ke Markdown
   dengan Aspose.Words. Konversi docx ke markdown dan ekspor markdown Word secara efisien.
-draft: false
 keywords:
 - how to embed images
 - convert docx to markdown

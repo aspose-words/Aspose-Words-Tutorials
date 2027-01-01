@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Fügen Sie eine Befehls-Schaltfläche mit ActiveX in ein Dokument ein.
   Erfahren Sie, wie Sie eine interaktive Schaltfläche hinzufügen, den Schaltflächentext
   festlegen und ein ActiveX-Steuerelement in wenigen Schritten einbinden.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

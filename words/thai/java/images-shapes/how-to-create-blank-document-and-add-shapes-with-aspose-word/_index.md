@@ -4,7 +4,6 @@ category: general
 date: 2026-09-30
 description: สร้างเอกสารเปล่าและแทรกรูปสี่เหลี่ยม, รูปวงรี, และจัดกลุ่มหลายรูปใน C#
   โดยใช้ Aspose.Words. เรียนรู้วิธีแทรกรูปและวิธีสร้างกลุ่ม.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-11-18
 description: Erfahren Sie, wie Sie mit C# ein Rechteck in einem Word‑Dokument erstellen.
   Der Leitfaden behandelt außerdem das Festlegen der Formgröße, das Festlegen der
   Position der Form und das Gruppieren von Formen in Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

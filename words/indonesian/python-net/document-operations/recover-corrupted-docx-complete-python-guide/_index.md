@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Pulihkan file DOCX yang rusak di Python menggunakan Aspose.Words. Pelajari
   cara membuka DOCX yang rusak dengan aman dan mengembalikan kontennya dengan kode
   minimal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

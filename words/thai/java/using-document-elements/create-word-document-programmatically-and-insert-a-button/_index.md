@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: สร้างเอกสาร Word อย่างอัตโนมัติและเรียนรู้วิธีใช้ปุ่มบันทึกเอกสาร Word,
   แทรกปุ่มคำสั่ง Word, และตั้งค่าคำบรรยายของปุ่มคำสั่งโดยใช้ DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

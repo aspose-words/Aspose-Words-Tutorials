@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Criar documento Word programaticamente e aprender como salvar o botão
   de documento Word, inserir botão de comando Word e definir a legenda do botão de
   comando usando DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

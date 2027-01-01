@@ -5,7 +5,6 @@ date: 2026-12-28
 description: Μάθετε πώς να αποθηκεύσετε έγγραφο Word .NET δημιουργώντας ένα rectangle
   shape, προσθέτοντας ένα shadow effect και εξάγοντας το αρχείο χρησιμοποιώντας Aspose.Words
   για C#. Ακολουθήστε τον step‑by‑step guide.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

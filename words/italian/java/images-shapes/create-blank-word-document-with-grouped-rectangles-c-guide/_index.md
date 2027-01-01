@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: Crea un documento Word vuoto e aggiungi una forma rettangolare in C#.
   Scopri come inserire forme e raggruppare forme in Word usando Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

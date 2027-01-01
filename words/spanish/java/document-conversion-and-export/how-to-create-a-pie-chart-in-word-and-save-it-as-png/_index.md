@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Aprende a crear un gráfico circular en Word, agregar series de datos
   y guardar el gráfico como PNG usando Java. Sigue la guía paso a paso para obtener
   resultados rápidos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

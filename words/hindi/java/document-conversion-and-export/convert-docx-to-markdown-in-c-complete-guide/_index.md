@@ -4,7 +4,6 @@ category: general
 date: 2026-12-11
 description: C# में docx को markdown में तेज़ी से बदलें, जानें कि docx से छवियों को
   कैसे निर्यात करें और Word को markdown के रूप में सहेजते समय छवि पथ को कैसे बदलें।
-draft: false
 keywords:
 - docx to markdown c#
 - how to export images

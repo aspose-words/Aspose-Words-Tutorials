@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Samenvatten van een Word‑document met OpenAI in C#. Leer hoe je een groot
   document laadt, een samenvatting genereert en het samenvattingsbestand automatisch
   schrijft.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

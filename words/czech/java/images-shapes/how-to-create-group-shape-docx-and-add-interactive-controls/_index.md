@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Naučte se, jak vytvořit skupinový tvar v docx, vložit ActiveX příkazové
   tlačítko a načíst Markdown do dokumentu Word s kompletním příkladem v C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

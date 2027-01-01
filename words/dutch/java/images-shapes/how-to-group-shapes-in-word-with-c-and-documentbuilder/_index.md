@@ -5,7 +5,6 @@ date: 2026-10-04
 description: Leer hoe je vormen groepeert in Word met C#. Deze gids laat zien hoe
   je een rechthoekvorm invoegt, meerdere vormen groepeert en een leeg Word‑bestand
   via code maakt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

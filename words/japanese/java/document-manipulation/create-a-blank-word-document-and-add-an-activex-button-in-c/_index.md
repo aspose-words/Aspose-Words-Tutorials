@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-23
 description: C#で空白のWord文書を作成し、Aspose.Wordsを使用してボタンを含むActiveXコントロールの挿入方法を学ぶ。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

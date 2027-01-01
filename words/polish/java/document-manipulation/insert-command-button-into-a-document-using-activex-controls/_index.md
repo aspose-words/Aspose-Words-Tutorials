@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Wstaw przycisk polecenia do dokumentu za pomocą ActiveX. Dowiedz się,
   jak dodać interaktywny przycisk, ustawić tekst przycisku i dodać kontrolkę ActiveX
   w kilku krokach.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

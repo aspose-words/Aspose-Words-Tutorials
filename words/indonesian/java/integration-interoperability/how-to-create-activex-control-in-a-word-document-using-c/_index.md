@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Pelajari cara membuat kontrol ActiveX, mengatur ukuran tombol, dan menambahkan
   tombol ke Word dengan contoh lengkap C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

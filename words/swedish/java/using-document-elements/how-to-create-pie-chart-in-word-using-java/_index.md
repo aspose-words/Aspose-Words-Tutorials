@@ -4,7 +4,6 @@ category: general
 date: 2026-12-20
 description: Hur man skapar ett cirkeldiagram i Word med Java. Följ den här steg‑för‑steg‑guiden
   för att infoga och formatera ett cirkeldiagram med Aspose.Words, inklusive sektionsexplosion.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

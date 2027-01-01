@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Aspose.Words を使用して、空白の Word ドキュメントを作成し、プレーンテキスト コントロールを追加し、プレースホルダー テキストを設定し、docx
   ファイルを保存する方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

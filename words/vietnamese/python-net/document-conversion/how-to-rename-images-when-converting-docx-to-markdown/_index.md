@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: Cách đổi tên hình ảnh khi chuyển DOCX sang markdown. Tìm hiểu cách thay
   đổi tên hình ảnh và lưu Word dưới dạng markdown với tên tệp hình ảnh tùy chỉnh.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown

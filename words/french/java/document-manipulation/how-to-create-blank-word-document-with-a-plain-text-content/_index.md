@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Apprenez à créer un document Word vierge et à insérer un contrôle de
   contenu texte brut (SDT) avec un espace réservé en utilisant C#. Inclut du code
   étape par étape.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

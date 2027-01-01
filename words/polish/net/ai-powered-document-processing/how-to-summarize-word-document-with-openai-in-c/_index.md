@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: Podsumuj dokument Word przy użyciu OpenAI w C#. Dowiedz się, jak wczytać
   duży dokument, wygenerować podsumowanie i automatycznie zapisać plik z podsumowaniem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

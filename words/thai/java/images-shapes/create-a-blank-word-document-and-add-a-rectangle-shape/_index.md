@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: สร้างเอกสาร Word เปล่า, เพิ่มรูปสี่เหลี่ยมผืนผ้า, และซ่อนรูปนั้นใน Word
   โดยใช้ Aspose.Words. โค้ดขั้นตอนต่อขั้นตอนสำหรับนักพัฒนา .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

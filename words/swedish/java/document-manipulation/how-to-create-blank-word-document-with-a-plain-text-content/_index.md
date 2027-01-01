@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Lär dig hur du skapar ett tomt Word‑dokument och infogar en vanlig textinnehållskontroll
   (SDT) med en platshållare med C#. Inkluderar steg‑för‑steg‑kod.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

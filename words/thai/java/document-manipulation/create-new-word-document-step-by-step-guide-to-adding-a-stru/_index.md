@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: สร้างเอกสาร Word ใหม่พร้อม Structured Document Tag แบบข้อความธรรมดา เรียนรู้วิธีสร้างคอนโทรลใน
   Word ด้วย Aspose.Words ภายในไม่กี่นาที
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

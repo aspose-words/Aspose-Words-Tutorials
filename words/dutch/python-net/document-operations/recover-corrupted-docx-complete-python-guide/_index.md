@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: Herstel corrupte DOCX‑bestanden in Python met Aspose.Words. Leer hoe
   je corrupte DOCX veilig kunt openen en de inhoud kunt herstellen met minimale code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

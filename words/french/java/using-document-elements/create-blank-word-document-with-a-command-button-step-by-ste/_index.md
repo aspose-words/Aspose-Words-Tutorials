@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Créer un document Word vierge et insérer un bouton de commande à l'aide
   d'Aspose.Words. Apprenez à définir la taille du bouton et à ajouter un bouton cliquable
   en C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

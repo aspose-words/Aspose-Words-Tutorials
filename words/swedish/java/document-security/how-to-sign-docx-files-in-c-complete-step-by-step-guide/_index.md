@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Hur man signerar docx snabbt med C#. Lär dig att digitalt signera Word‑dokument
   med ett certifikat, applicera signatur och använda pfx i ett robust exempel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

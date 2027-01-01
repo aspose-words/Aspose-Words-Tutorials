@@ -5,7 +5,6 @@ date: 2026-06-27
 description: Aspose.Words kullanarak C#’ta Word belgesini erişilebilir PDF’ye dönüştürün.
   PDF/UA uyumluluğu, C# PDF dönüşümü ve belge erişilebilirliği en iyi uygulamalarını
   öğrenin.
-draft: false
 keywords:
 - convert word to accessible pdf
 - Aspose.Words PDF/UA

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Lär dig hur du skapar en ActiveX‑kontroll, ställer in knappens storlek
   och lägger till knappen i Word med ett komplett C#‑exempel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: إنشاء مستند Word جديد مع علامة مستند منسق نصية عادية. تعلّم كيفية إنشاء
   عنصر تحكم في Word باستخدام Aspose.Words في دقائق.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

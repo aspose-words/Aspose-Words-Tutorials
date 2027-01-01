@@ -5,7 +5,6 @@ date: 2026-11-28
 description: C# में DocumentBuilder का उपयोग करके DOCX फ़ाइल में समूहित आकार बनाने
   के लिए आकार सम्मिलित करें। पूर्ण कोड के साथ इस चरण‑दर‑चरण Aspose.Words गाइड का पालन
   करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

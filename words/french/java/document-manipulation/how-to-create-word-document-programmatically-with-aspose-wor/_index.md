@@ -5,7 +5,6 @@ date: 2026-09-27
 description: Apprenez à créer un document Word de manière programmatique, ajouter
   un contrôle de contenu et enregistrer le document au format docx en utilisant Aspose.Words
   en C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

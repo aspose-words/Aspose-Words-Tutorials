@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Sözleşme dosyaları için bir Word belgesini dijital imza ile nasıl imzalayacağınızı
   öğrenin. Bu kılavuz, bir PFX dosyasından x509 sertifikası yüklemeyi ve imzayı oluşturmayı
   kapsar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

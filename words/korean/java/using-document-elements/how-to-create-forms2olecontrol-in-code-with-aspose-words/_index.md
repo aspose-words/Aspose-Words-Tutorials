@@ -4,7 +4,6 @@ category: general
 date: 2026-09-11
 description: Aspose.Words DocumentBuilder를 사용하여 코드에서 forms2olecontrol을 만드는 방법을 배웁니다.
   이 단계별 가이드는 ActiveX 명령 버튼 삽입, setOleClassName 사용 및 크기 조정을 다룹니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

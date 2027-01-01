@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Pelajari cara mengekspor Office Math ke LaTeX dalam Python dengan Aspose.Words.
   Panduan langkah demi langkah ini menunjukkan cara mengekspor persamaan dari Word
   ke format LaTeX.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

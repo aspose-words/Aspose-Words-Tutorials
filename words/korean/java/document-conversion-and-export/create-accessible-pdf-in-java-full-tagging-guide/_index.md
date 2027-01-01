@@ -4,7 +4,6 @@ category: general
 date: 2026-05-26
 description: Java에서 단계별 코드로 접근성 PDF 만들기. 접근성을 위해 PDF에 태그를 추가하는 방법과 PdfSaveOptions를
   사용하여 PDF 태깅을 활성화하는 방법을 배웁니다.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

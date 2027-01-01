@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Leer hoe je een Word‑document maakt in C# met Aspose.Words, placeholder‑tekst
   instelt, lijstitems toevoegt en SDT‑besturingselementen gebruikt voor geavanceerde
   Word‑automatisering.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

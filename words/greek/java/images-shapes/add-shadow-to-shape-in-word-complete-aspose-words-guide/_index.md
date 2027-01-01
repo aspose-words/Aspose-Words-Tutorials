@@ -5,7 +5,6 @@ date: 2026-02-18
 description: Προσθέστε σκιά σε σχήμα στο Word χρησιμοποιώντας το Aspose.Words. Μάθετε
   πώς να αλλάζετε το χρώμα της σκιάς στο Word, να ορίζετε τις μετατοπίσεις, τη θολότητα
   και τη διαφάνεια με λίγες μόνο γραμμές.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

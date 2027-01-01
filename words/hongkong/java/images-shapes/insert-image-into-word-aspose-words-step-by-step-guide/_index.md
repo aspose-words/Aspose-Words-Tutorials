@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-26
 description: 使用 Aspose.Words 將圖片插入 Word，並學習如何在文件中隱藏圖片。完整的 Java 範例與逐步說明。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

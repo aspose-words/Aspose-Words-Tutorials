@@ -5,7 +5,6 @@ date: 2026-06-27
 description: Μετατρέψτε το docx σε markdown χρησιμοποιώντας Python. Μάθετε πώς να
   εξάγετε εικόνες από το Word και να αποθηκεύσετε την έξοδο markdown με μια προσαρμοσμένη
   κλήση επιστροφής.
-draft: false
 keywords:
 - convert docx to markdown
 - extract images from word

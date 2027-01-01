@@ -5,7 +5,6 @@ date: 2026-05-26
 description: Erstellen Sie ein barrierefreies PDF in Java mit Schritt‑für‑Schritt‑Code.
   Erfahren Sie, wie Sie PDFs für Barrierefreiheit taggen und das PDF‑Tagging mit PdfSaveOptions
   aktivieren.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

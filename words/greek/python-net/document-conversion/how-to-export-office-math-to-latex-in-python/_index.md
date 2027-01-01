@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Μάθετε πώς να εξάγετε μαθηματικά του Office σε LaTeX με τη Python και
   το Aspose.Words. Αυτός ο οδηγός βήμα‑βήμα σας δείχνει πώς να εξάγετε εξισώσεις από
   το Word σε μορφή LaTeX.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

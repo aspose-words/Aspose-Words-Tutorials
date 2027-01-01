@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-08
 description: 学习如何使用 C# 创建空白 Word 文档、插入矩形形状并对多个形状进行分组。请按照本分步指南操作。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

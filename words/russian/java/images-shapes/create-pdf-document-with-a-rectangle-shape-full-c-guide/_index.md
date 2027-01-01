@@ -5,7 +5,6 @@ date: 2026-03-25
 description: Создайте PDF‑документ на C# и узнайте, как добавить прямоугольник, установить
   цвет заливки, настроить размер формы и задать её прозрачность всего за несколько
   шагов.
-draft: false
 keywords:
 - create pdf document
 - set shape transparency

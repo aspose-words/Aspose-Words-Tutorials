@@ -4,7 +4,6 @@ category: general
 date: 2026-09-18
 description: สร้างเอกสาร Word ว่างโดยใช้ C# แล้วตั้งค่าข้อความตัวแทน จากนั้นบันทึกเอกสารเป็นไฟล์
   docx เรียนรู้การแทรกคอนโทรลข้อความธรรมดาและเพิ่มชื่อตัวแทน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

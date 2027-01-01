@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Εισάγετε διάγραμμα πίτας σε έγγραφο Word χρησιμοποιώντας το Aspose.Words.
   Μάθετε πώς να προσθέσετε διάγραμμα, να εκτοξεύσετε το τμήμα και να εμφανίσετε τα
   ποσοστά σε λίγα μόνο βήματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

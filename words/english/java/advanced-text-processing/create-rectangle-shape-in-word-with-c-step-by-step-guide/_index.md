@@ -5,7 +5,6 @@ date: 2026-12-28
 description: Learn how to save Word document .NET by creating a rectangle shape, adding
   a shadow effect, and exporting the file using Aspose.Words for C#. Follow the step‑by‑step
   guide.
-draft: false
 images:
 - /java/advanced-text-processing/create-rectangle-shape-in-word-with-c-step-by-step-guide/og-image.png
 keywords:

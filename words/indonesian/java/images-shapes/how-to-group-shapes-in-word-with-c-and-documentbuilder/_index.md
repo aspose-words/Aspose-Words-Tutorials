@@ -5,7 +5,6 @@ date: 2026-10-04
 description: Pelajari cara mengelompokkan bentuk di Word menggunakan C#. Panduan ini
   menunjukkan cara menyisipkan bentuk persegi panjang, mengelompokkan beberapa bentuk,
   dan membuat file Word kosong secara programatis.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

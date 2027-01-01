@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: C# ile programlı olarak Word belgesi oluşturun. İçerik denetimi oluşturmayı
   ve belge dosya yolunu sadece birkaç dakikada kaydetmeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

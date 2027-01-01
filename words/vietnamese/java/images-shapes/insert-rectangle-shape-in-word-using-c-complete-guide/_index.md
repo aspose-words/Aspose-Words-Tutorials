@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Chèn hình chữ nhật vào tài liệu Word bằng C#. Tìm hiểu cách nhóm các
   hình trong Word, lưu tài liệu dưới dạng docx và sử dụng DocumentBuilder cho các
   bố cục nâng cao.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

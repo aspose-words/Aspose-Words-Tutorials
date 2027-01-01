@@ -5,7 +5,6 @@ date: 2026-03-25
 description: C# में चरण‑दर‑चरण कोड के साथ DOCX को मार्कडाउन में निर्यात करें। जानें
   कि Word को मार्कडाउन में कैसे बदलें, खाली पैराग्राफ को कैसे संरक्षित रखें, और दस्तावेज़
   को मार्कडाउन के रूप में कैसे सहेजें।
-draft: false
 keywords:
 - export docx as markdown
 - convert word to markdown

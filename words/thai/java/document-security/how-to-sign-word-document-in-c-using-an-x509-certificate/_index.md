@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: เรียนรู้วิธีลงนามเอกสาร Word ด้วยลายเซ็นดิจิทัลสำหรับไฟล์สัญญา คู่มือนี้ครอบคลุมการโหลดใบรับรอง
   x509 จากไฟล์ PFX และการสร้างลายเซ็น.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-30
 description: วิธีเปลี่ยนชื่อรูปภาพขณะแปลงไฟล์ DOCX เป็น markdown เรียนรู้การเปลี่ยนชื่อรูปภาพและบันทึกไฟล์
   Word เป็น markdown พร้อมชื่อไฟล์รูปภาพที่กำหนดเอง
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown

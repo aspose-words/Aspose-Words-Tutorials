@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: تلخيص مستند Word باستخدام OpenAI في C#. تعلم كيفية تحميل مستند كبير،
   إنشاء ملخص، وكتابة ملف الملخص تلقائيًا.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

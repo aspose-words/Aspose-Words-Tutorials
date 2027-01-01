@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Вставьте прямоугольную форму в документ Word с помощью C#. Узнайте, как
   группировать формы в Word, сохранять документ в формате docx и использовать DocumentBuilder
   для сложных макетов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

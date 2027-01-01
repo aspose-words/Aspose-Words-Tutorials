@@ -4,7 +4,6 @@ category: general
 date: 2026-02-18
 description: เพิ่มเงาให้กับรูปทรงใน Word ด้วย Aspose.Words. เรียนรู้วิธีเปลี่ยนสีเงาใน
   Word, ตั้งค่าการเยื้อง, ความเบลอและความทึบแค่ไม่กี่บรรทัด.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

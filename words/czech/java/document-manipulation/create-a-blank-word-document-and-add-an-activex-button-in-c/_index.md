@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Vytvořte prázdný dokument Word pomocí C# a naučte se, jak vložit ActiveX
   ovládací prvky, včetně tlačítka, pomocí Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

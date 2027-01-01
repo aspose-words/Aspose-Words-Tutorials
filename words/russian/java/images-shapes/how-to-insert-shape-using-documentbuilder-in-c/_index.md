@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Вставка фигуры с помощью DocumentBuilder в C# для создания сгруппированных
   фигур в файле DOCX. Следуйте этому пошаговому руководству Aspose.Words с полным
   кодом.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

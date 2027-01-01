@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Scopri come creare un documento docx con forma di gruppo, inserire un
   pulsante di comando ActiveX e caricare Markdown in un documento Word con un esempio
   completo in C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

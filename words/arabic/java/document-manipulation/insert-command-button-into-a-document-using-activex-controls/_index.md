@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: إدراج زر أمر في مستند باستخدام ActiveX. تعلّم كيفية إضافة زر تفاعلي،
   تعيين نص الزر، وإضافة عنصر تحكم ActiveX في بضع خطوات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

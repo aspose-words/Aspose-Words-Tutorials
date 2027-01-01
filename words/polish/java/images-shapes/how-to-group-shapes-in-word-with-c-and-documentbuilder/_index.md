@@ -5,7 +5,6 @@ date: 2026-10-04
 description: Dowiedz się, jak grupować kształty w programie Word przy użyciu C#. Ten
   przewodnik pokazuje, jak wstawić kształt prostokąta, grupować wiele kształtów oraz
   programowo utworzyć pusty plik Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

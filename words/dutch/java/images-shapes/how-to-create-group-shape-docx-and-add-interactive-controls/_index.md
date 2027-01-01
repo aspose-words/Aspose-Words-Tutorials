@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Leer hoe je een groepsvorm‑docx maakt, een ActiveX‑commando‑knop invoegt
   en Markdown laadt in een Word‑document met een volledig C#‑voorbeeld.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

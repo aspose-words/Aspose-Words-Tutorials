@@ -5,7 +5,6 @@ date: 2026-07-23
 description: Jak obnovit DOCX pomocí Aspose.Words a převést DOCX na Markdown a PDF
   v Pythonu. Postupujte podle tohoto krok‑za‑krokem průvodce a snadno ukládejte soubory
   ve formátu Markdown.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

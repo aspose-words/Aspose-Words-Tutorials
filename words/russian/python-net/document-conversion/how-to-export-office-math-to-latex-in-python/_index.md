@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Узнайте, как экспортировать офисные формулы в LaTeX на Python с помощью
   Aspose.Words. Это пошаговое руководство покажет, как экспортировать уравнения из
   Word в формат LaTeX.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Μάθετε πώς να χρησιμοποιείτε προσαρμοσμένα σχήματα Word σε C# για να
   εισάγετε ορθογώνιο σχήμα, να ομαδοποιήσετε πολλαπλά σχήματα και να κρύψετε το σχήμα
   Word σε ένα έγγραφο Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

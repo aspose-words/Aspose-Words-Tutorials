@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-23
 description: 建立一個空白的 Word 文件，加入矩形形狀，並使用 Aspose.Words 在 Word 中隱藏該形狀。針對 .NET 開發人員的逐步程式碼。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

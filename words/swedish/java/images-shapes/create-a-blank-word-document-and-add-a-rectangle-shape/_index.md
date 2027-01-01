@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Skapa ett tomt Word‑dokument, lägg till en rektangelform och dölj formen
   i Word med Aspose.Words. Steg‑för‑steg‑kod för .NET‑utvecklare.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

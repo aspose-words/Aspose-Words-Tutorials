@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Cara mengganti nama gambar saat mengonversi DOCX ke markdown. Pelajari
   cara mengubah nama gambar dan menyimpan Word sebagai markdown dengan nama file gambar
   khusus.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown

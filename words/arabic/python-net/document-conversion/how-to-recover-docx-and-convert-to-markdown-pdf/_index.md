@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: كيفية استعادة DOCX باستخدام Aspose.Words وتحويل DOCX إلى Markdown وPDF
   في بايثون. اتبع هذا الدليل خطوة بخطوة لحفظ ملفات Markdown بسهولة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

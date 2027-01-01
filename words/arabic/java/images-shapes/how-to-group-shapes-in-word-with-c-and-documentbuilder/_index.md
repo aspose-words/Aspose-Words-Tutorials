@@ -4,7 +4,6 @@ category: general
 date: 2026-10-04
 description: تعلم كيفية تجميع الأشكال في Word باستخدام C#. يوضح هذا الدليل كيفية إدراج
   شكل مستطيل، تجميع عدة أشكال، وإنشاء ملف Word فارغ برمجيًا.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

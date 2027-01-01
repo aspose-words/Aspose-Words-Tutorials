@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Thêm điều khiển nội dung vào tài liệu Word bằng Aspose.Words. Thực hiện
   theo hướng dẫn từng bước này để chèn một Structured Document Tag (SDT) dạng văn
   bản thuần túy một cách lập trình.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-30
 description: Tạo tài liệu trống và chèn hình chữ nhật, hình elip, và nhóm nhiều hình
   trong C# bằng Aspose.Words. Tìm hiểu cách chèn hình và cách tạo nhóm.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

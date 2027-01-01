@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Dowiedz się, jak ukryć kształt w programie Word przy użyciu C#. Ten przewodnik
   pokazuje również, jak wstawić prostokątny kształt oraz wstawić kształt do dokumentu
   Word przy użyciu Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

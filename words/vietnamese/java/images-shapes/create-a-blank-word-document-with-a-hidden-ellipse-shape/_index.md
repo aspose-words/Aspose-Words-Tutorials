@@ -4,7 +4,6 @@ category: general
 date: 2026-09-18
 description: Tạo một tài liệu Word trống và ẩn một hình ellipse bằng Aspose.Words.
   Tìm hiểu cách ẩn hình trong Word, cách chèn ellipse và tạo hình ẩn nhanh chóng.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

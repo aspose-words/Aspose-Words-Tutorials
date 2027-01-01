@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-04
 description: 使用 Aspose.Words 创建空白 Word 文档并插入命令按钮。学习在 C# 中设置按钮大小并添加可点击的按钮。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

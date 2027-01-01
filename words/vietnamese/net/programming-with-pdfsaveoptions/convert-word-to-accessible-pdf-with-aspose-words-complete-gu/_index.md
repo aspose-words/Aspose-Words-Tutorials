@@ -5,7 +5,6 @@ date: 2026-06-27
 description: Chuyển đổi Word sang PDF có khả năng truy cập bằng Aspose.Words trong
   C#. Tìm hiểu về tuân thủ PDF/UA, chuyển đổi PDF bằng C# và các thực tiễn tốt nhất
   về khả năng truy cập tài liệu.
-draft: false
 keywords:
 - convert word to accessible pdf
 - Aspose.Words PDF/UA

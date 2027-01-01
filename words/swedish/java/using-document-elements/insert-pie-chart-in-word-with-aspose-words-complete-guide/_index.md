@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Infoga ett cirkeldiagram i ett Word‑dokument med Aspose.Words. Lär dig
   hur du lägger till diagram, exploderar en del och visar procentsatser på bara några
   steg.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

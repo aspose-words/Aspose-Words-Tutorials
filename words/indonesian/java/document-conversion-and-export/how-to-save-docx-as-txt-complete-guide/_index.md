@@ -5,7 +5,6 @@ date: 2026-04-24
 description: Cara menyimpan DOCX sebagai TXT menggunakan Aspose.Words – pelajari cara
   mengonversi docx ke txt, mengekspor matematika ke LaTeX, dan mempertahankan format
   dalam hitungan detik.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

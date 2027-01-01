@@ -5,7 +5,6 @@ date: 2026-10-04
 description: Scopri come raggruppare le forme in Word usando C#. Questa guida mostra
   come inserire una forma rettangolare, raggruppare più forme e creare un file Word
   vuoto programmaticamente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

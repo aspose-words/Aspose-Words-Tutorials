@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: แทรกรูปสี่เหลี่ยมในเอกสาร Word ด้วย C# เรียนรู้วิธีจัดกลุ่มรูปใน Word
   บันทึกเอกสารเป็นไฟล์ docx และใช้ DocumentBuilder สำหรับการจัดวางขั้นสูง
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Lär dig hur du skapar ett cirkeldiagram i Word, lägger till dataserier
   och sparar diagrammet som PNG med Java. Följ den steg‑för‑steg‑guiden för snabba
   resultat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Ställ in platshållartext i en Word‑innehållskontroll med C#. Lär dig
   hur du skapar en anpassad tagg, infogar en vanlig textkontroll och lägger till en
   platshållare till taggen med Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

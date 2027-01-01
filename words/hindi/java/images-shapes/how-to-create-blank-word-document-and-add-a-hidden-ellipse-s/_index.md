@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: C# का उपयोग करके एक छिपी हुई अंडाकार के साथ खाली Word दस्तावेज़ बनाएं।
   Word में आकार को छिपाने और प्रोग्रामेटिक रूप से छिपा हुआ आकार बनाने के तरीके सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

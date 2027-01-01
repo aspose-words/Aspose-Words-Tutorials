@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Dodaj kontrolkę treści w dokumencie Word przy użyciu Aspose.Words. Postępuj
   zgodnie z tym przewodnikiem krok po kroku, aby programowo wstawić zwykły tekstowy
   znacznik strukturalny (SDT).
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

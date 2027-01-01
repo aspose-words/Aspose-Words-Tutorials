@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Skapa ett tomt Word‑dokument med en dold ellips med C#. Lär dig hur du
   döljer en form i Word och genererar en dold form programatiskt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

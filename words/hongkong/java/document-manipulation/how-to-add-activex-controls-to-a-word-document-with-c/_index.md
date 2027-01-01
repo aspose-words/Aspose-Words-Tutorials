@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: 學習如何在 C# 中加入 ActiveX 控制項——插入 ActiveX 控制項、加入指令按鈕，並將文件儲存為 DOCX。一步一步的互動式
   Word 檔案教學指南。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

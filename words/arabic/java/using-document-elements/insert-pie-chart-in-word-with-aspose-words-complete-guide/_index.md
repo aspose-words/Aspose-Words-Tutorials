@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: إدراج مخطط دائري في مستند Word باستخدام Aspose.Words. تعلّم كيفية إضافة
   المخطط، تفجير الشريحة، وعرض النسب المئوية في بضع خطوات فقط.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

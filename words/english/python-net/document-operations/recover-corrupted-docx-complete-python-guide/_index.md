@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: Recover corrupted DOCX files in Python using Aspose.Words. Learn how
   to open corrupted DOCX safely and restore content with minimal code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

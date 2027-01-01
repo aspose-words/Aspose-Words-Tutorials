@@ -5,7 +5,6 @@ date: 2026-06-30
 description: Hoe afbeeldingen te hernoemen tijdens het converteren van DOCX naar markdown.
   Leer hoe je afbeeldingsnamen wijzigt en Word opslaat als markdown met aangepaste
   afbeeldingsbestandsnamen.
-draft: false
 keywords:
 - how to rename images
 - convert docx to markdown

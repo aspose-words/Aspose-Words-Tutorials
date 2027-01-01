@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: Tìm hiểu cách tạo tài liệu Word trống, chèn hình chữ nhật và nhóm nhiều
   hình dạng bằng C#. Hãy làm theo hướng dẫn từng bước này.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

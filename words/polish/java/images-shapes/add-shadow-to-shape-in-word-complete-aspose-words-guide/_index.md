@@ -5,7 +5,6 @@ date: 2026-02-18
 description: Dodaj cień do kształtu w Wordzie przy użyciu Aspose.Words. Dowiedz się,
   jak zmienić kolor cienia w Wordzie, ustawić przesunięcia, rozmycie i przezroczystość
   w kilku linijkach.
-draft: false
 keywords:
 - add shadow to shape
 - how to change shadow color in word

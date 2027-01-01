@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: summarize Word document using OpenAI in C#. Learn to load a large document,
   generate a summary, and write the summary file automatically.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

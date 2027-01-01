@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Crear documento de Word programáticamente y aprender cómo guardar el
   documento de Word con un botón, insertar un botón de comando de Word y establecer
   el texto del botón de comando usando DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

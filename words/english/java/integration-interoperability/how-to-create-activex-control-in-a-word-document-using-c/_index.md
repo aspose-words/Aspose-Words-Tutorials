@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Learn how to create ActiveX control, set button size, and add button
   to Word with a complete C# example.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

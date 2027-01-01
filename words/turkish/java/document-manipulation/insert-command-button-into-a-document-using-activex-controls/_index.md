@@ -4,7 +4,6 @@ category: general
 date: 2026-12-01
 description: ActiveX ile bir belgeye komut düğmesi ekleyin. Etkileşimli düğme eklemeyi,
   düğme metnini ayarlamayı ve birkaç adımda ActiveX kontrolü eklemeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

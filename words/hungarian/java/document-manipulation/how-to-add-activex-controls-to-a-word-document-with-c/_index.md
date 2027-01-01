@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Tanulja meg, hogyan adjon hozzá ActiveX vezérlőket C#-ban — ActiveX vezérlő
   beszúrása, parancsgomb hozzáadása, és a dokumentum mentése DOCX formátumban. Lépésről
   lépésre útmutató interaktív Word fájlokhoz.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

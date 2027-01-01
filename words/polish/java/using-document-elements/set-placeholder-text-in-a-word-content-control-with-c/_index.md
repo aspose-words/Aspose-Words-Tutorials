@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Ustaw tekst zastępczy w kontrolce zawartości Word przy użyciu C#. Dowiedz
   się, jak utworzyć niestandardowy znacznik, wstawić kontrolkę tekstu zwykłego i dodać
   tekst zastępczy do znacznika za pomocą Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

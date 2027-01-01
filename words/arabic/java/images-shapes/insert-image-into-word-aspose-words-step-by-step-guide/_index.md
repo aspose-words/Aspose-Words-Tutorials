@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: إدراج صورة في Word باستخدام Aspose.Words وتعلم كيفية إخفاء الصورة في
   المستند. مثال كامل بلغة Java مع شرح خطوة بخطوة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

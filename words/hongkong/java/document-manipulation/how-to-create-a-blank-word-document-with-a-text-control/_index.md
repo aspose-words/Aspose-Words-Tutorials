@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-21
 description: 學習如何建立空白 Word 文件、加入純文字控制項、設定佔位文字，並使用 Aspose.Words 儲存 docx 檔案。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Kördiagram beszúrása egy Word-dokumentumba az Aspose.Words használatával.
   Tanulja meg, hogyan adjon hozzá diagramot, széttörd a szeletet, és jelenítse meg
   a százalékokat néhány lépésben.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

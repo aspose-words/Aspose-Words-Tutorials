@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: เรียนรู้วิธีตั้งค่าคุณสมบัติ “hidden” ของ shape ใน Aspose.Words สำหรับ
   C# คู่มือนี้จะแสดงการแทรกรูปภาพและการซ่อน shape เพื่อไม่ให้ปรากฏใน UI หรือผลลัพธ์การพิมพ์เลย
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

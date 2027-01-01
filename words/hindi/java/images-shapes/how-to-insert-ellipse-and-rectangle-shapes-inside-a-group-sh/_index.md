@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Aspose.Words का उपयोग करके Word में एलिप्स कैसे डालें और आयताकार आकार
   कैसे जोड़ें, सीखें। इसमें कर्सर को आकार पर ले जाना और समूह आकार कैसे बनाएं, शामिल
   है।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

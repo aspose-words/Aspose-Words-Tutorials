@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Bild in Word mit Aspose.Words einfügen und lernen, wie man das Bild im
   Dokument ausblendet. Vollständiges Java‑Beispiel mit Schritt‑für‑Schritt‑Erklärung.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

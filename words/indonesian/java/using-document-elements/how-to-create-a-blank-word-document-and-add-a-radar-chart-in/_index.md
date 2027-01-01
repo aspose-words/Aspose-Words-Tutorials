@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Buat dokumen Word kosong dan pelajari cara menyisipkan diagram radar
   dalam file Word menggunakan DocumentBuilder – panduan langkah demi langkah.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

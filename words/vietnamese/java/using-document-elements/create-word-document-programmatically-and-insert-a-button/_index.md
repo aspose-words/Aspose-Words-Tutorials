@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Tạo tài liệu Word bằng lập trình và học cách lưu tài liệu Word bằng nút,
   chèn nút lệnh Word, và đặt chú thích cho nút lệnh bằng DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

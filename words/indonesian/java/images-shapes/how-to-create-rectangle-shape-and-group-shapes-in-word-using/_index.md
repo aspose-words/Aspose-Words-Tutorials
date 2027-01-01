@@ -5,7 +5,6 @@ date: 2026-11-18
 description: Pelajari cara membuat bentuk persegi panjang dalam dokumen Word dengan
   C#. Panduan ini juga mencakup cara mengatur ukuran bentuk, mengatur posisi bentuk,
   dan mengelompokkan bentuk di Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

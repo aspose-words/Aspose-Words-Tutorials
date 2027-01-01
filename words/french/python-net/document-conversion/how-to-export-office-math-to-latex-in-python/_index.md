@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Apprenez à exporter les formules Office Math en LaTeX avec Python et
   Aspose.Words. Ce guide pas à pas vous montre comment exporter les équations de Word
   au format LaTeX.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

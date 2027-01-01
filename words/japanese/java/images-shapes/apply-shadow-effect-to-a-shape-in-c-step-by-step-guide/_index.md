@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-02-28
 description: Aspose.Words を使用して C# で図形に影効果を適用します。図形に影を追加し、影の透明度を変更し、影の色をすばやく設定する方法を学びましょう。
-draft: false
 keywords:
 - apply shadow effect
 - add shadow to shape

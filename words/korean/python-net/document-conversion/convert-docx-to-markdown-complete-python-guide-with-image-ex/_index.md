@@ -4,7 +4,6 @@ category: general
 date: 2026-06-27
 description: Python을 사용하여 docx를 markdown으로 변환합니다. Word에서 이미지를 추출하고 사용자 정의 콜백으로 markdown
   출력을 저장하는 방법을 배웁니다.
-draft: false
 keywords:
 - convert docx to markdown
 - extract images from word

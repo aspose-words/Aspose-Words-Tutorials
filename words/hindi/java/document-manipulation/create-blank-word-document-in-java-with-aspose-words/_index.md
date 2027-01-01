@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Aspose.Words for Java का उपयोग करके खाली वर्ड दस्तावेज़ बनाएं – प्लेसहोल्डर
   टेक्स्ट सेट करना, प्लेन टेक्स्ट कंट्रोल जोड़ना, और दस्तावेज़ को docx के रूप में
   सहेजना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

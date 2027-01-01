@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-08
 description: C# を使用して空白の Word 文書を作成し、長方形の図形を挿入し、複数の図形をグループ化する方法を学びましょう。このステップバイステップガイドに従ってください。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

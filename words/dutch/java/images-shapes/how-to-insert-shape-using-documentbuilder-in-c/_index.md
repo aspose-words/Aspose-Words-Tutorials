@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: Vorm invoegen met DocumentBuilder in C# om gegroepeerde vormen te maken
   in een DOCX‑bestand. Volg deze stapsgewijze Aspose.Words‑gids met volledige code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

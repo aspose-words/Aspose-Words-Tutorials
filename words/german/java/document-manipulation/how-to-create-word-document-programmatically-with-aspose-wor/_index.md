@@ -5,7 +5,6 @@ date: 2026-09-27
 description: Erfahren Sie, wie Sie ein Word-Dokument programmgesteuert erstellen,
   ein Inhaltssteuerelement hinzufügen und das Dokument mit Aspose.Words in C# als
   DOCX speichern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: 如何使用 Aspose.Words 復原 DOCX，並在 Python 中將 DOCX 轉換為 Markdown 與 PDF。跟隨此一步步指南，輕鬆保存
   Markdown 檔案。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

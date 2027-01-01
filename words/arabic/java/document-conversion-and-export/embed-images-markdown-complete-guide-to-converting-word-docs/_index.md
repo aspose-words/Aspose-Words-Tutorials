@@ -5,7 +5,6 @@ date: 2026-10-17
 description: تعلم كيفية تضمين الصور في Markdown عند تحويل Word إلى Markdown باستخدام
   Aspose.Words. قم بتحويل ملفات docx إلى Markdown وتصدير مستندات Word بصيغة Markdown
   بكفاءة.
-draft: false
 keywords:
 - how to embed images
 - convert docx to markdown

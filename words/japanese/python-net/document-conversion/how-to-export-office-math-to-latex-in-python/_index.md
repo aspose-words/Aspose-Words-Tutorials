@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Aspose.Words を使用して Python で Office Math を LaTeX にエクスポートする方法を学びましょう。このステップバイステップガイドでは、Word
   から LaTeX 形式へ数式をエクスポートする手順を示します。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

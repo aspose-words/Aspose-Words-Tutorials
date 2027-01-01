@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: Apprenez à créer un document Word vierge, insérer une forme rectangle
   et regrouper plusieurs formes en utilisant C#. Suivez ce guide étape par étape.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

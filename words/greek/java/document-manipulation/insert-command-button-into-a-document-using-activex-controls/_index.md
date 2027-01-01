@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Εισαγάγετε κουμπί εντολής σε ένα έγγραφο με ActiveX. Μάθετε πώς να προσθέσετε
   διαδραστικό κουμπί, να ορίσετε το κείμενο του κουμπιού και να προσθέσετε έλεγχο
   ActiveX σε λίγα βήματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

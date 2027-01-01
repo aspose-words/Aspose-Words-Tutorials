@@ -5,7 +5,6 @@ date: 2026-08-07
 description: Vytvořte prázdný dokument Word pomocí Aspose.Words pro Java – naučte
   se nastavit zástupný text, přidat ovládací prvek prostého textu a uložit dokument
   jako docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

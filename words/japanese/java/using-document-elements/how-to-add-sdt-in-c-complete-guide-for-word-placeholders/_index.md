@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-14
 description: Aspose.WordsでSDTを素早く追加する方法。Wordのプレースホルダーを作成し、.docx ファイルにプレーンテキスト コントロールを挿入する方法を学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

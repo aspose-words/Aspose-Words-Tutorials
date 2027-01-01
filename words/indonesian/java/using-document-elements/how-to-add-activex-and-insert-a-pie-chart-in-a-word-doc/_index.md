@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Cara menambahkan kontrol ActiveX dan menyisipkan diagram lingkaran dalam
   dokumen Word menggunakan Aspose.Words. Memisahkan irisan dan menyimpan sebagai DOCX
   dalam beberapa langkah.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

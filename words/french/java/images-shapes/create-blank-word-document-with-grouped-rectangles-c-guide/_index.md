@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: Créez un document Word vierge et ajoutez une forme rectangulaire en C#.
   Apprenez comment insérer des formes et regrouper des formes Word à l'aide d'Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

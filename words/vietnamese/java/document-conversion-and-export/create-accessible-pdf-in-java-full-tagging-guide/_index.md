@@ -4,7 +4,6 @@ category: general
 date: 2026-05-26
 description: Tạo PDF có khả năng truy cập trong Java với mã từng bước. Tìm hiểu cách
   gắn thẻ PDF để hỗ trợ khả năng truy cập và bật tính năng gắn thẻ PDF bằng PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

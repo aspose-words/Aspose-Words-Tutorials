@@ -5,7 +5,6 @@ date: 2026-11-22
 description: تعيين نص العنصر النائب في عنصر تحكم محتوى Word باستخدام C#. تعلّم كيفية
   إنشاء علامة مخصصة، وإدراج عنصر تحكم نص عادي، وإضافة العنصر النائب إلى العلامة باستخدام
   Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

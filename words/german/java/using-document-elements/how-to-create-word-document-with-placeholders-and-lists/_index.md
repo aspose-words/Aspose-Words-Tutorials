@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Erfahren Sie, wie Sie ein Word‑Dokument in C# mit Aspose.Words erstellen,
   Platzhaltertext festlegen, Listenelemente hinzufügen und SDT‑Steuerelemente für
   umfangreiche Word‑Automatisierung verwenden.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

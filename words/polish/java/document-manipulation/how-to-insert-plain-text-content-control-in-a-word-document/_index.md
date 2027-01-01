@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Naucz się wstawiać kontrolkę treści zwykłego tekstu przy użyciu Aspose.Words
   w C#. Przewodnik krok po kroku obejmujący StructuredDocumentTag, tytuły i identyfikatory
   tagów.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

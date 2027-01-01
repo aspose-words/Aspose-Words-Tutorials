@@ -5,7 +5,6 @@ date: 2026-12-28
 description: Apprenez à enregistrer un document Word .NET en créant une forme rectangulaire,
   en ajoutant un effet d'ombre et en exportant le fichier à l'aide d'Aspose.Words
   pour C#. Suivez le guide étape par étape.
-draft: false
 keywords:
 - save word document .net
 - generate word file c#

@@ -5,7 +5,6 @@ date: 2026-11-15
 description: Cách chèn điều khiển nội dung, đặt văn bản chỗ giữ chỗ trong Java bằng
   Aspose.Words. Thực hiện theo hướng dẫn từng bước để thêm các thẻ có thể chỉnh sửa
   vào tài liệu Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

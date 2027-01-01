@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Pelajari cara membuat dokumen Word kosong dan menyisipkan kontrol konten
   teks biasa (SDT) dengan placeholder menggunakan C#. Termasuk kode langkah demi langkah.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

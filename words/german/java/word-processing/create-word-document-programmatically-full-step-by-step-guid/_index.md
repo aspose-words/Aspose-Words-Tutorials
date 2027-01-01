@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Erstelle ein Word‑Dokument programmgesteuert mit C#. Erfahre, wie du
   ein Inhaltssteuerelement in Word erstellst und den Dateipfad des Dokuments in nur
   wenigen Minuten speicherst.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

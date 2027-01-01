@@ -5,7 +5,6 @@ date: 2026-02-10
 description: C# में चरण‑दर‑चरण कोड के साथ Word को Markdown के रूप में सहेजना सीखें,
   जिसमें C# में स्ट्रीम को फ़ाइल में कॉपी करना और एम्बेडेड रिसोर्सेज़ को एक्सट्रैक्ट
   करना शामिल है, ताकि निर्यात त्रुटिरहित हो।
-draft: false
 keywords:
 - how to save word as markdown
 - copy stream to file c#

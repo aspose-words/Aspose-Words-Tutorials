@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: 전체 C# 예제를 통해 그룹 도형 docx를 만들고, ActiveX 명령 버튼을 삽입하며, Markdown을 Word 문서에
   로드하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

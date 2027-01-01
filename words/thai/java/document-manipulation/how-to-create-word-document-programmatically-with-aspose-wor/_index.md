@@ -4,7 +4,6 @@ category: general
 date: 2026-09-27
 description: เรียนรู้วิธีสร้างเอกสาร Word อย่างโปรแกรมมิ่ง, เพิ่มคอนเทนต์คอนโทรล,
   และบันทึกเอกสารเป็นไฟล์ docx ด้วย Aspose.Words ใน C#
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

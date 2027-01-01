@@ -4,7 +4,6 @@ category: general
 date: 2026-08-14
 description: كيفية إضافة SDT بسرعة باستخدام Aspose.Words. تعلّم إنشاء عنصر نائب للكلمة
   وإدراج عنصر تحكم نص عادي في ملف .docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

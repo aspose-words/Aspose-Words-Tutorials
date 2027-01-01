@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-04
 description: 使用 Aspose.Words 建立空白 Word 文件並插入指令按鈕。學習設定按鈕大小以及在 C# 中加入可點擊的按鈕。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Добавьте элемент управления содержимым в документ Word с помощью Aspose.Words.
   Следуйте этому пошаговому руководству, чтобы программно вставить простой текстовый
   Structured Document Tag (SDT).
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

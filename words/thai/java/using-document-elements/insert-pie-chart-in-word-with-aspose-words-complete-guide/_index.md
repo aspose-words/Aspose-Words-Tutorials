@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: แทรกแผนภูมิวงกลมลงในเอกสาร Word ด้วย Aspose.Words. เรียนรู้วิธีเพิ่มแผนภูมิ
   แยกชิ้นส่วน และแสดงเปอร์เซ็นต์ในไม่กี่ขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

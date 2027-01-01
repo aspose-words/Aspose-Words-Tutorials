@@ -5,7 +5,6 @@ date: 2026-12-20
 description: Cách tạo biểu đồ tròn trong Word bằng Java. Hãy làm theo hướng dẫn chi
   tiết từng bước để chèn và định dạng biểu đồ tròn với Aspose.Words, bao gồm cả việc
   nổ các lát bánh.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

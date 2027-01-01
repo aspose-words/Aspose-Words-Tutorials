@@ -5,7 +5,6 @@ date: 2026-12-20
 description: Hoe maak je een cirkeldiagram in Word met Java. Volg deze stapsgewijze
   handleiding om een cirkeldiagram in te voegen en op te maken met Aspose.Words, inclusief
   het exploderen van een segment.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

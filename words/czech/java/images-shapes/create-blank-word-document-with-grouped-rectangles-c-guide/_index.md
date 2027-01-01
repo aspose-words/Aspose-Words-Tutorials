@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: Vytvořte prázdný dokument Word a přidejte obdélníkový tvar v C#. Naučte
   se, jak vkládat tvary a seskupovat tvary ve Wordu pomocí Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

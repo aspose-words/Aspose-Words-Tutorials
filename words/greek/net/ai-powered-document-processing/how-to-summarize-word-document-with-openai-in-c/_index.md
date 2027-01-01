@@ -5,7 +5,6 @@ date: 2026-10-26
 description: Συνοψίστε ένα έγγραφο Word χρησιμοποιώντας το OpenAI σε C#. Μάθετε πώς
   να φορτώνετε ένα μεγάλο έγγραφο, να δημιουργείτε μια σύνοψη και να γράφετε το αρχείο
   σύνοψης αυτόματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Μάθετε πώς να προσθέτετε ελέγχους ActiveX σε C# — εισάγετε έλεγχο ActiveX,
   προσθέστε κουμπί εντολής και αποθηκεύστε το έγγραφο ως DOCX. Οδηγός βήμα‑προς‑βήμα
   για διαδραστικά αρχεία Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

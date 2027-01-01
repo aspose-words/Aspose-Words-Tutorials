@@ -4,7 +4,6 @@ category: general
 date: 2026-09-11
 description: Naučte se, jak skrýt tvar ve Wordu pomocí C#. Tento průvodce také ukazuje,
   jak vložit obdélníkový tvar a vložit tvar do dokumentu Word pomocí Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

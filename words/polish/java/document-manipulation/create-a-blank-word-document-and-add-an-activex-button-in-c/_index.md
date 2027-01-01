@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Utwórz pusty dokument Word w C# i dowiedz się, jak wstawiać kontrolki
   ActiveX, w tym przycisk, przy użyciu Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

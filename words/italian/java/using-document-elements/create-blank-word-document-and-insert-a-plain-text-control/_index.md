@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Crea un documento Word vuoto usando C# e imposta il testo segnaposto,
   quindi salva il documento come docx. Impara a inserire un controllo di testo semplice
   e aggiungere il nome del segnaposto.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

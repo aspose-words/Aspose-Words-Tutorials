@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Vložte tvar pomocí DocumentBuilder v C# pro vytvoření seskupených tvarů
   v souboru DOCX. Postupujte podle tohoto podrobného návodu Aspose.Words s kompletním
   kódem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

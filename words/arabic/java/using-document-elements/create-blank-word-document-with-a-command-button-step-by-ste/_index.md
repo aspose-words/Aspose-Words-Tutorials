@@ -4,7 +4,6 @@ category: general
 date: 2026-08-04
 description: إنشاء مستند Word فارغ وإدراج زر أمر باستخدام Aspose.Words. تعلم كيفية
   ضبط حجم الزر وإضافة زر قابل للنقر في C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

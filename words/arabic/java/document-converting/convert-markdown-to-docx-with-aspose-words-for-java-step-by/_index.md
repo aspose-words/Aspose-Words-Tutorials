@@ -4,7 +4,6 @@ category: general
 date: 2026-08-07
 description: تحويل markdown إلى docx باستخدام Aspose.Words للغة Java. تعلّم كيفية
   استيراد markdown إلى مستند Word، ومعالجة التنسيق، وحفظه كملف DOCX.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

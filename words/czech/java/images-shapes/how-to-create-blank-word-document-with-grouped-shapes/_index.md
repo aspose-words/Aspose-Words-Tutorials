@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: Naučte se, jak vytvořit prázdný dokument Word, vložit obdélníkový tvar
   a seskupit více tvarů pomocí C#. Postupujte podle tohoto průvodce krok za krokem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

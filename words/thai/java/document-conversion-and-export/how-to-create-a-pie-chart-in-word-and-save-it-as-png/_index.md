@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: เรียนรู้วิธีสร้างแผนภูมิวงกลมใน Word, เพิ่มชุดข้อมูล, และบันทึกแผนภูมิเป็น
   PNG ด้วย Java. ปฏิบัติตามคู่มือขั้นตอนต่อขั้นตอนเพื่อผลลัพธ์ที่รวดเร็ว.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

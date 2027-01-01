@@ -5,7 +5,6 @@ date: 2026-03-04
 description: 'docx zu pdf Tutorial: Schnell ein Word-Dokument in PDF konvertieren
   mit LowCodes JavaScript‑API. Lernen Sie, wie Sie docx mit nur drei Zeilen als PDF
   exportieren.'
-draft: false
 keywords:
 - docx to pdf tutorial
 - convert word to pdf

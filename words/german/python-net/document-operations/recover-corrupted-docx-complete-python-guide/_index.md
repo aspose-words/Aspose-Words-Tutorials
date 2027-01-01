@@ -5,7 +5,6 @@ date: 2026-07-20
 description: Beschädigte DOCX-Dateien in Python mit Aspose.Words wiederherstellen.
   Erfahren Sie, wie Sie beschädigte DOCX sicher öffnen und den Inhalt mit minimalem
   Code wiederherstellen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

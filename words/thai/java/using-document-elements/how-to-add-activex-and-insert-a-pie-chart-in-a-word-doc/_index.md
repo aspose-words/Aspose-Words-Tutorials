@@ -4,7 +4,6 @@ category: general
 date: 2026-08-17
 description: วิธีเพิ่มคอนโทรล ActiveX และแทรกแผนภูมิวงกลมในเอกสาร Word ด้วย Aspose.Words.
   แยกชิ้นส่วนหนึ่งของแผนภูมิและบันทึกเป็นไฟล์ DOCX เพียงไม่กี่ขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

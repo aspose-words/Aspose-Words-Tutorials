@@ -5,7 +5,6 @@ date: 2026-10-23
 description: Aprenda a criar um documento Word em branco e inserir um controle de
   conteúdo de texto simples (SDT) com um marcador de posição usando C#. Inclui código
   passo a passo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

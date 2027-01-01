@@ -4,7 +4,6 @@ category: general
 date: 2026-05-26
 description: إنشاء PDF قابل للوصول في Java مع كود خطوة بخطوة. تعلّم كيفية وضع علامات
   PDF لتسهيل الوصول وتمكين وضع العلامات باستخدام PdfSaveOptions.
-draft: false
 keywords:
 - create accessible pdf
 - how to tag pdf for accessibility

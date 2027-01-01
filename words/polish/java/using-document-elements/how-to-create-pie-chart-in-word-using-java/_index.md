@@ -5,7 +5,6 @@ date: 2026-12-20
 description: Jak utworzyć wykres kołowy w programie Word przy użyciu Javy. Postępuj
   zgodnie z tym przewodnikiem krok po kroku, aby wstawić i sformatować wykres kołowy
   przy użyciu Aspose.Words, w tym oddzielenie wycinka.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

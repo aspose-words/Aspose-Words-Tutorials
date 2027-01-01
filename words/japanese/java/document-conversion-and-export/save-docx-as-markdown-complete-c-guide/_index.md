@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-04-28
 description: Aspose.Wordsでdocxをすばやくmarkdownに保存。数行のコードでdocxをmarkdownに変換し、Wordの数式をLaTeXにエクスポートする方法を学びましょう。
-draft: false
 keywords:
 - save docx as markdown
 - convert docx to markdown

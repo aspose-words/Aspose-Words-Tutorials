@@ -5,7 +5,6 @@ date: 2026-08-04
 description: Insérer une forme rectangulaire dans un document Word avec C#. Apprenez
   à regrouper des formes dans Word, à enregistrer le document au format docx et à
   utiliser DocumentBuilder pour des mises en page avancées.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

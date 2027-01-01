@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Tìm hiểu cách đặt thuộc tính ẩn cho hình dạng trong Aspose.Words cho
   C#. Hướng dẫn này cho thấy cách chèn hình ảnh và ẩn hình dạng sao cho nó không bao
   giờ xuất hiện trong giao diện người dùng hoặc đầu ra in.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Crea un documento Word vuoto con C# e impara come inserire controlli
   ActiveX, incluso un pulsante, usando Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

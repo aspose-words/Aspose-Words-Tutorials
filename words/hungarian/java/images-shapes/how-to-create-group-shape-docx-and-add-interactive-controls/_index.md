@@ -5,7 +5,6 @@ date: 2026-09-05
 description: Ismerje meg, hogyan hozhat létre csoportos alakzatot docx-ben, szúrjon
   be ActiveX parancsgombot, és töltsön be Markdownot egy Word-dokumentumba egy teljes
   C# példával.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

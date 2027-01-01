@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Tanulja meg, hogyan készítsen kördiagramot a Wordben, adjon hozzá adatcsoportokat,
   és mentse a diagramot PNG formátumban Java segítségével. Kövesse a lépésről‑lépésre
   útmutatót a gyors eredményekért.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

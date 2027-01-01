@@ -4,7 +4,6 @@ category: general
 date: 2026-04-28
 description: Как быстро установить тень для фигуры. Узнайте, как добавить тень к фигуре,
   задать цвет тени и настроить тень фигуры с помощью Aspose.Words для .NET.
-draft: false
 keywords:
 - how to set shadow
 - add shape shadow

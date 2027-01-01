@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Pelajari cara menandatangani dokumen Word dengan tanda tangan digital
   untuk file kontrak. Panduan ini mencakup memuat sertifikat x509 dari PFX dan membuat
   tanda tangan.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-08-17
 description: Como adicionar controles ActiveX e inserir um gráfico de pizza em um
   documento Word usando Aspose.Words. Explodir uma fatia e salvar como DOCX em poucos
   passos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

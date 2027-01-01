@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: สรุปเอกสาร Word ด้วย OpenAI ใน C# เรียนรู้วิธีโหลดเอกสารขนาดใหญ่ สร้างสรุป
   และเขียนไฟล์สรุปโดยอัตโนมัติ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

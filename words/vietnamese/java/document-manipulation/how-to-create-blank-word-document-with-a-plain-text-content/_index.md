@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Tìm hiểu cách tạo tài liệu Word trống và chèn một điều khiển nội dung
   văn bản thuần (SDT) có trình giữ chỗ bằng C#. Bao gồm mã từng bước.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

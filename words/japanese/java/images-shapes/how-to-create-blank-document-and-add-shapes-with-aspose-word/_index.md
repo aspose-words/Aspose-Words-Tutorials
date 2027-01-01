@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-30
 description: Aspose.Words を使用して C# で空白のドキュメントを作成し、長方形、楕円形を挿入し、複数の図形をグループ化します。図形の挿入方法とグループの作成方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

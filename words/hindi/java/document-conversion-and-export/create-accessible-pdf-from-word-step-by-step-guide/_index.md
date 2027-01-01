@@ -4,7 +4,6 @@ category: general
 date: 2026-12-17
 description: DOCX फ़ाइल से सुलभ PDF बनाएं – Word को PDF में बदलें, DOCX को PDF के
   रूप में सहेजें, DOCX को PDF में निर्यात करें, और जानें कि PDF को सुलभ कैसे बनाएं।
-draft: false
 keywords:
 - create accessible pdf
 - convert word to pdf

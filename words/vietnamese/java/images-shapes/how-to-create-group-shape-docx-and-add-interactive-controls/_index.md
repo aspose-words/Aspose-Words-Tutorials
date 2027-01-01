@@ -4,7 +4,6 @@ category: general
 date: 2026-09-05
 description: Tìm hiểu cách tạo nhóm hình dạng trong docx, chèn nút lệnh ActiveX và
   tải Markdown vào tài liệu Word với một ví dụ C# đầy đủ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

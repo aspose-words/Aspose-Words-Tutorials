@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Tìm hiểu cách tạo tài liệu Word trống, chèn điều khiển văn bản thuần,
   đặt văn bản chỗ giữ chỗ và lưu tệp docx bằng Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

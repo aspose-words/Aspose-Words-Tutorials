@@ -4,7 +4,6 @@ category: general
 date: 2026-11-15
 description: كيفية إدراج عنصر تحكم المحتوى، وتعيين نص العنصر النائب في جافا باستخدام
   Aspose.Words. اتبع دليلًا خطوة بخطوة لإضافة وسوم قابلة للتحرير إلى مستند Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-03-04
 description: Ekspor DOCX ke PDF secara instan dan pelajari cara membuat file PDF/UA 2.0
   yang dapat diakses. Termasuk tips mengonversi Word ke PDF serta langkah-langkah
   menyimpan sebagai PDF UA.
-draft: false
 keywords:
 - export docx to pdf
 - convert word to pdf

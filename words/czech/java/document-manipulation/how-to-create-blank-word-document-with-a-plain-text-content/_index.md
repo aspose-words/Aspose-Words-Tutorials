@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Naučte se, jak vytvořit prázdný dokument Word a vložit plain text content
   control (SDT) se zástupným textem pomocí C#. Obsahuje kód krok za krokem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

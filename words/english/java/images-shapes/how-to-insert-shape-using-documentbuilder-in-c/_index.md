@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: Insert shape using DocumentBuilder in C# to create grouped shapes in
   a DOCX file. Follow this step‑by‑step Aspose.Words guide with full code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

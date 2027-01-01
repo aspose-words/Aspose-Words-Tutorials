@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Apprenez à créer un document Word en C# avec Aspose.Words, à définir
   du texte de remplacement, à ajouter des éléments de liste et à utiliser les contrôles
   SDT pour une automatisation Word avancée.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

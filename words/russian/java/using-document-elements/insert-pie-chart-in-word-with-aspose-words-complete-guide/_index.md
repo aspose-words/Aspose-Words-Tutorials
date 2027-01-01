@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Вставьте круговую диаграмму в документ Word с помощью Aspose.Words. Узнайте,
   как добавить диаграмму, «взрывать» сектор и отображать проценты всего за несколько
   шагов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

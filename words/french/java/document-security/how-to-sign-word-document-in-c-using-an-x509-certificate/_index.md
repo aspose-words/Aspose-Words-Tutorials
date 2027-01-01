@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Apprenez à signer un document Word avec une signature numérique pour
   les fichiers de contrat. Ce guide couvre le chargement d’un certificat X509 à partir
   d’un fichier PFX et la création de la signature.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

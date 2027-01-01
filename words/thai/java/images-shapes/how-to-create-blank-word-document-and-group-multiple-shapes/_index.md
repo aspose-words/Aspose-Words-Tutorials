@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: สร้างเอกสาร Word ว่างใน C# และเรียนรู้วิธีแทรกกลุ่มรูปทรง จากนั้นเพิ่มรูปสี่เหลี่ยมลงในกลุ่ม
   คู่มือนี้ครอบคลุมการจัดกลุ่มหลายรูปทรงแบบขั้นตอน‑โดย‑ขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

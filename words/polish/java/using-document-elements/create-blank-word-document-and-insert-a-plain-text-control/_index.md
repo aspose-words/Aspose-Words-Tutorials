@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Utwórz pusty dokument Word przy użyciu C# i ustaw tekst zastępczy, a
   następnie zapisz dokument jako docx. Dowiedz się, jak wstawić kontrolkę zwykłego
   tekstu i dodać nazwę zastępczą.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-23
 description: Skapa ett tomt Word‑dokument och lägg till en rektangel i C#. Lär dig
   hur du infogar former och grupperar former i Word med Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

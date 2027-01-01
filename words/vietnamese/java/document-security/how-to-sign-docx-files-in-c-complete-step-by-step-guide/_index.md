@@ -4,7 +4,6 @@ category: general
 date: 2026-07-26
 description: Cách ký nhanh file docx bằng C#. Tìm hiểu cách ký số tài liệu Word bằng
   chứng chỉ, áp dụng chữ ký và sử dụng pfx trong một ví dụ mạnh mẽ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

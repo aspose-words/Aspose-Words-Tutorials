@@ -4,7 +4,6 @@ category: general
 date: 2026-04-24
 description: Aspose.Words를 사용하여 DOCX를 TXT로 저장하는 방법 – docx를 txt로 변환하고, 수식을 LaTeX로 내보내며,
   서식을 몇 초 만에 보존하는 방법을 배워보세요.
-draft: false
 keywords:
 - how to save docx
 - convert docx to txt

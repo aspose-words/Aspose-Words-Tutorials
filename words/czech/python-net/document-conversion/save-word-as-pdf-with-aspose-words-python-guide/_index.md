@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Uložte Word jako PDF pomocí Aspose.Words v Pythonu. Naučte se, jak převést
   docx na PDF s kompletními ukázkami kódu a možnostmi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

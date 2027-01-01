@@ -4,7 +4,6 @@ category: general
 date: 2026-10-26
 description: เรียนรู้วิธีแทรกการควบคุมเนื้อหาแบบข้อความธรรมดาโดยใช้ Aspose.Words ใน
   C# คู่มือขั้นตอนต่อขั้นตอนที่ครอบคลุม StructuredDocumentTag, ชื่อเรื่อง, และรหัสแท็ก
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: C# ile Word'den markdown hızlı bir şekilde oluştur – docx'i markdown'a
   dönüştürmeyi, denklemleri dahil etmeyi, adım adım kod ve en iyi uygulamalarla öğrenin.
-draft: false
 keywords:
 - create markdown from word
 - convert docx to markdown

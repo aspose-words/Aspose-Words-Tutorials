@@ -5,7 +5,6 @@ date: 2026-12-01
 description: Vložte příkazové tlačítko do dokumentu pomocí ActiveX. Naučte se, jak
   přidat interaktivní tlačítko, nastavit text tlačítka a přidat ActiveX ovládací prvek
   během několika kroků.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-26
 description: Insira um gráfico de pizza em um documento Word usando Aspose.Words.
   Aprenda a adicionar o gráfico, destacar fatias e exibir porcentagens em apenas alguns
   passos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Boş bir Word belgesi oluşturun ve DocumentBuilder kullanarak bir Word
   dosyasına radar grafiği eklemeyi adım adım öğrenin – adım adım rehber.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: إدراج شكل باستخدام DocumentBuilder في C# لإنشاء أشكال مجمعة في ملف DOCX.
   اتبع هذا الدليل خطوة بخطوة من Aspose.Words مع الكود الكامل.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

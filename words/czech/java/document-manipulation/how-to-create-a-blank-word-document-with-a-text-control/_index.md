@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Naučte se, jak vytvořit prázdný dokument Word, přidat ovládací prvek
   prostého textu, nastavit zástupný text a uložit soubor docx pomocí Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-11-22
 description: Állíts be helyőrző szöveget egy Word tartalomvezérlőben C#-tel. Tanuld
   meg, hogyan hozhatsz létre egy egyéni címkét, hogyan szúrj be egy egyszerű szövegvezérlőt,
   és hogyan adhatod hozzá a helyőrzőt a címkéhez az Aspose.Words segítségével.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Naučte se, jak přidávat ActiveX ovládací prvky v C# — vložit ActiveX
   ovládací prvek, přidat tlačítko příkazu a uložit dokument jako DOCX. Podrobný návod
   krok za krokem pro interaktivní soubory Word.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

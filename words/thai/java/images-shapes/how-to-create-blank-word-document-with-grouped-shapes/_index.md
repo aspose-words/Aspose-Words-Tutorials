@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: เรียนรู้วิธีสร้างเอกสาร Word ว่าง, แทรกรูปสี่เหลี่ยมผืนผ้าและจัดกลุ่มหลายรูปทรงโดยใช้
   C#. ปฏิบัติตามคู่มือขั้นตอนต่อขั้นตอนนี้.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

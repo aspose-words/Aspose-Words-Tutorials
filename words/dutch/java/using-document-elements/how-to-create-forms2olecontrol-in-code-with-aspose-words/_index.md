@@ -5,7 +5,6 @@ date: 2026-09-11
 description: Leer hoe je forms2olecontrol in code maakt met Aspose.Words DocumentBuilder.
   Deze stapsgewijze gids behandelt het invoegen van een ActiveX‑opdrachtknop, het
   gebruik van setOleClassName en het aanpassen van de grootte.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

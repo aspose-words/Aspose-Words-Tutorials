@@ -5,7 +5,6 @@ date: 2026-08-14
 description: Hogyan adjon hozzá gyorsan SDT-t az Aspose.Words segítségével. Tanulja
   meg, hogyan hozzon létre Word helyőrzőt, és hogyan szúrjon be egyszerű szövegvezérlőt
   egy .docx fájlba.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

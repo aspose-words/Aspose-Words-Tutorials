@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: ActiveX denetimi oluşturmayı, düğme boyutunu ayarlamayı ve tam bir C#
   örneğiyle düğmeyi Word'e eklemeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

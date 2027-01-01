@@ -4,7 +4,6 @@ category: general
 date: 2026-09-21
 description: Vytvořte prázdný dokument Word a naučte se, jak vložit radarový graf
   do souboru Word pomocí DocumentBuilder – krok za krokem průvodce.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

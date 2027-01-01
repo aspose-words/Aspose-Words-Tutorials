@@ -5,7 +5,6 @@ date: 2026-09-21
 description: Crea un documento Word programmaticamente e impara come salvare il pulsante
   del documento Word, inserire il pulsante di comando Word e impostare la didascalia
   del pulsante di comando usando DocumentBuilder.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

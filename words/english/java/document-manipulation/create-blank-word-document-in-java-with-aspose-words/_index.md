@@ -4,7 +4,6 @@ category: general
 date: 2026-08-07
 description: Create blank word document using Aspose.Words for Java – learn to set
   placeholder text, add plain text control, and save document as docx.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-23
 description: Create blank Word document with C# and learn how to insert ActiveX controls,
   including a button, using Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

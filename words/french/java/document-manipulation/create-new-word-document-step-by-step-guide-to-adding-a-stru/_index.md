@@ -4,7 +4,6 @@ category: general
 date: 2026-07-20
 description: Créez un nouveau document Word avec une balise de document structuré
   en texte brut. Apprenez à créer un contrôle dans Word en quelques minutes avec Aspose.Words.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

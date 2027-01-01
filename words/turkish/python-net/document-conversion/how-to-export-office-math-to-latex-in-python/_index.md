@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Aspose.Words ile Python’da Office matematiğini LaTeX’e nasıl dışa aktaracağınızı
   öğrenin. Bu adım adım kılavuz, denklemleri Word’den LaTeX formatına nasıl dışa aktaracağınızı
   gösterir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

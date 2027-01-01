@@ -5,7 +5,6 @@ date: 2026-09-18
 description: Crear un documento Word en blanco usando C# y establecer texto de marcador
   de posición, luego guardar el documento como docx. Aprender a insertar un control
   de texto sin formato y añadir el nombre del marcador de posición.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

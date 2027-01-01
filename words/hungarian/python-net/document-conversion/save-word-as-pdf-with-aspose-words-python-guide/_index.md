@@ -4,7 +4,6 @@ category: general
 date: 2026-08-11
 description: Mentse a Word fájlt PDF formátumba az Aspose.Words használatával Pythonban.
   Ismerje meg, hogyan konvertálhatja a docx-et PDF-re teljes kódrészletekkel és opciókkal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
