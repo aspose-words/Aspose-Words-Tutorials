@@ -212,6 +212,6 @@ Fühlen Sie sich frei, mit zusätzlichen Optionen in `PdfSaveOptions` zu experim
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Barrierefreies PDF aus DOCX erstellen – Komplett‑Leitfaden](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Barrierefreies PDF aus Word erstellen – Konvertieren zu PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Wie man Word mit Aspose.Words für Java zu PDF konvertiert](/words/english/java/document-converting/using-document-converting/)
+- [Barrierefreies PDF aus DOCX erstellen – Komplett‑Leitfaden](/words/de/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Barrierefreies PDF aus Word erstellen – Konvertieren zu PDF/UA](/words/de/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Wie man Word mit Aspose.Words für Java zu PDF konvertiert](/words/de/java/document-converting/using-document-converting/)

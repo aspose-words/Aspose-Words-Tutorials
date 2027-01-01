@@ -144,6 +144,6 @@ A continuación, explore temas relacionados como **vincular controles de conteni
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Agregar contenido usando Document Builder en Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/)
-- [Agregar un campo de formulario Combo Box a un documento Word con Aspose.Words para .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Agregar un campo de formulario Check Box a un documento Word con Aspose.Words para .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Agregar contenido usando Document Builder en Aspose.Words para .NET](/words/es/net/add-content-using-document-builder/)
+- [Agregar un campo de formulario Combo Box a un documento Word con Aspose.Words para .NET](/words/es/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Agregar un campo de formulario Check Box a un documento Word con Aspose.Words para .NET](/words/es/net/add-content-using-documentbuilder/insert-check-box/)

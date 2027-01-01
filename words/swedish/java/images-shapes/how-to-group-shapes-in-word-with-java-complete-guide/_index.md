@@ -236,6 +236,6 @@ Känn dig fri att experimentera, anpassa **rectangle shape code**, och dela dina
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Word‑dokument Java – Lägg till rektangelform med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Skapa rektangelform i Word med Java – Fullständig guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Skapa Word‑dokument Java – Lägg till rektangelform med skuggeffekt](/words/sv/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Skapa rektangelform i Word med Java – Fullständig guide](/words/sv/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/add-group-shape/)

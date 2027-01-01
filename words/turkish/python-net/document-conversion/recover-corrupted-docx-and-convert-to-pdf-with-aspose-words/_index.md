@@ -296,6 +296,6 @@ Tam bir uçtan uca iş akışını adım adım inceledik; bu iş akışı **bozu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Bozuk DOCX'i Kurtar ve Word'u Markdown'a Dönüştür](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Bozuk DOCX'i Kurtar – Word Belgesini Aç ve Yükle](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Word'den LaTeX Nasıl Dışa Aktarılır: DOCX'i Markdown'a Dönüştür ve PDF Olarak Kaydet](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Bozuk DOCX'i Kurtar ve Word'u Markdown'a Dönüştür](/words/tr/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Bozuk DOCX'i Kurtar – Word Belgesini Aç ve Yükle](/words/tr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word'den LaTeX Nasıl Dışa Aktarılır: DOCX'i Markdown'a Dönüştür ve PDF Olarak Kaydet](/words/tr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

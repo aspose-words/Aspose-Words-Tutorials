@@ -231,6 +231,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment charger un document markdown en Java avec des options d’importation personnalisées](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [Comment lire et charger un fichier Markdown en Java avec Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Comment charger du Markdown en Java – Guide complet](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Comment charger un document markdown en Java avec des options d’importation personnalisées](/words/fr/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [Comment lire et charger un fichier Markdown en Java avec Aspose.Words](/words/fr/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Comment charger du Markdown en Java – Guide complet](/words/fr/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

@@ -245,6 +245,6 @@ Em seguida, explore tópicos relacionados como **sign PDF with a PFX certificate
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Sign Document](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/pt/net/programming-with-digital-signatures/sign-document/)
+- [Sign Document](/words/pt/net/programming-with-digital-signatures/sign-document/)
+- [Sign Document](/words/pt/net/programming-with-digital-signatures/sign-document/)

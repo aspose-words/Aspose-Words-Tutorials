@@ -298,6 +298,6 @@ aw.License().set_license("Aspose.Words.lic")
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Python で Aspose.Words の Markdown ロードオプションをマスターして文書処理を強化する](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Python で Aspose.Words のドキュメント変数を管理する方法：完全ガイド](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [ドキュメント自動化の力を解き放つ：Python で Aspose.Words を使用して安全かつコンプライアンス対応の DOCX ファイルを作成する](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Python で Aspose.Words の Markdown ロードオプションをマスターして文書処理を強化する](/words/ja/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Python で Aspose.Words のドキュメント変数を管理する方法：完全ガイド](/words/ja/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [ドキュメント自動化の力を解き放つ：Python で Aspose.Words を使用して安全かつコンプライアンス対応の DOCX ファイルを作成する](/words/ja/python-net/security-protection/aspose-words-python-docx-security/)

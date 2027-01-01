@@ -247,6 +247,6 @@ Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu g
 
 ## Các hướng dẫn liên quan
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/vi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/vi/java/document-conversion-and-export/using-watermarks-to-documents/)

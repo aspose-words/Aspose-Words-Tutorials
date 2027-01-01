@@ -222,6 +222,6 @@ Programı çalıştırdığınızda `BlankDocument_WithFrenchText.docx` Word dos
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words ile .NET için Word Belgesi Oluşturun](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words ile Çok Sayfalı Word Belgesi Oluşturun](/words/english/net/add-content-using-document-builder/insert-break/)
-- [Aspose.Words ile .NET için Word Belgesi Oluşturun ve Stil Verin](/words/english/net/document-styling/apply-paragraph-style/)
+- [Aspose.Words ile .NET için Word Belgesi Oluşturun](/words/tr/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words ile Çok Sayfalı Word Belgesi Oluşturun](/words/tr/net/add-content-using-document-builder/insert-break/)
+- [Aspose.Words ile .NET için Word Belgesi Oluşturun ve Stil Verin](/words/tr/net/document-styling/apply-paragraph-style/)

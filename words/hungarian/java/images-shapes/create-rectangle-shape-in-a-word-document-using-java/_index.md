@@ -228,6 +228,6 @@ Nyugodtan kísérletezz a méretekkel, színekkel és elhelyezéssel, hogy a saj
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Téglalap alakzat létrehozása Java Word dokumentumban – Teljes lépésről‑lépésre útmutató](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
-- [Word dokumentum létrehozása Java – alakzat elrejtése és kitöltőszín beállítása](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Téglalap alakzat létrehozása Java Word dokumentumban – Teljes lépésről‑lépésre útmutató](/words/hu/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
+- [Word dokumentum létrehozása Java – alakzat elrejtése és kitöltőszín beállítása](/words/hu/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

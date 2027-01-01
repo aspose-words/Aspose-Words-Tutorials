@@ -196,5 +196,5 @@ Happy coding, and feel free to adapt the script to fit your own document‑proce
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/ja/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Save docx as txt – Export Word Math to LaTeX with C#](/words/ja/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

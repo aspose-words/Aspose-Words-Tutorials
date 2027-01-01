@@ -232,6 +232,6 @@ Happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Using Document Shapes in Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Using Document Shapes in Aspose.Words for Java](/words/nl/java/document-conversion-and-export/using-document-shapes/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/nl/net/working-with-shapes/add-group-shape/)

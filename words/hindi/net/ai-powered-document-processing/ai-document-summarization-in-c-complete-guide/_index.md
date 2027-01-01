@@ -247,6 +247,6 @@ namespace DocumentSummarizerDemo
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [रेंजेज़ से वर्ड दस्तावेज़ में टेक्स्ट प्राप्त करें](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [डॉक्यूमेंट को TXT के रूप में सहेजें – DOCX को साधारण टेक्स्ट में बदलने के लिए पूर्ण C# गाइड](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [वर्ड दस्तावेज़ में एन्कोडिंग के साथ लोड करें](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [रेंजेज़ से वर्ड दस्तावेज़ में टेक्स्ट प्राप्त करें](/words/hi/net/programming-with-ranges/ranges-get-text/)
+- [डॉक्यूमेंट को TXT के रूप में सहेजें – DOCX को साधारण टेक्स्ट में बदलने के लिए पूर्ण C# गाइड](/words/hi/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [वर्ड दस्तावेज़ में एन्कोडिंग के साथ लोड करें](/words/hi/net/programming-with-loadoptions/load-with-encoding/)

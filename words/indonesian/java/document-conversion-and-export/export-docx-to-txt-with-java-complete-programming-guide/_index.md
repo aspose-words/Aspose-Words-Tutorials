@@ -224,6 +224,6 @@ Selamat coding, semoga file teks Anda selalu kaya Unicode!
 
 ## Tutorial Terkait
 
-- [Konversi Docx ke Txt](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – Konversi DOCX ke PDF di Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Konversi Docx ke Txt](/words/id/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – Konversi DOCX ke PDF di Java](/words/id/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/id/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

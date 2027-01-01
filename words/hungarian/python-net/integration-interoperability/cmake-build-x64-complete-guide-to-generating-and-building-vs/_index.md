@@ -210,6 +210,6 @@ Nyugodtan kísérletezz, törj el dolgokat, majd építs újra – hiszen ez a l
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy további API‑funkciókat saját projektjeidben is felfedezhess.
 
-- [Táblázat építése](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Stílussal ellátott táblázat építése](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Szegélyekkel ellátott táblázat építése](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Táblázat építése](/words/hu/net/add-content-using-documentbuilder/build-table/)
+- [Stílussal ellátott táblázat építése](/words/hu/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Szegélyekkel ellátott táblázat építése](/words/hu/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

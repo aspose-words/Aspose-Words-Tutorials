@@ -170,6 +170,6 @@ doc.save("YOUR_DIRECTORY/sample_modified.docx")
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Words for Python 恢复损坏的 docx 文件](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
-- [如何在 Python 中使用 Aspose.Words 将 DOCX 转换为 PDF](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [如何将 Word 保存为 PDF 并将 DOCX 转换为 Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [如何使用 Aspose.Words for Python 恢复损坏的 docx 文件](/words/zh/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
+- [如何在 Python 中使用 Aspose.Words 将 DOCX 转换为 PDF](/words/zh/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [如何将 Word 保存为 PDF 并将 DOCX 转换为 Markdown](/words/zh/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

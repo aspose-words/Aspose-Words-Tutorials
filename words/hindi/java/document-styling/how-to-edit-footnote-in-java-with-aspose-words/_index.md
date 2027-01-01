@@ -209,6 +209,6 @@ public class FootnoteSeparatorDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर सीखने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [फुटनोट और एंड नोट पोजीशन सेट करें](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java में LoadOptions सेट करना](/words/english/java/document-loading-and-saving/using-load-options/)
+- [फुटनोट और एंड नोट पोजीशन सेट करें](/words/hi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java में LoadOptions सेट करना](/words/hi/java/document-loading-and-saving/using-load-options/)

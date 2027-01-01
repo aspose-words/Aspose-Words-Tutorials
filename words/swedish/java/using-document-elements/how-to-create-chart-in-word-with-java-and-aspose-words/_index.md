@@ -198,6 +198,6 @@ Känn dig fri att experimentera med stilalternativen, diagramdimensionerna och d
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Skapa tomt Word‑dokument med Aspose.Words – Steg‑för‑steg‑guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-- [Skapa Word‑dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-charts/)
+- [Skapa tomt Word‑dokument med Aspose.Words – Steg‑för‑steg‑guide](/words/sv/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Skapa Word‑dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/sv/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

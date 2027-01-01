@@ -256,6 +256,6 @@ A program futtatása megmutatja, hogyan **load file from directory**, **set docu
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [sérült docx helyreállítása Aspose.Words segítségével – helyreállítási mód és betöltési beállítások beállítása](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [Hogyan töltsünk be RTF dokumentumokat az RTF betöltési beállítások konfigurálásával az Aspose.Words for Java-ban](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Markdown betöltési beállítások mesterfokon az Aspose.Words for Java segítségével](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [sérült docx helyreállítása Aspose.Words segítségével – helyreállítási mód és betöltési beállítások beállítása](/words/hu/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Hogyan töltsünk be RTF dokumentumokat az RTF betöltési beállítások konfigurálásával az Aspose.Words for Java-ban](/words/hu/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Markdown betöltési beállítások mesterfokon az Aspose.Words for Java segítségével](/words/hu/java/document-operations/master-markdown-load-options-aspose-words-java/)

@@ -200,4 +200,4 @@ namespace WordToPdfWithFontTracking
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ PDF إلى صيغة Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [حفظ PDF إلى صيغة Word (Docx)](/words/ar/net/basic-conversions/pdf-to-docx/)

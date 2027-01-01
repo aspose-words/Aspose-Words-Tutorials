@@ -166,5 +166,5 @@ Console.WriteLine($"Document saved to {outputPath}");
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
 - [Word दस्तावेज़ बनाएं – आयत आकार और शैडो डालें C# में](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
-- [Word दस्तावेज़ को प्रोग्रामेटिकली बनाएं और C# में आकारों को समूहित करें](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
+- [Word दस्तावेज़ को प्रोग्रामेटिकली बनाएं और C# में आकारों को समूहित करें](/words/hi/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [C# में ग्रुप शेप के साथ Word दस्तावेज़ को प्रोग्रामेटिकली बनाएं](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)

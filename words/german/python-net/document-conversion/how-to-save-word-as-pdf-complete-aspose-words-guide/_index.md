@@ -235,6 +235,6 @@ Wenn Sie auf ein Problem stoßen oder eine clevere Optimierung teilen möchten, 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Dokument mit Aspose.Words für Java als PDF speichert](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Word als PDF speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [docx als pdf speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Wie man ein Dokument mit Aspose.Words für Java als PDF speichert](/words/de/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Word als PDF speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/de/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [docx als pdf speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/de/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

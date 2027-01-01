@@ -242,6 +242,6 @@ Document saved successfully.
 
 ## 다음에 배울 내용
 
-- [Word 문서에서 경고 콜백](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Aspose.Words Java에서 테마 색상 및 폰트 맞춤화: 종합 가이드](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Aspose.Words Java를 사용한 Word 문서 변경 추적: 문서 개정에 대한 완전 가이드](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Word 문서에서 경고 콜백](/words/ko/net/programming-with-loadoptions/warning-callback/)
+- [Aspose.Words Java에서 테마 색상 및 폰트 맞춤화: 종합 가이드](/words/ko/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Aspose.Words Java를 사용한 Word 문서 변경 추적: 문서 개정에 대한 완전 가이드](/words/ko/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

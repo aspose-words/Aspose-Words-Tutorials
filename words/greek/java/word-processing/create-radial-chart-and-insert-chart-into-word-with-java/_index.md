@@ -229,6 +229,6 @@ public class RadialChartExample {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Εισαγωγή διαγράμματος περιοχής σε έγγραφο Word](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας Aspose.Words for Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Εισαγωγή διαγράμματος περιοχής σε έγγραφο Word](/words/el/net/programming-with-charts/insert-area-chart/)

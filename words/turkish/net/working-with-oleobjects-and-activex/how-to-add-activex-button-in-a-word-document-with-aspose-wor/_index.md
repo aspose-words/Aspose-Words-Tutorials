@@ -211,6 +211,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words Kullanarak Başlık ve Altbilgi ile Word Belgesi Oluşturma](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words Kullanarak Tablo ile Word Belgesi Oluşturma](/words/english/net/add-content-using-document-builder/build-table/)
+- [Aspose.Words Kullanarak Başlık ve Altbilgi ile Word Belgesi Oluşturma](/words/tr/net/header-footer-formatting/create-header-footer/)
+- [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/tr/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words Kullanarak Tablo ile Word Belgesi Oluşturma](/words/tr/net/add-content-using-document-builder/build-table/)

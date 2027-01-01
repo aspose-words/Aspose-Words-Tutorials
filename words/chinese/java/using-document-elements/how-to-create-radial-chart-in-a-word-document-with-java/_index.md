@@ -181,6 +181,6 @@ public class RadialChartExample {
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在项目中进一步使用这些技巧。每个资源都提供了完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方案。
 
-- [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
-- [Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [在图表中设置数据标签的默认选项](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [如何使用 Aspose.Words for Java 创建柱状图](/words/zh/java/document-conversion-and-export/using-charts/)
+- [Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/zh/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [在图表中设置数据标签的默认选项](/words/zh/net/programming-with-charts/default-options-for-data-labels/)

@@ -230,6 +230,6 @@ doc.LoadOptions.Password = "docPassword";
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/ru/net/programming-with-digital-signatures/sign-document/)
+- [Word Document - How to Remove Content](/words/ru/net/remove-content/)
+- [Sign Document](/words/ru/net/programming-with-digital-signatures/sign-document/)

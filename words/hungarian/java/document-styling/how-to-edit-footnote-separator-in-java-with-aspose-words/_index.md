@@ -254,6 +254,6 @@ Nyugodtan kísérletezz más karakterekkel vagy szavakkal, hogy illeszkedjenek a
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Dokumentum Stílus Elválasztó beszúrása Wordben](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Bekezdés Stílus Elválasztó lekérése Word dokumentumban](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [Hogyan töltsünk be Word dokumentumokat Aspose.Words Java-val: Átfogó útmutató](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Dokumentum Stílus Elválasztó beszúrása Wordben](/words/hu/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Bekezdés Stílus Elválasztó lekérése Word dokumentumban](/words/hu/net/document-formatting/get-paragraph-style-separator/)
+- [Hogyan töltsünk be Word dokumentumokat Aspose.Words Java-val: Átfogó útmutató](/words/hu/java/document-operations/aspose-words-java-master-word-processing/)

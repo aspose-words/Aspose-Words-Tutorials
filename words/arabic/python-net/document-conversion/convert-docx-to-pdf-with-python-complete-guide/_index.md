@@ -267,6 +267,6 @@ for docx_path in SOURCE_DIR.glob("*.docx"):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/ar/java/document-converting/using-document-converting/)
+- [Convert Word File to PDF](/words/ar/net/basic-conversions/docx-to-pdf/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/ar/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)

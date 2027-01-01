@@ -268,5 +268,5 @@ Experimente o script, adapte‑o aos seus pipelines e deixe a capacidade de **ex
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Salvar documento como TXT – Guia rápido para exportar matemática do Word](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [Converter docx para markdown – Exportar equações matemáticas para LaTeX com Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Salvar documento como TXT – Guia rápido para exportar matemática do Word](/words/pt/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [Converter docx para markdown – Exportar equações matemáticas para LaTeX com Aspose.Words](/words/pt/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

@@ -218,6 +218,6 @@ Készen állsz a továbblépésre? Próbáld meg konvertálni a táblázatokat, 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [save docx as markdown – Teljes C# útmutató kékkivonattal](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Word konvertálása Markdownra C#‑ban – Teljes útmutató kékkivonattal](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-- [Word képek mentése – Word konvertálása Markdownra Aspose‑szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [save docx as markdown – Teljes C# útmutató kékkivonattal](/words/hu/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Word konvertálása Markdownra C#‑ban – Teljes útmutató kékkivonattal](/words/hu/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [Word képek mentése – Word konvertálása Markdownra Aspose‑szal](/words/hu/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

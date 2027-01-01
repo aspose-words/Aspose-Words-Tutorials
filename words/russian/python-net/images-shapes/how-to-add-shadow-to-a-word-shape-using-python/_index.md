@@ -214,5 +214,5 @@ shape = doc.inline_shapes[0]._inline
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать документ Word на Java – добавить прямоугольную фигуру с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Как сохранить Markdown из Word – полное руководство на Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Создать документ Word на Java – добавить прямоугольную фигуру с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Как сохранить Markdown из Word – полное руководство на Python](/words/ru/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

@@ -212,5 +212,5 @@ Máte otázky nebo chcete sdílet své úpravy? Zanechte komentář níže a š�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Save docx as txt – Export Word Math to LaTeX with C#](/words/cs/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/cs/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

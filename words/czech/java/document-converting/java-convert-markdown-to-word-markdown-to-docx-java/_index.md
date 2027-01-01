@@ -211,6 +211,6 @@ public class Main {
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-- [Převod HTML do DOCX s Aspose.Words pro Java](/words/english/java/document-converting/converting-html-documents/)
-- [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/cs/java/document-converting/using-document-converting/)
+- [Převod HTML do DOCX s Aspose.Words pro Java](/words/cs/java/document-converting/converting-html-documents/)
+- [Jak převést DOCX na PNG v Javě – Aspose.Words](/words/cs/java/document-converting/converting-documents-images/)

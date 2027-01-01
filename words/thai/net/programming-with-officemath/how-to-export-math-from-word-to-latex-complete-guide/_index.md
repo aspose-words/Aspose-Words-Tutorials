@@ -229,4 +229,4 @@ System.IO.File.WriteAllText(
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่อธิบายในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [บันทึกเอกสารเป็น Txt – ส่งออกสมการ Word ไปยัง LaTeX ด้วย C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [บันทึกเอกสารเป็น Txt – ส่งออกสมการ Word ไปยัง LaTeX ด้วย C#](/words/th/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

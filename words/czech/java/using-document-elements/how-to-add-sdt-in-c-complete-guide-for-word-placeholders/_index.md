@@ -219,6 +219,6 @@ Dále prozkoumejte související témata, jako je **insert rich text control**, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Jak vytvořit editovatelné rozsahy v dokumentech jen pro čtení pomocí Aspose.Words pro Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Přidání záložek do Wordu pomocí Aspose.Words pro Java – Vložení, aktualizace, smazání](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Jak vytvořit editovatelné rozsahy v dokumentech jen pro čtení pomocí Aspose.Words pro Java](/words/cs/java/security-protection/editable-ranges-aspose-words-java/)
+- [Přidání záložek do Wordu pomocí Aspose.Words pro Java – Vložení, aktualizace, smazání](/words/cs/java/content-management/aspose-words-java-manage-bookmarks/)

@@ -251,6 +251,6 @@ Teraz wiesz **jak wykonać scalanie korespondencji** danych przy użyciu Aspose.
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zastąpić znaczniki w plikach docx przy użyciu Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [Jak wykonać scalanie korespondencji i konwersję DOCX do PDF w C# – Kompletny przewodnik Aspose](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Jak scalić wiele plików DOCX przy użyciu Aspose.Words dla Java](/words/english/java/document-merging/using-document-merging/)
+- [Jak zastąpić znaczniki w plikach docx przy użyciu Aspose.Words](/words/pl/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [Jak wykonać scalanie korespondencji i konwersję DOCX do PDF w C# – Kompletny przewodnik Aspose](/words/pl/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Jak scalić wiele plików DOCX przy użyciu Aspose.Words dla Java](/words/pl/java/document-merging/using-document-merging/)

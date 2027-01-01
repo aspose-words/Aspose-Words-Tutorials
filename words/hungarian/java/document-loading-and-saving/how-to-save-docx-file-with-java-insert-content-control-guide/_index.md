@@ -236,6 +236,6 @@ Próbáld ki, módosítsd a helyőrző szöveget, és figyeld meg, milyen gyorsa
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to save document as pdf with Aspose.Words for Java](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/hu/java/document-loading-and-saving/loading-and-saving-html-documents/)

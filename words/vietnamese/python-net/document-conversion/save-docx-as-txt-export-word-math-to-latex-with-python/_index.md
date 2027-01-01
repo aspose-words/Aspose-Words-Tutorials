@@ -268,5 +268,5 @@ Hãy thử chạy script, tùy biến cho quy trình của bạn, và để kh�
 
 Các tutorial dưới đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Save Document as TXT – Quick Guide to Exporting Word Math](/words/vi/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/vi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

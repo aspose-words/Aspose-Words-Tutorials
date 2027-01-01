@@ -192,4 +192,4 @@ Feel free to experiment with other languages, add error handling, or integrate t
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
+- [Word Document - How to Remove Content](/words/net/remove-content/)

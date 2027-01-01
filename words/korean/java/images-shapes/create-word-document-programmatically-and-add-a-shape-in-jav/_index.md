@@ -200,6 +200,6 @@ Document created successfully.
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Aspose.Words for Java로 빈 Word 문서 만들기](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-- [Java를 사용해 Word 문서에서 도형 숨기기](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Java Word Document – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java로 빈 Word 문서 만들기](/words/ko/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Java를 사용해 Word 문서에서 도형 숨기기](/words/ko/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Java Word Document – 그림자 효과가 있는 사각형 도형 추가](/words/ko/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

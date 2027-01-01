@@ -241,6 +241,6 @@ Recovered document saved successfully.
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [भ्रष्ट docx को पुनर्प्राप्त करें – दस्तावेज़ को ठीक करने और प्रोसेस करने के लिए पूर्ण गाइड](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में कैसे सहेजें](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Java में DOCX को PNG में कैसे बदलें – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [भ्रष्ट docx को पुनर्प्राप्त करें – दस्तावेज़ को ठीक करने और प्रोसेस करने के लिए पूर्ण गाइड](/words/hi/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में कैसे सहेजें](/words/hi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Java में DOCX को PNG में कैसे बदलें – Aspose.Words](/words/hi/java/document-converting/converting-documents-images/)

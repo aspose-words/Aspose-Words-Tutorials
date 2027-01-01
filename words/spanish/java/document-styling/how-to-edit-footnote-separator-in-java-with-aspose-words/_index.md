@@ -256,6 +256,6 @@ A continuación, podrías explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Insert Document Style Separator in Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Get Paragraph Style Separator In Word Document](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Insert Document Style Separator in Word](/words/es/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Get Paragraph Style Separator In Word Document](/words/es/net/document-formatting/get-paragraph-style-separator/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/es/java/document-operations/aspose-words-java-master-word-processing/)

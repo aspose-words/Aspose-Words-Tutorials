@@ -247,4 +247,4 @@ public class WordButtonDemo {
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [程式化建立 Word 文件並新增 ActiveX 按鈕](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [程式化建立 Word 文件並新增 ActiveX 按鈕](/words/zh-hant/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

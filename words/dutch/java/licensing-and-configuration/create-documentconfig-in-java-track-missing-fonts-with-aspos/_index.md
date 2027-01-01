@@ -220,6 +220,6 @@ Veel plezier met coderen, en moge je PDF's altijd weergeven met de verwachte let
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Lettertypen gebruiken in Aspose.Words voor Java](/words/english/java/using-document-elements/using-fonts/)
-- [Thema‑kleuren & lettertypen aanpassen in Aspose.Words Java: Een uitgebreide gids](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Hoe PDF‑documenten maken met Aspose.Words voor Java | Document Processing API](/words/english/java/)
+- [Lettertypen gebruiken in Aspose.Words voor Java](/words/nl/java/using-document-elements/using-fonts/)
+- [Thema‑kleuren & lettertypen aanpassen in Aspose.Words Java: Een uitgebreide gids](/words/nl/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Hoe PDF‑documenten maken met Aspose.Words voor Java | Document Processing API](/words/nl/java/)

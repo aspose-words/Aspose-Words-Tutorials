@@ -232,5 +232,5 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengonversi File Docx ke Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Menguasai Aspose.Words untuk Python: Memformat Tabel dan Daftar Markdown](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
+- [Mengonversi File Docx ke Markdown](/words/id/net/basic-conversions/docx-to-markdown/)
+- [Menguasai Aspose.Words untuk Python: Memformat Tabel dan Daftar Markdown](/words/id/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)

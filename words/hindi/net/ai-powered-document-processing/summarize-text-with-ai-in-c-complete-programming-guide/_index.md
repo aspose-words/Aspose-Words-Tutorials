@@ -278,6 +278,6 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 
 निम्नलिखित ट्यूटोरियल उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API सुविधाओं में निपुण हो सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगा सकें।
 
-- [Word दस्तावेज़ - खोजें और बदलें टेक्स्ट](/words/english/net/find-and-replace-text/)
-- [रेंजेज़ - Word दस्तावेज़ में टेक्स्ट प्राप्त करें](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Word दस्तावेज़ में बुकमार्केड टेक्स्ट कॉपी करें](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Word दस्तावेज़ - खोजें और बदलें टेक्स्ट](/words/hi/net/find-and-replace-text/)
+- [रेंजेज़ - Word दस्तावेज़ में टेक्स्ट प्राप्त करें](/words/hi/net/programming-with-ranges/ranges-get-text/)
+- [Word दस्तावेज़ में बुकमार्केड टेक्स्ट कॉपी करें](/words/hi/net/programming-with-bookmarks/copy-bookmarked-text/)

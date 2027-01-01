@@ -216,6 +216,6 @@ Poniżej znajduje się kompletny, samodzielny program Java, który możesz skopi
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować Word do PDF przy użyciu Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Konwersja HTML do DOCX z Aspose.Words for Java](/words/english/java/document-converting/converting-html-documents/)
-- [Jak konwertować DOCX do PNG w Javie – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Jak konwertować Word do PDF przy użyciu Aspose.Words for Java](/words/pl/java/document-converting/using-document-converting/)
+- [Konwersja HTML do DOCX z Aspose.Words for Java](/words/pl/java/document-converting/converting-html-documents/)
+- [Jak konwertować DOCX do PNG w Javie – Aspose.Words](/words/pl/java/document-converting/converting-documents-images/)

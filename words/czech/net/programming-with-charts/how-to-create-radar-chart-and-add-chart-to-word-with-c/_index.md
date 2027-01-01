@@ -200,6 +200,6 @@ Nyní víte, jak **vytvořit radarový graf** a **přidat graf do Wordu** pomoc�
 
 Následující tutoriály se zabývají úzce souvisejícími tématy, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
+- [Insert Scatter Chart in Word Document](/words/cs/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/cs/net/working-with-charts/insert-column-chart/)
+- [Hide Chart Axis In A Word Document](/words/cs/net/programming-with-charts/hide-chart-axis/)

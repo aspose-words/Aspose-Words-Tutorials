@@ -299,6 +299,6 @@ Artık sağlam, üretim‑hazır bir
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Word'den LaTeX Nasıl Dışa Aktarılır: DOCX'i Markdown'a Dönüştür ve PDF Olarak Kaydet](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [DOCX Dönüştürürken Markdown'a Görüntü Nasıl Gömülür](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [docx'i markdown'a Dönüştür – Matematik Denklemlerini Aspose.Words ile LaTeX'e Dışa Aktar](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Word'den LaTeX Nasıl Dışa Aktarılır: DOCX'i Markdown'a Dönüştür ve PDF Olarak Kaydet](/words/tr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [DOCX Dönüştürürken Markdown'a Görüntü Nasıl Gömülür](/words/tr/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [docx'i markdown'a Dönüştür – Matematik Denklemlerini Aspose.Words ile LaTeX'e Dışa Aktar](/words/tr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

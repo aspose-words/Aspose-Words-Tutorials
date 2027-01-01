@@ -168,6 +168,6 @@ N'hésitez pas à expérimenter avec des variantes, comme masquer des graphiques
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Masquer l'axe du graphique dans un document Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Afficher/Masquer le contenu bookmarké dans un document Word](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Masquer l'axe du graphique dans un document Word](/words/fr/net/programming-with-charts/hide-chart-axis/)
+- [Afficher/Masquer le contenu bookmarké dans un document Word](/words/fr/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/fr/net/add-content-using-document-builder/insert-inline-image/)

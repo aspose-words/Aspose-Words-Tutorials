@@ -238,6 +238,6 @@ Cobalah, ubah teks placeholder, dan lihat betapa cepatnya Anda dapat menghasilka
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words for Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words for Java](/words/id/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words for Java](/words/id/java/document-loading-and-saving/loading-and-saving-html-documents/)

@@ -290,5 +290,5 @@ A: Ναι. Χρησιμοποιήστε `Converter.Convert(Stream source, Stream
 
 ## Σχετικά Μαθήματα
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Convert Word File to PDF](/words/el/net/basic-conversions/docx-to-pdf/)
+- [Export Word Document Header Footer Bookmarks to PDF Document](/words/el/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

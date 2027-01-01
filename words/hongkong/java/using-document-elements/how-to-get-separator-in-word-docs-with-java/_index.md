@@ -287,6 +287,6 @@ Footnote ID 3 separator: -
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索替代實作方式。
 
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/zh-hant/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to remove footers from Word documents using Aspose.Words for Java](/words/zh-hant/java/document-manipulation/removing-content-from-documents/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/zh-hant/java/document-converting/using-document-converting/)

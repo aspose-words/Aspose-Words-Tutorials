@@ -226,6 +226,6 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın. Kodlamakt
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Java'da LoadOptions Nasıl Ayarlanır](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Aspose.Words for Java kullanarak Word belgelerinden altbilgileri nasıl kaldırılır](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java: Word Belge İşleme İçin Kapsamlı Rehber](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java'da LoadOptions Nasıl Ayarlanır](/words/tr/java/document-loading-and-saving/using-load-options/)
+- [Aspose.Words for Java kullanarak Word belgelerinden altbilgileri nasıl kaldırılır](/words/tr/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java: Word Belge İşleme İçin Kapsamlı Rehber](/words/tr/java/document-operations/aspose-words-java-master-word-processing/)

@@ -216,6 +216,6 @@ if recovery_info:
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [भ्रष्ट DOCX पुनर्प्राप्ति – Word दस्तावेज़ खोलें और लोड करें](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [भ्रष्ट DOCX पुनर्प्राप्ति एवं Word को Markdown में परिवर्तित करें](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [docx को कैसे पुनर्प्राप्त करें – रिकवरी मोड सेट करें और भ्रष्ट Word फ़ाइलें खोलें](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [भ्रष्ट DOCX पुनर्प्राप्ति – Word दस्तावेज़ खोलें और लोड करें](/words/hi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [भ्रष्ट DOCX पुनर्प्राप्ति एवं Word को Markdown में परिवर्तित करें](/words/hi/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [docx को कैसे पुनर्प्राप्त करें – रिकवरी मोड सेट करें और भ्रष्ट Word फ़ाइलें खोलें](/words/hi/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

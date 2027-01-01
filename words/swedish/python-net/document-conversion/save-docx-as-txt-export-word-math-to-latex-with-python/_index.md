@@ -266,5 +266,5 @@ Ge skriptet en provkörning, anpassa det till dina egna pipelines, och låt **ex
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara dokument som TXT – Snabbguide för att exportera Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Spara dokument som TXT – Snabbguide för att exportera Word Math](/words/sv/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/sv/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

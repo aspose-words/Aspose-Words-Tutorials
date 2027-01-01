@@ -249,5 +249,5 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/de/net/working-with-shapes/insert-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/de/net/working-with-shapes/add-group-shape/)

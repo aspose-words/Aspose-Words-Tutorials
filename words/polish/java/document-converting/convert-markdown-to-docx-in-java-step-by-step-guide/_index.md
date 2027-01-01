@@ -243,5 +243,5 @@ Od tego momentu możesz badać zaawansowane scenariusze, takie jak stosowanie ni
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertuj plik Docx na Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Konwertuj docx na markdown – Eksportuj równania matematyczne do LaTeX przy użyciu Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Konwertuj plik Docx na Markdown](/words/pl/net/basic-conversions/docx-to-markdown/)
+- [Konwertuj docx na markdown – Eksportuj równania matematyczne do LaTeX przy użyciu Aspose.Words](/words/pl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

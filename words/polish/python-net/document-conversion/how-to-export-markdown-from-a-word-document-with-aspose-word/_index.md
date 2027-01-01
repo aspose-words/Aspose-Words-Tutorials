@@ -207,4 +207,4 @@ Teraz wiesz, **how to export markdown** z dokumentu Word przy użyciu Aspose.Wor
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak osadzić obrazy w Markdown przy konwersji DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Jak osadzić obrazy w Markdown przy konwersji DOCX](/words/pl/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

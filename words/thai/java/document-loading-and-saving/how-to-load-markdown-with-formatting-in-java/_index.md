@@ -229,6 +229,6 @@ Rendered HTML snippet:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีโหลดเอกสาร markdown ใน Java ด้วยตัวเลือกการนำเข้าที่กำหนดเอง](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [วิธีอ่านและโหลดไฟล์ Markdown ใน Java ด้วย Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [วิธีโหลด Markdown ใน Java – คู่มือเต็ม](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [วิธีโหลดเอกสาร markdown ใน Java ด้วยตัวเลือกการนำเข้าที่กำหนดเอง](/words/th/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [วิธีอ่านและโหลดไฟล์ Markdown ใน Java ด้วย Aspose.Words](/words/th/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [วิธีโหลด Markdown ใน Java – คู่มือเต็ม](/words/th/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

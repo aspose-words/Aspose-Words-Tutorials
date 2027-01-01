@@ -227,5 +227,5 @@ We’ve just covered how to **save Word as PDF** while ensuring that floating sh
 
 ## What Should You Learn Next?
 
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

@@ -263,6 +263,6 @@ Farklı sertifika tipleri, imza politikaları ya da XML‑DSig yerine ayrık bir
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Detect Digital Signature on Word Document](/words/tr/net/programming-with-fileformat/detect-document-signatures/)
+- [Access And Verify Signature In Word Document](/words/tr/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Signing Existing Signature Line In Word Document](/words/tr/net/programming-with-digital-signatures/signing-existing-signature-line/)

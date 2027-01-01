@@ -181,6 +181,6 @@ De placeholder “Enter text here” verschijnt in lichtgrijs. Klikken in het va
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Content control toevoegen in Word‑document met Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Leeg Word‑document maken en een plain‑text control invoegen](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [DOCX‑bestand opslaan met Java – Gids voor het invoegen van een content control](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Content control toevoegen in Word‑document met Aspose.Words](/words/nl/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Leeg Word‑document maken en een plain‑text control invoegen](/words/nl/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [DOCX‑bestand opslaan met Java – Gids voor het invoegen van een content control](/words/nl/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

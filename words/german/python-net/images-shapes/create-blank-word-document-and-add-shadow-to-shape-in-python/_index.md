@@ -200,6 +200,6 @@ Experimentieren Sie gern mit den Parametern und integrieren Sie diese Technik in
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [How to add shadow to a Word shape using Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [Add Shadow to Shape in Word with Python – Complete Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [Create Blank Word Document and Add Shadow to Shape – Full Python Guide](/words/de/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [How to add shadow to a Word shape using Python](/words/de/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [Add Shadow to Shape in Word with Python – Complete Guide](/words/de/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

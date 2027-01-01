@@ -204,6 +204,6 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή Στήλης Γραφήματος σε Έγγραφο Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Εισαγωγή Απλού Στήλης Γραφήματος σε Έγγραφο Word](/words/english/net/programming-with-charts/insert-simple-column-chart/)
-- [Εισαγωγή Γραφήματος Περιοχής σε Έγγραφο Word](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Εισαγωγή Στήλης Γραφήματος σε Έγγραφο Word](/words/el/net/programming-with-charts/insert-column-chart/)
+- [Εισαγωγή Απλού Στήλης Γραφήματος σε Έγγραφο Word](/words/el/net/programming-with-charts/insert-simple-column-chart/)
+- [Εισαγωγή Γραφήματος Περιοχής σε Έγγραφο Word](/words/el/net/programming-with-charts/insert-area-chart/)

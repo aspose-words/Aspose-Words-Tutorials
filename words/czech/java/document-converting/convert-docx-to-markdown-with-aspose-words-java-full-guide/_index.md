@@ -261,6 +261,6 @@ Máte nějaký tip, který byste chtěli sdílet—např. způsob, jak vložit S
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Convert HTML to DOCX with Aspose.Words for Java](/words/english/java/document-converting/converting-html-documents/)
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/cs/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Convert HTML to DOCX with Aspose.Words for Java](/words/cs/java/document-converting/converting-html-documents/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/cs/java/document-converting/converting-documents-images/)

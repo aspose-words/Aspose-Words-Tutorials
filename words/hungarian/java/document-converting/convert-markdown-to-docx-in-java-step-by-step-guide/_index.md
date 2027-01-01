@@ -245,5 +245,5 @@ Nyugodtan kísérletezz különböző Markdown funkciókkal, és oszd meg tapasz
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Docx fájl konvertálása Markdown‑ra](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Docx konvertálása markdown‑ra – Matematikai egyenletek exportálása LaTeX‑be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Docx fájl konvertálása Markdown‑ra](/words/hu/net/basic-conversions/docx-to-markdown/)
+- [Docx konvertálása markdown‑ra – Matematikai egyenletek exportálása LaTeX‑be az Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

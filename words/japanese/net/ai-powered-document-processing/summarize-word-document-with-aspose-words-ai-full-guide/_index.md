@@ -289,5 +289,5 @@ A: 現在の `DocumentSummarizer` では直接的なトーン指定はサポー�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)  
-- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Create and Style a Word Document in Aspose.Words for .NET](/words/ja/net/document-styling/apply-paragraph-style/)  
+- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/ja/net/working-with-watermark/add-text-watermark/)

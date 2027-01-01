@@ -147,6 +147,6 @@ Tiếp theo, hãy thử kết hợp kỹ thuật này với các tùy chọn đ�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [How to apply shadow effect to a Word shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [Create Word Document Python – Add Shadow to Shape Guide](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/vi/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [How to apply shadow effect to a Word shape with Aspose.Words](/words/vi/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [Create Word Document Python – Add Shadow to Shape Guide](/words/vi/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

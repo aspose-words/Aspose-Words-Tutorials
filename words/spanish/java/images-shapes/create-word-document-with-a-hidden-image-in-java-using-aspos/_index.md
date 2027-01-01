@@ -172,6 +172,6 @@ Estas extensiones te permiten crear pipelines de generación de documentos sofis
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Insert Inline Image In Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Insert Floating Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Insert Inline Image In Word Document using Aspose.Words](/words/es/net/add-content-using-document-builder/insert-inline-image/)
+- [Insert Floating Image In Word Document](/words/es/net/add-content-using-documentbuilder/insert-floating-image/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/es/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

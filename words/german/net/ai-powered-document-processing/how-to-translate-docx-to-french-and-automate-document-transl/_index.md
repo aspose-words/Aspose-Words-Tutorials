@@ -250,6 +250,6 @@ Experimentieren Sie gern mit dem Code, passen Sie ihn an Ihre eigenen Dateistruk
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Java Text Summarization & Translation with Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Java Text Summarization & Translation with Aspose.Words & AI](/words/de/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [AI Summarization & Translation in Python&#58; Aspose.Words and OpenAI Guide](/words/de/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [How to create plain text file with Aspose.Words for Java](/words/de/java/document-loading-and-saving/saving-documents-as-text-files/)

@@ -209,6 +209,6 @@ Belirli bir bozulma kalıbı hakkında sorularınız mı var, ya da onlarca dosy
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları ayrıntılı bir şekilde ele alır. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir, böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [how to recover docx – C# guide for corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/tr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/tr/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [how to recover docx – C# guide for corrupted Word files](/words/tr/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)

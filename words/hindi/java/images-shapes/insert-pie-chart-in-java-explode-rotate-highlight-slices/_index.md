@@ -216,6 +216,6 @@ public class PieChartDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में माहिर बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Java के लिए Aspose.Words का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
-- [Scatter चार्ट डालें](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [Area चार्ट डालें](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [Java के लिए Aspose.Words का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/hi/java/document-conversion-and-export/using-charts/)
+- [Scatter चार्ट डालें](/words/hi/net/programming-with-charts/insert-scatter-chart/)
+- [Area चार्ट डालें](/words/hi/net/programming-with-charts/insert-area-chart/)

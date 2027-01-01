@@ -184,6 +184,6 @@ Lycka till med kodandet, och tveka inte att lämna en kommentar om du stöter p�
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Lägg till bokmärken i Word med Aspose.Words för Java – Infoga, uppdatera, ta bort](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [Hur man lägger till vattenstämpel i dokument med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Lägg till bokmärken i Word med Aspose.Words för Java – Infoga, uppdatera, ta bort](/words/sv/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Hur man lägger till vattenstämpel i dokument med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-watermarks-to-documents/)

@@ -219,6 +219,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行深入。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [使用 Aspose.Words 创建带页眉页脚的 Word 文档](/words/english/net/header-footer-formatting/create-header-footer/)
-- [使用 Aspose.Words 创建带表格的 Word 文档](/words/english/net/add-content-using-document-builder/build-table/)
+- [创建新 Word 文档](/words/zh/net/add-content-using-documentbuilder/create-new-document/)
+- [使用 Aspose.Words 创建带页眉页脚的 Word 文档](/words/zh/net/header-footer-formatting/create-header-footer/)
+- [使用 Aspose.Words 创建带表格的 Word 文档](/words/zh/net/add-content-using-document-builder/build-table/)

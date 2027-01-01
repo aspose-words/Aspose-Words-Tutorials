@@ -228,5 +228,5 @@ Acabamos de mostrar cómo **recover corrupted docx**, **exportar Word a Markdown
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [how to recover docx – C# guide for corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [how to recover docx – C# guide for corrupted Word files](/words/es/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/es/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

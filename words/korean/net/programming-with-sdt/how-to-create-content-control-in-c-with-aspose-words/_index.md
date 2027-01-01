@@ -216,6 +216,6 @@ Happy coding!
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 관련된 주제를 자세히 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/ko/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/ko/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/ko/net/programming-with-sdt/rich-text-box-content-control/)

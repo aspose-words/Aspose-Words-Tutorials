@@ -183,5 +183,5 @@ public class PieChartDemo {
 
 บทเรียนต่อไปนี้เกี่ยวกับหัวข้อที่ใกล้เคียงและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีแทรกแผนภูมิวงกลมลงในเอกสาร Word ด้วย Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [วิธีระเบิดส่วนของแผนภูมิวงกลมใน Java – บทเรียนแผนภูมิ Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [วิธีแทรกแผนภูมิวงกลมลงในเอกสาร Word ด้วย Java](/words/th/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [วิธีระเบิดส่วนของแผนภูมิวงกลมใน Java – บทเรียนแผนภูมิ Aspose.Words](/words/th/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)

@@ -234,6 +234,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java を使用して Word 文書に円グラフを挿入する方法](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Java で Word を PDF に保存し、アクセシブル PDF を作成する方法](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [Java と Aspose.Words を使用して Word にチャートを作成する方法](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [Java を使用して Word 文書に円グラフを挿入する方法](/words/ja/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Java で Word を PDF に保存し、アクセシブル PDF を作成する方法](/words/ja/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [Java と Aspose.Words を使用して Word にチャートを作成する方法](/words/ja/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

@@ -200,5 +200,5 @@ Dále prozkoumejte související témata jako **preserve markdown formatting for
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Ovládněte možnosti načítání Markdownu s Aspose.Words pro Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Ovládněte možnosti načítání Markdownu Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Ovládněte možnosti načítání Markdownu s Aspose.Words pro Java](/words/cs/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Ovládněte možnosti načítání Markdownu Aspose Words Java](/words/cs/java/document-operations/master-markdown-load-options-aspose-words-java/)

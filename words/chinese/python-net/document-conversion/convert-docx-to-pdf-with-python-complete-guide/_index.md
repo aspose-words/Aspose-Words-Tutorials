@@ -268,6 +268,6 @@ A: Replace `PdfSaveOptions` with `PngSaveOptions` or `HtmlSaveOptions` and call 
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方案。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
-- [将 Word 文件转换为 PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [从 Word 创建可访问的 PDF – 转换为 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/zh/java/document-converting/using-document-converting/)
+- [将 Word 文件转换为 PDF](/words/zh/net/basic-conversions/docx-to-pdf/)
+- [从 Word 创建可访问的 PDF – 转换为 PDF/UA](/words/zh/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)

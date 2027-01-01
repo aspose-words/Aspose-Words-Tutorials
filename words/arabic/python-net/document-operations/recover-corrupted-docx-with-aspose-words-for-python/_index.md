@@ -216,6 +216,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استعادة DOCX التالف – دليل كامل باستخدام Aspose.Words للبايثون](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [استعادة DOCX التالف – دليل كامل لتمكين وضع الاستعادة والحصول على الصفحة](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [استعادة DOCX التالف وتحويله إلى PDF باستخدام Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [استعادة DOCX التالف – دليل كامل باستخدام Aspose.Words للبايثون](/words/ar/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [استعادة DOCX التالف – دليل كامل لتمكين وضع الاستعادة والحصول على الصفحة](/words/ar/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [استعادة DOCX التالف وتحويله إلى PDF باستخدام Aspose.Words (Python)](/words/ar/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

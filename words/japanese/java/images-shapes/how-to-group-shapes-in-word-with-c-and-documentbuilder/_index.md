@@ -280,5 +280,5 @@ static Document CreateBlankWordFile()
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Words for .NET を使用した Word 文書でのグループ形状の作成](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words for .NET を使用した Word 文書への図形挿入](/words/english/net/working-with-shapes/insert-shape/)
+- [Aspose.Words for .NET を使用した Word 文書でのグループ形状の作成](/words/ja/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET を使用した Word 文書への図形挿入](/words/ja/net/working-with-shapes/insert-shape/)

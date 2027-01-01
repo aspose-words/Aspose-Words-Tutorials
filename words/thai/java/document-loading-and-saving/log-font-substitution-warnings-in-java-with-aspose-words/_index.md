@@ -270,5 +270,5 @@ Document has 3 sections.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/th/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Using Document Options and Settings in Aspose.Words for Java](/words/th/java/document-manipulation/using-document-options-and-settings/)

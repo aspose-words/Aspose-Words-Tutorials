@@ -201,6 +201,6 @@ string TranslateWithCache(string text)
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [將文件另存為 TXT – 完整 C# 教學：將 DOCX 轉換為純文字](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [在 Word 文件中使用佈景主題與樣式](/words/english/net/programming-with-styles-and-themes/)
-- [設定 Word 文件的佈景主題屬性](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [將文件另存為 TXT – 完整 C# 教學：將 DOCX 轉換為純文字](/words/zh-hant/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [在 Word 文件中使用佈景主題與樣式](/words/zh-hant/net/programming-with-styles-and-themes/)
+- [設定 Word 文件的佈景主題屬性](/words/zh-hant/net/programming-with-styles-and-themes/set-theme-properties/)

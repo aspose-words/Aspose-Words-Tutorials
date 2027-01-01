@@ -230,4 +230,4 @@ Happy coding, en geniet van de kracht van AI‑gedreven document‑samenvatting!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/nl/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

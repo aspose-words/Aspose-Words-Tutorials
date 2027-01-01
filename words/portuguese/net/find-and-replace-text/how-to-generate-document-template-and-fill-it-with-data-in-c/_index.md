@@ -216,6 +216,6 @@ Experimente essas variações para construir um mecanismo completo de geração 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Documento Word - Encontrar e Substituir Texto](/words/english/net/find-and-replace-text/)
-- [Gerar Documento Word](/words/english/java/word-processing/generate-word-document/)
-- [Recuperar DOCX Corrompido – Abrir e Carregar Documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Documento Word - Encontrar e Substituir Texto](/words/pt/net/find-and-replace-text/)
+- [Gerar Documento Word](/words/pt/java/word-processing/generate-word-document/)
+- [Recuperar DOCX Corrompido – Abrir e Carregar Documento Word](/words/pt/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

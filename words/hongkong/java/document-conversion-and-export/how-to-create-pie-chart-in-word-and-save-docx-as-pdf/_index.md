@@ -185,6 +185,6 @@ private static Chart createPieChart(Document doc, Map<String, Double> data, Stri
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，或在自己的專案中探索其他實作方式。
 
-- [如何使用 Java 在 Word 文件中插入圓餅圖](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [如何在 Java 中將 Word 儲存為 PDF 並建立可存取的 PDF](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [如何使用 Java 與 Aspose.Words 在 Word 中建立圖表](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [如何使用 Java 在 Word 文件中插入圓餅圖](/words/zh-hant/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [如何在 Java 中將 Word 儲存為 PDF 並建立可存取的 PDF](/words/zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [如何使用 Java 與 Aspose.Words 在 Word 中建立圖表](/words/zh-hant/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

@@ -173,4 +173,4 @@ Pruébalo, ajusta las opciones y permite que tus PDFs hablen a todos—incluidos
 
 ## Tutoriales relacionados
 
-- [Guardar Word como PDF con Aspose.Words – Guía completa en C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Guardar Word como PDF con Aspose.Words – Guía completa en C#](/words/es/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

@@ -248,6 +248,6 @@ A: `deep` फ़्लैग के लिए `true` पास करें (ज
 
 ## संबंधित ट्यूटोरियल
 
-- [Word दस्तावेज़ Java बनाएं – आयत आकार में Shadow इफ़ेक्ट जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java का उपयोग करके दस्तावेज़ों में वॉटरमार्क जोड़ना](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Word दस्तावेज़ Java बनाएं – आयत आकार में Shadow इफ़ेक्ट जोड़ें](/words/hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और कंटेंट जोड़ना](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java का उपयोग करके दस्तावेज़ों में वॉटरमार्क जोड़ना](/words/hi/java/document-conversion-and-export/using-watermarks-to-documents/)

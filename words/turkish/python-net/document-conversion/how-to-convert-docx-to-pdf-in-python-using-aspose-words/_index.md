@@ -238,6 +238,6 @@ Artık Aspose.Words kullanarak **docx'i pdf'e python ile nasıl dönüştürece�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Python'da Aspose.Words Kullanarak DOCX'i Sabit-Form XAML'e Dönüştürme: Kapsamlı Rehber](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Word'den PDF Oluşturma – Aspose.Words ile Tam Python Rehberi](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Word'den PDF'e Öğretici: Aspose.Words ile DOCX'i PDF'e Dönüştürme](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Python'da Aspose.Words Kullanarak DOCX'i Sabit-Form XAML'e Dönüştürme: Kapsamlı Rehber](/words/tr/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Word'den PDF Oluşturma – Aspose.Words ile Tam Python Rehberi](/words/tr/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Word'den PDF'e Öğretici: Aspose.Words ile DOCX'i PDF'e Dönüştürme](/words/tr/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

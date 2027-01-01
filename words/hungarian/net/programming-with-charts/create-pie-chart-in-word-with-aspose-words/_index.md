@@ -258,6 +258,6 @@ Innen tovább felfedezhet:
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan hozzunk létre kördiagramot egy Word-dokumentumban az Aspose.Words segítségével](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [Kördiagram létrehozása Word-dokumentumban az Aspose.Words segítségével](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [Hogyan adjunk hozzá kördiagramot egy Word-dokumentumhoz Java használatával](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [Hogyan hozzunk létre kördiagramot egy Word-dokumentumban az Aspose.Words segítségével](/words/hu/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [Kördiagram létrehozása Word-dokumentumban az Aspose.Words segítségével](/words/hu/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [Hogyan adjunk hozzá kördiagramot egy Word-dokumentumhoz Java használatával](/words/hu/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

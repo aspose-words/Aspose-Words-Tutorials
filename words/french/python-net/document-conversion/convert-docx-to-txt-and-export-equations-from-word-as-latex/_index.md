@@ -221,4 +221,4 @@ Bon codage, et que votre LaTeX compile toujours du premier coup !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches alternatives dans vos propres projets.
 
-- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/fr/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

@@ -180,6 +180,6 @@ Haben Sie Fragen oder eine knifflige Datei, die sich immer noch nicht öffnen l�
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Beschädigtes docx wiederherstellen – Komplettanleitung zum Reparieren und Verarbeiten von Dokumenten](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Wie man HTML lädt und mit Aspose.Words für Java als DOCX speichert](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Beschädigtes docx wiederherstellen – Komplettanleitung zum Reparieren und Verarbeiten von Dokumenten](/words/de/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Wie man HTML lädt und mit Aspose.Words für Java als DOCX speichert](/words/de/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/de/java/document-converting/converting-documents-images/)

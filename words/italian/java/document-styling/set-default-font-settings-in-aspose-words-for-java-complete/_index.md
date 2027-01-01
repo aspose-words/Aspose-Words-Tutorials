@@ -223,6 +223,6 @@ Hai domande o uno scenario di sostituzione dei font complesso? Lascia un comment
 
 ## Tutorial Correlati
 
-- [Imposta impostazioni di fallback dei font](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Imposta impostazioni di fallback dei font](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Imposta impostazioni di fallback dei font](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Imposta impostazioni di fallback dei font](/words/it/net/working-with-fonts/set-font-fallback-settings/)
+- [Imposta impostazioni di fallback dei font](/words/it/net/working-with-fonts/set-font-fallback-settings/)
+- [Imposta impostazioni di fallback dei font](/words/it/net/working-with-fonts/set-font-fallback-settings/)

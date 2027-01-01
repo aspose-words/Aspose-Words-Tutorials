@@ -223,6 +223,6 @@ Neváhejte experimentovat s různými typy SDT, nastavením zamčení a stylová
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Insert Text Input Form Field In Word Document](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Create New Word Document](/words/cs/net/add-content-using-documentbuilder/create-new-document/)
+- [Insert Text Input Form Field In Word Document](/words/cs/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Create Word Document with Aspose.Words for .NET](/words/cs/net/add-content-using-documentbuilder/insert-paragraph/)

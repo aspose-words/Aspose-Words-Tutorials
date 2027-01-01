@@ -202,6 +202,6 @@ Document saved successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [إدراج مخطط عمودي في مستند Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [إدراج مخطط مبعثر في مستند Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-charts/)
+- [إدراج مخطط عمودي في مستند Word](/words/ar/net/programming-with-charts/insert-column-chart/)
+- [إدراج مخطط مبعثر في مستند Word](/words/ar/net/programming-with-charts/insert-scatter-chart/)

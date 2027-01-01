@@ -314,5 +314,5 @@ class Program
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [Create New Word Document](/words/zh-hant/net/add-content-using-documentbuilder/create-new-document/)
+- [Create and Style a Word Document in Aspose.Words for .NET](/words/zh-hant/net/document-styling/apply-paragraph-style/)

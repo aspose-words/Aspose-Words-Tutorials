@@ -234,4 +234,4 @@ Có phản hồi, câu chuyện về trường hợp đặc biệt, hoặc quy t
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/vi/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

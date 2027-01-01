@@ -226,6 +226,6 @@ Megmutattuk, hogyan **hozz létre PDF/UA‑1 kompatibilis fájlt** Java‑ban az
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hozzáférhető PDF létrehozása Word‑ből – Konvertálás PDF/UA‑ra](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Hozzáférhető PDF létrehozása DOCX‑ből – Teljes útmutató](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Hogyan konvertáljunk Word‑ot PDF‑be az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
+- [Hozzáférhető PDF létrehozása Word‑ből – Konvertálás PDF/UA‑ra](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Hozzáférhető PDF létrehozása DOCX‑ből – Teljes útmutató](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Hogyan konvertáljunk Word‑ot PDF‑be az Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)

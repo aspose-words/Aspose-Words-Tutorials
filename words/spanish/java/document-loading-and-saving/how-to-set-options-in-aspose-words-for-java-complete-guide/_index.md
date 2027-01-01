@@ -232,5 +232,5 @@ Los siguientes pasos incluyen explorar otros formatos de salida como PDF, integr
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo establecer LoadOptions en Aspose.Words para Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Uso de opciones y configuraciones de documento en Aspose.Words para Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Cómo establecer LoadOptions en Aspose.Words para Java](/words/es/java/document-loading-and-saving/using-load-options/)
+- [Uso de opciones y configuraciones de documento en Aspose.Words para Java](/words/es/java/document-manipulation/using-document-options-and-settings/)

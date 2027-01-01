@@ -260,6 +260,6 @@ Callback выполняется в том же потоке, который за
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Освойте параметры загрузки Markdown в Aspose.Words на Python для улучшенной обработки документов](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Оптимизация загрузки документов с параметрами HTML, RTF и TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Использование параметров и настроек документа в Aspose.Words для Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Освойте параметры загрузки Markdown в Aspose.Words на Python для улучшенной обработки документов](/words/ru/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Оптимизация загрузки документов с параметрами HTML, RTF и TXT](/words/ru/java/word-processing/optimizing-document-loading-options/)
+- [Использование параметров и настроек документа в Aspose.Words для Java](/words/ru/java/document-manipulation/using-document-options-and-settings/)

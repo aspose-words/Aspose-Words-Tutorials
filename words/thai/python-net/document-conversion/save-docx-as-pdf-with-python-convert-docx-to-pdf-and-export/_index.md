@@ -179,6 +179,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แหล่งข้อมูลแต่ละรายการมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานอื่น ๆ ในโครงการของคุณ.
 
-- [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือฉบับสมบูรณ์](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/th/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือฉบับสมบูรณ์](/words/th/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/th/java/document-converting/using-document-converting/)

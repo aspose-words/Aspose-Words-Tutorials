@@ -227,6 +227,6 @@ Hãy tùy chỉnh script cho các thao tác hàng loạt, tích hợp vào hệ 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Enable recovery mode to recover a corrupted Word document](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
-- [How to Recover DOCX Files in Python – Load Document with Recovery Using Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
-- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Enable recovery mode to recover a corrupted Word document](/words/vi/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
+- [How to Recover DOCX Files in Python – Load Document with Recovery Using Aspose.Words](/words/vi/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
+- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/vi/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

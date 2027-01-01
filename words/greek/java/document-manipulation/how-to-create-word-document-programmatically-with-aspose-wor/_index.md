@@ -241,6 +241,6 @@ Document created and saved as SDT.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Προσθήκη πεδίου Combo Box σε έγγραφο Word με Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Προσθήκη πεδίου Check Box σε έγγραφο Word με Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Δημιουργία εγγράφου Word με Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Προσθήκη πεδίου Combo Box σε έγγραφο Word με Aspose.Words for .NET](/words/el/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Προσθήκη πεδίου Check Box σε έγγραφο Word με Aspose.Words for .NET](/words/el/net/add-content-using-documentbuilder/insert-check-box/)
+- [Δημιουργία εγγράφου Word με Aspose.Words for .NET](/words/el/net/add-content-using-document-builder/insert-paragraph/)

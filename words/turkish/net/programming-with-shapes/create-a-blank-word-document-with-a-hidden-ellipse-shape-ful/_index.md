@@ -218,5 +218,5 @@ Bu yöntemde takıldığınız bir nokta olursa ya da bu deseni genişletmek iç
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for .NET ile Word Belgesine Grup Şekli Ekleme](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words ile Word’de Dikdörtgen Şekil Oluşturma – Adım‑Adım Kılavuz](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Aspose.Words for .NET ile Word Belgesine Grup Şekli Ekleme](/words/tr/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words ile Word’de Dikdörtgen Şekil Oluşturma – Adım‑Adım Kılavuz](/words/tr/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

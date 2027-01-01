@@ -211,6 +211,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Access And Verify Signature In Word Document](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Signing Existing Signature Line In Word Document](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Detect Digital Signature on Word Document](/words/ar/net/programming-with-fileformat/detect-document-signatures/)
+- [Access And Verify Signature In Word Document](/words/ar/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Signing Existing Signature Line In Word Document](/words/ar/net/programming-with-digital-signatures/signing-existing-signature-line/)

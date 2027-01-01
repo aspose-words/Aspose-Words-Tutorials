@@ -243,6 +243,6 @@ Aspose.Words for Java를 사용해 **Word 문서에 버튼을 추가하는 방�
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 예제 코드를 제공합니다.
 
-- [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드와 콘텐츠 추가하기](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words를 이용해 Word 문서에 인라인 이미지 삽입하기](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Aspose.Words for .NET에서 Word 문서에 그룹 도형 만들기](/words/english/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for Java에서 DocumentBuilder를 사용해 폼 필드와 콘텐츠 추가하기](/words/ko/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words를 이용해 Word 문서에 인라인 이미지 삽입하기](/words/ko/net/add-content-using-document-builder/insert-inline-image/)
+- [Aspose.Words for .NET에서 Word 문서에 그룹 도형 만들기](/words/ko/net/working-with-shapes/add-group-shape/)

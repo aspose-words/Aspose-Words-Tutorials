@@ -182,6 +182,6 @@ Lycka till med kodningen!
 
 ## Vad bör du lära dig härnäst?
 
-- [Skapa nytt Word-dokument med en dold bild – steg‑för‑steg guide](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Skapa Word-dokument Java – Infoga och dölja bilder med Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Hur man döljer form i ett Word-dokument med Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Skapa nytt Word-dokument med en dold bild – steg‑för‑steg guide](/words/sv/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Skapa Word-dokument Java – Infoga och dölja bilder med Aspose.Words](/words/sv/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Hur man döljer form i ett Word-dokument med Java](/words/sv/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

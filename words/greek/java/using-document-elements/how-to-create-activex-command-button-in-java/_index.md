@@ -223,6 +223,6 @@ public class ActiveXButtonDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ενσωμάτωση αντικειμένων OLE και ελέγχων ActiveX σε έγγραφα Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Δημιουργία σχήματος ορθογωνίου στο Word με Java – Πλήρης Οδηγός](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Ενσωμάτωση αντικειμένων OLE και ελέγχων ActiveX σε έγγραφα Word](/words/el/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Πώς να δημιουργήσετε πεδία φόρμας και να προσθέσετε περιεχόμενο χρησιμοποιώντας DocumentBuilder στο Aspose.Words for Java](/words/el/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Δημιουργία σχήματος ορθογωνίου στο Word με Java – Πλήρης Οδηγός](/words/el/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

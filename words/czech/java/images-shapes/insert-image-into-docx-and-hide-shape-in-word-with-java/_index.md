@@ -257,6 +257,6 @@ Konzole vypíše `hidden: true` pro logo, což dokazuje, že příznak byl sprá
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak skrýt obrázek ve Word dokumentu pomocí Javy](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Vytvořit Word dokument v Javě – Vkládání a skrývání obrázků s Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Skrýt obrázek ve Wordu – krok za krokem průvodce v Javě s Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Jak skrýt obrázek ve Word dokumentu pomocí Javy](/words/cs/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Vytvořit Word dokument v Javě – Vkládání a skrývání obrázků s Aspose.Words](/words/cs/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Skrýt obrázek ve Wordu – krok za krokem průvodce v Javě s Aspose](/words/cs/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

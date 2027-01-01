@@ -199,6 +199,6 @@ PDF saved successfully to: YOUR_DIRECTORY/FloatingShapes.pdf
 
 以下教程与本指南的技术紧密相连，帮助你进一步掌握 API 功能并在项目中尝试不同实现方式。
 
-- [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
-- [save docx as pdf with Aspose.Words – 完整 C# 指南](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [如何从 Word 导出 LaTeX：将 DOCX 转换为 Markdown 并保存为 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/zh/java/document-converting/using-document-converting/)
+- [save docx as pdf with Aspose.Words – 完整 C# 指南](/words/zh/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [如何从 Word 导出 LaTeX：将 DOCX 转换为 Markdown 并保存为 PDF](/words/zh/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

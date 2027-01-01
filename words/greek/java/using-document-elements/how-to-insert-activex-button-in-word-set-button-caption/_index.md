@@ -218,6 +218,6 @@ public class ActiveXButtonDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή Σχημάτων σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Εισαγωγή Ενσωματωμένης Εικόνας σε Έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Εισαγωγή Εικόνας στην Κεφαλίδα Εγγράφου Word | Aspose.Words για .NET](/words/english/net/header-footer-formatting/insert-image/)
+- [Εισαγωγή Σχημάτων σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-shapes/insert-shape/)
+- [Εισαγωγή Ενσωματωμένης Εικόνας σε Έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/el/net/add-content-using-document-builder/insert-inline-image/)
+- [Εισαγωγή Εικόνας στην Κεφαλίδα Εγγράφου Word | Aspose.Words για .NET](/words/el/net/header-footer-formatting/insert-image/)

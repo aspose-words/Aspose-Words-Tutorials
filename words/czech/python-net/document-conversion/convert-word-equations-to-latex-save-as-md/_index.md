@@ -298,5 +298,5 @@ Máte vlastní tip, který byste chtěli sdílet? Zanechte komentář níže a �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/cs/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/cs/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

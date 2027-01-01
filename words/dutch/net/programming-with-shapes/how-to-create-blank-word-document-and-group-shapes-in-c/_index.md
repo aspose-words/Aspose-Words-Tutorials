@@ -223,5 +223,5 @@ class Program
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/nl/net/working-with-shapes/add-group-shape/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/nl/net/add-content-using-document-builder/insert-inline-image/)

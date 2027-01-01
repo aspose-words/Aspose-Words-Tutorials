@@ -214,6 +214,6 @@ for (File mdFile : folder.listFiles((dir, name) -> name.endsWith(".md"))) {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Как конвертировать DOCX в PNG на Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Конвертировать docx в markdown – экспортировать математические уравнения в LaTeX с помощью Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words for Java](/words/ru/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Как конвертировать DOCX в PNG на Java – Aspose.Words](/words/ru/java/document-converting/converting-documents-images/)
+- [Конвертировать docx в markdown – экспортировать математические уравнения в LaTeX с помощью Aspose.Words](/words/ru/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

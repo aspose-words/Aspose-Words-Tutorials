@@ -150,5 +150,5 @@ Känn dig fri att experimentera med olika sparalternativ—t.ex. inbäddning av 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa PDF från Word – Komplett Python‑guide med Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Skapa tillgänglig PDF från Word med Python – Steg‑för‑steg‑guide](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [Skapa PDF från Word – Komplett Python‑guide med Aspose.Words](/words/sv/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Skapa tillgänglig PDF från Word med Python – Steg‑för‑steg‑guide](/words/sv/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

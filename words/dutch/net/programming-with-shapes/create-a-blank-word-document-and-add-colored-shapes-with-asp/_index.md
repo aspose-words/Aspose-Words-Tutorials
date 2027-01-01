@@ -246,4 +246,4 @@ Voel je vrij om te experimenteren met verschillende kleuren, groottes en lay‑o
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/nl/net/working-with-shapes/add-group-shape/)

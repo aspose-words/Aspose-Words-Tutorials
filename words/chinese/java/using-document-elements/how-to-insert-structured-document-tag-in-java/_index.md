@@ -284,6 +284,6 @@ public class InsertSDTDemo {
 
 以下教程与本指南所示技术密切相关，帮助您进一步掌握 API 的其他功能，并在项目中尝试不同的实现方式。
 
-- [Using Structured Document Tags (SDT) in Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
-- [How to create structured document tag in Java using Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
-- [How to add content control word in a Word document using Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
+- [Using Structured Document Tags (SDT) in Aspose.Words for Java](/words/zh/java/document-manipulation/using-structured-document-tags/)
+- [How to create structured document tag in Java using Aspose.Words](/words/zh/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
+- [How to add content control word in a Word document using Aspose.Words](/words/zh/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)

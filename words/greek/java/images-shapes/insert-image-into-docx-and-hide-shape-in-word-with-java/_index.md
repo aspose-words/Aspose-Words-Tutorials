@@ -257,6 +257,6 @@ for (Node node : (Iterable<Node>) shapes) {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Πώς να κρύψετε εικόνα word σε έγγραφο Word χρησιμοποιώντας Java](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Create Word Document Java – Εισαγωγή και Απόκρυψη Εικόνων με Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Απόκρυψη εικόνας σε Word – βήμα‑βήμα οδηγός Java με Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Πώς να κρύψετε εικόνα word σε έγγραφο Word χρησιμοποιώντας Java](/words/el/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Create Word Document Java – Εισαγωγή και Απόκρυψη Εικόνων με Aspose.Words](/words/el/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Απόκρυψη εικόνας σε Word – βήμα‑βήμα οδηγός Java με Aspose](/words/el/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

@@ -267,4 +267,4 @@ Acabamos de recorrer un ejemplo completo, de extremo a extremo, que te muestra c
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Crear documento Word Java – Agregar forma de rectángulo con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Crear documento Word Java – Agregar forma de rectángulo con efecto de sombra](/words/es/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

@@ -185,6 +185,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή docx σε markdown – Εξαγωγή εξισώσεων Math σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Αποθήκευση docx ως txt – Εξαγωγή εξισώσεων σε LaTeX με Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Πώς να εξάγετε LaTeX από το Word – Μετατροπή DOCX σε Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Μετατροπή docx σε markdown – Εξαγωγή εξισώσεων Math σε LaTeX με Aspose.Words](/words/el/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Αποθήκευση docx ως txt – Εξαγωγή εξισώσεων σε LaTeX με Aspose.Words](/words/el/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Πώς να εξάγετε LaTeX από το Word – Μετατροπή DOCX σε Markdown](/words/el/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

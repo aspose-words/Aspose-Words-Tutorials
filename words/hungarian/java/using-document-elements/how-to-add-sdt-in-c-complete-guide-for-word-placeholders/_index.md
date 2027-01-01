@@ -220,6 +220,6 @@ Boldog kódolást, és nyugodtan kísérletezzen különböző SDT típusokkal, 
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan hozzunk létre űrlapmezőket és adjunk hozzá tartalmat a DocumentBuilder használatával az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Hogyan hozzunk létre szerkeszthető tartományokat csak olvasható dokumentumokban az Aspose.Words for Java használatával](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Könyvjelzők hozzáadása Word-hez az Aspose.Words for Java segítségével – Beszúrás, frissítés, törlés](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Hogyan hozzunk létre űrlapmezőket és adjunk hozzá tartalmat a DocumentBuilder használatával az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hogyan hozzunk létre szerkeszthető tartományokat csak olvasható dokumentumokban az Aspose.Words for Java használatával](/words/hu/java/security-protection/editable-ranges-aspose-words-java/)
+- [Könyvjelzők hozzáadása Word-hez az Aspose.Words for Java segítségével – Beszúrás, frissítés, törlés](/words/hu/java/content-management/aspose-words-java-manage-bookmarks/)

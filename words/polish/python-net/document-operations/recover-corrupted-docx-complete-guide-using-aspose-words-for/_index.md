@@ -218,5 +218,5 @@ Masz więcej scenariuszy, które chciałbyś zbadać? Dodaj komentarz i kontynuu
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [jak odzyskać docx – przewodnik C# dla uszkodzonych plików Word](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [Konwertuj docx do markdown – przewodnik krok po kroku C#](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [jak odzyskać docx – przewodnik C# dla uszkodzonych plików Word](/words/pl/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Konwertuj docx do markdown – przewodnik krok po kroku C#](/words/pl/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

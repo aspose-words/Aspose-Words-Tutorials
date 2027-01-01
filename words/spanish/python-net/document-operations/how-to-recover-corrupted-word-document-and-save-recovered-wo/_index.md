@@ -246,5 +246,5 @@ Al integrar estos pasos en tu canal de procesamiento de documentos, eliminas re�
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/es/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/es/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)

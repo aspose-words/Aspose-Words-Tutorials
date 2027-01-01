@@ -238,6 +238,6 @@ Document created and saved as SDT.docx
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步深入。每篇资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索在项目中的替代实现方式。
 
-- [使用 Aspose.Words for .NET 为 Word 文档添加组合框表单字段](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [使用 Aspose.Words for .NET 为 Word 文档添加复选框表单字段](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [使用 Aspose.Words for .NET 为 Word 文档添加组合框表单字段](/words/zh/net/add-content-using-documentbuilder/insert-combo-box/)
+- [使用 Aspose.Words for .NET 为 Word 文档添加复选框表单字段](/words/zh/net/add-content-using-documentbuilder/insert-check-box/)
+- [使用 Aspose.Words for .NET 创建 Word 文档](/words/zh/net/add-content-using-document-builder/insert-paragraph/)

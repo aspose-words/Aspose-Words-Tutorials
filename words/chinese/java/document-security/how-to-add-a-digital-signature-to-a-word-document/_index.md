@@ -196,6 +196,6 @@ signatureOptions.setXmlDsigLevel(XmlDsigLevel.XADES_T);
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Verify Digital Signature with Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Detect Digital Signature on Word Document](/words/zh/net/programming-with-fileformat/detect-document-signatures/)
+- [Verify Digital Signature with Aspose.Words for Java](/words/zh/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Aspose Words Java Digital Signature Management](/words/zh/java/security-protection/aspose-words-java-digital-signature-management/)

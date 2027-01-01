@@ -232,6 +232,6 @@ Masz własny wariant? Może nałożyłeś obraz za prostokątem lub dodałeś ta
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Jak tworzyć dokumenty PDF przy użyciu Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [Aspose.Words Java: Kompletny przewodnik po przetwarzaniu dokumentów Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak tworzyć dokumenty PDF przy użyciu Aspose.Words for Java | Document Processing API](/words/pl/java/)
+- [Aspose.Words Java: Kompletny przewodnik po przetwarzaniu dokumentów Word](/words/pl/java/document-operations/aspose-words-java-master-word-processing/)

@@ -263,4 +263,4 @@ Document loaded successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/ar/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

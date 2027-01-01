@@ -188,6 +188,6 @@ Om du har frågor om licensiering, prestandatips för stora dokument, eller vill
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Word-dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java&#58; Omfattande guide till Word-dokumenthantering](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Spåra ändringar i Word-dokument med Aspose.Words Java: En komplett guide till dokumentrevisioner](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Skapa Word-dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/sv/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java&#58; Omfattande guide till Word-dokumenthantering](/words/sv/java/document-operations/aspose-words-java-master-word-processing/)
+- [Spåra ändringar i Word-dokument med Aspose.Words Java: En komplett guide till dokumentrevisioner](/words/sv/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

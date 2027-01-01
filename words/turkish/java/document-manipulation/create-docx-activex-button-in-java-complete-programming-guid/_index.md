@@ -240,6 +240,6 @@ Boyutları, konumları ve başlıkları kendi form tasarım gereksinimlerinize g
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/tr/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/tr/java/)

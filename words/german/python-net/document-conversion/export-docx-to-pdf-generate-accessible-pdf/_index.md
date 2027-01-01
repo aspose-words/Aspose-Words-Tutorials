@@ -143,5 +143,5 @@ Viel Spaß beim Programmieren, und denken Sie daran: Barrierefreiheit ist ein Fe
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Barrierefreies PDF aus DOCX erstellen – Komplett‑Leitfaden](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Barrierefreies PDF in C# erstellen – PDF‑Barrierefreiheits‑Tutorial](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
+- [Barrierefreies PDF aus DOCX erstellen – Komplett‑Leitfaden](/words/de/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Barrierefreies PDF in C# erstellen – PDF‑Barrierefreiheits‑Tutorial](/words/de/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)

@@ -225,6 +225,6 @@ Cobalah, pecahkan kode, lalu sesuaikan hingga cocok dengan alur kerja Anda. Akse
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
-- [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/id/java/document-converting/using-document-converting/)
+- [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap](/words/id/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)

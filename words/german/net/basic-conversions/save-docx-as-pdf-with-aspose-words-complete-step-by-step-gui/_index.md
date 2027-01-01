@@ -253,5 +253,5 @@ Hinterlassen Sie gern einen Kommentar, wenn Sie auf Probleme stoßen, oder teile
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [DOCX als PDF mit Aspose.Words speichern – Komplett‑C#‑Leitfaden](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Word als PDF mit Aspose.Words speichern – Komplett‑C#‑Leitfaden](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [DOCX als PDF mit Aspose.Words speichern – Komplett‑C#‑Leitfaden](/words/de/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word als PDF mit Aspose.Words speichern – Komplett‑C#‑Leitfaden](/words/de/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

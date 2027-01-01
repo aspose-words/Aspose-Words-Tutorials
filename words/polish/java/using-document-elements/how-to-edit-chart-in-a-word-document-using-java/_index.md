@@ -267,6 +267,6 @@ Miłego kodowania i zachęcamy do eksperymentowania z innymi ustawieniami wykres
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [How to create column chart using Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [How to save document as pdf with Aspose.Words for Java](/words/pl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Set Default Options For Data Labels In A Chart](/words/pl/net/programming-with-charts/default-options-for-data-labels/)

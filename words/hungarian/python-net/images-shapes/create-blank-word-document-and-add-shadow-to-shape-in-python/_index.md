@@ -196,6 +196,6 @@ Nyugodtan kísérletezz a paraméterekkel, és integráld ezt a technikát a saj
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Üres Word dokumentum létrehozása és árnyék hozzáadása alakzathoz – Teljes Python útmutató](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [Hogyan adjunk árnyékot egy Word alakzathoz Python használatával](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [Árnyék hozzáadása alakzathoz Wordben Python segítségével – Teljes útmutató](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [Üres Word dokumentum létrehozása és árnyék hozzáadása alakzathoz – Teljes Python útmutató](/words/hu/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Hogyan adjunk árnyékot egy Word alakzathoz Python használatával](/words/hu/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [Árnyék hozzáadása alakzathoz Wordben Python segítségével – Teljes útmutató](/words/hu/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

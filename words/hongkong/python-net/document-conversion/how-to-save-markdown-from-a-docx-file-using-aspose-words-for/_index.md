@@ -187,6 +187,6 @@ Markdown 的樣式功能有限。Aspose.Words 會自動對應標題、粗體、�
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [How to convert docx to markdown with Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [How to save Word as markdown and preserve equations with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
+- [How to convert docx to markdown with Aspose.Words (Python)](/words/zh-hant/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [How to export markdown from a DOCX using Aspose.Words for Python](/words/zh-hant/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [How to save Word as markdown and preserve equations with Aspose.Words for Python](/words/zh-hant/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)

@@ -257,6 +257,6 @@ Odtud můžete zkoumat:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit koláčový graf v dokumentu Word pomocí Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [Vytvořit koláčový graf v dokumentu Word pomocí Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [Jak přidat koláčový graf do dokumentu Word pomocí Javy](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [Jak vytvořit koláčový graf v dokumentu Word pomocí Aspose.Words](/words/cs/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [Vytvořit koláčový graf v dokumentu Word pomocí Aspose.Words](/words/cs/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [Jak přidat koláčový graf do dokumentu Word pomocí Javy](/words/cs/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

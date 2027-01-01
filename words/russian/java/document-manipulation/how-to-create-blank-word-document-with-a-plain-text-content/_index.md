@@ -189,6 +189,6 @@ myDoc.Save("OrderForm.docx");
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Create new Word document and insert content control in C#](/words/ru/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Create word document programmatically – add content control and placeholder](/words/ru/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [How to Add Content Control and Create Word Document with Aspose – Complete](/words/ru/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

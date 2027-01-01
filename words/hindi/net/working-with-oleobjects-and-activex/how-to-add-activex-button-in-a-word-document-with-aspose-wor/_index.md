@@ -214,6 +214,6 @@ cmdBtn.Top = 200;    // points from the top margin
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगा सकें।
 
-- [Aspose.Words का उपयोग करके हेडर और फुटर के साथ Word दस्तावेज़ बनाएं](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में ग्रुप शेप बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words का उपयोग करके टेबल के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/build-table/)
+- [Aspose.Words का उपयोग करके हेडर और फुटर के साथ Word दस्तावेज़ बनाएं](/words/hi/net/header-footer-formatting/create-header-footer/)
+- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में ग्रुप शेप बनाएं](/words/hi/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words का उपयोग करके टेबल के साथ Word दस्तावेज़ बनाएं](/words/hi/net/add-content-using-document-builder/build-table/)

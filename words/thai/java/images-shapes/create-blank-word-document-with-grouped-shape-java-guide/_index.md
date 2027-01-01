@@ -192,6 +192,6 @@ public class GroupShapeExample {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปทรงสี่เหลี่ยมพร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [วิธีสร้างเอกสาร PDF ด้วย Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปทรงสี่เหลี่ยมพร้อมเอฟเฟกต์เงา](/words/th/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/th/java/document-manipulation/adding-content-using-documentbuilder/)
+- [วิธีสร้างเอกสาร PDF ด้วย Aspose.Words for Java | Document Processing API](/words/th/java/)

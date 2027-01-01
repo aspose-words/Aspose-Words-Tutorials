@@ -212,6 +212,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z instrukcjami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak stworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Korzystanie z Word Chart API](/words/english/net/programming-with-charts/)
-- [Wstaw wykres bąbelkowy w Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Jak stworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [Korzystanie z Word Chart API](/words/pl/net/programming-with-charts/)
+- [Wstaw wykres bąbelkowy w Word przy użyciu Aspose.Words dla .NET](/words/pl/net/working-with-charts/insert-bubble-chart/)

@@ -208,6 +208,6 @@ Buradan, **kurtarılmış bir belgeden metin çıkarma**, **PDF'ye dönüştürm
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Bozuk DOCX Kurtarma – Kurtarma Modunu Etkinleştirme ve Sayfa Alma Tam Kılavuzu](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Bozuk DOCX Kurtarma – Word Belgesini Açma ve Yükleme](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [hasarlı docx'i Aspose.Words ile kurtarma – kurtarma modunu ayarlama ve yükleme seçenekleri](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Bozuk DOCX Kurtarma – Kurtarma Modunu Etkinleştirme ve Sayfa Alma Tam Kılavuzu](/words/tr/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Bozuk DOCX Kurtarma – Word Belgesini Açma ve Yükleme](/words/tr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [hasarlı docx'i Aspose.Words ile kurtarma – kurtarma modunu ayarlama ve yükleme seçenekleri](/words/tr/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

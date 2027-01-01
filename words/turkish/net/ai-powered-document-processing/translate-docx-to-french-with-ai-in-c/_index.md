@@ -207,6 +207,6 @@ Sonraki adım olarak `TargetLanguage` değerini değiştirerek başka hedef dill
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Using Themes and Styles in Word Document](/words/english/net/programming-with-styles-and-themes/)
-- [Set Theme Properties in Word Document](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/tr/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Using Themes and Styles in Word Document](/words/tr/net/programming-with-styles-and-themes/)
+- [Set Theme Properties in Word Document](/words/tr/net/programming-with-styles-and-themes/set-theme-properties/)

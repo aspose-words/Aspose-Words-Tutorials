@@ -228,5 +228,5 @@ print(f"✅ PDF generated: {output}")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة قابلة للتنفيذ مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إعداد ترخيص Aspose.Words في بايثون](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
-- [إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [إعداد ترخيص Aspose.Words في بايثون](/words/ar/python-net/getting-started/aspose-words-license-python-setup/)
+- [إنشاء شكل مستطيل في Word باستخدام Aspose.Words – دليل خطوة بخطوة](/words/ar/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

@@ -212,6 +212,6 @@ cmdBtn.Top = 200;    // points from the top margin
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words を使用したヘッダーとフッター付き Word ドキュメントの作成](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Aspose.Words for .NET を使用した Word ドキュメントへのグループ シェイプの作成](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words を使用したテーブル付き Word ドキュメントの作成](/words/english/net/add-content-using-document-builder/build-table/)
+- [Aspose.Words を使用したヘッダーとフッター付き Word ドキュメントの作成](/words/ja/net/header-footer-formatting/create-header-footer/)
+- [Aspose.Words for .NET を使用した Word ドキュメントへのグループ シェイプの作成](/words/ja/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words を使用したテーブル付き Word ドキュメントの作成](/words/ja/net/add-content-using-document-builder/build-table/)

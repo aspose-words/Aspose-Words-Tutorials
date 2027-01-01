@@ -167,6 +167,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-charts/)
+- [إنشاء مخطط مبعثر في Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-charts/insert-scatter-chart/)
+- [إدراج مخطط عمودي في Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-charts/insert-column-chart/)

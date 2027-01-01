@@ -216,6 +216,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南示範技術密切相關的主題。每個資源都包含完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [Recover Corrupted DOCX – 完整指南：使用 Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [Recover Corrupted DOCX – 完整指南：啟用恢復模式與取得頁面](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Recover Corrupted DOCX 並使用 Aspose.Words 轉換為 PDF（Python）](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Recover Corrupted DOCX – 完整指南：使用 Aspose.Words for Python](/words/zh-hant/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Recover Corrupted DOCX – 完整指南：啟用恢復模式與取得頁面](/words/zh-hant/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Recover Corrupted DOCX 並使用 Aspose.Words 轉換為 PDF（Python）](/words/zh-hant/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

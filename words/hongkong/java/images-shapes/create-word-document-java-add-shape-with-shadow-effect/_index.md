@@ -226,6 +226,6 @@ public class ShadowEffectDemo {
 
 以下教學與本指南緊密相關，能進一步深化您對 API 的掌握，並提供不同的實作方式供您在專案中參考。
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/zh-hant/java/)
+- [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/zh-hant/java/document-operations/aspose-words-java-master-word-processing/)

@@ -261,4 +261,4 @@ class Program
 
 ## Gerelateerde tutorials
 
-- [Maak toegankelijke PDF – Stapsgewijze gids voor PDF/UA‑compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Maak toegankelijke PDF – Stapsgewijze gids voor PDF/UA‑compliance](/words/nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

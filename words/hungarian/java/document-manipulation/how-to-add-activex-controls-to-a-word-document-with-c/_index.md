@@ -233,6 +233,6 @@ Nyugodtan kísérletezzen a kóddal, igazítsa saját munkafolyamatához, és os
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeiben is elsajátíthassa és alternatív megvalósítási módokat felfedezhesse.
 
-- [How to add an ActiveX control word in Word with C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
+- [How to add an ActiveX control word in Word with C#](/words/hu/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [How to add a command button programmatically in a Word document](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
-- [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [Create word document programmatically and add ActiveX button](/words/hu/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

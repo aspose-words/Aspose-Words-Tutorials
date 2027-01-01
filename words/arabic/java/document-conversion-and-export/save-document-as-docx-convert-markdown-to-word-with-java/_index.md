@@ -212,6 +212,6 @@ for (File mdFile : folder.listFiles((dir, name) -> name.endsWith(".md"))) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحميل HTML وحفظه كـ DOCX باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [تحويل docx إلى markdown – تصدير معادلات رياضية إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [كيفية تحميل HTML وحفظه كـ DOCX باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [كيفية تحويل DOCX إلى PNG في Java – Aspose.Words](/words/ar/java/document-converting/converting-documents-images/)
+- [تحويل docx إلى markdown – تصدير معادلات رياضية إلى LaTeX باستخدام Aspose.Words](/words/ar/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

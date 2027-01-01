@@ -292,5 +292,5 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, развивая техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать групповой объект в документе Word с помощью Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Создать markdown из Word – полное руководство C#](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [Создать групповой объект в документе Word с помощью Aspose.Words for .NET](/words/ru/net/working-with-shapes/add-group-shape/)
+- [Создать markdown из Word – полное руководство C#](/words/ru/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

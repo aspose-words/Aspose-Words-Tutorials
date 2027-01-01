@@ -250,6 +250,6 @@ All operations completed successfully.
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как заменить плейсхолдеры в файлах docx с помощью Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [Как выполнить Mail Merge и конвертировать DOCX в PDF на C# – Полное руководство Aspose](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Как объединить несколько файлов DOCX с помощью Aspose.Words для Java](/words/english/java/document-merging/using-document-merging/)
+- [Как заменить плейсхолдеры в файлах docx с помощью Aspose.Words](/words/ru/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [Как выполнить Mail Merge и конвертировать DOCX в PDF на C# – Полное руководство Aspose](/words/ru/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Как объединить несколько файлов DOCX с помощью Aspose.Words для Java](/words/ru/java/document-merging/using-document-merging/)

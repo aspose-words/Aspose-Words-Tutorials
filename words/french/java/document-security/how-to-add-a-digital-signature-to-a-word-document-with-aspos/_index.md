@@ -197,6 +197,6 @@ Ensuite, explorez des sujets connexes comme les **signatures horodatées**, **la
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code fonctionnels complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Vérifier la signature numérique avec Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Gestion des signatures numériques Aspose Words Java](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Gestion des signatures numériques Aspose Words Java](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Vérifier la signature numérique avec Aspose.Words for Java](/words/fr/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Gestion des signatures numériques Aspose Words Java](/words/fr/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Gestion des signatures numériques Aspose Words Java](/words/fr/java/security-protection/aspose-words-java-digital-signature-management/)

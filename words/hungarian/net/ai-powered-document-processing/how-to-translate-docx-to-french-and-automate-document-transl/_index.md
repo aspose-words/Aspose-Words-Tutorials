@@ -245,6 +245,6 @@ Nyugodtan kísérletezz a kóddal, igazítsd a saját fájlszerkezetedhez, és o
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Java szövegösszefoglalás és fordítás Aspose.Words & AI segítségével](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [AI összefoglalás és fordítás Pythonban: Aspose.Words és OpenAI útmutató](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Hogyan hozzunk létre egyszerű szövegfájlt Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Java szövegösszefoglalás és fordítás Aspose.Words & AI segítségével](/words/hu/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [AI összefoglalás és fordítás Pythonban: Aspose.Words és OpenAI útmutató](/words/hu/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Hogyan hozzunk létre egyszerű szövegfájlt Aspose.Words for Java használatával](/words/hu/java/document-loading-and-saving/saving-documents-as-text-files/)

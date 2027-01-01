@@ -194,6 +194,6 @@ Nach dem Ausführen des Programms:
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wortverarbeitung mit Fußnoten und Endnoten](/words/english/net/working-with-footnote-and-endnote/)
-- [Fußnoten‑ und Endnoten‑Position festlegen](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Wie man Aspose.Words Versionsinformationen in Java anzeigt: Ein umfassender Leitfaden](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Wortverarbeitung mit Fußnoten und Endnoten](/words/de/net/working-with-footnote-and-endnote/)
+- [Fußnoten‑ und Endnoten‑Position festlegen](/words/de/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Wie man Aspose.Words Versionsinformationen in Java anzeigt: Ein umfassender Leitfaden](/words/de/java/getting-started/aspose-words-java-version-info/)

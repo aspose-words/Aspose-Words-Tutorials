@@ -212,6 +212,6 @@ Ready to automate your documentation pipeline? Try converting a batch of files, 
 
 以下教學與本指南緊密相關，能進一步深化你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [How to convert docx to txt in Python with Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [How to convert docx to txt in Python with Aspose.Words](/words/zh-hant/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/zh-hant/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/zh-hant/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

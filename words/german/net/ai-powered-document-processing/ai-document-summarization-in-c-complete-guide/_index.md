@@ -247,6 +247,6 @@ Experimentieren Sie gern mit verschiedenen `MaxSentences`‑Werten, Provider‑E
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Ranges Get Text In Word Document](/words/de/net/programming-with-ranges/ranges-get-text/)
+- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/de/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Load With Encoding In Word Document](/words/de/net/programming-with-loadoptions/load-with-encoding/)

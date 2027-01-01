@@ -188,6 +188,6 @@ Om diagrammet saknas eller delen inte är exploderad, dubbelkolla att du använd
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man exploderar en cirkelsektion i Java – Aspose.Words diagramhandledning](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Hur man skapar ett cirkeldiagram i Word och sparar docx som PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
-- [Hur man infogar ett cirkeldiagram i ett Word‑dokument med Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Hur man exploderar en cirkelsektion i Java – Aspose.Words diagramhandledning](/words/sv/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Hur man skapar ett cirkeldiagram i Word och sparar docx som PDF](/words/sv/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
+- [Hur man infogar ett cirkeldiagram i ett Word‑dokument med Java](/words/sv/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)

@@ -198,5 +198,5 @@ Jika Anda menemukan panduan ini berguna, beri jempol, bagikan dengan rekan tim, 
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengonversi Word ke PDF dengan Aspose.Words untuk Java](/words/english/java/document-converting/)
-- [Simpan docx sebagai pdf dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Mengonversi Word ke PDF dengan Aspose.Words untuk Java](/words/id/java/document-converting/)
+- [Simpan docx sebagai pdf dengan Aspose.Words – Panduan C# Lengkap](/words/id/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

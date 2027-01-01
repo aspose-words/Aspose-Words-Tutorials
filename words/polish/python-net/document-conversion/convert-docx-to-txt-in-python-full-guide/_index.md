@@ -198,5 +198,5 @@ Miłego kodowania i śmiało dostosowuj skrypt do własnego pipeline’u przetwa
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/pl/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Save docx as txt – Export Word Math to LaTeX with C#](/words/pl/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

@@ -224,6 +224,6 @@ public class ActiveXButtonDemo {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Встраивание OLE‑объектов и ActiveX‑контролей в документы Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Как создавать поля формы и добавлять содержимое с помощью DocumentBuilder в Aspose.Words для Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Создание прямоугольной фигуры в Word с помощью Java – Полное руководство](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Встраивание OLE‑объектов и ActiveX‑контролей в документы Word](/words/ru/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Как создавать поля формы и добавлять содержимое с помощью DocumentBuilder в Aspose.Words для Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Создание прямоугольной фигуры в Word с помощью Java – Полное руководство](/words/ru/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

@@ -202,6 +202,6 @@ Deneyin, `PdfSaveOptions` ayarlarını ihtiyacınıza göre değiştirin ve kıs
 
 ## İlgili Öğreticiler
 
-- [Word'den LaTeX'i Dışa Aktarmak: DOCX'i Markdown'a Dönüştür & PDF Olarak Kaydet](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [aspose word to pdf – Java’da DOCX'i PDF'e Dönüştür](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Aspose.Words for Java Kullanarak Word'ü PDF'e Dönüştürme](/words/english/java/document-converting/using-document-converting/)
+- [Word'den LaTeX'i Dışa Aktarmak: DOCX'i Markdown'a Dönüştür & PDF Olarak Kaydet](/words/tr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [aspose word to pdf – Java’da DOCX'i PDF'e Dönüştür](/words/tr/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Aspose.Words for Java Kullanarak Word'ü PDF'e Dönüştürme](/words/tr/java/document-converting/using-document-converting/)

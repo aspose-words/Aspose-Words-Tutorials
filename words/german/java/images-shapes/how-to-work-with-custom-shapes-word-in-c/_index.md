@@ -265,6 +265,6 @@ Fühlen Sie sich frei, mit dem Code zu experimentieren, Abmessungen anzupassen o
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Shape einfügt und mehrere Shapes mit Aspose.Words DocumentBuilder in C# gruppiert](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Rechteck‑Shape erstellen und mehrere Shapes in C# gruppieren](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
-- [Wie man Shapes in Word mit C# und Aspose.Words gruppiert](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
+- [Wie man ein Shape einfügt und mehrere Shapes mit Aspose.Words DocumentBuilder in C# gruppiert](/words/de/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Rechteck‑Shape erstellen und mehrere Shapes in C# gruppieren](/words/de/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
+- [Wie man Shapes in Word mit C# und Aspose.Words gruppiert](/words/de/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)

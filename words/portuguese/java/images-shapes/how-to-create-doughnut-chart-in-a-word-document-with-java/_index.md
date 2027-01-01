@@ -204,6 +204,6 @@ Sinta‑se à vontade para experimentar cores, explosão de fatias e legendas pa
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Inserir gráfico de colunas em um documento Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Inserir gráfico de dispersão em documento Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Como criar gráfico de colunas usando Aspose.Words for Java](/words/pt/java/document-conversion-and-export/using-charts/)
+- [Inserir gráfico de colunas em um documento Word](/words/pt/net/programming-with-charts/insert-column-chart/)
+- [Inserir gráfico de dispersão em documento Word](/words/pt/net/programming-with-charts/insert-scatter-chart/)

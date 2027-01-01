@@ -261,6 +261,6 @@ Em seguida, você pode
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar PDF Acessível a partir do Word – Converter para PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Criar PDF Acessível a partir do DOCX – Guia Completo](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Como salvar documento como pdf com Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Criar PDF Acessível a partir do Word – Converter para PDF/UA](/words/pt/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Criar PDF Acessível a partir do DOCX – Guia Completo](/words/pt/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Como salvar documento como pdf com Aspose.Words for Java](/words/pt/java/document-loading-and-saving/saving-documents-as-pdf/)

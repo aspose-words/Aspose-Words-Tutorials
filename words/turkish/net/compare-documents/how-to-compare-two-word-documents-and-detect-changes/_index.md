@@ -233,6 +233,6 @@ Artık Aspose.Words ile **compare two Word documents**'ı, **detect changes in W
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Word Belgesinde Karşılaştırma Seçenekleri](/words/english/net/compare-documents/compare-options/)
-- [Word Belgesinde Eşitlik İçin Karşılaştırma](/words/english/net/compare-documents/compare-for-equal/)
-- [Aspose.Words LoadOptions Kullanarak Word Belgelerini Nasıl Yüklenir](/words/english/net/programming-with-loadoptions/)
+- [Word Belgesinde Karşılaştırma Seçenekleri](/words/tr/net/compare-documents/compare-options/)
+- [Word Belgesinde Eşitlik İçin Karşılaştırma](/words/tr/net/compare-documents/compare-for-equal/)
+- [Aspose.Words LoadOptions Kullanarak Word Belgelerini Nasıl Yüklenir](/words/tr/net/programming-with-loadoptions/)

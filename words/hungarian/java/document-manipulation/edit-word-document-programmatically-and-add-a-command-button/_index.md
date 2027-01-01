@@ -251,4 +251,4 @@ Nyugodtan kísérletezz a gomb méretével, pozíciójával és eseménykezelés
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum programozott létrehozása és ActiveX gomb hozzáadása](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [Word dokumentum programozott létrehozása és ActiveX gomb hozzáadása](/words/hu/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

@@ -175,6 +175,6 @@ N’hésitez pas à adapter ce modèle pour générer des tableaux de bord, des 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un graphique en courbes dans Word avec Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-- [Insérer un graphique en colonnes dans un document Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insérer un graphique en aires dans un document Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Créer un graphique en courbes dans Word avec Aspose.Words for .NET](/words/fr/net/working-with-charts/create-chart-using-shape/)
+- [Insérer un graphique en colonnes dans un document Word](/words/fr/net/programming-with-charts/insert-column-chart/)
+- [Insérer un graphique en aires dans un document Word | Aspose.Words for .NET](/words/fr/net/working-with-charts/insert-area-chart/)

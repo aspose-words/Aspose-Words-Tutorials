@@ -254,6 +254,6 @@ Python을 사용해 **create PDF from Word document** 하는 데 필요한 모�
 
 다음 튜토리얼은 이번 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하거나 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Convert Word File to PDF](/words/ko/net/basic-conversions/docx-to-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/ko/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from Word – Complete Guide](/words/ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

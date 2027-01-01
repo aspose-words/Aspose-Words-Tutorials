@@ -212,6 +212,6 @@ doc.save(output_path, pdf_opts)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία PDF από Word – Πλήρης Οδηγός Python με Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Tutorial Word σε PDF: Μετατροπή DOCX σε PDF με Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Αποθήκευση Word ως PDF με Aspose.Words – Οδηγός βήμα‑βήμα για Java](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [Δημιουργία PDF από Word – Πλήρης Οδηγός Python με Aspose.Words](/words/el/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Tutorial Word σε PDF: Μετατροπή DOCX σε PDF με Aspose.Words](/words/el/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Αποθήκευση Word ως PDF με Aspose.Words – Οδηγός βήμα‑βήμα για Java](/words/el/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

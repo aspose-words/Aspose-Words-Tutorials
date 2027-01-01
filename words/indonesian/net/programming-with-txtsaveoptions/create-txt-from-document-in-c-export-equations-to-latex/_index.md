@@ -257,6 +257,6 @@ Apapun langkah selanjutnya, Anda kini memiliki fondasi yang kuat dan layak disit
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Simpan Dokumen sebagai Txt – Ekspor Matematika Word ke LaTeX di C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Simpan docx sebagai txt – Ekspor Matematika Word ke LaTeX dengan C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Simpan Dokumen sebagai TXT – Panduan C# Lengkap untuk Mengonversi DOCX ke Teks Biasa](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Simpan Dokumen sebagai Txt – Ekspor Matematika Word ke LaTeX di C#](/words/id/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Simpan docx sebagai txt – Ekspor Matematika Word ke LaTeX dengan C#](/words/id/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Simpan Dokumen sebagai TXT – Panduan C# Lengkap untuk Mengonversi DOCX ke Teks Biasa](/words/id/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

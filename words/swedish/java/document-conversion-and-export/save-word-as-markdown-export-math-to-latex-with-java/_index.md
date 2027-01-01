@@ -203,6 +203,6 @@ Har du frågor eller en knepig ekvation som inte renderades som förväntat? Lä
 
 ## Relaterade handledningar
 
-- [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown & spara som PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Konvertera docx till markdown – Exportera matematikekvationer till LaTeX med Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
+- [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown & spara som PDF](/words/sv/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Konvertera docx till markdown – Exportera matematikekvationer till LaTeX med Aspose.Words](/words/sv/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/sv/java/document-converting/using-document-converting/)

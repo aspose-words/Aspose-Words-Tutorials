@@ -240,6 +240,6 @@ try:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Bozuk DOCX Kurtarma – Word Belgesini Aç ve Yükle](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Bozuk DOCX Kurtarma & Word'ü Markdown'a Dönüştür](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [docx nasıl kurtarılır – kurtarma modunu ayarla & bozuk Word dosyalarını aç](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Bozuk DOCX Kurtarma – Word Belgesini Aç ve Yükle](/words/tr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Bozuk DOCX Kurtarma & Word'ü Markdown'a Dönüştür](/words/tr/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [docx nasıl kurtarılır – kurtarma modunu ayarla & bozuk Word dosyalarını aç](/words/tr/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

@@ -226,4 +226,4 @@ Saved plain PDF to 'YOUR_DIRECTORY\plain.pdf'.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تصدير بنية مستند Word إلى مستند PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [تصدير بنية مستند Word إلى مستند PDF](/words/ar/net/programming-with-pdfsaveoptions/export-document-structure/)

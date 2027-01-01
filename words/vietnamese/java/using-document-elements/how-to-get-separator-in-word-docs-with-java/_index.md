@@ -290,6 +290,6 @@ Tiếp theo, hãy xem xét khám phá các chủ đề liên quan như **updatin
 
 Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tải tài liệu Word với Aspose.Words Java: Hướng dẫn toàn diện](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Cách xóa footer khỏi tài liệu Word bằng Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Cách chuyển Word sang PDF bằng Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Cách tải tài liệu Word với Aspose.Words Java: Hướng dẫn toàn diện](/words/vi/java/document-operations/aspose-words-java-master-word-processing/)
+- [Cách xóa footer khỏi tài liệu Word bằng Aspose.Words for Java](/words/vi/java/document-manipulation/removing-content-from-documents/)
+- [Cách chuyển Word sang PDF bằng Aspose.Words for Java](/words/vi/java/document-converting/using-document-converting/)

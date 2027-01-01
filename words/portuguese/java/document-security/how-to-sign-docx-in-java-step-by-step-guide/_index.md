@@ -206,6 +206,6 @@ Feliz codificação, e mantenha seus documentos à prova de adulteração!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Words Java Digital Signature Management](/words/pt/java/security-protection/aspose-words-java-digital-signature-management/)
+- [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/pt/java/security-protection/editable-ranges-aspose-words-java/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/pt/java/document-operations/aspose-words-java-master-word-processing/)

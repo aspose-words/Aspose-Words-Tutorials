@@ -250,6 +250,6 @@ public class EditFootnoteSeparator {
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word に文書スタイルセパレーターを挿入する](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Word 文書で段落スタイルセパレーターを取得する](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [Aspose.Words Java で Word 文書を読み込む方法：包括的ガイド](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Word に文書スタイルセパレーターを挿入する](/words/ja/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Word 文書で段落スタイルセパレーターを取得する](/words/ja/net/document-formatting/get-paragraph-style-separator/)
+- [Aspose.Words Java で Word 文書を読み込む方法：包括的ガイド](/words/ja/java/document-operations/aspose-words-java-master-word-processing/)

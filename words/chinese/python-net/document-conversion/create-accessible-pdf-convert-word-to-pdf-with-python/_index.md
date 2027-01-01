@@ -225,6 +225,6 @@ if __name__ == "__main__":
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [从 Word 创建可访问的 PDF – 转换为 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [创建可访问的 PDF – PDF/UA 合规的分步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
+- [从 Word 创建可访问的 PDF – 转换为 PDF/UA](/words/zh/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [创建可访问的 PDF – PDF/UA 合规的分步指南](/words/zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/zh/java/document-converting/using-document-converting/)

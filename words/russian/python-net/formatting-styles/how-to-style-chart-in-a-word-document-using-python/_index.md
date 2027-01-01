@@ -205,6 +205,6 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 
 Следующие учебники охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Вставить столбчатую диаграмму в документ Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Вставить простую столбчатую диаграмму в документ Word](/words/english/net/programming-with-charts/insert-simple-column-chart/)
-- [Вставить областную диаграмму в документ Word](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Вставить столбчатую диаграмму в документ Word](/words/ru/net/programming-with-charts/insert-column-chart/)
+- [Вставить простую столбчатую диаграмму в документ Word](/words/ru/net/programming-with-charts/insert-simple-column-chart/)
+- [Вставить областную диаграмму в документ Word](/words/ru/net/programming-with-charts/insert-area-chart/)

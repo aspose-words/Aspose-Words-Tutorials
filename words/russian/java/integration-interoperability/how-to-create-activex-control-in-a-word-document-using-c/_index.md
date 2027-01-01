@@ -252,6 +252,6 @@ for (int i = 0; i < 3; i++)
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать документ Word с плавающим изображением в .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Создать документ Word с верхним и нижним колонтитулом с помощью Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Создать доступный PDF из Word – Полное руководство](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Создать документ Word с плавающим изображением в .NET](/words/ru/net/add-content-using-document-builder/insert-floating-image/)
+- [Создать документ Word с верхним и нижним колонтитулом с помощью Aspose.Words](/words/ru/net/header-footer-formatting/create-header-footer/)
+- [Создать доступный PDF из Word – Полное руководство](/words/ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

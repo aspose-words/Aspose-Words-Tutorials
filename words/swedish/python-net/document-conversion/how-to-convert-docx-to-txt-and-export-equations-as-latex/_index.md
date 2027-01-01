@@ -198,6 +198,6 @@ Känn dig fri att anpassa skriptet till ditt arbetsflöde, experimentera med oli
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [konvertera docx till txt och exportera ekvationer från Word som LaTeX – Komplett guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [spara docx som txt – Exportera Word Math till LaTeX med Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [spara docx som txt – Komplett guide för att exportera Word‑ekvationer](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [konvertera docx till txt och exportera ekvationer från Word som LaTeX – Komplett guide](/words/sv/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [spara docx som txt – Exportera Word Math till LaTeX med Python](/words/sv/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [spara docx som txt – Komplett guide för att exportera Word‑ekvationer](/words/sv/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

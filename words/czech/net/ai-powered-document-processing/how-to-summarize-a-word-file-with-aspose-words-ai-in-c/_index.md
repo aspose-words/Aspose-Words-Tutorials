@@ -317,6 +317,6 @@ Chcete-li pokračovat, zkuste:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Shrnutí Word dokumentu s Aspose.Words AI – Kompletní průvodce](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [Jak zkontrolovat gramatiku a shrnout Word dokument s Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [Jak shrnout Word dokument s OpenAI v C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- [Shrnutí Word dokumentu s Aspose.Words AI – Kompletní průvodce](/words/cs/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- [Jak zkontrolovat gramatiku a shrnout Word dokument s Aspose.Words AI](/words/cs/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
+- [Jak shrnout Word dokument s OpenAI v C#](/words/cs/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)

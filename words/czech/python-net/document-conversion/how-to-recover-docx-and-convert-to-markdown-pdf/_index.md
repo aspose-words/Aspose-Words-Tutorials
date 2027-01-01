@@ -172,4 +172,4 @@ Níže je kompletní, připravený ke spuštění skript, který zahrnuje všech
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Obnovit poškozený DOCX & Převést Word na Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Obnovit poškozený DOCX & Převést Word na Markdown](/words/cs/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

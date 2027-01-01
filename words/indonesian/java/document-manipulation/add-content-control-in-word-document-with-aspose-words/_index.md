@@ -222,6 +222,6 @@ Cobalah kode tersebut, sesuaikan dengan alur kerja pembuatan formulir Anda, dan 
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/id/net/add-content-using-document-builder/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/id/net/add-content-using-document-builder/insert-inline-image/)
+- [Create a Word Document with Table Using Aspose.Words](/words/id/net/add-content-using-document-builder/build-table/)

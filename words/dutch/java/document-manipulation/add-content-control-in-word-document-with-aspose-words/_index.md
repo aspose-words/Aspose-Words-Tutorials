@@ -220,6 +220,6 @@ Experimenteer met de code, pas deze aan je eigen workflow voor formulier‑gener
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Inhoud toevoegen met Document Builder in Aspose.Words voor .NET](/words/english/net/add-content-using-document-builder/)
-- [Inline‑afbeelding invoegen in Word-document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Een Word-document met tabel maken met Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Inhoud toevoegen met Document Builder in Aspose.Words voor .NET](/words/nl/net/add-content-using-document-builder/)
+- [Inline‑afbeelding invoegen in Word-document met Aspose.Words](/words/nl/net/add-content-using-document-builder/insert-inline-image/)
+- [Een Word-document met tabel maken met Aspose.Words](/words/nl/net/add-content-using-document-builder/build-table/)

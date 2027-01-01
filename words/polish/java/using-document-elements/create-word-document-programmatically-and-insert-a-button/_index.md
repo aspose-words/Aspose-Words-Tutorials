@@ -222,6 +222,6 @@ Teraz, gdy wiesz jak **create word document programmatically**, **insert command
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Utwórz dokument Word przy użyciu Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Wstaw obraz inline w dokumencie Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Utwórz nowy dokument Word](/words/pl/net/add-content-using-documentbuilder/create-new-document/)
+- [Utwórz dokument Word przy użyciu Aspose.Words for .NET](/words/pl/net/add-content-using-document-builder/insert-paragraph/)
+- [Wstaw obraz inline w dokumencie Word przy użyciu Aspose.Words](/words/pl/net/add-content-using-document-builder/insert-inline-image/)

@@ -282,6 +282,6 @@ A: 在调用 `insertForms2OleControl` 之前，将 `DocumentBuilder` 光标移�
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步说明，助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/zh/net/add-content-using-documentbuilder/insert-combo-box/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/zh/java/document-operations/aspose-words-java-master-word-processing/)

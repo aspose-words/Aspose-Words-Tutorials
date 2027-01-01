@@ -258,6 +258,6 @@ Buradan sonra şunları keşfedebilirsiniz:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [How to create pie chart in a Word document with Aspose.Words](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [Create pie chart Word document with Aspose.Words](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [How to add a pie chart to a Word document using Java](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [How to create pie chart in a Word document with Aspose.Words](/words/tr/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [Create pie chart Word document with Aspose.Words](/words/tr/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [How to add a pie chart to a Word document using Java](/words/tr/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

@@ -287,6 +287,6 @@ Viel Spaß beim Coden und beim Automatisieren von Word‑Dokumenten mit Java!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Ein Kombinationsfeld‑Formularfeld zu einem Word‑Dokument mit Aspose.Words für .NET hinzufügen](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Wie man Word‑Dokumente mit Aspose.Words Java lädt: Umfassender Leitfaden](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/de/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Ein Kombinationsfeld‑Formularfeld zu einem Word‑Dokument mit Aspose.Words für .NET hinzufügen](/words/de/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Wie man Word‑Dokumente mit Aspose.Words Java lädt: Umfassender Leitfaden](/words/de/java/document-operations/aspose-words-java-master-word-processing/)

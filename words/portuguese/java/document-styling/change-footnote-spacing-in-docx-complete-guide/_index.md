@@ -214,6 +214,6 @@ Tem mais perguntas sobre **ajustar separador de notas de rodapé** ou outras tar
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Alterar espaçamento e recuos de parágrafo asiático em documento Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Alterar espaçamento e recuos de parágrafo asiático](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Alterar espaçamento e recuos de parágrafo asiático](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Alterar espaçamento e recuos de parágrafo asiático em documento Word](/words/pt/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Alterar espaçamento e recuos de parágrafo asiático](/words/pt/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Alterar espaçamento e recuos de parágrafo asiático](/words/pt/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

@@ -224,6 +224,6 @@ Teraz wiesz, jak **utworzyć przycisk polecenia ActiveX** w Javie, **programowo 
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Osadzanie obiektów OLE i kontrolek ActiveX w dokumentach Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Javy](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Tworzenie prostokątnego kształtu w Wordzie przy użyciu Javy – pełny przewodnik](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Osadzanie obiektów OLE i kontrolek ActiveX w dokumentach Word](/words/pl/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Javy](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Tworzenie prostokątnego kształtu w Wordzie przy użyciu Javy – pełny przewodnik](/words/pl/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

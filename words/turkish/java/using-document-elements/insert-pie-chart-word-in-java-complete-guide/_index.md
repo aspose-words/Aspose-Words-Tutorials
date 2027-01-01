@@ -210,6 +210,6 @@ Sorunlarla karşılaşırsanız, uyumlu bir Aspose.Words sürümü kullandığı
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Using Word Chart API](/words/english/net/programming-with-charts/)
-- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/tr/java/document-conversion-and-export/using-charts/)
+- [Using Word Chart API](/words/tr/net/programming-with-charts/)
+- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/tr/net/working-with-charts/insert-bubble-chart/)

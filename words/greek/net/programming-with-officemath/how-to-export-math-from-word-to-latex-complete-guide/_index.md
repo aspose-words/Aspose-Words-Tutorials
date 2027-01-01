@@ -233,4 +233,4 @@ System.IO.File.WriteAllText(
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση Εγγράφου ως Txt – Εξαγωγή Word Math σε LaTeX σε C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Αποθήκευση Εγγράφου ως Txt – Εξαγωγή Word Math σε LaTeX σε C#](/words/el/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

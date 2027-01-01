@@ -200,6 +200,6 @@ Als Nächstes erkunden Sie verwandte Themen wie **Aspose.Words ActiveX**‑Formu
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Rechteckform in Word mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
-- [Ein Word-Dokument mit Tabelle mit Aspose.Words erstellen](/words/english/net/add-content-using-document-builder/build-table/)
+- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/de/net/add-content-using-document-builder/insert-paragraph/)
+- [Rechteckform in Word mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/de/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Ein Word-Dokument mit Tabelle mit Aspose.Words erstellen](/words/de/net/add-content-using-document-builder/build-table/)

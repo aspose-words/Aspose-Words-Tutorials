@@ -206,5 +206,5 @@ Od tego momentu możesz zgłębiać powiązane tematy, takie jak przetwarzanie w
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz Word jako PDF przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Zapisz Word jako PDF przy użyciu Aspose Words – Kompletny przewodnik C#](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Zapisz Word jako PDF przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/pl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Zapisz Word jako PDF przy użyciu Aspose Words – Kompletny przewodnik C#](/words/pl/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

@@ -203,6 +203,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать доступный PDF из DOCX – Полное руководство Aspose](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [Создать доступный PDF из DOCX – Полное руководство](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Создать доступный PDF – Пошаговое руководство по соответствию PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Создать доступный PDF из DOCX – Полное руководство Aspose](/words/ru/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [Создать доступный PDF из DOCX – Полное руководство](/words/ru/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Создать доступный PDF – Пошаговое руководство по соответствию PDF/UA](/words/ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

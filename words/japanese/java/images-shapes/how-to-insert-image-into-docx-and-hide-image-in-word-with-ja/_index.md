@@ -225,6 +225,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/ja/net/add-content-using-document-builder/insert-inline-image/)
+- [Create rectangle shape in Word with Java – Full Guide](/words/ja/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

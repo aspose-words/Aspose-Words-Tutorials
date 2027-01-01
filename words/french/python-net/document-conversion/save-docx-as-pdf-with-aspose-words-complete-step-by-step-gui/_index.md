@@ -229,6 +229,6 @@ Bon codage, et n’hésitez pas à expérimenter avec les options supplémentair
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/fr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/fr/java/document-converting/using-document-converting/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/fr/java/document-loading-and-saving/loading-and-saving-html-documents/)

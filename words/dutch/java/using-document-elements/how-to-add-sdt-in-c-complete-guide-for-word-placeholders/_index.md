@@ -219,6 +219,6 @@ Veel plezier met coderen, en voel je vrij om te experimenteren met verschillende
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe formuliervelden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Hoe bewerkbare bereiken te maken in alleen‑lezen documenten met Aspose.Words voor Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Bladwijzers toevoegen in Word met Aspose.Words voor Java – Invoegen, bijwerken, verwijderen](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Hoe formuliervelden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hoe bewerkbare bereiken te maken in alleen‑lezen documenten met Aspose.Words voor Java](/words/nl/java/security-protection/editable-ranges-aspose-words-java/)
+- [Bladwijzers toevoegen in Word met Aspose.Words voor Java – Invoegen, bijwerken, verwijderen](/words/nl/java/content-management/aspose-words-java-manage-bookmarks/)

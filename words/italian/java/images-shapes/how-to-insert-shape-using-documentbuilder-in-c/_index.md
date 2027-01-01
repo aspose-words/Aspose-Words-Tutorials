@@ -242,6 +242,6 @@ Ora sai come **insert shape using DocumentBuilder** per creare grafiche raggrupp
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/it/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/it/net/working-with-shapes/add-group-shape/)
+- [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/it/net/add-content-using-document-builder/)

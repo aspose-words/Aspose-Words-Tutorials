@@ -243,6 +243,6 @@ A rejtett formák **nem** nyomtatódnak alapértelmezés szerint a Wordben, ami 
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat, és alternatív megvalósítási megközelítéseket felfedezni saját projektjeiben.
 
-- [Dokumentumformák használata Aspose.Words for Java-ban](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Word dokumentum létrehozása Java‑val – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Alakzatok renderelése Aspose.Words for Java-ban](/words/english/java/rendering-documents/rendering-shapes/)
+- [Dokumentumformák használata Aspose.Words for Java-ban](/words/hu/java/document-conversion-and-export/using-document-shapes/)
+- [Word dokumentum létrehozása Java‑val – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Alakzatok renderelése Aspose.Words for Java-ban](/words/hu/java/rendering-documents/rendering-shapes/)

@@ -239,6 +239,6 @@ Ora sai **how to convert docx to pdf python** usando Aspose.Words. La guida
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti DOCX in XAML a forma fissa in Python usando Aspose.Words: Guida completa](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Crea PDF da Word – Guida Python completa con Aspose.Words](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Tutorial Word a PDF: Converti DOCX in PDF con Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Converti DOCX in XAML a forma fissa in Python usando Aspose.Words: Guida completa](/words/it/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Crea PDF da Word – Guida Python completa con Aspose.Words](/words/it/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Tutorial Word a PDF: Converti DOCX in PDF con Aspose.Words](/words/it/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

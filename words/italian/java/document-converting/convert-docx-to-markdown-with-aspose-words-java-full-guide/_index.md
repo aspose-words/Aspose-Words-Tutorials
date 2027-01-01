@@ -261,6 +261,6 @@ Hai un trucco da condividere—magari un modo per inserire SVG inline o comprime
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Convertire docx in markdown – Esportare Equazioni Matematiche in LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Convertire HTML in DOCX con Aspose.Words per Java](/words/english/java/document-converting/converting-html-documents/)
-- [Come Convertire DOCX in PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Convertire docx in markdown – Esportare Equazioni Matematiche in LaTeX con Aspose.Words](/words/it/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Convertire HTML in DOCX con Aspose.Words per Java](/words/it/java/document-converting/converting-html-documents/)
+- [Come Convertire DOCX in PNG in Java – Aspose.Words](/words/it/java/document-converting/converting-documents-images/)

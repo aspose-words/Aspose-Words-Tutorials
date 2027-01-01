@@ -209,6 +209,6 @@ Masz pytania dotyczące konkretnego wzorca uszkodzenia lub chcesz dowiedzieć si
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok po kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [how to recover docx – C# guide for corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/pl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/pl/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [how to recover docx – C# guide for corrupted Word files](/words/pl/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)

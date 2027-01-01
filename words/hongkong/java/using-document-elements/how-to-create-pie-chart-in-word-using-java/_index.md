@@ -185,6 +185,6 @@ System.out.println("Document saved to: " + outputPath);
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上進一步說明。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何在 Java 中爆炸圓餅圖切片 – Aspose.Words 圖表教學](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [如何在 Word 中建立圓餅圖並將 docx 儲存為 PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
-- [如何使用 Java 在 Word 文件中插入圓餅圖](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [如何在 Java 中爆炸圓餅圖切片 – Aspose.Words 圖表教學](/words/zh-hant/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [如何在 Word 中建立圓餅圖並將 docx 儲存為 PDF](/words/zh-hant/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
+- [如何使用 Java 在 Word 文件中插入圓餅圖](/words/zh-hant/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)

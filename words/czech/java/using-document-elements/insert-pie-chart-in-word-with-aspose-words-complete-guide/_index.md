@@ -220,6 +220,6 @@ Jste připraveni na další krok? Zkuste nahradit koláč prstencovým grafem ne
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vložení sloupcového grafu do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Vložení plošného grafu do Word dokumentu | Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Vytvoření rozptylového grafu ve Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Vložení sloupcového grafu do Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-column-chart/)
+- [Vložení plošného grafu do Word dokumentu | Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-area-chart/)
+- [Vytvoření rozptylového grafu ve Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-scatter-chart/)

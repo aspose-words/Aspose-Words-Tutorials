@@ -235,5 +235,5 @@ N’hésitez pas à expérimenter avec différents types de balises, styles et f
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/fr/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Insérer une image en ligne dans un document Word avec Aspose.Words](/words/fr/net/add-content-using-document-builder/insert-inline-image/)

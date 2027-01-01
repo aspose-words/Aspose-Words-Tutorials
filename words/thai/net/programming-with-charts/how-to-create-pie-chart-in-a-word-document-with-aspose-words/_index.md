@@ -279,6 +279,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่นในโปรเจกต์ของคุณ
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/th/net/working-with-charts/insert-column-chart/)
+- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/th/net/working-with-charts/insert-scatter-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/th/net/working-with-charts/insert-area-chart/)

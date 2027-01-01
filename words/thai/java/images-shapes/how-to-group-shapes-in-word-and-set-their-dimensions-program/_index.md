@@ -214,5 +214,5 @@ ellipse.getStroke().setWeight(2.0);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [How to group shapes in Word with Java – complete guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
+- [How to create a blank Word document and group shapes in Java](/words/th/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- [How to group shapes in Word with Java – complete guide](/words/th/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)

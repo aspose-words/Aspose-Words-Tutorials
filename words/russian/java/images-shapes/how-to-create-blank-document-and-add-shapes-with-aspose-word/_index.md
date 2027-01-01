@@ -181,6 +181,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Создать групповую фигуру в документе Word с помощью Aspose.Words для .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Вставка фигур в документы Word с помощью Aspose.Words для .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Создать пустой документ Word с Aspose.Words – пошаговое руководство](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Создать групповую фигуру в документе Word с помощью Aspose.Words для .NET](/words/ru/net/working-with-shapes/add-group-shape/)
+- [Вставка фигур в документы Word с помощью Aspose.Words для .NET](/words/ru/net/working-with-shapes/insert-shape/)
+- [Создать пустой документ Word с Aspose.Words – пошаговое руководство](/words/ru/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

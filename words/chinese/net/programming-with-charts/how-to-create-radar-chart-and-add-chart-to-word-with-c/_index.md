@@ -194,6 +194,6 @@ namespace RadarChartDemo
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [在 Word 文档中插入散点图](/words/english/net/programming-with-charts/insert-scatter-chart/)
-- [使用 Aspose.Words for .NET 在 Word 中插入柱状图](/words/english/net/working-with-charts/insert-column-chart/)
-- [在 Word 文档中隐藏图表轴](/words/english/net/programming-with-charts/hide-chart-axis/)
+- [在 Word 文档中插入散点图](/words/zh/net/programming-with-charts/insert-scatter-chart/)
+- [使用 Aspose.Words for .NET 在 Word 中插入柱状图](/words/zh/net/working-with-charts/insert-column-chart/)
+- [在 Word 文档中隐藏图表轴](/words/zh/net/programming-with-charts/hide-chart-axis/)

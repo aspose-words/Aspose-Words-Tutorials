@@ -165,5 +165,5 @@ class GroupShapeDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to create blank Word document and add a hidden ellipse shape in C#](/words/english/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
-- [How to create group shape docx and add interactive controls in C#](/words/english/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)
+- [How to create blank Word document and add a hidden ellipse shape in C#](/words/ru/java/images-shapes/how-to-create-blank-word-document-and-add-a-hidden-ellipse-s/)
+- [How to create group shape docx and add interactive controls in C#](/words/ru/java/images-shapes/how-to-create-group-shape-docx-and-add-interactive-controls/)

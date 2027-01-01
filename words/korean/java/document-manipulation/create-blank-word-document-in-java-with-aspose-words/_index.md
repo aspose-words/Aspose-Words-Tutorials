@@ -179,5 +179,5 @@ SDT가 일반 콘텐츠와 매끄럽게 통합되는 것을 보여주기 위해,
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [Java로 워드 문서 만들기 – 그림자 효과가 있는 사각형 모양 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java로 일반 텍스트 파일 만드는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Java로 워드 문서 만들기 – 그림자 효과가 있는 사각형 모양 추가](/words/ko/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java로 일반 텍스트 파일 만드는 방법](/words/ko/java/document-loading-and-saving/saving-documents-as-text-files/)

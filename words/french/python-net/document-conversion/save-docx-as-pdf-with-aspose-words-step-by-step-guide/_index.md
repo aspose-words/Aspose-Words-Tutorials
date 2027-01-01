@@ -310,5 +310,5 @@ Happy coding, and enjoy the simplicity of turning Word files into PDFs with just
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Export Word Document Structure to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [How to save document as pdf with Aspose.Words for Java](/words/fr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Export Word Document Structure to PDF Document](/words/fr/net/programming-with-pdfsaveoptions/export-document-structure/)

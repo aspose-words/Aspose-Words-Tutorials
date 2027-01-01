@@ -231,6 +231,6 @@ public class RectangleShadowDemo {
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [创建 Word 文档 Java – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [创建 Word 文档 Java – 添加带阴影效果的矩形形状](/words/zh/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/zh/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)

@@ -189,6 +189,6 @@ public class PieChartInWord {
 
 以下教學涵蓋與本指南技術密切相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Aspose.Words for Java 建立柱狀圖](/words/english/java/document-conversion-and-export/using-charts/)
-- [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並加入內容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
+- [如何使用 Aspose.Words for Java 建立柱狀圖](/words/zh-hant/java/document-conversion-and-export/using-charts/)
+- [如何使用 DocumentBuilder 在 Aspose.Words for Java 中建立表單欄位並加入內容](/words/zh-hant/java/document-manipulation/adding-content-using-documentbuilder/)
+- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/zh-hant/java/document-converting/using-document-converting/)

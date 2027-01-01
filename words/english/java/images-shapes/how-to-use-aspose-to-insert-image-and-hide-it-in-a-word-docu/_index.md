@@ -205,6 +205,6 @@ Exploring these variations lets you build sophisticated document workflows that 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to insert image into docx and hide image in Word with Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Create word document with a hidden image in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Hide picture in Word – step‑by‑step Java guide with Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [How to insert image into docx and hide image in Word with Java](/words/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Create word document with a hidden image in Java using Aspose.Words](/words/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Hide picture in Word – step‑by‑step Java guide with Aspose](/words/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

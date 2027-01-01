@@ -284,6 +284,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本篇示範的技術之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何從 Word 儲存 Markdown – 完整 Python 指南](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [修復損毀的 DOCX 並將 Word 轉換為 Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [儲存 Word 圖片 – 使用 Aspose 將 Word 轉換為 Markdown](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [如何從 Word 儲存 Markdown – 完整 Python 指南](/words/zh-hant/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [修復損毀的 DOCX 並將 Word 轉換為 Markdown](/words/zh-hant/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [儲存 Word 圖片 – 使用 Aspose 將 Word 轉換為 Markdown](/words/zh-hant/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

@@ -164,5 +164,5 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ docx كـ txt – تصدير المعادلات إلى LaTeX باستخدام Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [تحويل docx إلى txt – تصدير معادلات Word كـ LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
+- [حفظ docx كـ txt – تصدير المعادلات إلى LaTeX باستخدام Aspose.Words](/words/ar/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [تحويل docx إلى txt – تصدير معادلات Word كـ LaTeX](/words/ar/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)

@@ -216,6 +216,6 @@ När programmet körs skapas en fil som heter **fruit-pie.png**. Öppna den så 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Infoga spridningsdiagram](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [Infoga ytdiagram](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-charts/)
+- [Infoga spridningsdiagram](/words/sv/net/programming-with-charts/insert-scatter-chart/)
+- [Infoga ytdiagram](/words/sv/net/programming-with-charts/insert-area-chart/)

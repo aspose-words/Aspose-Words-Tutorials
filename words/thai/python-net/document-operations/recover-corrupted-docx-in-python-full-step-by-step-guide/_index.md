@@ -234,6 +234,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [กู้คืน DOCX ที่เสียหาย – เปิดและโหลดเอกสาร Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [กู้คืน DOCX ที่เสียหาย & แปลง Word เป็น Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [แปลง DOCX เป็น Fixed-Form XAML ใน Python ด้วย Aspose.Words: คู่มือฉบับสมบูรณ์](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [กู้คืน DOCX ที่เสียหาย – เปิดและโหลดเอกสาร Word](/words/th/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [กู้คืน DOCX ที่เสียหาย & แปลง Word เป็น Markdown](/words/th/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [แปลง DOCX เป็น Fixed-Form XAML ใน Python ด้วย Aspose.Words: คู่มือฉบับสมบูรณ์](/words/th/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)

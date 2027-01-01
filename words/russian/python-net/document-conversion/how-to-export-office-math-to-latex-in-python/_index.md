@@ -149,6 +149,6 @@ with open(out_path, "r", encoding="utf-8") as f:
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Преобразовать docx в markdown – экспорт уравнений в LaTeX с помощью Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Сохранить docx как txt – экспорт уравнений в LaTeX с помощью Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Как экспортировать LaTeX из Word – преобразовать DOCX в Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Преобразовать docx в markdown – экспорт уравнений в LaTeX с помощью Aspose.Words](/words/ru/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Сохранить docx как txt – экспорт уравнений в LaTeX с помощью Aspose.Words](/words/ru/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Как экспортировать LaTeX из Word – преобразовать DOCX в Markdown](/words/ru/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

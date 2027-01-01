@@ -169,6 +169,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας το Aspose.Words για Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Δημιουργία Scatter Chart σε Word χρησιμοποιώντας το Aspose.Words για .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Εισαγωγή διαγράμματος στήλης σε Word χρησιμοποιώντας το Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας το Aspose.Words για Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Δημιουργία Scatter Chart σε Word χρησιμοποιώντας το Aspose.Words για .NET](/words/el/net/working-with-charts/insert-scatter-chart/)
+- [Εισαγωγή διαγράμματος στήλης σε Word χρησιμοποιώντας το Aspose.Words για .NET](/words/el/net/working-with-charts/insert-column-chart/)

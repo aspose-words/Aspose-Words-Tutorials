@@ -221,4 +221,4 @@ We hebben elke stap doorlopen die nodig is om **een rechthoekvorm te maken** in 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Word‑document Java – Voeg rechthoekvorm toe met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Maak Word‑document Java – Voeg rechthoekvorm toe met schaduweffect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

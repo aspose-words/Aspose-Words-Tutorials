@@ -261,4 +261,4 @@ class Program
 
 ## 관련 튜토리얼
 
-- [접근성 PDF 만들기 – PDF/UA 준수를 위한 단계별 가이드](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [접근성 PDF 만들기 – PDF/UA 준수를 위한 단계별 가이드](/words/ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

@@ -305,6 +305,6 @@ A: लॉजिक को एक लूप में लपेटें जो `
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में सहेजना](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java का उपयोग करके Word को PDF में बदलना](/words/english/java/document-converting/using-document-converting/)
-- [Aspose.Words for Java के साथ PDF दस्तावेज़ बनाना | Document Processing API](/words/english/java/)
+- [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में सहेजना](/words/hi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java का उपयोग करके Word को PDF में बदलना](/words/hi/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java के साथ PDF दस्तावेज़ बनाना | Document Processing API](/words/hi/java/)

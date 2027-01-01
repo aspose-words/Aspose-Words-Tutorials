@@ -247,5 +247,5 @@ Aspose.Words 对文件格式进行了抽象，同一段代码既适用于 `.doc`
 
 以下教程与本指南的技术紧密相连，帮助你进一步深化对相关 API 的掌握，并提供可直接运行的代码示例与逐步讲解。
 
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/zh/net/working-with-shapes/insert-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/zh/net/working-with-shapes/add-group-shape/)

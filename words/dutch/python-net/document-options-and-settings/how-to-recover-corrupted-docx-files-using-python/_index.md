@@ -228,5 +228,5 @@ Voel je vrij om het script aan te passen voor bulk‑operaties, het te integrere
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Enable recovery mode to recover a corrupted Word document](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupte-word-document/)
-- [How to Recover DOCX Files in Python – Load Document with Recovery Using Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
-- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [How to Recover DOCX Files in Python – Load Document with Recovery Using Aspose.Words](/words/nl/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
+- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/nl/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

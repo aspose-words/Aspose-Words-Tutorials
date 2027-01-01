@@ -202,5 +202,5 @@ Vanaf hier kun je verdere onderwerpen verkennen, zoals **markdown naar docx conv
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Beheers Aspose.Words Markdown Load Options in Python voor verbeterde documentverwerking](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Hoe LaTeX exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Beheers Aspose.Words Markdown Load Options in Python voor verbeterde documentverwerking](/words/nl/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Hoe LaTeX exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/nl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

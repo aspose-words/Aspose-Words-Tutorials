@@ -198,6 +198,6 @@ Vous savez maintenant comment **initialiser DocumentBuilder pour un nouveau docu
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Comment enregistrer un document au format PDF avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Ajouter un filigrane à un document avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Comment enregistrer un document au format PDF avec Aspose.Words for Java](/words/fr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Ajouter un filigrane à un document avec Aspose.Words for Java](/words/fr/java/document-conversion-and-export/using-watermarks-to-documents/)

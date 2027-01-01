@@ -148,6 +148,6 @@ Ezután próbálja meg kombinálni ezt a technikát más formázási lehetőség
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Árnyék hozzáadása alakzathoz Pythonban az Aspose.Words segítségével – Teljes útmutató](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [Hogyan alkalmazzunk árnyékhatást egy Word alakzatra az Aspose.Words segítségével](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [Word dokumentum létrehozása Pythonban – Árnyék hozzáadása alakzathoz útmutató](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [Árnyék hozzáadása alakzathoz Pythonban az Aspose.Words segítségével – Teljes útmutató](/words/hu/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [Hogyan alkalmazzunk árnyékhatást egy Word alakzatra az Aspose.Words segítségével](/words/hu/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [Word dokumentum létrehozása Pythonban – Árnyék hozzáadása alakzathoz útmutató](/words/hu/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

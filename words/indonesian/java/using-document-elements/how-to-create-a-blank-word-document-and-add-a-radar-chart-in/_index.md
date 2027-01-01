@@ -262,6 +262,6 @@ Silakan bereksperimen dengan kode, sesuaikan dimensi, atau ganti data contoh den
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menyisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Membuat Diagram Scatter di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Menyisipkan Diagram Bubble di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Menyisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-column-chart/)
+- [Membuat Diagram Scatter di Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-scatter-chart/)
+- [Menyisipkan Diagram Bubble di Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-bubble-chart/)

@@ -273,5 +273,5 @@ Paylaşmak istediğiniz bir varyasyon var mı? Belki bunu Spring Boot ya da bir 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak yakın konuları kapsar. Her kaynak, kendi projelerinizde ek API özelliklerini ustalaşmanız ve alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/tr/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Using Document Options and Settings in Aspose.Words for Java](/words/tr/java/document-manipulation/using-document-options-and-settings/)

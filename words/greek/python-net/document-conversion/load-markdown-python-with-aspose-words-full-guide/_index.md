@@ -205,5 +205,5 @@ if __name__ == "__main__":
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/el/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/el/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

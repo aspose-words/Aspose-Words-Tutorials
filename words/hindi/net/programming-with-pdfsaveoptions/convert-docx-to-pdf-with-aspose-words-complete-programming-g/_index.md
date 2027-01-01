@@ -202,6 +202,6 @@ PDF saved successfully to: YOUR_DIRECTORY/FloatingShapes.pdf
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/hi/java/document-converting/using-document-converting/)
+- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/hi/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/hi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

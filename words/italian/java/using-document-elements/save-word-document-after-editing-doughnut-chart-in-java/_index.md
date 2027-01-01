@@ -200,6 +200,6 @@ Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Come salvare un documento come PDF con Aspose.Words per Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Salva Word con password usando Aspose.Words per Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/it/java/document-conversion-and-export/using-charts/)
+- [Come salvare un documento come PDF con Aspose.Words per Java](/words/it/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Salva Word con password usando Aspose.Words per Java](/words/it/java/document-loading-and-saving/advance-saving-options/)

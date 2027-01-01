@@ -201,6 +201,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Détecter la signature numérique sur un document Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Vérifier la signature numérique avec Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Gestion des signatures numériques Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Détecter la signature numérique sur un document Word](/words/fr/net/programming-with-fileformat/detect-document-signatures/)
+- [Vérifier la signature numérique avec Aspose.Words for Java](/words/fr/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Gestion des signatures numériques Aspose Words Java](/words/fr/java/security-protection/aspose-words-java-digital-signature-management/)

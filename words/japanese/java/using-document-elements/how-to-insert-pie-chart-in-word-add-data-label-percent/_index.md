@@ -209,6 +209,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Word に列グラフを挿入する（Aspose.Words for .NET）](/words/english/net/working-with-charts/insert-column-chart/)
-- [Word 文書にエリアチャートを挿入する | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Word にバブルチャートを挿入する（Aspose.Words for .NET）](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Word に列グラフを挿入する（Aspose.Words for .NET）](/words/ja/net/working-with-charts/insert-column-chart/)
+- [Word 文書にエリアチャートを挿入する | Aspose.Words for .NET](/words/ja/net/working-with-charts/insert-area-chart/)
+- [Word にバブルチャートを挿入する（Aspose.Words for .NET）](/words/ja/net/working-with-charts/insert-bubble-chart/)

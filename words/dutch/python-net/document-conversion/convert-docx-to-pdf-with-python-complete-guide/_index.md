@@ -270,6 +270,6 @@ Heb je meer vragen over **convert word document to pdf python** of wil je een di
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
-- [Word‑bestand naar PDF converteren](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Toegankelijke PDF maken vanuit Word – Converteren naar PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/nl/java/document-converting/using-document-converting/)
+- [Word‑bestand naar PDF converteren](/words/nl/net/basic-conversions/docx-to-pdf/)
+- [Toegankelijke PDF maken vanuit Word – Converteren naar PDF/UA](/words/nl/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)

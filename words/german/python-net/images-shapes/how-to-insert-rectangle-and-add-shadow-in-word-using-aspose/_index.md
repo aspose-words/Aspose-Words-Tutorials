@@ -223,4 +223,4 @@ Das Ausführen dieses Skripts erzeugt exakt das gleiche Dokument, das wir zuvor 
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

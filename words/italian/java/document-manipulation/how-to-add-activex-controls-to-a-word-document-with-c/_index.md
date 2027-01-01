@@ -231,6 +231,6 @@ Sentiti libero di sperimentare con il codice, adattarlo al tuo flusso di lavoro 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come aggiungere un controllo ActiveX in Word con C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
+- [Come aggiungere un controllo ActiveX in Word con C#](/words/it/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [Come aggiungere un pulsante di comando programmaticamente in un documento Word](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
-- [Crea un documento Word programmaticamente e aggiungi un pulsante ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [Crea un documento Word programmaticamente e aggiungi un pulsante ActiveX](/words/it/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

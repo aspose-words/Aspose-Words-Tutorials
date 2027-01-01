@@ -233,5 +233,5 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/ru/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/ru/net/add-content-using-document-builder/insert-inline-image/)

@@ -209,6 +209,6 @@ for filename in os.listdir(input_folder):
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.Words 将 docx 保存为带 LaTeX 的 markdown](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [如何从 Word 导出 LaTeX – 将 DOCX 转换为 Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [如何保存 PDF 并将 DOCX 转换为 Markdown](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
+- [如何使用 Aspose.Words 将 docx 保存为带 LaTeX 的 markdown](/words/zh/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [如何从 Word 导出 LaTeX – 将 DOCX 转换为 Markdown](/words/zh/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [如何保存 PDF 并将 DOCX 转换为 Markdown](/words/zh/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)

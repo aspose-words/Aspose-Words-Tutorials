@@ -228,5 +228,5 @@ Veel plezier met coderen!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
-- [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/nl/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
+- [Load With Encoding In Word Document](/words/nl/net/programming-with-loadoptions/load-with-encoding/)

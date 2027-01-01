@@ -204,6 +204,6 @@ Experimentieren Sie mit verschiedenen `layout`‑ und `resolution`‑Werten, um 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Optimize RTF Image Handling in Python using Aspose.Words API: Save as WMF and Ensure Compatibility](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
-- [Convert DOCX to Fixed-Form XAML in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Optimize RTF Image Handling in Python using Aspose.Words API: Save as WMF and Ensure Compatibility](/words/de/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
+- [Convert DOCX to Fixed-Form XAML in Python Using Aspose.Words: A Comprehensive Guide](/words/de/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/de/net/add-content-using-document-builder/insert-inline-image/)

@@ -267,6 +267,6 @@ Vyzkoušejte to ve svém projektu, upravte možnosti podle svých potřeb a nech
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření přístupného PDF – krok za krokem průvodce pro soulad s PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Vytvoření přístupného PDF z Word – kompletní průvodce](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Uložení Wordu jako PDF s Aspose.Words – kompletní C# průvodce](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Vytvoření přístupného PDF – krok za krokem průvodce pro soulad s PDF/UA](/words/cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Vytvoření přístupného PDF z Word – kompletní průvodce](/words/cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Uložení Wordu jako PDF s Aspose.Words – kompletní C# průvodce](/words/cs/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

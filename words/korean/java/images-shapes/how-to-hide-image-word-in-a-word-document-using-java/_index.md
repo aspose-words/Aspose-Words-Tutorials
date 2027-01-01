@@ -183,6 +183,6 @@ Microsoft Word에서 `output.docx`를 엽니다:
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [숨긴 그림이 포함된 새 Word 문서 만들기 – 단계별 가이드](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Word Document Java 만들기 – Aspose.Words로 이미지 삽입 및 숨기기](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Java를 사용하여 Word 문서에서 도형 숨기기](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [숨긴 그림이 포함된 새 Word 문서 만들기 – 단계별 가이드](/words/ko/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Word Document Java 만들기 – Aspose.Words로 이미지 삽입 및 숨기기](/words/ko/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Java를 사용하여 Word 문서에서 도형 숨기기](/words/ko/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

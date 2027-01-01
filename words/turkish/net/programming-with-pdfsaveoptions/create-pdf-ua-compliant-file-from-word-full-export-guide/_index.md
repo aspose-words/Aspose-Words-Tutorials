@@ -263,5 +263,5 @@ Erişilebilir PDF oluşturma hakkında daha fazla sorunuz mu var? Yorum bırakı
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Word'den Erişilebilir PDF Oluşturma – Tam Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [C#'ta Erişilebilir PDF Oluşturma – PDF Erişilebilirlik Öğreticisi](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)
+- [Word'den Erişilebilir PDF Oluşturma – Tam Kılavuz](/words/tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [C#'ta Erişilebilir PDF Oluşturma – PDF Erişilebilirlik Öğreticisi](/words/tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-in-c-pdf-accessibility-tutorial/)

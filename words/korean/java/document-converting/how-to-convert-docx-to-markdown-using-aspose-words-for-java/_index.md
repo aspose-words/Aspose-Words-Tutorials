@@ -205,6 +205,6 @@ A: 이 라이브러리는 CommonMark 0.29를 따르며, 대부분의 정적 사�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [docx를 markdown으로 변환 – Aspose.Words로 수학 방정식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [수학 내보내기로 DOCX를 Markdown으로 변환 – 전체 Java 가이드](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [Aspose.Words for Java로 Word를 Markdown으로 변환](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [docx를 markdown으로 변환 – Aspose.Words로 수학 방정식을 LaTeX로 내보내기](/words/ko/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [수학 내보내기로 DOCX를 Markdown으로 변환 – 전체 Java 가이드](/words/ko/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [Aspose.Words for Java로 Word를 Markdown으로 변환](/words/ko/java/document-loading-and-saving/saving-documents-as-markdown/)

@@ -198,6 +198,6 @@ Boldog kódolást, és élvezd a tiszta, önálló Markdown fájlokat!
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan ágyazzunk be képeket Markdownba DOCX konvertálásakor](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [DOCX konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Képek mentése Word‑ből – Aspose.Words for Java útmutató](/words/english/java/document-loading-and-saving/)
+- [Hogyan ágyazzunk be képeket Markdownba DOCX konvertálásakor](/words/hu/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [DOCX konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Képek mentése Word‑ből – Aspose.Words for Java útmutató](/words/hu/java/document-loading-and-saving/)

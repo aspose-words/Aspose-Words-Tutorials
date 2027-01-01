@@ -243,6 +243,6 @@ public class MacroButtonDemo {
 
 Следующие руководства охватывают тесно связанные темы, опираясь на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как вставить кнопку команды в документ Word с помощью Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Как установить позицию кнопки в документе Word с помощью Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Как вставить кнопку ActiveX в Word – задать подпись кнопки](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Как вставить кнопку команды в документ Word с помощью Java](/words/ru/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Как установить позицию кнопки в документе Word с помощью Java](/words/ru/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Как вставить кнопку ActiveX в Word – задать подпись кнопки](/words/ru/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

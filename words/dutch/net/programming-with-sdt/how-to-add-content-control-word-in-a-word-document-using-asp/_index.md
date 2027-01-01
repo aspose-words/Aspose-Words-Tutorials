@@ -145,6 +145,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **content controls b
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/nl/net/add-content-using-document-builder/)
+- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/nl/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/nl/net/add-content-using-documentbuilder/insert-check-box/)

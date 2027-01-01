@@ -238,6 +238,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में प्रदर्शित तकनीकों पर आधारित निकट-संबंधित विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करती हैं।
 
-- [Aspose.Words का उपयोग करके Python में DOCX को Fixed-Form XAML में बदलें: एक व्यापक गाइड](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Word से PDF बनाना – Aspose.Words के साथ पूर्ण Python‑गाइड](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Word to PDF ट्यूटोरियल: Aspose.Words के साथ DOCX को PDF में बदलें](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Aspose.Words का उपयोग करके Python में DOCX को Fixed-Form XAML में बदलें: एक व्यापक गाइड](/words/hi/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Word से PDF बनाना – Aspose.Words के साथ पूर्ण Python‑गाइड](/words/hi/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Word to PDF ट्यूटोरियल: Aspose.Words के साथ DOCX को PDF में बदलें](/words/hi/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

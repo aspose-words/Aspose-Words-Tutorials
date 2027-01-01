@@ -257,6 +257,6 @@ public class InsertContentControlDemo {
 
 Следующие руководства охватывают смежные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Как создавать поля формы и добавлять содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Как сохранять документ как PDF с помощью Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Как создавать поля формы и добавлять содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Как сохранять документ как PDF с помощью Aspose.Words for Java](/words/ru/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words for Java](/words/ru/java/document-loading-and-saving/loading-and-saving-html-documents/)

@@ -227,5 +227,5 @@ for doc_path in glob.glob("YOUR_DIRECTORY/*.docx"):
 
 以下教程与本指南紧密相关，帮助你进一步掌握相关 API 功能并探索其他实现思路：
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/zh/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Convert Docx File To Markdown](/words/zh/net/basic-conversions/docx-to-markdown/)

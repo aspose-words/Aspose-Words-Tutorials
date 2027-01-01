@@ -212,6 +212,6 @@ Nyugodtan kísérletezzen a `PdfSaveOptions` további beállításaival — pél
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hozzáférhető PDF létrehozása DOCX‑ből – Teljes útmutató](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Hozzáférhető PDF létrehozása Word‑ból – Konvertálás PDF/UA‑ra](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
+- [Hozzáférhető PDF létrehozása DOCX‑ből – Teljes útmutató](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Hozzáférhető PDF létrehozása Word‑ból – Konvertálás PDF/UA‑ra](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)

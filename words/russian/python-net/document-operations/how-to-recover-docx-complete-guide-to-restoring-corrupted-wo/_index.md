@@ -227,6 +227,6 @@ A: Нет. Aspose.Words работает с копией в памяти. Ори
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающие вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Восстановление повреждённого DOCX — открыть и загрузить Word‑документ](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [how to recover docx — установить режим восстановления и открыть повреждённые Word‑файлы](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Восстановление повреждённого DOCX — открыть и загрузить Word‑документ](/words/ru/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/ru/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [how to recover docx — установить режим восстановления и открыть повреждённые Word‑файлы](/words/ru/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

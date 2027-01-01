@@ -170,4 +170,4 @@ Below is the complete, ready‑to‑run script that incorporates every step disc
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [破損した DOCX の復元と Word から Markdown への変換](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [破損した DOCX の復元と Word から Markdown への変換](/words/ja/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

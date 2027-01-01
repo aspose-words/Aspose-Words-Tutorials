@@ -227,6 +227,6 @@ public class PdfUaDemo {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/ru/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Create Accessible PDF from DOCX – Complete Guide](/words/ru/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/ru/java/document-converting/using-document-converting/)

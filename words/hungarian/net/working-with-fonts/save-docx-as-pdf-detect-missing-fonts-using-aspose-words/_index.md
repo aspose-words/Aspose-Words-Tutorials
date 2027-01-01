@@ -201,4 +201,4 @@ Boldog kódolást, és legyenek a PDF‑jei mindig a kívánt betűtípusokkal r
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [PDF mentése Word formátumba (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [PDF mentése Word formátumba (Docx)](/words/hu/net/basic-conversions/pdf-to-docx/)

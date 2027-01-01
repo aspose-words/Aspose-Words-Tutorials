@@ -209,6 +209,6 @@ public class GroupShapeDemo {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [How to create a blank Word document and group shapes in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [How to create a blank Word document and group shapes in Java](/words/ko/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- [How to create and insert ellipse and rectangle shapes inside a group shape in a Word document using Aspose.Words](/words/ko/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- [Create a Word document programmatically, add and hide a shape in Java using Aspose.Words](/words/ko/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

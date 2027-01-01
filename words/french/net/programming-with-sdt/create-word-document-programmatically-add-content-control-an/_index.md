@@ -229,6 +229,6 @@ N’hésitez pas à expérimenter différents types de balises, styles et techni
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un nouveau document Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Créer un document Word avec en‑tête et pied de page avec Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Créer un document Word avec tableau en utilisant Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Créer un nouveau document Word](/words/fr/net/add-content-using-documentbuilder/create-new-document/)
+- [Créer un document Word avec en‑tête et pied de page avec Aspose.Words](/words/fr/net/header-footer-formatting/create-header-footer/)
+- [Créer un document Word avec tableau en utilisant Aspose.Words](/words/fr/net/add-content-using-document-builder/build-table/)

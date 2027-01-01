@@ -221,6 +221,6 @@ Pronto para o próximo desafio? Explore **como adicionar rótulos de dados**, **
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar gráfico de colunas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Criar documento Word Java – Adicionar forma retangular com efeito de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Como definir LoadOptions no Aspose.Words para Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Como criar gráfico de colunas usando Aspose.Words para Java](/words/pt/java/document-conversion-and-export/using-charts/)
+- [Criar documento Word Java – Adicionar forma retangular com efeito de sombra](/words/pt/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Como definir LoadOptions no Aspose.Words para Java](/words/pt/java/document-loading-and-saving/using-load-options/)

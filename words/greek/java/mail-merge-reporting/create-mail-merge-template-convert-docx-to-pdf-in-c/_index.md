@@ -264,4 +264,4 @@ class Program
 
 ## Related Tutorials
 
-- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/el/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

@@ -218,6 +218,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/pl/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/pl/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/pl/net/programming-with-sdt/rich-text-box-content-control/)

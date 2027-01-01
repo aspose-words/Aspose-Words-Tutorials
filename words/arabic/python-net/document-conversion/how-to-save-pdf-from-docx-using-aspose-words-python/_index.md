@@ -208,6 +208,6 @@ python convert_docx_to_pdf.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل Word إلى PDF باستخدام Aspose.Words للـ Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – تحويل DOCX إلى PDF في Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [كيفية تحميل HTML وحفظه كـ DOCX باستخدام Aspose.Words للـ Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [كيفية تحويل Word إلى PDF باستخدام Aspose.Words للـ Java](/words/ar/java/document-converting/using-document-converting/)
+- [aspose word to pdf – تحويل DOCX إلى PDF في Java](/words/ar/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [كيفية تحميل HTML وحفظه كـ DOCX باستخدام Aspose.Words للـ Java](/words/ar/java/document-loading-and-saving/loading-and-saving-html-documents/)

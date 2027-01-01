@@ -193,6 +193,6 @@ Happy coding, and enjoy the seamless PDF results!
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to save docx as pdf with Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Save docx as pdf & detect missing fonts using Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [How to save docx as pdf with Aspose.Words in Python](/words/ko/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [Save Word as PDF in C# – Full Guide to Convert DOCX to PDF with Shape Export](/words/ko/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Save docx as pdf & detect missing fonts using Aspose.Words](/words/ko/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

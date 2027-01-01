@@ -206,6 +206,6 @@ Anda sekarang memiliki panduan lengkap
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Tutorial Word ke PDF: Konversi DOCX ke PDF dengan Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Simpan Word sebagai PDF di C# – Panduan Lengkap untuk Mengonversi DOCX ke PDF dengan Ekspor Bentuk](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Simpan docx sebagai pdf dengan Aspose.Words – Panduan Java Lengkap](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Tutorial Word ke PDF: Konversi DOCX ke PDF dengan Aspose.Words](/words/id/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Simpan Word sebagai PDF di C# – Panduan Lengkap untuk Mengonversi DOCX ke PDF dengan Ekspor Bentuk](/words/id/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Simpan docx sebagai pdf dengan Aspose.Words – Panduan Java Lengkap](/words/id/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)

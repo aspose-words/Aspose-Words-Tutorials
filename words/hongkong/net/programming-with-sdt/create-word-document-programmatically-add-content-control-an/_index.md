@@ -223,6 +223,6 @@ class Program
 
 以下教學與本篇內容密切相關，能進一步深化您的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能或探索其他實作方式。
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Create New Word Document](/words/zh-hant/net/add-content-using-documentbuilder/create-new-document/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/zh-hant/net/header-footer-formatting/create-header-footer/)
+- [Create a Word Document with Table Using Aspose.Words](/words/zh-hant/net/add-content-using-document-builder/build-table/)

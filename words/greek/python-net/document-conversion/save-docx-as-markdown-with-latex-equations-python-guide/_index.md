@@ -234,4 +234,4 @@ python convert.py MathDocument.docx MathExport.md
 
 Τα παρακάτω εγχειρίδια καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε Markdown από Word – Πλήρης Οδηγός Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Πώς να αποθηκεύσετε Markdown από Word – Πλήρης Οδηγός Python](/words/el/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

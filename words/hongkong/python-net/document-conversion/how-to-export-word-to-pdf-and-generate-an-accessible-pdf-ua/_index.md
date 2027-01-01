@@ -227,4 +227,4 @@ Saved plain PDF to 'YOUR_DIRECTORY\plain.pdf'.
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [匯出 Word 文件結構至 PDF 文件](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [匯出 Word 文件結構至 PDF 文件](/words/zh-hant/net/programming-with-pdfsaveoptions/export-document-structure/)

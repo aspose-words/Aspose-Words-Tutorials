@@ -213,6 +213,6 @@ for file in pathlib.Path("batch_input").glob("*.docx"):
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [How to convert docx to txt in Python with Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [How to convert docx to txt in Python with Aspose.Words](/words/el/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/el/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/el/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

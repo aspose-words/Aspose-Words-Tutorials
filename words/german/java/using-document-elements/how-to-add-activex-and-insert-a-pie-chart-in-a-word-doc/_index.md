@@ -205,6 +205,6 @@ Experimentieren Sie gern mit dem Code, ersetzen Sie die Beispieldaten und integr
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/de/net/working-with-charts/insert-column-chart/)
+- [Insert a Simple Column Chart in Word Using Aspose.Words for .NET](/words/de/net/working-with-charts/insert-simple-column-chart/)
+- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/de/net/working-with-charts/insert-bubble-chart/)

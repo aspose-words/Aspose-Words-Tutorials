@@ -213,6 +213,6 @@ Miłego kodowania!
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wstaw wykres obszarowy w dokumencie Word | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Wstaw wykres kolumnowy w Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Utwórz wykres punktowy Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Wstaw wykres obszarowy w dokumencie Word | Aspose.Words for .NET](/words/pl/net/working-with-charts/insert-area-chart/)
+- [Wstaw wykres kolumnowy w Word przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-charts/insert-column-chart/)
+- [Utwórz wykres punktowy Word przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-charts/insert-scatter-chart/)

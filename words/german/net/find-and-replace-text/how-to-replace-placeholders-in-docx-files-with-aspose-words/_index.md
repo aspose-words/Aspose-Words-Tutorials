@@ -269,6 +269,6 @@ Fühlen Sie sich frei, mit zusätzlichen Platzhaltern, bedingten Abschnitten ode
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Einfügen eines Inline‑Bildes in ein Word‑Dokument mit Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Dynamisches Header‑Datum in ein Word‑Dokument einfügen mit Aspose.Words für .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Leeres Word‑Dokument mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Einfügen eines Inline‑Bildes in ein Word‑Dokument mit Aspose.Words](/words/de/net/add-content-using-document-builder/insert-inline-image/)
+- [Dynamisches Header‑Datum in ein Word‑Dokument einfügen mit Aspose.Words für .NET](/words/de/net/working-with-headers-and-footers/insert-header-date/)
+- [Leeres Word‑Dokument mit Aspose.Words erstellen – Schritt‑für‑Schritt‑Anleitung](/words/de/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

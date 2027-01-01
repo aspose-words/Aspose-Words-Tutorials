@@ -214,6 +214,6 @@ Silakan bereksperimen: ubah `SaveFormat` menjadi PDF, sesuaikan margin halaman, 
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Cara Mengonversi DOCX ke PNG di Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words for Java](/words/id/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cara Mengonversi DOCX ke PNG di Java – Aspose.Words](/words/id/java/document-converting/converting-documents-images/)
+- [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/id/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

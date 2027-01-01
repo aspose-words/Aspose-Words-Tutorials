@@ -266,5 +266,5 @@ Give the script a spin, adapt it to your own pipelines, and let the **export wor
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [ドキュメントを TXT として保存 – Word 数式エクスポートのクイックガイド](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [ドキュメントを TXT として保存 – Word 数式エクスポートのクイックガイド](/words/ja/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/ja/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

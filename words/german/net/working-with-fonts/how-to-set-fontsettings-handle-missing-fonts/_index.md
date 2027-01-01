@@ -201,4 +201,4 @@ Haben Sie Fragen zu Sonderfällen, z. B. zur Handhabung von Rechts‑nach‑Li
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Wie man Schriften in Aspose.Words erkennt – Warnungen & Einstellungen behandeln](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Wie man Schriften in Aspose.Words erkennt – Warnungen & Einstellungen behandeln](/words/de/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

@@ -217,4 +217,4 @@ Sentiti libero di sperimentare con funzionalità aggiuntive di Aspose.Words—co
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti docx in markdown – Esporta equazioni matematiche in LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Converti docx in markdown – Esporta equazioni matematiche in LaTeX con Aspose.Words](/words/it/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

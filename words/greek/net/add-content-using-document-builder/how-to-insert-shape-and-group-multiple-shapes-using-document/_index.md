@@ -210,6 +210,6 @@ doc.Save("GroupedShapesDemo.docx");
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή Σχημάτων σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Πώς να δημιουργήσετε και να εισάγετε σχήματα έλλειψης και ορθογωνίου μέσα σε ένα group shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Πώς να ομαδοποιήσετε σχήματα σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)
+- [Εισαγωγή Σχημάτων σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-shapes/insert-shape/)
+- [Πώς να δημιουργήσετε και να εισάγετε σχήματα έλλειψης και ορθογωνίου μέσα σε ένα group shape σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/el/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- [Πώς να ομαδοποιήσετε σχήματα σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/el/java/images-shapes/how-to-group-shapes-in-a-word-document-using-aspose-words/)

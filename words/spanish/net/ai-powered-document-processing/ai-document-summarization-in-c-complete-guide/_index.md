@@ -247,6 +247,6 @@ Siéntete libre de experimentar con diferentes valores de `MaxSentences`, config
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Ranges Get Text In Word Document](/words/es/net/programming-with-ranges/ranges-get-text/)
+- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/es/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Load With Encoding In Word Document](/words/es/net/programming-with-loadoptions/load-with-encoding/)

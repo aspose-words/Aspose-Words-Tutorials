@@ -263,6 +263,6 @@ Har du frågor om PDF/UA‑efterlevnad, licensiering eller hantering av andra Wo
 
 ## Related Tutorials
 
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/) → **Hur man sparar dokument som pdf med Aspose.Words för Java**
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/) → **Hur man konverterar Word till PDF med Aspose.Words för Java**
-- [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/) → **aspose word to pdf – Konvertera DOCX till PDF i Java**
+- [How to save document as pdf with Aspose.Words for Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/) → **Hur man sparar dokument som pdf med Aspose.Words för Java**
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/sv/java/document-converting/using-document-converting/) → **Hur man konverterar Word till PDF med Aspose.Words för Java**
+- [aspose word to pdf – Convert DOCX to PDF in Java](/words/sv/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/) → **aspose word to pdf – Konvertera DOCX till PDF i Java**

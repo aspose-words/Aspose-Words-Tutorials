@@ -208,6 +208,6 @@ Pokud narazíte na nějaké potíže – třeba podivný XML úsek, který se ne
 
 ## Co byste se měli naučit dál?
 
-- [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Obnovit poškozený DOCX a převést Word do Markdownu](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Jak implementovat komentáře a odpovědi ve Word dokumentech pomocí Aspose.Words pro Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/cs/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Obnovit poškozený DOCX a převést Word do Markdownu](/words/cs/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Jak implementovat komentáře a odpovědi ve Word dokumentech pomocí Aspose.Words pro Python](/words/cs/python-net/annotations-comments/aspose-words-python-comments-replies/)

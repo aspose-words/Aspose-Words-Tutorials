@@ -227,5 +227,5 @@ Si vous rencontrez des problèmes ou avez des idées d’amélioration, laissez 
 
 ## Tutoriels associés
 
-- [Enregistrer les images Word – Convertir Word en Markdown avec Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-- [Convertir Word en Markdown en C# – Guide complet avec extraction d’images](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [Enregistrer les images Word – Convertir Word en Markdown avec Aspose](/words/fr/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Convertir Word en Markdown en C# – Guide complet avec extraction d’images](/words/fr/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)

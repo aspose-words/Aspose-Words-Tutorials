@@ -222,6 +222,6 @@ Hãy tự do thử nghiệm với kích thước, caption và vị trí để ph
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Nhúng Đối Tượng OLE và Điều Khiển ActiveX trong Tài Liệu Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Tạo hình chữ nhật trong Word bằng Java – Hướng Dẫn Đầy Đủ](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Nhúng Đối Tượng OLE và Điều Khiển ActiveX trong Tài Liệu Word](/words/vi/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Tạo hình chữ nhật trong Word bằng Java – Hướng Dẫn Đầy Đủ](/words/vi/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

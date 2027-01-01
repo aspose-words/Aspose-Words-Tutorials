@@ -220,6 +220,6 @@ Nu när du vet hur man **skapar Word-dokument programatiskt**, **infogar kommand
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa nytt Word-dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Skapa Word-dokument med Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Infoga inbäddad bild i Word-dokument med Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Skapa nytt Word-dokument](/words/sv/net/add-content-using-documentbuilder/create-new-document/)
+- [Skapa Word-dokument med Aspose.Words för .NET](/words/sv/net/add-content-using-document-builder/insert-paragraph/)
+- [Infoga inbäddad bild i Word-dokument med Aspose.Words](/words/sv/net/add-content-using-document-builder/insert-inline-image/)

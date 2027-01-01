@@ -225,6 +225,6 @@ Probeer het, breek de code, en pas het vervolgens aan totdat het precies in jouw
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/nl/java/document-converting/using-document-converting/)
+- [How to save document as pdf with Aspose.Words for Java](/words/nl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Create Accessible PDF from DOCX – Complete Guide](/words/nl/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)

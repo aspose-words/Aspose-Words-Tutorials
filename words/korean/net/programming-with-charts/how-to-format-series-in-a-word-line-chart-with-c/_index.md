@@ -172,6 +172,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Words for .NET을 사용하여 Word에서 라인 차트 만들기](/words/english/net/working-with-charts/create-chart-using-shape/)
-- [Word 문서에 열 차트 삽입](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Word 문서에 영역 차트 삽입 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Aspose.Words for .NET을 사용하여 Word에서 라인 차트 만들기](/words/ko/net/working-with-charts/create-chart-using-shape/)
+- [Word 문서에 열 차트 삽입](/words/ko/net/programming-with-charts/insert-column-chart/)
+- [Word 문서에 영역 차트 삽입 | Aspose.Words for .NET](/words/ko/net/working-with-charts/insert-area-chart/)

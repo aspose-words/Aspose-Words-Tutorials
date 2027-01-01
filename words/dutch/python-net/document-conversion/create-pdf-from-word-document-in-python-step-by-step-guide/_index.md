@@ -255,6 +255,6 @@ Heb je vragen over een specifiek randgeval, zoals het converteren van Word‑bes
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Convert Word File to PDF](/words/nl/net/basic-conversions/docx-to-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/nl/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from Word – Complete Guide](/words/nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

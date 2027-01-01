@@ -245,6 +245,6 @@ Eksperymentuj z różnymi etykietami, nazwami makr i rozmiarami przycisków, aby
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to insert command button in a Word document using Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [How to insert command button in a Word document using Java](/words/pl/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [How to set button position in a Word document with Java](/words/pl/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [How to Insert ActiveX Button in Word – Set Button Caption](/words/pl/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

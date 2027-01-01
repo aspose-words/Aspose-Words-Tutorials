@@ -248,5 +248,5 @@ Bon codage, et que vos documents restent à jamais sans faute !
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Integrate AI with Aspose.Words for Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to Integrate AI with Aspose.Words for Java – AI & ML](/words/fr/java/ai-machine-learning-integration/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/fr/java/document-loading-and-saving/loading-and-saving-html-documents/)

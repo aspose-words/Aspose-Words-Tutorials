@@ -251,4 +251,4 @@ Siéntete libre de experimentar con el tamaño, la posición y el manejo de even
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Create word document programmatically and add ActiveX button](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [Create word document programmatically and add ActiveX button](/words/es/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

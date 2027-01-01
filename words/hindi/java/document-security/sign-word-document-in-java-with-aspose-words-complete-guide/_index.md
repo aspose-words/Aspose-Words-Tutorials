@@ -228,6 +228,6 @@ public class XadesEpesSignatureDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Word दस्तावेज़ पर साइन करें](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Aspose.Words Java: Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose Word 轉 PDF – जावा में DOCX को PDF में बदलना](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Word दस्तावेज़ पर साइन करें](/words/hi/net/programming-with-digital-signatures/sign-document/)
+- [Aspose.Words Java: Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/hi/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Word 轉 PDF – जावा में DOCX को PDF में बदलना](/words/hi/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

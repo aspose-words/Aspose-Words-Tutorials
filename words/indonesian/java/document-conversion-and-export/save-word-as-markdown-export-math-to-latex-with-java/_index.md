@@ -218,6 +218,6 @@ Ada pertanyaan atau persamaan rumit yang tidak ter-render seperti yang diharapka
 
 ## Tutorial Terkait
 
-- [Cara Mengekspor LaTeX dari Word: Konversi DOCX ke Markdown & Simpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
+- [Cara Mengekspor LaTeX dari Word: Konversi DOCX ke Markdown & Simpan sebagai PDF](/words/id/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/id/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/id/java/document-converting/using-document-converting/)

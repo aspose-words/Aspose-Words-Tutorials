@@ -193,6 +193,6 @@ Voel je vrij om te experimenteren met verschillende datasets, hoeken en diagrams
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een kolomdiagram te maken met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
+- [Hoe een kolomdiagram te maken met Aspose.Words voor Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/nl/java/document-converting/using-document-converting/)

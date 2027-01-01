@@ -239,6 +239,6 @@ Nyugodtan kísérletezz különböző `SdtType` értékekkel, egyéni XML lekép
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel a saját projektjeidben.
 
-- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/hu/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/hu/net/add-content-using-documentbuilder/insert-check-box/)
+- [Create Word Document with Aspose.Words for .NET](/words/hu/net/add-content-using-document-builder/insert-paragraph/)

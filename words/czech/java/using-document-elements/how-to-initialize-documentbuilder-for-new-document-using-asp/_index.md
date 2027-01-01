@@ -199,6 +199,6 @@ Odtud můžete zkoumat další ovládací prvky formulářů (`Forms2OleControlT
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Jak uložit dokument jako PDF s Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Přidat vodoznak do dokumentu pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Jak uložit dokument jako PDF s Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Přidat vodoznak do dokumentu pomocí Aspose.Words pro Java](/words/cs/java/document-conversion-and-export/using-watermarks-to-documents/)

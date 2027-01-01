@@ -221,6 +221,6 @@ Tem mais perguntas? Sinta‑se à vontade para deixar um comentário ou abrir um
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [How to create plain text file with Aspose.Words for Java](/words/pt/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/pt/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/pt/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

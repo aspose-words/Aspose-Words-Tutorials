@@ -229,6 +229,6 @@ Nyní víte, jak **převést docx na markdown** a **exportovat tabulky Wordu jak
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod docx na markdown – krok za krokem průvodce C#](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [Převod Wordu na Markdown – kompletní průvodce s extrakcí obrázků](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [Uložení obrázků Word – převod Wordu na Markdown s Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Převod docx na markdown – krok za krokem průvodce C#](/words/cs/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Převod Wordu na Markdown – kompletní průvodce s extrakcí obrázků](/words/cs/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [Uložení obrázků Word – převod Wordu na Markdown s Aspose](/words/cs/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

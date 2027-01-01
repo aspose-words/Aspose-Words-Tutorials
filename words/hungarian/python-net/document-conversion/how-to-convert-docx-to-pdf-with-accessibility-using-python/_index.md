@@ -169,6 +169,6 @@ Boldog kódolást!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [docx mentése pdf-ként Python‑nal – docx konvertálása pdf-be és alakzatok exportálása](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [docx konvertálása pdf-be – Teljes útmutató a hozzáférhető PDF-ekhez](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [DOCX konvertálása PDF-be – Hozzáférhető PDF (PDF/UA) generálása](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [docx mentése pdf-ként Python‑nal – docx konvertálása pdf-be és alakzatok exportálása](/words/hu/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [docx konvertálása pdf-be – Teljes útmutató a hozzáférhető PDF-ekhez](/words/hu/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [DOCX konvertálása PDF-be – Hozzáférhető PDF (PDF/UA) generálása](/words/hu/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

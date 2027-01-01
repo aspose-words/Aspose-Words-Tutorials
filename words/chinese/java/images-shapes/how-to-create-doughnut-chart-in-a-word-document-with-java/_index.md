@@ -198,6 +198,6 @@ Document saved successfully.
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在已有技术基础上进一步深入。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方案。
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/zh/java/document-conversion-and-export/using-charts/)
+- [Insert Column Chart In A Word Document](/words/zh/net/programming-with-charts/insert-column-chart/)
+- [Insert Scatter Chart in Word Document](/words/zh/net/programming-with-charts/insert-scatter-chart/)

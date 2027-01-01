@@ -227,5 +227,5 @@ Právě jsme prošli, jak **uložit Word jako PDF** a zároveň zajistit, že pl
 
 ## Co byste se měli naučit dál?
 
-- [Vytvořit přístupné PDF z Wordu – Převod na PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Uložit Word jako PDF s Aspose.Words – Kompletní průvodce v C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Vytvořit přístupné PDF z Wordu – Převod na PDF/UA](/words/cs/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Uložit Word jako PDF s Aspose.Words – Kompletní průvodce v C#](/words/cs/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

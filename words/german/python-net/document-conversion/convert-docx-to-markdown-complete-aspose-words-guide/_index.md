@@ -220,6 +220,6 @@ Bereit für den nächsten Schritt? Versuchen Sie, Tabellen zu konvertieren, Fuß
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [save docx as markdown – Vollständiger C# Leitfaden mit Bildextraktion](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Convert Word to Markdown in C# – Vollständiger Leitfaden mit Bildextraktion](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [save docx as markdown – Vollständiger C# Leitfaden mit Bildextraktion](/words/de/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Convert Word to Markdown in C# – Vollständiger Leitfaden mit Bildextraktion](/words/de/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/de/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

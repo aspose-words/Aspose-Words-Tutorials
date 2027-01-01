@@ -244,5 +244,5 @@ Känn dig fri att experimentera med olika återställningslägen, logga detaljer
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Återställ korrupt DOCX – Öppna & ladda Word-dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Spara Word-dokument som PostScript i Python med Aspose.Words: En omfattande guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
+- [Återställ korrupt DOCX – Öppna & ladda Word-dokument](/words/sv/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Spara Word-dokument som PostScript i Python med Aspose.Words: En omfattande guide](/words/sv/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)

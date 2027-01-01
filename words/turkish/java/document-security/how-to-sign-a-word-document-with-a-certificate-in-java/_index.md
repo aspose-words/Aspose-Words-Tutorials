@@ -240,6 +240,6 @@ Sonra, **zaman damgası otoriteleri ekleme**, **birden fazla Word dosyasını to
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [PFX sertifikasıyla docx dosyalarını nasıl imzalarsınız – adım adım rehber](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-- [Java kullanarak Word belgesini dijital olarak nasıl imzalarız](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
-- [Aspose.Words ile Java'da Word belgesini imzalama – Tam Kılavuz](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
+- [PFX sertifikasıyla docx dosyalarını nasıl imzalarsınız – adım adım rehber](/words/tr/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
+- [Java kullanarak Word belgesini dijital olarak nasıl imzalarız](/words/tr/java/document-security/how-to-digitally-sign-word-document-using-java/)
+- [Aspose.Words ile Java'da Word belgesini imzalama – Tam Kılavuz](/words/tr/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)

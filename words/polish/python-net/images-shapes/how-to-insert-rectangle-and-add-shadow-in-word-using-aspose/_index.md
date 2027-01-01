@@ -220,4 +220,4 @@ Uruchomienie tego skryptu generuje dokładnie ten sam dokument, o którym rozmaw
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Utwórz dokument Word w Java – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Utwórz dokument Word w Java – Dodaj prostokątny kształt z efektem cienia](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

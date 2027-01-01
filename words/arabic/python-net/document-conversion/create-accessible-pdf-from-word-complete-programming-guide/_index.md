@@ -163,5 +163,5 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Create Accessible PDF from Word – Complete Guide](/words/ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Convert Word File to PDF](/words/ar/net/basic-conversions/docx-to-pdf/)

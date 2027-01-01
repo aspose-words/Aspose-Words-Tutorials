@@ -199,6 +199,6 @@ Odtud můžete prozkoumat související témata, jako je **sign word with certif
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Detekovat digitální podpis v dokumentu Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Ověřit digitální podpis pomocí Aspose.Words pro Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Správa digitálních podpisů Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Detekovat digitální podpis v dokumentu Word](/words/cs/net/programming-with-fileformat/detect-document-signatures/)
+- [Ověřit digitální podpis pomocí Aspose.Words pro Java](/words/cs/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Správa digitálních podpisů Aspose Words Java](/words/cs/java/security-protection/aspose-words-java-digital-signature-management/)

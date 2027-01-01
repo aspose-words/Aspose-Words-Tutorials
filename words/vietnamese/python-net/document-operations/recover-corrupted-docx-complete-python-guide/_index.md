@@ -238,6 +238,6 @@ try:
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Khôi phục DOCX bị hỏng – Mở & Tải tài liệu Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Khôi phục DOCX bị hỏng & Chuyển đổi Word sang Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [cách khôi phục docx – đặt chế độ khôi phục & mở các tệp Word bị hỏng](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Khôi phục DOCX bị hỏng – Mở & Tải tài liệu Word](/words/vi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Khôi phục DOCX bị hỏng & Chuyển đổi Word sang Markdown](/words/vi/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [cách khôi phục docx – đặt chế độ khôi phục & mở các tệp Word bị hỏng](/words/vi/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

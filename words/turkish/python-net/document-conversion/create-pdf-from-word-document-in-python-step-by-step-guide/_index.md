@@ -256,6 +256,6 @@ Makrolu Word dosyaları veya gömülü Excel sayfaları gibi belirli bir uç dur
 
 Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Convert Word File to PDF](/words/tr/net/basic-conversions/docx-to-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/tr/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from Word – Complete Guide](/words/tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

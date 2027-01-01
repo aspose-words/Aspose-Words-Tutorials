@@ -177,6 +177,6 @@ Voel je vrij om te experimenteren met verschillende bronbestanden, tabellen toe 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Optimaliseer PDF-bladwijzers met Aspose.Words voor Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Maak toegankelijke PDF – Stapsgewijze gids voor PDF/UA‑conformiteit](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Maak toegankelijke PDF vanuit Word – Complete gids](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Optimaliseer PDF-bladwijzers met Aspose.Words voor Python](/words/nl/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Maak toegankelijke PDF – Stapsgewijze gids voor PDF/UA‑conformiteit](/words/nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Maak toegankelijke PDF vanuit Word – Complete gids](/words/nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

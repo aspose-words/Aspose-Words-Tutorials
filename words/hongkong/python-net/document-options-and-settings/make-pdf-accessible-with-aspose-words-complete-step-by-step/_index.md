@@ -243,6 +243,6 @@ A: 當然可以。若自動標記不足，可使用 `pdf_save_options.custom_tag
 
 ## 接下來該學什麼？
 
-- [建立可存取的 PDF – PDF/UA 合規逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [使用 Aspose.Words for Python 進階 PDF 操作：完整指南](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [使用 Aspose.Words for Python 最佳化 PDF 書籤](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [建立可存取的 PDF – PDF/UA 合規逐步指南](/words/zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [使用 Aspose.Words for Python 進階 PDF 操作：完整指南](/words/zh-hant/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [使用 Aspose.Words for Python 最佳化 PDF 書籤](/words/zh-hant/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

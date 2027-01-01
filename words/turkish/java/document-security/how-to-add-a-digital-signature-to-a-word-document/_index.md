@@ -199,6 +199,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word Belgesinde Dijital İmza Algıla](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Aspose.Words for Java ile Dijital İmzayı Doğrula](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Aspose Words Java Dijital İmza Yönetimi](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Word Belgesinde Dijital İmza Algıla](/words/tr/net/programming-with-fileformat/detect-document-signatures/)
+- [Aspose.Words for Java ile Dijital İmzayı Doğrula](/words/tr/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Aspose Words Java Dijital İmza Yönetimi](/words/tr/java/security-protection/aspose-words-java-digital-signature-management/)

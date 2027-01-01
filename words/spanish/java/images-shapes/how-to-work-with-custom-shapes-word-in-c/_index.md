@@ -263,6 +263,6 @@ Ahora sabes cómo usar **custom shapes word** en C# para insertar una forma rect
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo insertar una forma y agrupar varias formas usando Aspose.Words DocumentBuilder en C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Crear forma rectangular y agrupar varias formas en C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
-- [Cómo agrupar formas en Word usando C# y Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
+- [Cómo insertar una forma y agrupar varias formas usando Aspose.Words DocumentBuilder en C#](/words/es/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Crear forma rectangular y agrupar varias formas en C#](/words/es/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
+- [Cómo agrupar formas en Word usando C# y Aspose.Words](/words/es/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)

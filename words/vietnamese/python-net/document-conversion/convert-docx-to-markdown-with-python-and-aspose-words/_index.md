@@ -255,6 +255,6 @@ Chúc bạn lập trình vui vẻ, và tận hưởng việc biến các tệp W
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Save docx as markdown – Complete Guide to Convert Word to Markdown](/words/english/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
-- [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-- [How to save Word as Markdown with LaTeX equations using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+- [Save docx as markdown – Complete Guide to Convert Word to Markdown](/words/vi/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
+- [How to save Word as PDF and convert DOCX to Markdown](/words/vi/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [How to save Word as Markdown with LaTeX equations using Aspose.Words for Python](/words/vi/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)

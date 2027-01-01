@@ -179,6 +179,6 @@ Có câu hỏi hoặc tệp khó mở vẫn còn? Để lại bình luận bên 
 
 ## Bạn nên học gì tiếp theo?
 
-- [Khôi phục docx bị hỏng – Hướng dẫn đầy đủ để sửa và xử lý tài liệu](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Cách tải HTML và lưu dưới dạng DOCX bằng Aspose.Words cho Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Cách chuyển DOCX sang PNG trong Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Khôi phục docx bị hỏng – Hướng dẫn đầy đủ để sửa và xử lý tài liệu](/words/vi/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Cách tải HTML và lưu dưới dạng DOCX bằng Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cách chuyển DOCX sang PNG trong Java – Aspose.Words](/words/vi/java/document-converting/converting-documents-images/)

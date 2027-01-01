@@ -222,6 +222,6 @@ Vanaf hier kun je extra besturingselementtypen verkennen, VBA‑macro‑injectie
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Convert Word to RTF with Aspose.Words for Java Tutorial](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
+- [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/nl/java/using-document-elements/using-ole-objects-and-activex/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Convert Word to RTF with Aspose.Words for Java Tutorial](/words/nl/java/document-loading-and-saving/saving-documents-as-rtf-format/)

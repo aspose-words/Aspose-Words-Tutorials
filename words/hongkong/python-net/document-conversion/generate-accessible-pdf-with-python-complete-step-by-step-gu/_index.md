@@ -268,6 +268,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南緊密相關的主題，並以步驟說明與完整範例程式碼，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [使用 Aspose.Words for Python 最佳化 PDF 書籤](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [使用 Aspose.Words for Python 的進階 PDF 操作：完整指南](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python PDF 操作](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [使用 Aspose.Words for Python 最佳化 PDF 書籤](/words/zh-hant/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [使用 Aspose.Words for Python 的進階 PDF 操作：完整指南](/words/zh-hant/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python PDF 操作](/words/zh-hant/python-net/document-operations/aspose-words-python-pdf-manipulation/)

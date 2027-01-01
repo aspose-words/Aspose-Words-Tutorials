@@ -180,6 +180,6 @@ By mastering **how to load markdown** and **convert markdown to word**, you can 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java에서 Aspose.Words로 Markdown 파일을 읽고 로드하는 방법](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Java와 Aspose.Words를 사용해 markdown을 docx로 변환하는 방법](/words/english/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
-- [Aspose.Words for Java를 사용해 Markdown을 DOCX로 저장하는 방법](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [Java에서 Aspose.Words로 Markdown 파일을 읽고 로드하는 방법](/words/ko/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Java와 Aspose.Words를 사용해 markdown을 docx로 변환하는 방법](/words/ko/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
+- [Aspose.Words for Java를 사용해 Markdown을 DOCX로 저장하는 방법](/words/ko/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)

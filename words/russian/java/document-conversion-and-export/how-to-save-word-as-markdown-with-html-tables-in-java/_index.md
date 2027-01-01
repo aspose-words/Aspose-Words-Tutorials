@@ -186,6 +186,6 @@ private static MarkdownSaveOptions getMarkdownOptions() {
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Convert Word to HTML and Split Documents into HTML Pages with Aspose.Words for Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/ru/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Convert Word to HTML and Split Documents into HTML Pages with Aspose.Words for Java](/words/ru/java/document-manipulation/splitting-documents-into-html-pages/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/ru/java/document-loading-and-saving/loading-and-saving-html-documents/)

@@ -233,5 +233,5 @@ Hãy tự do thử nghiệm với các loại thẻ, kiểu dáng, và định d
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/vi/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/vi/net/add-content-using-document-builder/insert-inline-image/)

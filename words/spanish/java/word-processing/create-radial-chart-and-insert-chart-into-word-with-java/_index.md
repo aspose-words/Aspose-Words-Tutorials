@@ -226,6 +226,6 @@ Ahora sabes cómo **crear un gráfico radial** programáticamente, **agregar ser
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear un gráfico de columnas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Crear documento Word Java – Agregar forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Insertar gráfico de áreas en un documento Word](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Cómo crear un gráfico de columnas usando Aspose.Words for Java](/words/es/java/document-conversion-and-export/using-charts/)
+- [Crear documento Word Java – Agregar forma rectangular con efecto de sombra](/words/es/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Insertar gráfico de áreas en un documento Word](/words/es/net/programming-with-charts/insert-area-chart/)

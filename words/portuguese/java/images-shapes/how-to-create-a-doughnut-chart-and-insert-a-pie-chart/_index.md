@@ -183,6 +183,6 @@ Boa criação de gráficos!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar um gráfico de rosca em um documento Word com Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Salvar documento Word após editar gráfico de rosca em Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Inserir gráfico de pizza em Java – Explodir, girar e destacar fatias](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Como criar um gráfico de rosca em um documento Word com Java](/words/pt/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Salvar documento Word após editar gráfico de rosca em Java](/words/pt/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Inserir gráfico de pizza em Java – Explodir, girar e destacar fatias](/words/pt/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

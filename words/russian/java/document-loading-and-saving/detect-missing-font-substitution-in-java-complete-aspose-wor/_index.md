@@ -264,5 +264,5 @@ Document loaded successfully.
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/ru/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Using Document Options and Settings in Aspose.Words for Java](/words/ru/java/document-manipulation/using-document-options-and-settings/)

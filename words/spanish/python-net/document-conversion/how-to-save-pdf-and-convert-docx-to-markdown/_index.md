@@ -178,4 +178,4 @@ A continuación, explora temas relacionados como **procesamiento por lotes de va
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
+- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/es/java/document-converting/using-document-converting/)

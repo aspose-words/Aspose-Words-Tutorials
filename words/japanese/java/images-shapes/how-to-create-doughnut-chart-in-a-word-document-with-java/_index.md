@@ -198,6 +198,6 @@ Document saved successfully.
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.Words for Java を使用した縦棒グラフの作成方法](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word 文書に縦棒グラフを挿入する](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Word 文書に散布図を挿入する](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Aspose.Words for Java を使用した縦棒グラフの作成方法](/words/ja/java/document-conversion-and-export/using-charts/)
+- [Word 文書に縦棒グラフを挿入する](/words/ja/net/programming-with-charts/insert-column-chart/)
+- [Word 文書に散布図を挿入する](/words/ja/net/programming-with-charts/insert-scatter-chart/)

@@ -200,6 +200,6 @@ N’hésitez pas à expérimenter avec les options de style, les dimensions du g
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to create column chart using Aspose.Words for Java](/words/fr/java/document-conversion-and-export/using-charts/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/fr/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

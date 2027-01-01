@@ -238,6 +238,6 @@ A continuación, explora temas relacionados como **cargar archivos docx encripta
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Recuperar DOCX corrupto – Abrir y cargar documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recuperar DOCX corrupto – Guía completa para habilitar el modo de recuperación y obtener la página](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [recuperar docx dañado con Aspose.Words – establecer modo de recuperación y opciones de carga](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Recuperar DOCX corrupto – Abrir y cargar documento Word](/words/es/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recuperar DOCX corrupto – Guía completa para habilitar el modo de recuperación y obtener la página](/words/es/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [recuperar docx dañado con Aspose.Words – establecer modo de recuperación y opciones de carga](/words/es/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

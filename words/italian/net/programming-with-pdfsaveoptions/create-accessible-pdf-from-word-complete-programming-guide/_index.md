@@ -296,5 +296,5 @@ Hai domande o incontri un problema? Lascia un commento qui sotto e risolviamolo 
 
 ## Cosa dovresti imparare dopo?
 
-- [Crea PDF accessibile da Word – Guida completa](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Crea PDF accessibile – Guida passo‑passo per la conformità PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Crea PDF accessibile da Word – Guida completa](/words/it/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Crea PDF accessibile – Guida passo‑passo per la conformità PDF/UA](/words/it/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

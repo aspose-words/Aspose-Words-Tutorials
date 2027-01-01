@@ -174,5 +174,5 @@ public class GroupedRectanglesDemo {
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [建立 Word 文件（Java） – 新增帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [在 Word 文件中使用 Aspose.Words for .NET 建立群組形狀](/words/english/net/working-with-shapes/add-group-shape/)
+- [建立 Word 文件（Java） – 新增帶陰影效果的矩形形狀](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [在 Word 文件中使用 Aspose.Words for .NET 建立群組形狀](/words/zh-hant/net/working-with-shapes/add-group-shape/)

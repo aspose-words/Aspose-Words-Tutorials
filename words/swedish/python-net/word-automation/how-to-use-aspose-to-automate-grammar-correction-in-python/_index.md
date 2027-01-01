@@ -226,5 +226,5 @@ Vi har gått igenom **how to use aspose** för att utföra en fullständig gramm
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [AI Sammanfattning & Översättning i Python: Aspose.Words och OpenAI Guide](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Hur man hanterar dokumentvariabler med Aspose.Words i Python: En komplett guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [AI Sammanfattning & Översättning i Python: Aspose.Words och OpenAI Guide](/words/sv/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Hur man hanterar dokumentvariabler med Aspose.Words i Python: En komplett guide](/words/sv/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

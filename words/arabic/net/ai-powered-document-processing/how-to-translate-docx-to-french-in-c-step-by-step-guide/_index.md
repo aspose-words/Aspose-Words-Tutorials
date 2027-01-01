@@ -233,6 +233,6 @@ GroupDocs.Translation يزيل الماكروهات لأسباب أمنية. إ�
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية ترجمة DOCX إلى الفرنسية وأتمتة ترجمة المستند](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [إنشاء مستند Word فارغ وترجمته إلى الفرنسية](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [كيفية ترجمة docx إلى الفرنسية باستخدام الذكاء الاصطناعي في C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [كيفية ترجمة DOCX إلى الفرنسية وأتمتة ترجمة المستند](/words/ar/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [إنشاء مستند Word فارغ وترجمته إلى الفرنسية](/words/ar/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [كيفية ترجمة docx إلى الفرنسية باستخدام الذكاء الاصطناعي في C#](/words/ar/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

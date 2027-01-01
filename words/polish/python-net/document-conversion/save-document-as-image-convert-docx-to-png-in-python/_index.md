@@ -204,6 +204,6 @@ Eksperymentuj z różnymi wartościami `layout` i `resolution`, aby znaleźć r�
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z wyjaśnieniami krok po kroku, pomagając opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Optymalizacja obsługi obrazów RTF w Pythonie przy użyciu Aspose.Words API: zapisywanie jako WMF i zapewnienie kompatybilności](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
-- [Konwersja DOCX do XAML w formacie stałym w Pythonie przy użyciu Aspose.Words: kompleksowy przewodnik](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Wstawianie obrazu w linii w dokumencie Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Optymalizacja obsługi obrazów RTF w Pythonie przy użyciu Aspose.Words API: zapisywanie jako WMF i zapewnienie kompatybilności](/words/pl/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
+- [Konwersja DOCX do XAML w formacie stałym w Pythonie przy użyciu Aspose.Words: kompleksowy przewodnik](/words/pl/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Wstawianie obrazu w linii w dokumencie Word przy użyciu Aspose.Words](/words/pl/net/add-content-using-document-builder/insert-inline-image/)

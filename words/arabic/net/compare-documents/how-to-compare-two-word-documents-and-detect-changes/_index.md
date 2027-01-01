@@ -233,6 +233,6 @@ Comparison complete. Result saved to: C:\Docs\ComparisonResult.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Compare Options In Word Document](/words/english/net/compare-documents/compare-options/)
-- [Compare For Equal In Word Document](/words/english/net/compare-documents/compare-for-equal/)
-- [How to Load Word Documents Using Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
+- [Compare Options In Word Document](/words/ar/net/compare-documents/compare-options/)
+- [Compare For Equal In Word Document](/words/ar/net/compare-documents/compare-for-equal/)
+- [How to Load Word Documents Using Aspose.Words LoadOptions](/words/ar/net/programming-with-loadoptions/)

@@ -225,6 +225,6 @@ Prova det, bryt koden, och justera den tills den passar ditt exakta arbetsflöde
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-- [Hur man sparar dokument som PDF med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Skapa Tillgänglig PDF från DOCX – Komplett guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/sv/java/document-converting/using-document-converting/)
+- [Hur man sparar dokument som PDF med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Skapa Tillgänglig PDF från DOCX – Komplett guide](/words/sv/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)

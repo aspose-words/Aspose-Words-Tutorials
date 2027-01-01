@@ -220,4 +220,4 @@ print(f"Document saved to {output_path}")
 
 ## 接下來該學什麼？
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

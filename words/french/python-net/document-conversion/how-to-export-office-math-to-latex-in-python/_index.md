@@ -150,6 +150,6 @@ Ci‑dessous se trouve le script Python complet et autonome que vous pouvez copi
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir docx en markdown – Exporter les équations mathématiques en LaTeX avec Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Enregistrer docx en txt – Exporter les équations en LaTeX avec Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Comment exporter LaTeX depuis Word – Convertir DOCX en Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Convertir docx en markdown – Exporter les équations mathématiques en LaTeX avec Aspose.Words](/words/fr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Enregistrer docx en txt – Exporter les équations en LaTeX avec Aspose.Words](/words/fr/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Comment exporter LaTeX depuis Word – Convertir DOCX en Markdown](/words/fr/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

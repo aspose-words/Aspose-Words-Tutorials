@@ -262,6 +262,6 @@ Java で **export Word to markdown** を実現し、**save document as markdown*
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [How to Export Markdown with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [embed images markdown – Complete Guide to Converting Word Docs](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- [How to Export Markdown with Aspose.Words for Java](/words/ja/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/ja/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [embed images markdown – Complete Guide to Converting Word Docs](/words/ja/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)

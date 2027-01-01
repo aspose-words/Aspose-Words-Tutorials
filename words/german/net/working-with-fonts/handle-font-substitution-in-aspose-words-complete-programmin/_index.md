@@ -259,4 +259,4 @@ Haben Sie ein kniffliges Schrift‑Ersatz‑Szenario, das Sie beschäftigt? Hint
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Schriften in Aspose.Words erkennt – Warnungen & Einstellungen handhaben](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Wie man Schriften in Aspose.Words erkennt – Warnungen & Einstellungen handhaben](/words/de/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

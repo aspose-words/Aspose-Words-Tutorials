@@ -216,6 +216,6 @@ for i, eq in enumerate(eqs, 1):
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณเอง
 
-- [บันทึก DOCX เป็น TXT – ส่งออกสมการ Word เป็น LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [แปลง docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [วิธีแปลงสมการใน Word เป็น LaTeX – บันทึกเป็น TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [บันทึก DOCX เป็น TXT – ส่งออกสมการ Word เป็น LaTeX](/words/th/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [แปลง docx เป็น txt – ส่งออกสมการ Word เป็น LaTeX](/words/th/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [วิธีแปลงสมการใน Word เป็น LaTeX – บันทึกเป็น TXT](/words/th/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

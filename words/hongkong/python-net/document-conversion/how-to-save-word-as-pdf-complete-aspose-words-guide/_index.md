@@ -271,6 +271,6 @@ for filename in os.listdir(source_folder):
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索其他實作方式：
 
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [How to save document as pdf with Aspose.Words for Java](/words/zh-hant/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/zh-hant/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/zh-hant/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

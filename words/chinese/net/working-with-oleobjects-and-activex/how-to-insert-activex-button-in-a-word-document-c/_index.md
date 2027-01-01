@@ -232,5 +232,5 @@ namespace WordActiveXDemo
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [如何在 Word 文档中使用 Aspose.Words 添加 ActiveX 按钮](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [使用 ActiveX 按钮创建 Word 文档 – C# 指南](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [如何在 Word 文档中使用 Aspose.Words 添加 ActiveX 按钮](/words/zh/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [使用 ActiveX 按钮创建 Word 文档 – C# 指南](/words/zh/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

@@ -220,5 +220,5 @@ Experimentujte s různými tvary a nastavením viditelnosti, abyste viděli, jak
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobným vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/cs/net/working-with-shapes/add-group-shape/)
+- [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/cs/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)

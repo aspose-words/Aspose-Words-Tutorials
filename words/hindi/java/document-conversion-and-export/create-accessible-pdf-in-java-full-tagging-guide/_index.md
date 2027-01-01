@@ -210,6 +210,6 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## संबंधित ट्यूटोरियल
 
-- [वर्ड से एक्सेसिबल PDF बनाएं – PDF/UA में परिवर्तित करें](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [DOCX से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Aspose.Words for Java के साथ दस्तावेज़ को PDF में सहेजें](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [वर्ड से एक्सेसिबल PDF बनाएं – PDF/UA में परिवर्तित करें](/words/hi/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [DOCX से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/hi/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Aspose.Words for Java के साथ दस्तावेज़ को PDF में सहेजें](/words/hi/java/document-loading-and-saving/saving-documents-as-pdf/)

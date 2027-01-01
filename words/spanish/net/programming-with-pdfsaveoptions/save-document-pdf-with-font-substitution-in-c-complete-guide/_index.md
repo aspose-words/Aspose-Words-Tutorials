@@ -231,6 +231,6 @@ Ejecuta el programa, abre `vf.pdf` y verás la nueva fuente aplicada en todas pa
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar Word como PDF con Aspose.Words – Guía completa de C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Incrustar fuentes subconjunto en documento PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Incrustar fuentes en documento PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Guardar Word como PDF con Aspose.Words – Guía completa de C#](/words/es/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Incrustar fuentes subconjunto en documento PDF](/words/es/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Incrustar fuentes en documento PDF](/words/es/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

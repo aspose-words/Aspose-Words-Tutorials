@@ -185,5 +185,5 @@ Voel je vrij om de gegevens, partitie‑index of rotatiehoek aan te passen aan j
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een cirkeldiagram in een Word‑document in te voegen met Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Hoe een cirkeldiagram‑partitie te explodeeren in Java – Aspose.Words diagram‑tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Hoe een cirkeldiagram in een Word‑document in te voegen met Java](/words/nl/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Hoe een cirkeldiagram‑partitie te explodeeren in Java – Aspose.Words diagram‑tutorial](/words/nl/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)

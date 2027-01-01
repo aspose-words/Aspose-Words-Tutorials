@@ -204,6 +204,6 @@ public class StructuredTagExample {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [สร้างเอกสาร Word ใหม่ – คู่มือขั้นตอนการเพิ่ม Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [สร้างเอกสาร Word ด้วย plain text content control](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [เพิ่ม content control ในเอกสาร Word ด้วย Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [สร้างเอกสาร Word ใหม่ – คู่มือขั้นตอนการเพิ่ม Structured Tag](/words/th/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
+- [สร้างเอกสาร Word ด้วย plain text content control](/words/th/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- [เพิ่ม content control ในเอกสาร Word ด้วย Aspose.Words](/words/th/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)

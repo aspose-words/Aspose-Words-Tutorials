@@ -183,6 +183,6 @@ public class ContentControlDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Προσθήκη ελέγχου περιεχομένου σε έγγραφο Word με Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Δημιουργία κενών εγγράφων Word και εισαγωγή ελέγχου απλού κειμένου](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [Πώς να αποθηκεύσετε αρχείο DOCX με Java – Οδηγός εισαγωγής ελέγχου περιεχομένου](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Προσθήκη ελέγχου περιεχομένου σε έγγραφο Word με Aspose.Words](/words/el/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Δημιουργία κενών εγγράφων Word και εισαγωγή ελέγχου απλού κειμένου](/words/el/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [Πώς να αποθηκεύσετε αρχείο DOCX με Java – Οδηγός εισαγωγής ελέγχου περιεχομένου](/words/el/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

@@ -204,6 +204,6 @@ Experimenteer met verschillende `layout`‑ en `resolution`‑waarden om de bala
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Optimaliseer RTF‑afbeeldingsverwerking in Python met Aspose.Words API: opslaan als WMF en compatibiliteit waarborgen](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
-- [DOCX naar Fixed‑Form XAML converteren in Python met Aspose.Words: een uitgebreide gids](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Inline‑afbeelding invoegen in Word‑document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Optimaliseer RTF‑afbeeldingsverwerking in Python met Aspose.Words API: opslaan als WMF en compatibiliteit waarborgen](/words/nl/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
+- [DOCX naar Fixed‑Form XAML converteren in Python met Aspose.Words: een uitgebreide gids](/words/nl/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Inline‑afbeelding invoegen in Word‑document met Aspose.Words](/words/nl/net/add-content-using-document-builder/insert-inline-image/)

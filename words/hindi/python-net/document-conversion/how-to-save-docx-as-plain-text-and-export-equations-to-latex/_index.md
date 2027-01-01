@@ -226,6 +226,6 @@ python convert_docx_to_txt.py ./sample/input.docx ./sample/output.txt
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Aspose.Words for Java API का उपयोग करके docx को txt के रूप में परिवर्तित और सहेजें – Word समीकरणों को LaTeX में निर्यात करें](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
+- [Aspose.Words for Java API का उपयोग करके docx को txt के रूप में परिवर्तित और सहेजें – Word समीकरणों को LaTeX में निर्यात करें](/words/hi/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [docx को txt के रूप में सहेजें – C# के साथ Word समीकरणों को LaTeX में निर्यात करें](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
-- [Aspose.Words का उपयोग करके LaTeX समीकरणों के साथ docx को txt के रूप में कैसे सहेजें](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
+- [Aspose.Words का उपयोग करके LaTeX समीकरणों के साथ docx को txt के रूप में कैसे सहेजें](/words/hi/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)

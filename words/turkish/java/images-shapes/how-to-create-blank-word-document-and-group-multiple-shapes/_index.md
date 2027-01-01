@@ -153,5 +153,5 @@ Kodu kendi raporlama veya diyagram‑oluşturma ihtiyaçlarınıza göre uyarlam
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta boş Word belgesi oluşturma ve şekilleri gruplama](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [Word'de şekilleri gruplama ve Word belgesine şekil ekleme](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [C#'ta boş Word belgesi oluşturma ve şekilleri gruplama](/words/tr/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [Word'de şekilleri gruplama ve Word belgesine şekil ekleme](/words/tr/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

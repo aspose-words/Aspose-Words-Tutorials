@@ -256,5 +256,5 @@ Got a twist you’d like to share? Drop a comment, and happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [save docx as markdown – Full C# Guide with Image Extraction](/words/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

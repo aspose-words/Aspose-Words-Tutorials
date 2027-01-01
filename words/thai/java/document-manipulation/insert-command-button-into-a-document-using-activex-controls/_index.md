@@ -189,6 +189,6 @@ Console.WriteLine($"Added button with caption: {myButton.Caption}");
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [วิธีแทรกปุ่ม ActiveX ใน Word – ตั้งค่า Caption ของปุ่ม](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [วิธีตั้งค่าตำแหน่งปุ่มในเอกสาร Word ด้วย Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [สร้างเอกสาร Word เปล่าและเพิ่มปุ่ม ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [วิธีแทรกปุ่ม ActiveX ใน Word – ตั้งค่า Caption ของปุ่ม](/words/th/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [วิธีตั้งค่าตำแหน่งปุ่มในเอกสาร Word ด้วย Java](/words/th/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [สร้างเอกสาร Word เปล่าและเพิ่มปุ่ม ActiveX (Java)](/words/th/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

@@ -241,6 +241,6 @@ Ezután fedezze fel a kapcsolódó témákat, például **adding timestamp autho
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to sign docx files with a PFX certificate – step‑by‑step guide](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-- [How to digitally sign Word document using Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
-- [Sign Word Document in Java with Aspose.Words – Complete Guide](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
+- [How to sign docx files with a PFX certificate – step‑by‑step guide](/words/hu/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
+- [How to digitally sign Word document using Java](/words/hu/java/document-security/how-to-digitally-sign-word-document-using-java/)
+- [Sign Word Document in Java with Aspose.Words – Complete Guide](/words/hu/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)

@@ -251,5 +251,5 @@ Python で **convert docx to markdown** しつつ、**export word equations late
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、完全な動作コードとステップバイステップの解説が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/ja/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/ja/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

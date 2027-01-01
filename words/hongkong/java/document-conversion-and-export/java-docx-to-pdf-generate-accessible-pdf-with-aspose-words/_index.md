@@ -223,6 +223,6 @@ public class PdfUaDemo {
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索在實際專案中的其他實作方式。
 
-- [如何使用 Aspose.Words for Java 將 Word 轉成 PDF](/words/english/java/document-converting/using-document-converting/)
-- [如何使用 Aspose.Words for Java 將文件儲存為 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [從 DOCX 建立可存取 PDF – 完整指南](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [如何使用 Aspose.Words for Java 將 Word 轉成 PDF](/words/zh-hant/java/document-converting/using-document-converting/)
+- [如何使用 Aspose.Words for Java 將文件儲存為 PDF](/words/zh-hant/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [從 DOCX 建立可存取 PDF – 完整指南](/words/zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)

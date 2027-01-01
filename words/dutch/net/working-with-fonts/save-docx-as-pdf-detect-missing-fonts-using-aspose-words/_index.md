@@ -202,4 +202,4 @@ Happy coding, and may your PDFs always render with the fonts you intended!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [PDF opslaan naar Word‑formaat (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [PDF opslaan naar Word‑formaat (Docx)](/words/nl/net/basic-conversions/pdf-to-docx/)

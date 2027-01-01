@@ -312,5 +312,5 @@ Hãy thoải mái thử nghiệm các loại biểu đồ, nguồn dữ liệu v
 
 Các hướng dẫn sau đây liên quan chặt chẽ tới các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
+- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/vi/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/vi/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)

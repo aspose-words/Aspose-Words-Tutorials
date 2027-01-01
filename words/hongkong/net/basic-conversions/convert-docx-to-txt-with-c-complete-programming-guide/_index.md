@@ -232,6 +232,6 @@ Another line of text follows the math.
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [將 docx 儲存為 txt – 使用 C# 匯出 Word 數學為 LaTeX](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [將文件儲存為 Txt – 在 C# 中匯出 Word 數學為 LaTeX](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [將文件儲存為 TXT – 完整 C# 教程：將 DOCX 轉換為純文字](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [將 docx 儲存為 txt – 使用 C# 匯出 Word 數學為 LaTeX](/words/zh-hant/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [將文件儲存為 Txt – 在 C# 中匯出 Word 數學為 LaTeX](/words/zh-hant/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [將文件儲存為 TXT – 完整 C# 教程：將 DOCX 轉換為純文字](/words/zh-hant/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

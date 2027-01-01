@@ -179,6 +179,6 @@ Nyugodtan kísérletezz különböző forrásfájlokkal, próbálj meg tábláza
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF könyvjelzők optimalizálása Aspose.Words for Python használatával](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Hozzáférhető PDF létrehozása – Lépésről‑lépésre útmutató a PDF/UA megfelelőséghez](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Hozzáférhető PDF létrehozása Word‑ből – Teljes útmutató](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [PDF könyvjelzők optimalizálása Aspose.Words for Python használatával](/words/hu/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Hozzáférhető PDF létrehozása – Lépésről‑lépésre útmutató a PDF/UA megfelelőséghez](/words/hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Hozzáférhető PDF létrehozása Word‑ből – Teljes útmutató](/words/hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

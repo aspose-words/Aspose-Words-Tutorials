@@ -267,6 +267,6 @@ A partir de aquí puedes explorar personalizaciones adicionales como cambiar los
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear un gráfico de columnas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Cómo guardar un documento como PDF con Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Establecer opciones predeterminadas para etiquetas de datos en un gráfico](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Cómo crear un gráfico de columnas usando Aspose.Words for Java](/words/es/java/document-conversion-and-export/using-charts/)
+- [Cómo guardar un documento como PDF con Aspose.Words for Java](/words/es/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Establecer opciones predeterminadas para etiquetas de datos en un gráfico](/words/es/net/programming-with-charts/default-options-for-data-labels/)

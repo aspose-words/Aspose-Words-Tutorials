@@ -218,6 +218,6 @@ for (Shape shape : charts) {
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Words for Java を使用して縦棒グラフを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
-- [Java で Word ドキュメントを作成 – 影効果付き長方形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java の LoadOptions の設定方法](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Aspose.Words for Java を使用して縦棒グラフを作成する方法](/words/ja/java/document-conversion-and-export/using-charts/)
+- [Java で Word ドキュメントを作成 – 影効果付き長方形シェイプの追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java の LoadOptions の設定方法](/words/ja/java/document-loading-and-saving/using-load-options/)

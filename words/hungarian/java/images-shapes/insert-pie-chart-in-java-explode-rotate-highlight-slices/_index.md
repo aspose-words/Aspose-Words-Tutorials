@@ -216,6 +216,6 @@ A program futtatása létrehoz egy **fruit-pie.png** nevű fájlt. Nyisd meg, é
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan készíts oszlopdiagramot az Aspose.Words for Java segítségével](/words/english/java/document-conversion-and-export/using-charts/)
-- [Szórt diagram beszúrása](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [Területdiagram beszúrása](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [Hogyan készíts oszlopdiagramot az Aspose.Words for Java segítségével](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Szórt diagram beszúrása](/words/hu/net/programming-with-charts/insert-scatter-chart/)
+- [Területdiagram beszúrása](/words/hu/net/programming-with-charts/insert-area-chart/)

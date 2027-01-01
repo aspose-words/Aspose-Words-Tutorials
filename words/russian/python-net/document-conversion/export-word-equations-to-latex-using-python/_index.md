@@ -173,6 +173,6 @@ if __name__ == "__main__":
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [save docx as txt – Экспорт математических формул Word в LaTeX с помощью Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [Преобразовать docx в txt и экспортировать уравнения Word в LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [Сохранить документ как TXT – Экспорт математических формул Word в LaTeX с Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [save docx as txt – Экспорт математических формул Word в LaTeX с помощью Python](/words/ru/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [Преобразовать docx в txt и экспортировать уравнения Word в LaTeX](/words/ru/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [Сохранить документ как TXT – Экспорт математических формул Word в LaTeX с Aspose.Words](/words/ru/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

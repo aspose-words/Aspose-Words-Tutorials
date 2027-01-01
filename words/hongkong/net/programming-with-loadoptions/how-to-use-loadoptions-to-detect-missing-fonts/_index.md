@@ -261,4 +261,4 @@ Document loaded successfully.
 
 以下教學與本指南所示技巧緊密相關，並提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，或在自己的專案中探索其他實作方式。
 
-- [如何在 Aspose.Words 中偵測字型 – 處理警告與設定](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [如何在 Aspose.Words 中偵測字型 – 處理警告與設定](/words/zh-hant/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

@@ -227,6 +227,6 @@ Voer het programma uit met `dotnet run`. Na uitvoering, open `output.docx` om te
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Create word document programmatically – add content control and placeholder](/words/nl/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Set Placeholder Text in Aspose.Words – Complete C# Guide](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Create new Word document and insert content control in C#](/words/nl/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

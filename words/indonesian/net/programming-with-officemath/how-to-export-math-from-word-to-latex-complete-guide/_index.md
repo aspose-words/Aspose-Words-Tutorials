@@ -249,4 +249,4 @@ Cobalah, sesuaikan opsi, dan biarkan kode melakukan pekerjaan berat. Selamat cod
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Simpan Dokumen sebagai Txt – Ekspor Matematika Word ke LaTeX dalam C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Simpan Dokumen sebagai Txt – Ekspor Matematika Word ke LaTeX dalam C#](/words/id/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

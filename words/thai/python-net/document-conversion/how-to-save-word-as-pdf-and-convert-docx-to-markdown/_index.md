@@ -197,6 +197,6 @@ md_opts.office_math_export_mode = aw.saving.OfficeMathExportMode.IMAGE  # Altern
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการดำเนินการทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown & บันทึกเป็น PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [บันทึก Word เป็น PDF ใน C# – คู่มือเต็มสำหรับแปลง DOCX เป็น PDF พร้อมการส่งออกรูปแบบ](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [วิธีส่งออก LaTeX จาก Word และแปลง DOCX เป็น Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
+- [วิธีส่งออก LaTeX จาก Word: แปลง DOCX เป็น Markdown & บันทึกเป็น PDF](/words/th/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [บันทึก Word เป็น PDF ใน C# – คู่มือเต็มสำหรับแปลง DOCX เป็น PDF พร้อมการส่งออกรูปแบบ](/words/th/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [วิธีส่งออก LaTeX จาก Word และแปลง DOCX เป็น Markdown](/words/th/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)

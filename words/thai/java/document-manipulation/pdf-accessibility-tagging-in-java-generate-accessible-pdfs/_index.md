@@ -259,6 +259,6 @@ public class AccessiblePdfDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายแบบขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง.
 
-- [สร้าง PDF ที่เข้าถึงได้จาก Word – แปลงเป็น PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือเต็ม](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [สร้าง PDF ที่เข้าถึงได้จาก Word – แปลงเป็น PDF/UA](/words/th/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [สร้าง PDF ที่เข้าถึงได้จาก DOCX – คู่มือเต็ม](/words/th/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [วิธีบันทึกเอกสารเป็น pdf ด้วย Aspose.Words for Java](/words/th/java/document-loading-and-saving/saving-documents-as-pdf/)

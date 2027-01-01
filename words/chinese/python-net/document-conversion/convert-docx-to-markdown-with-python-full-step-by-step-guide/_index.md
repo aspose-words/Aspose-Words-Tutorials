@@ -251,5 +251,5 @@ preview(txt_path)
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并在项目中尝试不同实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [如何从 Word 导出 LaTeX：将 DOCX 转换为 Markdown 并保存为 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [将 docx 转换为 markdown – 使用 Aspose.Words 导出数学公式为 LaTeX](/words/zh/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [如何从 Word 导出 LaTeX：将 DOCX 转换为 Markdown 并保存为 PDF](/words/zh/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

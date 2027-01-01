@@ -320,6 +320,6 @@ You should see the console output similar to the sample shown earlier.
 
 ## Související tutoriály
 
-- [Jak nastavit směr a načíst textové soubory pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [Jak načíst RTF dokumenty s kódováním UTF-8 v Javě pomocí Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java&#58; Komplexní průvodce zpracováním Word dokumentů](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Jak nastavit směr a načíst textové soubory pomocí Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/loading-text-files/)
+- [Jak načíst RTF dokumenty s kódováním UTF-8 v Javě pomocí Aspose.Words](/words/cs/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java&#58; Komplexní průvodce zpracováním Word dokumentů](/words/cs/java/document-operations/aspose-words-java-master-word-processing/)

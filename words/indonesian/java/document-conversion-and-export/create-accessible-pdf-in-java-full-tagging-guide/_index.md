@@ -223,6 +223,6 @@ Jika salah satu dari item tersebut tidak ada, periksa kembali langkah-langkah di
 
 ## Tutorial Terkait
 
-- [Buat PDF yang Aksesibel dari Word – Konversi ke PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Buat PDF yang Aksesibel dari DOCX – Panduan Lengkap](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Cara menyimpan dokumen sebagai PDF dengan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Buat PDF yang Aksesibel dari Word – Konversi ke PDF/UA](/words/id/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Buat PDF yang Aksesibel dari DOCX – Panduan Lengkap](/words/id/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Cara menyimpan dokumen sebagai PDF dengan Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/saving-documents-as-pdf/)

@@ -313,6 +313,6 @@ A: 開啟 `options.PreserveNumberedLists = true`。摘要器會在適當位置�
 
 以下教學與本指南緊密相關，能協助您進一步掌握 API 功能並探索其他實作方式：
 
-- [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [How to check grammar and summarize Word document with Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- [Summarize Word Document with Aspose.Words AI – Full Guide](/words/zh-hant/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- [How to check grammar and summarize Word document with Aspose.Words AI](/words/zh-hant/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
+- [How to summarize Word document with OpenAI in C#](/words/zh-hant/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)

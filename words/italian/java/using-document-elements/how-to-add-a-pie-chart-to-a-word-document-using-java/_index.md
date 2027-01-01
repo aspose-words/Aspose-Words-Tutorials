@@ -313,5 +313,5 @@ Sentiti libero di sperimentare con diversi tipi di grafico, fonti di dati e opzi
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
+- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/it/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/it/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)

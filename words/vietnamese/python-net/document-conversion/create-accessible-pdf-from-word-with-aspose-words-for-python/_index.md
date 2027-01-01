@@ -245,6 +245,6 @@ Sẵn sàng áp dụng kiến thức mới? Chạy script, mở `output_ua.pdf` 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create accessible PDF from DOCX with Aspose.Words](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
-- [How to create an accessible PDF from a Word document using Python](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
-- [Make PDF Accessible with Aspose.Words – Complete Step‑by‑Step Guide](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
+- [Create accessible PDF from DOCX with Aspose.Words](/words/vi/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
+- [How to create an accessible PDF from a Word document using Python](/words/vi/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
+- [Make PDF Accessible with Aspose.Words – Complete Step‑by‑Step Guide](/words/vi/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)

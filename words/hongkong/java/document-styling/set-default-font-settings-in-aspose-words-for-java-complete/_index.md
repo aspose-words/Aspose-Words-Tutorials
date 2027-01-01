@@ -218,6 +218,6 @@ public class FontConfig {
 
 ## 相關教學
 
-- [設定字型備援設定](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [設定字型備援設定](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [設定字型備援設定](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [設定字型備援設定](/words/zh-hant/net/working-with-fonts/set-font-fallback-settings/)
+- [設定字型備援設定](/words/zh-hant/net/working-with-fonts/set-font-fallback-settings/)
+- [設定字型備援設定](/words/zh-hant/net/working-with-fonts/set-font-fallback-settings/)

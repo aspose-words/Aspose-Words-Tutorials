@@ -200,4 +200,4 @@ Buon coding, e che i tuoi PDF vengano sempre renderizzati con i font che intende
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva PDF in formato Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Salva PDF in formato Word (Docx)](/words/it/net/basic-conversions/pdf-to-docx/)

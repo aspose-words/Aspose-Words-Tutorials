@@ -226,6 +226,6 @@ Als je tegen problemen aanloopt, controleer dan je bibliotheekversie en de recht
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe formulier velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Inline afbeelding invoegen in Word-document met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Groepvorm maken in Word-document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Hoe formulier velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words for Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Inline afbeelding invoegen in Word-document met Aspose.Words](/words/nl/net/add-content-using-document-builder/insert-inline-image/)
+- [Groepvorm maken in Word-document met Aspose.Words voor .NET](/words/nl/net/working-with-shapes/add-group-shape/)

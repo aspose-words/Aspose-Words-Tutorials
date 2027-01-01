@@ -243,6 +243,6 @@ A continuación, podrías explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to insert command button in a Word document using Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [How to insert command button in a Word document using Java](/words/es/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [How to set button position in a Word document with Java](/words/es/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [How to Insert ActiveX Button in Word – Set Button Caption](/words/es/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

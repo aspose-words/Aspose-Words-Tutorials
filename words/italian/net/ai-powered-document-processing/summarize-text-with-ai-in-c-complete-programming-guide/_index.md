@@ -292,6 +292,6 @@ Se cambi `options.Model` in `SummarizationModel.Google`, otterrai un paragrafo c
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Documento Word - Trova e sostituisci testo](/words/english/net/find-and-replace-text/)
-- [Intervalli - Ottieni testo in documento Word](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Copia testo contrassegnato in documento Word](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Documento Word - Trova e sostituisci testo](/words/it/net/find-and-replace-text/)
+- [Intervalli - Ottieni testo in documento Word](/words/it/net/programming-with-ranges/ranges-get-text/)
+- [Copia testo contrassegnato in documento Word](/words/it/net/programming-with-bookmarks/copy-bookmarked-text/)

@@ -227,5 +227,5 @@ Herhangi bir sorunla karşılaşırsanız veya geliştirme öneriniz varsa, aşa
 
 ## İlgili Öğreticiler
 
-- [Word Resimlerini Kaydet – Aspose ile Word'ü Markdown'a Dönüştür](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-- [C# ile Word'ü Markdown'a Dönüştür – Resim Çıkarma ile Tam Kılavuz](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [Word Resimlerini Kaydet – Aspose ile Word'ü Markdown'a Dönüştür](/words/tr/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [C# ile Word'ü Markdown'a Dönüştür – Resim Çıkarma ile Tam Kılavuz](/words/tr/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)

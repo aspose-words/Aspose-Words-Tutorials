@@ -220,5 +220,5 @@ class Program
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar forma de grupo em documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Inserir imagem inline em documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Criar forma de grupo em documento Word usando Aspose.Words para .NET](/words/pt/net/working-with-shapes/add-group-shape/)
+- [Inserir imagem inline em documento Word usando Aspose.Words](/words/pt/net/add-content-using-document-builder/insert-inline-image/)

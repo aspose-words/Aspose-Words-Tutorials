@@ -177,6 +177,6 @@ doc.save("YOUR_DIRECTORY/accessible.pdf", pdf_opts)
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लानेशन है, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose.Words for Python के साथ PDF बुकमार्क ऑप्टिमाइज़ करें](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [एक्सेसिबल PDF बनाएं – PDF/UA कंप्लायंस के लिए स्टेप‑बाय‑स्टेप गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Word से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Aspose.Words for Python के साथ PDF बुकमार्क ऑप्टिमाइज़ करें](/words/hi/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [एक्सेसिबल PDF बनाएं – PDF/UA कंप्लायंस के लिए स्टेप‑बाय‑स्टेप गाइड](/words/hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Word से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

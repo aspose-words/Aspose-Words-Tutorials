@@ -193,6 +193,6 @@ Boa codificação, e sinta‑se à vontade para compartilhar suas próprias vari
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Documento Word Java – Adicionar Forma Retângulo com Efeito de Sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Como Criar Documentos PDF com Aspose.Words para Java | API de Processamento de Documentos](/words/english/java/)
+- [Criar Documento Word Java – Adicionar Forma Retângulo com Efeito de Sombra](/words/pt/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words para Java](/words/pt/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Como Criar Documentos PDF com Aspose.Words para Java | API de Processamento de Documentos](/words/pt/java/)

@@ -219,6 +219,6 @@ Miłego kodowania i niech Twoje PDF‑y zawsze renderują się z oczekiwanymi cz
 
 Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Używanie czcionek w Aspose.Words dla Java](/words/english/java/using-document-elements/using-fonts/)
-- [Dostosowywanie kolorów motywu i czcionek w Aspose.Words Java: Kompletny przewodnik](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Jak tworzyć dokumenty PDF za pomocą Aspose.Words dla Java | API przetwarzania dokumentów](/words/english/java/)
+- [Używanie czcionek w Aspose.Words dla Java](/words/pl/java/using-document-elements/using-fonts/)
+- [Dostosowywanie kolorów motywu i czcionek w Aspose.Words Java: Kompletny przewodnik](/words/pl/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Jak tworzyć dokumenty PDF za pomocą Aspose.Words dla Java | API przetwarzania dokumentów](/words/pl/java/)

@@ -207,6 +207,6 @@ Voel je vrij om met de code te experimenteren, de voorbeelddata te vervangen, en
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Kolomdiagram invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Eenvoudig kolomdiagram invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Bubbeldiagram invoegen in Word met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Kolomdiagram invoegen in Word met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-column-chart/)
+- [Eenvoudig kolomdiagram invoegen in Word met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-simple-column-chart/)
+- [Bubbeldiagram invoegen in Word met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-bubble-chart/)

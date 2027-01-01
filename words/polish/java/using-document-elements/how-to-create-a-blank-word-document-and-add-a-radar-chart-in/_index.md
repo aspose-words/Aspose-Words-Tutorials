@@ -263,6 +263,6 @@ Teraz wiesz, jak **utworzyć pusty dokument Word**, **jak wstawić wykres radaro
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wstaw wykres kolumnowy w Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Utwórz wykres punktowy w Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Wstaw wykres bąbelkowy w Word przy użyciu Aspose.Words dla .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Wstaw wykres kolumnowy w Word przy użyciu Aspose.Words dla .NET](/words/pl/net/working-with-charts/insert-column-chart/)
+- [Utwórz wykres punktowy w Word przy użyciu Aspose.Words dla .NET](/words/pl/net/working-with-charts/insert-scatter-chart/)
+- [Wstaw wykres bąbelkowy w Word przy użyciu Aspose.Words dla .NET](/words/pl/net/working-with-charts/insert-bubble-chart/)

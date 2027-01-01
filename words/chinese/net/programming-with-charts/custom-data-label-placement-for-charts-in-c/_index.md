@@ -207,6 +207,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [自定义图表数据标签](/words/english/net/programming-with-charts/chart-data-label/)
-- [格式化图表中数据标签的数字](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [图表数据标签](/words/german/net/programming-with-charts/chart-data-label/)
+- [自定义图表数据标签](/words/zh/net/programming-with-charts/chart-data-label/)
+- [格式化图表中数据标签的数字](/words/zh/net/programming-with-charts/format-number-of-data-label/)
+- [图表数据标签](/words/zh/net/programming-with-charts/chart-data-label/)

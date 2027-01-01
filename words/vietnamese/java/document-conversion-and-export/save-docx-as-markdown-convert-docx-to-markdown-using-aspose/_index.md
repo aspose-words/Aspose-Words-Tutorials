@@ -206,5 +206,5 @@ Nếu mọi thứ được cấu hình đúng, bạn sẽ thấy thông báo xá
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Cách Xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Chuyển docx sang markdown – Xuất Phương Trình Toán sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Cách Xuất LaTeX từ Word: Chuyển DOCX sang Markdown & Lưu dưới dạng PDF](/words/vi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Chuyển docx sang markdown – Xuất Phương Trình Toán sang LaTeX với Aspose.Words](/words/vi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

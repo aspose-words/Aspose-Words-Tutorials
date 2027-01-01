@@ -264,5 +264,5 @@ Hãy thử với các tệp DOCX của bạn, điều chỉnh `FontSettings`, v�
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Ghi lại Cảnh báo Thay thế Phông chữ trong Java với Aspose.Words – Hướng Dẫn Toàn Diện](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Cách Đặt LoadOptions trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Ghi lại Cảnh báo Thay thế Phông chữ trong Java với Aspose.Words – Hướng Dẫn Toàn Diện](/words/vi/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Cách Đặt LoadOptions trong Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/using-load-options/)

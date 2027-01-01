@@ -204,6 +204,6 @@ Document saved successfully.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Insert Column Chart In A Word Document](/words/el/net/programming-with-charts/insert-column-chart/)
+- [Insert Scatter Chart in Word Document](/words/el/net/programming-with-charts/insert-scatter-chart/)

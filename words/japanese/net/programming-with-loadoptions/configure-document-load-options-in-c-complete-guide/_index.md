@@ -257,6 +257,6 @@ Happy coding, and may your documents always render exactly as you intend!
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Python で Aspose.Words の Markdown ロードオプションをマスターしてドキュメント処理を強化する](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [HTML、RTF、TXT オプションでドキュメントロードを最適化する](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Aspose.Words for Java のドキュメントオプションと設定の使用](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Python で Aspose.Words の Markdown ロードオプションをマスターしてドキュメント処理を強化する](/words/ja/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [HTML、RTF、TXT オプションでドキュメントロードを最適化する](/words/ja/java/word-processing/optimizing-document-loading-options/)
+- [Aspose.Words for Java のドキュメントオプションと設定の使用](/words/ja/java/document-manipulation/using-document-options-and-settings/)

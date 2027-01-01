@@ -180,6 +180,6 @@ Sẵn sàng khám phá thêm? Hãy thử thêm một hình ảnh vào nhóm, th�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/vi/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/vi/net/working-with-shapes/insert-shape/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/vi/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

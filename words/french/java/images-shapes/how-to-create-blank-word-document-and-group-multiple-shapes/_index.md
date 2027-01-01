@@ -153,5 +153,5 @@ N’hésitez pas à adapter le code à vos propres besoins de reporting ou de g�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un document Word vierge et regrouper des formes en C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [Comment regrouper des formes dans Word et ajouter des formes à un document Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [Comment créer un document Word vierge et regrouper des formes en C#](/words/fr/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [Comment regrouper des formes dans Word et ajouter des formes à un document Word](/words/fr/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

@@ -216,5 +216,5 @@ This paragraph is regular markdown text.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή docx σε markdown – Εξαγωγή μαθηματικών εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Πώς να εξάγετε Markdown από Word χρησιμοποιώντας Java – Πλήρης Οδηγός](/words/english/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)
+- [Μετατροπή docx σε markdown – Εξαγωγή μαθηματικών εξισώσεων σε LaTeX με Aspose.Words](/words/el/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Πώς να εξάγετε Markdown από Word χρησιμοποιώντας Java – Πλήρης Οδηγός](/words/el/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)

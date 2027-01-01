@@ -227,6 +227,6 @@ public class XadesEpesSignatureDemo {
 
 以下教學與本篇內容密切相關，能進一步深化你對相關 API 的掌握，並提供其他實作方式的範例。
 
-- [簽署 Word 文件](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Aspose.Words Java：完整的 Word 文件處理指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose Word 轉 PDF – 在 Java 中將 DOCX 轉換為 PDF](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [簽署 Word 文件](/words/zh-hant/net/programming-with-digital-signatures/sign-document/)
+- [Aspose.Words Java：完整的 Word 文件處理指南](/words/zh-hant/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Word 轉 PDF – 在 Java 中將 DOCX 轉換為 PDF](/words/zh-hant/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

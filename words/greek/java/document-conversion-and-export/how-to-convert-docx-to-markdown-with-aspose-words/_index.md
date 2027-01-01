@@ -227,6 +227,6 @@ public class DocxToMarkdown {
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
-- [Μετατροπή docx σε markdown – Οδηγός βήμα-βήμα C#](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [Μετατροπή Word σε Markdown – Πλήρης Οδηγός με Εξαγωγή Εικόνων](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [Αποθήκευση Εικόνων Word – Μετατροπή Word σε Markdown με Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Μετατροπή docx σε markdown – Οδηγός βήμα-βήμα C#](/words/el/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Μετατροπή Word σε Markdown – Πλήρης Οδηγός με Εξαγωγή Εικόνων](/words/el/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [Αποθήκευση Εικόνων Word – Μετατροπή Word σε Markdown με Aspose](/words/el/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

@@ -246,6 +246,6 @@ if __name__ == "__main__":
 
 ## आगे आप क्या सीखें?
 
-- [सुलभ PDF बनाएं – PDF/UA अनुपालन के लिए चरण‑दर‑चरण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Aspose.Words for Python के साथ उन्नत PDF हेरफेर: एक व्यापक गाइड](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose.Words for Python का उपयोग करके PDF बुकमार्क को अनुकूलित करें](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [सुलभ PDF बनाएं – PDF/UA अनुपालन के लिए चरण‑दर‑चरण गाइड](/words/hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Aspose.Words for Python के साथ उन्नत PDF हेरफेर: एक व्यापक गाइड](/words/hi/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose.Words for Python का उपयोग करके PDF बुकमार्क को अनुकूलित करें](/words/hi/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

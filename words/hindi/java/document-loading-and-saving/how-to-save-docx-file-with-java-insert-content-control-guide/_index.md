@@ -255,6 +255,6 @@ public class InsertContentControlDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन तरीकों का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड कैसे बनाएं और कंटेंट जोड़ें](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में कैसे सहेजें](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java का उपयोग करके HTML लोड करें और DOCX के रूप में सहेजें](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड कैसे बनाएं और कंटेंट जोड़ें](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java के साथ दस्तावेज़ को PDF के रूप में कैसे सहेजें](/words/hi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java का उपयोग करके HTML लोड करें और DOCX के रूप में सहेजें](/words/hi/java/document-loading-and-saving/loading-and-saving-html-documents/)

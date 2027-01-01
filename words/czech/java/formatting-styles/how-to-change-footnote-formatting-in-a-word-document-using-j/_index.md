@@ -192,6 +192,6 @@ Otevřete výsledný soubor v Microsoft Word nebo LibreOffice Writer a ověřte 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Zpracování slov s poznámkami pod čarou a koncovými poznámkami](/words/english/net/working-with-footnote-and-endnote/)
-- [Nastavení pozice poznámky pod čarou a koncové poznámky](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Jak zobrazit informace o verzi Aspose.Words v Javě: komplexní průvodce](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Zpracování slov s poznámkami pod čarou a koncovými poznámkami](/words/cs/net/working-with-footnote-and-endnote/)
+- [Nastavení pozice poznámky pod čarou a koncové poznámky](/words/cs/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Jak zobrazit informace o verzi Aspose.Words v Javě: komplexní průvodce](/words/cs/java/getting-started/aspose-words-java-version-info/)

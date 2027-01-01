@@ -275,6 +275,6 @@ Anda kini tahu cara **membuat forms2olecontrol dalam kode** menggunakan Aspose.W
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Membuat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Membuat shape persegi panjang di Word dengan Aspose.Words – Panduan langkah demi langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Membuat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-shapes/add-group-shape/)
+- [Membuat shape persegi panjang di Word dengan Aspose.Words – Panduan langkah demi langkah](/words/id/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

@@ -200,4 +200,4 @@ Sonraki adımda, **hide shape in word** gibi koşullu biçimlendirme konuların�
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/tr/net/working-with-shapes/add-group-shape/)

@@ -214,5 +214,5 @@ Tyto rozšíření vám umožní vytvořit plnohodnotnou pipeline pro stylován�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Word dokument v Java – Přidat obdélníkový tvar se stínem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Jak uložit Markdown z Wordu – Kompletní průvodce v Pythonu](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Vytvořit Word dokument v Java – Přidat obdélníkový tvar se stínem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak uložit Markdown z Wordu – Kompletní průvodce v Pythonu](/words/cs/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

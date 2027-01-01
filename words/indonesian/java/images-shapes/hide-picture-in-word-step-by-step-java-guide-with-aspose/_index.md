@@ -170,6 +170,6 @@ Silakan bereksperimen dengan variasi, seperti menyembunyikan chart atau objek Sm
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Show Hide Bookmarked Content In Word Document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Hide Chart Axis In A Word Document](/words/id/net/programming-with-charts/hide-chart-axis/)
+- [Show Hide Bookmarked Content In Word Document](/words/id/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/id/net/add-content-using-document-builder/insert-inline-image/)

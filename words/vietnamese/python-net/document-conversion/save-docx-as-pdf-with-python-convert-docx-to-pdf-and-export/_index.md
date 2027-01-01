@@ -178,6 +178,6 @@ Nếu bạn gặp khó khăn hoặc có ý tưởng mở rộng hướng dẫn n
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu tài liệu thành pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Tạo PDF khả dụng từ DOCX – Hướng dẫn toàn diện](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Cách chuyển Word sang PDF bằng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
+- [Cách lưu tài liệu thành pdf với Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Tạo PDF khả dụng từ DOCX – Hướng dẫn toàn diện](/words/vi/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Cách chuyển Word sang PDF bằng Aspose.Words cho Java](/words/vi/java/document-converting/using-document-converting/)

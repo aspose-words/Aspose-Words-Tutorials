@@ -223,6 +223,6 @@ Silakan bereksperimen dengan berbagai tipe kontrol, opsi penataan, dan skenario 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Buat Dokumen Word dengan Header dan Footer Menggunakan Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Buat Tabel Bergaya di Dokumen Word menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/id/net/add-content-using-document-builder/insert-paragraph/)
+- [Buat Dokumen Word dengan Header dan Footer Menggunakan Aspose.Words](/words/id/net/header-footer-formatting/create-header-footer/)
+- [Buat Tabel Bergaya di Dokumen Word menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-table-styles-and-formatting/create-table-style/)

@@ -220,6 +220,6 @@ Hai provato una variante? Forse hai sovrapposto un'immagine dietro il rettangolo
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/it/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/it/java/)
+- [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/it/java/document-operations/aspose-words-java-master-word-processing/)

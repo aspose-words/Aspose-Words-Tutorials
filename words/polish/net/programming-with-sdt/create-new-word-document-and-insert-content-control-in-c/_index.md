@@ -223,6 +223,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Wstaw pole formularza tekstowego w dokumencie Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Utwórz dokument Word za pomocą Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Utwórz nowy dokument Word](/words/pl/net/add-content-using-documentbuilder/create-new-document/)
+- [Wstaw pole formularza tekstowego w dokumencie Word](/words/pl/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Utwórz dokument Word za pomocą Aspose.Words for .NET](/words/pl/net/add-content-using-documentbuilder/insert-paragraph/)

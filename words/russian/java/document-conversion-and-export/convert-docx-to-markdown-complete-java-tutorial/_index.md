@@ -247,6 +247,6 @@ A: Конечно. Оберните загрузку и сохранение `Do
 
 Следующие уроки охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/ru/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [How to Embed Images in Markdown When Converting DOCX](/words/ru/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/ru/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

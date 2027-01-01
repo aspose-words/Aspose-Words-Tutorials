@@ -243,6 +243,6 @@ Vyzkoušejte ho, upravte možnosti podle svého projektu a nechte své PDF mluvi
 
 ## Co byste se měli naučit dál?
 
-- [Vytvořte přístupný PDF – Průvodce krok za krokem pro shodu s PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Pokročilá manipulace s PDF pomocí Aspose.Words pro Python: Kompletní průvodce](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Optimalizace záložek PDF pomocí Aspose.Words pro Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Vytvořte přístupný PDF – Průvodce krok za krokem pro shodu s PDF/UA](/words/cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Pokročilá manipulace s PDF pomocí Aspose.Words pro Python: Kompletní průvodce](/words/cs/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimalizace záložek PDF pomocí Aspose.Words pro Python](/words/cs/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

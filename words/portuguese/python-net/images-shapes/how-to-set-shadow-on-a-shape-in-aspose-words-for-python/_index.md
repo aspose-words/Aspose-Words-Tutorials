@@ -210,4 +210,4 @@ Agora você tem uma solução completa e executável para **definir sombra** em 
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/pt/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)

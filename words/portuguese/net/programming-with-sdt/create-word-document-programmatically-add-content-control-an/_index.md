@@ -224,6 +224,6 @@ Sinta‑se à vontade para experimentar diferentes tipos de tags, estilos e téc
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar novo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Criar um documento Word com tabela usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Criar novo documento Word](/words/pt/net/add-content-using-documentbuilder/create-new-document/)
+- [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/pt/net/header-footer-formatting/create-header-footer/)
+- [Criar um documento Word com tabela usando Aspose.Words](/words/pt/net/add-content-using-document-builder/build-table/)

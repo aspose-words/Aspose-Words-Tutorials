@@ -216,6 +216,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/sv/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/sv/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/sv/net/programming-with-sdt/rich-text-box-content-control/)

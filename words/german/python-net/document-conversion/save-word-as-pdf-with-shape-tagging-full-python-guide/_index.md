@@ -229,5 +229,5 @@ Wir haben gerade gezeigt, wie man **Word als PDF** speichert und dabei sicherste
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/de/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/de/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

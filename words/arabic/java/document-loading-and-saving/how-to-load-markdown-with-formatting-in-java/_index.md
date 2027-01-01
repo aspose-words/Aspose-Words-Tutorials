@@ -229,6 +229,6 @@ Rendered HTML snippet:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية تحميل مستند markdown في Java مع خيارات استيراد مخصصة](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [كيفية قراءة وتحميل ملف Markdown في Java باستخدام Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [كيفية تحميل Markdown في Java – دليل كامل](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [كيفية تحميل مستند markdown في Java مع خيارات استيراد مخصصة](/words/ar/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [كيفية قراءة وتحميل ملف Markdown في Java باستخدام Aspose.Words](/words/ar/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [كيفية تحميل Markdown في Java – دليل كامل](/words/ar/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

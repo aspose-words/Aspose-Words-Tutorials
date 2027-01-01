@@ -303,6 +303,6 @@ Volgende stappen die je kunt verkennen
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Beheers Aspose.Words Markdown Load Options in Python voor verbeterde documentverwerking](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Hoe Documentvariabelen te beheren met Aspose.Words in Python: Een volledige gids](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [Ontgrendel de kracht van documentautomatisering: Veilige en conforme DOCX‑bestanden maken met Aspose.Words in Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Beheers Aspose.Words Markdown Load Options in Python voor verbeterde documentverwerking](/words/nl/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Hoe Documentvariabelen te beheren met Aspose.Words in Python: Een volledige gids](/words/nl/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Ontgrendel de kracht van documentautomatisering: Veilige en conforme DOCX‑bestanden maken met Aspose.Words in Python](/words/nl/python-net/security-protection/aspose-words-python-docx-security/)

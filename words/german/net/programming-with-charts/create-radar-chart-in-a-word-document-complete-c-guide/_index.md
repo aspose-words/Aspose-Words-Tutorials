@@ -213,6 +213,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Flächendiagramm in Word‑Dokument einfügen | Aspose.Words für .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Säulendiagramm in Word einfügen mit Aspose.Words für .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Scatter‑Diagramm in Word erstellen mit Aspose.Words für .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Flächendiagramm in Word‑Dokument einfügen | Aspose.Words für .NET](/words/de/net/working-with-charts/insert-area-chart/)
+- [Säulendiagramm in Word einfügen mit Aspose.Words für .NET](/words/de/net/working-with-charts/insert-column-chart/)
+- [Scatter‑Diagramm in Word erstellen mit Aspose.Words für .NET](/words/de/net/working-with-charts/insert-scatter-chart/)

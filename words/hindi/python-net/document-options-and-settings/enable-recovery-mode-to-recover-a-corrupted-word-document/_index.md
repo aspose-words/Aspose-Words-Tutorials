@@ -208,6 +208,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करती हैं।
 
-- [भ्रष्ट DOCX पुनर्प्राप्त करें – रिकवरी मोड सक्षम करने और पेज प्राप्त करने के लिए पूर्ण गाइड](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [भ्रष्ट DOCX पुनर्प्राप्त करें – वर्ड दस्तावेज़ खोलें और लोड करें](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Aspose.Words के साथ क्षतिग्रस्त docx को पुनर्प्राप्त करें – रिकवरी मोड सेट करें और लोड विकल्प](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [भ्रष्ट DOCX पुनर्प्राप्त करें – रिकवरी मोड सक्षम करने और पेज प्राप्त करने के लिए पूर्ण गाइड](/words/hi/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [भ्रष्ट DOCX पुनर्प्राप्त करें – वर्ड दस्तावेज़ खोलें और लोड करें](/words/hi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Aspose.Words के साथ क्षतिग्रस्त docx को पुनर्प्राप्त करें – रिकवरी मोड सेट करें और लोड विकल्प](/words/hi/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

@@ -217,6 +217,6 @@ Máte otázky nebo obtížnou rovnici, která se nevypsala podle očekávání? 
 
 ## Související tutoriály
 
-- [Jak exportovat LaTeX z Wordu: převod DOCX do Markdown a uložení jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Převod docx do markdown – Export rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
+- [Jak exportovat LaTeX z Wordu: převod DOCX do Markdown a uložení jako PDF](/words/cs/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Převod docx do markdown – Export rovnic do LaTeXu s Aspose.Words](/words/cs/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/cs/java/document-converting/using-document-converting/)

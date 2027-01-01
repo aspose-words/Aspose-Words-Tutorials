@@ -214,6 +214,6 @@ Känn dig fri att experimentera med olika explosion‑värden eller doughnut‑h
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Dölj diagramaxel i ett Word‑dokument](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Infoga bubbeldiagram i Word‑dokument](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-charts/)
+- [Dölj diagramaxel i ett Word‑dokument](/words/sv/net/programming-with-charts/hide-chart-axis/)
+- [Infoga bubbeldiagram i Word‑dokument](/words/sv/net/programming-with-charts/insert-bubble-chart/)

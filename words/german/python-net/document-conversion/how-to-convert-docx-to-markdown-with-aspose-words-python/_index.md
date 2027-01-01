@@ -205,6 +205,6 @@ Fühlen Sie sich frei, mit den Optionen zu experimentieren und das Skript an Ihr
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Markdown aus einem Word‑Dokument mit Aspose.Words exportiert](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
-- [Wie man docx als Markdown mit LaTeX unter Verwendung von Aspose.Words speichert](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [Wie man Markdown in docx mit Aspose.Words in Python konvertiert](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+- [Wie man Markdown aus einem Word‑Dokument mit Aspose.Words exportiert](/words/de/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
+- [Wie man docx als Markdown mit LaTeX unter Verwendung von Aspose.Words speichert](/words/de/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [Wie man Markdown in docx mit Aspose.Words in Python konvertiert](/words/de/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)

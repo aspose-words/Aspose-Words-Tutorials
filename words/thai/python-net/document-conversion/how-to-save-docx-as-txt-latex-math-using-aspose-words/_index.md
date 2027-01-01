@@ -172,4 +172,4 @@ A = \pi r^2
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ
 
-- [บันทึก docx เป็น txt – ส่งออก Word Math ไปเป็น LaTeX ด้วย C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [บันทึก docx เป็น txt – ส่งออก Word Math ไปเป็น LaTeX ด้วย C#](/words/th/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

@@ -212,6 +212,6 @@ Setiap ekstensi ini dibangun di atas permukaan API yang sama yang Anda gunakan u
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Atur Posisi Catatan Kaki Dan Catatan Akhir](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Atur Posisi Catatan Kaki Dan Catatan Akhir](/words/id/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/using-load-options/)

@@ -233,5 +233,5 @@ Seçeneklerle denemeler yapın ve bulgularınızı paylaşın. Kodlamanın tadı
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Word to PDF Öğreticisi: Aspose.Words ile DOCX'i PDF'e Dönüştürme](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Word'den LaTeX Dışa Aktarma: DOCX'i Markdown'a Dönüştürme ve PDF Olarak Kaydetme](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Word to PDF Öğreticisi: Aspose.Words ile DOCX'i PDF'e Dönüştürme](/words/tr/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Word'den LaTeX Dışa Aktarma: DOCX'i Markdown'a Dönüştürme ve PDF Olarak Kaydetme](/words/tr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

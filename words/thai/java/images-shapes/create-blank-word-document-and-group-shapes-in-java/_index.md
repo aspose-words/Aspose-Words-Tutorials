@@ -230,6 +230,6 @@ public class GroupShapeDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจคของคุณ
 
-- [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปร่างสี่เหลี่ยมผืนผ้าพร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [วิธีบันทึกเอกสารเป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [การใช้รูปทรงเอกสารใน Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
+- [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปร่างสี่เหลี่ยมผืนผ้าพร้อมเงา](/words/th/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [วิธีบันทึกเอกสารเป็น PDF ด้วย Aspose.Words for Java](/words/th/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [การใช้รูปทรงเอกสารใน Aspose.Words for Java](/words/th/java/document-conversion-and-export/using-document-shapes/)

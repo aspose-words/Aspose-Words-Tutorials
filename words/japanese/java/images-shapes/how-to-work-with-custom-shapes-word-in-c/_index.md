@@ -261,6 +261,6 @@ namespace CustomShapesWordDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Create rectangle shape and group multiple shapes in C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
-- [How to group shapes in Word using C# and Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
+- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/ja/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Create rectangle shape and group multiple shapes in C#](/words/ja/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
+- [How to group shapes in Word using C# and Aspose.Words](/words/ja/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)

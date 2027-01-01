@@ -248,6 +248,6 @@ Sperimenta con le variazioni illustrate in precedenza e integra il modello nei t
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [Come creare un controllo di contenuto in C# con Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Creare un nuovo documento Word e inserire un controllo di contenuto in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Aggiungere contenuto usando Document Builder in Aspose.Words per .NET](/words/english/net/add-content-using-document-builder/)
+- [Come creare un controllo di contenuto in C# con Aspose.Words](/words/it/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Creare un nuovo documento Word e inserire un controllo di contenuto in C#](/words/it/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Aggiungere contenuto usando Document Builder in Aspose.Words per .NET](/words/it/net/add-content-using-document-builder/)

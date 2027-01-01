@@ -238,6 +238,6 @@ Dari sini Anda dapat memperluas solusi dengan menambahkan gambar, tabel, atau lo
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Combine Multiple Word Files with Aspose.Words for Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [Apply Row Formatting in Word Documents with Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [Append and Prepend Content in Word Documents Using Aspose.Words](/words/id/net/document-sections/append-section-content/)
+- [Combine Multiple Word Files with Aspose.Words for Java](/words/id/java/document-manipulation/cloning-and-combining-documents/)
+- [Apply Row Formatting in Word Documents with Aspose.Words for .NET](/words/id/net/working-with-table-styles-and-formatting/apply-row-formatting/)

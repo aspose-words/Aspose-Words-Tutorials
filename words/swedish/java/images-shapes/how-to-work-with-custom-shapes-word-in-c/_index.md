@@ -262,6 +262,6 @@ Känn dig fri att experimentera med koden, justera dimensioner eller lägga till
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man infogar form och grupperar flera former med Aspose.Words DocumentBuilder i C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Skapa rektangel och gruppera flera former i C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
-- [Hur man grupperar former i Word med C# och Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
+- [Hur man infogar form och grupperar flera former med Aspose.Words DocumentBuilder i C#](/words/sv/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Skapa rektangel och gruppera flera former i C#](/words/sv/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
+- [Hur man grupperar former i Word med C# och Aspose.Words](/words/sv/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)

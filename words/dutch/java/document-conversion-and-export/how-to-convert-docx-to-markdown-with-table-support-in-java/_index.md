@@ -216,5 +216,5 @@ Je hebt nu een volledige, productie‑klare methode om **docx naar markdown** te
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert docx naar markdown – Exporteer wiskundige vergelijkingen naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Hoe Markdown te exporteren vanuit Word met Java – Complete gids](/words/english/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)
+- [Convert docx naar markdown – Exporteer wiskundige vergelijkingen naar LaTeX met Aspose.Words](/words/nl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hoe Markdown te exporteren vanuit Word met Java – Complete gids](/words/nl/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)

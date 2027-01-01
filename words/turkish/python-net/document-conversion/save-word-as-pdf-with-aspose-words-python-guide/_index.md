@@ -196,6 +196,6 @@ Aşağıda, tartışılan tüm adımları içeren bağımsız bir betik bulunmak
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, adım‑adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Words for Java Kullanarak Word'ü PDF'e Dönüştürme](/words/english/java/document-converting/using-document-converting/)
-- [Aspose Words ile Word'ü PDF Olarak Kaydetme – Tam C# Rehberi](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [PDF'yi Word Formatına (Docx) Kaydet](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Aspose.Words for Java Kullanarak Word'ü PDF'e Dönüştürme](/words/tr/java/document-converting/using-document-converting/)
+- [Aspose Words ile Word'ü PDF Olarak Kaydetme – Tam C# Rehberi](/words/tr/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [PDF'yi Word Formatına (Docx) Kaydet](/words/tr/net/basic-conversions/pdf-to-docx/)

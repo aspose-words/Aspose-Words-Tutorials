@@ -267,4 +267,4 @@ public IActionResult Convert(IFormFile file)
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [تحويل ملف Word إلى PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [تحويل ملف Word إلى PDF](/words/ar/net/basic-conversions/docx-to-pdf/)

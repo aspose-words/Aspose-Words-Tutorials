@@ -227,5 +227,5 @@ A: The inline tagging respects the original layout; however, if you enable PDF/A
 
 ## What Should You Learn Next?
 
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/ru/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/ru/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

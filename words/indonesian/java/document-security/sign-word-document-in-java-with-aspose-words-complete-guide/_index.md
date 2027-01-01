@@ -226,6 +226,6 @@ Jangan ragu meninggalkan komentar jika Anda mengalami kendala, atau bagikan baga
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menandatangani Dokumen Word](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Aspose.Words Java: Panduan Komprehensif untuk Pemrosesan Dokumen Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose Word ke PDF – Mengonversi DOCX ke PDF di Java](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Menandatangani Dokumen Word](/words/id/net/programming-with-digital-signatures/sign-document/)
+- [Aspose.Words Java: Panduan Komprehensif untuk Pemrosesan Dokumen Word](/words/id/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Word ke PDF – Mengonversi DOCX ke PDF di Java](/words/id/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

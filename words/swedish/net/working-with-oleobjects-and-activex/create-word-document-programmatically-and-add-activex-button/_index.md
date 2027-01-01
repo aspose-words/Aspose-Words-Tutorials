@@ -215,6 +215,6 @@ Om knappen inte visas, kontrollera att Words säkerhetsinställningar tillåter 
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/sv/net/working-with-shapes/add-group-shape/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/sv/net/header-footer-formatting/create-header-footer/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/sv/net/add-content-using-document-builder/insert-inline-image/)

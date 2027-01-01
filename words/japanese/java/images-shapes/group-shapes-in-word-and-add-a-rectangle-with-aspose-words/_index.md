@@ -189,6 +189,6 @@ public class GroupShapesExample {
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/ja/java/document-converting/using-document-converting/)

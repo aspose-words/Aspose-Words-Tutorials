@@ -231,4 +231,4 @@ Chúc bạn lập trình vui vẻ, và tận hưởng sức mạnh của việc 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo tài liệu Word trống với Aspose.Words – Hướng dẫn từng bước](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Tạo tài liệu Word trống với Aspose.Words – Hướng dẫn từng bước](/words/vi/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

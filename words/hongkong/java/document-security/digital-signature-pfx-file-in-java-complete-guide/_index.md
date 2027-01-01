@@ -250,6 +250,6 @@ MEUCIQDa1b... (truncated for brevity)
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上進一步說明。每個資源皆提供完整可執行的程式碼範例與步驟說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [使用憑證持有者為 PDF 加入數位簽章](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
-- [偵測 Word 文件的數位簽章](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Aspose Words Java 數位簽章管理](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
+- [使用憑證持有者為 PDF 加入數位簽章](/words/zh-hant/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
+- [偵測 Word 文件的數位簽章](/words/zh-hant/net/programming-with-fileformat/detect-document-signatures/)
+- [Aspose Words Java 數位簽章管理](/words/zh-hant/java/security-protection/aspose-words-java-digital-signature-management/)

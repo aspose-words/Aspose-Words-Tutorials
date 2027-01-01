@@ -287,5 +287,5 @@ Experimente, ajuste os prompts e veja seus documentos ficarem livres de erros co
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Aspose Load Options – Carregar DOCX com Configurações de Fonte Personalizadas](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
-- [Converter Arquivo Docx para Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Aspose Load Options – Carregar DOCX com Configurações de Fonte Personalizadas](/words/pt/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
+- [Converter Arquivo Docx para Markdown](/words/pt/net/basic-conversions/docx-to-markdown/)

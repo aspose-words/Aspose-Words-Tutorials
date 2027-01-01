@@ -237,4 +237,4 @@ From here you might:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [docx를 markdown으로 변환 – 단계별 C# 가이드](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [docx를 markdown으로 변환 – 단계별 C# 가이드](/words/ko/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

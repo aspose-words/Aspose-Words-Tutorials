@@ -290,6 +290,6 @@ Questi pattern mostrano che **come aggiungere un controllo contenuto** è solo l
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Add a New Section to Word Document | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/it/net/add-content-using-document-builder/)
+- [Append and Prepend Content in Word Documents Using Aspose.Words](/words/it/net/document-sections/append-section-content/)
+- [Add a New Section to Word Document | Aspose.Words for .NET](/words/it/net/document-sections/add-section/)

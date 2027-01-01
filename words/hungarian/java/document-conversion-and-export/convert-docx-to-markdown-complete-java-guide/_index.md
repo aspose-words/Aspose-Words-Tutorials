@@ -202,6 +202,6 @@ Van kérdésed a táblák, lábjegyzetek vagy egyedi betűtípusok kezelésével
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan exportáljunk markdown-t az Aspose.Words for Java segítségével](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Hogyan exportáljunk LaTeX-et a Word-ből: DOCX konvertálása markdownba és mentés PDF-ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [DOCX konvertálása markdownba – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hogyan exportáljunk markdown-t az Aspose.Words for Java segítségével](/words/hu/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Hogyan exportáljunk LaTeX-et a Word-ből: DOCX konvertálása markdownba és mentés PDF-ként](/words/hu/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [DOCX konvertálása markdownba – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

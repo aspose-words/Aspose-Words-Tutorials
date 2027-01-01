@@ -214,6 +214,6 @@ Dokümantasyon hattınızı otomatikleştirmeye hazır mısınız? Bir dosya top
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım kod örnekleri içerir.
 
-- [How to convert docx to txt in Python with Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [How to convert docx to txt in Python with Aspose.Words](/words/tr/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/tr/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/tr/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

@@ -206,6 +206,6 @@ doc.save("plain.pdf", plainOpts);
 
 ## 関連チュートリアル
 
-- [アクセシブル PDF の作成 – PDF/UA コンプライアンス向けステップバイステップガイド](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Aspose.Words for Java で PDF ドキュメントを作成する方法 | Document Processing API](/words/english/java/)
-- [Word から LaTeX をエクスポートする方法: DOCX を Markdown に変換し PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [アクセシブル PDF の作成 – PDF/UA コンプライアンス向けステップバイステップガイド](/words/ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Aspose.Words for Java で PDF ドキュメントを作成する方法 | Document Processing API](/words/ja/java/)
+- [Word から LaTeX をエクスポートする方法: DOCX を Markdown に変換し PDF として保存](/words/ja/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

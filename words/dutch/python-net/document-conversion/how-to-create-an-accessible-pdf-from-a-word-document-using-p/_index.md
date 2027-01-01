@@ -206,6 +206,6 @@ Ga vervolgens verder met gerelateerde onderwerpen zoals **extracting text from a
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create Accessible PDF from DOCX – Complete Aspose Guide](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Create Accessible PDF from DOCX – Complete Aspose Guide](/words/nl/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [Create Accessible PDF from DOCX – Complete Guide](/words/nl/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

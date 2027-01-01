@@ -168,6 +168,6 @@ Nyugodtan kísérletezz különböző variációkkal, például diagramok vagy S
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Diagram tengely elrejtése Word dokumentumban](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Könyvjelzővel jelölt tartalom megjelenítése/elrejtése Word dokumentumban](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Inline kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Diagram tengely elrejtése Word dokumentumban](/words/hu/net/programming-with-charts/hide-chart-axis/)
+- [Könyvjelzővel jelölt tartalom megjelenítése/elrejtése Word dokumentumban](/words/hu/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Inline kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/insert-inline-image/)

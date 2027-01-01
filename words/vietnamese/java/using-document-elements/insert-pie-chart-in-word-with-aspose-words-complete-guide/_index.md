@@ -221,6 +221,6 @@ Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn rõ ràng nh
 
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/vi/net/working-with-charts/insert-column-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/vi/net/working-with-charts/insert-area-chart/)
+- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/vi/net/working-with-charts/insert-scatter-chart/)

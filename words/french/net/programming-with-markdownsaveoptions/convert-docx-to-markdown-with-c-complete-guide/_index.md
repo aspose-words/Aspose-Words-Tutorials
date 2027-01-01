@@ -259,5 +259,5 @@ Vous avez une variante à partager ? Laissez un commentaire, et bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [enregistrer docx en markdown – Guide complet C# avec extraction d’images](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Convertir docx en markdown – Guide C# étape par étape](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [enregistrer docx en markdown – Guide complet C# avec extraction d’images](/words/fr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Convertir docx en markdown – Guide C# étape par étape](/words/fr/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

@@ -226,6 +226,6 @@ Co dalej? Spróbuj dodać znacznik czasu, eksperymentować z różnymi politykam
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Podpisywanie dokumentu Word](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Aspose.Words Java: Kompletny przewodnik po przetwarzaniu dokumentów Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose Word → PDF – konwersja DOCX do PDF w Javie](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Podpisywanie dokumentu Word](/words/pl/net/programming-with-digital-signatures/sign-document/)
+- [Aspose.Words Java: Kompletny przewodnik po przetwarzaniu dokumentów Word](/words/pl/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Word → PDF – konwersja DOCX do PDF w Javie](/words/pl/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

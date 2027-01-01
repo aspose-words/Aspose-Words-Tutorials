@@ -260,6 +260,6 @@ Máte obtížný soubor, který se stále nechce otevřít? Zanechte komentář 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Obnova poškozených DOCX – Otevření a načtení Word dokumentu](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Obnova poškozených DOCX a převod Word do Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [jak obnovit docx – nastavit režim obnovy a otevřít poškozené Word soubory](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Obnova poškozených DOCX – Otevření a načtení Word dokumentu](/words/cs/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Obnova poškozených DOCX a převod Word do Markdown](/words/cs/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [jak obnovit docx – nastavit režim obnovy a otevřít poškozené Word soubory](/words/cs/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

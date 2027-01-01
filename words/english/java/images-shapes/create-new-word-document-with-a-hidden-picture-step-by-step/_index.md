@@ -174,6 +174,6 @@ Feel free to experiment with different image sizes, positions, and visibility se
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create rectangle shape in Word with Java – Full Guide](/words/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Add shadow to shape in Word – Complete Aspose.Words Guide](/words/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/java/document-manipulation/adding-content-using-documentbuilder/)

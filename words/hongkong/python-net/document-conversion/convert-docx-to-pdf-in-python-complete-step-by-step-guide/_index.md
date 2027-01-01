@@ -195,5 +195,5 @@ if __name__ == "__main__":
 
 以下教學與本指南緊密相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/)
-- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Convert Word to PDF with Aspose.Words for Java](/words/zh-hant/java/document-converting/)
+- [Save docx as pdf with Aspose.Words – Complete C# Guide](/words/zh-hant/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

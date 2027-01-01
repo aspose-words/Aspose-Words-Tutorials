@@ -212,6 +212,6 @@ Neváhejte experimentovat s různými hodnotami rozšíření nebo procenty otvo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit sloupcový graf pomocí Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Skrýt osu grafu v dokumentu Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Vložit bublinový graf do dokumentu Word](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [Jak vytvořit sloupcový graf pomocí Aspose.Words for Java](/words/cs/java/document-conversion-and-export/using-charts/)
+- [Skrýt osu grafu v dokumentu Word](/words/cs/net/programming-with-charts/hide-chart-axis/)
+- [Vložit bublinový graf do dokumentu Word](/words/cs/net/programming-with-charts/insert-bubble-chart/)

@@ -231,6 +231,6 @@ Programm starten, `vf.pdf` öffnen – und Sie sehen die neue Schrift überall d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Embed Subset Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Embed Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/de/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Embed Subset Fonts in PDF Document](/words/de/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Embed Fonts in PDF Document](/words/de/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

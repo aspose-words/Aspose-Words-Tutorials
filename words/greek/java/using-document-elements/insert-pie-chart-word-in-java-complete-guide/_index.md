@@ -213,6 +213,6 @@ public class PieChartFormattingDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Χρήση Word Chart API](/words/english/net/programming-with-charts/)
-- [Εισαγωγή Bubble Chart σε Word χρησιμοποιώντας Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας Aspose.Words for Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Χρήση Word Chart API](/words/el/net/programming-with-charts/)
+- [Εισαγωγή Bubble Chart σε Word χρησιμοποιώντας Aspose.Words for .NET](/words/el/net/working-with-charts/insert-bubble-chart/)

@@ -218,6 +218,6 @@ Agora você sabe **como inserir ActiveX** CommandButton controls em um documento
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Inserir Formas em Documentos Word Usando Aspose.Words para .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Inserir Imagem Inline em Documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Inserir uma Imagem no Cabeçalho de Documento Word | Aspose.Words para .NET](/words/english/net/header-footer-formatting/insert-image/)
+- [Inserir Formas em Documentos Word Usando Aspose.Words para .NET](/words/pt/net/working-with-shapes/insert-shape/)
+- [Inserir Imagem Inline em Documento Word usando Aspose.Words](/words/pt/net/add-content-using-document-builder/insert-inline-image/)
+- [Inserir uma Imagem no Cabeçalho de Documento Word | Aspose.Words para .NET](/words/pt/net/header-footer-formatting/insert-image/)

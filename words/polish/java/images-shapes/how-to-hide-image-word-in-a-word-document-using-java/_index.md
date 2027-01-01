@@ -185,6 +185,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkryć alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy dokument Word z ukrytym obrazem – przewodnik krok po kroku](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Utwórz dokument Word w Javie – wstawianie i ukrywanie obrazów z Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Jak ukryć kształt w dokumencie Word przy użyciu Javy](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Utwórz nowy dokument Word z ukrytym obrazem – przewodnik krok po kroku](/words/pl/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Utwórz dokument Word w Javie – wstawianie i ukrywanie obrazów z Aspose.Words](/words/pl/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Jak ukryć kształt w dokumencie Word przy użyciu Javy](/words/pl/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

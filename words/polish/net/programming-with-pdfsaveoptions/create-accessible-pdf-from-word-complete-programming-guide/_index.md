@@ -296,5 +296,5 @@ Masz pytania lub napotkałeś problem? zostaw komentarz poniżej, a wspólnie zn
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Utwórz dostępny PDF z Word – Kompletny przewodnik](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Utwórz dostępny PDF – Przewodnik krok po kroku dla zgodności PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Utwórz dostępny PDF z Word – Kompletny przewodnik](/words/pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Utwórz dostępny PDF – Przewodnik krok po kroku dla zgodności PDF/UA](/words/pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

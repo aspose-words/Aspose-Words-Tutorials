@@ -204,6 +204,6 @@ Veel plezier met coderen, en moge je tekstbestanden altijd Unicode‑rijk blijve
 
 ## Gerelateerde tutorials
 
-- [Docx naar Txt converteren](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – DOCX naar PDF converteren in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Docx naar markdown converteren – Wiskundige vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Docx naar Txt converteren](/words/nl/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – DOCX naar PDF converteren in Java](/words/nl/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Docx naar markdown converteren – Wiskundige vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/nl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

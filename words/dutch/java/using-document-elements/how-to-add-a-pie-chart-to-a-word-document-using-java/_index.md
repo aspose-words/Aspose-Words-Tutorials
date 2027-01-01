@@ -312,5 +312,5 @@ Voel je vrij om te experimenteren met verschillende diagramtypen, gegevensbronne
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een taartpartitie te exploderen in Java – Aspose.Words diagram tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Taartdiagram maken met Aspose.Words Java – volledige stap‑voor‑stap gids](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
+- [Hoe een taartpartitie te exploderen in Java – Aspose.Words diagram tutorial](/words/nl/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Taartdiagram maken met Aspose.Words Java – volledige stap‑voor‑stap gids](/words/nl/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)

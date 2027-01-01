@@ -288,6 +288,6 @@ Haben Sie Fragen, Randfall‑Szenarien oder Ideen für den nächsten Schritt? Hi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Meistern Sie Markdown‑Ladeoptionen mit Aspose.Words für Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Meistern Sie Markdown‑Ladeoptionen Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Meistern Sie Markdown‑Ladeoptionen Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Meistern Sie Markdown‑Ladeoptionen mit Aspose.Words für Java](/words/de/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Meistern Sie Markdown‑Ladeoptionen Aspose Words Java](/words/de/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Meistern Sie Markdown‑Ladeoptionen Aspose Words Java](/words/de/java/document-operations/master-markdown-load-options-aspose-words-java/)

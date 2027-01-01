@@ -204,6 +204,6 @@ Successfully created new word document with a control at: C:\YourProject\output.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [新しい Word ドキュメントの作成](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words を使用したテーブル付き Word ドキュメントの作成](/words/english/net/add-content-using-document-builder/build-table/)
+- [新しい Word ドキュメントの作成](/words/ja/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/ja/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words を使用したテーブル付き Word ドキュメントの作成](/words/ja/net/add-content-using-document-builder/build-table/)

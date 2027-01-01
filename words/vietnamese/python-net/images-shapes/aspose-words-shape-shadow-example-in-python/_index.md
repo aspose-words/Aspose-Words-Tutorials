@@ -227,6 +227,6 @@ Bạn có thể tự do thử nghiệm các mức mờ, độ dịch chuyển v�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm bóng đổ cho Shape trong Python – Hướng dẫn Aspose.Words đầy đủ](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Cách đặt bóng đổ cho shape trong Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [Cách lưu PNG và thêm bóng đổ cho shape với Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [Thêm bóng đổ cho Shape trong Python – Hướng dẫn Aspose.Words đầy đủ](/words/vi/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Cách đặt bóng đổ cho shape trong Aspose.Words for Python](/words/vi/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [Cách lưu PNG và thêm bóng đổ cho shape với Aspose.Words](/words/vi/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)

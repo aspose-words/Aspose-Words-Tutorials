@@ -234,4 +234,4 @@ Ada masukan, cerita kasus‑tepi, atau alur kerja berbeda? Tinggalkan komentar d
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/id/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

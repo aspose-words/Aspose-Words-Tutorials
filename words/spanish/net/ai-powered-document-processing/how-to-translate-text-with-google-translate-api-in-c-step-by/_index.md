@@ -297,4 +297,4 @@ Ahora sabes **cómo traducir texto** en C# usando la API oficial de Google Trans
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo guardar documento Word traducido en C# con Google AI](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
+- [Cómo guardar documento Word traducido en C# con Google AI](/words/es/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)

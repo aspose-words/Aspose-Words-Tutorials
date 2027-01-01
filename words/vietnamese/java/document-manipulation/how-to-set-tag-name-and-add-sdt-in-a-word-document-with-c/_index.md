@@ -218,5 +218,5 @@ Từ đây
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm nội dung bằng Document Builder trong Aspose.Words cho .NET](/words/english/net/add-content-using-document-builder/)
-- [Tài liệu Word - Cách xóa nội dung](/words/english/net/remove-content/)
+- [Thêm nội dung bằng Document Builder trong Aspose.Words cho .NET](/words/vi/net/add-content-using-document-builder/)
+- [Tài liệu Word - Cách xóa nội dung](/words/vi/net/remove-content/)

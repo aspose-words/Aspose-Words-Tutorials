@@ -289,6 +289,6 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 
 以下教學與本指南的技巧密切相關，能幫助你進一步掌握 API 功能，並在自己的專案中探索其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [Word 文件 - 尋找與取代文字](/words/english/net/find-and-replace-text/)
-- [範圍取得文字於 Word 文件](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [複製書籤文字於 Word 文件](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Word 文件 - 尋找與取代文字](/words/zh-hant/net/find-and-replace-text/)
+- [範圍取得文字於 Word 文件](/words/zh-hant/net/programming-with-ranges/ranges-get-text/)
+- [複製書籤文字於 Word 文件](/words/zh-hant/net/programming-with-bookmarks/copy-bookmarked-text/)

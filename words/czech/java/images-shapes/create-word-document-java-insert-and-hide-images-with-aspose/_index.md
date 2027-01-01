@@ -275,6 +275,6 @@ Neváhejte experimentovat, přizpůsobit úryvek svému vlastnímu případu a n
 
 ## Co byste se měli naučit dál?
 
-- [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Komplexní průvodce zpracováním Word dokumentů](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Jak převést Word do PDF pomocí Aspose.Words pro Javu](/words/english/java/document-converting/using-document-converting/)
+- [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru se stínovým efektem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Komplexní průvodce zpracováním Word dokumentů](/words/cs/java/document-operations/aspose-words-java-master-word-processing/)
+- [Jak převést Word do PDF pomocí Aspose.Words pro Javu](/words/cs/java/document-converting/using-document-converting/)

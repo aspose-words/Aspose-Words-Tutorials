@@ -225,6 +225,6 @@ Happy coding, and enjoy the seamless bridge from Word to markdown!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Word 画像の抽出と保存 – Aspose.Words for Java API を使用した DOCX から Markdown への変換](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
-- [Aspose.Words for Java で DOCX を Markdown に変換 – DOCX を Markdown として保存](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-- [Word を Markdown として保存 – Aspose.Words でテーブルを HTML にエクスポート](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
+- [Word 画像の抽出と保存 – Aspose.Words for Java API を使用した DOCX から Markdown への変換](/words/ja/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [Aspose.Words for Java で DOCX を Markdown に変換 – DOCX を Markdown として保存](/words/ja/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Word を Markdown として保存 – Aspose.Words でテーブルを HTML にエクスポート](/words/ja/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)

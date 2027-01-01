@@ -238,6 +238,6 @@ Voel je vrij om te experimenteren met groottes, posities en bijschriften om aan 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Hoe HTML te laden en op te slaan als DOCX met Aspose.Words voor Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Hoe PDF‑documenten te maken met Aspose.Words voor Java | Document Processing API](/words/english/java/)
+- [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hoe HTML te laden en op te slaan als DOCX met Aspose.Words voor Java](/words/nl/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Hoe PDF‑documenten te maken met Aspose.Words voor Java | Document Processing API](/words/nl/java/)

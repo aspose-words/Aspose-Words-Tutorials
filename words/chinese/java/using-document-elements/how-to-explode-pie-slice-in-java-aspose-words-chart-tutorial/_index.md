@@ -234,6 +234,6 @@ public class PieChartDemo {
 
 以下教程涉及与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索在实际项目中的替代实现方式。每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to create column chart using Aspose.Words for Java](/words/zh/java/document-conversion-and-export/using-charts/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/zh/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)

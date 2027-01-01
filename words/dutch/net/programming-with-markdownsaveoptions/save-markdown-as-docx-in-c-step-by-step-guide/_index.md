@@ -223,5 +223,5 @@ Klaar om je documentatiestroom te automatiseren? Probeer een batch van Markdown�
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [save docx as markdown – Full C# Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [save docx as markdown – Full C# Guide with Image Extraction](/words/nl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Convert Docx File To Markdown](/words/nl/net/basic-conversions/docx-to-markdown/)

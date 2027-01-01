@@ -224,6 +224,6 @@ N'hésitez pas à adapter le code à votre propre moteur de modèles, et partage
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d'ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Comment créer des documents PDF avec Aspose.Words for Java | API de traitement de documents](/words/english/java/)
+- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d'ombre](/words/fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Comment créer des documents PDF avec Aspose.Words for Java | API de traitement de documents](/words/fr/java/)

@@ -276,6 +276,6 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Έγγραφο Word - Εύρεση και Αντικατάσταση Κειμένου](/words/english/net/find-and-replace-text/)
-- [Εύρεση Κειμένου σε Περιοχές σε Έγγραφο Word](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Αντιγραφή Κειμένου με Σελιδοδείκτη σε Έγγραφο Word](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Έγγραφο Word - Εύρεση και Αντικατάσταση Κειμένου](/words/el/net/find-and-replace-text/)
+- [Εύρεση Κειμένου σε Περιοχές σε Έγγραφο Word](/words/el/net/programming-with-ranges/ranges-get-text/)
+- [Αντιγραφή Κειμένου με Σελιδοδείκτη σε Έγγραφο Word](/words/el/net/programming-with-bookmarks/copy-bookmarked-text/)

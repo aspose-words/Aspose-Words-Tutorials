@@ -216,6 +216,6 @@ Viel Spaß beim Programmieren!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Rich Text Box Inhaltssteuerelement](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Inhaltssteuerelement](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Inhaltssteuerelement](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Inhaltssteuerelement](/words/de/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Inhaltssteuerelement](/words/de/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Inhaltssteuerelement](/words/de/net/programming-with-sdt/rich-text-box-content-control/)

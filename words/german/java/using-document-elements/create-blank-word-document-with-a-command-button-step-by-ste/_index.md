@@ -224,5 +224,5 @@ Viel Spaß beim Coden und beim Erstellen umfangreicherer Word‑Dokumente mit in
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Gruppierungsform in Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
-- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Gruppierungsform in Word-Dokument mit Aspose.Words für .NET erstellen](/words/de/net/working-with-shapes/add-group-shape/)
+- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/de/net/add-content-using-document-builder/insert-paragraph/)

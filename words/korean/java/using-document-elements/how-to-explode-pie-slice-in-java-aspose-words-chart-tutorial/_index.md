@@ -232,6 +232,6 @@ public class PieChartDemo {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Words for Java를 사용하여 열 차트 만드는 방법](/words/english/java/document-conversion-and-export/using-charts/)
-- [Aspose.Words Java로 Word 문서 로드하기: 종합 가이드](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose.Words for Java에서 DocumentBuilder를 사용하여 양식 필드 만들기 및 내용 추가](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java를 사용하여 열 차트 만드는 방법](/words/ko/java/document-conversion-and-export/using-charts/)
+- [Aspose.Words Java로 Word 문서 로드하기: 종합 가이드](/words/ko/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java에서 DocumentBuilder를 사용하여 양식 필드 만들기 및 내용 추가](/words/ko/java/document-manipulation/adding-content-using-documentbuilder/)

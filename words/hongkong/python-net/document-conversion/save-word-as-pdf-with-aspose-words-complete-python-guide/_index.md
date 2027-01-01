@@ -218,6 +218,6 @@ A: 設定 `pdf_opts.font_embedding_mode = aw.saving.FontEmbeddingMode.EMBED_ALL`
 
 以下教學與本指南緊密相關，能進一步擴展您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/zh-hant/java/document-converting/using-document-converting/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/zh-hant/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/zh-hant/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

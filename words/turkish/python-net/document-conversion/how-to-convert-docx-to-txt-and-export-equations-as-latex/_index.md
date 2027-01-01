@@ -198,6 +198,6 @@ Betik'i iş akışınıza göre uyarlamaktan, farklı kodlamalarla denemeler yap
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [docx'i txt'ye dönüştürme ve Word'den denklemleri LaTeX olarak dışa aktarma – Tam Kılavuz](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [docx'i txt olarak kaydet – Word Matematiklerini Python ile LaTeX'e Dışa Aktarma](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [docx'i txt olarak kaydet – Word Denklemlerini Dışa Aktarma Tam Kılavuzu](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [docx'i txt'ye dönüştürme ve Word'den denklemleri LaTeX olarak dışa aktarma – Tam Kılavuz](/words/tr/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [docx'i txt olarak kaydet – Word Matematiklerini Python ile LaTeX'e Dışa Aktarma](/words/tr/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [docx'i txt olarak kaydet – Word Denklemlerini Dışa Aktarma Tam Kılavuzu](/words/tr/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

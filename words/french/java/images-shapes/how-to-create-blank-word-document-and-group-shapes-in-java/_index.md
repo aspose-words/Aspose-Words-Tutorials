@@ -152,6 +152,6 @@ Bonne programmation !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer une forme rectangle dans Word avec Java – Guide complet](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Créer un document Word Java – Ajouter une forme rectangle avec effet d’ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Créer une forme rectangle dans Word avec Java – Guide complet](/words/fr/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Créer un document Word Java – Ajouter une forme rectangle avec effet d’ombre](/words/fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/fr/net/working-with-shapes/add-group-shape/)

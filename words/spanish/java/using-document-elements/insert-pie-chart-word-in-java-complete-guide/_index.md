@@ -210,6 +210,6 @@ Si encuentra problemas, recuerde verificar que está usando una versión compati
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo crear un gráfico de columnas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Uso de la API de gráficos de Word](/words/english/net/programming-with-charts/)
-- [Insertar un gráfico de burbujas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Cómo crear un gráfico de columnas usando Aspose.Words for Java](/words/es/java/document-conversion-and-export/using-charts/)
+- [Uso de la API de gráficos de Word](/words/es/net/programming-with-charts/)
+- [Insertar un gráfico de burbujas en Word usando Aspose.Words para .NET](/words/es/net/working-with-charts/insert-bubble-chart/)

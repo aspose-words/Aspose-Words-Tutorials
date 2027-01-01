@@ -228,6 +228,6 @@ Boyutlarla, seri verileriyle ve stil seçenekleriyle denemeler yapmaktan çekinm
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for Java kullanarak sütun grafiği nasıl oluşturulur](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word Belgesi Java – Gölge Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Bir Word Belgesine Alan Grafiği Ekleme](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Aspose.Words for Java kullanarak sütun grafiği nasıl oluşturulur](/words/tr/java/document-conversion-and-export/using-charts/)
+- [Word Belgesi Java – Gölge Efektiyle Dikdörtgen Şekil Ekleme](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Bir Word Belgesine Alan Grafiği Ekleme](/words/tr/net/programming-with-charts/insert-area-chart/)

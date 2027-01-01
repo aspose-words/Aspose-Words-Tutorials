@@ -219,5 +219,5 @@ Aspose.Words 物件預設並非執行緒安全。如果需要平行處理大量�
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [復原損毀的 DOCX – 開啟與載入 Word 文件](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [復原損毀的 DOCX 並將 Word 轉換為 Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [復原損毀的 DOCX – 開啟與載入 Word 文件](/words/zh-hant/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [復原損毀的 DOCX 並將 Word 轉換為 Markdown](/words/zh-hant/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

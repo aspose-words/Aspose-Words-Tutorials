@@ -197,6 +197,6 @@ Siéntete libre de experimentar—prueba diferentes reglas de filtrado de imáge
 
 ## Tutoriales relacionados
 
-- [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Save Images from Word – Aspose.Words for Java Guide](/words/english/java/document-loading-and-saving/)
+- [How to Embed Images in Markdown When Converting DOCX](/words/es/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/es/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Save Images from Word – Aspose.Words for Java Guide](/words/es/java/document-loading-and-saving/)

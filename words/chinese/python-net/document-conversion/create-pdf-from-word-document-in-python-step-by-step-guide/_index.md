@@ -254,6 +254,6 @@ doc.custom_document_properties.add("ProjectID", "12345")
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索替代实现方式：
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Convert Word File to PDF](/words/zh/net/basic-conversions/docx-to-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/zh/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from Word – Complete Guide](/words/zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

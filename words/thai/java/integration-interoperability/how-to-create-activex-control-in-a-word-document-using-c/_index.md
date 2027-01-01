@@ -251,6 +251,6 @@ for (int i = 0; i < 3; i++)
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [Create Word Document with Floating Image in .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Create Word Document with Floating Image in .NET](/words/th/net/add-content-using-document-builder/insert-floating-image/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/th/net/header-footer-formatting/create-header-footer/)
+- [Create Accessible PDF from Word – Complete Guide](/words/th/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

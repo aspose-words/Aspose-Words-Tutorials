@@ -247,6 +247,6 @@ Nyugodtan kísérletezz különböző `MaxSentences` értékekkel, szolgáltató
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Tartományok szöveg lekérése Word dokumentumban](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Dokumentum mentése TXT-ként – Teljes C# útmutató a DOCX egyszerű szöveggé konvertálásához](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Betöltés kódolással Word dokumentumban](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Tartományok szöveg lekérése Word dokumentumban](/words/hu/net/programming-with-ranges/ranges-get-text/)
+- [Dokumentum mentése TXT-ként – Teljes C# útmutató a DOCX egyszerű szöveggé konvertálásához](/words/hu/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Betöltés kódolással Word dokumentumban](/words/hu/net/programming-with-loadoptions/load-with-encoding/)

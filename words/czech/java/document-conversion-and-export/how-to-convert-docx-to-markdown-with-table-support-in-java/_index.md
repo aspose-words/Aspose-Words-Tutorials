@@ -218,5 +218,5 @@ Nyní máte kompletní, produkčně připravenou metodu pro **convert docx to ma
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Převést docx na markdown – Exportovat matematické rovnice do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Jak exportovat Markdown z Wordu pomocí Javy – Kompletní průvodce](/words/english/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)
+- [Převést docx na markdown – Exportovat matematické rovnice do LaTeXu s Aspose.Words](/words/cs/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Jak exportovat Markdown z Wordu pomocí Javy – Kompletní průvodce](/words/cs/java/document-conversion-and-export/how-to-export-markdown-from-word-using-java-complete-guide/)

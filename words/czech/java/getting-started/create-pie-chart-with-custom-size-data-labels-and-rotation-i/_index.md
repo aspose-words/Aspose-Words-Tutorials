@@ -237,6 +237,6 @@ Neváhejte experimentovat s barvami, legendami a animačními efekty—vaše viz
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [jak vložit koláčový graf do Wordu – přidat procentuální popisek dat](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Jak rozdělit výsek koláčového grafu v Javě – tutoriál Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Vložení koláčového grafu v Javě – rozdělení, rotace a zvýraznění výseků](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [jak vložit koláčový graf do Wordu – přidat procentuální popisek dat](/words/cs/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Jak rozdělit výsek koláčového grafu v Javě – tutoriál Aspose.Words](/words/cs/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Vložení koláčového grafu v Javě – rozdělení, rotace a zvýraznění výseků](/words/cs/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

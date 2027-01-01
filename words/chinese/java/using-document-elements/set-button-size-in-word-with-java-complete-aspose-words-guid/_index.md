@@ -222,6 +222,6 @@ public class InsertCommandButtonDemo {
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在已演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Aspose.Words for Java 中设置 LoadOptions](/words/english/java/document-loading-and-saving/using-load-options/)
-- [如何使用 Aspose.Words for Java 从 Word 文档中删除页脚](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java：Word 文档处理综合指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [如何在 Aspose.Words for Java 中设置 LoadOptions](/words/zh/java/document-loading-and-saving/using-load-options/)
+- [如何使用 Aspose.Words for Java 从 Word 文档中删除页脚](/words/zh/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java：Word 文档处理综合指南](/words/zh/java/document-operations/aspose-words-java-master-word-processing/)

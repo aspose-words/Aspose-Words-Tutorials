@@ -200,6 +200,6 @@ Az `export_floating_shapes_as_inline_tag` jelző határozza meg, hogy az alakzat
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan exportáljunk LaTeX‑et a Word‑ből: DOCX konvertálása Markdown‑ra és mentés PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Word mentése PDF‑ként C#‑ban – Teljes útmutató a DOCX PDF‑re konvertálásához alakzat exportálással](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Hogyan exportáljunk LaTeX‑et a Word‑ből és konvertáljuk a DOCX‑et Markdown‑ra](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
+- [Hogyan exportáljunk LaTeX‑et a Word‑ből: DOCX konvertálása Markdown‑ra és mentés PDF‑ként](/words/hu/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Word mentése PDF‑ként C#‑ban – Teljes útmutató a DOCX PDF‑re konvertálásához alakzat exportálással](/words/hu/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Hogyan exportáljunk LaTeX‑et a Word‑ből és konvertáljuk a DOCX‑et Markdown‑ra](/words/hu/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)

@@ -213,6 +213,6 @@ Teraz wiesz, jak **wstawić przycisk polecenia** do dokumentu Word przy użyciu 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć pola formularza i dodawać zawartość przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Wstaw pole formularza Combo Box w dokumencie Word](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [Wstaw pole formularza Check Box w dokumencie Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [Jak tworzyć pola formularza i dodawać zawartość przy użyciu DocumentBuilder w Aspose.Words for Java](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Wstaw pole formularza Combo Box w dokumencie Word](/words/pl/net/working-with-form-fields/insert-form-fields/)
+- [Wstaw pole formularza Check Box w dokumencie Word](/words/pl/net/add-content-using-documentbuilder/insert-check-box-form-field/)

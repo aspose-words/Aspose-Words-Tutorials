@@ -305,6 +305,6 @@ for (Shape shape : (Iterable<Shape>) doc.getChildNodes(NodeType.SHAPE, true)) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ المستند كملف PDF باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [كيفية إنشاء مستندات PDF باستخدام Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [كيفية حفظ المستند كملف PDF باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [كيفية تحويل Word إلى PDF باستخدام Aspose.Words for Java](/words/ar/java/document-converting/using-document-converting/)
+- [كيفية إنشاء مستندات PDF باستخدام Aspose.Words for Java | Document Processing API](/words/ar/java/)

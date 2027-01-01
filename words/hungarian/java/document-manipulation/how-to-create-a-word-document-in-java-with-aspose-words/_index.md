@@ -240,6 +240,6 @@ Ezeknek az építőelemeknek a elsajátításával gyakorlatilag bármilyen Word
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékeffektussal](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Dokumentum szöveggé konvertálás optimalizálása Aspose.Words Java-val: Hatékonyság és teljesítmény mestersége](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
-- [Szöveges bemeneti űrlapmező beszúrása Word dokumentumba](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékeffektussal](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Dokumentum szöveggé konvertálás optimalizálása Aspose.Words Java-val: Hatékonyság és teljesítmény mestersége](/words/hu/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
+- [Szöveges bemeneti űrlapmező beszúrása Word dokumentumba](/words/hu/net/add-content-using-documentbuilder/insert-text-input-form-field/)

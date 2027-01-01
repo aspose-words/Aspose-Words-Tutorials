@@ -281,5 +281,5 @@ Pruébalo con tus propios archivos DOCX, ajusta `FontSettings` y observa cómo l
 
 ## Tutoriales relacionados
 
-- [Capturar advertencias de sustitución de fuentes en Java con Aspose.Words – Guía completa](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Cómo establecer LoadOptions en Aspose.Words para Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Capturar advertencias de sustitución de fuentes en Java con Aspose.Words – Guía completa](/words/es/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Cómo establecer LoadOptions en Aspose.Words para Java](/words/es/java/document-loading-and-saving/using-load-options/)

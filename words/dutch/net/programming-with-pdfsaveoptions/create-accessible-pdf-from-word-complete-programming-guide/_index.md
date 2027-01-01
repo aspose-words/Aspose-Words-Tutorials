@@ -296,5 +296,5 @@ Heb je vragen of loop je tegen een probleem aan? Laat een reactie achter hierond
 
 ## Wat moet je hierna leren?
 
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Create Accessible PDF from Word – Complete Guide](/words/nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

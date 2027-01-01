@@ -223,6 +223,6 @@ Ahora sabes exactamente cómo **insert pie chart** en un documento Word usando A
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insertar gráfico de áreas en documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Crear gráfico de dispersión en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/es/net/working-with-charts/insert-column-chart/)
+- [Insertar gráfico de áreas en documento Word | Aspose.Words para .NET](/words/es/net/working-with-charts/insert-area-chart/)
+- [Crear gráfico de dispersión en Word usando Aspose.Words para .NET](/words/es/net/working-with-charts/insert-scatter-chart/)

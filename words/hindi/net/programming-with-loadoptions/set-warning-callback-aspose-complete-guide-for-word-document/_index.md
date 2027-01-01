@@ -278,5 +278,5 @@ else
 
 ## Related Tutorials
 
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/hi/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/hi/java/document-loading-and-saving/using-load-options/)

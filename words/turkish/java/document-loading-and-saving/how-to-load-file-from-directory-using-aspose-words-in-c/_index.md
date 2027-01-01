@@ -246,6 +246,6 @@ Programı çalıştırmak, **load file from directory**, **set document encoding
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [hasar görmüş docx'i Aspose.Words ile kurtarma – kurtarma modunu ve yükleme seçeneklerini ayarlama](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [Aspose.Words for Java'da RTF Yükleme Seçeneklerini Yapılandırarak RTF Belgelerini Nasıl Yüklenir](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Aspose.Words for Java ile Markdown Yükleme Seçeneklerinde Uzmanlaşın](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [hasar görmüş docx'i Aspose.Words ile kurtarma – kurtarma modunu ve yükleme seçeneklerini ayarlama](/words/tr/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Aspose.Words for Java'da RTF Yükleme Seçeneklerini Yapılandırarak RTF Belgelerini Nasıl Yüklenir](/words/tr/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Aspose.Words for Java ile Markdown Yükleme Seçeneklerinde Uzmanlaşın](/words/tr/java/document-operations/master-markdown-load-options-aspose-words-java/)

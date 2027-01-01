@@ -203,6 +203,6 @@ Känn dig fri att experimentera med koden, ersätta exempeldata och integrera l�
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Infoga ett enkelt stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Infoga ett bubbeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-column-chart/)
+- [Infoga ett enkelt stapeldiagram i Word med Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-simple-column-chart/)
+- [Infoga ett bubbeldiagram i Word med Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-bubble-chart/)

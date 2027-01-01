@@ -267,6 +267,6 @@ Wypróbuj to w swoim projekcie, dostosuj opcje do własnych potrzeb i pozwól, b
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Create Accessible PDF from Word – Complete Guide](/words/pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/pl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

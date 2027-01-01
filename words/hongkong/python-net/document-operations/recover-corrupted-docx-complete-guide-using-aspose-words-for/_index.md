@@ -226,5 +226,5 @@ A: 載入後，可遍歷 `doc.get_child_nodes(aw.NodeType.SHAPE, True)` 並檢�
 
 以下教學與本指南所示技術緊密相關，能進一步擴充你的能力。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [how to recover docx – C# guide for corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [how to recover docx – C# guide for corrupted Word files](/words/zh-hant/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/zh-hant/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

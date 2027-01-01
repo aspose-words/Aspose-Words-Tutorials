@@ -225,6 +225,6 @@ public class Main {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจคของคุณ
 
-- [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [แปลง HTML เป็น DOCX ด้วย Aspose.Words for Java](/words/english/java/document-converting/converting-html-documents/)
-- [วิธีแปลง DOCX เป็น PNG ใน Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/th/java/document-converting/using-document-converting/)
+- [แปลง HTML เป็น DOCX ด้วย Aspose.Words for Java](/words/th/java/document-converting/converting-html-documents/)
+- [วิธีแปลง DOCX เป็น PNG ใน Java – Aspose.Words](/words/th/java/document-converting/converting-documents-images/)

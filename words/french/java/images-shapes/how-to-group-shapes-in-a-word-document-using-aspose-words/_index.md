@@ -226,6 +226,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d’ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Utiliser les formes de document avec Aspose.Words pour Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Créer une forme de groupe dans un document Word avec Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Créer un document Word Java – Ajouter une forme rectangulaire avec effet d’ombre](/words/fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Utiliser les formes de document avec Aspose.Words pour Java](/words/fr/java/document-conversion-and-export/using-document-shapes/)
+- [Créer une forme de groupe dans un document Word avec Aspose.Words pour .NET](/words/fr/net/working-with-shapes/add-group-shape/)

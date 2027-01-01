@@ -221,5 +221,5 @@ namespace HiddenShapeDemo
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/ru/net/working-with-shapes/add-group-shape/)
+- [Create Word Document with a Shadowed Rectangle – Step‑by‑Step Guide](/words/ru/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)

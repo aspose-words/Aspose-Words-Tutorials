@@ -233,6 +233,6 @@ public class InsertContentControlDemo {
 
 以下教程涵盖与本指南技术密切相关的主题。每篇资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to save document as pdf with Aspose.Words for Java](/words/zh/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/zh/java/document-loading-and-saving/loading-and-saving-html-documents/)

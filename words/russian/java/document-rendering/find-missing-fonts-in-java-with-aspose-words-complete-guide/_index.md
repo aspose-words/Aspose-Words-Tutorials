@@ -190,6 +190,6 @@ for (String missingFont : missingFontsSet) {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Использование шрифтов в Aspose.Words для Java](/words/english/java/using-document-elements/using-fonts/)
-- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Использование шрифтов в Aspose.Words для Java](/words/ru/java/using-document-elements/using-fonts/)
+- [Capture Font Substitution Warnings in Java with Aspose.Words – Complete Guide](/words/ru/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/ru/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

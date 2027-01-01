@@ -160,6 +160,6 @@ class Program
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步提升。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Column Chart In A Word Document](/words/zh/net/programming-with-charts/insert-column-chart/)
+- [Insert Area Chart Into A Word Document](/words/zh/net/programming-with-charts/insert-area-chart/)
+- [Insert Scatter Chart in Word Document](/words/zh/net/programming-with-charts/insert-scatter-chart/)

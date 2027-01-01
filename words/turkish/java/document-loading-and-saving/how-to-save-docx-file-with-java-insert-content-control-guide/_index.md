@@ -257,6 +257,6 @@ Deneyin, yer tutucu metni değiştirin ve son kullanıcılara doğal gelen dinam
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java kullanarak HTML yükleme ve DOCX olarak kaydetme](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java kullanarak HTML yükleme ve DOCX olarak kaydetme](/words/tr/java/document-loading-and-saving/loading-and-saving-html-documents/)

@@ -144,6 +144,6 @@ doc.Save(@"C:\Temp\EmployeeForm.docx");
 
 यह गाइड में प्रदर्शित तकनीकों पर आधारित निकट‑संबंधित विषयों को कवर करने वाले ट्यूटोरियल नीचे दिए गए हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करेंगे।
 
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/hi/net/add-content-using-document-builder/)
+- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/hi/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/hi/net/add-content-using-documentbuilder/insert-check-box/)

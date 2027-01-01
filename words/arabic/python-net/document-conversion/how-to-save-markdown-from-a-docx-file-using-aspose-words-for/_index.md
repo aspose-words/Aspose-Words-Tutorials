@@ -191,6 +191,6 @@ $$
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل docx إلى markdown باستخدام Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [كيفية تصدير markdown من DOCX باستخدام Aspose.Words للـ Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [كيفية حفظ Word كـ markdown والحفاظ على المعادلات باستخدام Aspose.Words للـ Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
+- [كيفية تحويل docx إلى markdown باستخدام Aspose.Words (Python)](/words/ar/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [كيفية تصدير markdown من DOCX باستخدام Aspose.Words للـ Python](/words/ar/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [كيفية حفظ Word كـ markdown والحفاظ على المعادلات باستخدام Aspose.Words للـ Python](/words/ar/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)

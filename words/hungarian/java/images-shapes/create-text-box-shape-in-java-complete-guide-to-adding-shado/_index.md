@@ -271,4 +271,4 @@ Most egy teljes, vég‑től‑végig példán keresztül mutattuk be, hogyan
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Word dokumentum létrehozása Java‑ban – Téglalap alakzat hozzáadása árnyékkal](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Word dokumentum létrehozása Java‑ban – Téglalap alakzat hozzáadása árnyékkal](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

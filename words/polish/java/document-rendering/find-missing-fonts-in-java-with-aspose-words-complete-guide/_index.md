@@ -190,6 +190,6 @@ Miłego kodowania i niech Twoje dokumenty zawsze renderują się z zamierzonymi 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Używanie czcionek w Aspose.Words dla Java](/words/english/java/using-document-elements/using-fonts/)
-- [Przechwytywanie ostrzeżeń o podstawianiu czcionek w Javie z Aspose.Words – Kompletny przewodnik](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Jak wykrywać czcionki w Aspose.Words – Obsługa ostrzeżeń i ustawień](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Używanie czcionek w Aspose.Words dla Java](/words/pl/java/using-document-elements/using-fonts/)
+- [Przechwytywanie ostrzeżeń o podstawianiu czcionek w Javie z Aspose.Words – Kompletny przewodnik](/words/pl/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Jak wykrywać czcionki w Aspose.Words – Obsługa ostrzeżeń i ustawień](/words/pl/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

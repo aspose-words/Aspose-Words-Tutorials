@@ -197,6 +197,6 @@ Em seguida, explore tópicos relacionados como **assinaturas com timestamp**, **
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Verify Digital Signature with Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Aspose Words Java Digital Signature Management](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Aspose Words Java Digital Signature Management](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Verify Digital Signature with Aspose.Words for Java](/words/pt/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Aspose Words Java Digital Signature Management](/words/pt/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Aspose Words Java Digital Signature Management](/words/pt/java/security-protection/aspose-words-java-digital-signature-management/)

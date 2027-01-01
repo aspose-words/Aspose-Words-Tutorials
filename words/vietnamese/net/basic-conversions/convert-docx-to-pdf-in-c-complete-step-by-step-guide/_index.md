@@ -269,4 +269,4 @@ Có trường hợp nào chưa được đề cập? Hãy để lại bình lu�
 
 ## Bạn nên học gì tiếp theo?
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Convert Word File to PDF](/words/vi/net/basic-conversions/docx-to-pdf/)

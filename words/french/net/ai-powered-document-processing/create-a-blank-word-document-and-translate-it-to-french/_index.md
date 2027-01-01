@@ -224,6 +224,6 @@ L'exécution du programme génère le fichier Word `BlankDocument_WithFrenchText
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create a Multi-Page Word Document with Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
-- [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [Create Word Document with Aspose.Words for .NET](/words/fr/net/add-content-using-document-builder/insert-paragraph/)
+- [Create a Multi-Page Word Document with Aspose.Words](/words/fr/net/add-content-using-document-builder/insert-break/)
+- [Create and Style a Word Document in Aspose.Words for .NET](/words/fr/net/document-styling/apply-paragraph-style/)

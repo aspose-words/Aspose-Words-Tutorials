@@ -241,6 +241,6 @@ Todos esses recursos se baseiam no padrão central que acabamos de cobrir: carre
 
 ## O que Você Deve Aprender a Seguir?
 
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/pt/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [How to save document as pdf with Aspose.Words for Java](/words/pt/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/pt/java/document-converting/using-document-converting/)

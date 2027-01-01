@@ -224,6 +224,6 @@ public class RectangleShapeDemo {
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並提供其他實作方式的範例。
 
-- [建立 Word 文件 Java – 添加陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [在 Java Word 文件中建立矩形形狀 – 完整步驟指南](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
-- [建立 word document java – 隱藏形狀並設定填色](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [建立 Word 文件 Java – 添加陰影效果的矩形形狀](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [在 Java Word 文件中建立矩形形狀 – 完整步驟指南](/words/zh-hant/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
+- [建立 word document java – 隱藏形狀並設定填色](/words/zh-hant/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

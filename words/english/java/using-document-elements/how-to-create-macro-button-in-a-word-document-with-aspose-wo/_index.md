@@ -242,6 +242,6 @@ Experiment with different captions, macro names, and button sizes to fit your sp
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to insert command button in a Word document using Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [How to insert command button in a Word document using Java](/words/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [How to set button position in a Word document with Java](/words/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [How to Insert ActiveX Button in Word – Set Button Caption](/words/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

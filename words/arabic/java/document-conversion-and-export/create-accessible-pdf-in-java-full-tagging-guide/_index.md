@@ -211,6 +211,6 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## دروس ذات صلة
 
-- [إنشاء PDF يمكن الوصول إليه من Word – التحويل إلى PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [إنشاء PDF يمكن الوصول إليه من DOCX – دليل كامل](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [كيفية حفظ المستند كـ PDF باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [إنشاء PDF يمكن الوصول إليه من Word – التحويل إلى PDF/UA](/words/ar/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [إنشاء PDF يمكن الوصول إليه من DOCX – دليل كامل](/words/ar/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [كيفية حفظ المستند كـ PDF باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/saving-documents-as-pdf/)

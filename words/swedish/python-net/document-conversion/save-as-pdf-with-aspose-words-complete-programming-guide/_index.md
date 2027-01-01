@@ -250,6 +250,6 @@ När skriptet körs produceras tre filer:
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown & Spara som PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Hur man sparar dokument som pdf med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [spara docx som pdf med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown & Spara som PDF](/words/sv/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Hur man sparar dokument som pdf med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [spara docx som pdf med Aspose.Words – Komplett C#‑guide](/words/sv/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

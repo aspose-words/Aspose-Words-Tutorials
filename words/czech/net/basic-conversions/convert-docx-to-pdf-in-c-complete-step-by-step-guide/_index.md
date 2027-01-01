@@ -267,4 +267,4 @@ Máte scénář, který zde není pokryt? Zanechte komentář a pojďme to spole
 
 ## Co byste se měli naučit dál?
 
-- [Převod souboru Word na PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Převod souboru Word na PDF](/words/cs/net/basic-conversions/docx-to-pdf/)

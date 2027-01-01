@@ -237,6 +237,6 @@ A: ロジックをループで回し、`LoadOptions` のインスタンスを再
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに最適です。
 
-- [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/ja/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [How to save document as pdf with Aspose.Words for Java](/words/ja/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/ja/java/document-converting/converting-documents-images/)

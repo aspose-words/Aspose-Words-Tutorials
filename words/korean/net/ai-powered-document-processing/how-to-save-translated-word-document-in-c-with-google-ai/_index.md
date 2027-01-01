@@ -252,6 +252,6 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 작업 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Words를 사용하여 C#에서 SDT가 포함된 Word 문서 저장 방법](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Aspose.Words for .NET을 사용하여 Word 문서에 동적 헤더 날짜 삽입](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Aspose.Words for .NET을 사용하여 Word 문서에 텍스트 워터마크 추가](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Aspose.Words를 사용하여 C#에서 SDT가 포함된 Word 문서 저장 방법](/words/ko/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Aspose.Words for .NET을 사용하여 Word 문서에 동적 헤더 날짜 삽입](/words/ko/net/working-with-headers-and-footers/insert-header-date/)
+- [Aspose.Words for .NET을 사용하여 Word 문서에 텍스트 워터마크 추가](/words/ko/net/working-with-watermark/add-text-watermark/)

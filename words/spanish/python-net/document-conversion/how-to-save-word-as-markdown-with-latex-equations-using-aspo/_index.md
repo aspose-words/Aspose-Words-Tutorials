@@ -243,6 +243,6 @@ Siéntete libre de experimentar con los ajustes opcionales, integrar el registro
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
-- [Save Word as Markdown – Complete Guide to Convert DOCX to Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [Save word as markdown – Export Math to LaTeX with Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [save docx as markdown – Export Word Math to LaTeX with Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [Save Word as Markdown – Complete Guide to Convert DOCX to Markdown](/words/es/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [Save word as markdown – Export Math to LaTeX with Java](/words/es/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [save docx as markdown – Export Word Math to LaTeX with Aspose.Words](/words/es/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

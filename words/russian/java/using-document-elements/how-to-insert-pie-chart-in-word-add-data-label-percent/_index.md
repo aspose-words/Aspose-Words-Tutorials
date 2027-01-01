@@ -201,6 +201,6 @@ public class PieChartExample {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Вставить столбчатую диаграмму в Word с помощью Aspose.Words для .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Вставить областную диаграмму в документ Word | Aspose.Words для .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Вставить пузырьковую диаграмму в Word с помощью Aspose.Words для .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Вставить столбчатую диаграмму в Word с помощью Aspose.Words для .NET](/words/ru/net/working-with-charts/insert-column-chart/)
+- [Вставить областную диаграмму в документ Word | Aspose.Words для .NET](/words/ru/net/working-with-charts/insert-area-chart/)
+- [Вставить пузырьковую диаграмму в Word с помощью Aspose.Words для .NET](/words/ru/net/working-with-charts/insert-bubble-chart/)

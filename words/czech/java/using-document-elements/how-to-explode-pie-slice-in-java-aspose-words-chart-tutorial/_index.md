@@ -236,6 +236,6 @@ public class PieChartDemo {
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Jak načíst Word dokumenty s Aspose.Words Java: komplexní průvodce](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/cs/java/document-conversion-and-export/using-charts/)
+- [Jak načíst Word dokumenty s Aspose.Words Java: komplexní průvodce](/words/cs/java/document-operations/aspose-words-java-master-word-processing/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)

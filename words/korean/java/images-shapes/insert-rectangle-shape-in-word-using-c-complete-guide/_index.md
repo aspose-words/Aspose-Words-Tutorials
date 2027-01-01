@@ -215,6 +215,6 @@ Word 문서 자동화가 준비되셨나요? 예제를 확장해 더 많은 도�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/ko/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/ko/net/working-with-shapes/insert-shape/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/ko/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

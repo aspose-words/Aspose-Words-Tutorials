@@ -254,5 +254,5 @@ Każde z tych rozszerzeń opiera się na tym samym podstawowym koncepcie **impor
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertowanie docx do markdown – Eksport równań matematycznych do LaTeX przy użyciu Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Konwertowanie pliku Docx do Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Konwertowanie docx do markdown – Eksport równań matematycznych do LaTeX przy użyciu Aspose.Words](/words/pl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Konwertowanie pliku Docx do Markdown](/words/pl/net/basic-conversions/docx-to-markdown/)

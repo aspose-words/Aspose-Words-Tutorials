@@ -180,6 +180,6 @@ Con este patrón puedes construir canalizaciones robustas de ingestión de docum
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Recuperar docx corrupto – Guía completa para reparar y procesar documentos](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Cómo cargar HTML y guardar como DOCX usando Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Recuperar docx corrupto – Guía completa para reparar y procesar documentos](/words/es/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Cómo cargar HTML y guardar como DOCX usando Aspose.Words for Java](/words/es/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/es/java/document-converting/converting-documents-images/)

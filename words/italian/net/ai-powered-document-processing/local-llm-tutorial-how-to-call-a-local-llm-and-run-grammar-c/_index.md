@@ -254,6 +254,6 @@ Ognuna di queste idee si basa sui concetti chiave trattati in questo **local llm
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Load With Encoding In Word Document](/words/it/net/programming-with-loadoptions/load-with-encoding/)
+- [Load Encrypted In Word Document](/words/it/net/programming-with-loadoptions/load-encrypted-document/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/it/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

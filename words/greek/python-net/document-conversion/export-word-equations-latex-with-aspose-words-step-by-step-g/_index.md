@@ -210,4 +210,4 @@ for filename in os.listdir(source_dir):
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση docx ως txt – Εξαγωγή Word Math σε LaTeX με C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Αποθήκευση docx ως txt – Εξαγωγή Word Math σε LaTeX με C#](/words/el/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

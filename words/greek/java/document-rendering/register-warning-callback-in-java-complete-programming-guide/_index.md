@@ -227,5 +227,5 @@ Document loaded and saved successfully.
 
 ## Σχετικά Μαθήματα
 
-- [Καταγραφή Προειδοποιήσεων Αντικατάστασης Γραμματοσειρών σε Java με Aspose.Words – Πλήρης Οδηγός](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Callback Προειδοποίησης σε Έγγραφο Word](/words/english/net/programming-with-loadoptions/warning-callback/)
+- [Καταγραφή Προειδοποιήσεων Αντικατάστασης Γραμματοσειρών σε Java με Aspose.Words – Πλήρης Οδηγός](/words/el/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Callback Προειδοποίησης σε Έγγραφο Word](/words/el/net/programming-with-loadoptions/warning-callback/)

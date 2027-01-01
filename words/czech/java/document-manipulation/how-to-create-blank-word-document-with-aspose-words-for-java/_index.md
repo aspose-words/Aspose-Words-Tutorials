@@ -209,6 +209,6 @@ Neváhejte experimentovat s kódem, upravit placeholder nebo řetězit další v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to create plain text file with Aspose.Words for Java](/words/cs/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/cs/java/document-conversion-and-export/)

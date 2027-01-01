@@ -255,6 +255,6 @@ A konzol `hidden: true` értéket fog kiírni a logóhoz, bizonyítva, hogy a je
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan rejtsünk el képet Word dokumentumban Java-val](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Word dokumentum létrehozása Java‑val – Képek beszúrása és elrejtése Aspose.Words segítségével](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Kép elrejtése Word‑ben – lépésről‑lépésre Java útmutató Aspose‑val](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Hogyan rejtsünk el képet Word dokumentumban Java-val](/words/hu/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Word dokumentum létrehozása Java‑val – Képek beszúrása és elrejtése Aspose.Words segítségével](/words/hu/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Kép elrejtése Word‑ben – lépésről‑lépésre Java útmutató Aspose‑val](/words/hu/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

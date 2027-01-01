@@ -219,6 +219,6 @@ if __name__ == "__main__":
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/pl/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Recover Corrupted DOCX – Complete Guide to Enable Recovery Mode & Get Page](/words/pl/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/pl/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

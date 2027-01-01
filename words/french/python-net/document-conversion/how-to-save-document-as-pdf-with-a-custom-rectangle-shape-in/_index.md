@@ -216,4 +216,4 @@ Ces extensions suivent le même schéma : créer une forme, configurer ses pro
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Enregistrer le document au format PDF avec Aspose.Words – Guide complet C#](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
+- [Enregistrer le document au format PDF avec Aspose.Words – Guide complet C#](/words/fr/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)

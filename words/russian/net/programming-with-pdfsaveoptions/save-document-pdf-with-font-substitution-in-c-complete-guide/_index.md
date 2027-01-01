@@ -231,6 +231,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Сохранить Word как PDF с Aspose.Words – Полное руководство C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Встраивание подмножества шрифтов в PDF‑документ](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Встраивание шрифтов в PDF‑документ](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Сохранить Word как PDF с Aspose.Words – Полное руководство C#](/words/ru/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Встраивание подмножества шрифтов в PDF‑документ](/words/ru/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Встраивание шрифтов в PDF‑документ](/words/ru/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

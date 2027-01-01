@@ -236,6 +236,6 @@ Ahora sabes cómo **traducir docx a francés** en C# de extremo a extremo: carga
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to translate DOCX to French and automate document translation](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Create a blank Word document and translate it to French](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [How to translate docx to French with AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [How to translate DOCX to French and automate document translation](/words/es/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Create a blank Word document and translate it to French](/words/es/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [How to translate docx to French with AI in C#](/words/es/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

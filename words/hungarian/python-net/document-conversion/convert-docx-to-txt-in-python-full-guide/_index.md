@@ -198,5 +198,5 @@ Boldog kódolást, és nyugodtan alakítsd át a szkriptet, hogy illeszkedjen a 
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [DOCX konvertálása TXT-re – Teljes útmutató a Word egyszerű szövegként mentéséhez](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [DOCX mentése TXT‑ként – Word Math exportálása LaTeX‑be C#‑vel](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [DOCX konvertálása TXT-re – Teljes útmutató a Word egyszerű szövegként mentéséhez](/words/hu/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [DOCX mentése TXT‑ként – Word Math exportálása LaTeX‑be C#‑vel](/words/hu/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

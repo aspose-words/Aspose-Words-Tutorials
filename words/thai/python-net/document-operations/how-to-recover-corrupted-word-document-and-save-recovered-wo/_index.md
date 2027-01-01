@@ -224,5 +224,5 @@ for filename in os.listdir(source_folder):
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [กู้คืน DOCX ที่เสียหาย – เปิดและโหลดไฟล์ Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [บันทึกไฟล์ Word เป็น PostScript ใน Python ด้วย Aspose.Words: คู่มือฉบับสมบูรณ์](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
+- [กู้คืน DOCX ที่เสียหาย – เปิดและโหลดไฟล์ Word](/words/th/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [บันทึกไฟล์ Word เป็น PostScript ใน Python ด้วย Aspose.Words: คู่มือฉบับสมบูรณ์](/words/th/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)

@@ -312,5 +312,5 @@ Teraz wiesz, jak **dodać wykres kołowy do dokumentu Word** przy użyciu Javy i
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wybuchnąć kawałek kołowy w Javie – tutorial wykresów Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Utwórz wykres kołowy z Aspose.Words Java – pełny przewodnik krok po kroku](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
+- [Jak wybuchnąć kawałek kołowy w Javie – tutorial wykresów Aspose.Words](/words/pl/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Utwórz wykres kołowy z Aspose.Words Java – pełny przewodnik krok po kroku](/words/pl/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)

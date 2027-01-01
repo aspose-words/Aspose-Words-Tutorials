@@ -209,4 +209,4 @@ Nyugodtan kísérletezz a beállításokkal, és integráld a szkriptet a dokume
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [DOCX mentése txt‑ként – Word Math exportálása LaTeX‑be C#‑val](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [DOCX mentése txt‑ként – Word Math exportálása LaTeX‑be C#‑val](/words/hu/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

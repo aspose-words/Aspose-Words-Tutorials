@@ -212,5 +212,5 @@ public class DocxToTxtConverter
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 的其他功能，并在项目中探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [将 docx 保存为 txt – 使用 C# 导出 Word 公式为 LaTeX](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [将文档保存为 TXT – 完整的 C# 指南，将 DOCX 转换为纯文本](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [将 docx 保存为 txt – 使用 C# 导出 Word 公式为 LaTeX](/words/zh/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [将文档保存为 TXT – 完整的 C# 指南，将 DOCX 转换为纯文本](/words/zh/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

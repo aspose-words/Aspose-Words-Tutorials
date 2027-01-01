@@ -193,6 +193,6 @@ cmake -G "Visual Studio 17 2022" -Thost=x64 -Ax64 \
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [टेबल बनाएं](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [स्टाइल के साथ टेबल बनाएं](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [बॉर्डर्स के साथ टेबल बनाएं](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [टेबल बनाएं](/words/hi/net/add-content-using-documentbuilder/build-table/)
+- [स्टाइल के साथ टेबल बनाएं](/words/hi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [बॉर्डर्स के साथ टेबल बनाएं](/words/hi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

@@ -228,6 +228,6 @@ Dále prozkoumejte související témata, jako je **přidávání vodoznaků**, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vložit inline obrázek do Word dokumentu pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Vytvořit obdélníkový tvar ve Wordu s Javou – kompletní průvodce](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Vytvořit Word dokument v Javě – přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Vložit inline obrázek do Word dokumentu pomocí Aspose.Words](/words/cs/net/add-content-using-document-builder/insert-inline-image/)
+- [Vytvořit obdélníkový tvar ve Wordu s Javou – kompletní průvodce](/words/cs/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Vytvořit Word dokument v Javě – přidat obdélníkový tvar se stínovým efektem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

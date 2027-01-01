@@ -204,6 +204,6 @@ for docx_file in input_folder.glob("*.docx"):
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณเอง
 
-- [บทแนะนำ Word to PDF: แปลง DOCX เป็น PDF ด้วย Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Save Word as PDF in C# – คู่มือเต็มเพื่อแปลง DOCX เป็น PDF พร้อมการส่งออก Shape](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Save docx as pdf with Aspose.Words – คู่มือ Java ฉบับสมบูรณ์](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [บทแนะนำ Word to PDF: แปลง DOCX เป็น PDF ด้วย Aspose.Words](/words/th/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Save Word as PDF in C# – คู่มือเต็มเพื่อแปลง DOCX เป็น PDF พร้อมการส่งออก Shape](/words/th/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Save docx as pdf with Aspose.Words – คู่มือ Java ฉบับสมบูรณ์](/words/th/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)

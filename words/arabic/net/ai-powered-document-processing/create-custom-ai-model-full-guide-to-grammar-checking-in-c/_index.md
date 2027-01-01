@@ -288,5 +288,5 @@ Console.WriteLine("Corrected document saved as output_corrected.docx");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [خيارات تحميل Aspose – تحميل DOCX بإعدادات خطوط مخصصة](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
-- [تحويل ملف Docx إلى Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [خيارات تحميل Aspose – تحميل DOCX بإعدادات خطوط مخصصة](/words/ar/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
+- [تحويل ملف Docx إلى Markdown](/words/ar/net/basic-conversions/docx-to-markdown/)

@@ -254,6 +254,6 @@ Nu je het gebruik van een **digital signature pfx file** in Java onder de knie h
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Digitale handtekening toevoegen aan PDF met Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
-- [Digitale handtekening detecteren in Word‑document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Aspose Words Java digitale handtekeningbeheer](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Digitale handtekening toevoegen aan PDF met Certificate Holder](/words/nl/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
+- [Digitale handtekening detecteren in Word‑document](/words/nl/net/programming-with-fileformat/detect-document-signatures/)
+- [Aspose Words Java digitale handtekeningbeheer](/words/nl/java/security-protection/aspose-words-java-digital-signature-management/)

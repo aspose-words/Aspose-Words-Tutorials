@@ -77,5 +77,5 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [إنشاء مستند Word جديد](/words/ar/net/add-content-using-documentbuilder/create-new-document/)
+- [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/ar/net/add-content-using-document-builder/build-table/)

@@ -191,6 +191,6 @@ Siéntete libre de experimentar con otros tipos de forma, colores y opciones de 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear documento Word Java – Agregar forma de rectángulo con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
+- [Crear documento Word Java – Agregar forma de rectángulo con efecto de sombra](/words/es/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/es/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/es/java/document-converting/using-document-converting/)

@@ -212,4 +212,4 @@ Kendi projenizde deneyin—artık gizemli bozuk metinler yok, sadece net ve eyle
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/tr/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

@@ -219,4 +219,4 @@ Ek Aspose.Words özellikleriyle (ör. özel alan işleme veya stil eşlemesi) Ma
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [docx’i markdown’a dönüştür – Matematik Denklemlerini LaTeX’e Aktar Aspose.Words ile](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [docx’i markdown’a dönüştür – Matematik Denklemlerini LaTeX’e Aktar Aspose.Words ile](/words/tr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

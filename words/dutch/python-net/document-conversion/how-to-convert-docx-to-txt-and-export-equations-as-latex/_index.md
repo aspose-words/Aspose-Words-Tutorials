@@ -198,6 +198,6 @@ Voel je vrij om het script aan te passen aan je workflow, te experimenteren met 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [docx naar txt converteren en vergelijkingen vanuit Word exporteren als LaTeX – Complete gids](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [docx opslaan als txt – Word‑Math exporteren naar LaTeX met Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [docx opslaan als txt – Complete gids voor het exporteren van Word‑vergelijkingen](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [docx naar txt converteren en vergelijkingen vanuit Word exporteren als LaTeX – Complete gids](/words/nl/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [docx opslaan als txt – Word‑Math exporteren naar LaTeX met Python](/words/nl/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [docx opslaan als txt – Complete gids voor het exporteren van Word‑vergelijkingen](/words/nl/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

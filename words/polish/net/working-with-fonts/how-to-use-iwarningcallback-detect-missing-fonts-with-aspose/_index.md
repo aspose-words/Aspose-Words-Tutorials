@@ -201,4 +201,4 @@ Wypróbuj to w swoim projekcie — koniec z tajemniczymi zniekształconymi tekst
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wykrywać czcionki w Aspose.Words – Obsługa ostrzeżeń i ustawień](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Jak wykrywać czcionki w Aspose.Words – Obsługa ostrzeżeń i ustawień](/words/pl/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

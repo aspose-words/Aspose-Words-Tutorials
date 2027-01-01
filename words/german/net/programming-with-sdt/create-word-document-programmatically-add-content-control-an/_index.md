@@ -225,6 +225,6 @@ Fühlen Sie sich frei, mit verschiedenen Tag‑Typen, Stilformatierungen und Dat
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Neues Word-Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Word-Dokument mit Kopf‑ und Fußzeile erstellen mit Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Word-Dokument mit Tabelle erstellen mit Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Neues Word-Dokument erstellen](/words/de/net/add-content-using-documentbuilder/create-new-document/)
+- [Word-Dokument mit Kopf‑ und Fußzeile erstellen mit Aspose.Words](/words/de/net/header-footer-formatting/create-header-footer/)
+- [Word-Dokument mit Tabelle erstellen mit Aspose.Words](/words/de/net/add-content-using-document-builder/build-table/)

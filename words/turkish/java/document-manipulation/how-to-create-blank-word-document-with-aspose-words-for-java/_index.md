@@ -206,6 +206,6 @@ Kodu denemekten, yer tutucuyu ayarlamaktan veya ek biçimlendirme çağrıların
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java ile düz metin dosyası oluşturma](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Aspose.Words for Java ile Su İşareti Ekleme – Belge Dönüştürme ve Dışa Aktarma](/words/english/java/document-conversion-and-export/)
+- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java ile düz metin dosyası oluşturma](/words/tr/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Aspose.Words for Java ile Su İşareti Ekleme – Belge Dönüştürme ve Dışa Aktarma](/words/tr/java/document-conversion-and-export/)

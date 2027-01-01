@@ -185,6 +185,6 @@ picture.setVisible(false);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία νέου εγγράφου Word με κρυφή εικόνα – οδηγός βήμα‑βήμα](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Δημιουργία εγγράφου Word Java – Εισαγωγή και απόκρυψη εικόνων με Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Πώς να κρύψετε σχήμα σε έγγραφο Word χρησιμοποιώντας Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Δημιουργία νέου εγγράφου Word με κρυφή εικόνα – οδηγός βήμα‑βήμα](/words/el/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Δημιουργία εγγράφου Word Java – Εισαγωγή και απόκρυψη εικόνων με Aspose.Words](/words/el/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Πώς να κρύψετε σχήμα σε έγγραφο Word χρησιμοποιώντας Java](/words/el/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

@@ -231,6 +231,6 @@ doc.LoadOptions.Password = "docPassword";
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές του οδηγού αυτού. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Υπογραφή Εγγράφου Word](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Έγγραφο Word - Πώς να Αφαιρέσετε Περιεχόμενο](/words/english/net/remove-content/)
-- [Υπογραφή Εγγράφου](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Υπογραφή Εγγράφου Word](/words/el/net/programming-with-digital-signatures/sign-document/)
+- [Έγγραφο Word - Πώς να Αφαιρέσετε Περιεχόμενο](/words/el/net/remove-content/)
+- [Υπογραφή Εγγράφου](/words/el/net/programming-with-digital-signatures/sign-document/)

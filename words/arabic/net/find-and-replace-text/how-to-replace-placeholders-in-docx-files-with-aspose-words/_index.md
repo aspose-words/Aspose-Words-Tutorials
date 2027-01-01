@@ -266,6 +266,6 @@ if (string.IsNullOrEmpty(placeholderValues["{{OptionalField}}"]))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إدراج صورة مدمجة في مستند Word باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [إدراج تاريخ رأس ديناميكي في مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [إنشاء مستند Word فارغ باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [إدراج صورة مدمجة في مستند Word باستخدام Aspose.Words](/words/ar/net/add-content-using-document-builder/insert-inline-image/)
+- [إدراج تاريخ رأس ديناميكي في مستند Word باستخدام Aspose.Words لـ .NET](/words/ar/net/working-with-headers-and-footers/insert-header-date/)
+- [إنشاء مستند Word فارغ باستخدام Aspose.Words – دليل خطوة بخطوة](/words/ar/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

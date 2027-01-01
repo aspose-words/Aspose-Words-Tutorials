@@ -217,6 +217,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/net/header-footer-formatting/create-header-footer/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/net/working-with-shapes/add-group-shape/)
+- [Create a Word Document with Table Using Aspose.Words](/words/net/add-content-using-document-builder/build-table/)

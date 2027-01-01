@@ -190,6 +190,6 @@ Miłego kodowania i ciesz się wizualną głębią, jaką prosty cień może dod
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak utworzyć prostokątny kształt w dokumencie Word przy użyciu Pythona](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [Dodaj cień do kształtu w Pythonie – Kompletny tutorial Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Utwórz pusty dokument Word i dodaj cień do kształtu – Pełny przewodnik Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Jak utworzyć prostokątny kształt w dokumencie Word przy użyciu Pythona](/words/pl/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [Dodaj cień do kształtu w Pythonie – Kompletny tutorial Aspose.Words](/words/pl/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Utwórz pusty dokument Word i dodaj cień do kształtu – Pełny przewodnik Python](/words/pl/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

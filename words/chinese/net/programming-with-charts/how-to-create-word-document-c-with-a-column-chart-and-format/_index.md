@@ -195,6 +195,6 @@ label.Font.Color = System.Drawing.Color.DarkBlue;
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Words for .NET 在 Word 中插入柱形图](/words/english/net/working-with-charts/insert-column-chart/)
-- [使用 Aspose.Words for .NET 在 Word 中插入简单柱形图](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [在 Word 文档中插入面积图 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [使用 Aspose.Words for .NET 在 Word 中插入柱形图](/words/zh/net/working-with-charts/insert-column-chart/)
+- [使用 Aspose.Words for .NET 在 Word 中插入简单柱形图](/words/zh/net/working-with-charts/insert-simple-column-chart/)
+- [在 Word 文档中插入面积图 | Aspose.Words for .NET](/words/zh/net/working-with-charts/insert-area-chart/)

@@ -167,6 +167,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [docx als pdf mit Python speichern – docx zu pdf konvertieren und Formen exportieren](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [docx zu pdf konvertieren – Vollständiger Leitfaden für barrierefreie PDFs](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [DOCX zu PDF konvertieren – Barrierefreies PDF erzeugen (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [docx als pdf mit Python speichern – docx zu pdf konvertieren und Formen exportieren](/words/de/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [docx zu pdf konvertieren – Vollständiger Leitfaden für barrierefreie PDFs](/words/de/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [DOCX zu PDF konvertieren – Barrierefreies PDF erzeugen (PDF/UA)](/words/de/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

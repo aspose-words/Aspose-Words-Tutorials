@@ -235,6 +235,6 @@ public class PieChartDemo {
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Как загрузить документы Word с помощью Aspose.Words Java: Полное руководство](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/ru/java/document-conversion-and-export/using-charts/)
+- [Как загрузить документы Word с помощью Aspose.Words Java: Полное руководство](/words/ru/java/document-operations/aspose-words-java-master-word-processing/)
+- [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)

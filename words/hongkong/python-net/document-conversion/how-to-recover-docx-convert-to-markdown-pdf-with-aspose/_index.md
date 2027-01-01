@@ -233,4 +233,4 @@ if __name__ == "__main__":
 
 以下教學與本篇內容密切相關，能進一步深化你對 API 的運用與其他實作方式的了解，每篇皆附完整範例與逐步說明。
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

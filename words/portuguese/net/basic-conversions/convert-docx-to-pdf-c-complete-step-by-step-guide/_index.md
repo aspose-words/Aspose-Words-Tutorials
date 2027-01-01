@@ -288,5 +288,5 @@ Experimente em seu próprio projeto, ajuste o `PdfSaveOptions` para atender às 
 
 ## Tutoriais Relacionados
 
-- [Converter de Arquivo Word para PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Exportar Marcadores de Cabeçalho e Rodapé do Documento Word para Documento PDF](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Converter de Arquivo Word para PDF](/words/pt/net/basic-conversions/docx-to-pdf/)
+- [Exportar Marcadores de Cabeçalho e Rodapé do Documento Word para Documento PDF](/words/pt/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

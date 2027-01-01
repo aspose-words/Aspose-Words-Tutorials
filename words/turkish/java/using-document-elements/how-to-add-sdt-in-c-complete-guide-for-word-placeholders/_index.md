@@ -219,6 +219,6 @@ Kodlamaktan keyif alın ve belge otomasyon ihtiyaçlarınıza uygun farklı SDT 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java kullanarak Salt Okunur Belgelerde Düzenlenebilir Aralıklar Oluşturma](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Aspose.Words for Java ile Word Yer İmleri Ekleme – Ekle, Güncelle, Sil](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java kullanarak Salt Okunur Belgelerde Düzenlenebilir Aralıklar Oluşturma](/words/tr/java/security-protection/editable-ranges-aspose-words-java/)
+- [Aspose.Words for Java ile Word Yer İmleri Ekleme – Ekle, Güncelle, Sil](/words/tr/java/content-management/aspose-words-java-manage-bookmarks/)

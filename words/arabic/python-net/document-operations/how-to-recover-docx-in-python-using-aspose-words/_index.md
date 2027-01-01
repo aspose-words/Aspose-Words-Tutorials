@@ -246,6 +246,6 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استعادة DOCX التالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [استعادة DOCX التالف وتحويل Word إلى Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [إتقان خيارات تحميل Markdown في Aspose.Words بايثون لمعالجة مستندات محسنة](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [استعادة DOCX التالف – فتح وتحميل مستند Word](/words/ar/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [استعادة DOCX التالف وتحويل Word إلى Markdown](/words/ar/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [إتقان خيارات تحميل Markdown في Aspose.Words بايثون لمعالجة مستندات محسنة](/words/ar/python-net/document-operations/aspose-words-markdown-load-options-python/)

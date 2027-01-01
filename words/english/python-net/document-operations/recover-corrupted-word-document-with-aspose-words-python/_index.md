@@ -210,6 +210,6 @@ If you hit any snags—perhaps a weird XML chunk that refuses to load—drop a c
 
 ## What Should You Learn Next?
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [How to Implement Comments and Replies in Word Documents using Aspose.Words for Python](/words/python-net/annotations-comments/aspose-words-python-comments-replies/)

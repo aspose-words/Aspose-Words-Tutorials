@@ -184,6 +184,6 @@ public class ActiveXButtonDemo {
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Word文書作成 Java – 影付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java の DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java を使用して文書に透かしを追加する](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Word文書作成 Java – 影付き矩形シェイプの追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java の DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java を使用して文書に透かしを追加する](/words/ja/java/document-conversion-and-export/using-watermarks-to-documents/)

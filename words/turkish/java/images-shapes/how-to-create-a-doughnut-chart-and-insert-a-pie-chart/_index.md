@@ -185,6 +185,6 @@ Grafik çiziminde iyi çalışmalar!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java ile bir Word belgesinde doughnut grafiği nasıl oluşturulur](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Java'da doughnut grafiği düzenledikten sonra Word belgesini kaydet](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Java'da Pie Chart ekleme – Dilimleri Patlatma, Döndürme ve Vurgulama](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Java ile bir Word belgesinde doughnut grafiği nasıl oluşturulur](/words/tr/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Java'da doughnut grafiği düzenledikten sonra Word belgesini kaydet](/words/tr/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Java'da Pie Chart ekleme – Dilimleri Patlatma, Döndürme ve Vurgulama](/words/tr/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

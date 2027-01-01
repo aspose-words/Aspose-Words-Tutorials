@@ -260,5 +260,5 @@ Pruébalo, ajusta el logger y permite que tus aplicaciones avisen cuando una fue
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Capturar advertencias de sustitución de fuentes en Java con Aspose.Words – Guía completa](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Uso de opciones y configuraciones de documento en Aspose.Words para Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Capturar advertencias de sustitución de fuentes en Java con Aspose.Words – Guía completa](/words/es/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Uso de opciones y configuraciones de documento en Aspose.Words para Java](/words/es/java/document-manipulation/using-document-options-and-settings/)

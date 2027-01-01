@@ -204,6 +204,6 @@ Renkleri, dilim patlamalarını ve lejantları organizasyonunuzun görsel diline
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/tr/java/document-conversion-and-export/using-charts/)
+- [Insert Column Chart In A Word Document](/words/tr/net/programming-with-charts/insert-column-chart/)
+- [Insert Scatter Chart in Word Document](/words/tr/net/programming-with-charts/insert-scatter-chart/)

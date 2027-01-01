@@ -246,6 +246,6 @@ Het uitvoeren van het programma laat zien hoe je **load file from directory**, *
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [herstel beschadigd docx met Aspose.Words – herstelmodus en laadopties instellen](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [Hoe RTF‑documenten te laden met het configureren van RTF‑laadopties in Aspose.Words voor Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Beheers Markdown‑laadopties met Aspose.Words voor Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [herstel beschadigd docx met Aspose.Words – herstelmodus en laadopties instellen](/words/nl/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Hoe RTF‑documenten te laden met het configureren van RTF‑laadopties in Aspose.Words voor Java](/words/nl/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Beheers Markdown‑laadopties met Aspose.Words voor Java](/words/nl/java/document-operations/master-markdown-load-options-aspose-words-java/)

@@ -243,6 +243,6 @@ namespace InsertPlainTextContentControl
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [วิธีสร้าง content control ด้วย C# และ Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [สร้างเอกสาร Word ใหม่และแทรก content control ด้วย C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [เพิ่มเนื้อหาโดยใช้ Document Builder ใน Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [วิธีสร้าง content control ด้วย C# และ Aspose.Words](/words/th/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [สร้างเอกสาร Word ใหม่และแทรก content control ด้วย C#](/words/th/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [เพิ่มเนื้อหาโดยใช้ Document Builder ใน Aspose.Words for .NET](/words/th/net/add-content-using-document-builder/)

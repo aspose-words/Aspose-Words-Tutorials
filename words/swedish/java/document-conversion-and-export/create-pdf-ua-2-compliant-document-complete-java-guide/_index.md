@@ -241,6 +241,6 @@ Alla dessa bygger på det grundläggande mönstret vi just gick igenom: load →
 
 ## Vad bör du lära dig härnäst?
 
-- [Skapa tillgängligt PDF från Word – Konvertera till PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Hur man sparar dokument som pdf med Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Hur man konverterar Word till PDF med Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Skapa tillgängligt PDF från Word – Konvertera till PDF/UA](/words/sv/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Hur man sparar dokument som pdf med Aspose.Words for Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hur man konverterar Word till PDF med Aspose.Words for Java](/words/sv/java/document-converting/using-document-converting/)

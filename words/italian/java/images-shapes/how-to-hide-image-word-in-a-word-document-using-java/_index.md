@@ -185,6 +185,6 @@ Buon coding!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Create new Word document with a hidden picture – step‑by‑step guide](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Create Word Document Java – Insert and Hide Images with Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Create new Word document with a hidden picture – step‑by‑step guide](/words/it/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Create Word Document Java – Insert and Hide Images with Aspose.Words](/words/it/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [How to hide shape in a Word document using Java](/words/it/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

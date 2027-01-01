@@ -240,4 +240,4 @@ Néha szükség van arra, hogy egy adott bekezdést *jegyzet*‑ként jelöljük
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tovább építik a jelen útmutatóban bemutatott technikákat. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy mesteri szinten saját projektjeidben is alkalmazhasd az API funkciókat és alternatív megvalósítási megközelítéseket.
 
-- [Convert Word Document To PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
+- [Convert Word Document To PDF 1.7](/words/hu/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)

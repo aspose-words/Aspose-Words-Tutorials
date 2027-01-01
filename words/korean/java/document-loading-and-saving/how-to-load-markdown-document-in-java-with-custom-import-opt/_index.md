@@ -198,6 +198,6 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java에서 markdown 밑줄 로드 – 완전한 프로그래밍 가이드](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
-- [Java에서 Markdown 로드 방법 – 완전 가이드](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-- [Aspose.Words로 Java에서 Markdown 파일 읽고 로드하는 방법](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Java에서 markdown 밑줄 로드 – 완전한 프로그래밍 가이드](/words/ko/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
+- [Java에서 Markdown 로드 방법 – 완전 가이드](/words/ko/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Aspose.Words로 Java에서 Markdown 파일 읽고 로드하는 방법](/words/ko/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)

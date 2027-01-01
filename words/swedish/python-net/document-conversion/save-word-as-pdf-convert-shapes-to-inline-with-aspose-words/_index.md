@@ -213,5 +213,5 @@ Lycka till med kodandet, och må dina PDF‑filer alltid renderas exakt som du t
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
+- [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/sv/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/sv/java/document-converting/using-document-converting/)

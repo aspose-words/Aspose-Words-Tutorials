@@ -170,6 +170,6 @@ anotherShape.setHidden(true);
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Java 在 Word 中创建矩形形状 – 完整指南](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [在 Word 中为形状添加阴影 – 完整 Aspose.Words 指南](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [使用 Java 在 Word 中创建矩形形状 – 完整指南](/words/zh/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [在 Word 中为形状添加阴影 – 完整 Aspose.Words 指南](/words/zh/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)

@@ -232,6 +232,6 @@ Most már tudod, hogyan **konvertálj docx-et markdown‑ba** és **exportáld a
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [Convert Word to Markdown – Complete Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/hu/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Convert Word to Markdown – Complete Guide with Image Extraction](/words/hu/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/hu/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

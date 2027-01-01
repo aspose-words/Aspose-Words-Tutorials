@@ -212,5 +212,5 @@ ActiveX 버튼의 외관은 호스트 애플리케이션(Word)과 기본 Windows
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Words를 사용하여 Word 문서에 ActiveX 버튼 추가하는 방법](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [ActiveX 버튼이 포함된 Word 문서 만들기 – C# 가이드](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Aspose.Words를 사용하여 Word 문서에 ActiveX 버튼 추가하는 방법](/words/ko/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [ActiveX 버튼이 포함된 Word 문서 만들기 – C# 가이드](/words/ko/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

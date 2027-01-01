@@ -179,6 +179,6 @@ Builder จะผูกแผนภูมิกับ worksheet เฉพาะ 
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีสร้างแผนภูมิดอนัทในเอกสาร Word ด้วย Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [บันทึกเอกสาร Word หลังแก้ไขแผนภูมิดอนัทใน Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [แทรกแผนภูมีพายใน Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [วิธีสร้างแผนภูมิดอนัทในเอกสาร Word ด้วย Java](/words/th/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [บันทึกเอกสาร Word หลังแก้ไขแผนภูมิดอนัทใน Java](/words/th/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [แทรกแผนภูมีพายใน Java – Explode, Rotate & Highlight Slices](/words/th/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

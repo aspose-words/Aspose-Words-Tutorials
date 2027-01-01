@@ -248,6 +248,6 @@ Acabas de aprender cómo **registrar un callback de advertencia** en Java, rastr
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Warning Callback In Word Document](/words/es/net/programming-with-loadoptions/warning-callback/)
+- [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/es/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/es/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

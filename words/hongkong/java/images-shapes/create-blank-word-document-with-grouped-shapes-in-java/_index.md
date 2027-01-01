@@ -185,6 +185,6 @@ public class GroupShapeDemo {
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [使用 Aspose.Words for .NET 在 Word 文件中建立群組形狀](/words/english/net/working-with-shapes/add-group-shape/)
-- [建立 Word 文件 Java – 新增帶陰影效果的矩形形狀](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [使用 Aspose.Words for .NET 在 Word 文件中插入形狀](/words/english/net/working-with-shapes/insert-shape/)
+- [使用 Aspose.Words for .NET 在 Word 文件中建立群組形狀](/words/zh-hant/net/working-with-shapes/add-group-shape/)
+- [建立 Word 文件 Java – 新增帶陰影效果的矩形形狀](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [使用 Aspose.Words for .NET 在 Word 文件中插入形狀](/words/zh-hant/net/working-with-shapes/insert-shape/)

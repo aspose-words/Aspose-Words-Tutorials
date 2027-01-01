@@ -246,6 +246,6 @@ Voel je vrij om te experimenteren, en als je een probleem tegenkomt, laat dan ee
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende codevoorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Word-document met Aspose.Words voor .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Maak groepsvorm in Word-document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Voeg inline afbeelding in Word-document in met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Maak Word-document met Aspose.Words voor .NET](/words/nl/net/add-content-using-document-builder/insert-paragraph/)
+- [Maak groepsvorm in Word-document met Aspose.Words voor .NET](/words/nl/net/working-with-shapes/add-group-shape/)
+- [Voeg inline afbeelding in Word-document in met Aspose.Words](/words/nl/net/add-content-using-document-builder/insert-inline-image/)

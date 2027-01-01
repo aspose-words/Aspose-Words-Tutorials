@@ -265,6 +265,6 @@ Känn dig fri att anpassa mönstret för dina egna dokument‑genereringsbehov, 
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Spara docx som pdf med Java – Komplett steg‑för‑steg‑guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
-- [Spara docx som markdown i Java – Komplett steg‑för‑steg‑guide](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
+- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Spara docx som pdf med Java – Komplett steg‑för‑steg‑guide](/words/sv/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
+- [Spara docx som markdown i Java – Komplett steg‑för‑steg‑guide](/words/sv/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)

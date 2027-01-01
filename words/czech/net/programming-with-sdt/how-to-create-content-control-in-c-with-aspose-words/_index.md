@@ -216,6 +216,6 @@ Odtud můžete zkoumat pokročilejší scénáře, jako je vazba obsahových kon
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/cs/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/cs/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/cs/net/programming-with-sdt/rich-text-box-content-control/)

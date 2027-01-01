@@ -176,6 +176,6 @@ Probieren Sie verschiedene Bildgrößen, Positionen und Sichtbarkeitseinstellung
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Rechteck‑Shape in Word mit Java erstellen – Vollständige Anleitung](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Schatten zu Shape in Word hinzufügen – Komplett‑Guide für Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Rechteck‑Shape in Word mit Java erstellen – Vollständige Anleitung](/words/de/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Schatten zu Shape in Word hinzufügen – Komplett‑Guide für Aspose.Words](/words/de/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/de/java/document-manipulation/adding-content-using-documentbuilder/)

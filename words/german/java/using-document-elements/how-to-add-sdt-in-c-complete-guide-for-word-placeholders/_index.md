@@ -222,6 +222,6 @@ Viel Spaß beim Coden und experimentieren Sie gern mit verschiedenen SDT‑Typen
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/de/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/de/java/security-protection/editable-ranges-aspose-words-java/)
+- [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/de/java/content-management/aspose-words-java-manage-bookmarks/)

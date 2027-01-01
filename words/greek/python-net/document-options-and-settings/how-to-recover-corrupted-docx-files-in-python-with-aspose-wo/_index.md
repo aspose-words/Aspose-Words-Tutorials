@@ -163,6 +163,6 @@ for filename in os.listdir(source_folder):
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to recover corrupted Word document and save recovered Word file with Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [How to recover corrupted Word document and save recovered Word file with Aspose.Words](/words/el/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/el/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/el/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

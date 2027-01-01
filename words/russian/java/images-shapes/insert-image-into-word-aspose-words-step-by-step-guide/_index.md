@@ -204,6 +204,6 @@ shape.setHidden(true);
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Вставка встроенного изображения в документ Word](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Вставка плавающего изображения в документ Word](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Вставка фигур в документы Word с использованием Aspose.Words для .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Вставка встроенного изображения в документ Word](/words/ru/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Вставка плавающего изображения в документ Word](/words/ru/net/add-content-using-document-builder/insert-floating-image/)
+- [Вставка фигур в документы Word с использованием Aspose.Words для .NET](/words/ru/net/working-with-shapes/insert-shape/)

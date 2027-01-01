@@ -291,5 +291,5 @@ Provalo, modifica i prompt e guarda i tuoi documenti diventare privi di errori c
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Aspose Load Options – Carica DOCX con Impostazioni Font Personalizzate](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
-- [Converti File Docx in Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Aspose Load Options – Carica DOCX con Impostazioni Font Personalizzate](/words/it/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
+- [Converti File Docx in Markdown](/words/it/net/basic-conversions/docx-to-markdown/)

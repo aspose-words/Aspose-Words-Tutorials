@@ -200,6 +200,6 @@ Markdown에 사용자 정의 CSS 클래스가 포함되어 있고 이를 Word �
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [How to save Markdown as DOCX using Java – complete guide](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [How to save Markdown as DOCX using Aspose.Words for Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-- [How to convert docx to markdown using Aspose.Words for Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [How to save Markdown as DOCX using Java – complete guide](/words/ko/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [How to save Markdown as DOCX using Aspose.Words for Java](/words/ko/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [How to convert docx to markdown using Aspose.Words for Java](/words/ko/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)

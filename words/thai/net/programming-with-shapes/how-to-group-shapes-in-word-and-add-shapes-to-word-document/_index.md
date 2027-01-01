@@ -245,5 +245,5 @@ namespace WordShapeGrouping
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [แทรกรูปทรงในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-shapes/add-group-shape/)
+- [แทรกรูปทรงในเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-shapes/insert-shape/)

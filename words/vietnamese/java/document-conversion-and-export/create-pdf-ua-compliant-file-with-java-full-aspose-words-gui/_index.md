@@ -305,6 +305,6 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thêm thẻ ngôn ngữ tùy ch�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Cách chuyển đổi Word sang PDF bằng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
-- [Cách tạo tài liệu PDF với Aspose.Words cho Java | Document Processing API](/words/english/java/)
+- [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Cách chuyển đổi Word sang PDF bằng Aspose.Words cho Java](/words/vi/java/document-converting/using-document-converting/)
+- [Cách tạo tài liệu PDF với Aspose.Words cho Java | Document Processing API](/words/vi/java/)

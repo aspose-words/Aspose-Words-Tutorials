@@ -221,6 +221,6 @@ Boldog kódolást, és legyenek a dokumentumaid mindig olyan tiszták, mint egy 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/hu/net/working-with-charts/insert-column-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/hu/net/working-with-charts/insert-area-chart/)
+- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/hu/net/working-with-charts/insert-scatter-chart/)

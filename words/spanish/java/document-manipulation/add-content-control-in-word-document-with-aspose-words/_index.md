@@ -222,6 +222,6 @@ Experimenta con el código, adáptalo a tu propio flujo de generación de formul
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/es/net/add-content-using-document-builder/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/es/net/add-content-using-document-builder/insert-inline-image/)
+- [Create a Word Document with Table Using Aspose.Words](/words/es/net/add-content-using-document-builder/build-table/)

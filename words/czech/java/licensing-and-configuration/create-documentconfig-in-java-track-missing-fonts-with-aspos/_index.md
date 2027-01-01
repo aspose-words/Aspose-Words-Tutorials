@@ -219,6 +219,6 @@ Další kroky? Zkuste nahradit výstup do konzole strukturovaným JSON logem neb
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Používání písem v Aspose.Words pro Java](/words/english/java/using-document-elements/using-fonts/)
-- [Přizpůsobení barev motivu a písem v Aspose.Words Java: Komplexní průvodce](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Jak vytvořit PDF dokumenty s Aspose.Words pro Java | Document Processing API](/words/english/java/)
+- [Používání písem v Aspose.Words pro Java](/words/cs/java/using-document-elements/using-fonts/)
+- [Přizpůsobení barev motivu a písem v Aspose.Words Java: Komplexní průvodce](/words/cs/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Jak vytvořit PDF dokumenty s Aspose.Words pro Java | Document Processing API](/words/cs/java/)

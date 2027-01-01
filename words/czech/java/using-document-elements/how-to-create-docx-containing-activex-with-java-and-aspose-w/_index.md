@@ -241,6 +241,6 @@ Experimentujte s různými souřadnicemi, velikostmi a typy ovládacích prvků,
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Používání OLE objektů a ActiveX ovládacích prvků v Aspose.Words pro Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Vytvoření obdélníkového tvaru ve Wordu s Aspose.Words – krok za krokem průvodce](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Používání OLE objektů a ActiveX ovládacích prvků v Aspose.Words pro Java](/words/cs/java/using-document-elements/using-ole-objects-and-activex/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Vytvoření obdélníkového tvaru ve Wordu s Aspose.Words – krok za krokem průvodce](/words/cs/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

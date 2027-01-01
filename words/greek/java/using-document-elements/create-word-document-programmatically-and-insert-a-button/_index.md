@@ -222,6 +222,6 @@ class Program
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Δημιουργία νέου εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Δημιουργία εγγράφου Word με Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Δημιουργία νέου εγγράφου Word](/words/el/net/add-content-using-documentbuilder/create-new-document/)
+- [Δημιουργία εγγράφου Word με Aspose.Words for .NET](/words/el/net/add-content-using-document-builder/insert-paragraph/)
+- [Εισαγωγή ενσωματωμένης εικόνας σε έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/el/net/add-content-using-document-builder/insert-inline-image/)

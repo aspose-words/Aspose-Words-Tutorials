@@ -241,6 +241,6 @@ Bunların hepsi, az önce ele aldığımız temel desen üzerine kuruludur: yük
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Word'den Erişilebilir PDF Oluştur – PDF/UA'ya Dönüştür](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Aspose.Words for Java ile belgeyi PDF olarak nasıl kaydedilir](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java Kullanarak Word'ü PDF'ye Nasıl Dönüştürülür](/words/english/java/document-converting/using-document-converting/)
+- [Word'den Erişilebilir PDF Oluştur – PDF/UA'ya Dönüştür](/words/tr/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Aspose.Words for Java ile belgeyi PDF olarak nasıl kaydedilir](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java Kullanarak Word'ü PDF'ye Nasıl Dönüştürülür](/words/tr/java/document-converting/using-document-converting/)

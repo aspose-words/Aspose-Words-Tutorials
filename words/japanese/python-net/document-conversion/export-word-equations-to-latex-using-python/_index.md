@@ -170,6 +170,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [save docx as txt – Python で Word Math を LaTeX にエクスポート](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [docx を txt に変換し、Word の数式を LaTeX にエクスポート](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [ドキュメントを TXT として保存 – Aspose.Words で Word Math を LaTeX にエクスポート](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [save docx as txt – Python で Word Math を LaTeX にエクスポート](/words/ja/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [docx を txt に変換し、Word の数式を LaTeX にエクスポート](/words/ja/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [ドキュメントを TXT として保存 – Aspose.Words で Word Math を LaTeX にエクスポート](/words/ja/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

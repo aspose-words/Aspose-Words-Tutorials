@@ -247,6 +247,6 @@ Voel je vrij om te experimenteren met verschillende `MaxSentences`‑waarden, pr
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Ranges Get Text In Word Document](/words/nl/net/programming-with-ranges/ranges-get-text/)
+- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/nl/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Load With Encoding In Word Document](/words/nl/net/programming-with-loadoptions/load-with-encoding/)

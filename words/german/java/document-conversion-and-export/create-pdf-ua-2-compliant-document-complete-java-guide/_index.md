@@ -241,6 +241,6 @@ All dies baut auf dem Kernmuster auf, das wir gerade behandelt haben: laden → 
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Erstelle barrierefreies PDF aus Word – Konvertiere zu PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Wie man ein Dokument mit Aspose.Words für Java als PDF speichert](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/english/java/document-converting/using-document-converting/)
+- [Erstelle barrierefreies PDF aus Word – Konvertiere zu PDF/UA](/words/de/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Wie man ein Dokument mit Aspose.Words für Java als PDF speichert](/words/de/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/de/java/document-converting/using-document-converting/)

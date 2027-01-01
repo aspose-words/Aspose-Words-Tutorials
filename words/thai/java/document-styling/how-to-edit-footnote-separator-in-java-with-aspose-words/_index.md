@@ -251,6 +251,6 @@ public class EditFootnoteSeparator {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการดำเนินการอื่น ๆ ในโปรเจคของคุณ
 
-- [แทรกตัวคั่นสไตล์เอกสารใน Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [รับตัวคั่นสไตล์ย่อหน้าในเอกสาร Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [วิธีโหลดเอกสาร Word ด้วย Aspose.Words Java: คู่มือฉบับสมบูรณ์](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [แทรกตัวคั่นสไตล์เอกสารใน Word](/words/th/net/programming-with-styles-and-themes/insert-style-separator/)
+- [รับตัวคั่นสไตล์ย่อหน้าในเอกสาร Word](/words/th/net/document-formatting/get-paragraph-style-separator/)
+- [วิธีโหลดเอกสาร Word ด้วย Aspose.Words Java: คู่มือฉบับสมบูรณ์](/words/th/java/document-operations/aspose-words-java-master-word-processing/)

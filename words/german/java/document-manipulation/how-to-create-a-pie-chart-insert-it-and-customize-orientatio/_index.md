@@ -183,5 +183,5 @@ Passen Sie die Daten, den Segment‑Index oder den Rotationswinkel an Ihre eigen
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Kreisdiagramm in ein Word‑Dokument mit Java einfügt](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Wie man ein Kreisdiagramm‑Segment in Java explodiert – Aspose.Words Diagramm‑Tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Wie man ein Kreisdiagramm in ein Word‑Dokument mit Java einfügt](/words/de/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Wie man ein Kreisdiagramm‑Segment in Java explodiert – Aspose.Words Diagramm‑Tutorial](/words/de/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)

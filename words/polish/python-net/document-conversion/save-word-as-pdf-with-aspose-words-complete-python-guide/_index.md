@@ -221,6 +221,6 @@ Gotowy, aby zautomatyzować swój potok dokumentów? Pobierz licencję, uruchom 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować Word do PDF przy użyciu Aspose.Words dla Java](/words/english/java/document-converting/using-document-converting/)
-- [Zapisz Word jako PDF przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Jak wyeksportować LaTeX z Word: konwertuj DOCX na Markdown i zapisz jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Jak konwertować Word do PDF przy użyciu Aspose.Words dla Java](/words/pl/java/document-converting/using-document-converting/)
+- [Zapisz Word jako PDF przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/pl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Jak wyeksportować LaTeX z Word: konwertuj DOCX na Markdown i zapisz jako PDF](/words/pl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

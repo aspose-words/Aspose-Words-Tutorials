@@ -248,6 +248,6 @@ Har du ett eget trick du vill dela? Lägg en kommentar nedan, så fortsätter vi
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa nytt Word-dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Skapa ett Word-dokument med tabell med Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Skapa ett Word-dokument med innehållsförteckning i .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Skapa nytt Word-dokument](/words/sv/net/add-content-using-documentbuilder/create-new-document/)
+- [Skapa ett Word-dokument med tabell med Aspose.Words](/words/sv/net/add-content-using-document-builder/build-table/)
+- [Skapa ett Word-dokument med innehållsförteckning i .NET](/words/sv/net/add-content-using-document-builder/insert-table-contents/)

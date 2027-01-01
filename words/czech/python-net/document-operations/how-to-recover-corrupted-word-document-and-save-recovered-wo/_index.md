@@ -244,5 +244,5 @@ Neváhejte experimentovat s různými režimy obnovy, zaznamenávat podrobné di
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/cs/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/cs/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)

@@ -265,6 +265,6 @@ Bon codage, et n’hésitez pas à expérimenter avec différentes formes, coule
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer une forme groupée dans un document Word à l’aide d’Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Comment insérer une forme et regrouper plusieurs formes en utilisant Aspose.Words DocumentBuilder en C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Regrouper des formes dans Word avec Aspose.Words – Guide complet C#](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
+- [Créer une forme groupée dans un document Word à l’aide d’Aspose.Words pour .NET](/words/fr/net/working-with-shapes/add-group-shape/)
+- [Comment insérer une forme et regrouper plusieurs formes en utilisant Aspose.Words DocumentBuilder en C#](/words/fr/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Regrouper des formes dans Word avec Aspose.Words – Guide complet C#](/words/fr/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)

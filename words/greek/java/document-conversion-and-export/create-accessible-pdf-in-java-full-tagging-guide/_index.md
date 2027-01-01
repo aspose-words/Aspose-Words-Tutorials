@@ -213,6 +213,6 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## Σχετικά Μαθήματα
 
-- [Δημιουργία Προσβάσιμου PDF από Word – Μετατροπή σε PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρης Οδηγός](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Δημιουργία Προσβάσιμου PDF από Word – Μετατροπή σε PDF/UA](/words/el/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Δημιουργία Προσβάσιμου PDF από DOCX – Πλήρης Οδηγός](/words/el/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/el/java/document-loading-and-saving/saving-documents-as-pdf/)

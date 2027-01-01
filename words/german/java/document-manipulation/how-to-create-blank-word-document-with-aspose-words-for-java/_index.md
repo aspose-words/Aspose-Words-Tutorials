@@ -207,6 +207,6 @@ Fühlen Sie sich frei, mit dem Code zu experimentieren, den Platzhalter anzupass
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Wie man eine Textdatei mit Aspose.Words für Java erstellt](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Wie man ein Wasserzeichen hinzufügt – Dokumentkonvertierung und Export mit Aspose.Words für Java](/words/english/java/document-conversion-and-export/)
+- [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/de/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Wie man eine Textdatei mit Aspose.Words für Java erstellt](/words/de/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Wie man ein Wasserzeichen hinzufügt – Dokumentkonvertierung und Export mit Aspose.Words für Java](/words/de/java/document-conversion-and-export/)

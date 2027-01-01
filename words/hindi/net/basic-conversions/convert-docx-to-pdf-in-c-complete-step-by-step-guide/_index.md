@@ -269,4 +269,4 @@ public IActionResult Convert(IFormFile file)
 
 ## आगे आप क्या सीखें?
 
-- [Word फ़ाइल को PDF में बदलें](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Word फ़ाइल को PDF में बदलें](/words/hi/net/basic-conversions/docx-to-pdf/)

@@ -249,6 +249,6 @@ groupShape.Top = 200;    // points from the top margin
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إدراج شكل وتجميع أشكال متعددة باستخدام Aspose.Words DocumentBuilder في C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [إنشاء Group Shape في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [إدراج محتوى باستخدام DocumentBuilder في Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [كيفية إدراج شكل وتجميع أشكال متعددة باستخدام Aspose.Words DocumentBuilder في C#](/words/ar/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [إنشاء Group Shape في مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-shapes/add-group-shape/)
+- [إدراج محتوى باستخدام DocumentBuilder في Aspose.Words for .NET](/words/ar/net/add-content-using-document-builder/)

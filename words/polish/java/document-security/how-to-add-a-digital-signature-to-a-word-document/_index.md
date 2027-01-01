@@ -198,6 +198,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wykryj cyfrowy podpis w dokumencie Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Zweryfikuj cyfrowy podpis przy użyciu Aspose.Words for Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Zarządzanie cyfrowym podpisem w Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Wykryj cyfrowy podpis w dokumencie Word](/words/pl/net/programming-with-fileformat/detect-document-signatures/)
+- [Zweryfikuj cyfrowy podpis przy użyciu Aspose.Words for Java](/words/pl/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Zarządzanie cyfrowym podpisem w Aspose Words Java](/words/pl/java/security-protection/aspose-words-java-digital-signature-management/)

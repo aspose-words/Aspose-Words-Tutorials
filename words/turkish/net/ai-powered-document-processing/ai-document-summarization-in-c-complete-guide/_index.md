@@ -247,6 +247,6 @@ Farklı `MaxSentences` değerleri, sağlayıcı ayarlarıyla deney yapmaktan vey
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word Belgesinde Metin Almak İçin Aralıklar](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Belgeyi TXT Olarak Kaydet – DOCX'i Düz Metne Dönüştürmek İçin Tam C# Kılavuzu](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Word Belgesinde Kodlama ile Yükleme](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Word Belgesinde Metin Almak İçin Aralıklar](/words/tr/net/programming-with-ranges/ranges-get-text/)
+- [Belgeyi TXT Olarak Kaydet – DOCX'i Düz Metne Dönüştürmek İçin Tam C# Kılavuzu](/words/tr/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Word Belgesinde Kodlama ile Yükleme](/words/tr/net/programming-with-loadoptions/load-with-encoding/)

@@ -204,6 +204,6 @@ Kodu deneyin, örnek verileri değiştirin ve çözümü kendi belge‑oluşturm
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve API özelliklerini daha iyi kavramanıza yardımcı olur.
 
-- [Aspose.Words for .NET Kullanarak Word'e Sütun Grafiği Ekleme](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET Kullanarak Word'e Basit Sütun Grafiği Ekleme](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Aspose.Words for .NET Kullanarak Word'e Balon Grafiği Ekleme](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Aspose.Words for .NET Kullanarak Word'e Sütun Grafiği Ekleme](/words/tr/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET Kullanarak Word'e Basit Sütun Grafiği Ekleme](/words/tr/net/working-with-charts/insert-simple-column-chart/)
+- [Aspose.Words for .NET Kullanarak Word'e Balon Grafiği Ekleme](/words/tr/net/working-with-charts/insert-bubble-chart/)

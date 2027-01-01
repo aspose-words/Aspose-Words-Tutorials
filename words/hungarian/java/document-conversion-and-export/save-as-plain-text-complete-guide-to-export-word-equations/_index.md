@@ -208,6 +208,6 @@ Boldog kódolást, és legyenek a egyszerű szövegű konverzióid örökké ves
 
 ## Mit érdemes még megtanulni?
 
-- [Dokumentum mentése TXT‑ként – Gyors útmutató a Word matematika exportálásához](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [DOCX konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Hogyan exportáljunk LaTeX-et Word‑ből: DOCX konvertálása markdownra és mentés PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Dokumentum mentése TXT‑ként – Gyors útmutató a Word matematika exportálásához](/words/hu/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [DOCX konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hogyan exportáljunk LaTeX-et Word‑ből: DOCX konvertálása markdownra és mentés PDF‑ként](/words/hu/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

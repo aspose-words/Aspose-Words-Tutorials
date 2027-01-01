@@ -187,6 +187,6 @@ if __name__ == "__main__":
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Docx zu Markdown konvertieren – Math‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Docx als txt speichern – Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Wie man LaTeX aus Word exportiert – DOCX zu Markdown konvertieren](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Docx zu Markdown konvertieren – Math‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/de/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Docx als txt speichern – Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/de/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Wie man LaTeX aus Word exportiert – DOCX zu Markdown konvertieren](/words/de/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

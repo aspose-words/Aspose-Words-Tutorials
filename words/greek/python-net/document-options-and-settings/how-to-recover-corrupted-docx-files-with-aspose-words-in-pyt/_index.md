@@ -238,6 +238,6 @@ Repaired document saved to YOUR_DIRECTORY/repaired.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ανάκτηση Κατεστραμμένου DOCX – Άνοιγμα & Φόρτωση Εγγράφου Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Ανάκτηση Κατεστραμμένου DOCX – Πλήρης Οδηγός για Ενεργοποίηση Λειτουργίας Ανάκτησης & Λήψη Σελίδας](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Ανάκτηση κατεστραμμένου docx με Aspose.Words – ορισμός λειτουργίας ανάκτησης και επιλογών φόρτωσης](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Ανάκτηση Κατεστραμμένου DOCX – Άνοιγμα & Φόρτωση Εγγράφου Word](/words/el/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Ανάκτηση Κατεστραμμένου DOCX – Πλήρης Οδηγός για Ενεργοποίηση Λειτουργίας Ανάκτησης & Λήψη Σελίδας](/words/el/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Ανάκτηση κατεστραμμένου docx με Aspose.Words – ορισμός λειτουργίας ανάκτησης και επιλογών φόρτωσης](/words/el/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

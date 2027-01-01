@@ -226,5 +226,5 @@ Aspose.Words for Python을 사용해 **docx 복구 방법**을 설치, 복구 �
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [Corrupted DOCX 복구 – Word 문서 열기 및 로드](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Corrupted DOCX 복구 및 Word를 Markdown으로 변환](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Corrupted DOCX 복구 – Word 문서 열기 및 로드](/words/ko/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Corrupted DOCX 복구 및 Word를 Markdown으로 변환](/words/ko/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

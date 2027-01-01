@@ -232,6 +232,6 @@ Bon codage!
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Insérer un graphique à colonnes dans Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insérer un graphique en aires dans un document Word | Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Créer un graphique de dispersion Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Insérer un graphique à colonnes dans Word en utilisant Aspose.Words pour .NET](/words/fr/net/working-with-charts/insert-column-chart/)
+- [Insérer un graphique en aires dans un document Word | Aspose.Words pour .NET](/words/fr/net/working-with-charts/insert-area-chart/)
+- [Créer un graphique de dispersion Word en utilisant Aspose.Words pour .NET](/words/fr/net/working-with-charts/insert-scatter-chart/)

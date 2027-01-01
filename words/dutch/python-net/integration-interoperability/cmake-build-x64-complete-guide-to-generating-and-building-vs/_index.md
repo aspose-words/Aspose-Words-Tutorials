@@ -209,6 +209,6 @@ Voel je vrij om te experimenteren, dingen te breken, en vervolgens opnieuw te bo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tabel bouwen](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Tabel bouwen met stijl](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Tabel bouwen met randen](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Tabel bouwen](/words/nl/net/add-content-using-documentbuilder/build-table/)
+- [Tabel bouwen met stijl](/words/nl/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Tabel bouwen met randen](/words/nl/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

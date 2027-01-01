@@ -232,5 +232,5 @@ Daha fazla sorunuz varsa, “Base‑64 resimleri dosya bağlantısı yerine göm
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/tr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [How to Embed Images in Markdown When Converting DOCX](/words/tr/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

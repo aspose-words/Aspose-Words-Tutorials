@@ -281,6 +281,6 @@ Dále prozkoumejte související témata, jako je **zobrazení procent v legend�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/cs/net/working-with-charts/insert-column-chart/)
+- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/cs/net/working-with-charts/insert-scatter-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/cs/net/working-with-charts/insert-area-chart/)

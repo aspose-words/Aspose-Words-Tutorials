@@ -212,6 +212,6 @@ Hãy thoải mái thử nghiệm với các giá trị explosion hoặc phần t
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo biểu đồ cột bằng Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Ẩn trục biểu đồ trong tài liệu Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Chèn biểu đồ bong bóng trong tài liệu Word](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [Cách tạo biểu đồ cột bằng Aspose.Words for Java](/words/vi/java/document-conversion-and-export/using-charts/)
+- [Ẩn trục biểu đồ trong tài liệu Word](/words/vi/net/programming-with-charts/hide-chart-axis/)
+- [Chèn biểu đồ bong bóng trong tài liệu Word](/words/vi/net/programming-with-charts/insert-bubble-chart/)

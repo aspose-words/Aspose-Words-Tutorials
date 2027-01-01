@@ -181,5 +181,5 @@ Ao dominar as etapas acima, você pode **export word document txt** em qualquer 
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Converter docx para txt – Guia completo para salvar Word como texto simples](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Tutorial Word para PDF: Converter DOCX para PDF com Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Converter docx para txt – Guia completo para salvar Word como texto simples](/words/pt/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Tutorial Word para PDF: Converter DOCX para PDF com Aspose.Words](/words/pt/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

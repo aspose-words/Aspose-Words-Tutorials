@@ -279,5 +279,5 @@ static Document CreateBlankWordFile()
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/zh/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/zh/net/working-with-shapes/insert-shape/)

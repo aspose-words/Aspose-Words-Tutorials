@@ -247,6 +247,6 @@ public class ShadowDemo {
 
 ## دروس ذات صلة
 
-- [إنشاء مستند Word بـ Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [كيفية إضافة علامة مائية إلى المستندات باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [إنشاء مستند Word بـ Java – إضافة شكل مستطيل مع تأثير الظل](/words/ar/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/ar/java/document-manipulation/adding-content-using-documentbuilder/)
+- [كيفية إضافة علامة مائية إلى المستندات باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-watermarks-to-documents/)

@@ -237,6 +237,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 제공합니다.
 
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-- [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/ko/java/document-converting/converting-documents-images/)
+- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/ko/java/document-converting/converting-documents-images/)
+- [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/ko/java/document-converting/converting-documents-images/)

@@ -202,6 +202,6 @@ Veel plezier met coderen, en geniet van de betrouwbare PDF‑conversie die Aspos
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Save docx as pdf with Aspose.Words – Complete Java Guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Save docx as pdf with Aspose.Words – Complete Java Guide](/words/nl/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [save docx as pdf with Aspose.Words – Complete C# Guide](/words/nl/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [How to save document as pdf with Aspose.Words for Java](/words/nl/java/document-loading-and-saving/saving-documents-as-pdf/)

@@ -166,5 +166,5 @@ Když otevřete `GroupShape.docx` v Microsoft Wordu, uvidíte obdélník a elips
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Vytvořit Word dokument – vložit obdélníkový tvar a stín v C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
-- [Vytvořit Word dokument programaticky a seskupit tvary v C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
+- [Vytvořit Word dokument programaticky a seskupit tvary v C#](/words/cs/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programaticky vytvořit Word dokument se skupinovým tvarem](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)

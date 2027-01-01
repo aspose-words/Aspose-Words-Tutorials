@@ -209,6 +209,6 @@ txtSaveOptions.setOfficeMathExportMode(OfficeMathExportMode.TEXT);
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [حفظ المستند كملف TXT – دليل سريع لتصدير معادلات Word](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [تحويل docx إلى markdown – تصدير معادلات الرياضيات إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظ كملف PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [حفظ المستند كملف TXT – دليل سريع لتصدير معادلات Word](/words/ar/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [تحويل docx إلى markdown – تصدير معادلات الرياضيات إلى LaTeX باستخدام Aspose.Words](/words/ar/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظ كملف PDF](/words/ar/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

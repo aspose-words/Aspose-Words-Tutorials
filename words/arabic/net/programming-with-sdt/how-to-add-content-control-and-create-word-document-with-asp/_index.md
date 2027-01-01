@@ -288,6 +288,6 @@ if (existing.Title == "CustomerName")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [Append and Prepend Content in Word Documents Using Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Add a New Section to Word Document | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/ar/net/add-content-using-document-builder/)
+- [Append and Prepend Content in Word Documents Using Aspose.Words](/words/ar/net/document-sections/append-section-content/)
+- [Add a New Section to Word Document | Aspose.Words for .NET](/words/ar/net/document-sections/add-section/)

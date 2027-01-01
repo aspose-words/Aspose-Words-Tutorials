@@ -202,4 +202,4 @@ Ahora dispones de un patrón sólido y listo para producción que **guarda docx 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Save PDF To Word Format (Docx)](/words/es/net/basic-conversions/pdf-to-docx/)

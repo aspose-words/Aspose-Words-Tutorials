@@ -229,6 +229,6 @@ public class DocxToMarkdown {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Конвертировать docx в markdown – пошаговое руководство C#](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [Конвертировать Word в Markdown – полное руководство с извлечением изображений](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [Сохранить изображения Word – конвертировать Word в Markdown с Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Конвертировать docx в markdown – пошаговое руководство C#](/words/ru/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Конвертировать Word в Markdown – полное руководство с извлечением изображений](/words/ru/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [Сохранить изображения Word – конвертировать Word в Markdown с Aspose](/words/ru/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

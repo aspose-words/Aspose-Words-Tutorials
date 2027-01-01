@@ -196,5 +196,5 @@ A: Aspose.Words 支持 `SaveFormat.MARKDOWN`。将 `TxtSaveOptions` 替换为 `M
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [将 docx 转换为 txt – 完整指南：将 Word 保存为纯文本](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [将 docx 保存为 txt – 使用 C# 导出 Word 数学公式为 LaTeX](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [将 docx 转换为 txt – 完整指南：将 Word 保存为纯文本](/words/zh/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [将 docx 保存为 txt – 使用 C# 导出 Word 数学公式为 LaTeX](/words/zh/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

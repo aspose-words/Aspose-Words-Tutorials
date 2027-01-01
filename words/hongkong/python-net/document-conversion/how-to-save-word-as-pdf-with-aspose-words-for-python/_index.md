@@ -207,6 +207,6 @@ A: 將 `pdf_opts.export_floating_shapes_as_inline_tag = False`。圖形將保持
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [從 Word 建立 PDF – 完整 Python 教學（使用 Aspose.Words）](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Word 轉 PDF 教學：使用 Aspose.Words 轉換 DOCX 為 PDF](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [使用 Aspose.Words 將 Word 儲存為 PDF – 步驟式 Java 教學](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [從 Word 建立 PDF – 完整 Python 教學（使用 Aspose.Words）](/words/zh-hant/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Word 轉 PDF 教學：使用 Aspose.Words 轉換 DOCX 為 PDF](/words/zh-hant/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [使用 Aspose.Words 將 Word 儲存為 PDF – 步驟式 Java 教學](/words/zh-hant/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

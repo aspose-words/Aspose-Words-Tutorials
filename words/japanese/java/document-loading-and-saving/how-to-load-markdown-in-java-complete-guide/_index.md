@@ -294,6 +294,6 @@ Got questions, edge‑case scenarios, or ideas for the next step? Drop a comment
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words for Java で Markdown ロードオプションをマスター](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Aspose.Words for Java で Markdown ロードオプションをマスター（ドイツ語）](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Aspose.Words for Java で Markdown ロードオプションをマスター（フランス語）](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose.Words for Java で Markdown ロードオプションをマスター](/words/ja/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose.Words for Java で Markdown ロードオプションをマスター（ドイツ語）](/words/ja/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose.Words for Java で Markdown ロードオプションをマスター（フランス語）](/words/ja/java/document-operations/master-markdown-load-options-aspose-words-java/)

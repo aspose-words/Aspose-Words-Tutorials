@@ -289,6 +289,6 @@ Footnote ID 3 separator: -
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [วิธีโหลดเอกสาร Word ด้วย Aspose.Words Java: คู่มือฉบับสมบูรณ์](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [วิธีลบส่วนท้ายจากเอกสาร Word ด้วย Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [วิธีโหลดเอกสาร Word ด้วย Aspose.Words Java: คู่มือฉบับสมบูรณ์](/words/th/java/document-operations/aspose-words-java-master-word-processing/)
+- [วิธีลบส่วนท้ายจากเอกสาร Word ด้วย Aspose.Words for Java](/words/th/java/document-manipulation/removing-content-from-documents/)
+- [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/th/java/document-converting/using-document-converting/)

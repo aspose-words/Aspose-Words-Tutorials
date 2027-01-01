@@ -218,6 +218,6 @@ After the SDT
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แหล่งข้อมูลแต่ละรายการรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ.
 
-- [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [วิธีสร้าง Editable Ranges ในเอกสารแบบอ่านอย่างเดียวโดยใช้ Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [เพิ่ม Bookmarks Word ด้วย Aspose.Words for Java – แทรก, อัปเดต, ลบ](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/th/java/document-manipulation/adding-content-using-documentbuilder/)
+- [วิธีสร้าง Editable Ranges ในเอกสารแบบอ่านอย่างเดียวโดยใช้ Aspose.Words for Java](/words/th/java/security-protection/editable-ranges-aspose-words-java/)
+- [เพิ่ม Bookmarks Word ด้วย Aspose.Words for Java – แทรก, อัปเดต, ลบ](/words/th/java/content-management/aspose-words-java-manage-bookmarks/)

@@ -265,4 +265,4 @@ Document loaded successfully.
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Detectar Fontes no Aspose.Words – Manipular Avisos e Configurações](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Como Detectar Fontes no Aspose.Words – Manipular Avisos e Configurações](/words/pt/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

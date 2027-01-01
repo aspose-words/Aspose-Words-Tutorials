@@ -221,6 +221,6 @@ After the SDT
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Create Editable Ranges in Read-Only Documents Using Aspose.Words for Java](/words/ru/java/security-protection/editable-ranges-aspose-words-java/)
+- [Add Bookmarks Word with Aspose.Words for Java – Insert, Update, Delete](/words/ru/java/content-management/aspose-words-java-manage-bookmarks/)

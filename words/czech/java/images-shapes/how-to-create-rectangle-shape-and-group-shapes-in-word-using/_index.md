@@ -240,4 +240,4 @@ Neváhejte experimentovat s různými velikostmi, pozicemi a dalšími typy tvar
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/cs/net/working-with-shapes/add-group-shape/)

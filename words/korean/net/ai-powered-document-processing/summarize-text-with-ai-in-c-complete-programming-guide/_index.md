@@ -291,6 +291,6 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하거나 다른 구현 방식을 탐구할 수 있도록 구성되었습니다. 각각 완전한 코드 예시와 단계별 설명을 제공하니 참고하세요.
 
-- [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Word Document - Find And Replace Text](/words/ko/net/find-and-replace-text/)
+- [Ranges Get Text In Word Document](/words/ko/net/programming-with-ranges/ranges-get-text/)
+- [Copy Bookmarked Text In Word Document](/words/ko/net/programming-with-bookmarks/copy-bookmarked-text/)

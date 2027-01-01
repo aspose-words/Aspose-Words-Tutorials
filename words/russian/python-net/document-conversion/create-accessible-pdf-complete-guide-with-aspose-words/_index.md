@@ -176,6 +176,6 @@ doc.save("YOUR_DIRECTORY/accessible.pdf", pdf_opts)
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/ru/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Create Accessible PDF from Word – Complete Guide](/words/ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

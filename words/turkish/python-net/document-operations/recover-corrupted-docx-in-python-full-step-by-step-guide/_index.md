@@ -236,6 +236,6 @@ Hâlâ açılamayan zor bir dosyanız mı var? Yorum bırakın, hata izini payla
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Bozuk DOCX Kurtarma – Word Belgesi Aç ve Yükle](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Bozuk DOCX Kurtarma & Word'ü Markdown'a Dönüştür](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [DOCX'i Sabit-Form XAML'e Python Kullanarak Aspose.Words ile Dönüştür: Kapsamlı Kılavuz](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Bozuk DOCX Kurtarma – Word Belgesi Aç ve Yükle](/words/tr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Bozuk DOCX Kurtarma & Word'ü Markdown'a Dönüştür](/words/tr/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [DOCX'i Sabit-Form XAML'e Python Kullanarak Aspose.Words ile Dönüştür: Kapsamlı Kılavuz](/words/tr/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)

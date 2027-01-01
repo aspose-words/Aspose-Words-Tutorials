@@ -214,6 +214,6 @@ Neváhejte experimentovat s různými barvami, velikostmi a transformacemi skupi
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidání obdélníkového tvaru a seskupení tvarů v Javě](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
-- [Jak vytvořit a vložit elipsové a obdélníkové tvary uvnitř skupinového tvaru v dokumentu Word pomocí Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Vytvoření Word dokumentu v Javě – skrytí tvaru a nastavení barvy výplně](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Přidání obdélníkového tvaru a seskupení tvarů v Javě](/words/cs/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
+- [Jak vytvořit a vložit elipsové a obdélníkové tvary uvnitř skupinového tvaru v dokumentu Word pomocí Aspose.Words](/words/cs/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- [Vytvoření Word dokumentu v Javě – skrytí tvaru a nastavení barvy výplně](/words/cs/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

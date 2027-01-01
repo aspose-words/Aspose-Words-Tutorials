@@ -218,6 +218,6 @@ Sperimenta con queste varianti per costruire un motore di generazione documenti 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Documento Word - Trova e sostituisci testo](/words/english/net/find-and-replace-text/)
-- [Genera documento Word](/words/english/java/word-processing/generate-word-document/)
-- [Recupera DOCX corrotto – Apri e carica documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Documento Word - Trova e sostituisci testo](/words/it/net/find-and-replace-text/)
+- [Genera documento Word](/words/it/java/word-processing/generate-word-document/)
+- [Recupera DOCX corrotto – Apri e carica documento Word](/words/it/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

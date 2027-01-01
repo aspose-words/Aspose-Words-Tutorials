@@ -191,6 +191,6 @@ Si te interesa explorar otros tipos de gráficos—columna, barra, línea—simp
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [How to create column chart using Aspose.Words for Java](/words/es/java/document-conversion-and-export/using-charts/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/es/java/)
+- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/es/java/document-conversion-and-export/using-watermarks-to-documents/)

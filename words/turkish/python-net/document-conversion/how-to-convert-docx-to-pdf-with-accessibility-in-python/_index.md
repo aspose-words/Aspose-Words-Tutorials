@@ -196,5 +196,5 @@ Kodlamaktan keyif alın ve PDF'lerinizi erişilebilir tutun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Docx'i PDF'e Dönüştür – Erişilebilir PDF'ler için Tam Kılavuz](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [Erişilebilir PDF Oluştur – Word'den PDF Erişilebilirliği](/words/english/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/)
+- [Docx'i PDF'e Dönüştür – Erişilebilir PDF'ler için Tam Kılavuz](/words/tr/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [Erişilebilir PDF Oluştur – Word'den PDF Erişilebilirliği](/words/tr/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/)

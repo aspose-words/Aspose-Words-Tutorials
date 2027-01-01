@@ -187,6 +187,6 @@ Dieses Tutorial hat Ihnen gezeigt, wie Sie ein **leeres Word‑Dokument** erstel
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Create word document programmatically – add content control and placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Create new Word document and insert content control in C#](/words/de/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Create word document programmatically – add content control and placeholder](/words/de/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [How to Add Content Control and Create Word Document with Aspose – Complete](/words/de/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

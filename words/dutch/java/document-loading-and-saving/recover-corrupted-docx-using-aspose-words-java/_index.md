@@ -178,6 +178,6 @@ Heb je vragen of een lastig bestand dat nog steeds niet opent? Laat een reactie 
 
 ## Wat moet je hierna leren?
 
-- [Corrupt docx herstellen – Complete gids om documenten te repareren en te verwerken](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Hoe HTML te laden en op te slaan als DOCX met Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Hoe DOCX naar PNG te converteren in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Corrupt docx herstellen – Complete gids om documenten te repareren en te verwerken](/words/nl/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Hoe HTML te laden en op te slaan als DOCX met Aspose.Words for Java](/words/nl/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Hoe DOCX naar PNG te converteren in Java – Aspose.Words](/words/nl/java/document-converting/converting-documents-images/)

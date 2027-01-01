@@ -259,6 +259,6 @@ lic.SetLicense("Aspose.Words.lic");
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Word दस्तावेज़ में पाई चार्ट कैसे बनाएं Aspose.Words के साथ](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [Aspose.Words के साथ पाई चार्ट Word दस्तावेज़ बनाएं](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [Java का उपयोग करके Word दस्तावेज़ में पाई चार्ट कैसे जोड़ें](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [Word दस्तावेज़ में पाई चार्ट कैसे बनाएं Aspose.Words के साथ](/words/hi/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [Aspose.Words के साथ पाई चार्ट Word दस्तावेज़ बनाएं](/words/hi/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [Java का उपयोग करके Word दस्तावेज़ में पाई चार्ट कैसे जोड़ें](/words/hi/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

@@ -291,5 +291,5 @@ Essas extensões permitem construir pipelines de documentos totalmente automatiz
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Group Shape em Documento Word Usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Criar markdown a partir do Word – Guia completo em C#](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [Criar Group Shape em Documento Word Usando Aspose.Words para .NET](/words/pt/net/working-with-shapes/add-group-shape/)
+- [Criar markdown a partir do Word – Guia completo em C#](/words/pt/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

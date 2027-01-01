@@ -244,6 +244,6 @@ Menjalankan program memperlihatkan cara **load file from directory**, **set docu
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [memulihkan docx yang rusak dengan Aspose.Words – mengatur mode pemulihan dan load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [Cara Memuat Dokumen RTF dengan Mengonfigurasi RTF Load Options di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Menguasai Markdown Load Options dengan Aspose.Words untuk Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [memulihkan docx yang rusak dengan Aspose.Words – mengatur mode pemulihan dan load options](/words/id/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Cara Memuat Dokumen RTF dengan Mengonfigurasi RTF Load Options di Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Menguasai Markdown Load Options dengan Aspose.Words untuk Java](/words/id/java/document-operations/master-markdown-load-options-aspose-words-java/)

@@ -240,6 +240,6 @@ Experimentieren Sie mit verschiedenen Koordinaten, Größen und Steuerelementtyp
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Using OLE Objects and ActiveX Controls in Aspose.Words for Java](/words/de/java/using-document-elements/using-ole-objects-and-activex/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/de/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑Step Guide](/words/de/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

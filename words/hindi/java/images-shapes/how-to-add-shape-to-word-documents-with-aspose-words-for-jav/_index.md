@@ -218,6 +218,6 @@ Happy coding, and enjoy the flexibility that programmatic Word manipulation brin
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words का उपयोग करके Java में प्रोग्रामेटिकली Word दस्तावेज़ बनाएं, shape जोड़ें और छिपाएँ](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [Java का उपयोग करके Word दस्तावेज़ में shape को कैसे छिपाएँ](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Aspose.Words के साथ एक खाली .docx Word दस्तावेज़ बनाएं और छिपा हुआ आयताकार shape जोड़ें](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Aspose.Words का उपयोग करके Java में प्रोग्रामेटिकली Word दस्तावेज़ बनाएं, shape जोड़ें और छिपाएँ](/words/hi/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Java का उपयोग करके Word दस्तावेज़ में shape को कैसे छिपाएँ](/words/hi/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Aspose.Words के साथ एक खाली .docx Word दस्तावेज़ बनाएं और छिपा हुआ आयताकार shape जोड़ें](/words/hi/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)

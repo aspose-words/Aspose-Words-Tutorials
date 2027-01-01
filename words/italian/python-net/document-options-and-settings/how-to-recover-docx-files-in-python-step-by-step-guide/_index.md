@@ -247,6 +247,6 @@ Buona programmazione, e che i tuoi documenti rimangano integri!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Recupera DOCX corrotto – Apri e carica documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recupera DOCX corrotto & Converti Word in Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [recupera docx danneggiato con Aspose.Words – imposta modalità di recupero e opzioni di caricamento](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Recupera DOCX corrotto – Apri e carica documento Word](/words/it/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recupera DOCX corrotto & Converti Word in Markdown](/words/it/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [recupera docx danneggiato con Aspose.Words – imposta modalità di recupero e opzioni di caricamento](/words/it/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

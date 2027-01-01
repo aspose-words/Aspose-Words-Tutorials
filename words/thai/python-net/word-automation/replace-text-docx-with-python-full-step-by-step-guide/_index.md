@@ -224,6 +224,6 @@ for filename in os.listdir(folder):
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อเนื่องจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่นในโปรเจกต์ของคุณ.
 
-- [เอกสาร Word - ค้นหาและแทนที่ข้อความ](/words/english/net/find-and-replace-text/)
-- [ค้นหาและแทนที่ข้อความง่ายใน Word](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [เพิ่มประสิทธิภาพเอกสาร Word ด้วย Aspose.Words for Python: คู่มือครบถ้วนสำหรับการตั้งค่าความเข้ากันได้](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [เอกสาร Word - ค้นหาและแทนที่ข้อความ](/words/th/net/find-and-replace-text/)
+- [ค้นหาและแทนที่ข้อความง่ายใน Word](/words/th/net/find-and-replace-text/simple-find-replace/)
+- [เพิ่มประสิทธิภาพเอกสาร Word ด้วย Aspose.Words for Python: คู่มือครบถ้วนสำหรับการตั้งค่าความเข้ากันได้](/words/th/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

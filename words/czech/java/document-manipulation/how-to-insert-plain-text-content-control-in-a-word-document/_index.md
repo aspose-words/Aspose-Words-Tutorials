@@ -244,6 +244,6 @@ Neváhejte experimentovat s výše uvedenými variantami a začlenit tento vzor 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit ovládací prvek v C# pomocí Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Vytvořit nový dokument Word a vložit ovládací prvek v C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Přidat obsah pomocí Document Builder v Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/)
+- [Jak vytvořit ovládací prvek v C# pomocí Aspose.Words](/words/cs/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Vytvořit nový dokument Word a vložit ovládací prvek v C#](/words/cs/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Přidat obsah pomocí Document Builder v Aspose.Words pro .NET](/words/cs/net/add-content-using-document-builder/)

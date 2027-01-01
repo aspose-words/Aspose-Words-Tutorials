@@ -181,6 +181,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранить документ как pdf с помощью Aspose.Words для Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Создать доступный PDF из DOCX — Полное руководство](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Как конвертировать Word в PDF с использованием Aspose.Words для Java](/words/english/java/document-converting/using-document-converting/)
+- [Как сохранить документ как pdf с помощью Aspose.Words для Java](/words/ru/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Создать доступный PDF из DOCX — Полное руководство](/words/ru/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Как конвертировать Word в PDF с использованием Aspose.Words для Java](/words/ru/java/document-converting/using-document-converting/)

@@ -232,6 +232,6 @@ Got a twist you tried? Maybe you layered a picture behind the rectangle or added
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Hogyan hozzunk létre PDF dokumentumokat Aspose.Words for Java‑val | Dokumentumfeldolgozó API](/words/english/java/)
-- [Aspose.Words Java: Átfogó útmutató a Word dokumentum feldolgozásához](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hogyan hozzunk létre PDF dokumentumokat Aspose.Words for Java‑val | Dokumentumfeldolgozó API](/words/hu/java/)
+- [Aspose.Words Java: Átfogó útmutató a Word dokumentum feldolgozásához](/words/hu/java/document-operations/aspose-words-java-master-word-processing/)

@@ -234,6 +234,6 @@ GroupDocs.Translation सुरक्षा कारणों से मैक�
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [DOCX को फ़्रेंच में अनुवाद कैसे करें और दस्तावेज़ अनुवाद को स्वचालित करें](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [एक खाली Word दस्तावेज़ बनाएं और इसे फ़्रेंच में अनुवाद करें](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [C# में AI के साथ docx को फ़्रेंच में अनुवाद कैसे करें](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [DOCX को फ़्रेंच में अनुवाद कैसे करें और दस्तावेज़ अनुवाद को स्वचालित करें](/words/hi/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [एक खाली Word दस्तावेज़ बनाएं और इसे फ़्रेंच में अनुवाद करें](/words/hi/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [C# में AI के साथ docx को फ़्रेंच में अनुवाद कैसे करें](/words/hi/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

@@ -202,6 +202,6 @@ Har du frågor om hantering av tabeller, fotnoter eller anpassade typsnitt? Läm
 
 ## Relaterade handledningar
 
-- [Hur man exporterar Markdown med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown & spara som PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hur man exporterar Markdown med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown & spara som PDF](/words/sv/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Konvertera docx till markdown – Exportera matematiska ekvationer till LaTeX med Aspose.Words](/words/sv/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

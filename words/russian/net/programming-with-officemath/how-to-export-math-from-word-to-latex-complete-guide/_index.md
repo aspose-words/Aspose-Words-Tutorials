@@ -231,4 +231,4 @@ System.IO.File.WriteAllText(
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/ru/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

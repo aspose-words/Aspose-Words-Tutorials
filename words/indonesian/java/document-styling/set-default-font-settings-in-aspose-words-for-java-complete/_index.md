@@ -223,6 +223,6 @@ Ada pertanyaan atau skenario substitusi font yang rumit? Tinggalkan komentar di 
 
 ## Tutorial Terkait
 
-- [Atur Pengaturan Font Fallback](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Atur Pengaturan Font Fallback](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Atur Pengaturan Font Fallback](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Atur Pengaturan Font Fallback](/words/id/net/working-with-fonts/set-font-fallback-settings/)
+- [Atur Pengaturan Font Fallback](/words/id/net/working-with-fonts/set-font-fallback-settings/)
+- [Atur Pengaturan Font Fallback](/words/id/net/working-with-fonts/set-font-fallback-settings/)

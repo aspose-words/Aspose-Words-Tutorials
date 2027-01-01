@@ -207,6 +207,6 @@ if (cert.getNotAfter().before(new Date())) {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Διαχείριση Ψηφιακής Υπογραφής Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Πώς να Δημιουργήσετε Επεξεργάσιμα Εύρη σε Έγγραφα Μόνο για Ανάγνωση Χρησιμοποιώντας Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Πώς να Φορτώσετε Έγγραφα Word με Aspose.Words Java: Αναλυτικός Οδηγός](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Διαχείριση Ψηφιακής Υπογραφής Aspose Words Java](/words/el/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Πώς να Δημιουργήσετε Επεξεργάσιμα Εύρη σε Έγγραφα Μόνο για Ανάγνωση Χρησιμοποιώντας Aspose.Words for Java](/words/el/java/security-protection/editable-ranges-aspose-words-java/)
+- [Πώς να Φορτώσετε Έγγραφα Word με Aspose.Words Java: Αναλυτικός Οδηγός](/words/el/java/document-operations/aspose-words-java-master-word-processing/)

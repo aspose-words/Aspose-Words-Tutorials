@@ -296,5 +296,5 @@ Got a twist you’d like to share? Drop a comment below, and happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

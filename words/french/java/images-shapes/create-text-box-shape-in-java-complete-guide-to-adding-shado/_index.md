@@ -271,4 +271,4 @@ Nous venons de parcourir un exemple complet, de bout en bout, qui vous montre co
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Créer un document Word Java – Ajouter une forme rectangle avec effet d’ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Créer un document Word Java – Ajouter une forme rectangle avec effet d’ombre](/words/fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

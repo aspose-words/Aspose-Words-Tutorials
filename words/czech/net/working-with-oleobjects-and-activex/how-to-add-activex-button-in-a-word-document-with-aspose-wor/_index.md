@@ -211,6 +211,6 @@ Dále prozkoumejte související témata, jako je **insert ActiveX button** zpra
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními krok za krokem, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření dokumentu Word s hlavičkou a patičkou pomocí Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Vytvoření skupinového tvaru v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Vytvoření dokumentu Word s tabulkou pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Vytvoření dokumentu Word s hlavičkou a patičkou pomocí Aspose.Words](/words/cs/net/header-footer-formatting/create-header-footer/)
+- [Vytvoření skupinového tvaru v dokumentu Word pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/add-group-shape/)
+- [Vytvoření dokumentu Word s tabulkou pomocí Aspose.Words](/words/cs/net/add-content-using-document-builder/build-table/)

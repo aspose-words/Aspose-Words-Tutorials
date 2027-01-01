@@ -248,6 +248,6 @@ All operations completed successfully.
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方式。
 
-- [如何在 docx 文件中使用 Aspose.Words 替换占位符](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [如何在 C# 中进行邮件合并并将 DOCX 转换为 PDF – 完整 Aspose 指南](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [如何使用 Aspose.Words for Java 合并多个 DOCX 文件](/words/english/java/document-merging/using-document-merging/)
+- [如何在 docx 文件中使用 Aspose.Words 替换占位符](/words/zh/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [如何在 C# 中进行邮件合并并将 DOCX 转换为 PDF – 完整 Aspose 指南](/words/zh/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [如何使用 Aspose.Words for Java 合并多个 DOCX 文件](/words/zh/java/document-merging/using-document-merging/)

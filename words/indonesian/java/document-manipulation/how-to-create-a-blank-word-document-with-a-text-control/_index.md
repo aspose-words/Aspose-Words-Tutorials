@@ -194,6 +194,6 @@ Silakan bereksperimen dengan nilai placeholder dan tipe kontrol yang berbeda—p
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Buat Dokumen Word dengan Tabel Menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Buat Dokumen Word dengan Header dan Footer Menggunakan Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/id/net/add-content-using-document-builder/insert-paragraph/)
+- [Buat Dokumen Word dengan Tabel Menggunakan Aspose.Words](/words/id/net/add-content-using-document-builder/build-table/)
+- [Buat Dokumen Word dengan Header dan Footer Menggunakan Aspose.Words](/words/id/net/header-footer-formatting/create-header-footer/)

@@ -212,6 +212,6 @@ implementation 'com.aspose:aspose-words:24.9'
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تغيير تباعد الفقرة الآسيوية والمسافات البادئة في مستند Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [تغيير تباعد الفقرة الآسيوية والمسافات البادئة](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [تغيير تباعد الفقرة الآسيوية والمسافات البادئة](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [تغيير تباعد الفقرة الآسيوية والمسافات البادئة في مستند Word](/words/ar/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [تغيير تباعد الفقرة الآسيوية والمسافات البادئة](/words/ar/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [تغيير تباعد الفقرة الآسيوية والمسافات البادئة](/words/ar/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

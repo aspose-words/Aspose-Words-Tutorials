@@ -224,6 +224,6 @@ Sentiti libero di sperimentare con diversi tipi di tag, stili e tecniche di bind
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea nuovo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Crea documento Word con intestazione e piè di pagina usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Crea un documento Word con tabella usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Crea nuovo documento Word](/words/it/net/add-content-using-documentbuilder/create-new-document/)
+- [Crea documento Word con intestazione e piè di pagina usando Aspose.Words](/words/it/net/header-footer-formatting/create-header-footer/)
+- [Crea un documento Word con tabella usando Aspose.Words](/words/it/net/add-content-using-document-builder/build-table/)

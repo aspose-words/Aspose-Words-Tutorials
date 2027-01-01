@@ -209,6 +209,6 @@ public class FootnoteSeparatorDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Set Footnote And End Note Position](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Set Footnote And End Note Position](/words/th/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/th/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/th/java/document-loading-and-saving/using-load-options/)

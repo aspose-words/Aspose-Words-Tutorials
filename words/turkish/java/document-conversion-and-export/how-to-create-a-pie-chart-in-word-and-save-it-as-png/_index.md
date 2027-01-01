@@ -167,6 +167,6 @@ Aşağıdaki sınıfı projenize kopyalayın, dosya yollarını ayarlayın ve ç
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri içerir.
 
-- [Java için Aspose.Words kullanarak sütun grafiği nasıl oluşturulur](/words/english/java/document-conversion-and-export/using-charts/)
-- [.NET için Aspose.Words kullanarak Word Dağılım Grafiği Oluşturma](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [.NET için Aspose.Words kullanarak Word'e Sütun Grafiği Ekleme](/words/english/net/working-with-charts/insert-column-chart/)
+- [Java için Aspose.Words kullanarak sütun grafiği nasıl oluşturulur](/words/tr/java/document-conversion-and-export/using-charts/)
+- [.NET için Aspose.Words kullanarak Word Dağılım Grafiği Oluşturma](/words/tr/net/working-with-charts/insert-scatter-chart/)
+- [.NET için Aspose.Words kullanarak Word'e Sütun Grafiği Ekleme](/words/tr/net/working-with-charts/insert-column-chart/)

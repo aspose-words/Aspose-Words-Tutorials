@@ -256,6 +256,6 @@ Siéntete libre de experimentar—cambia `PdfCompliance.PDF_A_1B` por una versi�
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir archivo Word a PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-- [Crear PDF accesible desde Word – Guía completa](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Convertir archivo Word a PDF](/words/es/net/basic-conversions/docx-to-pdf/)
+- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/es/java/document-converting/using-document-converting/)
+- [Crear PDF accesible desde Word – Guía completa](/words/es/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

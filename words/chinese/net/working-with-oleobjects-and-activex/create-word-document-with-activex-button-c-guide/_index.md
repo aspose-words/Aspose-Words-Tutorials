@@ -247,6 +247,6 @@ class Program
 
 以下教程与本指南的技术紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Create Word Document with Aspose.Words for .NET](/words/zh/net/add-content-using-document-builder/insert-paragraph/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/zh/net/working-with-shapes/add-group-shape/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/zh/net/add-content-using-document-builder/insert-inline-image/)

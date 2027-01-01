@@ -178,6 +178,6 @@ Word 中的 *content control* 以 `StructuredDocumentTag`（SDT）表示。以�
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸技術。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 Word 文件中加入 content control（使用 Aspose.Words）](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [建立空白 Word 文件並插入純文字 control](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [如何使用 Java 儲存 DOCX 檔案 – 插入 Content Control 指南](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [在 Word 文件中加入 content control（使用 Aspose.Words）](/words/zh-hant/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [建立空白 Word 文件並插入純文字 control](/words/zh-hant/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [如何使用 Java 儲存 DOCX 檔案 – 插入 Content Control 指南](/words/zh-hant/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

@@ -161,6 +161,6 @@ Feliz codificação, e sinta‑se à vontade para compartilhar seus resultados o
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Inserir Gráfico de Colunas em um Documento Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Inserir Gráfico de Área em um Documento Word](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Inserir Gráfico de Dispersão em Documento Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Inserir Gráfico de Colunas em um Documento Word](/words/pt/net/programming-with-charts/insert-column-chart/)
+- [Inserir Gráfico de Área em um Documento Word](/words/pt/net/programming-with-charts/insert-area-chart/)
+- [Inserir Gráfico de Dispersão em Documento Word](/words/pt/net/programming-with-charts/insert-scatter-chart/)

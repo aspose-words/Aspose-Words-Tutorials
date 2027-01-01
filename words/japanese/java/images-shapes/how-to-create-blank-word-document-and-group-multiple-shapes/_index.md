@@ -149,5 +149,5 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作サンプルが含まれており、API の追加機能をマスターしたり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [空白の Word ドキュメントを作成し、C# で図形をグループ化する方法](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [Word で図形をグループ化し、文書に図形を追加する方法](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [空白の Word ドキュメントを作成し、C# で図形をグループ化する方法](/words/ja/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [Word で図形をグループ化し、文書に図形を追加する方法](/words/ja/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

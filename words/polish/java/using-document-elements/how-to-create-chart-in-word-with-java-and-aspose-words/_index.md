@@ -197,6 +197,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć wykres kolumnowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Utwórz pusty dokument Word przy użyciu Aspose.Words – przewodnik krok po kroku](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-- [Utwórz dokument Word w Javie – dodaj kształt prostokąta z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak utworzyć wykres kolumnowy przy użyciu Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [Utwórz pusty dokument Word przy użyciu Aspose.Words – przewodnik krok po kroku](/words/pl/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Utwórz dokument Word w Javie – dodaj kształt prostokąta z efektem cienia](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

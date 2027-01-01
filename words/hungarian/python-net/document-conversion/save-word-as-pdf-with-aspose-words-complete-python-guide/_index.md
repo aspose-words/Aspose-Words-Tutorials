@@ -220,6 +220,6 @@ Készen állsz a dokumentumcsővezeték automatizálására? Szerezd be a licenc
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-- [Word mentése PDF‑ként az Aspose.Words segítségével – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Hogyan exportáljunk LaTeX‑et Word‑ból: DOCX konvertálása Markdown‑ra és mentése PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)
+- [Word mentése PDF‑ként az Aspose.Words segítségével – Teljes C# útmutató](/words/hu/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Hogyan exportáljunk LaTeX‑et Word‑ból: DOCX konvertálása Markdown‑ra és mentése PDF‑ként](/words/hu/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

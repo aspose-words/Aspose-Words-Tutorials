@@ -167,9 +167,9 @@ myDoc.Save("OrderForm.docx");
 
 Teraz, gdy wiesz **jak wstawiać kontrolki** i **dodawać placeholder do tagu**, możesz zgłębiać:
 
-* Utwórz nowy dokument Word i wstaw kontrolkę treści w C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-* Utwórz dokument Word programowo – dodaj kontrolkę treści i placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-* Jak dodać kontrolkę treści i utworzyć dokument Word z Aspose – kompletny](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+* Utwórz nowy dokument Word i wstaw kontrolkę treści w C#](/words/pl/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+* Utwórz dokument Word programowo – dodaj kontrolkę treści i placeholder](/words/pl/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+* Jak dodać kontrolkę treści i utworzyć dokument Word z Aspose – kompletny](/words/pl/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
 
 ---
 
@@ -183,6 +183,6 @@ Ten samouczek przeprowadził Cię przez proces tworzenia **pustego dokumentu Wor
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy dokument Word i wstaw kontrolkę treści w C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Utwórz dokument Word programowo – dodaj kontrolkę treści i placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [Jak dodać kontrolkę treści i utworzyć dokument Word z Aspose – kompletny](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Utwórz nowy dokument Word i wstaw kontrolkę treści w C#](/words/pl/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Utwórz dokument Word programowo – dodaj kontrolkę treści i placeholder](/words/pl/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Jak dodać kontrolkę treści i utworzyć dokument Word z Aspose – kompletny](/words/pl/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

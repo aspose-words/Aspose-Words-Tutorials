@@ -260,6 +260,6 @@ N'hésitez pas à expérimenter avec le code, à adapter les titres, et à inté
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un document Word vierge et insérer un contrôle de contenu texte brut avec Aspose.Words pour .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [Comment insérer un contrôle de contenu texte brut dans un document Word à l'aide de l'API Aspose.Words pour .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
-- [Comment ajouter un contrôle de contenu et créer un document Word avec Aspose – Complet](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Créer un document Word vierge et insérer un contrôle de contenu texte brut avec Aspose.Words pour .NET (C#)](/words/fr/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
+- [Comment insérer un contrôle de contenu texte brut dans un document Word à l'aide de l'API Aspose.Words pour .NET (C#)](/words/fr/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
+- [Comment ajouter un contrôle de contenu et créer un document Word avec Aspose – Complet](/words/fr/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

@@ -271,4 +271,4 @@ N’hésitez pas à adapter le code à votre propre projet, et dites‑nous dans
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Créer une forme groupée dans un document Word en utilisant Aspose.Words pour .NET](/words/fr/net/working-with-shapes/add-group-shape/)

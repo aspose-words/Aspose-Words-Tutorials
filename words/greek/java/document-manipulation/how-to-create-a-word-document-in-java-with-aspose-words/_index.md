@@ -240,6 +240,6 @@ public class InsertSDTDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εγγράφου Word σε Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Βελτιστοποίηση μετατροπής εγγράφου σε κείμενο με Aspose.Words Java: Αποδοτικότητα και Απόδοση](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
-- [Εισαγωγή πεδίου κειμένου φόρμας σε έγγραφο Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Δημιουργία εγγράφου Word σε Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Βελτιστοποίηση μετατροπής εγγράφου σε κείμενο με Aspose.Words Java: Αποδοτικότητα και Απόδοση](/words/el/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
+- [Εισαγωγή πεδίου κειμένου φόρμας σε έγγραφο Word](/words/el/net/add-content-using-documentbuilder/insert-text-input-form-field/)

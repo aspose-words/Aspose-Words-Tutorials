@@ -199,6 +199,6 @@ Silakan ubah dimensi, warna, atau sumber data (mis., kueri basis data) dan saksi
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menyisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Menyisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Menyisipkan Diagram Bubble di Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Menyisipkan Diagram Kolom di Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-column-chart/)
+- [Menyisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-area-chart/)
+- [Menyisipkan Diagram Bubble di Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-bubble-chart/)

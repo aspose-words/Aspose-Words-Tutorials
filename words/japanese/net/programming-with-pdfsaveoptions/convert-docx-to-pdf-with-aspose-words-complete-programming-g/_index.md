@@ -200,6 +200,6 @@ PDF saved successfully to: YOUR_DIRECTORY/FloatingShapes.pdf
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for Java を使用した Word から PDF への変換方法](/words/english/java/document-converting/using-document-converting/)
-- [Aspose.Words で docx を pdf に保存 – 完全 C# ガイド](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Word から LaTeX をエクスポートする方法：DOCX を Markdown に変換し PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Aspose.Words for Java を使用した Word から PDF への変換方法](/words/ja/java/document-converting/using-document-converting/)
+- [Aspose.Words で docx を pdf に保存 – 完全 C# ガイド](/words/ja/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word から LaTeX をエクスポートする方法：DOCX を Markdown に変換し PDF として保存](/words/ja/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

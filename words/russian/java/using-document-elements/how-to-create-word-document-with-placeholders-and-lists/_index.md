@@ -223,6 +223,6 @@ namespace WordSdtDemo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать документ Word с помощью Aspose.Words для .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Создать документ Word с заголовком и нижним колонтитулом с помощью Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Создать стилизованную таблицу в документе Word с использованием Aspose.Words для .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Создать документ Word с помощью Aspose.Words для .NET](/words/ru/net/add-content-using-document-builder/insert-paragraph/)
+- [Создать документ Word с заголовком и нижним колонтитулом с помощью Aspose.Words](/words/ru/net/header-footer-formatting/create-header-footer/)
+- [Создать стилизованную таблицу в документе Word с использованием Aspose.Words для .NET](/words/ru/net/working-with-table-styles-and-formatting/create-table-style/)

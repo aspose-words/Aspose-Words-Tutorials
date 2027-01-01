@@ -206,6 +206,6 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้เกี่ยวกับหัวข้อที่ใกล้เคียงและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [กู้คืน DOCX ที่เสียหาย – เปิดและโหลดเอกสาร Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [กู้คืน DOCX ที่เสียหาย & แปลง Word เป็น Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [วิธีกู้คืน docx – คู่มือ C# สำหรับไฟล์ Word ที่เสียหาย](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [กู้คืน DOCX ที่เสียหาย – เปิดและโหลดเอกสาร Word](/words/th/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [กู้คืน DOCX ที่เสียหาย & แปลง Word เป็น Markdown](/words/th/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [วิธีกู้คืน docx – คู่มือ C# สำหรับไฟล์ Word ที่เสียหาย](/words/th/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)

@@ -214,6 +214,6 @@ Verification – name found: True
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都包含完整的代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Word 文档 - 查找并替换文本](/words/english/net/find-and-replace-text/)
-- [生成 Word 文档](/words/english/java/word-processing/generate-word-document/)
-- [恢复损坏的 DOCX – 打开并加载 Word 文档](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word 文档 - 查找并替换文本](/words/zh/net/find-and-replace-text/)
+- [生成 Word 文档](/words/zh/java/word-processing/generate-word-document/)
+- [恢复损坏的 DOCX – 打开并加载 Word 文档](/words/zh/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

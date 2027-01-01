@@ -193,6 +193,6 @@ Fühlen Sie sich frei, mit verschiedenen Datensätzen, Winkeln und Diagramm‑St
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
-- [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/english/java/document-converting/using-document-converting/)
+- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/de/java/document-conversion-and-export/using-charts/)
+- [Wie man Formularfelder erstellt und Inhalte mit DocumentBuilder in Aspose.Words für Java hinzufügt](/words/de/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Wie man Word mit Aspose.Words für Java in PDF konvertiert](/words/de/java/document-converting/using-document-converting/)

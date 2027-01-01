@@ -246,5 +246,5 @@ Issues found: 3 (processed in 1.42s)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณเอง
 
-- [วิธีบูรณาการ AI กับ Aspose.Words สำหรับ Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [วิธีโหลด HTML และบันทึกเป็น DOCX ด้วย Aspose.Words สำหรับ Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [วิธีบูรณาการ AI กับ Aspose.Words สำหรับ Java – AI & ML](/words/th/java/ai-machine-learning-integration/)
+- [วิธีโหลด HTML และบันทึกเป็น DOCX ด้วย Aspose.Words สำหรับ Java](/words/th/java/document-loading-and-saving/loading-and-saving-html-documents/)

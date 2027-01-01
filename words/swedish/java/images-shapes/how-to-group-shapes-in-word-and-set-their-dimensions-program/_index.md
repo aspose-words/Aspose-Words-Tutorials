@@ -214,5 +214,5 @@ Känn dig fri att experimentera med olika formtyper, storlekar och positioner—
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar ett tomt Word-dokument och grupperar former i Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Hur man grupperar former i Word med Java – komplett guide](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
+- [Hur man skapar ett tomt Word-dokument och grupperar former i Java](/words/sv/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- [Hur man grupperar former i Word med Java – komplett guide](/words/sv/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)

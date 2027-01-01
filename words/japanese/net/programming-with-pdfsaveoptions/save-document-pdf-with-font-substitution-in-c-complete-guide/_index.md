@@ -227,6 +227,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Embed Subset Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Embed Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/ja/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Embed Subset Fonts in PDF Document](/words/ja/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Embed Fonts in PDF Document](/words/ja/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

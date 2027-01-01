@@ -163,6 +163,6 @@ class Program
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή Γραφήματος Στήλης Σε Έγγραφο Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Εισαγωγή Γραφήματος Περιοχής Σε Έγγραφο Word](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Εισαγωγή Γραφήματος Διασποράς Σε Έγγραφο Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Εισαγωγή Γραφήματος Στήλης Σε Έγγραφο Word](/words/el/net/programming-with-charts/insert-column-chart/)
+- [Εισαγωγή Γραφήματος Περιοχής Σε Έγγραφο Word](/words/el/net/programming-with-charts/insert-area-chart/)
+- [Εισαγωγή Γραφήματος Διασποράς Σε Έγγραφο Word](/words/el/net/programming-with-charts/insert-scatter-chart/)

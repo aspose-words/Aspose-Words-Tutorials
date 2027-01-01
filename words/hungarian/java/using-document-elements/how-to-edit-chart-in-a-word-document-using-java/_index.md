@@ -268,6 +268,6 @@ Boldog kódolást, és nyugodtan kísérletezz más diagrambeállításokkal, ho
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [How to create column chart using Aspose.Words for Java](/words/hu/java/document-conversion-and-export/using-charts/)
+- [How to save document as pdf with Aspose.Words for Java](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Set Default Options For Data Labels In A Chart](/words/hu/net/programming-with-charts/default-options-for-data-labels/)

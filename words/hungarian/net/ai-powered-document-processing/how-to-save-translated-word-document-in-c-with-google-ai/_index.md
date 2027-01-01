@@ -274,6 +274,6 @@ Boldog kódolást, és élvezd a többnyelvű Word-feldolgozó megoldások épí
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess a saját projektjeidben.
 
-- [How to save Word document with SDT using Aspose.Words in C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [How to save Word document with SDT using Aspose.Words in C#](/words/hu/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/hu/net/working-with-headers-and-footers/insert-header-date/)
+- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/hu/net/working-with-watermark/add-text-watermark/)

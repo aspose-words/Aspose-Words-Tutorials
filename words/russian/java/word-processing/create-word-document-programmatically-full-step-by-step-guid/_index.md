@@ -267,6 +267,6 @@ Document saved successfully to: C:\YourPath\WordAutomationDemo\Output\SDT.docx
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Create New Word Document](/words/ru/net/add-content-using-documentbuilder/create-new-document/)
+- [Create a Word Document with Table Using Aspose.Words](/words/ru/net/add-content-using-document-builder/build-table/)
+- [Create a Word Document with Table of Contents in .NET](/words/ru/net/add-content-using-document-builder/insert-table-contents/)

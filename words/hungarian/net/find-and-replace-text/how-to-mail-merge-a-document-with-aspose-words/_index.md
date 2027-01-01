@@ -253,6 +253,6 @@ Nyugodtan igazítsd a példát a saját sablonjaidhoz, adatmodelleidhez és mapp
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden erőforrás teljes, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to replace placeholders in docx files with Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [How to Merge Multiple DOCX Files Using Aspose.Words for Java](/words/english/java/document-merging/using-document-merging/)
+- [How to replace placeholders in docx files with Aspose.Words](/words/hu/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide](/words/hu/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [How to Merge Multiple DOCX Files Using Aspose.Words for Java](/words/hu/java/document-merging/using-document-merging/)

@@ -199,4 +199,4 @@ Van egy nehéz Word fájl, amelyik gondot okoz? Hagyjon megjegyzést alább, és
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/hu/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

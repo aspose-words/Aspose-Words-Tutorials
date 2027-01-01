@@ -201,6 +201,6 @@ From here you can explore additional form controls (`Forms2OleControlType.CHECKB
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Jak tworzyć pola formularzy i dodawać zawartość przy użyciu DocumentBuilder w Aspose.Words dla Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Jak zapisać dokument jako PDF przy użyciu Aspose.Words dla Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Dodaj znak wodny do dokumentu przy użyciu Aspose.Words dla Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Jak tworzyć pola formularzy i dodawać zawartość przy użyciu DocumentBuilder w Aspose.Words dla Java](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Jak zapisać dokument jako PDF przy użyciu Aspose.Words dla Java](/words/pl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Dodaj znak wodny do dokumentu przy użyciu Aspose.Words dla Java](/words/pl/java/document-conversion-and-export/using-watermarks-to-documents/)

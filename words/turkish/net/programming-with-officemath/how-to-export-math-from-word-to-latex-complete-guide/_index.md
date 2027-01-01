@@ -249,4 +249,4 @@ Deneyin, seçenekleri ayarlayın ve kodun işi halletmesine izin verin. Mutlu ko
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak yakın konuları kapsar. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif yaklaşımları keşfedebilirsiniz.
 
-- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/tr/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

@@ -233,4 +233,4 @@ class Program
 
 以下教學涵蓋與本指南緊密相關的主題，進一步深化你對相關 API 功能的掌握，並探索在實際專案中可採用的其他實作方式。
 
-- [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Summarize word document in C# – step‑by‑step guide using AI](/words/zh-hant/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

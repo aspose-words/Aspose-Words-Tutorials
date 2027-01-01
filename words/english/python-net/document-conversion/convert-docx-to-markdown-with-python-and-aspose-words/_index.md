@@ -254,6 +254,6 @@ Happy coding, and enjoy turning your Word files into clean, share‑ready markdo
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Save docx as markdown – Complete Guide to Convert Word to Markdown](/words/english/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
-- [How to save Word as PDF and convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-- [How to save Word as Markdown with LaTeX equations using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+- [Save docx as markdown – Complete Guide to Convert Word to Markdown](/words/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
+- [How to save Word as PDF and convert DOCX to Markdown](/words/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [How to save Word as Markdown with LaTeX equations using Aspose.Words for Python](/words/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)

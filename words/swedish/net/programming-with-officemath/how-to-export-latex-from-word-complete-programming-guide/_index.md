@@ -214,4 +214,4 @@ Har du frågor om kantfall, som hantering av nästlade ekvationer eller egna mak
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara dokument som Txt – Exportera Word‑math till LaTeX i C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Spara dokument som Txt – Exportera Word‑math till LaTeX i C#](/words/sv/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

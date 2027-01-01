@@ -228,6 +228,6 @@ Chúng tôi đã chỉ cho bạn cách **tạo tập tin tuân thủ PDF/UA‑1*
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo PDF Có Khả Năng Truy Cập từ Word – Chuyển Đổi sang PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Tạo PDF Có Khả Năng Truy Cập từ DOCX – Hướng Dẫn Toàn Diện](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Cách Chuyển Đổi Word sang PDF Sử Dụng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
+- [Tạo PDF Có Khả Năng Truy Cập từ Word – Chuyển Đổi sang PDF/UA](/words/vi/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Tạo PDF Có Khả Năng Truy Cập từ DOCX – Hướng Dẫn Toàn Diện](/words/vi/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Cách Chuyển Đổi Word sang PDF Sử Dụng Aspose.Words cho Java](/words/vi/java/document-converting/using-document-converting/)

@@ -238,6 +238,6 @@ public class PieChartDemo {
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/id/java/document-conversion-and-export/using-charts/)
+- [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/id/java/document-operations/aspose-words-java-master-word-processing/)
+- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)

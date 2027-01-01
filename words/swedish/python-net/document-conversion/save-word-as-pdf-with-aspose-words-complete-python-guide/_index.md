@@ -218,6 +218,6 @@ Klar att automatisera din dokumentpipeline? Skaffa din licens, starta skriptet o
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-- [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown och spara som PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/sv/java/document-converting/using-document-converting/)
+- [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/sv/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Hur man exporterar LaTeX från Word: Konvertera DOCX till Markdown och spara som PDF](/words/sv/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

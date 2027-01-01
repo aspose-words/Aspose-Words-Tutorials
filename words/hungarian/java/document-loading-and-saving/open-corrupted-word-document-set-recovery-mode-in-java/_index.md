@@ -178,6 +178,6 @@ Mi a következő? Próbálja meg a helyreállítási módot `RECOVER_WITHOUT_WAR
 
 ## Kapcsolódó oktatóanyagok
 
-- [Aspose.Words Java: Átfogó útmutató a Word-dokumentumok feldolgozásához](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Hogyan konvertáljunk Word-et PDF-be az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-- [Hogyan hasonlítsunk össze két Word-fájlt az Aspose.Words for Java segítségével](/words/english/java/document-manipulation/comparing-documents/)
+- [Aspose.Words Java: Átfogó útmutató a Word-dokumentumok feldolgozásához](/words/hu/java/document-operations/aspose-words-java-master-word-processing/)
+- [Hogyan konvertáljunk Word-et PDF-be az Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)
+- [Hogyan hasonlítsunk össze két Word-fájlt az Aspose.Words for Java segítségével](/words/hu/java/document-manipulation/comparing-documents/)

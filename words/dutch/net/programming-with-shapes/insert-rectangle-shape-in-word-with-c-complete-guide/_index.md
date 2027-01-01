@@ -213,4 +213,4 @@ Voel je vrij om te experimenteren met verschillende afmetingen, kleuren en zicht
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/nl/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

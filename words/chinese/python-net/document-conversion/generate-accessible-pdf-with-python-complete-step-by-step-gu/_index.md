@@ -268,6 +268,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Advanced PDF Manipulation with Aspose.Words for Python&#58; A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/zh/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Advanced PDF Manipulation with Aspose.Words for Python&#58; A Comprehensive Guide](/words/zh/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python Pdf Manipulation](/words/zh/python-net/document-operations/aspose-words-python-pdf-manipulation/)

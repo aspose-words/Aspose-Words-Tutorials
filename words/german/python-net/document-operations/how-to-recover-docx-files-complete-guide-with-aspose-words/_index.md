@@ -204,6 +204,6 @@ Haben Sie ein Szenario, das hier nicht abgedeckt ist? Hinterlassen Sie einen Kom
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Beschädigtes DOCX wiederherstellen – Word‑Dokument öffnen & laden](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Beschädigtes DOCX wiederherstellen & Word in Markdown konvertieren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Wie man DOCX wiederherstellt – Wiederherstellungsmodus festlegen & beschädigte Word‑Dateien öffnen](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Beschädigtes DOCX wiederherstellen – Word‑Dokument öffnen & laden](/words/de/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Beschädigtes DOCX wiederherstellen & Word in Markdown konvertieren](/words/de/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Wie man DOCX wiederherstellt – Wiederherstellungsmodus festlegen & beschädigte Word‑Dateien öffnen](/words/de/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

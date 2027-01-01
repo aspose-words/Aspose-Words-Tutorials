@@ -200,6 +200,6 @@ Van kérdésed a széljegyekkel kapcsolatban, vagy segítségre van szükséged 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre PDF dokumentumokat az Aspose.Words for Java‑val | Document Processing API](/words/english/java/)
-- [Hogyan mentsünk dokumentumot PDF‑ként az Aspose.Words for Java‑val](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java‑val](/words/english/java/document-converting/using-document-converting/)
+- [Hogyan hozzunk létre PDF dokumentumokat az Aspose.Words for Java‑val | Document Processing API](/words/hu/java/)
+- [Hogyan mentsünk dokumentumot PDF‑ként az Aspose.Words for Java‑val](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java‑val](/words/hu/java/document-converting/using-document-converting/)

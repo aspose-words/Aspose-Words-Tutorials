@@ -190,5 +190,5 @@ A continuación, considere explorar temas relacionados como **convertir el docum
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [cómo recuperar docx – establecer modo de recuperación y abrir archivos Word dañados](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
-- [recuperar docx dañado con Aspose.Words – establecer modo de recuperación y opciones de carga](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [cómo recuperar docx – establecer modo de recuperación y abrir archivos Word dañados](/words/es/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [recuperar docx dañado con Aspose.Words – establecer modo de recuperación y opciones de carga](/words/es/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

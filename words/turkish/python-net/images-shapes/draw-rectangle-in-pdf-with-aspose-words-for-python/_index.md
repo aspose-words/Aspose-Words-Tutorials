@@ -198,6 +198,6 @@ Parametrelerle deney yapmaktan çekinmeyin; böylece marka ya da tasarım yöner
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-- [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/tr/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Optimize Pdf Loading Python Aspose Words Skip Images](/words/tr/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Aspose Words Python Pdf Manipulation](/words/tr/python-net/document-operations/aspose-words-python-pdf-manipulation/)

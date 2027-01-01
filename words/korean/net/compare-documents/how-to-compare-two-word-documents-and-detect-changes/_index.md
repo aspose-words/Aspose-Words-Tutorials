@@ -232,6 +232,6 @@ Comparison complete. Result saved to: C:\Docs\ComparisonResult.docx
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Compare Options In Word Document](/words/english/net/compare-documents/compare-options/)
-- [Compare For Equal In Word Document](/words/english/net/compare-documents/compare-for-equal/)
-- [How to Load Word Documents Using Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
+- [Compare Options In Word Document](/words/ko/net/compare-documents/compare-options/)
+- [Compare For Equal In Word Document](/words/ko/net/compare-documents/compare-for-equal/)
+- [How to Load Word Documents Using Aspose.Words LoadOptions](/words/ko/net/programming-with-loadoptions/)

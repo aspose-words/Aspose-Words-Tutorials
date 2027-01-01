@@ -268,5 +268,5 @@ Wypróbuj skrypt, dopasuj go do własnych pipeline’ów i ciesz się możliwoś
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera pełne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Save Document as TXT – Quick Guide to Exporting Word Math](/words/pl/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/pl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

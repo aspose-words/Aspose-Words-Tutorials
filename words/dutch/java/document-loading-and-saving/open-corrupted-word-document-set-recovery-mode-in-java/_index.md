@@ -176,6 +176,6 @@ Wat is het volgende? Probeer de herstelmodus te wisselen naar `RECOVER_WITHOUT_W
 
 ## Gerelateerde Tutorials
 
-- [Aspose.Words Java: Uitgebreide Gids voor Word Documentverwerking](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Hoe Word naar PDF Converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
-- [Hoe Twee Word-bestanden Vergelijken met Aspose.Words voor Java](/words/english/java/document-manipulation/comparing-documents/)
+- [Aspose.Words Java: Uitgebreide Gids voor Word Documentverwerking](/words/nl/java/document-operations/aspose-words-java-master-word-processing/)
+- [Hoe Word naar PDF Converteren met Aspose.Words voor Java](/words/nl/java/document-converting/using-document-converting/)
+- [Hoe Twee Word-bestanden Vergelijken met Aspose.Words voor Java](/words/nl/java/document-manipulation/comparing-documents/)

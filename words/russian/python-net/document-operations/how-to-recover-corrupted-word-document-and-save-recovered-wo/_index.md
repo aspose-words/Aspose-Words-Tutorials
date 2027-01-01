@@ -246,5 +246,5 @@ for filename in os.listdir(source_folder):
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Восстановление повреждённого DOCX – открытие и загрузка документа Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Сохранение документов Word как PostScript в Python с использованием Aspose.Words: подробное руководство](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
+- [Восстановление повреждённого DOCX – открытие и загрузка документа Word](/words/ru/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Сохранение документов Word как PostScript в Python с использованием Aspose.Words: подробное руководство](/words/ru/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)

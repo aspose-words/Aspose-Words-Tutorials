@@ -229,6 +229,6 @@ Java와 Aspose.Words를 사용해 **PDF/UA‑1 준수 파일**을 만드는 전�
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하거나 보완하는 내용으로, 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Create Accessible PDF from DOCX – Complete Guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/ko/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Create Accessible PDF from DOCX – Complete Guide](/words/ko/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/ko/java/document-converting/using-document-converting/)

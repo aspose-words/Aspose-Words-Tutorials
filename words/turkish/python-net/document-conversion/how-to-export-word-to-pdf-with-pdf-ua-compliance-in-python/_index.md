@@ -152,5 +152,5 @@ Farklı kaydetme seçenekleriyle (örneğin fontları gömmek veya görselleri s
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Create Accessible PDF from Word with Python – Step‑by‑Step Guide](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/tr/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Create Accessible PDF from Word with Python – Step‑by‑Step Guide](/words/tr/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

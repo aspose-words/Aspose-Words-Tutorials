@@ -227,6 +227,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Einfügen von Inline‑Bild in Word‑Dokument mit Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Rechteckige Form in Word mit Java erstellen – Vollständiger Leitfaden](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Word‑Dokument mit Java erstellen – Rechteckige Form mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Einfügen von Inline‑Bild in Word‑Dokument mit Aspose.Words](/words/de/net/add-content-using-document-builder/insert-inline-image/)
+- [Rechteckige Form in Word mit Java erstellen – Vollständiger Leitfaden](/words/de/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Word‑Dokument mit Java erstellen – Rechteckige Form mit Schatteneffekt hinzufügen](/words/de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

@@ -191,6 +191,6 @@ Conversion complete. DOCX saved to: YOUR_DIRECTORY/MarkdownWithUnderline.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή docx σε markdown – Εξαγωγή μαθηματικών εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Μετατροπή DOCX σε Markdown με εξαγωγή μαθηματικών – Πλήρης οδηγός Java](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [Αποθήκευση docx ως markdown με Aspose.Words – Πλήρης οδηγός](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
+- [Μετατροπή docx σε markdown – Εξαγωγή μαθηματικών εξισώσεων σε LaTeX με Aspose.Words](/words/el/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Μετατροπή DOCX σε Markdown με εξαγωγή μαθηματικών – Πλήρης οδηγός Java](/words/el/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [Αποθήκευση docx ως markdown με Aspose.Words – Πλήρης οδηγός](/words/el/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)

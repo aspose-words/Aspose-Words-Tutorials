@@ -263,6 +263,6 @@ Từ đây, bạn có thể khám phá thêm—thêm front‑matter cho các sta
 
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xuất Markdown với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Chuyển docx sang markdown – Xuất công thức toán học sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [nhúng hình ảnh markdown – Hướng dẫn đầy đủ chuyển đổi tài liệu Word](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- [Cách xuất Markdown với Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Chuyển docx sang markdown – Xuất công thức toán học sang LaTeX với Aspose.Words](/words/vi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [nhúng hình ảnh markdown – Hướng dẫn đầy đủ chuyển đổi tài liệu Word](/words/vi/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)

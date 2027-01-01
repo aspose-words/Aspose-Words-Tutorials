@@ -244,5 +244,5 @@ Hãy thử nghiệm các chế độ khôi phục khác nhau, ghi lại chi ti�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/vi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/vi/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)

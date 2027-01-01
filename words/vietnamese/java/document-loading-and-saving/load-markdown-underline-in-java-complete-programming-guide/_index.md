@@ -202,5 +202,5 @@ Tiếp theo, khám phá các chủ đề liên quan như **bảo toàn định d
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thành thạo tùy chọn tải Markdown với Aspose.Words cho Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Thành thạo tùy chọn tải Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Thành thạo tùy chọn tải Markdown với Aspose.Words cho Java](/words/vi/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Thành thạo tùy chọn tải Markdown Aspose Words Java](/words/vi/java/document-operations/master-markdown-load-options-aspose-words-java/)

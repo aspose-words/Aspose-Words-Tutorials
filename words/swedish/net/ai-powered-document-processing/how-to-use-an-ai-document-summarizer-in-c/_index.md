@@ -317,5 +317,5 @@ Spara filen som `Program.cs`, placera en `
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa nytt Word-dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Skapa och formatera ett Word-dokument i Aspose.Words för .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [Skapa nytt Word-dokument](/words/sv/net/add-content-using-documentbuilder/create-new-document/)
+- [Skapa och formatera ett Word-dokument i Aspose.Words för .NET](/words/sv/net/document-styling/apply-paragraph-style/)

@@ -254,6 +254,6 @@ lic.SetLicense("Aspose.Words.lic");
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.Words 在 Word 文档中创建饼图](/words/english/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
-- [使用 Aspose.Words 创建饼图 Word 文档](/words/english/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
-- [如何使用 Java 向 Word 文档添加饼图](/words/english/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)
+- [如何使用 Aspose.Words 在 Word 文档中创建饼图](/words/zh/net/programming-with-charts/how-to-create-pie-chart-in-a-word-document-with-aspose-words/)
+- [使用 Aspose.Words 创建饼图 Word 文档](/words/zh/net/programming-with-charts/create-pie-chart-word-document-with-aspose-words/)
+- [如何使用 Java 向 Word 文档添加饼图](/words/zh/java/using-document-elements/how-to-add-a-pie-chart-to-a-word-document-using-java/)

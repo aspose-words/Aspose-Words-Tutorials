@@ -239,6 +239,6 @@ Nyugodtan kísérletezz színekkel, jelmagyarázatokkal és animációs hatások
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [hogyan illessz be kördiagramot Word-be – adatcímke százalék hozzáadása](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Hogyan robbants ki kördiagram szeletet Java-ban – Aspose.Words diagram oktató](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Kördiagram beillesztése Java-ban – Robbantás, forgatás és szeletek kiemelése](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [hogyan illessz be kördiagramot Word-be – adatcímke százalék hozzáadása](/words/hu/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Hogyan robbants ki kördiagram szeletet Java-ban – Aspose.Words diagram oktató](/words/hu/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Kördiagram beillesztése Java-ban – Robbantás, forgatás és szeletek kiemelése](/words/hu/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

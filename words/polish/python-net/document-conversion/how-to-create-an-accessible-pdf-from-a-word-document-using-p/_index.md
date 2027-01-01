@@ -204,6 +204,6 @@ Następnie, zapoznaj się z powiązanymi tematami, takimi jak **extracting text 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz dostępny PDF z DOCX – Kompletny przewodnik Aspose](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [Utwórz dostępny PDF z DOCX – Kompletny przewodnik](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Utwórz dostępny PDF – Przewodnik krok po kroku dla zgodności PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Utwórz dostępny PDF z DOCX – Kompletny przewodnik Aspose](/words/pl/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [Utwórz dostępny PDF z DOCX – Kompletny przewodnik](/words/pl/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Utwórz dostępny PDF – Przewodnik krok po kroku dla zgodności PDF/UA](/words/pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

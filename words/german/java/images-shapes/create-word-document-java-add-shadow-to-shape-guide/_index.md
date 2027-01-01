@@ -190,6 +190,6 @@ Wenn Sie Fragen zu Lizenzen, Performance‑Tipps für große Dokumente haben ode
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word-Dokument mit Java – Rechteck‑Shape mit Schatteneffekt hinzufügen](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Umfassender Leitfaden zur Word‑Dokumentenverarbeitung](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Änderungen in Word‑Dokumenten mit Aspose.Words Java nachverfolgen: Vollständiger Leitfaden zu Dokumentenrevisionen](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Word-Dokument mit Java – Rechteck‑Shape mit Schatteneffekt hinzufügen](/words/de/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Umfassender Leitfaden zur Word‑Dokumentenverarbeitung](/words/de/java/document-operations/aspose-words-java-master-word-processing/)
+- [Änderungen in Word‑Dokumenten mit Aspose.Words Java nachverfolgen: Vollständiger Leitfaden zu Dokumentenrevisionen](/words/de/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

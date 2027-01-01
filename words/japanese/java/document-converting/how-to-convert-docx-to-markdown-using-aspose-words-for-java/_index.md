@@ -205,6 +205,6 @@ A: ライブラリは CommonMark 0.29 に準拠しており、ほとんどの静
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [数式エクスポート付き DOCX から Markdown への変換 – 完全 Java ガイド](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [Aspose.Words for Java を使用した Word から Markdown への変換](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [docx を markdown に変換 – Aspose.Words で数式を LaTeX にエクスポート](/words/ja/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [数式エクスポート付き DOCX から Markdown への変換 – 完全 Java ガイド](/words/ja/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [Aspose.Words for Java を使用した Word から Markdown への変換](/words/ja/java/document-loading-and-saving/saving-documents-as-markdown/)

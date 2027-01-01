@@ -257,6 +257,6 @@ Feel free to experiment—swap colors, change shadow opacity, or stack multiple 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Word Belgesi Oluştur Java – Dikdörtgen Şekil Ekleyin ve Gölge Efekti](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [HTML'yi Yükleme ve Aspose.Words for Java Kullanarak DOCX Olarak Kaydetme](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Word Belgesi Oluştur Java – Dikdörtgen Şekil Ekleyin ve Gölge Efekti](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [HTML'yi Yükleme ve Aspose.Words for Java Kullanarak DOCX Olarak Kaydetme](/words/tr/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Aspose.Words for Java ile belgeyi pdf olarak kaydetme](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)

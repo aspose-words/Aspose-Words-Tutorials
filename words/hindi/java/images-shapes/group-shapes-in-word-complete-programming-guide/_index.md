@@ -223,6 +223,6 @@ public class GroupShapesDemo {
 
 यहाँ कुछ ट्यूटोरियल हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं और संबंधित विषयों को गहराई से कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का पता लगा सकते हैं।
 
-- [Aspose.Words for Java में दस्तावेज़ आकृतियों का उपयोग](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Word दस्तावेज़ Java – शैडो इफ़ेक्ट के साथ आयताकार आकृति जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह आकृति बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for Java में दस्तावेज़ आकृतियों का उपयोग](/words/hi/java/document-conversion-and-export/using-document-shapes/)
+- [Word दस्तावेज़ Java – शैडो इफ़ेक्ट के साथ आयताकार आकृति जोड़ें](/words/hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में समूह आकृति बनाएं](/words/hi/net/working-with-shapes/add-group-shape/)

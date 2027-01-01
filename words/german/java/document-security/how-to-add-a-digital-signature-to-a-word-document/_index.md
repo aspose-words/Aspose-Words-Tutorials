@@ -202,6 +202,6 @@ Viel Spaß beim Programmieren!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in dieser Anleitung gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Digitale Signatur in Word‑Dokument erkennen](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Digitale Signatur mit Aspose.Words für Java verifizieren](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Digitale Signatur in Word‑Dokument erkennen](/words/de/net/programming-with-fileformat/detect-document-signatures/)
+- [Digitale Signatur mit Aspose.Words für Java verifizieren](/words/de/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Aspose Words Java Digital Signature Management](/words/de/java/security-protection/aspose-words-java-digital-signature-management/)

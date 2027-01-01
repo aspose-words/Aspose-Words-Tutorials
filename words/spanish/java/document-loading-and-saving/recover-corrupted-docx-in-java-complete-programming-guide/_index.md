@@ -293,6 +293,6 @@ Pruébalo con algunos archivos del mundo real, experimenta con los tres modos de
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Recuperar docx corrupto – Guía completa para reparar y procesar documentos](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Cómo combinar varios archivos DOCX usando Aspose.Words para Java](/words/english/java/document-merging/using-document-merging/)
+- [Recuperar docx corrupto – Guía completa para reparar y procesar documentos](/words/es/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/es/java/document-converting/converting-documents-images/)
+- [Cómo combinar varios archivos DOCX usando Aspose.Words para Java](/words/es/java/document-merging/using-document-merging/)

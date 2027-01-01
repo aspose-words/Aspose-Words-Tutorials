@@ -227,6 +227,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringssätt i dina egna projekt.
 
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/sv/net/add-content-using-document-builder/insert-inline-image/)
+- [Create rectangle shape in Word with Java – Full Guide](/words/sv/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/sv/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

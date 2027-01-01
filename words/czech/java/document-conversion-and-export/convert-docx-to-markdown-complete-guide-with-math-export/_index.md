@@ -249,4 +249,4 @@ Vyzkoušejte to, upravte možnosti a nechte svůj dokumentační workflow běže
 
 ## Související tutoriály
 
-- [Převod docx na markdown – Export rovnic do LaTeX s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Převod docx na markdown – Export rovnic do LaTeX s Aspose.Words](/words/cs/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

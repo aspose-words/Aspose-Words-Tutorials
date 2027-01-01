@@ -223,6 +223,6 @@ Vyzkoušejte to, rozbijte kód a poté jej upravujte, dokud nebude odpovídat va
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-- [Jak uložit dokument jako PDF pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Vytvoření přístupného PDF z DOCX – Kompletní průvodce](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Jak převést Word do PDF pomocí Aspose.Words pro Java](/words/cs/java/document-converting/using-document-converting/)
+- [Jak uložit dokument jako PDF pomocí Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Vytvoření přístupného PDF z DOCX – Kompletní průvodce](/words/cs/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)

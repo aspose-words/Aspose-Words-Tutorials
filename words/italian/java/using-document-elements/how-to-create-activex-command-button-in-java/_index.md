@@ -222,6 +222,6 @@ Sentiti libero di sperimentare con dimensioni, didascalia e posizionamento per a
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Incorporare oggetti OLE e controlli ActiveX nei documenti Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Creare forma rettangolare in Word con Java – Guida completa](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Incorporare oggetti OLE e controlli ActiveX nei documenti Word](/words/it/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/it/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Creare forma rettangolare in Word con Java – Guida completa](/words/it/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

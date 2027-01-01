@@ -225,6 +225,6 @@ public class DocxToMarkdown {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [استخراج وحفظ صور Word – تحويل DOCX إلى Markdown باستخدام Aspose.Words for Java API](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
-- [تحويل DOCX إلى Markdown باستخدام Aspose.Words for Java – حفظ DOCX كـ Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-- [حفظ Word كـ Markdown – تصدير الجداول إلى HTML باستخدام Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
+- [استخراج وحفظ صور Word – تحويل DOCX إلى Markdown باستخدام Aspose.Words for Java API](/words/ar/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [تحويل DOCX إلى Markdown باستخدام Aspose.Words for Java – حفظ DOCX كـ Markdown](/words/ar/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [حفظ Word كـ Markdown – تصدير الجداول إلى HTML باستخدام Aspose.Words](/words/ar/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)

@@ -188,6 +188,6 @@ Happy coding, and may your documents always render with the fonts you intended!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Lettertypen gebruiken in Aspose.Words voor Java](/words/english/java/using-document-elements/using-fonts/)
-- [Font Substitution Warnings vastleggen in Java met Aspose.Words – Complete gids](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Hoe lettertypen detecteren in Aspose.Words – Waarschuwingen & instellingen afhandelen](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Lettertypen gebruiken in Aspose.Words voor Java](/words/nl/java/using-document-elements/using-fonts/)
+- [Font Substitution Warnings vastleggen in Java met Aspose.Words – Complete gids](/words/nl/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Hoe lettertypen detecteren in Aspose.Words – Waarschuwingen & instellingen afhandelen](/words/nl/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

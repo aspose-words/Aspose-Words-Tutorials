@@ -243,5 +243,5 @@ public class BatchMarkdownConverter {
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방법을 탐색하도록 돕습니다.
 
-- [Docx 파일을 Markdown으로 변환](/words/english/net/basic-conversions/docx-to-markdown/)
-- [docx를 markdown으로 변환 – Aspose.Words를 사용한 수식 LaTeX 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Docx 파일을 Markdown으로 변환](/words/ko/net/basic-conversions/docx-to-markdown/)
+- [docx를 markdown으로 변환 – Aspose.Words를 사용한 수식 LaTeX 내보내기](/words/ko/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

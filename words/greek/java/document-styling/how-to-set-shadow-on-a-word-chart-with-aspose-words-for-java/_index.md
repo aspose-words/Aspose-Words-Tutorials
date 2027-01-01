@@ -219,6 +219,6 @@ for (Shape shape : charts) {
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες λειτουργίες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε γράφημα στήλης χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Πώς να ορίσετε LoadOptions στο Aspose.Words για Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Πώς να δημιουργήσετε γράφημα στήλης χρησιμοποιώντας Aspose.Words για Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιάς](/words/el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Πώς να ορίσετε LoadOptions στο Aspose.Words για Java](/words/el/java/document-loading-and-saving/using-load-options/)

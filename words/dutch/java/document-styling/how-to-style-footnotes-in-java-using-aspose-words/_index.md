@@ -234,6 +234,6 @@ public class FootnoteStyler {
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een document opslaan als pdf met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Hoe celranden in tabellen wijzigen – Aspose.Words for Java](/words/english/java/document-conversion-and-export/formatting-tables-and-table-styles/)
-- [Hoe een watermerk toevoegen – Documentconversie en export met Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
+- [Hoe een document opslaan als pdf met Aspose.Words for Java](/words/nl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hoe celranden in tabellen wijzigen – Aspose.Words for Java](/words/nl/java/document-conversion-and-export/formatting-tables-and-table-styles/)
+- [Hoe een watermerk toevoegen – Documentconversie en export met Aspose.Words for Java](/words/nl/java/document-conversion-and-export/)

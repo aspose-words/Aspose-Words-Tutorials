@@ -190,6 +190,6 @@ Kodlamaktan keyif alın ve yorumlarda varyasyonlarınızı paylaşmaktan çekinm
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Create a blank Word document and add an ActiveX button (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [How to Insert ActiveX Button in Word – Set Button Caption](/words/tr/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [How to set button position in a Word document with Java](/words/tr/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Create a blank Word document and add an ActiveX button (Java)](/words/tr/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

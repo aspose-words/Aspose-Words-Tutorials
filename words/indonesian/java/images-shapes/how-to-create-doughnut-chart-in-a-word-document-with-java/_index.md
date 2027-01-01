@@ -202,6 +202,6 @@ Silakan bereksperimen dengan warna, ledakan irisan, dan legenda untuk menyesuaik
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Sisipkan Diagram Kolom dalam Dokumen Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Sisipkan Diagram Sebar dalam Dokumen Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/id/java/document-conversion-and-export/using-charts/)
+- [Sisipkan Diagram Kolom dalam Dokumen Word](/words/id/net/programming-with-charts/insert-column-chart/)
+- [Sisipkan Diagram Sebar dalam Dokumen Word](/words/id/net/programming-with-charts/insert-scatter-chart/)

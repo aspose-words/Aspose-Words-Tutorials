@@ -290,6 +290,6 @@ Als je `options.Model` wijzigt naar `SummarizationModel.Google`, zie je een soor
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Word Document - Find And Replace Text](/words/nl/net/find-and-replace-text/)
+- [Ranges Get Text In Word Document](/words/nl/net/programming-with-ranges/ranges-get-text/)
+- [Copy Bookmarked Text In Word Document](/words/nl/net/programming-with-bookmarks/copy-bookmarked-text/)

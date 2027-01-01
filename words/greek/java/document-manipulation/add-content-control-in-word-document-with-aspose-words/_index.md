@@ -220,6 +220,6 @@ Document saved to ContentControlExample.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσθήκη Περιεχομένου Χρησιμοποιώντας Document Builder στο Aspose.Words για .NET](/words/english/net/add-content-using-document-builder/)
-- [Εισαγωγή Ενσωματωμένης Εικόνας σε Έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Προσθήκη Περιεχομένου Χρησιμοποιώντας Document Builder στο Aspose.Words για .NET](/words/el/net/add-content-using-document-builder/)
+- [Εισαγωγή Ενσωματωμένης Εικόνας σε Έγγραφο Word χρησιμοποιώντας Aspose.Words](/words/el/net/add-content-using-document-builder/insert-inline-image/)
+- [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας Aspose.Words](/words/el/net/add-content-using-document-builder/build-table/)

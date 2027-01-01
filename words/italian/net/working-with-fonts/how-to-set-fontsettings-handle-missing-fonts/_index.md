@@ -199,4 +199,4 @@ Hai domande su casi limite, come la gestione di script da destra a sinistra o fo
 
 ## Cosa dovresti imparare dopo?
 
-- [Come rilevare i font in Aspose.Words – Gestire avvisi e impostazioni](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Come rilevare i font in Aspose.Words – Gestire avvisi e impostazioni](/words/it/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

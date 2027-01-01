@@ -246,5 +246,5 @@ for filename in os.listdir(source_folder):
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/hi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Save Word Documents as PostScript in Python Using Aspose.Words: A Comprehensive Guide](/words/hi/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)

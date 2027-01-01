@@ -244,6 +244,6 @@ Selanjutnya, jelajahi topik terkait seperti **sign PDF with a PFX certificate**,
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Sign Document](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/id/net/programming-with-digital-signatures/sign-document/)
+- [Sign Document](/words/id/net/programming-with-digital-signatures/sign-document/)
+- [Sign Document](/words/id/net/programming-with-digital-signatures/sign-document/)

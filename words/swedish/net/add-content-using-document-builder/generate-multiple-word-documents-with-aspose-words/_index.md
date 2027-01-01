@@ -238,6 +238,6 @@ Härifrån kan du utöka lösningen genom att lägga till bilder, tabeller eller
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till och sätt in innehåll i Word-dokument med Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Kombinera flera Word-filer med Aspose.Words för Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [Applicera radformatering i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [Lägg till och sätt in innehåll i Word-dokument med Aspose.Words](/words/sv/net/document-sections/append-section-content/)
+- [Kombinera flera Word-filer med Aspose.Words för Java](/words/sv/java/document-manipulation/cloning-and-combining-documents/)
+- [Applicera radformatering i Word-dokument med Aspose.Words för .NET](/words/sv/net/working-with-table-styles-and-formatting/apply-row-formatting/)

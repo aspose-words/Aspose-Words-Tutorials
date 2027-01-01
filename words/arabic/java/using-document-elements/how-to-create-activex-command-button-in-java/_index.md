@@ -221,6 +221,6 @@ public class ActiveXButtonDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [إدراج كائنات OLE وعناصر التحكم ActiveX في مستندات Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [إنشاء شكل مستطيل في Word باستخدام Java – دليل كامل](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [إدراج كائنات OLE وعناصر التحكم ActiveX في مستندات Word](/words/ar/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/ar/java/document-manipulation/adding-content-using-documentbuilder/)
+- [إنشاء شكل مستطيل في Word باستخدام Java – دليل كامل](/words/ar/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

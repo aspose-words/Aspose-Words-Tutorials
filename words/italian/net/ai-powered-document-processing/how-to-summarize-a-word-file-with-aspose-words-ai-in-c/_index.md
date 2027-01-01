@@ -317,6 +317,6 @@ Buon coding e goditi la potenza della sintesi documentale guidata dall'AI!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [How to check grammar and summarize Word document with Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- [Summarize Word Document with Aspose.Words AI – Full Guide](/words/it/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- [How to check grammar and summarize Word document with Aspose.Words AI](/words/it/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
+- [How to summarize Word document with OpenAI in C#](/words/it/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)

@@ -231,6 +231,6 @@ public class ShadowEffectDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Word दस्तावेज़ जावा बनाएं – शैडो इफ़ेक्ट के साथ आयत आकार जोड़ें](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java के साथ PDF दस्तावेज़ कैसे बनाएं | दस्तावेज़ प्रोसेसिंग API](/words/english/java/)
-- [Aspose.Words Java: Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Word दस्तावेज़ जावा बनाएं – शैडो इफ़ेक्ट के साथ आयत आकार जोड़ें](/words/hi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java के साथ PDF दस्तावेज़ कैसे बनाएं | दस्तावेज़ प्रोसेसिंग API](/words/hi/java/)
+- [Aspose.Words Java: Word दस्तावेज़ प्रोसेसिंग के लिए व्यापक गाइड](/words/hi/java/document-operations/aspose-words-java-master-word-processing/)

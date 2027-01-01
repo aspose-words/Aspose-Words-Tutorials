@@ -206,6 +206,6 @@ Sentiti libero di sperimentare con il codice, sostituire i dati di esempio e int
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Inserire un semplice grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Inserire un grafico a bolle in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/it/net/working-with-charts/insert-column-chart/)
+- [Inserire un semplice grafico a colonne in Word usando Aspose.Words per .NET](/words/it/net/working-with-charts/insert-simple-column-chart/)
+- [Inserire un grafico a bolle in Word usando Aspose.Words per .NET](/words/it/net/working-with-charts/insert-bubble-chart/)

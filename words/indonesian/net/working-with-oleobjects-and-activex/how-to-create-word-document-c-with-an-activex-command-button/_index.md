@@ -193,5 +193,5 @@ Mulailah bereksperimen: ganti caption, sesuaikan posisi, atau rangkaikan beberap
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menambahkan tombol ActiveX dalam dokumen Word dengan Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Buat Dokumen Word dengan Tombol ActiveX – Panduan C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Cara menambahkan tombol ActiveX dalam dokumen Word dengan Aspose.Words](/words/id/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [Buat Dokumen Word dengan Tombol ActiveX – Panduan C#](/words/id/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

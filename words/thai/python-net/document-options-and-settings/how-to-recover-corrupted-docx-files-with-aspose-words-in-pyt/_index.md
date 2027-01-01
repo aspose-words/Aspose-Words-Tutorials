@@ -236,6 +236,6 @@ API มีรูปแบบเดียวกันใน .NET, Java, และ
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ.
 
-- [กู้ไฟล์ DOCX ที่เสียหาย – เปิดและโหลดเอกสาร Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [กู้ไฟล์ DOCX ที่เสียหาย – คู่มือเต็มเพื่อเปิดใช้งานโหมดการกู้คืนและรับหน้า](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [กู้ไฟล์ docx ที่เสียหายด้วย Aspose.Words – ตั้งค่าโหมดการกู้คืนและตัวเลือกการโหลด](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [กู้ไฟล์ DOCX ที่เสียหาย – เปิดและโหลดเอกสาร Word](/words/th/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [กู้ไฟล์ DOCX ที่เสียหาย – คู่มือเต็มเพื่อเปิดใช้งานโหมดการกู้คืนและรับหน้า](/words/th/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [กู้ไฟล์ docx ที่เสียหายด้วย Aspose.Words – ตั้งค่าโหมดการกู้คืนและตัวเลือกการโหลด](/words/th/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

@@ -194,6 +194,6 @@ Zastosuj te kroki w swoich projektach, aby zapewnić, że każdy publikowany PDF
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Generowanie dostępnego PDF w Pythonie – Kompletny przewodnik krok po kroku](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-- [Jak wyeksportować Word do PDF i wygenerować dostępny PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-- [Tworzenie PDF z dokumentu Word w Pythonie – Przewodnik krok po kroku](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
+- [Generowanie dostępnego PDF w Pythonie – Kompletny przewodnik krok po kroku](/words/pl/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
+- [Jak wyeksportować Word do PDF i wygenerować dostępny PDF/UA](/words/pl/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
+- [Tworzenie PDF z dokumentu Word w Pythonie – Przewodnik krok po kroku](/words/pl/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)

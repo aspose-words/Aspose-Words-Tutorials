@@ -188,6 +188,6 @@ Nyugodtan kísérletezz különböző adatkészletekkel, stílusbeállításokka
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan illesszünk be kördiagramot egy Word dokumentumba Java használatával](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Hogyan mentsünk Word dokumentumot PDF-ként és hozzunk létre hozzáférhető PDF-et Java-ban](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [Hogyan készítsünk diagramot Word-ben Java és Aspose.Words segítségével](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [Hogyan illesszünk be kördiagramot egy Word dokumentumba Java használatával](/words/hu/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Hogyan mentsünk Word dokumentumot PDF-ként és hozzunk létre hozzáférhető PDF-et Java-ban](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [Hogyan készítsünk diagramot Word-ben Java és Aspose.Words segítségével](/words/hu/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

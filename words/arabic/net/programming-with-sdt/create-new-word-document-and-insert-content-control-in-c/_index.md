@@ -222,6 +222,6 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [إدراج حقل نموذج إدخال نص في مستند Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [إنشاء مستند Word جديد](/words/ar/net/add-content-using-documentbuilder/create-new-document/)
+- [إدراج حقل نموذج إدخال نص في مستند Word](/words/ar/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/add-content-using-documentbuilder/insert-paragraph/)

@@ -235,6 +235,6 @@ chart.setFirstSliceAngle(45);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word に円グラフを挿入する方法 – データラベルパーセンテージの追加](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Java で円グラフのスライスを分離する方法 – Aspose.Words チャートチュートリアル](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Java で円グラフを挿入 – 分離、回転、ハイライトスライス](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Word に円グラフを挿入する方法 – データラベルパーセンテージの追加](/words/ja/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Java で円グラフのスライスを分離する方法 – Aspose.Words チャートチュートリアル](/words/ja/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Java で円グラフを挿入 – 分離、回転、ハイライトスライス](/words/ja/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

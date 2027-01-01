@@ -173,6 +173,6 @@ Ha bármelyik fájl nem nyílik meg, futtassa újra a szkriptet a következő be
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan állítsuk helyre a sérült docx fájlokat az Aspose.Words for Python használatával](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
-- [Hogyan konvertáljunk DOCX‑et PDF‑be Pythonban az Aspose.Words segítségével](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [Hogyan mentsünk Word‑et PDF‑ként és konvertáljunk DOCX‑et Markdownra](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Hogyan állítsuk helyre a sérült docx fájlokat az Aspose.Words for Python használatával](/words/hu/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
+- [Hogyan konvertáljunk DOCX‑et PDF‑be Pythonban az Aspose.Words segítségével](/words/hu/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Hogyan mentsünk Word‑et PDF‑ként és konvertáljunk DOCX‑et Markdownra](/words/hu/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

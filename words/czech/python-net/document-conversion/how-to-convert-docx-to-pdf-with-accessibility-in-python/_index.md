@@ -196,5 +196,5 @@ Pro další kroky zvažte:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením krok za krokem, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod docx na pdf – Kompletní průvodce pro přístupná PDF](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [Vytvoření přístupného PDF – Převod Wordu na PDF s přístupností](/words/english/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/)
+- [Převod docx na pdf – Kompletní průvodce pro přístupná PDF](/words/cs/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [Vytvoření přístupného PDF – Převod Wordu na PDF s přístupností](/words/cs/net/basic-conversions/create-accessible-pdf-convert-word-to-pdf-accessibility/)

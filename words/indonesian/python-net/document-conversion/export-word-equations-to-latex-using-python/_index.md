@@ -172,6 +172,6 @@ Silakan bereksperimen dengan kode, menyesuaikan jalur, atau mengintegrasikan log
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [simpan docx sebagai txt – Ekspor Word Math ke LaTeX dengan Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [Konversi docx ke txt dan ekspor persamaan Word ke LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [Simpan Dokumen sebagai TXT – Ekspor Word Math ke LaTeX dengan Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [simpan docx sebagai txt – Ekspor Word Math ke LaTeX dengan Python](/words/id/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [Konversi docx ke txt dan ekspor persamaan Word ke LaTeX](/words/id/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [Simpan Dokumen sebagai TXT – Ekspor Word Math ke LaTeX dengan Aspose.Words](/words/id/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

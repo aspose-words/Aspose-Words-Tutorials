@@ -265,6 +265,6 @@ public class DocxBuilderDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Save docx as pdf with Java – Complete Step‑by‑Step Guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
-- [Save docx as markdown in Java – Complete Step‑by‑Step Guide](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/ar/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Save docx as pdf with Java – Complete Step‑by‑Step Guide](/words/ar/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
+- [Save docx as markdown in Java – Complete Step‑by‑Step Guide](/words/ar/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)

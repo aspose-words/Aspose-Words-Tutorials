@@ -252,6 +252,6 @@ Cada uma dessas ideias se baseia nos conceitos centrais abordados neste **tutori
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Carregar com Codificação em Documento Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Carregar Documento Criptografado em Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Recuperar DOCX Corrompido – Abrir & Carregar Documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Carregar com Codificação em Documento Word](/words/pt/net/programming-with-loadoptions/load-with-encoding/)
+- [Carregar Documento Criptografado em Word](/words/pt/net/programming-with-loadoptions/load-encrypted-document/)
+- [Recuperar DOCX Corrompido – Abrir & Carregar Documento Word](/words/pt/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

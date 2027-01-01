@@ -178,6 +178,6 @@ Sorularınız mı var ya da hâlâ açılamayan zor bir dosyanız mı var? Aşa�
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Bozuk docx dosyasını kurtarma – Belgeleri Düzeltme ve İşleme için Tam Kılavuz](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [HTML'yi Yükleme ve Aspose.Words for Java ile DOCX Olarak Kaydetme](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Java'da DOCX'i PNG'ye Dönüştürme – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Bozuk docx dosyasını kurtarma – Belgeleri Düzeltme ve İşleme için Tam Kılavuz](/words/tr/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [HTML'yi Yükleme ve Aspose.Words for Java ile DOCX Olarak Kaydetme](/words/tr/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Java'da DOCX'i PNG'ye Dönüştürme – Aspose.Words](/words/tr/java/document-converting/converting-documents-images/)

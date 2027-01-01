@@ -241,6 +241,6 @@ Both signatures created successfully.
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [签署 Word 文档](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [签署文档](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [签署文档](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [签署 Word 文档](/words/zh/net/programming-with-digital-signatures/sign-document/)
+- [签署文档](/words/zh/net/programming-with-digital-signatures/sign-document/)
+- [签署文档](/words/zh/net/programming-with-digital-signatures/sign-document/)

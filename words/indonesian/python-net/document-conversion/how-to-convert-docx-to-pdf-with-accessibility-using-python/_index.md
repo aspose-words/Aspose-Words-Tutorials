@@ -168,6 +168,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [simpan docx sebagai pdf dengan Python – convert docx to pdf dan mengekspor bentuk](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [Konversi docx ke pdf – Panduan Lengkap untuk PDF yang Dapat Diakses](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [Konversi DOCX ke PDF – Menghasilkan PDF yang Dapat Diakses (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [simpan docx sebagai pdf dengan Python – convert docx to pdf dan mengekspor bentuk](/words/id/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [Konversi docx ke pdf – Panduan Lengkap untuk PDF yang Dapat Diakses](/words/id/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [Konversi DOCX ke PDF – Menghasilkan PDF yang Dapat Diakses (PDF/UA)](/words/id/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

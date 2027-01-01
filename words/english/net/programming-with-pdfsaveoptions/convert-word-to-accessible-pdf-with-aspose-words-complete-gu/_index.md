@@ -250,4 +250,4 @@ void AddCustomNoteTag(Document doc, string noteText)
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert Word Document To PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
+- [Convert Word Document To PDF 1.7](/words/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)

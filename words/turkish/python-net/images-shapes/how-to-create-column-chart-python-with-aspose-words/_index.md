@@ -175,6 +175,6 @@ Sonra, **Aspose.Words chart** API'sini keşfederek lejandlar, eksen başlıklar�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for Java kullanarak sütun grafik nasıl oluşturulur](/words/english/java/document-conversion-and-export/using-charts/)
-- [.NET için Aspose.Words kullanarak Word'e Sütun Grafik Ekleme](/words/english/net/working-with-charts/insert-column-chart/)
-- [.NET için Aspose.Words kullanarak Word'e Basit Sütun Grafik Ekleme](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [Aspose.Words for Java kullanarak sütun grafik nasıl oluşturulur](/words/tr/java/document-conversion-and-export/using-charts/)
+- [.NET için Aspose.Words kullanarak Word'e Sütun Grafik Ekleme](/words/tr/net/working-with-charts/insert-column-chart/)
+- [.NET için Aspose.Words kullanarak Word'e Basit Sütun Grafik Ekleme](/words/tr/net/working-with-charts/insert-simple-column-chart/)

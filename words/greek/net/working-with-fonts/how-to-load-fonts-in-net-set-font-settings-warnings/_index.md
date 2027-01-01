@@ -244,5 +244,5 @@ Loaded font sources:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ορισμός Φακέλων Γραμματοσειρών Συστήματος Και Προσαρμοσμένου Φακέλου](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [Πώς να Εντοπίσετε Γραμματοσειρές στο Aspose.Words – Διαχείριση Προειδοποιήσεων & Ρυθμίσεων](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Ορισμός Φακέλων Γραμματοσειρών Συστήματος Και Προσαρμοσμένου Φακέλου](/words/el/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [Πώς να Εντοπίσετε Γραμματοσειρές στο Aspose.Words – Διαχείριση Προειδοποιήσεων & Ρυθμίσεων](/words/el/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

@@ -197,6 +197,6 @@ print(f"PDF successfully created at: {output_path}")
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Optimize Pdf Loading Python Aspose Words Skip Images](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-- [Aspose Words Python Pdf Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/el/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Optimize Pdf Loading Python Aspose Words Skip Images](/words/el/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Aspose Words Python Pdf Manipulation](/words/el/python-net/document-operations/aspose-words-python-pdf-manipulation/)

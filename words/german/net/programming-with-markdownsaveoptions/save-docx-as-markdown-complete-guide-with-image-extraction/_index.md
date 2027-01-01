@@ -291,5 +291,5 @@ Ab hier können Sie:
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Wie man Bilder in Markdown einbettet beim Konvertieren von DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Word‑Bilder speichern – Word zu Markdown konvertieren mit Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Wie man Bilder in Markdown einbettet beim Konvertieren von DOCX](/words/de/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Word‑Bilder speichern – Word zu Markdown konvertieren mit Aspose](/words/de/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

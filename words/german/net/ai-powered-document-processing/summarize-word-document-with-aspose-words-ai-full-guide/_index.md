@@ -292,5 +292,5 @@ A: Erhöhen Sie das Argument `maxSentences`. Beachten Sie, dass längere Ausgabe
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Create and Style a Word Document in Aspose.Words for .NET](/words/english/net/document-styling/apply-paragraph-style/)
-- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Create and Style a Word Document in Aspose.Words for .NET](/words/de/net/document-styling/apply-paragraph-style/)
+- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/de/net/working-with-watermark/add-text-watermark/)

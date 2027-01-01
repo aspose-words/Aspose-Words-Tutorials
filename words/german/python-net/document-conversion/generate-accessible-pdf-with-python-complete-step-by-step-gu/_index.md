@@ -270,6 +270,6 @@ Viel Spaß beim Programmieren und beim Erstellen von PDFs, die jeder lesen kann!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [PDF-Lesezeichen optimieren mit Aspose.Words für Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Erweiterte PDF‑Manipulation mit Aspose.Words für Python&#58; Ein umfassender Leitfaden](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python PDF‑Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [PDF-Lesezeichen optimieren mit Aspose.Words für Python](/words/de/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Erweiterte PDF‑Manipulation mit Aspose.Words für Python&#58; Ein umfassender Leitfaden](/words/de/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python PDF‑Manipulation](/words/de/python-net/document-operations/aspose-words-python-pdf-manipulation/)

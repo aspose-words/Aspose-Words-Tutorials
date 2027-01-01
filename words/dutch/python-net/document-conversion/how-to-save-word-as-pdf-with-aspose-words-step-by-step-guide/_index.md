@@ -203,5 +203,5 @@ Vanaf hier kun je gerelateerde onderwerpen verkennen, zoals **aspose word to pdf
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Word opslaan als PDF met Aspose Words – Complete C#‑gids](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/nl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word opslaan als PDF met Aspose Words – Complete C#‑gids](/words/nl/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

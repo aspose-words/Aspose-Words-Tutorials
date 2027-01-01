@@ -229,6 +229,6 @@ Uruchom program, otwórz `vf.pdf`, a zobaczysz nową czcionkę zastosowaną wsz�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz Word jako PDF z Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Osadź podzestaw czcionek w dokumencie PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Osadź czcionki w dokumencie PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Zapisz Word jako PDF z Aspose.Words – Kompletny przewodnik C#](/words/pl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Osadź podzestaw czcionek w dokumencie PDF](/words/pl/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Osadź czcionki w dokumencie PDF](/words/pl/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

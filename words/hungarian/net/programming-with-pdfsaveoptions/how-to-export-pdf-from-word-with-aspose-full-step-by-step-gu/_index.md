@@ -197,5 +197,5 @@ Van kérdésed a szélsőséges esetekkel kapcsolatban—például makrók, titk
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word mentése PDF‑ként Aspose.Words‑szel – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Word dokumentum fejléc‑lábléc könyvjelzők exportálása PDF dokumentumba](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Word mentése PDF‑ként Aspose.Words‑szel – Teljes C# útmutató](/words/hu/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word dokumentum fejléc‑lábléc könyvjelzők exportálása PDF dokumentumba](/words/hu/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

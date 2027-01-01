@@ -245,6 +245,6 @@ Microsoft Word에서 생성된 파일을 열어보세요. “Comment”라는 �
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Aspose.Words를 사용해 표가 있는 Word 문서 만들기](/words/english/net/add-content-using-document-builder/build-table/)
-- [.NET에서 목차가 있는 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [새 Word 문서 만들기](/words/ko/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words를 사용해 표가 있는 Word 문서 만들기](/words/ko/net/add-content-using-document-builder/build-table/)
+- [.NET에서 목차가 있는 Word 문서 만들기](/words/ko/net/add-content-using-document-builder/insert-table-contents/)

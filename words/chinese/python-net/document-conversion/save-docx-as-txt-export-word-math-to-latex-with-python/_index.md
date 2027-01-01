@@ -266,5 +266,5 @@ if __name__ == "__main__":
 
 以下教程与本指南紧密相关，帮助你进一步掌握相关 API 功能并探索替代实现方式：
 
-- [Save Document as TXT – Quick Guide to Exporting Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Save Document as TXT – Quick Guide to Exporting Word Math](/words/zh/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/zh/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

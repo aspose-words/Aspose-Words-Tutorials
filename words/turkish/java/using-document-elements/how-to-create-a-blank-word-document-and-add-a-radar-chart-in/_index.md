@@ -262,6 +262,6 @@ Kodu denemekten, boyutları ayarlamaktan veya örnek verileri gerçek iş ölç�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Insert Column Chart in Word Using Aspose.Words for .NET](/words/tr/net/working-with-charts/insert-column-chart/)
+- [Create Word Scatter Chart Using Aspose.Words for .NET](/words/tr/net/working-with-charts/insert-scatter-chart/)
+- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/tr/net/working-with-charts/insert-bubble-chart/)

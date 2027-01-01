@@ -198,6 +198,6 @@ Stil seçenekleri, grafik boyutları ve veri kaynaklarıyla denemeler yapmaktan 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java için Aspose.Words ile sütun grafik nasıl oluşturulur](/words/english/java/document-conversion-and-export/using-charts/)
-- [Aspose.Words ile boş Word belgesi oluşturma – Adım Adım Kılavuz](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-- [Java ile Word Belgesi Oluşturma – Gölge Efektiyle Dikdörtgen Şekil Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Java için Aspose.Words ile sütun grafik nasıl oluşturulur](/words/tr/java/document-conversion-and-export/using-charts/)
+- [Aspose.Words ile boş Word belgesi oluşturma – Adım Adım Kılavuz](/words/tr/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Java ile Word Belgesi Oluşturma – Gölge Efektiyle Dikdörtgen Şekil Ekle](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

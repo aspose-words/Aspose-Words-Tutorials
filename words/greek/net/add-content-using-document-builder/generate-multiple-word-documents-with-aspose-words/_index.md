@@ -239,6 +239,6 @@ Parallel.ForEach(mergedDocument.Split(), (singleInvoice, state, index) =>
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσθήκη και Προσάρτηση Περιεχομένου σε Έγγραφα Word χρησιμοποιώντας Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Συνδυασμός Πολλαπλών Αρχείων Word με Aspose.Words για Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [Εφαρμογή Μορφοποίησης Γραμμής σε Έγγραφα Word με Aspose.Words για .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [Προσθήκη και Προσάρτηση Περιεχομένου σε Έγγραφα Word χρησιμοποιώντας Aspose.Words](/words/el/net/document-sections/append-section-content/)
+- [Συνδυασμός Πολλαπλών Αρχείων Word με Aspose.Words για Java](/words/el/java/document-manipulation/cloning-and-combining-documents/)
+- [Εφαρμογή Μορφοποίησης Γραμμής σε Έγγραφα Word με Aspose.Words για .NET](/words/el/net/working-with-table-styles-and-formatting/apply-row-formatting/)

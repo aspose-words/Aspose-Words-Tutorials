@@ -227,6 +227,6 @@ Happy coding, and feel free to experiment with the extra options—your PDFs wil
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/java/document-converting/using-document-converting/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/java/document-loading-and-saving/loading-and-saving-html-documents/)

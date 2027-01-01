@@ -266,6 +266,6 @@ Sonraki adımda **gruplandırılmış bir şekle metin ekleme**, **animasyon efe
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Group Shapes in Word with Aspose.Words – Complete C# Guide](/words/english/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/tr/net/working-with-shapes/add-group-shape/)
+- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/tr/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Group Shapes in Word with Aspose.Words – Complete C# Guide](/words/tr/net/programming-with-shapes/group-shapes-in-word-with-aspose-words-complete-c-guide/)

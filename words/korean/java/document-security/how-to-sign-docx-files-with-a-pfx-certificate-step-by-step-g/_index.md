@@ -243,6 +243,6 @@ Microsoft Word에서 `signed.docx` 또는 `signed_epes.docx`를 열고 → **Fil
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Word 문서 서명](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [문서 서명](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [문서 서명](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Word 문서 서명](/words/ko/net/programming-with-digital-signatures/sign-document/)
+- [문서 서명](/words/ko/net/programming-with-digital-signatures/sign-document/)
+- [문서 서명](/words/ko/net/programming-with-digital-signatures/sign-document/)

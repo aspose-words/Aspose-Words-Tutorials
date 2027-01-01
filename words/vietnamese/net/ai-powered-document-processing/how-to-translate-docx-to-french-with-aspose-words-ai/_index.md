@@ -201,6 +201,6 @@ Sẵn sàng tự động hoá báo cáo đa ngôn ngữ? Bắt đầu bằng cá
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to translate DOCX to French and automate document translation](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Create a blank Word document and translate it to French](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [How to translate docx to French with AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [How to translate DOCX to French and automate document translation](/words/vi/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Create a blank Word document and translate it to French](/words/vi/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [How to translate docx to French with AI in C#](/words/vi/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

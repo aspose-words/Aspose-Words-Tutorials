@@ -216,6 +216,6 @@ Ready to go further? Explore these related topics:
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 Aspose.Words for .NET 中使用 Document Builder 添加內容](/words/english/net/add-content-using-document-builder/)
-- [在 Word 文件中使用 Aspose.Words 插入行內圖片](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [使用 Aspose.Words 建立帶表格的 Word 文件](/words/english/net/add-content-using-document-builder/build-table/)
+- [在 Aspose.Words for .NET 中使用 Document Builder 添加內容](/words/zh-hant/net/add-content-using-document-builder/)
+- [在 Word 文件中使用 Aspose.Words 插入行內圖片](/words/zh-hant/net/add-content-using-document-builder/insert-inline-image/)
+- [使用 Aspose.Words 建立帶表格的 Word 文件](/words/zh-hant/net/add-content-using-document-builder/build-table/)

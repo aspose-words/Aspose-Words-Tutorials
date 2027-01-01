@@ -219,6 +219,6 @@ Sonraki adımlar? Konsol çıktısını yapılandırılmış bir JSON logu ile d
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Java'da Yazı Tiplerini Kullanma](/words/english/java/using-document-elements/using-fonts/)
-- [Aspose.Words Java'da Tema Renklerini ve Yazı Tiplerini Özelleştirme: Kapsamlı Rehber](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Aspose.Words for Java ile PDF Belgeleri Oluşturma | Belge İşleme API'si](/words/english/java/)
+- [Aspose.Words for Java'da Yazı Tiplerini Kullanma](/words/tr/java/using-document-elements/using-fonts/)
+- [Aspose.Words Java'da Tema Renklerini ve Yazı Tiplerini Özelleştirme: Kapsamlı Rehber](/words/tr/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Aspose.Words for Java ile PDF Belgeleri Oluşturma | Belge İşleme API'si](/words/tr/java/)

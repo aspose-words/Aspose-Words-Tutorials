@@ -169,6 +169,6 @@ Feel free to experiment with variations, such as hiding charts or SmartArt objec
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Show Hide Bookmarked Content In Word Document](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Hide Chart Axis In A Word Document](/words/net/programming-with-charts/hide-chart-axis/)
+- [Show Hide Bookmarked Content In Word Document](/words/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/net/add-content-using-document-builder/insert-inline-image/)

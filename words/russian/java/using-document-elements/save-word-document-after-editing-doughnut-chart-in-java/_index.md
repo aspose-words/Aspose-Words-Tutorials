@@ -179,6 +179,6 @@ public class DoughnutChartEditor {
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Как сохранить документ в PDF с помощью Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Сохранить Word с паролем, используя Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/ru/java/document-conversion-and-export/using-charts/)
+- [Как сохранить документ в PDF с помощью Aspose.Words for Java](/words/ru/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Сохранить Word с паролем, используя Aspose.Words for Java](/words/ru/java/document-loading-and-saving/advance-saving-options/)

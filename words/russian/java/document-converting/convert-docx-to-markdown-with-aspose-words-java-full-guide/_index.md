@@ -259,6 +259,6 @@ java -cp ".:path/to/aspose-words-24.9.jar" MarkdownResourceCallback
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Конвертировать docx в markdown – Экспорт математических уравнений в LaTeX с Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Конвертировать HTML в DOCX с Aspose.Words for Java](/words/english/java/document-converting/converting-html-documents/)
-- [Как конвертировать DOCX в PNG на Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Конвертировать docx в markdown – Экспорт математических уравнений в LaTeX с Aspose.Words](/words/ru/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Конвертировать HTML в DOCX с Aspose.Words for Java](/words/ru/java/document-converting/converting-html-documents/)
+- [Как конвертировать DOCX в PNG на Java – Aspose.Words](/words/ru/java/document-converting/converting-documents-images/)

@@ -269,5 +269,5 @@ Document has 3 sections.
 
 以下教學與本指南所示技巧緊密相關，能進一步擴展你的能力。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 Java 中捕獲字型替換警告 – 完整指南](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [在 Aspose.Words for Java 中使用文件選項與設定](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [在 Java 中捕獲字型替換警告 – 完整指南](/words/zh-hant/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [在 Aspose.Words for Java 中使用文件選項與設定](/words/zh-hant/java/document-manipulation/using-document-options-and-settings/)

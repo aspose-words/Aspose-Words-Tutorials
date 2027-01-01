@@ -254,5 +254,5 @@ Utforska sedan relaterade ämnen såsom **updating shape properties at runtime**
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/insert-shape/)
+- [Skapa gruppform i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/add-group-shape/)

@@ -177,6 +177,6 @@ Ensuite, explorez l’**API de graphiques Aspose.Words** pour ajouter des légen
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un graphique en colonnes avec Aspose.Words pour Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Insérer un graphique en colonnes dans Word avec Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insérer un graphique en colonnes simple dans Word avec Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [Comment créer un graphique en colonnes avec Aspose.Words pour Java](/words/fr/java/document-conversion-and-export/using-charts/)
+- [Insérer un graphique en colonnes dans Word avec Aspose.Words pour .NET](/words/fr/net/working-with-charts/insert-column-chart/)
+- [Insérer un graphique en colonnes simple dans Word avec Aspose.Words pour .NET](/words/fr/net/working-with-charts/insert-simple-column-chart/)

@@ -246,6 +246,6 @@ Experimenteer gerust met de eerder getoonde variaties en integreer het patroon i
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to create content control in C# with Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [How to create content control in C# with Aspose.Words](/words/nl/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Create new Word document and insert content control in C#](/words/nl/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/nl/net/add-content-using-document-builder/)

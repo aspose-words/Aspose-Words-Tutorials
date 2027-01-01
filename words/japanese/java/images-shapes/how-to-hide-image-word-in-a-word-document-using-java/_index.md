@@ -181,6 +181,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Create new Word document with a hidden picture – step‑by‑step guide](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Create Word Document Java – Insert and Hide Images with Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [How to hide shape in a Word document using Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Create new Word document with a hidden picture – step‑by‑step guide](/words/ja/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Create Word Document Java – Insert and Hide Images with Aspose.Words](/words/ja/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [How to hide shape in a Word document using Java](/words/ja/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

@@ -207,6 +207,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Using Themes and Styles in Word Document](/words/english/net/programming-with-styles-and-themes/)
-- [Set Theme Properties in Word Document](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/de/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Using Themes and Styles in Word Document](/words/de/net/programming-with-styles-and-themes/)
+- [Set Theme Properties in Word Document](/words/de/net/programming-with-styles-and-themes/set-theme-properties/)

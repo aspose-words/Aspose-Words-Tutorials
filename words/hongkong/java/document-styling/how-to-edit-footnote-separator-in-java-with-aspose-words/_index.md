@@ -250,6 +250,6 @@ public class EditFootnoteSeparator {
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [在 Word 中插入文件樣式分隔線](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [取得 Word 文件段落樣式分隔線](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [使用 Aspose.Words Java 載入 Word 文件：完整指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [在 Word 中插入文件樣式分隔線](/words/zh-hant/net/programming-with-styles-and-themes/insert-style-separator/)
+- [取得 Word 文件段落樣式分隔線](/words/zh-hant/net/document-formatting/get-paragraph-style-separator/)
+- [使用 Aspose.Words Java 載入 Word 文件：完整指南](/words/zh-hant/java/document-operations/aspose-words-java-master-word-processing/)

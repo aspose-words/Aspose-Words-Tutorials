@@ -230,6 +230,6 @@ Chúc bạn lập trình vui vẻ!
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh với các ví dụ hoạt động và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to load markdown document in Java with custom import options](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [How to load markdown document in Java with custom import options](/words/vi/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [How to read and load a Markdown file in Java with Aspose.Words](/words/vi/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [How to Load Markdown in Java – Complete Guide](/words/vi/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

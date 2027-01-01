@@ -191,6 +191,6 @@ Neváhejte experimentovat, rozbíjet věci a pak znovu sestavit — v koneč
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit tabulku](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Vytvořit tabulku se stylem](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Vytvořit tabulku s okraji](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Vytvořit tabulku](/words/cs/net/add-content-using-documentbuilder/build-table/)
+- [Vytvořit tabulku se stylem](/words/cs/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Vytvořit tabulku s okraji](/words/cs/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

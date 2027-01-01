@@ -215,6 +215,6 @@ Programı çalıştırdığınızda **fruit-pie.png** adlı bir dosya oluşturul
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Java için Aspose.Words kullanarak sütun grafiği oluşturma](/words/english/java/document-conversion-and-export/using-charts/)
-- [Scatter Grafiği Ekle](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [Area Grafiği Ekle](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [Java için Aspose.Words kullanarak sütun grafiği oluşturma](/words/tr/java/document-conversion-and-export/using-charts/)
+- [Scatter Grafiği Ekle](/words/tr/net/programming-with-charts/insert-scatter-chart/)
+- [Area Grafiği Ekle](/words/tr/net/programming-with-charts/insert-area-chart/)

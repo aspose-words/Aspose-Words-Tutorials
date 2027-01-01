@@ -276,6 +276,6 @@ Bạn đã biết cách **tạo forms2olecontrol trong mã** bằng Aspose.Words
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Tạo hình chữ nhật trong Word với Aspose.Words – Hướng dẫn chi tiết](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-shapes/add-group-shape/)
+- [Tạo hình chữ nhật trong Word với Aspose.Words – Hướng dẫn chi tiết](/words/vi/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

@@ -232,6 +232,6 @@ Ada variasi yang Anda coba? Mungkin Anda menempatkan gambar di belakang persegi 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | API Pemrosesan Dokumen](/words/english/java/)
-- [Aspose.Words Java: Panduan Komprehensif untuk Pemrosesan Dokumen Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Cara Membuat Dokumen PDF dengan Aspose.Words untuk Java | API Pemrosesan Dokumen](/words/id/java/)
+- [Aspose.Words Java: Panduan Komprehensif untuk Pemrosesan Dokumen Word](/words/id/java/document-operations/aspose-words-java-master-word-processing/)

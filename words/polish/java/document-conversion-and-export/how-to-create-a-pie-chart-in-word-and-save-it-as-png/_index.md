@@ -208,6 +208,6 @@ The following tutorials cover closely related topics that build on the technique
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Utwórz wykres punktowy w Wordzie przy użyciu Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Wstaw wykres słupkowy w Wordzie przy użyciu Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Jak utworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [Utwórz wykres punktowy w Wordzie przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-charts/insert-scatter-chart/)
+- [Wstaw wykres słupkowy w Wordzie przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-charts/insert-column-chart/)

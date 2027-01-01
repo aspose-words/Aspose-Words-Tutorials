@@ -234,5 +234,5 @@ N’hésitez pas à expérimenter avec les options et à partager vos découvert
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Word to PDF Tutorial: Convert DOCX to PDF with Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Word to PDF Tutorial: Convert DOCX to PDF with Aspose.Words](/words/fr/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/fr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

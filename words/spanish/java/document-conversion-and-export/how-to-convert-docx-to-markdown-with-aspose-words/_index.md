@@ -230,6 +230,6 @@ Ahora sabes cómo **convertir docx a markdown** y **exportar tablas de Word como
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir docx a markdown – Guía paso a paso en C#](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
-- [Convertir Word a Markdown – Guía completa con extracción de imágenes](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
-- [Guardar imágenes de Word – Convertir Word a Markdown con Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Convertir docx a markdown – Guía paso a paso en C#](/words/es/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Convertir Word a Markdown – Guía completa con extracción de imágenes](/words/es/net/programming-with-markdownsaveoptions/convert-word-to-markdown-complete-guide-with-image-extractio/)
+- [Guardar imágenes de Word – Convertir Word a Markdown con Aspose](/words/es/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

@@ -256,4 +256,4 @@ Hãy thoải mái tùy chỉnh mẫu, thêm logging, hoặc gói logic thành m�
 
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [cách khôi phục docx – cài đặt chế độ khôi phục & mở tệp Word bị hỏng](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [cách khôi phục docx – cài đặt chế độ khôi phục & mở tệp Word bị hỏng](/words/vi/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

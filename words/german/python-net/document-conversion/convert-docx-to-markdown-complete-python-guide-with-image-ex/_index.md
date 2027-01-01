@@ -229,5 +229,5 @@ Haben Sie Fragen zu Sonderfällen oder Lizenzen? Hinterlassen Sie unten einen Ko
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Markdown aus Word speichert – Vollständiger Python‑Leitfaden](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Docx‑Datei in Markdown konvertieren](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Wie man Markdown aus Word speichert – Vollständiger Python‑Leitfaden](/words/de/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Docx‑Datei in Markdown konvertieren](/words/de/net/basic-conversions/docx-to-markdown/)

@@ -286,6 +286,6 @@ Heb je vragen, rand‑case scenario’s, of ideeën voor de volgende stap? Laat 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Beheers Markdown Load Options met Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Beheers Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Beheers Markdown Load Options Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Beheers Markdown Load Options met Aspose.Words for Java](/words/nl/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Beheers Markdown Load Options Aspose Words Java](/words/nl/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Beheers Markdown Load Options Aspose Words Java](/words/nl/java/document-operations/master-markdown-load-options-aspose-words-java/)

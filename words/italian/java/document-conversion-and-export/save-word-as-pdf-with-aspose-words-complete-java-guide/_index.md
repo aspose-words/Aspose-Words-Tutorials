@@ -242,6 +242,6 @@ Esegui
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Convert Word to PDF with Aspose.Words for Java](/words/english/java/document-converting/exporting-documents-to-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/it/java/document-converting/using-document-converting/)
+- [How to save document as pdf with Aspose.Words for Java](/words/it/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Convert Word to PDF with Aspose.Words for Java](/words/it/java/document-converting/exporting-documents-to-pdf/)

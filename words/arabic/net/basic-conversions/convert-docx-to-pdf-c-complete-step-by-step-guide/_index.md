@@ -288,5 +288,5 @@ namespace DocxToPdfDemo
 
 ## دروس ذات صلة
 
-- [تحويل ملف Word إلى PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [تصدير علامات رأس وتذييل وثيقة Word إلى مستند PDF](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [تحويل ملف Word إلى PDF](/words/ar/net/basic-conversions/docx-to-pdf/)
+- [تصدير علامات رأس وتذييل وثيقة Word إلى مستند PDF](/words/ar/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

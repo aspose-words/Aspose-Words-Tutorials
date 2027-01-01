@@ -198,5 +198,5 @@ Wenn Ihnen diese Anleitung geholfen hat, geben Sie ihr einen Daumen‑hoch, teil
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word mit Aspose.Words für Java in PDF konvertieren](/words/english/java/document-converting/)
-- [DOCX mit Aspose.Words als PDF speichern – Vollständige C#‑Anleitung](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word mit Aspose.Words für Java in PDF konvertieren](/words/de/java/document-converting/)
+- [DOCX mit Aspose.Words als PDF speichern – Vollständige C#‑Anleitung](/words/de/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

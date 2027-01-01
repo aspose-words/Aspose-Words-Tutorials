@@ -244,6 +244,6 @@ Yeni bilginizi pratiğe dökmeye hazır mısınız? Betiği çalıştırın, ort
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Create accessible PDF from DOCX with Aspose.Words](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
-- [How to create an accessible PDF from a Word document using Python](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
-- [Make PDF Accessible with Aspose.Words – Complete Step‑by‑Step Guide](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
+- [Create accessible PDF from DOCX with Aspose.Words](/words/tr/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
+- [How to create an accessible PDF from a Word document using Python](/words/tr/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
+- [Make PDF Accessible with Aspose.Words – Complete Step‑by‑Step Guide](/words/tr/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)

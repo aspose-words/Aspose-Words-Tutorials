@@ -267,6 +267,6 @@ Tem alguma variação que gostaria de compartilhar? Deixe um comentário abaixo 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui código completo e funcional com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Create New Word Document](/words/pt/net/add-content-using-documentbuilder/create-new-document/)
+- [Create a Word Document with Table Using Aspose.Words](/words/pt/net/add-content-using-document-builder/build-table/)
+- [Create a Word Document with Table of Contents in .NET](/words/pt/net/add-content-using-document-builder/insert-table-contents/)

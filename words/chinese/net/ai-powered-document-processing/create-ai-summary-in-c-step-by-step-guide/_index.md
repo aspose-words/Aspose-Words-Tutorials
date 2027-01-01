@@ -244,6 +244,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [在 .NET 中创建带目录的 Word 文档](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [创建新 Word 文档](/words/zh/net/add-content-using-documentbuilder/create-new-document/)
+- [使用 Aspose.Words for .NET 创建 Word 文档](/words/zh/net/add-content-using-document-builder/insert-paragraph/)
+- [在 .NET 中创建带目录的 Word 文档](/words/zh/net/add-content-using-document-builder/insert-table-contents/)

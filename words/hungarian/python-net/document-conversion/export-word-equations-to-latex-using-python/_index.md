@@ -173,6 +173,6 @@ Nyugodtan kísérletezz a kóddal, módosítsd az útvonalakat, vagy integráld 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [save docx as txt – Word Math exportálása LaTeX‑be Python‑nal](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [Convert docx to txt és Word egyenletek exportálása LaTeX‑be](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [Document mentése TXT‑ként – Word Math exportálása LaTeX‑be Aspose.Words‑szal](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [save docx as txt – Word Math exportálása LaTeX‑be Python‑nal](/words/hu/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [Convert docx to txt és Word egyenletek exportálása LaTeX‑be](/words/hu/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [Document mentése TXT‑ként – Word Math exportálása LaTeX‑be Aspose.Words‑szal](/words/hu/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

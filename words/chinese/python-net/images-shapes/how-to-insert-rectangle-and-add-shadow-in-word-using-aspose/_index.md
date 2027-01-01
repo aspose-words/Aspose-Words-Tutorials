@@ -218,4 +218,4 @@ print(f"Document saved to {output_path}")
 
 ## 接下来你可以学习什么？
 
-- [创建 Word 文档（Java） – 添加带阴影的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [创建 Word 文档（Java） – 添加带阴影的矩形形状](/words/zh/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

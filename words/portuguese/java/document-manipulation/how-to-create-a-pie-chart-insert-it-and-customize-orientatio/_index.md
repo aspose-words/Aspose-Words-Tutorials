@@ -186,5 +186,5 @@ Sinta‑se à vontade para modificar os dados, o índice da fatia ou o ângulo d
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como inserir um gráfico de pizza em um documento Word usando Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Como explodir fatia de pizza em Java – tutorial de gráficos Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Como inserir um gráfico de pizza em um documento Word usando Java](/words/pt/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Como explodir fatia de pizza em Java – tutorial de gráficos Aspose.Words](/words/pt/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)

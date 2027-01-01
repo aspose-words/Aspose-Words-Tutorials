@@ -185,6 +185,6 @@ picture.setVisible(false);
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать новый документ Word с скрытым изображением – пошаговое руководство](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Создать документ Word Java – вставка и скрытие изображений с Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Как скрыть форму в документе Word с помощью Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Создать новый документ Word с скрытым изображением – пошаговое руководство](/words/ru/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Создать документ Word Java – вставка и скрытие изображений с Aspose.Words](/words/ru/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Как скрыть форму в документе Word с помощью Java](/words/ru/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

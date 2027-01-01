@@ -193,6 +193,6 @@ Python を使って **docx を pdf に保存する** 方法を解説し、**docx
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Words for Java を使用してドキュメントを pdf に保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [DOCX からアクセシブルな PDF を作成 – 完全ガイド](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java を使用してドキュメントを pdf に保存する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [DOCX からアクセシブルな PDF を作成 – 完全ガイド](/words/ja/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/ja/java/document-converting/using-document-converting/)

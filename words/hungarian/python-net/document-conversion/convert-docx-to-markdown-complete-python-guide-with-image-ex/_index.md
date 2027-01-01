@@ -229,5 +229,5 @@ Van kérdésed a szélsőséges esetekkel vagy a licenceléssel kapcsolatban? Ha
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan mentse a Markdown-t Word‑ből – Teljes Python útmutató](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Docx fájl konvertálása Markdownra](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Hogyan mentse a Markdown-t Word‑ből – Teljes Python útmutató](/words/hu/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Docx fájl konvertálása Markdownra](/words/hu/net/basic-conversions/docx-to-markdown/)

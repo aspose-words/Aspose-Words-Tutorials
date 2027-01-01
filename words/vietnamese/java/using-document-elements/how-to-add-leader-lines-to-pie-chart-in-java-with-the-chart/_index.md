@@ -202,6 +202,6 @@ Bạn có thể tự do thử nghiệm với các chỉ số lát khác nhau, m�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo biểu đồ cột bằng Aspose.Words cho Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Thêm giá trị ngày giờ vào trục của biểu đồ](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Cách tạo biểu đồ cột bằng Aspose.Words cho Java](/words/vi/java/document-conversion-and-export/using-charts/)
+- [Thêm giá trị ngày giờ vào trục của biểu đồ](/words/vi/net/programming-with-charts/date-time-values-to-axis/)
+- [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-column-chart/)

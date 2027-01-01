@@ -247,6 +247,6 @@ A: เมื่อเปิดใช้การปฏิบัติตาม P
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [การจัดการ PDF ขั้นสูงด้วย Aspose.Words สำหรับ Python: คู่มือครอบคลุม](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [เพิ่มประสิทธิภาพการทำบุ๊กมาร์ค PDF ด้วย Aspose.Words สำหรับ Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [เพิ่มประสิทธิภาพการโหลด PDF ด้วย Python Aspose Words ข้ามรูปภาพ](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [การจัดการ PDF ขั้นสูงด้วย Aspose.Words สำหรับ Python: คู่มือครอบคลุม](/words/th/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [เพิ่มประสิทธิภาพการทำบุ๊กมาร์ค PDF ด้วย Aspose.Words สำหรับ Python](/words/th/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [เพิ่มประสิทธิภาพการโหลด PDF ด้วย Python Aspose Words ข้ามรูปภาพ](/words/th/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)

@@ -225,6 +225,6 @@ Veel programmeerplezier, en geniet van de naadloze brug van Word naar markdown!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeeldingen uit Word extraheren en opslaan – DOCX naar Markdown converteren met Aspose.Words voor Java API](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
-- [DOCX naar Markdown converteren met Aspose.Words voor Java – DOCX opslaan als Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-- [Word opslaan als Markdown – Tabellen exporteren naar HTML met Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
+- [Afbeeldingen uit Word extraheren en opslaan – DOCX naar Markdown converteren met Aspose.Words voor Java API](/words/nl/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [DOCX naar Markdown converteren met Aspose.Words voor Java – DOCX opslaan als Markdown](/words/nl/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Word opslaan als Markdown – Tabellen exporteren naar HTML met Aspose.Words](/words/nl/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)

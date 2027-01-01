@@ -189,6 +189,6 @@ Chúc lập trình vui vẻ, và hãy thoải mái chia sẻ các biến thể c
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chèn nút ActiveX vào Word – Đặt Caption cho nút](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [Cách đặt vị trí nút trong tài liệu Word bằng Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Tạo tài liệu Word trống và thêm nút ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Cách chèn nút ActiveX vào Word – Đặt Caption cho nút](/words/vi/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Cách đặt vị trí nút trong tài liệu Word bằng Java](/words/vi/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Tạo tài liệu Word trống và thêm nút ActiveX (Java)](/words/vi/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

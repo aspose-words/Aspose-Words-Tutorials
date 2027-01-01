@@ -230,6 +230,6 @@ Selamat coding, dan silakan bereksperimen dengan opsi tambahan—PDF Anda akan b
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengekspor LaTeX dari Word: Mengonversi DOCX ke Markdown & Menyimpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
-- [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cara Mengekspor LaTeX dari Word: Mengonversi DOCX ke Markdown & Menyimpan sebagai PDF](/words/id/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/id/java/document-converting/using-document-converting/)
+- [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/loading-and-saving-html-documents/)

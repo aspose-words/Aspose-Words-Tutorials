@@ -218,6 +218,6 @@ Klaar om je document‑pipeline te automatiseren? Pak je licentie, start het scr
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/english/java/document-converting/using-document-converting/)
-- [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Hoe LaTeX uit Word te exporteren: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Hoe Word naar PDF te converteren met Aspose.Words voor Java](/words/nl/java/document-converting/using-document-converting/)
+- [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/nl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Hoe LaTeX uit Word te exporteren: DOCX naar Markdown converteren & opslaan als PDF](/words/nl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

@@ -193,6 +193,6 @@ Ahora sabes cómo **insertar botón de comando** en un documento, **agregar cara
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo insertar botón ActiveX en Word – Establecer leyenda del botón](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [Cómo establecer la posición del botón en un documento Word con Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Crear un documento Word en blanco y agregar un botón ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Cómo insertar botón ActiveX en Word – Establecer leyenda del botón](/words/es/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Cómo establecer la posición del botón en un documento Word con Java](/words/es/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Crear un documento Word en blanco y agregar un botón ActiveX (Java)](/words/es/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

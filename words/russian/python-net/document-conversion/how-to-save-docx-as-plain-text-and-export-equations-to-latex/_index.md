@@ -223,6 +223,6 @@ python convert_docx_to_txt.py ./sample/input.docx ./sample/output.txt
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Конвертировать и сохранить docx как txt с помощью Aspose.Words для Java API – Экспорт уравнений Word в LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
+- [Конвертировать и сохранить docx как txt с помощью Aspose.Words для Java API – Экспорт уравнений Word в LaTeX](/words/ru/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [save docx as txt – Экспорт уравнений Word в LaTeX с C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
-- [Как сохранить docx как txt с уравнениями LaTeX, используя Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
+- [Как сохранить docx как txt с уравнениями LaTeX, используя Aspose.Words](/words/ru/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)

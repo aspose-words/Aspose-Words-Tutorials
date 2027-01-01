@@ -196,6 +196,6 @@ Happy coding, and enjoy the seamless PDF results!
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का पता लगा सकें।
 
-- [Aspose.Words के साथ Python में docx को pdf के रूप में कैसे सहेजें](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [C# में Word को PDF के रूप में सहेजें – Shape Export के साथ DOCX को PDF में बदलने की पूरी गाइड](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Aspose.Words का उपयोग करके docx को pdf के रूप में सहेजें और मिसिंग फ़ॉन्ट्स का पता लगाएँ](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [Aspose.Words के साथ Python में docx को pdf के रूप में कैसे सहेजें](/words/hi/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [C# में Word को PDF के रूप में सहेजें – Shape Export के साथ DOCX को PDF में बदलने की पूरी गाइड](/words/hi/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Aspose.Words का उपयोग करके docx को pdf के रूप में सहेजें और मिसिंग फ़ॉन्ट्स का पता लगाएँ](/words/hi/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

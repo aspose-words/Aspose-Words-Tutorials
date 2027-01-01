@@ -177,6 +177,6 @@ Apa selanjutnya? Cobalah mengganti mode pemulihan menjadi `RECOVER_WITHOUT_WARNI
 
 ## Tutorial Terkait
 
-- [Aspose.Words Java&#58; Panduan Komprehensif untuk Pemrosesan Dokumen Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
-- [Cara Membandingkan Dua File Word dengan Aspose.Words untuk Java](/words/english/java/document-manipulation/comparing-documents/)
+- [Aspose.Words Java&#58; Panduan Komprehensif untuk Pemrosesan Dokumen Word](/words/id/java/document-operations/aspose-words-java-master-word-processing/)
+- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/id/java/document-converting/using-document-converting/)
+- [Cara Membandingkan Dua File Word dengan Aspose.Words untuk Java](/words/id/java/document-manipulation/comparing-documents/)

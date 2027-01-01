@@ -230,6 +230,6 @@ Voer het programma uit, open `vf.pdf`, en je zult het nieuwe lettertype overal z
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Subset‑lettertypen insluiten in PDF‑document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Lettertypen insluiten in PDF‑document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Word opslaan als PDF met Aspose.Words – Complete C#‑gids](/words/nl/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Subset‑lettertypen insluiten in PDF‑document](/words/nl/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Lettertypen insluiten in PDF‑document](/words/nl/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

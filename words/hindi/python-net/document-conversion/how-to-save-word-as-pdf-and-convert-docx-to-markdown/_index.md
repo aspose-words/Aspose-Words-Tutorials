@@ -196,6 +196,6 @@ md_opts.office_math_export_mode = aw.saving.OfficeMathExportMode.IMAGE  # Altern
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण होने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Word से LaTeX निर्यात करने का तरीका: DOCX को Markdown में बदलें और PDF के रूप में सहेजें](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [C# में Word को PDF के रूप में सहेजें – शैप एक्सपोर्ट के साथ DOCX को PDF में बदलने का पूर्ण गाइड](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Word से LaTeX निर्यात करने और DOCX को Markdown में बदलने का तरीका](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
+- [Word से LaTeX निर्यात करने का तरीका: DOCX को Markdown में बदलें और PDF के रूप में सहेजें](/words/hi/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [C# में Word को PDF के रूप में सहेजें – शैप एक्सपोर्ट के साथ DOCX को PDF में बदलने का पूर्ण गाइड](/words/hi/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Word से LaTeX निर्यात करने और DOCX को Markdown में बदलने का तरीका](/words/hi/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)

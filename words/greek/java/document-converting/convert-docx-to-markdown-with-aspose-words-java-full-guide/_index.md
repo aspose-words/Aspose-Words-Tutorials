@@ -262,6 +262,6 @@ java -cp ".:path/to/aspose-words-24.9.jar" MarkdownResourceCallback
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικά θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Μετατροπή HTML σε DOCX με Aspose.Words for Java](/words/english/java/document-converting/converting-html-documents/)
-- [Πώς να Μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/el/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Μετατροπή HTML σε DOCX με Aspose.Words for Java](/words/el/java/document-converting/converting-html-documents/)
+- [Πώς να Μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/el/java/document-converting/converting-documents-images/)

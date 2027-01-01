@@ -205,6 +205,6 @@ if (cert.getNotAfter().before(new Date())) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إدارة التوقيع الرقمي في Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [كيفية إنشاء نطاقات قابلة للتحرير في مستندات للقراءة فقط باستخدام Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [كيفية تحميل مستندات Word باستخدام Aspose.Words Java: دليل شامل](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [إدارة التوقيع الرقمي في Aspose Words Java](/words/ar/java/security-protection/aspose-words-java-digital-signature-management/)
+- [كيفية إنشاء نطاقات قابلة للتحرير في مستندات للقراءة فقط باستخدام Aspose.Words for Java](/words/ar/java/security-protection/editable-ranges-aspose-words-java/)
+- [كيفية تحميل مستندات Word باستخدام Aspose.Words Java: دليل شامل](/words/ar/java/document-operations/aspose-words-java-master-word-processing/)

@@ -230,5 +230,5 @@ Hai altre domande, come “Posso incorporare immagini base‑64 invece di colleg
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti docx in markdown – Esporta equazioni matematiche in LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Come incorporare immagini in Markdown durante la conversione di DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Converti docx in markdown – Esporta equazioni matematiche in LaTeX con Aspose.Words](/words/it/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Come incorporare immagini in Markdown durante la conversione di DOCX](/words/it/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

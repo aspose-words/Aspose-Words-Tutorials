@@ -228,6 +228,6 @@ Ahora tienes un método sólido y listo para producción para **recuperar docx c
 
 ## Tutoriales relacionados
 
-- [Recuperar docx corrupto – Guía completa para reparar y procesar documentos](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Cómo cargar HTML y guardarlo como DOCX usando Aspose.Words para Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Recuperar docx corrupto – Guía completa para reparar y procesar documentos](/words/es/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Cómo convertir DOCX a PNG en Java – Aspose.Words](/words/es/java/document-converting/converting-documents-images/)
+- [Cómo cargar HTML y guardarlo como DOCX usando Aspose.Words para Java](/words/es/java/document-loading-and-saving/loading-and-saving-html-documents/)

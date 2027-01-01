@@ -186,6 +186,6 @@ myDoc.Save("OrderForm.docx");
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [C# में नया Word दस्तावेज़ बनाएं और कंटेंट कंट्रोल डालें](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [प्रोग्रामेटिकली Word दस्तावेज़ बनाएं – कंटेंट कंट्रोल और प्लेसहोल्डर जोड़ें](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [Aspose के साथ कंटेंट कंट्रोल जोड़ें और Word दस्तावेज़ बनाएं – पूर्ण](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [C# में नया Word दस्तावेज़ बनाएं और कंटेंट कंट्रोल डालें](/words/hi/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [प्रोग्रामेटिकली Word दस्तावेज़ बनाएं – कंटेंट कंट्रोल और प्लेसहोल्डर जोड़ें](/words/hi/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Aspose के साथ कंटेंट कंट्रोल जोड़ें और Word दस्तावेज़ बनाएं – पूर्ण](/words/hi/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

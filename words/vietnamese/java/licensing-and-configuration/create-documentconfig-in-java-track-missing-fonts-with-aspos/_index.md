@@ -219,6 +219,6 @@ Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn hiển th�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Sử dụng phông chữ trong Aspose.Words cho Java](/words/english/java/using-document-elements/using-fonts/)
-- [Tùy chỉnh màu sắc chủ đề & phông chữ trong Aspose.Words Java: Hướng dẫn toàn diện](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Cách tạo tài liệu PDF với Aspose.Words cho Java | Document Processing API](/words/english/java/)
+- [Sử dụng phông chữ trong Aspose.Words cho Java](/words/vi/java/using-document-elements/using-fonts/)
+- [Tùy chỉnh màu sắc chủ đề & phông chữ trong Aspose.Words Java: Hướng dẫn toàn diện](/words/vi/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Cách tạo tài liệu PDF với Aspose.Words cho Java | Document Processing API](/words/vi/java/)

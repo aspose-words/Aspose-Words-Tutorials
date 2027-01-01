@@ -205,6 +205,6 @@ string TranslateWithCache(string text)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ المستند كملف TXT – دليل C# كامل لتحويل DOCX إلى نص عادي](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [استخدام القوالب والأنماط في مستند Word](/words/english/net/programming-with-styles-and-themes/)
-- [تعيين خصائص القالب في مستند Word](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [حفظ المستند كملف TXT – دليل C# كامل لتحويل DOCX إلى نص عادي](/words/ar/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [استخدام القوالب والأنماط في مستند Word](/words/ar/net/programming-with-styles-and-themes/)
+- [تعيين خصائص القالب في مستند Word](/words/ar/net/programming-with-styles-and-themes/set-theme-properties/)

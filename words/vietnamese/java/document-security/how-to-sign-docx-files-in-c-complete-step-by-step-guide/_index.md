@@ -229,6 +229,6 @@ Bây giờ bạn đã thành thạo **cách ký docx**, bạn có thể muốn k
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/vi/net/programming-with-digital-signatures/sign-document/)
+- [Word Document - How to Remove Content](/words/vi/net/remove-content/)
+- [Sign Document](/words/vi/net/programming-with-digital-signatures/sign-document/)

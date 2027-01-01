@@ -219,6 +219,6 @@ public class InsertCommandButtonDemo {
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能を習得したり、独自の実装方法を探求したりするのに役立ちます。
 
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/ja/java/document-loading-and-saving/using-load-options/)
+- [How to remove footers from Word documents using Aspose.Words for Java](/words/ja/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/ja/java/document-operations/aspose-words-java-master-word-processing/)

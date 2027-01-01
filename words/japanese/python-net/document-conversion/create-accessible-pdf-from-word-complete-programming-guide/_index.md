@@ -159,5 +159,5 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Word からアクセシブルな PDF を作成 – 完全ガイド](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Word ファイルを PDF に変換](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Word からアクセシブルな PDF を作成 – 完全ガイド](/words/ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Word ファイルを PDF に変換](/words/ja/net/basic-conversions/docx-to-pdf/)

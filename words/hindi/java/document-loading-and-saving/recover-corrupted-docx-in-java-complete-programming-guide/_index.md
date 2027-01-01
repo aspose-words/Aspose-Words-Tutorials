@@ -268,6 +268,6 @@ public class RecoveryModeDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [भ्रष्ट docx को पुनर्प्राप्त करें – दस्तावेज़ों को ठीक करने और प्रोसेस करने के लिए पूर्ण गाइड](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [जावा में DOCX को PNG में कैसे कनवर्ट करें – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Aspose.Words for Java का उपयोग करके कई DOCX फ़ाइलों को कैसे मर्ज करें](/words/english/java/document-merging/using-document-merging/)
+- [भ्रष्ट docx को पुनर्प्राप्त करें – दस्तावेज़ों को ठीक करने और प्रोसेस करने के लिए पूर्ण गाइड](/words/hi/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [जावा में DOCX को PNG में कैसे कनवर्ट करें – Aspose.Words](/words/hi/java/document-converting/converting-documents-images/)
+- [Aspose.Words for Java का उपयोग करके कई DOCX फ़ाइलों को कैसे मर्ज करें](/words/hi/java/document-merging/using-document-merging/)

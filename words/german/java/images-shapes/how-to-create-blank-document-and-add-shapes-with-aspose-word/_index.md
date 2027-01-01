@@ -181,6 +181,6 @@ Bereit, weiter zu erkunden? Versuchen Sie, eine Bildform zur Gruppe hinzuzufüge
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/de/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/de/net/working-with-shapes/insert-shape/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/de/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

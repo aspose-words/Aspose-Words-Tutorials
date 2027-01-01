@@ -252,6 +252,6 @@ Silakan bereksperimen dengan ukuran yang berbeda
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create Word Document with Floating Image in .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Create Word Document with Floating Image in .NET](/words/id/net/add-content-using-document-builder/insert-floating-image/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/id/net/header-footer-formatting/create-header-footer/)
+- [Create Accessible PDF from Word – Complete Guide](/words/id/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

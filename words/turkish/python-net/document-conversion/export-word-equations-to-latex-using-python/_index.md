@@ -172,6 +172,6 @@ Kodla denemeler yapmaktan, yolları uyarlamaktan veya mantığı daha büyük bi
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [Convert docx to txt and export Word equations to LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [Save Document as TXT – Export Word Math to LaTeX with Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [save docx as txt – Export Word Math to LaTeX with Python](/words/tr/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [Convert docx to txt and export Word equations to LaTeX](/words/tr/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [Save Document as TXT – Export Word Math to LaTeX with Aspose.Words](/words/tr/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

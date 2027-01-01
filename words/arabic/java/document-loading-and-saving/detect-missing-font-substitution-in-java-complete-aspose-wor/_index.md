@@ -262,5 +262,5 @@ Document loaded successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [التقاط تحذيرات استبدال الخط في Java باستخدام Aspose.Words – دليل كامل](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [استخدام خيارات وإعدادات المستند في Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [التقاط تحذيرات استبدال الخط في Java باستخدام Aspose.Words – دليل كامل](/words/ar/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [استخدام خيارات وإعدادات المستند في Aspose.Words for Java](/words/ar/java/document-manipulation/using-document-options-and-settings/)

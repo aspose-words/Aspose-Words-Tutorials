@@ -288,5 +288,5 @@ class Program
 
 以下教學與本指南所示技術緊密相關，能進一步深化您的應用。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.Words for .NET 在 Word 文件中建立群組形狀](/words/english/net/working-with-shapes/add-group-shape/)
-- [從 Word 產生 markdown – 完整 C# 教學](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [使用 Aspose.Words for .NET 在 Word 文件中建立群組形狀](/words/zh-hant/net/working-with-shapes/add-group-shape/)
+- [從 Word 產生 markdown – 完整 C# 教學](/words/zh-hant/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

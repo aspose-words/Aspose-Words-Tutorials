@@ -243,5 +243,5 @@ public class BatchMarkdownConverter {
 
 以下教學與本指南所示技術緊密相關，能幫助您進一步掌握 API 功能並探索其他實作方式：
 
-- [將 Docx 檔案轉換為 Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [將 Docx 檔案轉換為 Markdown](/words/zh-hant/net/basic-conversions/docx-to-markdown/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

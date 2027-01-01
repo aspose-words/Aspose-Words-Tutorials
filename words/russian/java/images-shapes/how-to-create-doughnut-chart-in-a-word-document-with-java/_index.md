@@ -203,6 +203,6 @@ Document saved successfully.
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Вставка столбчатой диаграммы в документ Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Вставка точечной диаграммы в документ Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Как создать столбчатую диаграмму с помощью Aspose.Words for Java](/words/ru/java/document-conversion-and-export/using-charts/)
+- [Вставка столбчатой диаграммы в документ Word](/words/ru/net/programming-with-charts/insert-column-chart/)
+- [Вставка точечной диаграммы в документ Word](/words/ru/net/programming-with-charts/insert-scatter-chart/)

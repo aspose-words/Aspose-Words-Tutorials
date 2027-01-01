@@ -294,5 +294,5 @@ namespace AccessiblePdfDemo
 
 ## 接下來該學什麼？
 
-- [從 Word 建立可存取的 PDF – 完整指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [建立可存取的 PDF – PDF/UA 合規逐步指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [從 Word 建立可存取的 PDF – 完整指南](/words/zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [建立可存取的 PDF – PDF/UA 合規逐步指南](/words/zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

@@ -241,6 +241,6 @@ Z tego miejsca możesz:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz Word jako Markdown – Kompletny przewodnik konwersji DOCX do Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [Zapisz Word jako markdown – Eksportuj Math do LaTeX przy użyciu Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [Zapisz docx jako markdown – Eksportuj Word Math do LaTeX przy użyciu Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [Zapisz Word jako Markdown – Kompletny przewodnik konwersji DOCX do Markdown](/words/pl/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [Zapisz Word jako markdown – Eksportuj Math do LaTeX przy użyciu Java](/words/pl/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [Zapisz docx jako markdown – Eksportuj Word Math do LaTeX przy użyciu Aspose.Words](/words/pl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

@@ -246,5 +246,5 @@ Issues found: 3 (processed in 1.42s)
 
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하거나 다른 구현 방식을 탐색할 수 있도록 도와줍니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
 
-- [Aspose.Words for Java와 AI 통합 방법 – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [Aspose.Words for Java를 사용하여 HTML 로드 및 DOCX 저장 방법](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Aspose.Words for Java와 AI 통합 방법 – AI & ML](/words/ko/java/ai-machine-learning-integration/)
+- [Aspose.Words for Java를 사용하여 HTML 로드 및 DOCX 저장 방법](/words/ko/java/document-loading-and-saving/loading-and-saving-html-documents/)

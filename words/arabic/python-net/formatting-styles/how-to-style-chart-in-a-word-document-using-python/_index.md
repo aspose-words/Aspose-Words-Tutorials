@@ -204,6 +204,6 @@ print(f"Chart style applied successfully. Saved to {OUTPUT_PATH}")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Insert Column Chart In A Word Document](/words/ar/net/programming-with-charts/insert-column-chart/)
+- [Insert Simple Column Chart In A Word Document](/words/ar/net/programming-with-charts/insert-simple-column-chart/)
+- [Insert Area Chart Into A Word Document](/words/ar/net/programming-with-charts/insert-area-chart/)

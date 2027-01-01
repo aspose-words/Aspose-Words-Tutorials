@@ -206,6 +206,6 @@ public class BatchExport {
 
 ## Связанные руководства
 
-- [Конвертировать Docx в Txt](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – Конвертировать DOCX в PDF на Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Конвертировать docx в markdown – Экспорт математических уравнений в LaTeX с Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Конвертировать Docx в Txt](/words/ru/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – Конвертировать DOCX в PDF на Java](/words/ru/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Конвертировать docx в markdown – Экспорт математических уравнений в LaTeX с Aspose.Words](/words/ru/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

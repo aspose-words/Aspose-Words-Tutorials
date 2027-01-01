@@ -203,4 +203,4 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.docx"))
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Save docx as txt – Export Word Math to LaTeX with C#](/words/zh/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

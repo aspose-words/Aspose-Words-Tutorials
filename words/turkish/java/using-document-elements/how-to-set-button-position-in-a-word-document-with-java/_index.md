@@ -286,6 +286,6 @@ Artık Java kullanarak bir Word belgesinde **düğme konumunu ayarlama**, **dü�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Java’da DocumentBuilder ile form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for .NET ile Word Belgesine Combo Box Form Alanı Ekleme](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Aspose.Words Java ile Word Belgelerini Yükleme: Kapsamlı Rehber](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java’da DocumentBuilder ile form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for .NET ile Word Belgesine Combo Box Form Alanı Ekleme](/words/tr/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Aspose.Words Java ile Word Belgelerini Yükleme: Kapsamlı Rehber](/words/tr/java/document-operations/aspose-words-java-master-word-processing/)

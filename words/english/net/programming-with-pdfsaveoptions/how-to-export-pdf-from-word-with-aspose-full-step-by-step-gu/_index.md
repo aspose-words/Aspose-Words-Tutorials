@@ -195,5 +195,5 @@ Got questions about edge cases—like handling macros, encrypted Word files, or 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Export Word Document Header Footer Bookmarks to PDF Document](/words/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

@@ -164,6 +164,6 @@ Bon codage, et n’hésitez pas à partager vos résultats ou à poser des quest
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Column Chart In A Word Document](/words/fr/net/programming-with-charts/insert-column-chart/)
+- [Insert Area Chart Into A Word Document](/words/fr/net/programming-with-charts/insert-area-chart/)
+- [Insert Scatter Chart in Word Document](/words/fr/net/programming-with-charts/insert-scatter-chart/)

@@ -211,6 +211,6 @@ A: Set `pdf_opts.export_floating_shapes_as_inline_tag = False`. The shapes will 
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Word to PDF Tutorial: Convert DOCX to PDF with Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Save Word as PDF with Aspose.Words – Step‑by‑Step Java Guide](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/ko/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Word to PDF Tutorial: Convert DOCX to PDF with Aspose.Words](/words/ko/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Save Word as PDF with Aspose.Words – Step‑by‑Step Java Guide](/words/ko/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

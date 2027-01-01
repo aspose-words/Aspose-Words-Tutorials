@@ -251,6 +251,6 @@ Hãy thoải mái thử nghiệm với các kích thước khác nhau
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create Word Document with Floating Image in .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Create Word Document with Floating Image in .NET](/words/vi/net/add-content-using-document-builder/insert-floating-image/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/vi/net/header-footer-formatting/create-header-footer/)
+- [Create Accessible PDF from Word – Complete Guide](/words/vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

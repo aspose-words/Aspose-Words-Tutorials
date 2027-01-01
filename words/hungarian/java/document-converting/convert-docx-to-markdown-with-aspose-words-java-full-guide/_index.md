@@ -262,6 +262,6 @@ Van egy saját trükköd, amit meg szeretnél osztani—például SVG-k beágyaz
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [docx konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [HTML konvertálása DOCX-re az Aspose.Words for Java segítségével](/words/english/java/document-converting/converting-html-documents/)
-- [Hogyan konvertáljunk DOCX-et PNG-re Java‑ban – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [docx konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [HTML konvertálása DOCX-re az Aspose.Words for Java segítségével](/words/hu/java/document-converting/converting-html-documents/)
+- [Hogyan konvertáljunk DOCX-et PNG-re Java‑ban – Aspose.Words](/words/hu/java/document-converting/converting-documents-images/)

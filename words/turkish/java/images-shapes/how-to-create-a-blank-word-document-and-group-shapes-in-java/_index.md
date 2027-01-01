@@ -193,6 +193,6 @@ Kodu kendi projeleriniz için özgürce uyarlayın ve sonuçlarınızı yorumlar
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Java ile Word'de dikdörtgen şekil oluşturma – Tam Kılavuz](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Java ile Word Belgesi Oluşturma – Gölge Efektiyle Dikdörtgen Şekil Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekil Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
+- [Java ile Word'de dikdörtgen şekil oluşturma – Tam Kılavuz](/words/tr/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Java ile Word Belgesi Oluşturma – Gölge Efektiyle Dikdörtgen Şekil Ekle](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekil Oluşturma](/words/tr/net/working-with-shapes/add-group-shape/)

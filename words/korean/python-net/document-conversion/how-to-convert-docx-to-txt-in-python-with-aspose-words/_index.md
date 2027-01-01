@@ -177,5 +177,5 @@ By mastering the steps above, you can **export word document txt** in any automa
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert docx to txt – Word를 평문으로 저장하는 완전 가이드](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Word to PDF 튜토리얼: Aspose.Words로 DOCX를 PDF로 변환](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Convert docx to txt – Word를 평문으로 저장하는 완전 가이드](/words/ko/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Word to PDF 튜토리얼: Aspose.Words로 DOCX를 PDF로 변환](/words/ko/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

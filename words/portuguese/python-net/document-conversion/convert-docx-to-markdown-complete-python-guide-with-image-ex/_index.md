@@ -229,5 +229,5 @@ Tem dúvidas sobre casos especiais ou licenciamento? Deixe um comentário abaixo
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/pt/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Convert Docx File To Markdown](/words/pt/net/basic-conversions/docx-to-markdown/)

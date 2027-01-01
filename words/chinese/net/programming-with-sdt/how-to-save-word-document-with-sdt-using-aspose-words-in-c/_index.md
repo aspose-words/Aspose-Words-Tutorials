@@ -229,5 +229,5 @@ class Program
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索项目中的替代实现方式。
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/zh/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/zh/net/add-content-using-document-builder/insert-inline-image/)

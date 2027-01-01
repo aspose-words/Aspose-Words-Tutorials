@@ -215,6 +215,6 @@ Ga vervolgens verder met gerelateerde onderwerpen zoals **hoe je cirkeldiagramge
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [How to create column chart using Aspose.Words for Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/nl/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

@@ -187,6 +187,6 @@ Se você tiver dúvidas sobre licenciamento, dicas de desempenho para documentos
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Documento Word Java – Adicionar Forma Retangular com Efeito de Sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Guia Abrangente para Processamento de Documentos Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Controlar Alterações em Documentos Word usando Aspose.Words Java: Guia Completo de Revisões de Documentos](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Criar Documento Word Java – Adicionar Forma Retangular com Efeito de Sombra](/words/pt/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Guia Abrangente para Processamento de Documentos Word](/words/pt/java/document-operations/aspose-words-java-master-word-processing/)
+- [Controlar Alterações em Documentos Word usando Aspose.Words Java: Guia Completo de Revisões de Documentos](/words/pt/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

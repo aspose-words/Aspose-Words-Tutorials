@@ -263,6 +263,6 @@ Des questions sur la conformité PDF/UA, les licences ou la gestion d’autres �
 
 ## Tutoriels associés
 
-- [Comment enregistrer le document au format pdf avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Convertir DOCX en PDF en Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Comment enregistrer le document au format pdf avec Aspose.Words pour Java](/words/fr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/fr/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Convertir DOCX en PDF en Java](/words/fr/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

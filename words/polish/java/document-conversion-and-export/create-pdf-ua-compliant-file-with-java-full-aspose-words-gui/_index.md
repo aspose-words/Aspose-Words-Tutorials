@@ -288,6 +288,6 @@ Gotowy na kolejny krok? Spróbuj dodać własne tagi językowe, eksperymentuj z 
 
 Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać dokument jako pdf przy użyciu Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Jak konwertować Word na PDF przy użyciu Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Jak tworzyć dokumenty PDF przy użyciu Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [Jak zapisać dokument jako pdf przy użyciu Aspose.Words for Java](/words/pl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Jak konwertować Word na PDF przy użyciu Aspose.Words for Java](/words/pl/java/document-converting/using-document-converting/)
+- [Jak tworzyć dokumenty PDF przy użyciu Aspose.Words for Java | Document Processing API](/words/pl/java/)

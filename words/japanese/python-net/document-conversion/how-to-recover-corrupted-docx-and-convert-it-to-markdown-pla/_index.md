@@ -236,5 +236,5 @@ Aspose.Words が提供するオプションを試して、画像処理、フォ�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Word から LaTeX をエクスポート – DOCX を Markdown に変換する方法](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [docx を復元する – リカバリーモード設定と破損 Word ファイルの開き方](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Word から LaTeX をエクスポート – DOCX を Markdown に変換する方法](/words/ja/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [docx を復元する – リカバリーモード設定と破損 Word ファイルの開き方](/words/ja/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

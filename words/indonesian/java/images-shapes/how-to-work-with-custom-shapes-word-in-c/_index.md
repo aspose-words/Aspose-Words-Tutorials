@@ -264,6 +264,6 @@ Silakan bereksperimen dengan kode, sesuaikan dimensi, atau tambahkan teks di dal
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menyisipkan bentuk dan mengelompokkan beberapa bentuk menggunakan Aspose.Words DocumentBuilder di C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Membuat bentuk persegi panjang dan mengelompokkan beberapa bentuk di C#](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
-- [Cara mengelompokkan bentuk di Word menggunakan C# dan Aspose.Words](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
+- [Cara menyisipkan bentuk dan mengelompokkan beberapa bentuk menggunakan Aspose.Words DocumentBuilder di C#](/words/id/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Membuat bentuk persegi panjang dan mengelompokkan beberapa bentuk di C#](/words/id/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
+- [Cara mengelompokkan bentuk di Word menggunakan C# dan Aspose.Words](/words/id/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)

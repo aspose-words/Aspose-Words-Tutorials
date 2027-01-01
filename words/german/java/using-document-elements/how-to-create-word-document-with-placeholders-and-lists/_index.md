@@ -223,6 +223,6 @@ Experimentieren Sie gern mit verschiedenen Steuerelementtypen, Stiloptionen und 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create Styled Table in Word Document using Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Create Word Document with Aspose.Words for .NET](/words/de/net/add-content-using-document-builder/insert-paragraph/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/de/net/header-footer-formatting/create-header-footer/)
+- [Create Styled Table in Word Document using Aspose.Words for .NET](/words/de/net/working-with-table-styles-and-formatting/create-table-style/)

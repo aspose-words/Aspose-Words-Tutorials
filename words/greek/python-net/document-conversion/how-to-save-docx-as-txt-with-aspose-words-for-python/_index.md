@@ -166,5 +166,5 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση docx ως txt – Εξαγωγή Εξισώσεων σε LaTeX με Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Μετατροπή docx σε txt – Εξαγωγή Εξισώσεων Word ως LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Αποθήκευση docx ως txt – Εξαγωγή Εξισώσεων σε LaTeX με Aspose.Words](/words/el/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Μετατροπή docx σε txt – Εξαγωγή Εξισώσεων Word ως LaTeX](/words/el/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)

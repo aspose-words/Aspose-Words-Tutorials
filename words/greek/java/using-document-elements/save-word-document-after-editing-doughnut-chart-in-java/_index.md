@@ -179,6 +179,6 @@ public class DoughnutChartEditor {
 
 Οι παρακάτω εκπαιδευτικοί οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει ολοκληρωμένα παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας το Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Πώς να αποθηκεύσετε έγγραφο ως pdf με το Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Αποθήκευση Word με κωδικό πρόσβασης χρησιμοποιώντας το Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας το Aspose.Words for Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Πώς να αποθηκεύσετε έγγραφο ως pdf με το Aspose.Words for Java](/words/el/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Αποθήκευση Word με κωδικό πρόσβασης χρησιμοποιώντας το Aspose.Words for Java](/words/el/java/document-loading-and-saving/advance-saving-options/)

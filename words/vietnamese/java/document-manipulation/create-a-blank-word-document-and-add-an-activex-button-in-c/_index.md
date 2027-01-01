@@ -214,5 +214,5 @@ Từ đây bạn có thể khám phá việc thêm các loại điều khiển k
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thêm nút ActiveX vào tài liệu Word với Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Tạo tài liệu Word với nút ActiveX – Hướng dẫn C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Cách thêm nút ActiveX vào tài liệu Word với Aspose.Words](/words/vi/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [Tạo tài liệu Word với nút ActiveX – Hướng dẫn C#](/words/vi/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

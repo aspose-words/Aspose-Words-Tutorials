@@ -201,6 +201,6 @@ string TranslateWithCache(string text)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Using Themes and Styles in Word Document](/words/english/net/programming-with-styles-and-themes/)
-- [Set Theme Properties in Word Document](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/ja/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Using Themes and Styles in Word Document](/words/ja/net/programming-with-styles-and-themes/)
+- [Set Theme Properties in Word Document](/words/ja/net/programming-with-styles-and-themes/set-theme-properties/)

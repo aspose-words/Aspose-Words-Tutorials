@@ -190,6 +190,6 @@ Dari sini Anda dapat menjelajahi fitur lebih lanjut seperti mengelompokkan chart
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Buat Dokumen Word Java – Tambahkan Shape Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Sisipkan Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Buat Group Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-shapes/add-group-shape/)
+- [Buat Dokumen Word Java – Tambahkan Shape Persegi Panjang dengan Efek Bayangan](/words/id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Sisipkan Shape dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-shapes/insert-shape/)

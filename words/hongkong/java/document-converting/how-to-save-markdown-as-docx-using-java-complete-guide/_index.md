@@ -190,6 +190,6 @@ A: Absolutely. After loading the Markdown, call `doc.save("output.pdf")` and Asp
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Convert DOCX to Markdown with Math Export – Full Java Guide](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [Save docx as markdown with Aspose.Words – Complete Guide](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Convert DOCX to Markdown with Math Export – Full Java Guide](/words/zh-hant/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [Save docx as markdown with Aspose.Words – Complete Guide](/words/zh-hant/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)

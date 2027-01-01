@@ -167,6 +167,6 @@ Bạn có thể tự do thử nghiệm các biến thể, chẳng hạn như ẩ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Ẩn trục biểu đồ trong tài liệu Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Hiển thị/Ẩn nội dung được đánh dấu trong tài liệu Word](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Chèn hình ảnh nội tuyến trong tài liệu Word bằng Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Ẩn trục biểu đồ trong tài liệu Word](/words/vi/net/programming-with-charts/hide-chart-axis/)
+- [Hiển thị/Ẩn nội dung được đánh dấu trong tài liệu Word](/words/vi/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Chèn hình ảnh nội tuyến trong tài liệu Word bằng Aspose.Words](/words/vi/net/add-content-using-document-builder/insert-inline-image/)

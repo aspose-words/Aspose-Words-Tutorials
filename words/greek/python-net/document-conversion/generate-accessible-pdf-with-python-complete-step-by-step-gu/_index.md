@@ -270,6 +270,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες λειτουργίες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Βελτιστοποίηση Σελιδοδεικτών PDF Χρησιμοποιώντας Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Προχωρημένος Χειρισμός PDF με Aspose.Words for Python&#58; Ένας Πλήρης Οδηγός](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Διαχείριση PDF με Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Βελτιστοποίηση Σελιδοδεικτών PDF Χρησιμοποιώντας Aspose.Words for Python](/words/el/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Προχωρημένος Χειρισμός PDF με Aspose.Words for Python&#58; Ένας Πλήρης Οδηγός](/words/el/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Διαχείριση PDF με Aspose Words Python](/words/el/python-net/document-operations/aspose-words-python-pdf-manipulation/)

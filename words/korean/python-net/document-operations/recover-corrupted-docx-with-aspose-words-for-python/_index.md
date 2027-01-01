@@ -217,6 +217,6 @@ if __name__ == "__main__":
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Recover Corrupted DOCX – Aspose.Words for Python을 사용한 완전 가이드](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [Recover Corrupted DOCX – 복구 모드 활성화 및 페이지 가져오기 완전 가이드](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Recover Corrupted DOCX 및 PDF 변환 Aspose.Words (Python) 사용](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Recover Corrupted DOCX – Aspose.Words for Python을 사용한 완전 가이드](/words/ko/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Recover Corrupted DOCX – 복구 모드 활성화 및 페이지 가져오기 완전 가이드](/words/ko/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Recover Corrupted DOCX 및 PDF 변환 Aspose.Words (Python) 사용](/words/ko/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

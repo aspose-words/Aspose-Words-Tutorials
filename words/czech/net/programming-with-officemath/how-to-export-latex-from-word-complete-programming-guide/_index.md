@@ -214,4 +214,4 @@ Máte otázky ohledně okrajových případů, jako je zpracování vnořených 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Uložení dokumentu jako Txt – Export Word Math do LaTeXu v C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Uložení dokumentu jako Txt – Export Word Math do LaTeXu v C#](/words/cs/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

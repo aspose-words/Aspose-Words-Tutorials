@@ -208,6 +208,6 @@ Om du stöter på problem—kanske en konstig XML‑del som vägrar att läsas i
 
 ## Vad bör du lära dig härnäst?
 
-- [Återställ korrupt DOCX – Öppna & läs in Word-dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Återställ korrupt DOCX & konvertera Word till Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Hur man implementerar kommentarer och svar i Word-dokument med Aspose.Words för Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Återställ korrupt DOCX – Öppna & läs in Word-dokument](/words/sv/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Återställ korrupt DOCX & konvertera Word till Markdown](/words/sv/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Hur man implementerar kommentarer och svar i Word-dokument med Aspose.Words för Python](/words/sv/python-net/annotations-comments/aspose-words-python-comments-replies/)

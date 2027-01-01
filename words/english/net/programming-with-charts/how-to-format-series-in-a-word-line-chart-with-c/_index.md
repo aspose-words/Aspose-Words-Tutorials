@@ -173,6 +173,6 @@ Feel free to adapt this pattern to generate dashboards, financial reports, or an
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Create a Line Chart in Word using Aspose.Words for .NET](/words/net/working-with-charts/create-chart-using-shape/)
+- [Insert Column Chart In A Word Document](/words/net/programming-with-charts/insert-column-chart/)
+- [Insert Area Chart in Word Document | Aspose.Words for .NET](/words/net/working-with-charts/insert-area-chart/)

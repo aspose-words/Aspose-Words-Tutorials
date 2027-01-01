@@ -202,6 +202,6 @@ Kísérletezz különböző `layout` és `resolution` értékekkel, hogy megtal�
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [RTF képek kezelése optimalizálása Pythonban az Aspose.Words API-val: mentés WMF-ként és kompatibilitás biztosítása](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
-- [DOCX konvertálása fix-formátumú XAML-re Pythonban az Aspose.Words segítségével: átfogó útmutató](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [RTF képek kezelése optimalizálása Pythonban az Aspose.Words API-val: mentés WMF-ként és kompatibilitás biztosítása](/words/hu/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
+- [DOCX konvertálása fix-formátumú XAML-re Pythonban az Aspose.Words segítségével: átfogó útmutató](/words/hu/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Beágyazott kép beszúrása Word dokumentumba az Aspose.Words használatával](/words/hu/net/add-content-using-document-builder/insert-inline-image/)

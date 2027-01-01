@@ -249,6 +249,6 @@ Aspose.Words कई `ShapeType` मानों का समर्थन कर
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर सीखने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.Words DocumentBuilder का उपयोग करके C# में shape डालें और कई shapes को समूहित करें](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में Group Shape बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words for .NET में DocumentBuilder का उपयोग करके कंटेंट डालें](/words/english/net/add-content-using-document-builder/)
+- [Aspose.Words DocumentBuilder का उपयोग करके C# में shape डालें और कई shapes को समूहित करें](/words/hi/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में Group Shape बनाएं](/words/hi/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET में DocumentBuilder का उपयोग करके कंटेंट डालें](/words/hi/net/add-content-using-document-builder/)

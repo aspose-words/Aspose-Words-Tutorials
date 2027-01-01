@@ -291,6 +291,6 @@ Si cambias `options.Model` a `SummarizationModel.Google`, verás un párrafo con
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Documento Word - Buscar y reemplazar texto](/words/english/net/find-and-replace-text/)
-- [Rangos obtener texto en documento Word](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Copiar texto marcado en documento Word](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Documento Word - Buscar y reemplazar texto](/words/es/net/find-and-replace-text/)
+- [Rangos obtener texto en documento Word](/words/es/net/programming-with-ranges/ranges-get-text/)
+- [Copiar texto marcado en documento Word](/words/es/net/programming-with-bookmarks/copy-bookmarked-text/)

@@ -260,6 +260,6 @@ Apache POI самостоятельно определяет кодировку 
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как конвертировать RTF‑текст с кодировкой UTF-8 в Java с помощью Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Как установить параметры в Aspose.Words for Java – полное руководство](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Восстановление повреждённого DOCX‑документа Word с помощью Aspose.Words LoadOptions – руководство для Java](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [Как конвертировать RTF‑текст с кодировкой UTF-8 в Java с помощью Aspose.Words](/words/ru/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Как установить параметры в Aspose.Words for Java – полное руководство](/words/ru/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Восстановление повреждённого DOCX‑документа Word с помощью Aspose.Words LoadOptions – руководство для Java](/words/ru/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

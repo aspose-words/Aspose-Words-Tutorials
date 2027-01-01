@@ -176,6 +176,6 @@ Als Nächstes erkunden Sie die **Aspose.Words‑Chart**‑API, um Legenden, Achs
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
-- [Einfügen eines Säulendiagramms in Word mit Aspose.Words für .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Einfügen eines einfachen Säulendiagramms in Word mit Aspose.Words für .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/de/java/document-conversion-and-export/using-charts/)
+- [Einfügen eines Säulendiagramms in Word mit Aspose.Words für .NET](/words/de/net/working-with-charts/insert-column-chart/)
+- [Einfügen eines einfachen Säulendiagramms in Word mit Aspose.Words für .NET](/words/de/net/working-with-charts/insert-simple-column-chart/)

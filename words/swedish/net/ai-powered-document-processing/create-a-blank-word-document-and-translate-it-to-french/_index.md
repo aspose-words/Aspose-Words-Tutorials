@@ -221,6 +221,6 @@ När programmet körs skapas Word-filen `BlankDocument_WithFrenchText.docx` och 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Word-dokument med Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Skapa ett flersidigt Word-dokument med Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
-- [Skapa och formatera ett Word-dokument i Aspose.Words för .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [Skapa Word-dokument med Aspose.Words för .NET](/words/sv/net/add-content-using-document-builder/insert-paragraph/)
+- [Skapa ett flersidigt Word-dokument med Aspose.Words](/words/sv/net/add-content-using-document-builder/insert-break/)
+- [Skapa och formatera ett Word-dokument i Aspose.Words för .NET](/words/sv/net/document-styling/apply-paragraph-style/)

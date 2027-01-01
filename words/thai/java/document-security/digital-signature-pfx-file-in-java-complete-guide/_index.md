@@ -252,6 +252,6 @@ MEUCIQDa1b... (truncated for brevity)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจคของคุณ
 
-- [Add Digital Signature to PDF using Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
-- [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Aspose Words Java Digital Signature Management](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Add Digital Signature to PDF using Certificate Holder](/words/th/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
+- [Detect Digital Signature on Word Document](/words/th/net/programming-with-fileformat/detect-document-signatures/)
+- [Aspose Words Java Digital Signature Management](/words/th/java/security-protection/aspose-words-java-digital-signature-management/)

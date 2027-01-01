@@ -229,6 +229,6 @@ Aspose.Words 将数值存为 double，独立于地区设置，因此不会出现
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程演示的技巧之上。每篇资源均提供完整可运行的代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 Word 中使用 Aspose.Words for .NET 插入柱形图](/words/english/net/working-with-charts/insert-column-chart/)
-- [在 Word 中使用 Aspose.Words for .NET 插入简易柱形图](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [在 Word 文档中插入面积图 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [在 Word 中使用 Aspose.Words for .NET 插入柱形图](/words/zh/net/working-with-charts/insert-column-chart/)
+- [在 Word 中使用 Aspose.Words for .NET 插入简易柱形图](/words/zh/net/working-with-charts/insert-simple-column-chart/)
+- [在 Word 文档中插入面积图 | Aspose.Words for .NET](/words/zh/net/working-with-charts/insert-area-chart/)

@@ -154,5 +154,5 @@ Siéntete libre de adaptar el código a tus propias necesidades de informes o ge
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear un documento Word en blanco y agrupar formas en C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [Cómo agrupar formas en Word y agregar formas a un documento Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [Cómo crear un documento Word en blanco y agrupar formas en C#](/words/es/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [Cómo agrupar formas en Word y agregar formas a un documento Word](/words/es/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

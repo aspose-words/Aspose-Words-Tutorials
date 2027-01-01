@@ -227,6 +227,6 @@ A: `docx2pdf` relies on Microsoft Word installed on Windows, while Aspose.Words 
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Word에서 LaTeX 내보내기: DOCX를 Markdown으로 변환하고 PDF로 저장](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Aspose.Words for Java를 사용해 Word를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
-- [Aspose.Words for Java를 사용해 HTML을 로드하고 DOCX로 저장하는 방법](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Word에서 LaTeX 내보내기: DOCX를 Markdown으로 변환하고 PDF로 저장](/words/ko/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Aspose.Words for Java를 사용해 Word를 PDF로 변환하는 방법](/words/ko/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java를 사용해 HTML을 로드하고 DOCX로 저장하는 방법](/words/ko/java/document-loading-and-saving/loading-and-saving-html-documents/)

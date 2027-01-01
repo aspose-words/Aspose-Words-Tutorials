@@ -210,6 +210,6 @@ public class PieChartFormattingDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java 用 Aspose.Words でカラムチャートを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word Chart API の使用](/words/english/net/programming-with-charts/)
-- [Aspose.Words for .NET を使用して Word にバブルチャートを挿入する](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Java 用 Aspose.Words でカラムチャートを作成する方法](/words/ja/java/document-conversion-and-export/using-charts/)
+- [Word Chart API の使用](/words/ja/net/programming-with-charts/)
+- [Aspose.Words for .NET を使用して Word にバブルチャートを挿入する](/words/ja/net/working-with-charts/insert-bubble-chart/)

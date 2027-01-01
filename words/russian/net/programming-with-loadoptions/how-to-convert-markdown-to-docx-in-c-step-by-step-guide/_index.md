@@ -208,6 +208,6 @@ foreach (var mdFile in Directory.GetFiles(@"C:\Docs\MarkdownBatch", "*.md"))
 
 Следующие руководства охватывают смежные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Сохранить документ как DOCX – Конвертировать Markdown в Word с помощью Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Как конвертировать docx в markdown с использованием Aspose.Words для Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-- [Как сохранить Word как PDF и конвертировать DOCX в Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Сохранить документ как DOCX – Конвертировать Markdown в Word с помощью Java](/words/ru/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Как конвертировать docx в markdown с использованием Aspose.Words для Java](/words/ru/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Как сохранить Word как PDF и конвертировать DOCX в Markdown](/words/ru/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

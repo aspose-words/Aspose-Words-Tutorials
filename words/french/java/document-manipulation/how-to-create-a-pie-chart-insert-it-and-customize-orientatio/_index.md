@@ -186,5 +186,5 @@ N'hésitez pas à modifier les données, l'index de la tranche ou l'angle de rot
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment insérer un diagramme circulaire dans un document Word avec Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Comment exploser une tranche de diagramme circulaire en Java – tutoriel de diagramme Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Comment insérer un diagramme circulaire dans un document Word avec Java](/words/fr/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Comment exploser une tranche de diagramme circulaire en Java – tutoriel de diagramme Aspose.Words](/words/fr/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)

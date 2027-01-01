@@ -221,6 +221,6 @@ public class FontConfig {
 
 ## संबंधित ट्यूटोरियल
 
-- [फ़ॉन्ट फ़ॉलबैक सेटिंग्स सेट करें](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [फ़ॉन्ट फ़ॉलबैक सेटिंग्स सेट करें](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [फ़ॉन्ट फ़ॉलबैक सेटिंग्स सेट करें](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [फ़ॉन्ट फ़ॉलबैक सेटिंग्स सेट करें](/words/hi/net/working-with-fonts/set-font-fallback-settings/)
+- [फ़ॉन्ट फ़ॉलबैक सेटिंग्स सेट करें](/words/hi/net/working-with-fonts/set-font-fallback-settings/)
+- [फ़ॉन्ट फ़ॉलबैक सेटिंग्स सेट करें](/words/hi/net/working-with-fonts/set-font-fallback-settings/)

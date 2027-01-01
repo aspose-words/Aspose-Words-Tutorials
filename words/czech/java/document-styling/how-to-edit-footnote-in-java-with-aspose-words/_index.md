@@ -212,6 +212,6 @@ Každé z těchto rozšíření staví na stejné API vrstvě, kterou jste použ
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Nastavit pozici poznámky pod čarou a koncové poznámky](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Jak nastavit LoadOptions v Aspose.Words pro Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Nastavit pozici poznámky pod čarou a koncové poznámky](/words/cs/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Jak nastavit LoadOptions v Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/using-load-options/)

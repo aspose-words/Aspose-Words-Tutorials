@@ -201,6 +201,6 @@ Innen tovább felfedezheted a további űrlapvezérlőket (`Forms2OleControlType
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess a saját projektjeidben.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Add a watermark to a document using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to save document as pdf with Aspose.Words for Java](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Add a watermark to a document using Aspose.Words for Java](/words/hu/java/document-conversion-and-export/using-watermarks-to-documents/)

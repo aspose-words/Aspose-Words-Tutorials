@@ -223,5 +223,5 @@ Van kérdése, vagy talált egy okos megoldást? Hagyjon megjegyzést alább, os
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Sérült DOCX helyreállítása és Word konvertálása Markdownra](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/hu/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Sérült DOCX helyreállítása és Word konvertálása Markdownra](/words/hu/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

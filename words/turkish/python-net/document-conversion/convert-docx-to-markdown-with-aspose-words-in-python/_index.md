@@ -179,5 +179,5 @@ python convert_docx.py
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım‑adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/tr/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [How to Export LaTeX from Word – Convert DOCX to Markdown](/words/tr/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

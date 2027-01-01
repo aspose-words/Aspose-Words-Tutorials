@@ -231,6 +231,6 @@ Translated file saved as: C:\Projects\TranslateDemo\output_fr.docx
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南展示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何将 DOCX 翻译成法语并实现文档翻译自动化](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [创建空白 Word 文档并将其翻译成法语](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [如何在 C# 中使用 AI 将 docx 翻译成法语](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [如何将 DOCX 翻译成法语并实现文档翻译自动化](/words/zh/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [创建空白 Word 文档并将其翻译成法语](/words/zh/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [如何在 C# 中使用 AI 将 docx 翻译成法语](/words/zh/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

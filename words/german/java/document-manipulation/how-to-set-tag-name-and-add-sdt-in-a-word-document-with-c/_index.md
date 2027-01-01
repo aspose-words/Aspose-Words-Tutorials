@@ -219,5 +219,5 @@ Von hier aus
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Inhalte mit Document Builder in Aspose.Words für .NET hinzufügen](/words/english/net/add-content-using-document-builder/)
-- [Word‑Dokument – Wie man Inhalte entfernt](/words/english/net/remove-content/)
+- [Inhalte mit Document Builder in Aspose.Words für .NET hinzufügen](/words/de/net/add-content-using-document-builder/)
+- [Word‑Dokument – Wie man Inhalte entfernt](/words/de/net/remove-content/)

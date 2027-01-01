@@ -217,5 +217,5 @@ Document saved to: YOUR_DIRECTORY\output.docx
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधी विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करेंगे।
 
-- [Aspose.Words for .NET में Document Builder का उपयोग करके कंटेंट जोड़ें](/words/english/net/add-content-using-document-builder/)
-- [Word दस्तावेज़ - कंटेंट कैसे हटाएँ](/words/english/net/remove-content/)
+- [Aspose.Words for .NET में Document Builder का उपयोग करके कंटेंट जोड़ें](/words/hi/net/add-content-using-document-builder/)
+- [Word दस्तावेज़ - कंटेंट कैसे हटाएँ](/words/hi/net/remove-content/)

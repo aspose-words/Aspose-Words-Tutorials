@@ -259,5 +259,5 @@ $$
 
 ## What Should You Learn Next?
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/ja/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/ja/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

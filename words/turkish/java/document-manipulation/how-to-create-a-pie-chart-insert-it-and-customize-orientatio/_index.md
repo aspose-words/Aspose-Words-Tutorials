@@ -185,5 +185,5 @@ Verileri, dilim indeksini veya döndürme açısını kendi raporlama ihtiyaçla
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir ve ek API özelliklerini hâkim olmanıza ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olur.
 
-- [Java kullanarak bir Word belgesine pasta grafiği ekleme](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Java’da pasta dilimini patlatma – Aspose.Words grafik öğreticisi](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Java kullanarak bir Word belgesine pasta grafiği ekleme](/words/tr/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Java’da pasta dilimini patlatma – Aspose.Words grafik öğreticisi](/words/tr/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)

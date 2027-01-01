@@ -315,6 +315,6 @@ A: Ενεργοποιήστε `options.PreserveNumberedLists = true`. Η σύν�
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Σύνοψη Εγγράφου Word με Aspose.Words AI – Πλήρης Οδηγός](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [Πώς να ελέγξετε τη γραμματική και να συνοψίσετε έγγραφο Word με Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [Πώς να συνοψίσετε έγγραφο Word με OpenAI σε C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- [Σύνοψη Εγγράφου Word με Aspose.Words AI – Πλήρης Οδηγός](/words/el/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- [Πώς να ελέγξετε τη γραμματική και να συνοψίσετε έγγραφο Word με Aspose.Words AI](/words/el/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
+- [Πώς να συνοψίσετε έγγραφο Word με OpenAI σε C#](/words/el/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)

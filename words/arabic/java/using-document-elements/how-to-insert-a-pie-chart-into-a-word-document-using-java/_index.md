@@ -250,6 +250,6 @@ public class PieChartExample {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [إخفاء محور المخطط في مستند Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [إنشاء مخطط خطي في Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-charts/)
+- [إخفاء محور المخطط في مستند Word](/words/ar/net/programming-with-charts/hide-chart-axis/)
+- [إنشاء مخطط خطي في Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-charts/create-chart-using-shape/)

@@ -201,6 +201,6 @@ Eğer herhangi bir sorunla karşılaştıysanız, aşağıya yorum bırakın. Ko
 
 Bu öğreticide gösterilen teknikler üzerine inşa edilen ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for Java ile Word'ü PDF'ye Dönüştürme](/words/english/java/document-converting/using-document-converting/)
-- [Aspose.Words ile docx'i pdf olarak kaydet – Tam C# Rehberi](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Word'den LaTeX Dışa Aktarma: DOCX'i Markdown'a Dönüştürme ve PDF Olarak Kaydetme](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Aspose.Words for Java ile Word'ü PDF'ye Dönüştürme](/words/tr/java/document-converting/using-document-converting/)
+- [Aspose.Words ile docx'i pdf olarak kaydet – Tam C# Rehberi](/words/tr/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word'den LaTeX Dışa Aktarma: DOCX'i Markdown'a Dönüştürme ve PDF Olarak Kaydetme](/words/tr/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

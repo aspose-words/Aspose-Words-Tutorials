@@ -212,6 +212,6 @@ System.out.println("Shape hidden flag: " + hiddenShape.isHidden()); // prints tr
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء شكل مستطيل في Word باستخدام Java – دليل كامل](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [إضافة ظل إلى الشكل في Word – دليل Aspose.Words الكامل](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [إنشاء مستند Word بـ Java – إضافة شكل مستطيل مع تأثير الظل](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [إنشاء شكل مستطيل في Word باستخدام Java – دليل كامل](/words/ar/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [إضافة ظل إلى الشكل في Word – دليل Aspose.Words الكامل](/words/ar/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- [إنشاء مستند Word بـ Java – إضافة شكل مستطيل مع تأثير الظل](/words/ar/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

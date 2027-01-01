@@ -150,5 +150,5 @@ Probieren Sie gern verschiedene Speicheroptionen aus – z. B. das Einbetten v
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [PDF aus Word erstellen – Vollständiger Python‑Leitfaden mit Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Barrierefreies PDF aus Word mit Python erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [PDF aus Word erstellen – Vollständiger Python‑Leitfaden mit Aspose.Words](/words/de/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Barrierefreies PDF aus Word mit Python erstellen – Schritt‑für‑Schritt‑Anleitung](/words/de/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

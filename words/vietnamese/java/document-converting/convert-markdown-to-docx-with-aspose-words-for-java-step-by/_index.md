@@ -250,5 +250,5 @@ Mỗi phần mở rộng này dựa trên cùng một khái niệm cốt lõi c�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi docx sang markdown – Xuất công thức toán học sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Chuyển đổi tệp Docx sang Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Chuyển đổi docx sang markdown – Xuất công thức toán học sang LaTeX với Aspose.Words](/words/vi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Chuyển đổi tệp Docx sang Markdown](/words/vi/net/basic-conversions/docx-to-markdown/)

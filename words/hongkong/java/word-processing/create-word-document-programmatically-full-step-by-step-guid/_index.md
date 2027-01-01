@@ -263,6 +263,6 @@ Document saved successfully to: C:\YourPath\WordAutomationDemo\Output\SDT.docx
 
 以下教學與本篇內容緊密相關，能進一步延伸本指南所示的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Create a Word Document with Table of Contents in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Create New Word Document](/words/zh-hant/net/add-content-using-documentbuilder/create-new-document/)
+- [Create a Word Document with Table Using Aspose.Words](/words/zh-hant/net/add-content-using-document-builder/build-table/)
+- [Create a Word Document with Table of Contents in .NET](/words/zh-hant/net/add-content-using-document-builder/insert-table-contents/)

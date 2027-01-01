@@ -188,6 +188,6 @@ Voel je vrij om te experimenteren met verschillende datasets, stijlopties, of ze
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een pie chart in een Word‑document in te voegen met Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Hoe Word op te slaan als PDF en een toegankelijke PDF te maken in Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [Hoe een diagram in Word te maken met Java en Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [Hoe een pie chart in een Word‑document in te voegen met Java](/words/nl/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Hoe Word op te slaan als PDF en een toegankelijke PDF te maken in Java](/words/nl/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [Hoe een diagram in Word te maken met Java en Aspose.Words](/words/nl/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

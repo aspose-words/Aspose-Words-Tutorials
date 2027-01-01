@@ -227,6 +227,6 @@ Boa codificação!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Inserir gráfico de colunas no Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Inserir gráfico de área em documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Criar gráfico de dispersão no Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Inserir gráfico de colunas no Word usando Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-column-chart/)
+- [Inserir gráfico de área em documento Word | Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-area-chart/)
+- [Criar gráfico de dispersão no Word usando Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-scatter-chart/)

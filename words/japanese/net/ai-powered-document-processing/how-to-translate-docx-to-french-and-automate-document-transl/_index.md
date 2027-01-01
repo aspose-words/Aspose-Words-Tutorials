@@ -244,6 +244,6 @@ Summary written to YOUR_DIRECTORY/summary_20230817_143200.txt
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java テキスト要約と翻訳（Aspose.Words & AI）](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [Python における AI 要約と翻訳：Aspose.Words と OpenAI ガイド](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Aspose.Words for Java でプレーンテキストファイルを作成する方法](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Java テキスト要約と翻訳（Aspose.Words & AI）](/words/ja/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [Python における AI 要約と翻訳：Aspose.Words と OpenAI ガイド](/words/ja/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Aspose.Words for Java でプレーンテキストファイルを作成する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-text-files/)

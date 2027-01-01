@@ -219,6 +219,6 @@ Now that you know how to **create word document programmatically**, **insert com
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Aspose.Words for .NET을 사용해 Word 문서 만들기](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words를 사용해 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [새 Word 문서 만들기](/words/ko/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words for .NET을 사용해 Word 문서 만들기](/words/ko/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words를 사용해 Word 문서에 인라인 이미지 삽입](/words/ko/net/add-content-using-document-builder/insert-inline-image/)

@@ -233,5 +233,5 @@ Farklı etiket türleri, stiller ve dosya formatlarıyla denemeler yapmaktan çe
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Word'ü PDF olarak kaydetme – Aspose.Words – Tam C# Kılavuzu](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Aspose.Words ile Word Belgesine Satır İçi Görsel Ekle](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Word'ü PDF olarak kaydetme – Aspose.Words – Tam C# Kılavuzu](/words/tr/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words ile Word Belgesine Satır İçi Görsel Ekle](/words/tr/net/add-content-using-document-builder/insert-inline-image/)

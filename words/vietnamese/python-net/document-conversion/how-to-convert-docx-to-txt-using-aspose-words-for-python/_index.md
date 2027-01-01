@@ -214,6 +214,6 @@ Sẵn sàng tự động hoá pipeline tài liệu của mình? Hãy thử chuy�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to convert docx to txt in Python with Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [How to convert docx to txt in Python with Aspose.Words](/words/vi/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/vi/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [Convert docx to txt – Complete Guide to Saving Word as Plain Text](/words/vi/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

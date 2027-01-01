@@ -197,6 +197,6 @@ Sonraki adımda, **timestamped signatures**, **Aspose.PDF ile PDF dosyalarını 
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for Java ile Dijital İmza Doğrulama](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Aspose Words Java Dijital İmza Yönetimi](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Aspose Words Java Dijital İmza Yönetimi](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Aspose.Words for Java ile Dijital İmza Doğrulama](/words/tr/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Aspose Words Java Dijital İmza Yönetimi](/words/tr/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Aspose Words Java Dijital İmza Yönetimi](/words/tr/java/security-protection/aspose-words-java-digital-signature-management/)

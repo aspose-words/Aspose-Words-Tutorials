@@ -193,6 +193,6 @@ Ouvrez le fichier résultant dans Microsoft Word ou LibreOffice Writer pour vér
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Traitement de texte avec notes de bas de page et notes de fin](/words/english/net/working-with-footnote-and-endnote/)
-- [Définir la position des notes de bas de page et des notes de fin](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Comment afficher les informations de version d’Aspose.Words en Java : guide complet](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Traitement de texte avec notes de bas de page et notes de fin](/words/fr/net/working-with-footnote-and-endnote/)
+- [Définir la position des notes de bas de page et des notes de fin](/words/fr/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Comment afficher les informations de version d’Aspose.Words en Java : guide complet](/words/fr/java/getting-started/aspose-words-java-version-info/)

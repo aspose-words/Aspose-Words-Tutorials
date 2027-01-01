@@ -270,6 +270,6 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่อธิบายในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [เพิ่มประสิทธิภาพบุ๊คมาร์ค PDF ด้วย Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [การจัดการ PDF ขั้นสูงด้วย Aspose.Words for Python: คู่มือฉบับสมบูรณ์](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python การจัดการ PDF](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [เพิ่มประสิทธิภาพบุ๊คมาร์ค PDF ด้วย Aspose.Words for Python](/words/th/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [การจัดการ PDF ขั้นสูงด้วย Aspose.Words for Python: คู่มือฉบับสมบูรณ์](/words/th/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python การจัดการ PDF](/words/th/python-net/document-operations/aspose-words-python-pdf-manipulation/)

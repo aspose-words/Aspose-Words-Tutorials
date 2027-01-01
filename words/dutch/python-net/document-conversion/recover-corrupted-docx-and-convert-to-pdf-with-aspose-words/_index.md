@@ -295,6 +295,6 @@ We hebben een volledige end‑to‑end workflow doorlopen die **corrupt DOCX her
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Corrupt DOCX herstellen & Word naar Markdown converteren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Corrupt DOCX herstellen – Openen & laden Word‑document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Hoe LaTeX exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Corrupt DOCX herstellen & Word naar Markdown converteren](/words/nl/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Corrupt DOCX herstellen – Openen & laden Word‑document](/words/nl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Hoe LaTeX exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/nl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

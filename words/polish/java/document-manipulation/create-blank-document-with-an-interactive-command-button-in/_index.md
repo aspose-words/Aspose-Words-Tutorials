@@ -223,6 +223,6 @@ Następnie rozważ zgłębienie poniższych tematów powiązanych:
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Utwórz projekt VBA w dokumencie Word](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Utwórz projekt VBA w dokumencie Word](/words/pl/net/working-with-vba-macros/create-vba-project/)
+- [Utwórz nowy dokument Word](/words/pl/net/add-content-using-documentbuilder/create-new-document/)

@@ -276,6 +276,6 @@ Artık Aspose.Words kullanarak **kod içinde forms2olecontrol oluşturmayı**, `
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [.NET için Aspose.Words kullanarak Word belgesinde Grup Şekli oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words ile Word'de dikdörtgen şekil oluşturma – Adım adım rehber](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [.NET için Aspose.Words kullanarak Word belgesinde Grup Şekli oluşturma](/words/tr/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words ile Word'de dikdörtgen şekil oluşturma – Adım adım rehber](/words/tr/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

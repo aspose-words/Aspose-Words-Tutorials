@@ -192,6 +192,6 @@ print(f"Document successfully saved as image: {output_path}")
 
 ต่อไปคุณอาจสำรวจ:
 
-- [เพิ่มประสิทธิภาพการจัดการภาพ RTF ใน Python ด้วย Aspose.Words API: บันทึกเป็น WMF และรับรองความเข้ากันได้](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
-- [แปลง DOCX เป็น XAML แบบ Fixed-Form ใน Python ด้วย Aspose.Words: คู่มือครบถ้วน](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [แทรกรูปภาพ Inline ในเอกสาร Word ด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [เพิ่มประสิทธิภาพการจัดการภาพ RTF ใน Python ด้วย Aspose.Words API: บันทึกเป็น WMF และรับรองความเข้ากันได้](/words/th/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
+- [แปลง DOCX เป็น XAML แบบ Fixed-Form ใน Python ด้วย Aspose.Words: คู่มือครบถ้วน](/words/th/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [แทรกรูปภาพ Inline ในเอกสาร Word ด้วย Aspose.Words](/words/th/net/add-content-using-document-builder/insert-inline-image/)

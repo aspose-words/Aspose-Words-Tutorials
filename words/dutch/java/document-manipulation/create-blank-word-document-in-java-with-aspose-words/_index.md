@@ -181,5 +181,5 @@ Het document is verder leeg, wat bevestigt dat je succesvol **create blank word 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word-document maken in Java – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Hoe een platte‑tekst‑bestand te maken met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Word-document maken in Java – Rechthoekvorm toevoegen met schaduweffect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hoe een platte‑tekst‑bestand te maken met Aspose.Words for Java](/words/nl/java/document-loading-and-saving/saving-documents-as-text-files/)

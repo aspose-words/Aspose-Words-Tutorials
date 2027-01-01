@@ -208,4 +208,4 @@ Feel free to experiment with the settings and integrate the script into your doc
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Save docx as txt – Export Word Math to LaTeX with C#](/words/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

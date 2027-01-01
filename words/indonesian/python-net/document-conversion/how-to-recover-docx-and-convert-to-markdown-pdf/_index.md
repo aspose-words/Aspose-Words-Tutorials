@@ -173,4 +173,4 @@ Berikut adalah skrip lengkap yang siap dijalankan dan menggabungkan setiap langk
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Pulihkan DOCX Rusak & Konversi Word ke Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Pulihkan DOCX Rusak & Konversi Word ke Markdown](/words/id/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

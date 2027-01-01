@@ -252,6 +252,6 @@ Neváhejte přizpůsobit ukázku vlastním šablonám, datovým modelům a struk
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nahradit zástupné znaky v souborech docx pomocí Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [Jak provést hromadnou korespondenci a převést DOCX do PDF v C# – Kompletní průvodce Aspose](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Jak sloučit více souborů DOCX pomocí Aspose.Words pro Java](/words/english/java/document-merging/using-document-merging/)
+- [Jak nahradit zástupné znaky v souborech docx pomocí Aspose.Words](/words/cs/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [Jak provést hromadnou korespondenci a převést DOCX do PDF v C# – Kompletní průvodce Aspose](/words/cs/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Jak sloučit více souborů DOCX pomocí Aspose.Words pro Java](/words/cs/java/document-merging/using-document-merging/)

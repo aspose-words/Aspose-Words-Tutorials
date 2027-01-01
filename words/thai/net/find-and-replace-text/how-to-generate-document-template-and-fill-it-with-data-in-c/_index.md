@@ -216,6 +216,6 @@ Verification – name found: True
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการดำเนินการทางเลือกในโครงการของคุณ.
 
-- [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Generate Word Document](/words/english/java/word-processing/generate-word-document/)
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word Document - Find And Replace Text](/words/th/net/find-and-replace-text/)
+- [Generate Word Document](/words/th/java/word-processing/generate-word-document/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/th/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

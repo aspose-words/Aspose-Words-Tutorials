@@ -198,6 +198,6 @@ if __name__ == "__main__":
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式。每篇资源都提供了完整可运行的代码示例和逐步解释。
 
-- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [save docx as txt – Complete Guide to Export Word Equations](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [convert docx to txt and export equations from Word as LaTeX – Complete Guide](/words/zh/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [save docx as txt – Export Word Math to LaTeX with Python](/words/zh/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [save docx as txt – Complete Guide to Export Word Equations](/words/zh/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

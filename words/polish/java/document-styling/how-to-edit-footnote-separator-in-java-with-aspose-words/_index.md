@@ -253,6 +253,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wstaw separator stylu dokumentu w Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Pobierz separator stylu akapitu w dokumencie Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [Jak ładować dokumenty Word przy użyciu Aspose.Words Java: Kompletny przewodnik](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Wstaw separator stylu dokumentu w Word](/words/pl/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Pobierz separator stylu akapitu w dokumencie Word](/words/pl/net/document-formatting/get-paragraph-style-separator/)
+- [Jak ładować dokumenty Word przy użyciu Aspose.Words Java: Kompletny przewodnik](/words/pl/java/document-operations/aspose-words-java-master-word-processing/)

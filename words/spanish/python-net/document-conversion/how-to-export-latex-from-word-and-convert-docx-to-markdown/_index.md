@@ -197,4 +197,4 @@ Al dominar **cómo exportar LaTeX**, desbloqueas una forma rápida y fiable de *
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo exportar LaTeX desde Word – Convertir Word a TXT](/words/english/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)
+- [Cómo exportar LaTeX desde Word – Convertir Word a TXT](/words/es/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)

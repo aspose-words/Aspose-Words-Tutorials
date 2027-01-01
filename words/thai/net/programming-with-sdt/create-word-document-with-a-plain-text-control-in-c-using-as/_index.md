@@ -259,6 +259,6 @@ Document doc = new Document("Template.docx");
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [สร้างเอกสาร Word เปล่าและแทรกการควบคุมเนื้อหาข้อความธรรมดาด้วย Aspose.Words สำหรับ .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [วิธีแทรกการควบคุมเนื้อหาข้อความธรรมดาในเอกสาร Word โดยใช้ Aspose.Words API สำหรับ .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
-- [วิธีเพิ่มการควบคุมเนื้อหาและสร้างเอกสาร Word ด้วย Aspose – ฉบับสมบูรณ์](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [สร้างเอกสาร Word เปล่าและแทรกการควบคุมเนื้อหาข้อความธรรมดาด้วย Aspose.Words สำหรับ .NET (C#)](/words/th/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
+- [วิธีแทรกการควบคุมเนื้อหาข้อความธรรมดาในเอกสาร Word โดยใช้ Aspose.Words API สำหรับ .NET (C#)](/words/th/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
+- [วิธีเพิ่มการควบคุมเนื้อหาและสร้างเอกสาร Word ด้วย Aspose – ฉบับสมบูรณ์](/words/th/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

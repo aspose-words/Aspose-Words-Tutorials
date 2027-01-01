@@ -217,6 +217,6 @@ Sẵn sàng tự động hoá tài liệu Word của mình? Hãy thử mở rộ
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/vi/net/working-with-shapes/add-group-shape/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/vi/net/working-with-shapes/insert-shape/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/vi/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

@@ -229,6 +229,6 @@ Sentiti libero di sperimentare con le dimensioni, i dati delle serie e le opzion
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/it/java/document-conversion-and-export/using-charts/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/it/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Insert Area Chart Into A Word Document](/words/it/net/programming-with-charts/insert-area-chart/)

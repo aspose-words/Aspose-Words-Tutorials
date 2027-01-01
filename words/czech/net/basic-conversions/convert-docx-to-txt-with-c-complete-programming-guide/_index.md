@@ -234,6 +234,6 @@ Neváhejte experimentovat – změňte kódování, přepněte `PreserveTableLay
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit docx jako txt – Export Word Math to LaTeX s C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Uložit dokument jako Txt – Export Word Math to LaTeX v C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Uložit dokument jako TXT – Kompletní C# průvodce převodem DOCX na prostý text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Uložit docx jako txt – Export Word Math to LaTeX s C#](/words/cs/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Uložit dokument jako Txt – Export Word Math to LaTeX v C#](/words/cs/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Uložit dokument jako TXT – Kompletní C# průvodce převodem DOCX na prostý text](/words/cs/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

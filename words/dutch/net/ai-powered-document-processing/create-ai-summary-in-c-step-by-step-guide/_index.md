@@ -246,6 +246,6 @@ Veel programmeerplezier, en geniet van de productiviteitsboost die AI‑gedreven
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Nieuw Word‑document maken](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Word‑document maken met Aspose.Words voor .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Word‑document maken met inhoudsopgave in .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Nieuw Word‑document maken](/words/nl/net/add-content-using-documentbuilder/create-new-document/)
+- [Word‑document maken met Aspose.Words voor .NET](/words/nl/net/add-content-using-document-builder/insert-paragraph/)
+- [Word‑document maken met inhoudsopgave in .NET](/words/nl/net/add-content-using-document-builder/insert-table-contents/)

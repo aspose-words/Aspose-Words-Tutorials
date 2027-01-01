@@ -225,6 +225,6 @@ Document saved to output/HiddenShape.docx
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Words를 사용한 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Java로 Word에서 사각형 도형 만들기 – 전체 가이드](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Java로 Word 문서 만들기 – 그림자 효과가 있는 사각형 도형 추가](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words를 사용한 Word 문서에 인라인 이미지 삽입](/words/ko/net/add-content-using-document-builder/insert-inline-image/)
+- [Java로 Word에서 사각형 도형 만들기 – 전체 가이드](/words/ko/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Java로 Word 문서 만들기 – 그림자 효과가 있는 사각형 도형 추가](/words/ko/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

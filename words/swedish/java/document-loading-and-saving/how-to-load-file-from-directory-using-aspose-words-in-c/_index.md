@@ -253,6 +253,6 @@ Att köra programmet visar hur man **laddar en fil från katalog**, **anger doku
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/sv/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/sv/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Master Markdown Load Options with Aspose.Words for Java](/words/sv/java/document-operations/master-markdown-load-options-aspose-words-java/)

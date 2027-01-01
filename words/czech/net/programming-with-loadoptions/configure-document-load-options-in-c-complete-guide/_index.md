@@ -260,6 +260,6 @@ Další kroky? Zkuste nahradit logování do konzole robustnějším telemetrick
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Ovládněte možnosti načítání Markdown v Aspose.Words v Pythonu pro vylepšené zpracování dokumentů](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Optimalizace načítání dokumentů s možnostmi HTML, RTF a TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Použití možností dokumentu a nastavení v Aspose.Words pro Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Ovládněte možnosti načítání Markdown v Aspose.Words v Pythonu pro vylepšené zpracování dokumentů](/words/cs/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Optimalizace načítání dokumentů s možnostmi HTML, RTF a TXT](/words/cs/java/word-processing/optimizing-document-loading-options/)
+- [Použití možností dokumentu a nastavení v Aspose.Words pro Java](/words/cs/java/document-manipulation/using-document-options-and-settings/)

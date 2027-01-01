@@ -246,5 +246,5 @@ Happy coding, and may your documents be forever error‑free!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Words for Java で AI を統合する方法 – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [Aspose.Words for Java で HTML を読み込み DOCX として保存する方法](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Aspose.Words for Java で AI を統合する方法 – AI & ML](/words/ja/java/ai-machine-learning-integration/)
+- [Aspose.Words for Java で HTML を読み込み DOCX として保存する方法](/words/ja/java/document-loading-and-saving/loading-and-saving-html-documents/)

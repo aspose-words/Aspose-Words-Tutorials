@@ -269,4 +269,4 @@ Punya skenario yang belum tercakup di sini? Tinggalkan komentar, dan mari kita s
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Konversi File Word ke PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Konversi File Word ke PDF](/words/id/net/basic-conversions/docx-to-pdf/)

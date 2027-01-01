@@ -235,6 +235,6 @@ We hebben alles behandeld wat je nodig hebt om **create PNG grid** te maken vanu
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies te beheersen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe DOCX naar PNG converteren in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Hoe DOCX naar PNG converteren in Java – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-- [Hoe DOCX naar PNG converteren in Java – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
+- [Hoe DOCX naar PNG converteren in Java – Aspose.Words](/words/nl/java/document-converting/converting-documents-images/)
+- [Hoe DOCX naar PNG converteren in Java – Aspose.Words](/words/nl/java/document-converting/converting-documents-images/)
+- [Hoe DOCX naar PNG converteren in Java – Aspose.Words](/words/nl/java/document-converting/converting-documents-images/)

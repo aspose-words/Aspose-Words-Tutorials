@@ -212,6 +212,6 @@ Příjemné programování!
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vložit plošný graf do dokumentu Word \| Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Vytvořit rozptylový graf ve Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Vložit plošný graf do dokumentu Word \| Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-area-chart/)
+- [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-column-chart/)
+- [Vytvořit rozptylový graf ve Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-scatter-chart/)

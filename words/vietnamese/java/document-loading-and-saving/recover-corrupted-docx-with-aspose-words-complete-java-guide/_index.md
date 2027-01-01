@@ -241,6 +241,6 @@ Có thêm câu hỏi về khôi phục tài liệu, hoặc muốn biết cách c
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Khôi phục docx bị hỏng – Hướng dẫn toàn diện để sửa và xử lý tài liệu](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Cách chuyển DOCX sang PNG trong Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Khôi phục docx bị hỏng – Hướng dẫn toàn diện để sửa và xử lý tài liệu](/words/vi/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Cách lưu tài liệu dưới dạng pdf với Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Cách chuyển DOCX sang PNG trong Java – Aspose.Words](/words/vi/java/document-converting/converting-documents-images/)

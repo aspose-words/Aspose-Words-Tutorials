@@ -147,6 +147,6 @@ A continuación, prueba combinar esta técnica con otras opciones de formato com
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [How to apply shadow effect to a Word shape with Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [Create Word Document Python – Add Shadow to Shape Guide](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [Add Shadow to Shape in Python with Aspose.Words – Full Guide](/words/es/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [How to apply shadow effect to a Word shape with Aspose.Words](/words/es/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [Create Word Document Python – Add Shadow to Shape Guide](/words/es/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

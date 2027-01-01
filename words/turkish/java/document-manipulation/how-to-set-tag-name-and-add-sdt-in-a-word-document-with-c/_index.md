@@ -217,5 +217,5 @@ Bundan sonra
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for .NET'te Document Builder Kullanarak İçerik Ekleme](/words/english/net/add-content-using-document-builder/)
-- [Word Belgesi - İçerik Nasıl Kaldırılır](/words/english/net/remove-content/)
+- [Aspose.Words for .NET'te Document Builder Kullanarak İçerik Ekleme](/words/tr/net/add-content-using-document-builder/)
+- [Word Belgesi - İçerik Nasıl Kaldırılır](/words/tr/net/remove-content/)

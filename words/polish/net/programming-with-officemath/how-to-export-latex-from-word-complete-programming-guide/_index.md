@@ -212,4 +212,4 @@ Masz pytania dotyczące przypadków brzegowych, takich jak obsługa zagnieżdżo
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz dokument jako Txt – eksportuj Word Math do LaTeX w C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Zapisz dokument jako Txt – eksportuj Word Math do LaTeX w C#](/words/pl/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

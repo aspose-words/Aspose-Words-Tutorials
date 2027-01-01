@@ -218,6 +218,6 @@ Vanaf hier kun je het volgende verkennen:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [DOCX opslaan als TXT – Word‑vergelijkingen exporteren naar LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [DOCX naar TXT converteren – Word‑vergelijkingen exporteren als LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [Hoe vergelijkingen in Word naar LaTeX converteren – opslaan als TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [DOCX opslaan als TXT – Word‑vergelijkingen exporteren naar LaTeX](/words/nl/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [DOCX naar TXT converteren – Word‑vergelijkingen exporteren als LaTeX](/words/nl/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Hoe vergelijkingen in Word naar LaTeX converteren – opslaan als TXT](/words/nl/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

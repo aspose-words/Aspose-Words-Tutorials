@@ -214,6 +214,6 @@ public class ActiveXButtonDemo {
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりする際に役立ちます。
 
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/ja/net/working-with-shapes/insert-shape/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/ja/net/add-content-using-document-builder/insert-inline-image/)
+- [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/ja/net/header-footer-formatting/insert-image/)

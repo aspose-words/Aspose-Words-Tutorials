@@ -206,5 +206,5 @@ Eksperymentuj z różnymi właściwościami kształtów, hierarchiami grup i for
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wstawianie kształtów w dokumentach Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Wstawianie kształtów w dokumentach Word przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-shapes/insert-shape/)
+- [Utwórz grupowy kształt w dokumencie Word przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-shapes/add-group-shape/)

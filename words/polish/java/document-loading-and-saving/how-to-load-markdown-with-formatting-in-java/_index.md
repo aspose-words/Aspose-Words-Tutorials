@@ -228,6 +228,6 @@ Miłego kodowania!
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wczytać dokument markdown w Javie z niestandardowymi opcjami importu](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [Jak odczytać i wczytać plik Markdown w Javie z Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Jak wczytać Markdown w Javie – Kompletny przewodnik](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Jak wczytać dokument markdown w Javie z niestandardowymi opcjami importu](/words/pl/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [Jak odczytać i wczytać plik Markdown w Javie z Aspose.Words](/words/pl/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Jak wczytać Markdown w Javie – Kompletny przewodnik](/words/pl/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

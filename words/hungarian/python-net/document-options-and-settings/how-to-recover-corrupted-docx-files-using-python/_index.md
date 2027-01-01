@@ -228,6 +228,6 @@ Nyugodtan adaptálja a szkriptet kötegelt műveletekhez, integrálja egy dokume
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről-lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Helyreállítási mód engedélyezése a sérült Word dokumentum helyreállításához](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
-- [Hogyan állítsuk helyre a DOCX fájlokat Pythonban – Dokumentum betöltése helyreállítással az Aspose.Words használatával](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
-- [Sérült DOCX helyreállítása és PDF-be konvertálása az Aspose.Words (Python) segítségével](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Helyreállítási mód engedélyezése a sérült Word dokumentum helyreállításához](/words/hu/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
+- [Hogyan állítsuk helyre a DOCX fájlokat Pythonban – Dokumentum betöltése helyreállítással az Aspose.Words használatával](/words/hu/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
+- [Sérült DOCX helyreállítása és PDF-be konvertálása az Aspose.Words (Python) segítségével](/words/hu/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

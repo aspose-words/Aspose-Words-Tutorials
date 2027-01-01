@@ -227,5 +227,5 @@ A: 로드 후 `doc.get_child_nodes(aw.NodeType.SHAPE, True)` 를 순회하면서
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 단계별 코드 예제를 제공합니다.
 
-- [docx 복구 – 손상된 Word 파일을 위한 C# 가이드](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [docx를 markdown으로 변환 – 단계별 C# 가이드](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [docx 복구 – 손상된 Word 파일을 위한 C# 가이드](/words/ko/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [docx를 markdown으로 변환 – 단계별 C# 가이드](/words/ko/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

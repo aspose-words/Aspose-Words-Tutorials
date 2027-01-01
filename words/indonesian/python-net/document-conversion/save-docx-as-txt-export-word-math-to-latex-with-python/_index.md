@@ -268,5 +268,5 @@ Jalankan skrip ini, sesuaikan dengan alur kerja Anda, dan biarkan kemampuan **ex
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Simpan Dokumen sebagai TXT – Panduan Cepat untuk Mengekspor Word Math](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Simpan Dokumen sebagai TXT – Panduan Cepat untuk Mengekspor Word Math](/words/id/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [Konversi docx ke markdown – Ekspor Persamaan Matematika ke LaTeX dengan Aspose.Words](/words/id/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

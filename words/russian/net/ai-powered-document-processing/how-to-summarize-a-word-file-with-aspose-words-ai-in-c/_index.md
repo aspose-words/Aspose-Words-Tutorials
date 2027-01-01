@@ -317,6 +317,6 @@ dotnet run
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Summarize Word Document with Aspose.Words AI – Full Guide](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [How to check grammar and summarize Word document with Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [How to summarize Word document with OpenAI in C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- [Summarize Word Document with Aspose.Words AI – Full Guide](/words/ru/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- [How to check grammar and summarize Word document with Aspose.Words AI](/words/ru/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
+- [How to summarize Word document with OpenAI in C#](/words/ru/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)

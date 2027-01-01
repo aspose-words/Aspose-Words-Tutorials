@@ -217,6 +217,6 @@ Prêt à aller plus loin ? Essayez de convertir des tableaux, de préserver le
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [enregistrer docx en markdown – Guide complet C# avec extraction d'images](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Convertir Word en Markdown en C# – Guide complet avec extraction d'images](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-- [Enregistrer les images Word – Convertir Word en Markdown avec Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [enregistrer docx en markdown – Guide complet C# avec extraction d'images](/words/fr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Convertir Word en Markdown en C# – Guide complet avec extraction d'images](/words/fr/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [Enregistrer les images Word – Convertir Word en Markdown avec Aspose](/words/fr/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

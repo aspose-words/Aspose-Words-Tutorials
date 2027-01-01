@@ -283,6 +283,6 @@ En suivant ce guide, vous savez maintenant comment **résumer des documents Word
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Charger avec encodage dans un document Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Charger un document Word chiffré](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Utiliser un dossier temporaire dans un document Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Charger avec encodage dans un document Word](/words/fr/net/programming-with-loadoptions/load-with-encoding/)
+- [Charger un document Word chiffré](/words/fr/net/programming-with-loadoptions/load-encrypted-document/)
+- [Utiliser un dossier temporaire dans un document Word](/words/fr/net/programming-with-loadoptions/use-temp-folder/)

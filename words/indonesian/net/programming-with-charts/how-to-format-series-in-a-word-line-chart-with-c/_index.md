@@ -175,6 +175,6 @@ Silakan sesuaikan pola ini untuk menghasilkan dasbor, laporan keuangan, atau dok
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Diagram Garis di Word menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
-- [Sisipkan Diagram Kolom dalam Dokumen Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Sisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Buat Diagram Garis di Word menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-charts/create-chart-using-shape/)
+- [Sisipkan Diagram Kolom dalam Dokumen Word](/words/id/net/programming-with-charts/insert-column-chart/)
+- [Sisipkan Diagram Area di Dokumen Word | Aspose.Words untuk .NET](/words/id/net/working-with-charts/insert-area-chart/)

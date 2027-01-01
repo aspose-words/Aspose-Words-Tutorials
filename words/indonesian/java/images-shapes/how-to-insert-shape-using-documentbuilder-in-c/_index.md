@@ -251,6 +251,6 @@ Anda kini tahu cara **menyisipkan shape menggunakan DocumentBuilder** untuk memb
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/id/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/id/net/working-with-shapes/add-group-shape/)
+- [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/id/net/add-content-using-document-builder/)

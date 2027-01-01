@@ -225,6 +225,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen teknikler üzerine inşa edilen yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Create rectangle shape in Word with Java – Full Guide](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/tr/net/add-content-using-document-builder/insert-inline-image/)
+- [Create rectangle shape in Word with Java – Full Guide](/words/tr/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

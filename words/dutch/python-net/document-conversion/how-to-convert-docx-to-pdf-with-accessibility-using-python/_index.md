@@ -168,6 +168,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [docx opslaan als pdf met Python – docx naar pdf converteren en vormen exporteren](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [Docx naar pdf converteren – Complete gids voor toegankelijke PDF’s](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [DOCX naar PDF converteren – Toegankelijke PDF genereren (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [docx opslaan als pdf met Python – docx naar pdf converteren en vormen exporteren](/words/nl/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [Docx naar pdf converteren – Complete gids voor toegankelijke PDF’s](/words/nl/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [DOCX naar PDF converteren – Toegankelijke PDF genereren (PDF/UA)](/words/nl/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

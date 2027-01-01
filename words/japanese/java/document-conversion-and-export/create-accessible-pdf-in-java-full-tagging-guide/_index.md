@@ -207,6 +207,6 @@ header.getCells().get_Item(1).setIsHeader(true);
 
 ## 関連チュートリアル
 
-- [WordからアクセシブルなPDFを作成 – PDF/UAに変換](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [DOCXからアクセシブルなPDFを作成 – 完全ガイド](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Aspose.Words for JavaでドキュメントをPDFとして保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [WordからアクセシブルなPDFを作成 – PDF/UAに変換](/words/ja/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [DOCXからアクセシブルなPDFを作成 – 完全ガイド](/words/ja/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Aspose.Words for JavaでドキュメントをPDFとして保存する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-pdf/)

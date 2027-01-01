@@ -229,4 +229,4 @@ public class WordToMarkdownDemo {
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ek API özelliklerini keşfetmenize yardımcı olacak tam çalışan kod örnekleri içerir.
 
-- [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [Convert Word to Markdown in C# – Full Guide with Image Extraction](/words/tr/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)

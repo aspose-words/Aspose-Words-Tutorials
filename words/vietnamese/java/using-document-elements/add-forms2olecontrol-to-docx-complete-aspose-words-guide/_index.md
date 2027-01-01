@@ -183,6 +183,6 @@ Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu b
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Thêm Bookmark vào Word với Aspose.Words cho Java – Chèn, Cập nhật, Xóa](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [Cách Thêm Watermark vào Tài liệu bằng Aspose.Words cho Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Thêm Bookmark vào Word với Aspose.Words cho Java – Chèn, Cập nhật, Xóa](/words/vi/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Cách Thêm Watermark vào Tài liệu bằng Aspose.Words cho Java](/words/vi/java/document-conversion-and-export/using-watermarks-to-documents/)

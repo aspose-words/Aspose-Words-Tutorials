@@ -192,6 +192,6 @@ Wenn Sie neugierig auf andere Diagrammtypen sind – Säulen, Balken, Linie – 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
-- [Wie man PDF‑Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/english/java/)
-- [Wie man Wasserzeichen zu Dokumenten mit Aspose.Words für Java hinzufügt](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/de/java/document-conversion-and-export/using-charts/)
+- [Wie man PDF‑Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/de/java/)
+- [Wie man Wasserzeichen zu Dokumenten mit Aspose.Words für Java hinzufügt](/words/de/java/document-conversion-and-export/using-watermarks-to-documents/)

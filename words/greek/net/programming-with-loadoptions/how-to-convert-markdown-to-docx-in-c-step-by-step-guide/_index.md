@@ -208,6 +208,6 @@ foreach (var mdFile in Directory.GetFiles(@"C:\Docs\MarkdownBatch", "*.md"))
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση Εγγράφου ως DOCX – Μετατροπή Markdown σε Word με Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Πώς να μετατρέψετε docx σε markdown χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-- [Πώς να αποθηκεύσετε το Word ως PDF και να μετατρέψετε DOCX σε Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Αποθήκευση Εγγράφου ως DOCX – Μετατροπή Markdown σε Word με Java](/words/el/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Πώς να μετατρέψετε docx σε markdown χρησιμοποιώντας Aspose.Words για Java](/words/el/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Πώς να αποθηκεύσετε το Word ως PDF και να μετατρέψετε DOCX σε Markdown](/words/el/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

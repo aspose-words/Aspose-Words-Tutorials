@@ -158,6 +158,6 @@ Happy coding, and feel free to share your results or ask follow‑up questions i
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Column Chart In A Word Document](/words/ja/net/programming-with-charts/insert-column-chart/)
+- [Insert Area Chart Into A Word Document](/words/ja/net/programming-with-charts/insert-area-chart/)
+- [Insert Scatter Chart in Word Document](/words/ja/net/programming-with-charts/insert-scatter-chart/)

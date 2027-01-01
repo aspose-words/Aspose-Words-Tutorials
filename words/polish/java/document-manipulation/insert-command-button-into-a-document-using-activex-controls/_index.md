@@ -194,6 +194,6 @@ Miłego kodowania i zachęcam do dzielenia się swoimi wariantami w komentarzach
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wstawić przycisk ActiveX w Word – Ustaw etykietę przycisku](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [Jak ustawić pozycję przycisku w dokumencie Word przy użyciu Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Utwórz pusty dokument Word i dodaj przycisk ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Jak wstawić przycisk ActiveX w Word – Ustaw etykietę przycisku](/words/pl/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Jak ustawić pozycję przycisku w dokumencie Word przy użyciu Java](/words/pl/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Utwórz pusty dokument Word i dodaj przycisk ActiveX (Java)](/words/pl/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

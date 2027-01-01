@@ -204,6 +204,6 @@ Pruébalo, ajusta `PdfSaveOptions` según tus necesidades, y pronto estarás con
 
 ## Tutoriales relacionados
 
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [aspose word to pdf – Convert DOCX to PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/es/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [aspose word to pdf – Convert DOCX to PDF in Java](/words/es/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/es/java/document-converting/using-document-converting/)

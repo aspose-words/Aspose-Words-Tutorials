@@ -250,6 +250,6 @@ Feel free to experiment, and if you hit a snag, drop a comment below. Happy codi
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Create Word Document with Aspose.Words for .NET](/words/net/add-content-using-document-builder/insert-paragraph/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/net/working-with-shapes/add-group-shape/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/net/add-content-using-document-builder/insert-inline-image/)

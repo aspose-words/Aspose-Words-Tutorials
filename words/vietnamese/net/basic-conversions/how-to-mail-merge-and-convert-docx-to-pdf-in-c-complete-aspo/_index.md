@@ -271,6 +271,6 @@ Có trường hợp nào chưa được đề cập? Để lại bình luận, v
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [lưu docx thành pdf với Aspose.Words – Hướng Dẫn C# Toàn Diện](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Mail Merge trong Java với Dữ Liệu Tùy Chỉnh Sử Dụng Aspose.Words: Hướng Dẫn Toàn Diện](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
-- [Thành Thạo Mail Merge với HTML & Hình Ảnh sử dụng Aspose.Words cho Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
+- [lưu docx thành pdf với Aspose.Words – Hướng Dẫn C# Toàn Diện](/words/vi/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Mail Merge trong Java với Dữ Liệu Tùy Chỉnh Sử Dụng Aspose.Words: Hướng Dẫn Toàn Diện](/words/vi/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
+- [Thành Thạo Mail Merge với HTML & Hình Ảnh sử dụng Aspose.Words cho Java](/words/vi/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)

@@ -242,6 +242,6 @@ A: 전혀 없습니다. Aspose.Words는 메모리 내 복사본에서 작업합�
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 확장하여 보다 깊이 있는 API 활용과 대체 구현 방식을 다룹니다. 각각 완전한 코드 예제와 단계별 설명을 포함하고 있어 프로젝트에 바로 적용할 수 있습니다.
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [how to recover docx – set recovery mode & open corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/ko/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/ko/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [how to recover docx – set recovery mode & open corrupted Word files](/words/ko/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

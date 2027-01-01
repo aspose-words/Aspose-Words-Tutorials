@@ -220,5 +220,5 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Groepvorm maken in Word‑document met Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Word‑document maken met een schaduwrijk rechthoek – Stapsgewijze handleiding](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
+- [Groepvorm maken in Word‑document met Aspose.Words for .NET](/words/nl/net/working-with-shapes/add-group-shape/)
+- [Word‑document maken met een schaduwrijk rechthoek – Stapsgewijze handleiding](/words/nl/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)

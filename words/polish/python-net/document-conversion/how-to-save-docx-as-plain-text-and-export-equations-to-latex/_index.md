@@ -223,6 +223,6 @@ Teraz wiesz, jak **how to save docx** pliki jako zwykły tekst, jednocześnie **
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertuj i zapisz docx jako txt używając Aspose.Words dla Java API – Eksportuj równania Word do LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
+- [Konwertuj i zapisz docx jako txt używając Aspose.Words dla Java API – Eksportuj równania Word do LaTeX](/words/pl/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [zapisz docx jako txt – Eksportuj równania Word do LaTeX w C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
-- [Jak zapisać docx jako txt z równaniami LaTeX używając Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
+- [Jak zapisać docx jako txt z równaniami LaTeX używając Aspose.Words](/words/pl/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)

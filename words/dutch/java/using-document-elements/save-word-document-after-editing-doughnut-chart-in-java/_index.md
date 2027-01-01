@@ -178,6 +178,6 @@ Beide visuele wijzigingen worden direct in Word weergegeven.
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een kolomgrafiek met Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hoe sla je een document op als pdf met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Word opslaan met wachtwoord met Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [Hoe maak je een kolomgrafiek met Aspose.Words for Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Hoe sla je een document op als pdf met Aspose.Words for Java](/words/nl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Word opslaan met wachtwoord met Aspose.Words for Java](/words/nl/java/document-loading-and-saving/advance-saving-options/)

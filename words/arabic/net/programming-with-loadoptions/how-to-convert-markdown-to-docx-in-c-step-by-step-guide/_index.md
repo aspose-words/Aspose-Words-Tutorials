@@ -206,6 +206,6 @@ foreach (var mdFile in Directory.GetFiles(@"C:\Docs\MarkdownBatch", "*.md"))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [حفظ المستند كـ DOCX – تحويل Markdown إلى Word باستخدام Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [كيفية تحويل docx إلى markdown باستخدام Aspose.Words for Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-- [كيفية حفظ Word كـ PDF وتحويل DOCX إلى Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [حفظ المستند كـ DOCX – تحويل Markdown إلى Word باستخدام Java](/words/ar/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [كيفية تحويل docx إلى markdown باستخدام Aspose.Words for Java](/words/ar/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [كيفية حفظ Word كـ PDF وتحويل DOCX إلى Markdown](/words/ar/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

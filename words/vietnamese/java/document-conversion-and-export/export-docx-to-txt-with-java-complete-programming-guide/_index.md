@@ -223,6 +223,6 @@ Chúc lập trình vui vẻ, và mong các tệp văn bản của bạn luôn gi
 
 ## Các hướng dẫn liên quan
 
-- [Chuyển đổi Docx sang Txt](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – Chuyển đổi DOCX sang PDF trong Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Chuyển đổi docx sang markdown – Xuất phương trình toán học sang LaTeX với Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Chuyển đổi Docx sang Txt](/words/vi/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – Chuyển đổi DOCX sang PDF trong Java](/words/vi/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Chuyển đổi docx sang markdown – Xuất phương trình toán học sang LaTeX với Aspose.Words](/words/vi/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

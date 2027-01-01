@@ -292,5 +292,5 @@ Probeer het in je eigen project, pas de `PdfSaveOptions` aan op jouw kwaliteitâ€
 
 ## Gerelateerde tutorials
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Convert Word File to PDF](/words/nl/net/basic-conversions/docx-to-pdf/)
+- [Export Word Document Header Footer Bookmarks to PDF Document](/words/nl/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

@@ -222,6 +222,6 @@ Dari sini Anda dapat menjelajahi tipe kontrol tambahan, mengotomatisasi penyisip
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menggunakan OLE Objects dan Kontrol ActiveX dalam Aspose.Words untuk Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder dalam Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Mengonversi Word ke RTF dengan Tutorial Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
+- [Menggunakan OLE Objects dan Kontrol ActiveX dalam Aspose.Words untuk Java](/words/id/java/using-document-elements/using-ole-objects-and-activex/)
+- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder dalam Aspose.Words untuk Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Mengonversi Word ke RTF dengan Tutorial Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/saving-documents-as-rtf-format/)

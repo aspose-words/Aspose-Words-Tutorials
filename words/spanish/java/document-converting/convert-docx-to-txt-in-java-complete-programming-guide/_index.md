@@ -252,5 +252,5 @@ Hemos recorrido todo el proceso para **convertir docx a txt** en Java, cubriendo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [How to create plain text file with Aspose.Words for Java](/words/es/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/es/java/document-converting/converting-documents-images/)

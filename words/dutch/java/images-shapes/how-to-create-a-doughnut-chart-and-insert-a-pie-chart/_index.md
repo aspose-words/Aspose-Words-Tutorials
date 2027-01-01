@@ -181,6 +181,6 @@ Veel plezier met diagrammen!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een doughnut chart in een Word‑document met Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Word‑document opslaan na het bewerken van een doughnut chart in Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Pie chart invoegen in Java – Exploderen, roteren & partities accentueren](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Hoe maak je een doughnut chart in een Word‑document met Java](/words/nl/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Word‑document opslaan na het bewerken van een doughnut chart in Java](/words/nl/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Pie chart invoegen in Java – Exploderen, roteren & partities accentueren](/words/nl/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

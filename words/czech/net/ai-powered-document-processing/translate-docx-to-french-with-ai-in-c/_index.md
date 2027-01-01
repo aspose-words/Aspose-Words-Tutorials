@@ -203,6 +203,6 @@ Dále prozkoumejte další cílové jazyky změnou `TargetLanguage`, nebo integr
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit dokument jako TXT – Kompletní C# průvodce konverzí DOCX na prostý text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Používání motivů a stylů ve Word dokumentu](/words/english/net/programming-with-styles-and-themes/)
-- [Nastavení vlastností motivu ve Word dokumentu](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [Uložit dokument jako TXT – Kompletní C# průvodce konverzí DOCX na prostý text](/words/cs/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Používání motivů a stylů ve Word dokumentu](/words/cs/net/programming-with-styles-and-themes/)
+- [Nastavení vlastností motivu ve Word dokumentu](/words/cs/net/programming-with-styles-and-themes/set-theme-properties/)

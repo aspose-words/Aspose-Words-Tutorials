@@ -306,6 +306,6 @@ Các bước tiếp theo bạn có thể khám phá
 
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/vi/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/vi/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python](/words/vi/python-net/security-protection/aspose-words-python-docx-security/)

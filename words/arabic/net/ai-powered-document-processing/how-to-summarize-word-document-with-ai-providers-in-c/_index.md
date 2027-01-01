@@ -229,4 +229,4 @@ options.Timeout = TimeSpan.FromMinutes(2);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word فارغ باستخدام Aspose.Words – دليل خطوة بخطوة](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [إنشاء مستند Word فارغ باستخدام Aspose.Words – دليل خطوة بخطوة](/words/ar/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

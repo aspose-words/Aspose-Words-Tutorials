@@ -209,6 +209,6 @@ Om någon av dessa punkter saknas, dubbelkolla stegen ovan – särskilt anropet
 
 ## Relaterade handledningar
 
-- [Skapa tillgänglig PDF från Word – Konvertera till PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Skapa tillgänglig PDF från DOCX – Komplett guide](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Hur man sparar dokument som PDF med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Skapa tillgänglig PDF från Word – Konvertera till PDF/UA](/words/sv/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Skapa tillgänglig PDF från DOCX – Komplett guide](/words/sv/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Hur man sparar dokument som PDF med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)

@@ -209,6 +209,6 @@ Masz teraz kompletny, gotowy do produkcji skrypt, który **save word as pdf** pr
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz PDF z Word – Kompletny przewodnik Python z Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Samouczek Word do PDF: Konwertuj DOCX na PDF przy użyciu Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Zapisz Word jako PDF z Aspose.Words – Przewodnik Java krok po kroku](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [Utwórz PDF z Word – Kompletny przewodnik Python z Aspose.Words](/words/pl/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Samouczek Word do PDF: Konwertuj DOCX na PDF przy użyciu Aspose.Words](/words/pl/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Zapisz Word jako PDF z Aspose.Words – Przewodnik Java krok po kroku](/words/pl/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

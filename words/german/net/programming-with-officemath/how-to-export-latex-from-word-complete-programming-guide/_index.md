@@ -210,4 +210,4 @@ Haben Sie Fragen zu Sonderfällen, wie dem Umgang mit verschachtelten Gleichunge
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Dokument als Txt speichern – Word‑Math nach LaTeX in C# exportieren](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Dokument als Txt speichern – Word‑Math nach LaTeX in C# exportieren](/words/de/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

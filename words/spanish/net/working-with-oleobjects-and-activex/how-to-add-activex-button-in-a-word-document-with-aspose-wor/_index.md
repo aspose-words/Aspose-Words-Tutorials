@@ -213,6 +213,6 @@ A continuación, explora temas relacionados como el manejo de eventos del **inse
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/es/net/header-footer-formatting/create-header-footer/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/es/net/working-with-shapes/add-group-shape/)
+- [Create a Word Document with Table Using Aspose.Words](/words/es/net/add-content-using-document-builder/build-table/)

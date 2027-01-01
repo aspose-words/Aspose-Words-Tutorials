@@ -230,5 +230,5 @@ Ahora sabes cómo **guardar docx como markdown** con ecuaciones LaTeX usando Asp
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo guardar Markdown desde Word – Guía completa en Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Convertir DOCX a Markdown – Guía completa usando Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)
+- [Cómo guardar Markdown desde Word – Guía completa en Python](/words/es/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Convertir DOCX a Markdown – Guía completa usando Aspose.Words](/words/es/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-complete-guide-using-aspose-words/)

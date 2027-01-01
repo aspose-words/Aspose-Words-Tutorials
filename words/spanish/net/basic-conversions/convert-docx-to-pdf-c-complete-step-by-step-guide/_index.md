@@ -292,5 +292,5 @@ Pruébalo en tu propio proyecto, ajusta `PdfSaveOptions` según tus necesidades 
 
 ## Tutoriales relacionados
 
-- [Convertir archivo Word a PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Exportar encabezados, pies de página y marcadores de documento Word a documento PDF](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Convertir archivo Word a PDF](/words/es/net/basic-conversions/docx-to-pdf/)
+- [Exportar encabezados, pies de página y marcadores de documento Word a documento PDF](/words/es/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

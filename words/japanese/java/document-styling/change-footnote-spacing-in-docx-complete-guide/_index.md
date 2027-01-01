@@ -210,6 +210,6 @@ Java を使って DOCX ファイルの **脚注間隔を変更** する方法を
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word 文書のアジア文字段落間隔とインデントを変更する](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [アジア文字段落間隔とインデントを変更する](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [アジア文字段落間隔とインデントを変更する](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Word 文書のアジア文字段落間隔とインデントを変更する](/words/ja/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [アジア文字段落間隔とインデントを変更する](/words/ja/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [アジア文字段落間隔とインデントを変更する](/words/ja/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

@@ -252,6 +252,6 @@ Voel je vrij om te experimenteren met verschillende groottes
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create Word Document with Floating Image in .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Create Word Document with Floating Image in .NET](/words/nl/net/add-content-using-document-builder/insert-floating-image/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/nl/net/header-footer-formatting/create-header-footer/)
+- [Create Accessible PDF from Word – Complete Guide](/words/nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

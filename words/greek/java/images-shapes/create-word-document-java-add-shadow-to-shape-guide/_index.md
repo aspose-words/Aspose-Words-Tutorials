@@ -186,6 +186,6 @@ public class ShadowEffectDemo {
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
-- [Δημιουργία Εγγράφου Word Java – Προσθήκη Ορθογώνιου Σχήματος με Εφέ Σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Πλήρης Οδηγός Επεξεργασίας Εγγράφων Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Παρακολούθηση Αλλαγών σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words Java: Πλήρης Οδηγός Αναθεώρησης Εγγράφων](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Δημιουργία Εγγράφου Word Java – Προσθήκη Ορθογώνιου Σχήματος με Εφέ Σκιάς](/words/el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Πλήρης Οδηγός Επεξεργασίας Εγγράφων Word](/words/el/java/document-operations/aspose-words-java-master-word-processing/)
+- [Παρακολούθηση Αλλαγών σε Έγγραφα Word Χρησιμοποιώντας Aspose.Words Java: Πλήρης Οδηγός Αναθεώρησης Εγγράφων](/words/el/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

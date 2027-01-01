@@ -242,5 +242,5 @@ Abbiamo coperto **come caricare i font** in .NET:
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [Impostare le Cartelle dei Font di Sistema e Personalizzate](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [Come Rilevare i Font in Aspose.Words – Gestire Avvisi e Impostazioni](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Impostare le Cartelle dei Font di Sistema e Personalizzate](/words/it/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [Come Rilevare i Font in Aspose.Words – Gestire Avvisi e Impostazioni](/words/it/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

@@ -233,5 +233,5 @@ Viel Spaß beim Coden, und mögen Ihre PDFs stets exakt wie beabsichtigt gerende
 
 ## Verwandte Tutorials
 
-- [Font‑Substitutionswarnungen in Java mit Aspose.Words erfassen – Vollständige Anleitung](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Warnungs‑Callback in Word‑Dokumenten](/words/english/net/programming-with-loadoptions/warning-callback/)
+- [Font‑Substitutionswarnungen in Java mit Aspose.Words erfassen – Vollständige Anleitung](/words/de/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Warnungs‑Callback in Word‑Dokumenten](/words/de/net/programming-with-loadoptions/warning-callback/)

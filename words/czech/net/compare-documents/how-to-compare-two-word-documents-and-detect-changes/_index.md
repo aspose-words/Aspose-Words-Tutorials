@@ -234,6 +234,6 @@ Nyní víte, jak **porovnat dva dokumenty Word** pomocí Aspose.Words, **detekov
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Možnosti porovnání v dokumentu Word](/words/english/net/compare-documents/compare-options/)
-- [Porovnání pro rovnost v dokumentu Word](/words/english/net/compare-documents/compare-for-equal/)
-- [Jak načíst dokumenty Word pomocí Aspose.Words LoadOptions](/words/english/net/programming-with-loadoptions/)
+- [Možnosti porovnání v dokumentu Word](/words/cs/net/compare-documents/compare-options/)
+- [Porovnání pro rovnost v dokumentu Word](/words/cs/net/compare-documents/compare-for-equal/)
+- [Jak načíst dokumenty Word pomocí Aspose.Words LoadOptions](/words/cs/net/programming-with-loadoptions/)

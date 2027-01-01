@@ -237,4 +237,4 @@ Vyzkoušejte to, upravte možnosti a nechte knihovnu udělat těžkou práci. Š
 
 Následující tutoriály se věnují úzce souvisejícím tématům, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/cs/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

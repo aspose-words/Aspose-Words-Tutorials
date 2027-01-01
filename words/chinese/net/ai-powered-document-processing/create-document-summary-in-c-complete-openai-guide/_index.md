@@ -295,6 +295,6 @@ class Program
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索替代实现方式：
 
-- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/zh/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Save Document as Txt – Export Word Math to LaTeX in C#](/words/zh/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Create New Word Document](/words/zh/net/add-content-using-documentbuilder/create-new-document/)

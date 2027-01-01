@@ -196,6 +196,6 @@ Document saved to output/ActiveXButton.docx
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在项目中进一步运用这些技术。每篇资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并探索替代实现方案。
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Add a watermark to a document using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to save document as pdf with Aspose.Words for Java](/words/zh/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Add a watermark to a document using Aspose.Words for Java](/words/zh/java/document-conversion-and-export/using-watermarks-to-documents/)

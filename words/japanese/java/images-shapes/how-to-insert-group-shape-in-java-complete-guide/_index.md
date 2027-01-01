@@ -217,6 +217,6 @@ Switching the `SaveFormat` is all it takes to generate a PDF version of the same
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [JavaでWord文書を作成 – 影効果付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for JavaでDocumentBuilderを使用してフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.WordsでWordに矩形シェイプを作成 – ステップバイステップガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [JavaでWord文書を作成 – 影効果付き矩形シェイプの追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for JavaでDocumentBuilderを使用してフォームフィールドを作成しコンテンツを追加する方法](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.WordsでWordに矩形シェイプを作成 – ステップバイステップガイド](/words/ja/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

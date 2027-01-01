@@ -188,6 +188,6 @@ If you have questions about licensing, performance tips for large documents, or 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Создание Word документа Java – Добавление прямоугольной фигуры с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Полное руководство по обработке Word документов](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Отслеживание изменений в Word документах с помощью Aspose.Words Java: Полное руководство по ревизиям документов](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Создание Word документа Java – Добавление прямоугольной фигуры с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Полное руководство по обработке Word документов](/words/ru/java/document-operations/aspose-words-java-master-word-processing/)
+- [Отслеживание изменений в Word документах с помощью Aspose.Words Java: Полное руководство по ревизиям документов](/words/ru/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

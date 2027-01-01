@@ -305,6 +305,6 @@ Klaar voor de volgende stap? Probeer aangepaste taaltags toe te voegen, experime
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe sla je een document op als pdf met Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Hoe converteer je Word naar PDF met Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Hoe maak je PDF‑documenten met Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [Hoe sla je een document op als pdf met Aspose.Words for Java](/words/nl/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hoe converteer je Word naar PDF met Aspose.Words for Java](/words/nl/java/document-converting/using-document-converting/)
+- [Hoe maak je PDF‑documenten met Aspose.Words for Java | Document Processing API](/words/nl/java/)

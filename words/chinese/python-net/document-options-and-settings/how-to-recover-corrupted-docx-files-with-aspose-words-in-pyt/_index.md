@@ -235,6 +235,6 @@ Aspose.Words 仍会返回一个 `Document` 对象，但 warning collection 可�
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [恢复损坏的 DOCX – 打开并加载 Word 文档](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [恢复损坏的 DOCX – 完整指南：启用恢复模式并获取页面](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [使用 Aspose.Words 恢复损坏的 docx – 设置恢复模式和加载选项](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [恢复损坏的 DOCX – 打开并加载 Word 文档](/words/zh/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [恢复损坏的 DOCX – 完整指南：启用恢复模式并获取页面](/words/zh/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [使用 Aspose.Words 恢复损坏的 docx – 设置恢复模式和加载选项](/words/zh/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

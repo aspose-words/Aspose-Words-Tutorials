@@ -228,6 +228,6 @@ Pokud chcete **převádět docx do pdf** ve velkém měřítku, nezapomeňte dá
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak exportovat LaTeX z Wordu: převést DOCX na Markdown a uložit jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-- [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Jak exportovat LaTeX z Wordu: převést DOCX na Markdown a uložit jako PDF](/words/cs/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/cs/java/document-converting/using-document-converting/)
+- [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/loading-and-saving-html-documents/)

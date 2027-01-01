@@ -287,6 +287,6 @@ Có câu hỏi, trường hợp đặc biệt, hoặc ý tưởng cho bước ti
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thành thạo tùy chọn tải Markdown với Aspose.Words cho Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Thành thạo tùy chọn tải Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Thành thạo tùy chọn tải Markdown Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Thành thạo tùy chọn tải Markdown với Aspose.Words cho Java](/words/vi/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Thành thạo tùy chọn tải Markdown Aspose Words Java](/words/vi/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Thành thạo tùy chọn tải Markdown Aspose Words Java](/words/vi/java/document-operations/master-markdown-load-options-aspose-words-java/)

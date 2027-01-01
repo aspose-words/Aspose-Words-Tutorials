@@ -250,6 +250,6 @@ Recovered document saved to: YOUR_DIRECTORY/recovered.docx
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/el/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/el/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/el/python-net/document-operations/aspose-words-markdown-load-options-python/)

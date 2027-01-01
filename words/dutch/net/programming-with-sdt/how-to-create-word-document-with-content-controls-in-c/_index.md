@@ -235,6 +235,6 @@ Experimenteer met verschillende tag‑typen en placeholder‑berichten om ze af 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word-document maken met Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Word-document maken met tabel met Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Word-document maken met kop‑ en voettekst met Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Word-document maken met Aspose.Words for .NET](/words/nl/net/add-content-using-document-builder/insert-paragraph/)
+- [Word-document maken met tabel met Aspose.Words](/words/nl/net/add-content-using-document-builder/build-table/)
+- [Word-document maken met kop‑ en voettekst met Aspose.Words](/words/nl/net/header-footer-formatting/create-header-footer/)

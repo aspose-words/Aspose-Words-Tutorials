@@ -218,6 +218,6 @@ Document created: CommandButton.docx
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在项目中进一步运用这些技巧。每篇资源都提供完整的代码示例和逐步解释，助您掌握更多 API 功能并探索替代实现方案。
 
-- [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [在 Word 文档中创建 VBA 项目](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [如何使用 Aspose.Words for Java 中的 DocumentBuilder 创建表单字段并添加内容](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [在 Word 文档中创建 VBA 项目](/words/zh/net/working-with-vba-macros/create-vba-project/)
+- [创建新 Word 文档](/words/zh/net/add-content-using-documentbuilder/create-new-document/)

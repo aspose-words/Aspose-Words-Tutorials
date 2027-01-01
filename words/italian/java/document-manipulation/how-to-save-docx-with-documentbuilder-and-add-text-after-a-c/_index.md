@@ -266,6 +266,6 @@ Sentiti libero di adattare il modello alle tue esigenze di generazione di docume
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Save docx as pdf with Java – Complete Step‑by‑Step Guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
-- [Save docx as markdown in Java – Complete Step‑by‑Step Guide](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/it/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Save docx as pdf with Java – Complete Step‑by‑Step Guide](/words/it/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
+- [Save docx as markdown in Java – Complete Step‑by‑Step Guide](/words/it/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)

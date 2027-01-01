@@ -246,5 +246,5 @@ Lycka till med kodandet!
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Konvertera docx till txt med LaTeX‑ekvationer – Aspose.Words‑guide](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
-- [Hur man konverterar ekvationer i Word till LaTeX – Spara som TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Konvertera docx till txt med LaTeX‑ekvationer – Aspose.Words‑guide](/words/sv/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
+- [Hur man konverterar ekvationer i Word till LaTeX – Spara som TXT](/words/sv/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

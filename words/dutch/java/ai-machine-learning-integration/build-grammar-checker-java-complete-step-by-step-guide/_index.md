@@ -320,6 +320,6 @@ Je zou de console‑output moeten zien die vergelijkbaar is met het eerder getoo
 
 ## Gerelateerde tutorials
 
-- [Hoe richt je de richting in en laad je tekstbestanden met Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [Hoe RTF‑documenten te laden met UTF‑8‑codering in Java met Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java&#58; Uitgebreide gids voor Word‑documentverwerking](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Hoe richt je de richting in en laad je tekstbestanden met Aspose.Words for Java](/words/nl/java/document-loading-and-saving/loading-text-files/)
+- [Hoe RTF‑documenten te laden met UTF‑8‑codering in Java met Aspose.Words](/words/nl/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java&#58; Uitgebreide gids voor Word‑documentverwerking](/words/nl/java/document-operations/aspose-words-java-master-word-processing/)

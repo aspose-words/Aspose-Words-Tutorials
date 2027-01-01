@@ -297,5 +297,5 @@ Masz własny pomysł, którym chcesz się podzielić? zostaw komentarz poniżej 
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Konwertuj docx na markdown – eksportuj równania matematyczne do LaTeX przy użyciu Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Zapisz dokument jako Txt – eksportuj matematyczne elementy Worda do LaTeX w C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Konwertuj docx na markdown – eksportuj równania matematyczne do LaTeX przy użyciu Aspose.Words](/words/pl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Zapisz dokument jako Txt – eksportuj matematyczne elementy Worda do LaTeX w C#](/words/pl/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

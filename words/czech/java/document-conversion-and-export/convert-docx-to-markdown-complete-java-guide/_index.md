@@ -201,6 +201,6 @@ Máte otázky ohledně tabulek, poznámek pod čarou nebo vlastních fontů? Zan
 
 ## Související tutoriály
 
-- [Jak exportovat Markdown pomocí Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Jak exportovat LaTeX z Wordu: Převod DOCX na Markdown a uložení jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Převod docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Jak exportovat Markdown pomocí Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Jak exportovat LaTeX z Wordu: Převod DOCX na Markdown a uložení jako PDF](/words/cs/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Převod docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/cs/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

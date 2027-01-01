@@ -185,6 +185,6 @@ myDoc.Save("OrderForm.docx");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة العاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word جديد وإدراج عنصر تحكم محتوى في C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [إنشاء مستند Word برمجياً – إضافة عنصر تحكم محتوى وعنصر نائب](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [كيفية إضافة عنصر تحكم محتوى وإنشاء مستند Word باستخدام Aspose – كامل](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [إنشاء مستند Word جديد وإدراج عنصر تحكم محتوى في C#](/words/ar/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [إنشاء مستند Word برمجياً – إضافة عنصر تحكم محتوى وعنصر نائب](/words/ar/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [كيفية إضافة عنصر تحكم محتوى وإنشاء مستند Word باستخدام Aspose – كامل](/words/ar/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

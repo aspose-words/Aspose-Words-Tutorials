@@ -163,6 +163,6 @@ Em seguida, explore tópicos relacionados como **extrair texto de documentos dan
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to recover corrupted Word document and save recovered Word file with Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [How to recover corrupted Word document and save recovered Word file with Aspose.Words](/words/pt/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/pt/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Recover Corrupted DOCX – Complete Guide Using Aspose.Words for Python](/words/pt/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

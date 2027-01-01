@@ -214,6 +214,6 @@ java -cp ".:aspose-words-23.12.jar" InsertGroupShapeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إضافة شكل مستطيل وتجميع الأشكال في Java](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
-- [كيفية إنشاء وإدراج أشكال إهليلجية ومستطيلة داخل شكل مجموعة في مستند Word باستخدام Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [إنشاء مستند Word باستخدام Java – إخفاء الشكل وتعيين لون التعبئة](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [إضافة شكل مستطيل وتجميع الأشكال في Java](/words/ar/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
+- [كيفية إنشاء وإدراج أشكال إهليلجية ومستطيلة داخل شكل مجموعة في مستند Word باستخدام Aspose.Words](/words/ar/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- [إنشاء مستند Word باستخدام Java – إخفاء الشكل وتعيين لون التعبئة](/words/ar/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

@@ -215,6 +215,6 @@ class Program
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [使用 Aspose.Words for .NET 在 Word 文件中建立群組形狀](/words/english/net/working-with-shapes/add-group-shape/)
-- [使用 Aspose.Words for .NET 在 Word 文件中插入形狀](/words/english/net/working-with-shapes/insert-shape/)
-- [使用 Aspose.Words 在 Word 中建立矩形形狀 – 步驟指南](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [使用 Aspose.Words for .NET 在 Word 文件中建立群組形狀](/words/zh-hant/net/working-with-shapes/add-group-shape/)
+- [使用 Aspose.Words for .NET 在 Word 文件中插入形狀](/words/zh-hant/net/working-with-shapes/insert-shape/)
+- [使用 Aspose.Words 在 Word 中建立矩形形狀 – 步驟指南](/words/zh-hant/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

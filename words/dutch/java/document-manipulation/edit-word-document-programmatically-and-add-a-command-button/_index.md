@@ -249,4 +249,4 @@ Voel je vrij om te experimenteren met de grootte, positie en gebeurtenisafhandel
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word‑document programmatically maken en ActiveX‑knop toevoegen](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [Word‑document programmatically maken en ActiveX‑knop toevoegen](/words/nl/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

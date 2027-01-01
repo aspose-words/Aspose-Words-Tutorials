@@ -301,4 +301,4 @@ Miłego kodowania i ciesz się tworzeniem aplikacji dostępnych na całym świec
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać przetłumaczony dokument Word w C# przy użyciu Google AI](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
+- [Jak zapisać przetłumaczony dokument Word w C# przy użyciu Google AI](/words/pl/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)

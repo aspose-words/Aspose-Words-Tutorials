@@ -251,6 +251,6 @@ Od tego momentu możesz rozważyć:
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz dokument Word z obrazem pływającym w .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Utwórz dostępny PDF z Worda – kompletny przewodnik](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Utwórz dokument Word z obrazem pływającym w .NET](/words/pl/net/add-content-using-document-builder/insert-floating-image/)
+- [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/pl/net/header-footer-formatting/create-header-footer/)
+- [Utwórz dostępny PDF z Worda – kompletny przewodnik](/words/pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

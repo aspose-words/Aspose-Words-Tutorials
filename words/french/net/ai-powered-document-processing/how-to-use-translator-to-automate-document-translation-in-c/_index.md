@@ -193,4 +193,4 @@ N'hésitez pas à expérimenter avec d'autres langues, ajouter la gestion des er
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
+- [Word Document - How to Remove Content](/words/fr/net/remove-content/)

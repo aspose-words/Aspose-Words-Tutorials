@@ -199,6 +199,6 @@ System.out.println("Import underline formatting: " + loadOptions.isImportUnderli
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Java में मार्कडाउन अंडरलाइन लोड करना – पूर्ण प्रोग्रामिंग गाइड](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
-- [Java में मार्कडाउन कैसे लोड करें – पूर्ण गाइड](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-- [Aspose.Words के साथ Java में मार्कडाउन फ़ाइल को पढ़ना और लोड करना](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Java में मार्कडाउन अंडरलाइन लोड करना – पूर्ण प्रोग्रामिंग गाइड](/words/hi/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
+- [Java में मार्कडाउन कैसे लोड करें – पूर्ण गाइड](/words/hi/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Aspose.Words के साथ Java में मार्कडाउन फ़ाइल को पढ़ना और लोड करना](/words/hi/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)

@@ -204,6 +204,6 @@ Sonra, **accessible PDFs'ten metin çıkarma**, **özel etiketler ekleme** veya 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [DOCX'ten Erişilebilir PDF Oluştur – Tam Aspose Kılavuzu](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [DOCX'ten Erişilebilir PDF Oluştur – Tam Kılavuz](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Erişilebilir PDF Oluştur – PDF/UA Uyumluluğu için Adım‑Adım Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [DOCX'ten Erişilebilir PDF Oluştur – Tam Aspose Kılavuzu](/words/tr/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [DOCX'ten Erişilebilir PDF Oluştur – Tam Kılavuz](/words/tr/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Erişilebilir PDF Oluştur – PDF/UA Uyumluluğu için Adım‑Adım Kılavuz](/words/tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

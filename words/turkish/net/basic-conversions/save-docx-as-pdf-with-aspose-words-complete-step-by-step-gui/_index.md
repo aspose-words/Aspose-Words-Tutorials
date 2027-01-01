@@ -262,5 +262,5 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin veya **
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words ile docx'i pdf olarak kaydet – Tam C# Kılavuzu](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Aspose.Words ile Word'ü PDF olarak kaydet – Tam C# Kılavuzu](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words ile docx'i pdf olarak kaydet – Tam C# Kılavuzu](/words/tr/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words ile Word'ü PDF olarak kaydet – Tam C# Kılavuzu](/words/tr/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

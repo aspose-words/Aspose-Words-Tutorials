@@ -240,6 +240,6 @@ for (String f : files) {
 
 ## 接下來您可以學習什麼？
 
-- [aspose word to pdf – 在 Java 中將 DOCX 轉換為 PDF](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/)
-- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
+- [aspose word to pdf – 在 Java 中將 DOCX 轉換為 PDF](/words/zh-hant/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/zh-hant/java/document-converting/)
+- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/zh-hant/java/document-converting/using-document-converting/)

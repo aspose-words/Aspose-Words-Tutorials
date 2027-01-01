@@ -216,6 +216,6 @@ Bạn giờ đã biết **how to insert ActiveX** CommandButton vào tài liệu
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/english/net/header-footer-formatting/insert-image/)
+- [Insert Shapes in Word Documents Using Aspose.Words for .NET](/words/vi/net/working-with-shapes/insert-shape/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/vi/net/add-content-using-document-builder/insert-inline-image/)
+- [Insert an Image into Word Document Header | Aspose.Words for .NET](/words/vi/net/header-footer-formatting/insert-image/)

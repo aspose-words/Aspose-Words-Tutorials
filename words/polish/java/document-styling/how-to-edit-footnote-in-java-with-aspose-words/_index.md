@@ -210,6 +210,6 @@ Każde z tych rozszerzeń opiera się na tej samej powierzchni API, której uży
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które budują na technikach przedstawionych w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Ustaw pozycję przypisu i przypisu końcowego](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Jak ustawić LoadOptions w Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Ustaw pozycję przypisu i przypisu końcowego](/words/pl/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Jak ustawić LoadOptions w Aspose.Words for Java](/words/pl/java/document-loading-and-saving/using-load-options/)

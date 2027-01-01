@@ -279,6 +279,6 @@ Veel plezier met diagrammen!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Kolomdiagram in Word invoegen met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Word Scatter‑diagram maken met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Area‑diagram in Word‑document invoegen | Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Kolomdiagram in Word invoegen met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-column-chart/)
+- [Word Scatter‑diagram maken met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-scatter-chart/)
+- [Area‑diagram in Word‑document invoegen | Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-area-chart/)

@@ -204,6 +204,6 @@ Kísérletezzen bátran a kóddal, cserélje le a mintaadatokat, és integrálja
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Oszlopdiagram beillesztése Wordben az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-column-chart/)
-- [Egyszerű oszlopdiagram beillesztése Wordben az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Buborékdiagram beillesztése Wordben az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Oszlopdiagram beillesztése Wordben az Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/insert-column-chart/)
+- [Egyszerű oszlopdiagram beillesztése Wordben az Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/insert-simple-column-chart/)
+- [Buborékdiagram beillesztése Wordben az Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/insert-bubble-chart/)

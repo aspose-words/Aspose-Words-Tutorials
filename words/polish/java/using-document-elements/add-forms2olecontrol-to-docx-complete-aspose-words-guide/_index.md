@@ -175,6 +175,6 @@ Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz jakiekolwiek pro
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Javy](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Dodawanie zakładek w Wordzie przy użyciu Aspose.Words dla Javy – wstawianie, aktualizacja, usuwanie](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [Jak dodać znak wodny do dokumentów przy użyciu Aspose.Words dla Javy](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Javy](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Dodawanie zakładek w Wordzie przy użyciu Aspose.Words dla Javy – wstawianie, aktualizacja, usuwanie](/words/pl/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Jak dodać znak wodny do dokumentów przy użyciu Aspose.Words dla Javy](/words/pl/java/document-conversion-and-export/using-watermarks-to-documents/)

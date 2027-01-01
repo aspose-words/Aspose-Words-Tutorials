@@ -231,6 +231,6 @@ Jalankan program, buka `vf.pdf`, dan Anda akan melihat font baru diterapkan di s
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Simpan Word sebagai PDF dengan Aspose.Words – Panduan Lengkap C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Sematkan Subset Font dalam Dokumen PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Sematkan Font dalam Dokumen PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Simpan Word sebagai PDF dengan Aspose.Words – Panduan Lengkap C#](/words/id/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Sematkan Subset Font dalam Dokumen PDF](/words/id/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Sematkan Font dalam Dokumen PDF](/words/id/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

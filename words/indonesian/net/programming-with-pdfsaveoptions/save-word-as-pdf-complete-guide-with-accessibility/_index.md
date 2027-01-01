@@ -173,4 +173,4 @@ Cobalah, sesuaikan opsi, dan biarkan PDF Anda berbicara kepada semua orang—ter
 
 ## Tutorial Terkait
 
-- [Simpan Word sebagai PDF dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Simpan Word sebagai PDF dengan Aspose.Words – Panduan C# Lengkap](/words/id/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

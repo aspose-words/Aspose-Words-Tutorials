@@ -230,5 +230,5 @@ Selamat coding, semoga dokumen Anda selalu bebas dari kesalahan!
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengintegrasikan AI dengan Aspose.Words untuk Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cara Mengintegrasikan AI dengan Aspose.Words untuk Java – AI & ML](/words/id/java/ai-machine-learning-integration/)
+- [Cara Memuat HTML dan Menyimpan sebagai DOCX menggunakan Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/loading-and-saving-html-documents/)

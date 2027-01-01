@@ -262,4 +262,4 @@ class Program
 
 ## Kapcsolódó útmutatók
 
-- [Elérhető PDF létrehozása – Lépésről‑lépésre útmutató a PDF/UA megfeleléshez](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Elérhető PDF létrehozása – Lépésről‑lépésre útmutató a PDF/UA megfeleléshez](/words/hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

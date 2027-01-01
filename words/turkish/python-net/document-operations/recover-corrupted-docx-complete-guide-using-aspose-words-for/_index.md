@@ -229,5 +229,5 @@ Daha fazla senaryo keşfetmek ister misiniz? Yorum bırakın, sohbeti sürdürel
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere yakın konuları kapsar ve adım adım kod örnekleriyle API özelliklerini daha da pekiştirmenizi sağlar.
 
-- [how to recover docx – C# guide for corrupted Word files](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [how to recover docx – C# guide for corrupted Word files](/words/tr/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Convert docx to markdown – Step‑by‑Step C# Guide](/words/tr/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

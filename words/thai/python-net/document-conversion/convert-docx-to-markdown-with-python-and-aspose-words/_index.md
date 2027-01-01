@@ -253,6 +253,6 @@ Happy coding, and enjoy turning your Word files into clean, share‑ready markdo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่นในโปรเจกต์ของคุณ
 
-- [บันทึก docx เป็น markdown – คู่มือครบถ้วนสำหรับแปลง Word เป็น Markdown](/words/english/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
-- [วิธีบันทึก Word เป็น PDF และแปลง DOCX เป็น Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-- [วิธีบันทึก Word เป็น Markdown พร้อมสมการ LaTeX โดยใช้ Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+- [บันทึก docx เป็น markdown – คู่มือครบถ้วนสำหรับแปลง Word เป็น Markdown](/words/th/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
+- [วิธีบันทึก Word เป็น PDF และแปลง DOCX เป็น Markdown](/words/th/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [วิธีบันทึก Word เป็น Markdown พร้อมสมการ LaTeX โดยใช้ Aspose.Words for Python](/words/th/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)

@@ -242,6 +242,6 @@ Experimentera med olika captions, makronamn och knappstorlekar för att passa ju
 
 De följande handledningarna behandlar närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [How to insert command button in a Word document using Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [How to insert command button in a Word document using Java](/words/sv/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [How to set button position in a Word document with Java](/words/sv/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [How to Insert ActiveX Button in Word – Set Button Caption](/words/sv/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

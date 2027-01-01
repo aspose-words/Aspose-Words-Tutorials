@@ -193,6 +193,6 @@ Miłego kodowania i ciesz się płynnymi rezultatami PDF!
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać docx jako pdf przy użyciu Aspose.Words w Pythonie](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [Zapisz Word jako PDF w C# – Pełny przewodnik konwersji DOCX do PDF z eksportem kształtów](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Zapisz docx jako pdf i wykryj brakujące czcionki przy użyciu Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [Jak zapisać docx jako pdf przy użyciu Aspose.Words w Pythonie](/words/pl/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [Zapisz Word jako PDF w C# – Pełny przewodnik konwersji DOCX do PDF z eksportem kształtów](/words/pl/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Zapisz docx jako pdf i wykryj brakujące czcionki przy użyciu Aspose.Words](/words/pl/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

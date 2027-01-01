@@ -188,6 +188,6 @@ Efter att ha kört programmet:
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ordbehandling med fotnot och slutnot](/words/english/net/working-with-footnote-and-endnote/)
-- [Ställ in fotnot- och slutnotposition](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Hur du visar Aspose.Words versionsinformation i Java: En omfattande guide](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Ordbehandling med fotnot och slutnot](/words/sv/net/working-with-footnote-and-endnote/)
+- [Ställ in fotnot- och slutnotposition](/words/sv/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Hur du visar Aspose.Words versionsinformation i Java: En omfattande guide](/words/sv/java/getting-started/aspose-words-java-version-info/)

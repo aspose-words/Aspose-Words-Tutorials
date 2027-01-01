@@ -176,6 +176,6 @@ public class DoughnutChartEditor {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for Java を使用した列チャートの作成方法](/words/english/java/document-conversion-and-export/using-charts/)
-- [Aspose.Words for Java を使用して文書を PDF として保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java を使用したパスワード付き Word の保存](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [Aspose.Words for Java を使用した列チャートの作成方法](/words/ja/java/document-conversion-and-export/using-charts/)
+- [Aspose.Words for Java を使用して文書を PDF として保存する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java を使用したパスワード付き Word の保存](/words/ja/java/document-loading-and-saving/advance-saving-options/)

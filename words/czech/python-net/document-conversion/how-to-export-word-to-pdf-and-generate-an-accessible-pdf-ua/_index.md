@@ -226,4 +226,4 @@ Nyní víte, jak **export Word to PDF** a vytvořit PDF/UA‑kompatibilní soubo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Export struktury Word dokumentu do PDF dokumentu](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Export struktury Word dokumentu do PDF dokumentu](/words/cs/net/programming-with-pdfsaveoptions/export-document-structure/)

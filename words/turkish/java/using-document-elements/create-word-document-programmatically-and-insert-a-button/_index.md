@@ -221,6 +221,6 @@ Artık **programlı olarak word belgesi oluşturmayı**, **command button word e
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Yeni Word Belgesi Oluştur](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words ile Word Belgesine Satır İçi Görsel Ekle](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Yeni Word Belgesi Oluştur](/words/tr/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/tr/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words ile Word Belgesine Satır İçi Görsel Ekle](/words/tr/net/add-content-using-document-builder/insert-inline-image/)

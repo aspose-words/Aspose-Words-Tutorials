@@ -173,6 +173,6 @@ Ekstensi ini memungkinkan Anda membangun pipeline pembuatan dokumen yang canggih
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Insert Inline Image In Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Insert Floating Image In Word Document](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Insert Inline Image In Word Document using Aspose.Words](/words/id/net/add-content-using-document-builder/insert-inline-image/)
+- [Insert Floating Image In Word Document](/words/id/net/add-content-using-documentbuilder/insert-floating-image/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

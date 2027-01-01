@@ -184,6 +184,6 @@ Explore tópicos relacionados, como **como inserir gráfico** a partir de fontes
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Criar Documento Word Java – Adicionar Forma Retangular com Efeito de Sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Definir Opções Padrão para Rótulos de Dados em um Gráfico](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Como criar gráfico de colunas usando Aspose.Words for Java](/words/pt/java/document-conversion-and-export/using-charts/)
+- [Criar Documento Word Java – Adicionar Forma Retangular com Efeito de Sombra](/words/pt/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Definir Opções Padrão para Rótulos de Dados em um Gráfico](/words/pt/net/programming-with-charts/default-options-for-data-labels/)

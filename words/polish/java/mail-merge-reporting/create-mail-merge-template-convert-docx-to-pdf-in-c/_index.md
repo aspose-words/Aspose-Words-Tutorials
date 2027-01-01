@@ -263,4 +263,4 @@ class Program
 
 ## Powiązane samouczki
 
-- [Utwórz dostępny PDF – Przewodnik krok po kroku dla zgodności PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Utwórz dostępny PDF – Przewodnik krok po kroku dla zgodności PDF/UA](/words/pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

@@ -230,6 +230,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης οδηγός C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Ενσωμάτωση υποσυνόλου γραμματοσειρών σε έγγραφο PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Ενσωμάτωση γραμματοσειρών σε έγγραφο PDF](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης οδηγός C#](/words/el/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Ενσωμάτωση υποσυνόλου γραμματοσειρών σε έγγραφο PDF](/words/el/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Ενσωμάτωση γραμματοσειρών σε έγγραφο PDF](/words/el/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

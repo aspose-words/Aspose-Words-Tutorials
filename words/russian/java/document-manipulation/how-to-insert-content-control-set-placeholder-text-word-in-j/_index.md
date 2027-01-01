@@ -182,6 +182,6 @@ public class ContentControlDemo {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Create blank Word document and insert a plain‑text control](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [How to Save DOCX File with Java – Insert Content Control Guide](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Add content control in Word document with Aspose.Words](/words/ru/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Create blank Word document and insert a plain‑text control](/words/ru/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [How to Save DOCX File with Java – Insert Content Control Guide](/words/ru/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

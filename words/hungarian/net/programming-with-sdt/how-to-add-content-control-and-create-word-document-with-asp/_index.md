@@ -289,6 +289,6 @@ Ezek a minták azt mutatják, hogy a **hogyan adjunk hozzá tartalomvezérlőt**
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Tartalom hozzáadása Document Builder segítségével az Aspose.Words for .NET-ben](/words/english/net/add-content-using-document-builder/)
-- [Tartalom hozzáfűzése és előfűzése Word dokumentumokban az Aspose.Words használatával](/words/english/net/document-sections/append-section-content/)
-- [Új szakasz hozzáadása Word dokumentumhoz | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
+- [Tartalom hozzáadása Document Builder segítségével az Aspose.Words for .NET-ben](/words/hu/net/add-content-using-document-builder/)
+- [Tartalom hozzáfűzése és előfűzése Word dokumentumokban az Aspose.Words használatával](/words/hu/net/document-sections/append-section-content/)
+- [Új szakasz hozzáadása Word dokumentumhoz | Aspose.Words for .NET](/words/hu/net/document-sections/add-section/)

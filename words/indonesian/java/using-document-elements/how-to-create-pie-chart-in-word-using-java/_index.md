@@ -188,6 +188,6 @@ Jika diagram tidak muncul atau irisan tidak meledak, periksa kembali bahwa Anda 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara meledakkan irisan diagram lingkaran di Java – tutorial diagram Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Cara membuat diagram lingkaran di Word dan menyimpan docx sebagai PDF](/words/english/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
-- [Cara menyisipkan diagram lingkaran ke dalam dokumen Word menggunakan Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Cara meledakkan irisan diagram lingkaran di Java – tutorial diagram Aspose.Words](/words/id/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Cara membuat diagram lingkaran di Word dan menyimpan docx sebagai PDF](/words/id/java/document-conversion-and-export/how-to-create-pie-chart-in-word-and-save-docx-as-pdf/)
+- [Cara menyisipkan diagram lingkaran ke dalam dokumen Word menggunakan Java](/words/id/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)

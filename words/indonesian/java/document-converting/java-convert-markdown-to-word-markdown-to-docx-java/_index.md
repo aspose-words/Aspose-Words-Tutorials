@@ -198,6 +198,6 @@ Untuk file Markdown yang sangat besar (puluhan megabyte), Anda mungkin mengalami
 
 Berikut adalah program Java lengkap dan mandiri yang dapat Anda salin‑tempel ke file `Main.java` dan jalankan. Program ini mengasumsikan Anda telah menambahkan dependensi Maven.
 
-- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
-- [Mengonversi HTML ke DOCX dengan Aspose.Words untuk Java](/words/english/java/document-converting/converting-html-documents/)
-- [Cara Mengonversi DOCX ke PNG di Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/id/java/document-converting/using-document-converting/)
+- [Mengonversi HTML ke DOCX dengan Aspose.Words untuk Java](/words/id/java/document-converting/converting-html-documents/)
+- [Cara Mengonversi DOCX ke PNG di Java – Aspose.Words](/words/id/java/document-converting/converting-documents-images/)

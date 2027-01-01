@@ -208,4 +208,4 @@ Känn dig fri att experimentera med inställningarna och integrera skriptet i di
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara docx som txt – Exportera Word Math till LaTeX med C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Spara docx som txt – Exportera Word Math till LaTeX med C#](/words/sv/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

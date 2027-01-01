@@ -207,6 +207,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy dokument Word – przewodnik krok po kroku dodawania znacznika strukturalnego](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [Utwórz dokument Word z kontrolką treści w formie zwykłego tekstu](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Dodaj kontrolkę treści w dokumencie Word przy użyciu Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Utwórz nowy dokument Word – przewodnik krok po kroku dodawania znacznika strukturalnego](/words/pl/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
+- [Utwórz dokument Word z kontrolką treści w formie zwykłego tekstu](/words/pl/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- [Dodaj kontrolkę treści w dokumencie Word przy użyciu Aspose.Words](/words/pl/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)

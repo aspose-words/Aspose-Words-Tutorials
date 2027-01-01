@@ -252,5 +252,5 @@ A: Αν αργότερα χρειαστείτε να **save word document as pla
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε αρχείο απλού κειμένου με Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Πώς να μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Πώς να δημιουργήσετε αρχείο απλού κειμένου με Aspose.Words for Java](/words/el/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Πώς να μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/el/java/document-converting/converting-documents-images/)

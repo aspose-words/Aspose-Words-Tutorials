@@ -153,5 +153,5 @@ class Program
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकते हैं।
 
-- [C# में खाली Word दस्तावेज़ बनाना और शैप्स को समूहित करना](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [Word में शैप्स को समूहित करना और दस्तावेज़ में शैप्स जोड़ना](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [C# में खाली Word दस्तावेज़ बनाना और शैप्स को समूहित करना](/words/hi/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [Word में शैप्स को समूहित करना और दस्तावेज़ में शैप्स जोड़ना](/words/hi/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

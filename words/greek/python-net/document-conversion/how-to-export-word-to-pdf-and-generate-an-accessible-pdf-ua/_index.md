@@ -227,4 +227,4 @@ Saved plain PDF to 'YOUR_DIRECTORY\plain.pdf'.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Δομής Εγγράφου Word σε Έγγραφο PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Εξαγωγή Δομής Εγγράφου Word σε Έγγραφο PDF](/words/el/net/programming-with-pdfsaveoptions/export-document-structure/)

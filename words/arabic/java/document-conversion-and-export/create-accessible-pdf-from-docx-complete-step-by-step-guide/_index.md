@@ -207,6 +207,6 @@ doc.save("plain.pdf", plainOpts);
 
 ## دروس ذات صلة
 
-- [إنشاء PDF يمكن الوصول إليه – دليل خطوة بخطوة للامتثال PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [كيفية إنشاء مستندات PDF باستخدام Aspose.Words لـ Java | واجهة برمجة معالجة المستندات](/words/english/java/)
-- [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظه كـ PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [إنشاء PDF يمكن الوصول إليه – دليل خطوة بخطوة للامتثال PDF/UA](/words/ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [كيفية إنشاء مستندات PDF باستخدام Aspose.Words لـ Java | واجهة برمجة معالجة المستندات](/words/ar/java/)
+- [كيفية تصدير LaTeX من Word: تحويل DOCX إلى Markdown وحفظه كـ PDF](/words/ar/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

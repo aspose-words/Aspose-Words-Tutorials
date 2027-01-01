@@ -293,6 +293,6 @@ class Program
 
 以下教學涵蓋與本指南緊密相關的主題，並以示範的技術為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索不同的實作方式。
 
-- [將文件另存為 TXT – 完整 C# 指南：將 DOCX 轉換為純文字](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [將文件另存為 Txt – 在 C# 中將 Word 數學公式匯出為 LaTeX](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [建立新 Word 文件](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [將文件另存為 TXT – 完整 C# 指南：將 DOCX 轉換為純文字](/words/zh-hant/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [將文件另存為 Txt – 在 C# 中將 Word 數學公式匯出為 LaTeX](/words/zh-hant/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [建立新 Word 文件](/words/zh-hant/net/add-content-using-documentbuilder/create-new-document/)

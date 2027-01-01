@@ -222,5 +222,5 @@ Kodlamaktan keyif alın ve etkileşimli kontrollerle daha zengin Word belgeleri 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/tr/net/working-with-shapes/add-group-shape/)
+- [Create Word Document with Aspose.Words for .NET](/words/tr/net/add-content-using-document-builder/insert-paragraph/)

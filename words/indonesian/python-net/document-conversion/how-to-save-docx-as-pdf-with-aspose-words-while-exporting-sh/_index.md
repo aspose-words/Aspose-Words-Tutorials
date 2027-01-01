@@ -192,6 +192,6 @@ Selamat coding, dan nikmati hasil PDF yang mulus!
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menyimpan docx sebagai pdf dengan Aspose.Words di Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [Simpan Word sebagai PDF di C# – Panduan Lengkap Mengonversi DOCX ke PDF dengan Ekspor Bentuk](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Simpan docx sebagai pdf & deteksi font yang hilang menggunakan Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [Cara menyimpan docx sebagai pdf dengan Aspose.Words di Python](/words/id/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [Simpan Word sebagai PDF di C# – Panduan Lengkap Mengonversi DOCX ke PDF dengan Ekspor Bentuk](/words/id/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Simpan docx sebagai pdf & deteksi font yang hilang menggunakan Aspose.Words](/words/id/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

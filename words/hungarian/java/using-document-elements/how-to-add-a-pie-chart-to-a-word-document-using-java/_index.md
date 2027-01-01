@@ -314,5 +314,5 @@ Kísérletezz különböző diagramtípusokkal, adatforrásokkal és stílusbeá
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat saját projektjeidben.
 
-- [Hogyan bonts ki egy kördiagram szeletet Java‑ban – Aspose.Words diagram tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Kördiagram létrehozása Aspose.Words Java‑val – Teljes lépés‑ről‑lépésre útmutató](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
+- [Hogyan bonts ki egy kördiagram szeletet Java‑ban – Aspose.Words diagram tutorial](/words/hu/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Kördiagram létrehozása Aspose.Words Java‑val – Teljes lépés‑ről‑lépésre útmutató](/words/hu/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)

@@ -147,6 +147,6 @@ doc.save("YOUR_DIRECTORY/output.docx")
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Python में Aspose.Words के साथ आकार पर छाया जोड़ें – पूर्ण गाइड](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [Aspose.Words के साथ Word आकार पर छाया प्रभाव कैसे लागू करें](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [Word दस्तावेज़ Python बनाएं – आकार पर छाया जोड़ने का गाइड](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [Python में Aspose.Words के साथ आकार पर छाया जोड़ें – पूर्ण गाइड](/words/hi/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [Aspose.Words के साथ Word आकार पर छाया प्रभाव कैसे लागू करें](/words/hi/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [Word दस्तावेज़ Python बनाएं – आकार पर छाया जोड़ने का गाइड](/words/hi/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

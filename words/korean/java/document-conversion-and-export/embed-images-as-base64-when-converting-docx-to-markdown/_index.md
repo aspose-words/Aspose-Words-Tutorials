@@ -196,6 +196,6 @@ if (args.getResourceFileName().endsWith(".jpg")) {
 
 ## 관련 튜토리얼
 
-- [DOCX 변환 시 Markdown에 이미지 삽입 방법](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [docx를 markdown으로 변환 – Aspose.Words로 수식 내보내기(LaTeX)](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Word에서 이미지 저장 – Aspose.Words for Java 가이드](/words/english/java/document-loading-and-saving/)
+- [DOCX 변환 시 Markdown에 이미지 삽입 방법](/words/ko/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [docx를 markdown으로 변환 – Aspose.Words로 수식 내보내기(LaTeX)](/words/ko/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Word에서 이미지 저장 – Aspose.Words for Java 가이드](/words/ko/java/document-loading-and-saving/)

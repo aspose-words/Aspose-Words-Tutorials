@@ -184,6 +184,6 @@ Bài hướng dẫn này đã đưa bạn qua các bước tạo một **blank W
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo tài liệu Word mới và chèn content control trong C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Tạo tài liệu Word bằng lập trình – thêm content control và placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [Cách Thêm Content Control và Tạo Tài liệu Word với Aspose – Hoàn chỉnh](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Tạo tài liệu Word mới và chèn content control trong C#](/words/vi/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Tạo tài liệu Word bằng lập trình – thêm content control và placeholder](/words/vi/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Cách Thêm Content Control và Tạo Tài liệu Word với Aspose – Hoàn chỉnh](/words/vi/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

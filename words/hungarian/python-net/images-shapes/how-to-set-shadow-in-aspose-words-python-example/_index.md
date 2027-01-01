@@ -239,5 +239,5 @@ Futtasd a szkriptet, nyisd meg a `output.docx`‑et, és láthatod, hogy az alak
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan valósítsunk meg megjegyzéseket és válaszokat Word dokumentumokban az Aspose.Words for Python használatával](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
-- [Hogyan kezeljünk dokumentum változókat az Aspose.Words Pythonban: Teljes útmutató](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Hogyan valósítsunk meg megjegyzéseket és válaszokat Word dokumentumokban az Aspose.Words for Python használatával](/words/hu/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Hogyan kezeljünk dokumentum változókat az Aspose.Words Pythonban: Teljes útmutató](/words/hu/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

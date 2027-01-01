@@ -248,6 +248,6 @@ Voel je vrij om de DPI, mapstructuur, of zelfs overschakelen naar Base64‑embed
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [DOCX naar Markdown converteren – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Hoe afbeeldingen in te sluiten in Markdown bij het converteren van DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Hoe LaTeX uit Word exporteren: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [DOCX naar Markdown converteren – Math‑vergelijkingen exporteren naar LaTeX met Aspose.Words](/words/nl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hoe afbeeldingen in te sluiten in Markdown bij het converteren van DOCX](/words/nl/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Hoe LaTeX uit Word exporteren: DOCX naar Markdown converteren & opslaan als PDF](/words/nl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

@@ -209,6 +209,6 @@ Szczęśliwego kodowania i niech Twoje konwersje do zwykłego tekstu będą zaws
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Zapisz dokument jako TXT – Szybki przewodnik po eksportowaniu matematyki Word](/words/english/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
-- [Konwertuj docx do markdown – Eksportuj równania matematyczne do LaTeX przy użyciu Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Jak eksportować LaTeX z Word: Konwertuj DOCX do Markdown i zapisz jako PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Zapisz dokument jako TXT – Szybki przewodnik po eksportowaniu matematyki Word](/words/pl/java/document-conversion-and-export/save-document-as-txt-quick-guide-to-exporting-word-math/)
+- [Konwertuj docx do markdown – Eksportuj równania matematyczne do LaTeX przy użyciu Aspose.Words](/words/pl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Jak eksportować LaTeX z Word: Konwertuj DOCX do Markdown i zapisz jako PDF](/words/pl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

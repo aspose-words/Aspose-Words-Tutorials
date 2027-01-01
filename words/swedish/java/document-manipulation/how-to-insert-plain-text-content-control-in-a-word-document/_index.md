@@ -245,6 +245,6 @@ Känn dig fri att experimentera med variationerna som visades tidigare och integ
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [How to create content control in C# with Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Create new Word document and insert content control in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Add Content Using Document Builder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [How to create content control in C# with Aspose.Words](/words/sv/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Create new Word document and insert content control in C#](/words/sv/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Add Content Using Document Builder in Aspose.Words for .NET](/words/sv/net/add-content-using-document-builder/)

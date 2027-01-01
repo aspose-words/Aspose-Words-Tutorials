@@ -185,6 +185,6 @@ if __name__ == "__main__":
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Converter docx para markdown – Exportar Equações Matemáticas para LaTeX com Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Salvar docx como txt – Exportar Equações para LaTeX com Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Como Exportar LaTeX do Word – Converter DOCX para Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Converter docx para markdown – Exportar Equações Matemáticas para LaTeX com Aspose.Words](/words/pt/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Salvar docx como txt – Exportar Equações para LaTeX com Aspose.Words](/words/pt/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Como Exportar LaTeX do Word – Converter DOCX para Markdown](/words/pt/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)

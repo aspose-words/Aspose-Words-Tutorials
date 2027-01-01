@@ -211,4 +211,4 @@ Lycka till med kodandet, och må din dokumentation alltid vara både vacker **oc
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/sv/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

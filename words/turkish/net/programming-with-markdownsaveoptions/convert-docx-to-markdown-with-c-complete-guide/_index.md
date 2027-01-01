@@ -259,5 +259,5 @@ Paylaşmak istediğiniz bir farklılık var mı? Yorum bırakın ve kodlamanın 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [docx'i markdown olarak kaydet – Görüntü Çıkarma ile Tam C# Kılavuzu](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [docx'i markdown'e Dönüştür – Adım Adım C# Kılavuzu](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [docx'i markdown olarak kaydet – Görüntü Çıkarma ile Tam C# Kılavuzu](/words/tr/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [docx'i markdown'e Dönüştür – Adım Adım C# Kılavuzu](/words/tr/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

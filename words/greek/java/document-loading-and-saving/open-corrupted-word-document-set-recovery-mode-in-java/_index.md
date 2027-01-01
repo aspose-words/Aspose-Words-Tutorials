@@ -179,6 +179,6 @@ try {
 
 ## Σχετικά Μαθήματα
 
-- [Aspose.Words Java: Ολοκληρωμένος Οδηγός Επεξεργασίας Εγγράφων Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Πώς να Συγκρίνετε Δύο Αρχεία Word με Aspose.Words for Java](/words/english/java/document-manipulation/comparing-documents/)
+- [Aspose.Words Java: Ολοκληρωμένος Οδηγός Επεξεργασίας Εγγράφων Word](/words/el/java/document-operations/aspose-words-java-master-word-processing/)
+- [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words for Java](/words/el/java/document-converting/using-document-converting/)
+- [Πώς να Συγκρίνετε Δύο Αρχεία Word με Aspose.Words for Java](/words/el/java/document-manipulation/comparing-documents/)

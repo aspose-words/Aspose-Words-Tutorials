@@ -206,5 +206,5 @@ Innen tovább mélyedhetsz olyan kapcsolódó témákban, mint a **aspose word t
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási módokat felfedezhess.
 
-- [Word mentése PDF‑be az Aspose.Words segítségével – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Word mentése PDF‑be az Aspose Words segítségével – Teljes C# útmutató](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word mentése PDF‑be az Aspose.Words segítségével – Teljes C# útmutató](/words/hu/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word mentése PDF‑be az Aspose Words segítségével – Teljes C# útmutató](/words/hu/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

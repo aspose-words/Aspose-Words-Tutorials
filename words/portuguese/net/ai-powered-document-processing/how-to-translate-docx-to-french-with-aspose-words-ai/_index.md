@@ -200,6 +200,6 @@ Pronto para automatizar relatórios multilíngues? Comece integrando este trecho
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [How to translate DOCX to French and automate document translation](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Create a blank Word document and translate it to French](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [How to translate docx to French with AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [How to translate DOCX to French and automate document translation](/words/pt/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Create a blank Word document and translate it to French](/words/pt/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [How to translate docx to French with AI in C#](/words/pt/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

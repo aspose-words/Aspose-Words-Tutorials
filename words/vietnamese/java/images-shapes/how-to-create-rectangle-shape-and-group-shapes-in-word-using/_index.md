@@ -239,4 +239,4 @@ Hãy tự do thử nghiệm với các kích thước, vị trí và loại hìn
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-shapes/add-group-shape/)

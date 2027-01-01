@@ -263,5 +263,5 @@ Vyzkoušejte to, upravte logger a nechte své aplikace upozornit, když nějaký
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Zachycení varování o substituci fontu v Javě s Aspose.Words – Kompletní průvodce](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Použití možností a nastavení dokumentu v Aspose.Words pro Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Zachycení varování o substituci fontu v Javě s Aspose.Words – Kompletní průvodce](/words/cs/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Použití možností a nastavení dokumentu v Aspose.Words pro Java](/words/cs/java/document-manipulation/using-document-options-and-settings/)

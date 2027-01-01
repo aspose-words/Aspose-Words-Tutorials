@@ -287,6 +287,6 @@ Most már egy stabil, termelés‑kész
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan exportáljunk LaTeX-et Word‑ből: DOCX konvertálása Markdown‑ba és mentése PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Hogyan ágyazzunk be képeket Markdown‑ba DOCX konvertálásakor](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [DOCX konvertálása markdown‑ba – Matematikai egyenletek exportálása LaTeX‑be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hogyan exportáljunk LaTeX-et Word‑ből: DOCX konvertálása Markdown‑ba és mentése PDF‑ként](/words/hu/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Hogyan ágyazzunk be képeket Markdown‑ba DOCX konvertálásakor](/words/hu/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [DOCX konvertálása markdown‑ba – Matematikai egyenletek exportálása LaTeX‑be az Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

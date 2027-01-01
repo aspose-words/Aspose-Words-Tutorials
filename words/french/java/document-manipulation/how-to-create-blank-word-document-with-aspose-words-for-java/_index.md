@@ -206,6 +206,6 @@ N’hésitez pas à expérimenter avec le code, ajuster le texte de substitution
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Comment créer un fichier texte brut avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Comment ajouter un filigrane – Conversion et exportation de documents avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
+- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Comment créer un fichier texte brut avec Aspose.Words for Java](/words/fr/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Comment ajouter un filigrane – Conversion et exportation de documents avec Aspose.Words for Java](/words/fr/java/document-conversion-and-export/)

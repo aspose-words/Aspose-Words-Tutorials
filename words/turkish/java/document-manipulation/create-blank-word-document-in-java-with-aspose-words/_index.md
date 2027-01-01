@@ -202,5 +202,5 @@ public class SDTDemo {
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java ile Word Belgesi Oluştur – Gölgelendirilmiş Dikdörtgen Şekil Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java ile Düz Metin Dosyası Nasıl Oluşturulur](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Java ile Word Belgesi Oluştur – Gölgelendirilmiş Dikdörtgen Şekil Ekle](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java ile Düz Metin Dosyası Nasıl Oluşturulur](/words/tr/java/document-loading-and-saving/saving-documents-as-text-files/)

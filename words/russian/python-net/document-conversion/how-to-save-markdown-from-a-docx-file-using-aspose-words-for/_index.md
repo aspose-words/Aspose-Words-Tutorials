@@ -191,6 +191,6 @@ Markdown имеет ограниченные возможности стилиз
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to convert docx to markdown with Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [How to export markdown from a DOCX using Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [How to save Word as markdown and preserve equations with Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)
+- [How to convert docx to markdown with Aspose.Words (Python)](/words/ru/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [How to export markdown from a DOCX using Aspose.Words for Python](/words/ru/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [How to save Word as markdown and preserve equations with Aspose.Words for Python](/words/ru/python-net/document-conversion/how-to-save-word-as-markdown-and-preserve-equations-with-asp/)

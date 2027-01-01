@@ -163,6 +163,6 @@ Intenta ampliar este tutorial experimentando con diferentes tipos de gráficos (
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Insertar gráfico de columnas en un documento Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insertar gráfico de áreas en un documento Word](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Insertar gráfico de dispersión en un documento Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Insertar gráfico de columnas en un documento Word](/words/es/net/programming-with-charts/insert-column-chart/)
+- [Insertar gráfico de áreas en un documento Word](/words/es/net/programming-with-charts/insert-area-chart/)
+- [Insertar gráfico de dispersión en un documento Word](/words/es/net/programming-with-charts/insert-scatter-chart/)

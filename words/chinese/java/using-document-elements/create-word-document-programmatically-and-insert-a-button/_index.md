@@ -218,6 +218,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [创建新 Word 文档](/words/zh/net/add-content-using-documentbuilder/create-new-document/)
+- [使用 Aspose.Words for .NET 创建 Word 文档](/words/zh/net/add-content-using-document-builder/insert-paragraph/)
+- [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/zh/net/add-content-using-document-builder/insert-inline-image/)

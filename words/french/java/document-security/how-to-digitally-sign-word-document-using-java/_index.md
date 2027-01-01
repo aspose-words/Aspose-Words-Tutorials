@@ -264,6 +264,6 @@ N’hésitez pas à expérimenter différents types de certificats, politiques d
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Détecter la signature numérique sur un document Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Accéder et vérifier la signature dans un document Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Signer une ligne de signature existante dans un document Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Détecter la signature numérique sur un document Word](/words/fr/net/programming-with-fileformat/detect-document-signatures/)
+- [Accéder et vérifier la signature dans un document Word](/words/fr/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Signer une ligne de signature existante dans un document Word](/words/fr/net/programming-with-digital-signatures/signing-existing-signature-line/)

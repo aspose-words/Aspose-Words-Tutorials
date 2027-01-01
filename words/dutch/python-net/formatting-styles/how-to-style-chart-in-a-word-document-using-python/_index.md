@@ -205,6 +205,6 @@ Voel je vrij om verschillende `ChartStyle`‑waarden te experimenteren en dit sc
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Simple Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-simple-column-chart/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Insert Column Chart In A Word Document](/words/nl/net/programming-with-charts/insert-column-chart/)
+- [Insert Simple Column Chart In A Word Document](/words/nl/net/programming-with-charts/insert-simple-column-chart/)
+- [Insert Area Chart Into A Word Document](/words/nl/net/programming-with-charts/insert-area-chart/)

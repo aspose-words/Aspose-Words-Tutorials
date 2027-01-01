@@ -194,6 +194,6 @@ if __name__ == "__main__":
 
 以下教程与本指南紧密相关，进一步深化所学技术。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Words for Java 将文档保存为 pdf](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [从 DOCX 创建可访问 PDF – 完整指南](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
+- [如何使用 Aspose.Words for Java 将文档保存为 pdf](/words/zh/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [从 DOCX 创建可访问 PDF – 完整指南](/words/zh/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/zh/java/document-converting/using-document-converting/)

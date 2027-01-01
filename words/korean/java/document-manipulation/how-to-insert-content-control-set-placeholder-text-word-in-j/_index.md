@@ -180,6 +180,6 @@ Word에서 *콘텐츠 컨트롤*은 `StructuredDocumentTag`(SDT)로 표현됩니
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.Words를 사용해 Word 문서에 콘텐츠 컨트롤 추가](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [빈 Word 문서를 만들고 일반 텍스트 컨트롤 삽입](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [Java로 DOCX 파일 저장 – 콘텐츠 컨트롤 삽입 가이드](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Aspose.Words를 사용해 Word 문서에 콘텐츠 컨트롤 추가](/words/ko/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [빈 Word 문서를 만들고 일반 텍스트 컨트롤 삽입](/words/ko/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [Java로 DOCX 파일 저장 – 콘텐츠 컨트롤 삽입 가이드](/words/ko/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

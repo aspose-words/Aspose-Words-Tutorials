@@ -231,4 +231,4 @@ Probeer het, pas de opties aan, en laat de bibliotheek het zware werk doen. Veel
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert docx to markdown – Stap‑voor‑stap C# gids](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [Convert docx to markdown – Stap‑voor‑stap C# gids](/words/nl/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

@@ -210,6 +210,6 @@ public class GroupShapeDemo {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как создать пустой документ Word и группировать фигуры в Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Как создать и вставить эллипс и прямоугольник внутри групповой фигуры в документе Word с помощью Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Создать документ Word программно, добавить и скрыть фигуру в Java с использованием Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Как создать пустой документ Word и группировать фигуры в Java](/words/ru/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- [Как создать и вставить эллипс и прямоугольник внутри групповой фигуры в документе Word с помощью Aspose.Words](/words/ru/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- [Создать документ Word программно, добавить и скрыть фигуру в Java с использованием Aspose.Words](/words/ru/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

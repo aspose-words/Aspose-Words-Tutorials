@@ -193,6 +193,6 @@ Níže je samostatný skript, který zahrnuje všechny diskutované kroky. Zkop�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-- [Uložení Wordu jako PDF s Aspose Words – kompletní C# průvodce](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Uložení PDF do formátu Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/cs/java/document-converting/using-document-converting/)
+- [Uložení Wordu jako PDF s Aspose Words – kompletní C# průvodce](/words/cs/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Uložení PDF do formátu Word (Docx)](/words/cs/net/basic-conversions/pdf-to-docx/)

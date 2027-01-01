@@ -244,6 +244,6 @@ namespace DocumentSummarizerDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Ranges Get Text In Word Document](/words/ja/net/programming-with-ranges/ranges-get-text/)
+- [Save Document as TXT – Complete C# Guide to Convert DOCX to Plain Text](/words/ja/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Load With Encoding In Word Document](/words/ja/net/programming-with-loadoptions/load-with-encoding/)

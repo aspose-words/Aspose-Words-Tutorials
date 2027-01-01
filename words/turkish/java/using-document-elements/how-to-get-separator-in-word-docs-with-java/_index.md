@@ -291,6 +291,6 @@ Sonraki adımda, **dipnot numaralandırmasını güncelleme**, **dipnotları PDF
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words Java ile Word Belgelerini Yükleme: Kapsamlı Rehber](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose.Words for Java kullanarak Word belgelerinden altbilgileri kaldırma](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words for Java ile Word'ü PDF'ye Dönüştürme](/words/english/java/document-converting/using-document-converting/)
+- [Aspose.Words Java ile Word Belgelerini Yükleme: Kapsamlı Rehber](/words/tr/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java kullanarak Word belgelerinden altbilgileri kaldırma](/words/tr/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words for Java ile Word'ü PDF'ye Dönüştürme](/words/tr/java/document-converting/using-document-converting/)

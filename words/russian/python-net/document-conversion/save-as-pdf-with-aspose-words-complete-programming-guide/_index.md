@@ -249,6 +249,6 @@ print("All tasks completed successfully.")
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как экспортировать LaTeX из Word: конвертировать DOCX в Markdown и сохранить как PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Как сохранить документ как PDF с Aspose.Words для Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Сохранить docx как PDF с Aspose.Words – Полное руководство по C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Как экспортировать LaTeX из Word: конвертировать DOCX в Markdown и сохранить как PDF](/words/ru/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Как сохранить документ как PDF с Aspose.Words для Java](/words/ru/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Сохранить docx как PDF с Aspose.Words – Полное руководство по C#](/words/ru/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

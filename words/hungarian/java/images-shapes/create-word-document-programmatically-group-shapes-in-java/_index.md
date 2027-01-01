@@ -183,6 +183,6 @@ A `main` metódus futtatása egy **GroupShapeExample.docx** nevű fájlt hoz lé
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Téglalap alakzat létrehozása Wordben Java-val – Teljes útmutató](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Téglalap alakzat létrehozása Wordben Java-val – Teljes útmutató](/words/hu/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/add-group-shape/)

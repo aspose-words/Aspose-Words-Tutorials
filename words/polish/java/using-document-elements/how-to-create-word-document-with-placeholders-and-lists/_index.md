@@ -222,6 +222,6 @@ Feel free to experiment with different control types, styling options, and integ
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Utwórz dokument Word z Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Utwórz stylowaną tabelę w dokumencie Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Utwórz dokument Word z Aspose.Words for .NET](/words/pl/net/add-content-using-document-builder/insert-paragraph/)
+- [Utwórz dokument Word z nagłówkiem i stopką przy użyciu Aspose.Words](/words/pl/net/header-footer-formatting/create-header-footer/)
+- [Utwórz stylowaną tabelę w dokumencie Word przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-table-styles-and-formatting/create-table-style/)

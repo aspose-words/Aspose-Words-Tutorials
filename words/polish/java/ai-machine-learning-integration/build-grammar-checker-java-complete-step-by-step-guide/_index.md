@@ -320,6 +320,6 @@ You should see the console output similar to the sample shown earlier.
 
 ## Powiązane samouczki
 
-- [Jak ustawić kierunek i wczytać pliki tekstowe przy użyciu Aspose.Words dla Java](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [Jak wczytać dokumenty RTF z kodowaniem UTF‑8 w Javie przy użyciu Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java&#58; Kompletny przewodnik przetwarzania dokumentów Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Jak ustawić kierunek i wczytać pliki tekstowe przy użyciu Aspose.Words dla Java](/words/pl/java/document-loading-and-saving/loading-text-files/)
+- [Jak wczytać dokumenty RTF z kodowaniem UTF‑8 w Javie przy użyciu Aspose.Words](/words/pl/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java&#58; Kompletny przewodnik przetwarzania dokumentów Word](/words/pl/java/document-operations/aspose-words-java-master-word-processing/)

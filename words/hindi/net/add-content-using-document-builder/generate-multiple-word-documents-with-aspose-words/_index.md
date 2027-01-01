@@ -238,6 +238,6 @@ Parallel.ForEach(mergedDocument.Split(), (singleInvoice, state, index) =>
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Aspose.Words का उपयोग करके Word दस्तावेज़ में सामग्री जोड़ें और पूर्व जोड़ें](/words/english/net/document-sections/append-section-content/)
-- [Aspose.Words for Java के साथ कई Word फ़ाइलें मिलाएँ](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [Aspose.Words for .NET के साथ Word दस्तावेज़ में पंक्ति स्वरूपण लागू करें](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [Aspose.Words का उपयोग करके Word दस्तावेज़ में सामग्री जोड़ें और पूर्व जोड़ें](/words/hi/net/document-sections/append-section-content/)
+- [Aspose.Words for Java के साथ कई Word फ़ाइलें मिलाएँ](/words/hi/java/document-manipulation/cloning-and-combining-documents/)
+- [Aspose.Words for .NET के साथ Word दस्तावेज़ में पंक्ति स्वरूपण लागू करें](/words/hi/net/working-with-table-styles-and-formatting/apply-row-formatting/)

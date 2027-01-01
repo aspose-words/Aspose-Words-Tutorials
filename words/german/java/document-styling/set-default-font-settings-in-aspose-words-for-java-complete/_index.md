@@ -223,6 +223,6 @@ Haben Sie Fragen oder ein kniffliges Schriftart‑Ersetzungsszenario? Hinterlass
 
 ## Verwandte Tutorials
 
-- [Schrifteinstellungen für Fallback festlegen](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Schrifteinstellungen für Fallback festlegen](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Schrifteinstellungen für Fallback festlegen](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Schrifteinstellungen für Fallback festlegen](/words/de/net/working-with-fonts/set-font-fallback-settings/)
+- [Schrifteinstellungen für Fallback festlegen](/words/de/net/working-with-fonts/set-font-fallback-settings/)
+- [Schrifteinstellungen für Fallback festlegen](/words/de/net/working-with-fonts/set-font-fallback-settings/)

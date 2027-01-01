@@ -211,6 +211,6 @@ Hãy thoải mái thử nghiệm, phá vỡ và sau đó xây dựng lại — v
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xây dựng Bảng](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Xây dựng Bảng với Kiểu](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Xây dựng Bảng với Viền](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Xây dựng Bảng](/words/vi/net/add-content-using-documentbuilder/build-table/)
+- [Xây dựng Bảng với Kiểu](/words/vi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Xây dựng Bảng với Viền](/words/vi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

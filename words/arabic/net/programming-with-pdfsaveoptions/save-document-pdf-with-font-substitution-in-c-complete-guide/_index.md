@@ -229,6 +229,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Embed Subset Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Embed Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/ar/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Embed Subset Fonts in PDF Document](/words/ar/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Embed Fonts in PDF Document](/words/ar/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

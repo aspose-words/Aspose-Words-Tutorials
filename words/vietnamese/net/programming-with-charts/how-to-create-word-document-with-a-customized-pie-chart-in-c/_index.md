@@ -161,6 +161,6 @@ Chúc bạn lập trình vui vẻ, và đừng ngại chia sẻ kết quả ho�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Column Chart In A Word Document](/words/vi/net/programming-with-charts/insert-column-chart/)
+- [Insert Area Chart Into A Word Document](/words/vi/net/programming-with-charts/insert-area-chart/)
+- [Insert Scatter Chart in Word Document](/words/vi/net/programming-with-charts/insert-scatter-chart/)

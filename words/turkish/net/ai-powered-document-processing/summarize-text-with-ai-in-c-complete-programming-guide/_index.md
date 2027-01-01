@@ -291,6 +291,6 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alarak yakın konuları ele alır. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Ranges Get Text In Word Document](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Copy Bookmarked Text In Word Document](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Word Document - Find And Replace Text](/words/tr/net/find-and-replace-text/)
+- [Ranges Get Text In Word Document](/words/tr/net/programming-with-ranges/ranges-get-text/)
+- [Copy Bookmarked Text In Word Document](/words/tr/net/programming-with-bookmarks/copy-bookmarked-text/)

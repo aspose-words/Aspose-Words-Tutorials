@@ -240,6 +240,6 @@ public class SignWordDemo {
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как подписать файлы docx сертификатом PFX – пошаговое руководство](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-- [Как цифрово подписать документ Word с помощью Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
-- [Подписать документ Word в Java с Aspose.Words – Полное руководство](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
+- [Как подписать файлы docx сертификатом PFX – пошаговое руководство](/words/ru/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
+- [Как цифрово подписать документ Word с помощью Java](/words/ru/java/document-security/how-to-digitally-sign-word-document-using-java/)
+- [Подписать документ Word в Java с Aspose.Words – Полное руководство](/words/ru/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)

@@ -230,5 +230,5 @@ N'hésitez pas à ajuster le rayon de flou, la distance ou la couleur pour corre
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Configurer la licence Aspose.Words en Python](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
-- [Créer une forme rectangle dans Word avec Aspose.Words – Guide étape par étape](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Configurer la licence Aspose.Words en Python](/words/fr/python-net/getting-started/aspose-words-license-python-setup/)
+- [Créer une forme rectangle dans Word avec Aspose.Words – Guide étape par étape](/words/fr/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

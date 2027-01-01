@@ -234,6 +234,6 @@ Siéntete libre de experimentar con diferentes dimensiones, colores y tipos de f
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Insertar forma rectangular en Java – Agrupar y posicionar formas](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
-- [Cómo crear e insertar formas de elipse y rectángulo dentro de un grupo en un documento Word usando Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Crear forma rectangular en un documento Word usando Java](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
+- [Insertar forma rectangular en Java – Agrupar y posicionar formas](/words/es/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
+- [Cómo crear e insertar formas de elipse y rectángulo dentro de un grupo en un documento Word usando Aspose.Words](/words/es/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- [Crear forma rectangular en un documento Word usando Java](/words/es/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)

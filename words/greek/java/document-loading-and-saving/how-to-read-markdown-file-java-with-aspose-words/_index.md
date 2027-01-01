@@ -230,6 +230,6 @@ loadOptions.setEncoding(java.nio.charset.StandardCharsets.ISO_8859_1);
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον λειτουργίες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Κατακτήστε τις επιλογές φόρτωσης Markdown με το Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Μετατροπή markdown σε docx με το Aspose.Words for Java – οδηγός βήμα‑βήμα](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
-- [Κατακτήστε τις επιλογές φόρτωσης Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Κατακτήστε τις επιλογές φόρτωσης Markdown με το Aspose.Words for Java](/words/el/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Μετατροπή markdown σε docx με το Aspose.Words for Java – οδηγός βήμα‑βήμα](/words/el/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
+- [Κατακτήστε τις επιλογές φόρτωσης Markdown Aspose Words Java](/words/el/java/document-operations/master-markdown-load-options-aspose-words-java/)

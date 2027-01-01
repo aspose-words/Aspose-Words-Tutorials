@@ -172,6 +172,6 @@ Jika ada file yang gagal dibuka, jalankan kembali skrip dengan `load_options.rec
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara memulihkan file docx yang rusak menggunakan Aspose.Words untuk Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
-- [Cara mengonversi DOCX ke PDF dalam Python menggunakan Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [Cara menyimpan Word sebagai PDF dan mengonversi DOCX ke Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Cara memulihkan file docx yang rusak menggunakan Aspose.Words untuk Python](/words/id/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
+- [Cara mengonversi DOCX ke PDF dalam Python menggunakan Aspose.Words](/words/id/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Cara menyimpan Word sebagai PDF dan mengonversi DOCX ke Markdown](/words/id/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

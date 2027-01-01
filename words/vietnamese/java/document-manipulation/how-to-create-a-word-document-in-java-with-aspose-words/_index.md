@@ -238,6 +238,6 @@ Bằng cách nắm vững các khối xây dựng này, bạn có thể tự đ�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Tối ưu chuyển đổi tài liệu sang văn bản với Aspose.Words Java: Nắm vững hiệu suất và hiệu quả](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
-- [Chèn trường nhập liệu văn bản trong tài liệu Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Tạo tài liệu Word Java – Thêm hình chữ nhật với hiệu ứng bóng](/words/vi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Tối ưu chuyển đổi tài liệu sang văn bản với Aspose.Words Java: Nắm vững hiệu suất và hiệu quả](/words/vi/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
+- [Chèn trường nhập liệu văn bản trong tài liệu Word](/words/vi/net/add-content-using-documentbuilder/insert-text-input-form-field/)

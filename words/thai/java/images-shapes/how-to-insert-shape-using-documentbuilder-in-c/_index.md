@@ -249,6 +249,6 @@ Aspose.Words รองรับค่า `ShapeType` มากมาย เช�
 
 บทแนะนำต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่อธิบายในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [How to insert shape and group multiple shapes using Aspose.Words DocumentBuilder in C#](/words/th/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/th/net/working-with-shapes/add-group-shape/)
+- [Insert Content Using DocumentBuilder in Aspose.Words for .NET](/words/th/net/add-content-using-document-builder/)

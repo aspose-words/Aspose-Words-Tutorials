@@ -202,6 +202,6 @@ Máte otázky nebo složitý scénář nahrazení písma? Zanechte komentář n�
 
 ## Související tutoriály
 
-- [Nastavit nastavení náhradních písem](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Nastavit nastavení náhradních písem](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Nastavit nastavení náhradních písem](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Nastavit nastavení náhradních písem](/words/cs/net/working-with-fonts/set-font-fallback-settings/)
+- [Nastavit nastavení náhradních písem](/words/cs/net/working-with-fonts/set-font-fallback-settings/)
+- [Nastavit nastavení náhradních písem](/words/cs/net/working-with-fonts/set-font-fallback-settings/)

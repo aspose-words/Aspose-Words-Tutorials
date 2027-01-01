@@ -202,6 +202,6 @@ Nyugodtan kísérletezz színekkel, szelet robbantásokkal és legendákkal, hog
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden erőforrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Hogyan készítsünk oszlopdiagramot Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
-- [Oszlopdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Szórásdiagram beszúrása Word dokumentumba](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Hogyan készítsünk oszlopdiagramot Aspose.Words for Java használatával](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Oszlopdiagram beszúrása Word dokumentumba](/words/hu/net/programming-with-charts/insert-column-chart/)
+- [Szórásdiagram beszúrása Word dokumentumba](/words/hu/net/programming-with-charts/insert-scatter-chart/)

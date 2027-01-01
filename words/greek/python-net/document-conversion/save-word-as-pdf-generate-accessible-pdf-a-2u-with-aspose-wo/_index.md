@@ -228,5 +228,5 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Δημιουργία Προσβάσιμου PDF από Word – Πλήρης Οδηγός](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης Οδηγός C#](/words/el/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Δημιουργία Προσβάσιμου PDF από Word – Πλήρης Οδηγός](/words/el/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

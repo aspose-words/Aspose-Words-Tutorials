@@ -274,6 +274,6 @@ N'hésitez pas à expérimenter différents réglages d'ombre, marges de page, o
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment récupérer un DOCX, exporter en Markdown & PDF/UA – Guide complet Java](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
-- [Comment exporter du markdown depuis un DOCX avec Aspose.Words pour Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Comment enregistrer Word en PDF et convertir DOCX en Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Comment récupérer un DOCX, exporter en Markdown & PDF/UA – Guide complet Java](/words/fr/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
+- [Comment exporter du markdown depuis un DOCX avec Aspose.Words pour Python](/words/fr/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Comment enregistrer Word en PDF et convertir DOCX en Markdown](/words/fr/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

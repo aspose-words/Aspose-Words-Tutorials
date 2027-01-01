@@ -204,6 +204,6 @@ Klidně experimentujte s různými indexy výseků, barvami a styly vodících �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Přidat hodnoty data a času na osu grafu](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/cs/java/document-conversion-and-export/using-charts/)
+- [Přidat hodnoty data a času na osu grafu](/words/cs/net/programming-with-charts/date-time-values-to-axis/)
+- [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-column-chart/)

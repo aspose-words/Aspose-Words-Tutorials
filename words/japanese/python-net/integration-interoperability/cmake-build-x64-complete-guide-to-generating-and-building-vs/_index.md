@@ -208,6 +208,6 @@ cmake -G "Visual Studio 17 2022" -Thost=x64 -Ax64 \
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには動作するコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Build Table](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Build Table With Style](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Build Table With Borders](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Build Table](/words/ja/net/add-content-using-documentbuilder/build-table/)
+- [Build Table With Style](/words/ja/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Build Table With Borders](/words/ja/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

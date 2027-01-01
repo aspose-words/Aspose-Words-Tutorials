@@ -249,4 +249,4 @@ Experimente, ajuste as opções e deixe seu fluxo de documentação rodar mais s
 
 ## Tutoriais Relacionados
 
-- [Converter docx para markdown – Exportar Equações Matemáticas para LaTeX com Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Converter docx para markdown – Exportar Equações Matemáticas para LaTeX com Aspose.Words](/words/pt/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

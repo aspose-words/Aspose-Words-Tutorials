@@ -231,6 +231,6 @@ Jetzt, wo Sie **wie man docx** signiert, möchten Sie vielleicht Folgendes erkun
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/de/net/programming-with-digital-signatures/sign-document/)
+- [Word Document - How to Remove Content](/words/de/net/remove-content/)
+- [Sign Document](/words/de/net/programming-with-digital-signatures/sign-document/)

@@ -247,6 +247,6 @@ Känn dig fri att experimentera med olika laddningsalternativ, såsom `LoadForma
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Återställ korrupt DOCX – Öppna & Ladda Word-dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Återställ korrupt DOCX & konvertera Word till Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Behärska Aspose.Words Markdown Load Options i Python för förbättrad dokumenthantering](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Återställ korrupt DOCX – Öppna & Ladda Word-dokument](/words/sv/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Återställ korrupt DOCX & konvertera Word till Markdown](/words/sv/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Behärska Aspose.Words Markdown Load Options i Python för förbättrad dokumenthantering](/words/sv/python-net/document-operations/aspose-words-markdown-load-options-python/)

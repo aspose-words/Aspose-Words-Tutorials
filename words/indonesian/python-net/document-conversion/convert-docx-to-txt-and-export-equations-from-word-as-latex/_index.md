@@ -220,4 +220,4 @@ Selamat coding, semoga LaTeX Anda selalu berhasil dikompilasi pada percobaan per
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Simpan Dokumen sebagai Txt – Ekspor Word Math ke LaTeX dalam C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Simpan Dokumen sebagai Txt – Ekspor Word Math ke LaTeX dalam C#](/words/id/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

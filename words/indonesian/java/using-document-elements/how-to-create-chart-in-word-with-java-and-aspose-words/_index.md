@@ -198,6 +198,6 @@ Silakan bereksperimen dengan opsi styling, dimensi chart, dan sumber data. Selam
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to create column chart using Aspose.Words for Java](/words/id/java/document-conversion-and-export/using-charts/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/id/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

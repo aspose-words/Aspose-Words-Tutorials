@@ -170,6 +170,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for .NET を使用して Word にラインチャートを作成する](/words/english/net/working-with-charts/create-chart-using-shape/)
-- [Word 文書に列チャートを挿入する](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Word 文書にエリアチャートを挿入する | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Aspose.Words for .NET を使用して Word にラインチャートを作成する](/words/ja/net/working-with-charts/create-chart-using-shape/)
+- [Word 文書に列チャートを挿入する](/words/ja/net/programming-with-charts/insert-column-chart/)
+- [Word 文書にエリアチャートを挿入する | Aspose.Words for .NET](/words/ja/net/working-with-charts/insert-area-chart/)

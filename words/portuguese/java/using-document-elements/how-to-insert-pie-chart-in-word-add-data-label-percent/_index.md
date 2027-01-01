@@ -201,6 +201,6 @@ Sinta‑se à vontade para ajustar dimensões, cores ou a fonte de dados (por ex
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Inserir gráfico de colunas no Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Inserir gráfico de área no documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Inserir um gráfico de bolhas no Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Inserir gráfico de colunas no Word usando Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-column-chart/)
+- [Inserir gráfico de área no documento Word | Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-area-chart/)
+- [Inserir um gráfico de bolhas no Word usando Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-bubble-chart/)

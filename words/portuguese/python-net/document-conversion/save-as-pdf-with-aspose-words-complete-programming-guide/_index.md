@@ -251,6 +251,6 @@ Executar o script gera três arquivos:
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Exportar LaTeX do Word: Converter DOCX para Markdown & Salvar como PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Como salvar documento como pdf com Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [salvar docx como pdf com Aspose.Words – Guia Completo C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Como Exportar LaTeX do Word: Converter DOCX para Markdown & Salvar como PDF](/words/pt/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Como salvar documento como pdf com Aspose.Words para Java](/words/pt/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [salvar docx como pdf com Aspose.Words – Guia Completo C#](/words/pt/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

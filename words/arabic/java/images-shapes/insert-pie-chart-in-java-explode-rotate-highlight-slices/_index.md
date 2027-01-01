@@ -214,6 +214,6 @@ public class PieChartDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [إدراج مخطط مبعثر](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [إدراج مخطط مساحي](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [كيفية إنشاء مخطط عمودي باستخدام Aspose.Words for Java](/words/ar/java/document-conversion-and-export/using-charts/)
+- [إدراج مخطط مبعثر](/words/ar/net/programming-with-charts/insert-scatter-chart/)
+- [إدراج مخطط مساحي](/words/ar/net/programming-with-charts/insert-area-chart/)

@@ -204,6 +204,6 @@ Below is the complete, self‑contained Java program you can copy‑paste into a
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hogyan konvertáljunk Word-et PDF-re az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
-- [HTML konvertálása DOCX-re az Aspose.Words for Java segítségével](/words/english/java/document-converting/converting-html-documents/)
-- [Hogyan konvertáljunk DOCX-et PNG-re Java-ban – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Hogyan konvertáljunk Word-et PDF-re az Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)
+- [HTML konvertálása DOCX-re az Aspose.Words for Java segítségével](/words/hu/java/document-converting/converting-html-documents/)
+- [Hogyan konvertáljunk DOCX-et PNG-re Java-ban – Aspose.Words](/words/hu/java/document-converting/converting-documents-images/)

@@ -214,6 +214,6 @@ implementation 'com.aspose:aspose-words:24.9'
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
 
-- [Word दस्तावेज़ में एशियन पैराग्राफ स्पेसिंग और इंडेंट बदलें](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [एशियन पैराग्राफ स्पेसिंग और इंडेंट बदलें](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [एशियन पैराग्राफ स्पेसिंग और इंडेंट बदलें](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Word दस्तावेज़ में एशियन पैराग्राफ स्पेसिंग और इंडेंट बदलें](/words/hi/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [एशियन पैराग्राफ स्पेसिंग और इंडेंट बदलें](/words/hi/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [एशियन पैराग्राफ स्पेसिंग और इंडेंट बदलें](/words/hi/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

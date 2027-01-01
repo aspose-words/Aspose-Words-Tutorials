@@ -187,6 +187,6 @@ public class InsertCommandButtonDemo {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบอื่นในโครงการของคุณ
 
-- [สร้างเอกสาร Word ว่างและเพิ่มปุ่ม ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [วิธีแทรกปุ่มคำสั่งในเอกสาร Word ด้วย Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [วิธีสร้างเอกสาร Word ว่างด้วย Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [สร้างเอกสาร Word ว่างและเพิ่มปุ่ม ActiveX (Java)](/words/th/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [วิธีแทรกปุ่มคำสั่งในเอกสาร Word ด้วย Java](/words/th/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [วิธีสร้างเอกสาร Word ว่างด้วย Aspose.Words for Java](/words/th/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

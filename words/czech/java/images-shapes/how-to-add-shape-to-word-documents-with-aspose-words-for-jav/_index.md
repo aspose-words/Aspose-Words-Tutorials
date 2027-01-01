@@ -218,6 +218,6 @@ Odtud můžete zkoumat související témata, jako je **jak vložit tvar** s vla
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit dokument Word programově, přidat a skrýt tvar v Javě pomocí Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [Jak skrýt tvar v dokumentu Word pomocí Javy](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Vytvořit prázdný .docx dokument Word a přidat skrytý obdélníkový tvar s Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Vytvořit dokument Word programově, přidat a skrýt tvar v Javě pomocí Aspose.Words](/words/cs/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Jak skrýt tvar v dokumentu Word pomocí Javy](/words/cs/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Vytvořit prázdný .docx dokument Word a přidat skrytý obdélníkový tvar s Aspose.Words](/words/cs/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)

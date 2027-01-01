@@ -195,6 +195,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [खाली Word दस्तावेज़ बनाएं और आकार में छाया जोड़ें – पूर्ण Python गाइड](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [Python का उपयोग करके Word आकार में छाया कैसे जोड़ें](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [Python के साथ Word में आकार में छाया जोड़ें – पूर्ण गाइड](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [खाली Word दस्तावेज़ बनाएं और आकार में छाया जोड़ें – पूर्ण Python गाइड](/words/hi/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Python का उपयोग करके Word आकार में छाया कैसे जोड़ें](/words/hi/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [Python के साथ Word में आकार में छाया जोड़ें – पूर्ण गाइड](/words/hi/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

@@ -236,6 +236,6 @@ Deney yapmaktan çekinmeyin—kodlamayı değiştirin, `PreserveTableLayout`'ı 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [docx'i txt olarak kaydet – Word Matematiklerini LaTeX'e C# ile dışa aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Belgeyi Txt olarak kaydet – Word Matematiklerini C#'ta LaTeX'e dışa aktar](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Belgeyi TXT olarak kaydet – DOCX'i Düz Metne Dönüştürmek için Tam C# Rehberi](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [docx'i txt olarak kaydet – Word Matematiklerini LaTeX'e C# ile dışa aktar](/words/tr/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Belgeyi Txt olarak kaydet – Word Matematiklerini C#'ta LaTeX'e dışa aktar](/words/tr/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Belgeyi TXT olarak kaydet – DOCX'i Düz Metne Dönüştürmek için Tam C# Rehberi](/words/tr/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

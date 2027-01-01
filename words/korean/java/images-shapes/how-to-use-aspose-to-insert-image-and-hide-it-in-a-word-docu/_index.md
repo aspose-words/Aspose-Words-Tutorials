@@ -205,6 +205,6 @@ Exploring these variations lets you build sophisticated document workflows that 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java로 docx에 이미지 삽입 및 Word에서 이미지 숨기기](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Aspose.Words를 사용한 Java에서 숨김 이미지가 포함된 워드 문서 만들기](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Word에서 그림 숨기기 – Aspose와 함께하는 단계별 Java 가이드](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Java로 docx에 이미지 삽입 및 Word에서 이미지 숨기기](/words/ko/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Aspose.Words를 사용한 Java에서 숨김 이미지가 포함된 워드 문서 만들기](/words/ko/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Word에서 그림 숨기기 – Aspose와 함께하는 단계별 Java 가이드](/words/ko/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

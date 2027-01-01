@@ -284,6 +284,6 @@ Selanjutnya, jelajahi topik terkait seperti validasi **Java content control**, *
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menggunakan Structured Document Tags (SDT) di Aspose.Words for Java](/words/english/java/document-manipulation/using-structured-document-tags/)
-- [Cara membuat structured document tag di Java menggunakan Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
-- [Cara menambahkan content control word dalam dokumen Word menggunakan Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
+- [Menggunakan Structured Document Tags (SDT) di Aspose.Words for Java](/words/id/java/document-manipulation/using-structured-document-tags/)
+- [Cara membuat structured document tag di Java menggunakan Aspose.Words](/words/id/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
+- [Cara menambahkan content control word dalam dokumen Word menggunakan Aspose.Words](/words/id/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)

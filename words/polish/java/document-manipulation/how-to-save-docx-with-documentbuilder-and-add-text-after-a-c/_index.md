@@ -266,6 +266,6 @@ Od tego momentu możesz:
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Zapisz docx jako pdf w Javie – Kompletny przewodnik krok po kroku](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
-- [Zapisz docx jako markdown w Javie – Kompletny przewodnik krok po kroku](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
+- [Jak tworzyć pola formularzy i dodawać treść przy użyciu DocumentBuilder w Aspose.Words for Java](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Zapisz docx jako pdf w Javie – Kompletny przewodnik krok po kroku](/words/pl/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
+- [Zapisz docx jako markdown w Javie – Kompletny przewodnik krok po kroku](/words/pl/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)

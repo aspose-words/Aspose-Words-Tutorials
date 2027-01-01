@@ -216,6 +216,6 @@ Có thêm câu hỏi về **điều chỉnh bộ tách chú thích** hoặc các
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Change Asian Paragraph Spacing And Indents](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Change Asian Paragraph Spacing And Indents](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents In Word Document](/words/vi/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents](/words/vi/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents](/words/vi/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

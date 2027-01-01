@@ -306,6 +306,6 @@ Készen állsz a következő lépésre? Próbálj meg egyedi nyelvcímkéket hoz
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás tartalmaz komplett, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [How to save document as pdf with Aspose.Words for Java](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/hu/java/document-converting/using-document-converting/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/hu/java/)

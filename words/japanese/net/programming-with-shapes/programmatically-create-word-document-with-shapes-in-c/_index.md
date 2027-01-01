@@ -164,5 +164,5 @@ Microsoft Word で `GroupShape.docx` を開くと、コードが挿入した通�
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [C# で Word 文書を作成 – 矩形シェイプと影の挿入](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
-- [C# でプログラム的に Word 文書を作成しシェイプをグループ化](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
+- [C# でプログラム的に Word 文書を作成しシェイプをグループ化](/words/ja/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [プログラムでグループシェイプを含む Word 文書を作成](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)

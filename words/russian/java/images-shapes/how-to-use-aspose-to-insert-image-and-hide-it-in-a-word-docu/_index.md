@@ -207,6 +207,6 @@ public class InsertAndHideImage {
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как вставить изображение в docx и скрыть его в Word с Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Создать документ Word со скрытым изображением в Java с использованием Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Скрыть изображение в Word – пошаговое руководство Java с Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Как вставить изображение в docx и скрыть его в Word с Java](/words/ru/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Создать документ Word со скрытым изображением в Java с использованием Aspose.Words](/words/ru/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Скрыть изображение в Word – пошаговое руководство Java с Aspose](/words/ru/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

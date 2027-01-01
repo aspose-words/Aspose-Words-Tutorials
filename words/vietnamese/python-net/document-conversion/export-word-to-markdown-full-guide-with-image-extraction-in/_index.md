@@ -287,6 +287,6 @@ Có phản hồi hoặc gặp vấn đề? Hãy để lại bình luận bên d�
 
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Recover Corrupted DOCX & Convert Word to Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/vi/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Recover Corrupted DOCX & Convert Word to Markdown](/words/vi/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/vi/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

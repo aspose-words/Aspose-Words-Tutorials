@@ -174,4 +174,4 @@ $$
 
 以下教學涵蓋與本指南密切相關的主題，建立在所示技術之上。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [將 Word 轉換為 Markdown（C#） – 匯出公式為 LaTeX](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)
+- [將 Word 轉換為 Markdown（C#） – 匯出公式為 LaTeX](/words/zh-hant/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-export-equations-as-latex/)

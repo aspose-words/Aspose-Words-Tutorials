@@ -253,6 +253,6 @@ Elk van deze ideeën bouwt voort op de kernconcepten die in deze **local llm tut
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Load With Encoding In Word Document](/words/nl/net/programming-with-loadoptions/load-with-encoding/)
+- [Load Encrypted In Word Document](/words/nl/net/programming-with-loadoptions/load-encrypted-document/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/nl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

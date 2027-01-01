@@ -234,6 +234,6 @@ Another line of text follows the math.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [บันทึก docx เป็น txt – ส่งออก Word Math เป็น LaTeX ด้วย C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [บันทึก Document เป็น Txt – ส่งออก Word Math เป็น LaTeX ใน C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [บันทึก Document เป็น TXT – คู่มือ C# ฉบับสมบูรณ์เพื่อแปลง DOCX เป็นข้อความธรรมดา](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [บันทึก docx เป็น txt – ส่งออก Word Math เป็น LaTeX ด้วย C#](/words/th/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [บันทึก Document เป็น Txt – ส่งออก Word Math เป็น LaTeX ใน C#](/words/th/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [บันทึก Document เป็น TXT – คู่มือ C# ฉบับสมบูรณ์เพื่อแปลง DOCX เป็นข้อความธรรมดา](/words/th/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

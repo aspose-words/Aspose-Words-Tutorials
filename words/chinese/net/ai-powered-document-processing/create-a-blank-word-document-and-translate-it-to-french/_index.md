@@ -219,6 +219,6 @@ namespace AsposeDemo
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [使用 Aspose.Words 创建多页 Word 文档](/words/english/net/add-content-using-document-builder/insert-break/)
-- [在 Aspose.Words for .NET 中创建并设置 Word 文档样式](/words/english/net/document-styling/apply-paragraph-style/)
+- [使用 Aspose.Words for .NET 创建 Word 文档](/words/zh/net/add-content-using-document-builder/insert-paragraph/)
+- [使用 Aspose.Words 创建多页 Word 文档](/words/zh/net/add-content-using-document-builder/insert-break/)
+- [在 Aspose.Words for .NET 中创建并设置 Word 文档样式](/words/zh/net/document-styling/apply-paragraph-style/)

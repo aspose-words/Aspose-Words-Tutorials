@@ -204,5 +204,5 @@ Ab hier können Sie verwandte Themen wie **aspose word to pdf**‑Batch‑Verarb
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word als PDF speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Word als PDF speichern mit Aspose Words – Vollständiger C#‑Leitfaden](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word als PDF speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/de/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word als PDF speichern mit Aspose Words – Vollständiger C#‑Leitfaden](/words/de/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

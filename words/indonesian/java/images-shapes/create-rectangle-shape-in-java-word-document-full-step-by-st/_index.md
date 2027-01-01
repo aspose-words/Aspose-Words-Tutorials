@@ -247,6 +247,6 @@ Selamat coding!
 
 ## Tutorial Terkait
 
-- [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Buat PDF dari Word dengan Generasi Barcode – Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
+- [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words for Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Buat PDF dari Word dengan Generasi Barcode – Aspose.Words for Java](/words/id/java/document-conversion-and-export/using-barcode-generation/)

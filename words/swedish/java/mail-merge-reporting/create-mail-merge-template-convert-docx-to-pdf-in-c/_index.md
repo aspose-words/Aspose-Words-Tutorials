@@ -261,4 +261,4 @@ class Program
 
 ## Relaterade handledningar
 
-- [Skapa tillgänglig PDF – steg‑för‑steg‑guide för PDF/UA‑efterlevnad](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Skapa tillgänglig PDF – steg‑för‑steg‑guide för PDF/UA‑efterlevnad](/words/sv/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

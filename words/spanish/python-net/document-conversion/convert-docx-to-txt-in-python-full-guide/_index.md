@@ -197,5 +197,5 @@ Ahora sabes cómo **convertir docx a txt** en Python, extraer texto de docx, gua
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir docx a txt – Guía completa para guardar Word como texto plano](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Guardar docx como txt – Exportar Word Math a LaTeX con C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Convertir docx a txt – Guía completa para guardar Word como texto plano](/words/es/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Guardar docx como txt – Exportar Word Math a LaTeX con C#](/words/es/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

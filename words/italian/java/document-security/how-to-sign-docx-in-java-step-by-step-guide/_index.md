@@ -207,6 +207,6 @@ Buona programmazione e mantieni i tuoi documenti a prova di manomissione!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Gestione della firma digitale Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Come creare intervalli modificabili in documenti di sola lettura usando Aspose.Words per Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Come caricare documenti Word con Aspose.Words Java: Guida completa](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Gestione della firma digitale Aspose Words Java](/words/it/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Come creare intervalli modificabili in documenti di sola lettura usando Aspose.Words per Java](/words/it/java/security-protection/editable-ranges-aspose-words-java/)
+- [Come caricare documenti Word con Aspose.Words Java: Guida completa](/words/it/java/document-operations/aspose-words-java-master-word-processing/)

@@ -230,6 +230,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java'da özel içe aktarma seçenekleriyle markdown belgesi nasıl yüklenir](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [Aspose.Words ile Java'da bir Markdown dosyasını nasıl okur ve yüklersiniz](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Java'da Markdown Yükleme – Tam Kılavuz](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Java'da özel içe aktarma seçenekleriyle markdown belgesi nasıl yüklenir](/words/tr/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [Aspose.Words ile Java'da bir Markdown dosyasını nasıl okur ve yüklersiniz](/words/tr/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Java'da Markdown Yükleme – Tam Kılavuz](/words/tr/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

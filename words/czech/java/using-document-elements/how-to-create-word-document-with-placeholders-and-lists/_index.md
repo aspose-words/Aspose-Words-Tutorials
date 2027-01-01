@@ -219,6 +219,6 @@ Neváhejte experimentovat s různými typy ovládacích prvků, možnostmi stylo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Word dokument s Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Vytvořit Word dokument s hlavičkou a patičkou pomocí Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Vytvořit stylovanou tabulku ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Vytvořit Word dokument s Aspose.Words pro .NET](/words/cs/net/add-content-using-document-builder/insert-paragraph/)
+- [Vytvořit Word dokument s hlavičkou a patičkou pomocí Aspose.Words](/words/cs/net/header-footer-formatting/create-header-footer/)
+- [Vytvořit stylovanou tabulku ve Word dokumentu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-table-styles-and-formatting/create-table-style/)

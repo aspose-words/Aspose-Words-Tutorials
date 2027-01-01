@@ -200,4 +200,4 @@ Punya pertanyaan tentang kasus tepi, seperti menangani skrip kanan‑ke‑kiri a
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/id/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

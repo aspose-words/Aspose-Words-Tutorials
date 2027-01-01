@@ -196,6 +196,6 @@ Feel free to adapt the script to your workflow, experiment with different encodi
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [docx를 txt로 변환하고 Word 수식을 LaTeX로 내보내기 – 완전 가이드](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [docx를 txt로 저장 – Python으로 Word Math을 LaTeX로 내보내기](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [docx를 txt로 저장 – Word 수식 내보내기 완전 가이드](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [docx를 txt로 변환하고 Word 수식을 LaTeX로 내보내기 – 완전 가이드](/words/ko/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [docx를 txt로 저장 – Python으로 Word Math을 LaTeX로 내보내기](/words/ko/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [docx를 txt로 저장 – Word 수식 내보내기 완전 가이드](/words/ko/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

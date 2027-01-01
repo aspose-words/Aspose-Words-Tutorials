@@ -217,6 +217,6 @@ if __name__ == "__main__":
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Återställ korrupt DOCX – Komplett guide med Aspose.Words för Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [Återställ korrupt DOCX – Komplett guide för att aktivera återställningsläge & hämta sida](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Återställ korrupt DOCX och konvertera till PDF med Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Återställ korrupt DOCX – Komplett guide med Aspose.Words för Python](/words/sv/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Återställ korrupt DOCX – Komplett guide för att aktivera återställningsläge & hämta sida](/words/sv/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Återställ korrupt DOCX och konvertera till PDF med Aspose.Words (Python)](/words/sv/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

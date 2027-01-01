@@ -202,6 +202,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [DOCX からアクセシブルな PDF を作成 – 完全 Aspose ガイド](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [DOCX からアクセシブルな PDF を作成 – 完全ガイド](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [アクセシブルな PDF の作成 – PDF/UA 準拠のステップバイステップガイド](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [DOCX からアクセシブルな PDF を作成 – 完全 Aspose ガイド](/words/ja/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [DOCX からアクセシブルな PDF を作成 – 完全ガイド](/words/ja/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [アクセシブルな PDF の作成 – PDF/UA 準拠のステップバイステップガイド](/words/ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

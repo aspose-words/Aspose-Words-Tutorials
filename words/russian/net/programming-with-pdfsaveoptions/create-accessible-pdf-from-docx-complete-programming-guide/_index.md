@@ -263,6 +263,6 @@ A: UI Word может генерировать доступные PDF, но ча
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Создание доступного PDF – пошаговое руководство по соответствию PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Создание доступного PDF из Word – полное руководство](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Сохранить Word как PDF с Aspose.Words – полное руководство C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Создание доступного PDF – пошаговое руководство по соответствию PDF/UA](/words/ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Создание доступного PDF из Word – полное руководство](/words/ru/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Сохранить Word как PDF с Aspose.Words – полное руководство C#](/words/ru/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

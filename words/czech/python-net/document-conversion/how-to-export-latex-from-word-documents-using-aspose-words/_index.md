@@ -216,6 +216,6 @@ Odtud můžete dále zkoumat:
 
 Následující návody pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, abyste si osvojili další funkce API a prozkoumali alternativní implementační přístupy ve svých projektech.
 
-- [Uložit DOCX jako TXT – Exportovat rovnice Word do LaTeXu](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [Převést docx na txt – Exportovat rovnice Word jako LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [Jak převést rovnice ve Wordu na LaTeX – Uložit jako TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Uložit DOCX jako TXT – Exportovat rovnice Word do LaTeXu](/words/cs/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [Převést docx na txt – Exportovat rovnice Word jako LaTeX](/words/cs/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Jak převést rovnice ve Wordu na LaTeX – Uložit jako TXT](/words/cs/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

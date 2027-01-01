@@ -213,6 +213,6 @@ public class Main {
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment convertir Word en PDF avec Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Convertir HTML en DOCX avec Aspose.Words for Java](/words/english/java/document-converting/converting-html-documents/)
-- [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Comment convertir Word en PDF avec Aspose.Words for Java](/words/fr/java/document-converting/using-document-converting/)
+- [Convertir HTML en DOCX avec Aspose.Words for Java](/words/fr/java/document-converting/converting-html-documents/)
+- [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/fr/java/document-converting/converting-documents-images/)

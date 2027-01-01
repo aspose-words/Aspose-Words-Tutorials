@@ -262,6 +262,6 @@ namespace CustomShapesWordDemo
 
 निम्नलिखित ट्यूटोरियल्स करीबी संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का अन्वेषण कर सकें।
 
-- [Aspose.Words DocumentBuilder का उपयोग करके C# में shape कैसे डालें और कई shapes को group करें](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [C# में rectangle shape बनाएं और कई shapes को group करें](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
-- [C# और Aspose.Words का उपयोग करके Word में shapes को कैसे group करें](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
+- [Aspose.Words DocumentBuilder का उपयोग करके C# में shape कैसे डालें और कई shapes को group करें](/words/hi/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [C# में rectangle shape बनाएं और कई shapes को group करें](/words/hi/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
+- [C# और Aspose.Words का उपयोग करके Word में shapes को कैसे group करें](/words/hi/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)

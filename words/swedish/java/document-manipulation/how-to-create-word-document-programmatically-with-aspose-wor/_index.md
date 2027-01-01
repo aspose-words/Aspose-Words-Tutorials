@@ -238,6 +238,6 @@ Känn dig fri att experimentera med olika `SdtType`‑värden, anpassade XML‑m
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Lägg till ett kombinationsruta‑formulärfält i ett Word‑dokument med Aspose.Words för .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Lägg till ett kryssruta‑formulärfält i ett Word‑dokument med Aspose.Words för .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Skapa Word‑dokument med Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Lägg till ett kombinationsruta‑formulärfält i ett Word‑dokument med Aspose.Words för .NET](/words/sv/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Lägg till ett kryssruta‑formulärfält i ett Word‑dokument med Aspose.Words för .NET](/words/sv/net/add-content-using-documentbuilder/insert-check-box/)
+- [Skapa Word‑dokument med Aspose.Words för .NET](/words/sv/net/add-content-using-document-builder/insert-paragraph/)

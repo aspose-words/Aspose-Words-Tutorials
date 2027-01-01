@@ -169,6 +169,6 @@ Sao chép lớp sau vào dự án của bạn, điều chỉnh đường dẫn t
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo biểu đồ cột bằng Aspose.Words cho Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Tạo biểu đồ Scatter trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Cách tạo biểu đồ cột bằng Aspose.Words cho Java](/words/vi/java/document-conversion-and-export/using-charts/)
+- [Tạo biểu đồ Scatter trong Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-scatter-chart/)
+- [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-column-chart/)

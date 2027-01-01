@@ -222,6 +222,6 @@ public class InsertCommandButtonDemo {
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/hi/java/document-loading-and-saving/using-load-options/)
+- [How to remove footers from Word documents using Aspose.Words for Java](/words/hi/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/hi/java/document-operations/aspose-words-java-master-word-processing/)

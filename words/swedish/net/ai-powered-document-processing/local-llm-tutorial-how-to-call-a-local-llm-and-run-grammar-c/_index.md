@@ -250,6 +250,6 @@ Varje av dessa idéer bygger på de grundläggande koncepten i denna **local llm
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ladda med kodning i Word‑dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Ladda krypterat i Word‑dokument](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Återställ korrupt DOCX – Öppna & ladda Word‑dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Ladda med kodning i Word‑dokument](/words/sv/net/programming-with-loadoptions/load-with-encoding/)
+- [Ladda krypterat i Word‑dokument](/words/sv/net/programming-with-loadoptions/load-encrypted-document/)
+- [Återställ korrupt DOCX – Öppna & ladda Word‑dokument](/words/sv/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

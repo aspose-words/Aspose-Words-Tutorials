@@ -168,5 +168,5 @@ Ketika Anda membuka `GroupShape.docx` di Microsoft Word, Anda akan melihat sebua
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Buat Dokumen Word – Sisipkan Bentuk Persegi Panjang & Bayangan dalam C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
-- [Buat dokumen word secara programatis dan kelompokkan bentuk dalam C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
+- [Buat dokumen word secara programatis dan kelompokkan bentuk dalam C#](/words/id/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Buat dokumen Word secara programatis dengan grup bentuk](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)

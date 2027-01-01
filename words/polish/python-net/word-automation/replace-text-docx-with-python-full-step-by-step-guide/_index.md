@@ -226,6 +226,6 @@ Szczęśliwego kodowania, niech Twoje zadania **replace text docx** będą szybk
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dokument Word – Znajdź i zamień tekst](/words/english/net/find-and-replace-text/)
-- [Proste znajdowanie i zamiana tekstu w Wordzie](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [Optymalizacja dokumentów Word przy użyciu Aspose.Words for Python: Kompletny przewodnik po ustawieniach kompatybilności](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [Dokument Word – Znajdź i zamień tekst](/words/pl/net/find-and-replace-text/)
+- [Proste znajdowanie i zamiana tekstu w Wordzie](/words/pl/net/find-and-replace-text/simple-find-replace/)
+- [Optymalizacja dokumentów Word przy użyciu Aspose.Words for Python: Kompletny przewodnik po ustawieniach kompatybilności](/words/pl/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

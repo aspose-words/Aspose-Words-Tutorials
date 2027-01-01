@@ -245,6 +245,6 @@ Repaired document saved to: YOUR_DIRECTORY/repaired.docx
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명이 포함된 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [손상된 DOCX 복구 – Word 문서 열기 및 로드](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [손상된 DOCX 복구 및 Word를 Markdown으로 변환](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Aspose.Words로 손상된 docx 복구 – 복구 모드 설정 및 로드 옵션](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [손상된 DOCX 복구 – Word 문서 열기 및 로드](/words/ko/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [손상된 DOCX 복구 및 Word를 Markdown으로 변환](/words/ko/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Aspose.Words로 손상된 docx 복구 – 복구 모드 설정 및 로드 옵션](/words/ko/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

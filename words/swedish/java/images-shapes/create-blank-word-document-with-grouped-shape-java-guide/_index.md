@@ -193,6 +193,6 @@ Lycka till med kodandet, och dela gärna dina egna varianter i kommentarerna ned
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/sv/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/sv/java/)

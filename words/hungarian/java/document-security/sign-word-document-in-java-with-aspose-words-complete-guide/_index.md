@@ -228,6 +228,6 @@ Ha elakadsz, nyugodtan írj kommentet, vagy oszd meg, hogyan bővítetted ezt a 
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak a bemutatóban bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási módok felfedezését segítik elő a saját projektjeidben.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Aspose Word 轉 PDF – 在 Java 中將 DOCX 轉換為 PDF](/words/hongkong/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Sign Word Document](/words/hu/net/programming-with-digital-signatures/sign-document/)
+- [Aspose.Words Java: Comprehensive Guide to Word Document Processing](/words/hu/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Word 轉 PDF – 在 Java 中將 DOCX 轉換為 PDF](/words/hu/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

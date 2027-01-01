@@ -290,5 +290,5 @@ Give it a try in your own project, tweak the `PdfSaveOptions` to match your qual
 
 ## Related Tutorials
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Convert Word File to PDF](/words/net/basic-conversions/docx-to-pdf/)
+- [Export Word Document Header Footer Bookmarks to PDF Document](/words/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

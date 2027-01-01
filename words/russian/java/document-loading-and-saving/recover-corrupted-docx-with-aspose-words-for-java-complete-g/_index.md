@@ -215,6 +215,6 @@ Successfully recovered and saved to: YOUR_DIRECTORY/Recovered.docx
 
 ## Похожие руководства
 
-- [Восстановление повреждённого docx – Полное руководство по исправлению и обработке документов](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Как конвертировать DOCX в PNG на Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words для Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Восстановление повреждённого docx – Полное руководство по исправлению и обработке документов](/words/ru/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Как конвертировать DOCX в PNG на Java – Aspose.Words](/words/ru/java/document-converting/converting-documents-images/)
+- [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words для Java](/words/ru/java/document-loading-and-saving/loading-and-saving-html-documents/)

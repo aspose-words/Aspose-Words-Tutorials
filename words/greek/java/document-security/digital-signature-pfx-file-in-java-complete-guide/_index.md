@@ -256,6 +256,6 @@ MEUCIQDa1b... (truncated for brevity)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Add Digital Signature to PDF using Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
-- [Detect Digital Signature on Word Document](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Aspose Words Java Digital Signature Management](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Add Digital Signature to PDF using Certificate Holder](/words/el/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
+- [Detect Digital Signature on Word Document](/words/el/net/programming-with-fileformat/detect-document-signatures/)
+- [Aspose Words Java Digital Signature Management](/words/el/java/security-protection/aspose-words-java-digital-signature-management/)

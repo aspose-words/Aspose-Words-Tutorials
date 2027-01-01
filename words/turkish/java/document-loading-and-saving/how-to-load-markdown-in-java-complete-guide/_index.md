@@ -286,6 +286,6 @@ Sorularınız, kenar‑durum senaryolarınız veya bir sonraki adım için fikir
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım‑adım açıklamalarla birlikte tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Java ile Markdown Yükleme Seçeneklerini Ustalaştırın](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Aspose Words Java ile Markdown Yükleme Seçeneklerini Ustalaştırın](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Aspose Words Java ile Markdown Yükleme Seçeneklerini Ustalaştırın](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose.Words for Java ile Markdown Yükleme Seçeneklerini Ustalaştırın](/words/tr/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose Words Java ile Markdown Yükleme Seçeneklerini Ustalaştırın](/words/tr/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose Words Java ile Markdown Yükleme Seçeneklerini Ustalaştırın](/words/tr/java/document-operations/master-markdown-load-options-aspose-words-java/)

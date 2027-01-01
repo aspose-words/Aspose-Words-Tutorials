@@ -220,6 +220,6 @@ Document created: CommandButton.docx
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.Words for Java에서 DocumentBuilder를 사용해 양식 필드를 만들고 콘텐츠를 추가하는 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Word 문서에서 VBA 프로젝트 만들기](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words for Java에서 DocumentBuilder를 사용해 양식 필드를 만들고 콘텐츠를 추가하는 방법](/words/ko/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Word 문서에서 VBA 프로젝트 만들기](/words/ko/net/working-with-vba-macros/create-vba-project/)
+- [새 Word 문서 만들기](/words/ko/net/add-content-using-documentbuilder/create-new-document/)

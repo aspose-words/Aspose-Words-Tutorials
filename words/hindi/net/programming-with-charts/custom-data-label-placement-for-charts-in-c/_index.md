@@ -211,6 +211,6 @@ class Program
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकते हैं।
 
-- [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
-- [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
+- [Customize Chart Data Label](/words/hi/net/programming-with-charts/chart-data-label/)
+- [Format Number Of Data Label In A Chart](/words/hi/net/programming-with-charts/format-number-of-data-label/)
+- [Chart Data Label](/words/hi/net/programming-with-charts/chart-data-label/)

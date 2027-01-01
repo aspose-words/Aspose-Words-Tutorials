@@ -251,6 +251,6 @@ Setiap ide tersebut dibangun di atas konsep inti yang dibahas dalam **tutorial l
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Muat dengan Encoding di Dokumen Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Muat Enkripsi di Dokumen Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Pulihkan DOCX Rusak – Buka & Muat Dokumen Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Muat dengan Encoding di Dokumen Word](/words/id/net/programming-with-loadoptions/load-with-encoding/)
+- [Muat Enkripsi di Dokumen Word](/words/id/net/programming-with-loadoptions/load-encrypted-document/)
+- [Pulihkan DOCX Rusak – Buka & Muat Dokumen Word](/words/id/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

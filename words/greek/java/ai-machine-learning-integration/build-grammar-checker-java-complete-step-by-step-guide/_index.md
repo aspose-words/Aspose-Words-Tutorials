@@ -318,6 +318,6 @@ mvn compile exec:java -Dexec.mainClass=GrammarCheckerDemo
 
 ## Σχετικά Tutorials
 
-- [Πώς να Ορίσετε Κατεύθυνση και να Φορτώσετε Αρχεία Κειμένου με Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [Πώς να Φορτώσετε Έγγραφα RTF με Κωδικοποίηση UTF-8 σε Java Χρησιμοποιώντας Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java&#58; Ολοκληρωμένος Οδηγός Επεξεργασίας Εγγράφων Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Πώς να Ορίσετε Κατεύθυνση και να Φορτώσετε Αρχεία Κειμένου με Aspose.Words for Java](/words/el/java/document-loading-and-saving/loading-text-files/)
+- [Πώς να Φορτώσετε Έγγραφα RTF με Κωδικοποίηση UTF-8 σε Java Χρησιμοποιώντας Aspose.Words](/words/el/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java&#58; Ολοκληρωμένος Οδηγός Επεξεργασίας Εγγράφων Word](/words/el/java/document-operations/aspose-words-java-master-word-processing/)

@@ -269,4 +269,4 @@ Burada ele alınmayan bir senaryonuz mu var? Yorum bırakın, birlikte sorun gid
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Convert Word File to PDF](/words/tr/net/basic-conversions/docx-to-pdf/)

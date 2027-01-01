@@ -164,5 +164,5 @@ Dále prozkoumejte další exportní formáty, jako je HTML nebo PDF, úpravou t
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit docx jako txt – Exportovat rovnice do LaTeXu s Aspose.Words](/words/english/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
-- [Převést docx na txt – Exportovat rovnice Wordu jako LaTeX](/words/english/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Uložit docx jako txt – Exportovat rovnice do LaTeXu s Aspose.Words](/words/cs/net/programming-with-officemath/save-docx-as-txt-export-equations-to-latex-with-aspose-words/)
+- [Převést docx na txt – Exportovat rovnice Wordu jako LaTeX](/words/cs/java/document-conversion-and-export/convert-docx-to-txt-export-word-equations-as-latex/)

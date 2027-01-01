@@ -240,5 +240,5 @@ Känn dig fri att lämna en kommentar om du stöter på problem eller upptäcker
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [spara docx som pdf med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [spara docx som pdf med Aspose.Words – Komplett C#‑guide](/words/sv/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/sv/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

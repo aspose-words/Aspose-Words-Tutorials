@@ -252,6 +252,6 @@ These ideas build on the core concepts covered in this **local llm tutorial**, s
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [인코딩으로 Word 문서 로드](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Word 문서에서 암호화된 파일 로드](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [손상된 DOCX 복구 – Word 문서 열기 및 로드](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [인코딩으로 Word 문서 로드](/words/ko/net/programming-with-loadoptions/load-with-encoding/)
+- [Word 문서에서 암호화된 파일 로드](/words/ko/net/programming-with-loadoptions/load-encrypted-document/)
+- [손상된 DOCX 복구 – Word 문서 열기 및 로드](/words/ko/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

@@ -224,5 +224,5 @@ Nyisd meg a mentett fájlt; a három kiemelt hiba javítva lesz, a többi layout
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [AI összefoglalás és fordítás Pythonban&#58; Aspose.Words és OpenAI útmutató](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Hogyan kezeljük a dokumentumváltozókat az Aspose.Words‑szal Pythonban&#58; Teljes útmutató](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [AI összefoglalás és fordítás Pythonban&#58; Aspose.Words és OpenAI útmutató](/words/hu/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Hogyan kezeljük a dokumentumváltozókat az Aspose.Words‑szal Pythonban&#58; Teljes útmutató](/words/hu/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

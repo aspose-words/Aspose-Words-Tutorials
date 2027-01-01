@@ -253,6 +253,6 @@ Kodlamaktan keyif alın, ve bir sorunla karşılaşırsanız yorum bırakmaktan 
 
 ## İlgili Öğreticiler
 
-- [Word Belgesi Oluştur Java – Dikdörtgen Şekle Gölge Efekti Ekle](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java ile Belgelere Filigran Ekleme](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Word Belgesi Oluştur Java – Dikdörtgen Şekle Gölge Efekti Ekle](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java ile Belgelere Filigran Ekleme](/words/tr/java/document-conversion-and-export/using-watermarks-to-documents/)

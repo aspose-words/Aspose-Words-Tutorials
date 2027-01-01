@@ -241,6 +241,6 @@ print(f"Accessible PDF saved to: {output_path}")
 
 以下教學與本指南緊密相關，能在此基礎上延伸技巧，並提供完整的程式碼範例與逐步說明，協助您在專案中探索更多 API 功能與替代實作方式。
 
-- [使用 Aspose.Words 從 DOCX 建立可存取的 PDF](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
-- [如何使用 Python 從 Word 文件建立可存取的 PDF](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
-- [使用 Aspose.Words 使 PDF 可存取 – 完整步驟指南](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
+- [使用 Aspose.Words 從 DOCX 建立可存取的 PDF](/words/zh-hant/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
+- [如何使用 Python 從 Word 文件建立可存取的 PDF](/words/zh-hant/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
+- [使用 Aspose.Words 使 PDF 可存取 – 完整步驟指南](/words/zh-hant/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)

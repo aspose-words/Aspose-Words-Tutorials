@@ -241,6 +241,6 @@ Haben Sie weitere Fragen zur Dokumentwiederherstellung oder möchten Sie sehen, 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Beschädigte docx wiederherstellen – Vollständiger Leitfaden zum Reparieren und Verarbeiten von Dokumenten](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Wie man ein Dokument mit Aspose.Words für Java als PDF speichert](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Beschädigte docx wiederherstellen – Vollständiger Leitfaden zum Reparieren und Verarbeiten von Dokumenten](/words/de/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Wie man ein Dokument mit Aspose.Words für Java als PDF speichert](/words/de/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/de/java/document-converting/converting-documents-images/)

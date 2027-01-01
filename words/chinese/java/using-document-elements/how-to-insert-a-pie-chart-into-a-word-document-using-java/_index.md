@@ -249,6 +249,6 @@ public class PieChartExample {
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行深入。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
-- [在 Word 文档中隐藏图表坐标轴](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [使用 Aspose.Words for .NET 在 Word 中创建折线图](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [如何使用 Aspose.Words for Java 创建柱状图](/words/zh/java/document-conversion-and-export/using-charts/)
+- [在 Word 文档中隐藏图表坐标轴](/words/zh/net/programming-with-charts/hide-chart-axis/)
+- [使用 Aspose.Words for .NET 在 Word 中创建折线图](/words/zh/net/working-with-charts/create-chart-using-shape/)

@@ -265,4 +265,4 @@ C#で **convert docx to pdf** を行うために必要なすべてを網羅し�
 
 ## 次に学ぶべきこと
 
-- [Word ファイルを PDF に変換](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Word ファイルを PDF に変換](/words/ja/net/basic-conversions/docx-to-pdf/)

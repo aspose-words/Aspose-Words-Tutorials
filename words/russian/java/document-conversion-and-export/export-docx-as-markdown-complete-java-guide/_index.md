@@ -228,4 +228,4 @@ java -cp ".:aspose-words-23.10.jar" MarkdownExport
 
 ## Что стоит изучить дальше?
 
-- [Как встраивать изображения в Markdown при конвертации DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Как встраивать изображения в Markdown при конвертации DOCX](/words/ru/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

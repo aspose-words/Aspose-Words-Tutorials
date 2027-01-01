@@ -225,6 +225,6 @@ Bu öğelerden herhangi biri eksikse, yukarıdaki adımları—özellikle `setTa
 
 ## İlgili Öğreticiler
 
-- [Word'den Erişilebilir PDF Oluştur – PDF/UA'ya Dönüştür](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [DOCX'ten Erişilebilir PDF Oluştur – Tam Kılavuz](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Aspose.Words for Java ile belgeyi PDF olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Word'den Erişilebilir PDF Oluştur – PDF/UA'ya Dönüştür](/words/tr/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [DOCX'ten Erişilebilir PDF Oluştur – Tam Kılavuz](/words/tr/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Aspose.Words for Java ile belgeyi PDF olarak kaydetme](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)

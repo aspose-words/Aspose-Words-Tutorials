@@ -202,6 +202,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Markdown als DOCX opslaan met Java – volledige gids](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Hoe Markdown als DOCX opslaan met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-- [Hoe docx naar markdown converteren met Aspose.Words voor Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Hoe Markdown als DOCX opslaan met Java – volledige gids](/words/nl/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Hoe Markdown als DOCX opslaan met Aspose.Words voor Java](/words/nl/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [Hoe docx naar markdown converteren met Aspose.Words voor Java](/words/nl/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)

@@ -274,6 +274,6 @@ Voel je vrij om te experimenteren met verschillende schaduwinstellingen, paginam
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe DOCX te herstellen, exporteren naar Markdown & PDF/UA – Complete Java‑gids](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
-- [Hoe markdown exporteren vanuit een DOCX met Aspose.Words voor Python](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Hoe Word opslaan als PDF en DOCX converteren naar Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Hoe DOCX te herstellen, exporteren naar Markdown & PDF/UA – Complete Java‑gids](/words/nl/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
+- [Hoe markdown exporteren vanuit een DOCX met Aspose.Words voor Python](/words/nl/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Hoe Word opslaan als PDF en DOCX converteren naar Markdown](/words/nl/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

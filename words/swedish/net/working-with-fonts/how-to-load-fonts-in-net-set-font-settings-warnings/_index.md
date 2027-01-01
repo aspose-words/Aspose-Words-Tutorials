@@ -241,5 +241,5 @@ Vi har gått igenom **how to load fonts** i .NET genom att:
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ställ in teckensnittsmappsystem och anpassad mapp](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [Hur man upptäcker teckensnitt i Aspose.Words – Hantera varningar & inställningar](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Ställ in teckensnittsmappsystem och anpassad mapp](/words/sv/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [Hur man upptäcker teckensnitt i Aspose.Words – Hantera varningar & inställningar](/words/sv/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

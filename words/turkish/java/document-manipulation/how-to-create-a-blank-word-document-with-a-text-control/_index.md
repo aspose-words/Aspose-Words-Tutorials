@@ -195,6 +195,6 @@ Farklı yer tutucu değerleri ve denetim tipleriyle denemeler yapmaktan çekinme
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words ile Tablo Kullanarak Word Belgesi Oluştur](/words/english/net/add-content-using-document-builder/build-table/)
-- [Aspose.Words ile Başlık ve Altbilgi Kullanarak Word Belgesi Oluştur](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/tr/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words ile Tablo Kullanarak Word Belgesi Oluştur](/words/tr/net/add-content-using-document-builder/build-table/)
+- [Aspose.Words ile Başlık ve Altbilgi Kullanarak Word Belgesi Oluştur](/words/tr/net/header-footer-formatting/create-header-footer/)

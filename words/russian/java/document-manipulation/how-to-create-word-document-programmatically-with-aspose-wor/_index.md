@@ -232,6 +232,6 @@ Document created and saved as SDT.docx
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Добавить поле формы Combo Box в документ Word с помощью Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Добавить поле формы Check Box в документ Word с помощью Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Создать документ Word с помощью Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Добавить поле формы Combo Box в документ Word с помощью Aspose.Words for .NET](/words/ru/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Добавить поле формы Check Box в документ Word с помощью Aspose.Words for .NET](/words/ru/net/add-content-using-documentbuilder/insert-check-box/)
+- [Создать документ Word с помощью Aspose.Words for .NET](/words/ru/net/add-content-using-document-builder/insert-paragraph/)

@@ -241,6 +241,6 @@ public class ActiveXButtonDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/el/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/el/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/el/java/)

@@ -286,6 +286,6 @@ A: `File[] files = new File("inputFolder").listFiles((d, n) -> n.endsWith(".docx
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for Java で文書を PDF として保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java を使用した Word から PDF への変換方法](/words/english/java/document-converting/using-document-converting/)
-- [Aspose.Words for Java で PDF 文書を作成する方法 | Document Processing API](/words/english/java/)
+- [Aspose.Words for Java で文書を PDF として保存する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java を使用した Word から PDF への変換方法](/words/ja/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java で PDF 文書を作成する方法 | Document Processing API](/words/ja/java/)

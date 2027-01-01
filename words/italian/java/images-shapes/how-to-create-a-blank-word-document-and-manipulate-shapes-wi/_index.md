@@ -211,6 +211,6 @@ Queste estensioni ti permettono di creare modelli di documento sofisticati, gene
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un documento Word vuoto e raggruppare le forme in Java](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Come creare e inserire forme ellisse e rettangolo all'interno di una group shape in un documento Word usando Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Creare un documento Word programmaticamente, aggiungere e nascondere una forma in Java usando Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Come creare un documento Word vuoto e raggruppare le forme in Java](/words/it/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- [Come creare e inserire forme ellisse e rettangolo all'interno di una group shape in un documento Word usando Aspose.Words](/words/it/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- [Creare un documento Word programmaticamente, aggiungere e nascondere una forma in Java usando Aspose.Words](/words/it/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)

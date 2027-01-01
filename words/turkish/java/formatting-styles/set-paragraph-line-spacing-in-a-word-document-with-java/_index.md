@@ -208,6 +208,6 @@ Değerlerle deney yapın, diğer biçimlendirme seçenekleriyle birleştirin ve 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.Words for Java’da seçenekleri nasıl ayarlarsınız – tam kılavuz](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Aspose.Words for Java’da LoadOptions nasıl ayarlanır](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Word Belgesinde Asya Paragraf Aralığını ve Girintilerini Değiştir](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Aspose.Words for Java’da seçenekleri nasıl ayarlarsınız – tam kılavuz](/words/tr/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Aspose.Words for Java’da LoadOptions nasıl ayarlanır](/words/tr/java/document-loading-and-saving/using-load-options/)
+- [Word Belgesinde Asya Paragraf Aralığını ve Girintilerini Değiştir](/words/tr/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

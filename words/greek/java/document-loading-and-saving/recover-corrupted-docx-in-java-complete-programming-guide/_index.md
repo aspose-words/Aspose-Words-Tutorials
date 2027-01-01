@@ -276,6 +276,6 @@ A: Συνήθως 2‑3× πιο αργό σε μεγάλα αρχεία, αλλ
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ανάκτηση κατεστραμμένου docx – Πλήρης Οδηγός για Διόρθωση και Επεξεργασία Εγγράφων](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Πώς να Μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Πώς να Συγχωνεύσετε Πολλαπλά Αρχεία DOCX Χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-merging/using-document-merging/)
+- [Ανάκτηση κατεστραμμένου docx – Πλήρης Οδηγός για Διόρθωση και Επεξεργασία Εγγράφων](/words/el/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Πώς να Μετατρέψετε DOCX σε PNG σε Java – Aspose.Words](/words/el/java/document-converting/converting-documents-images/)
+- [Πώς να Συγχωνεύσετε Πολλαπλά Αρχεία DOCX Χρησιμοποιώντας Aspose.Words για Java](/words/el/java/document-merging/using-document-merging/)

@@ -228,4 +228,4 @@ Isso produz o mesmo nome de arquivo toda vez que você executa o script na mesma
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [salvar docx como markdown – Guia Completo em C# com Extração de Imagens](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [salvar docx como markdown – Guia Completo em C# com Extração de Imagens](/words/pt/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)

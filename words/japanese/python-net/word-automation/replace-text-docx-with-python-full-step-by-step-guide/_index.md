@@ -225,6 +225,6 @@ for filename in os.listdir(folder):
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Wordドキュメント - テキスト検索と置換](/words/english/net/find-and-replace-text/)
-- [Wordでのシンプルテキスト検索と置換](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [Aspose.Words for Python を使用したWordドキュメントの最適化：互換性設定の完全ガイド](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [Wordドキュメント - テキスト検索と置換](/words/ja/net/find-and-replace-text/)
+- [Wordでのシンプルテキスト検索と置換](/words/ja/net/find-and-replace-text/simple-find-replace/)
+- [Aspose.Words for Python を使用したWordドキュメントの最適化：互換性設定の完全ガイド](/words/ja/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

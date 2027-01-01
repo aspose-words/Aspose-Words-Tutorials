@@ -210,6 +210,6 @@ Jika Anda menemui kendala—mungkin potongan XML aneh yang menolak dimuat—ting
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Pulihkan DOCX Rusak – Buka & Muat Dokumen Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Pulihkan DOCX Rusak & Konversi Word ke Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Cara Menerapkan Komentar dan Balasan dalam Dokumen Word menggunakan Aspose.Words untuk Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Pulihkan DOCX Rusak – Buka & Muat Dokumen Word](/words/id/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Pulihkan DOCX Rusak & Konversi Word ke Markdown](/words/id/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Cara Menerapkan Komentar dan Balasan dalam Dokumen Word menggunakan Aspose.Words untuk Python](/words/id/python-net/annotations-comments/aspose-words-python-comments-replies/)

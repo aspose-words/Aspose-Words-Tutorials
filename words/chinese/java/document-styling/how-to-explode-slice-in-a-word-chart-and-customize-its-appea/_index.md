@@ -210,6 +210,6 @@ public class ChartExploder {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [使用 Aspose.Words for Java 创建柱形图](/words/english/java/document-conversion-and-export/using-charts/)
-- [在 Word 文档中隐藏图表坐标轴](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [在 Word 文档中插入气泡图](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [使用 Aspose.Words for Java 创建柱形图](/words/zh/java/document-conversion-and-export/using-charts/)
+- [在 Word 文档中隐藏图表坐标轴](/words/zh/net/programming-with-charts/hide-chart-axis/)
+- [在 Word 文档中插入气泡图](/words/zh/net/programming-with-charts/insert-bubble-chart/)

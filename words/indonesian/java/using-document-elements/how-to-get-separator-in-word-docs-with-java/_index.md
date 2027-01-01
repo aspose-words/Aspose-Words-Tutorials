@@ -291,6 +291,6 @@ Selanjutnya, pertimbangkan untuk menjelajahi topik terkait seperti **updating fo
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Cara menghapus footer dari dokumen Word menggunakan Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/id/java/document-operations/aspose-words-java-master-word-processing/)
+- [Cara menghapus footer dari dokumen Word menggunakan Aspose.Words for Java](/words/id/java/document-manipulation/removing-content-from-documents/)
+- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words for Java](/words/id/java/document-converting/using-document-converting/)

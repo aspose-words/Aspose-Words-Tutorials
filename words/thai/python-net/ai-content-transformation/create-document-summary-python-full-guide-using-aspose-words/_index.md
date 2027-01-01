@@ -303,6 +303,6 @@ aw.License().set_license("Aspose.Words.lic")
 
 บทเรียนต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/th/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/th/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python](/words/th/python-net/security-protection/aspose-words-python-docx-security/)

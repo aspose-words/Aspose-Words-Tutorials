@@ -199,6 +199,6 @@ Passen Sie den Code gerne an Ihre eigenen Dokumentations‑Pipelines, CI/CD‑Jo
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Dokument als DOCX speichern – Markdown zu Word mit Java konvertieren](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Wie man Markdown als DOCX mit Java speichert – vollständige Anleitung](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [DOCX zu Markdown konvertieren mit Aspose.Words für Java – DOCX als Markdown speichern](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Dokument als DOCX speichern – Markdown zu Word mit Java konvertieren](/words/de/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Wie man Markdown als DOCX mit Java speichert – vollständige Anleitung](/words/de/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [DOCX zu Markdown konvertieren mit Aspose.Words für Java – DOCX als Markdown speichern](/words/de/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)

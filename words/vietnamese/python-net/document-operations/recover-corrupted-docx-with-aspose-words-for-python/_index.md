@@ -219,6 +219,6 @@ if __name__ == "__main__":
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Khôi phục DOCX bị hỏng – Hướng dẫn đầy đủ sử dụng Aspose.Words cho Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [Khôi phục DOCX bị hỏng – Hướng dẫn đầy đủ để bật chế độ khôi phục & lấy trang](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Khôi phục DOCX bị hỏng và chuyển đổi sang PDF với Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Khôi phục DOCX bị hỏng – Hướng dẫn đầy đủ sử dụng Aspose.Words cho Python](/words/vi/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Khôi phục DOCX bị hỏng – Hướng dẫn đầy đủ để bật chế độ khôi phục & lấy trang](/words/vi/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Khôi phục DOCX bị hỏng và chuyển đổi sang PDF với Aspose.Words (Python)](/words/vi/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

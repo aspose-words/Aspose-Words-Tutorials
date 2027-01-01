@@ -213,5 +213,5 @@ Document saved to: YOUR_DIRECTORY\output.docx
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [使用 Document Builder 新增內容於 Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [Word 文件 - 如何移除內容](/words/english/net/remove-content/)
+- [使用 Document Builder 新增內容於 Aspose.Words for .NET](/words/zh-hant/net/add-content-using-document-builder/)
+- [Word 文件 - 如何移除內容](/words/zh-hant/net/remove-content/)

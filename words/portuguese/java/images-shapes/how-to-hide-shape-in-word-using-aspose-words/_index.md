@@ -280,6 +280,6 @@ Feliz codificação, e deixe seus arquivos Word gerados limpos enquanto ainda ca
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar um documento Word programaticamente, adicionar e ocultar uma forma em Java usando Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [Como ocultar forma em um documento Word usando Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Criar um documento Word .docx em branco e adicionar uma forma retangular oculta com Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Criar um documento Word programaticamente, adicionar e ocultar uma forma em Java usando Aspose.Words](/words/pt/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Como ocultar forma em um documento Word usando Java](/words/pt/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Criar um documento Word .docx em branco e adicionar uma forma retangular oculta com Aspose.Words](/words/pt/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)

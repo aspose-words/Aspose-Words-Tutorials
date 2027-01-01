@@ -243,6 +243,6 @@ print(f"Accessible PDF saved to: {output_path}")
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Aspose.Words के साथ DOCX से सुलभ PDF बनाएं](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
-- [Python का उपयोग करके Word दस्तावेज़ से सुलभ PDF कैसे बनाएं](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
-- [Aspose.Words के साथ PDF को सुलभ बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
+- [Aspose.Words के साथ DOCX से सुलभ PDF बनाएं](/words/hi/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
+- [Python का उपयोग करके Word दस्तावेज़ से सुलभ PDF कैसे बनाएं](/words/hi/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
+- [Aspose.Words के साथ PDF को सुलभ बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/words/hi/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)

@@ -163,5 +163,5 @@ Masz pytania dotyczące nietypowych przypadków lub potrzebujesz pomocy przy dos
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyczerpujące wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Utwórz dostępny PDF z Word – Kompletny przewodnik](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Konwertuj plik Word do PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Utwórz dostępny PDF z Word – Kompletny przewodnik](/words/pl/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Konwertuj plik Word do PDF](/words/pl/net/basic-conversions/docx-to-pdf/)

@@ -202,6 +202,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 Aspose.Words 从 Word 文档导出 markdown](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
-- [如何使用 Aspose.Words 将 docx 保存为带 LaTeX 的 markdown](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [如何使用 Aspose.Words 在 Python 中将 markdown 转换为 docx](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+- [如何使用 Aspose.Words 从 Word 文档导出 markdown](/words/zh/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
+- [如何使用 Aspose.Words 将 docx 保存为带 LaTeX 的 markdown](/words/zh/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [如何使用 Aspose.Words 在 Python 中将 markdown 转换为 docx](/words/zh/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)

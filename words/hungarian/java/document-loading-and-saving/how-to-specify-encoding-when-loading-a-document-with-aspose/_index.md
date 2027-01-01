@@ -266,6 +266,6 @@ Boldog kódolást!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan konvertáljunk RTF szöveget UTF‑8 kódolással Java-ban az Aspose.Words használatával](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Hogyan állítsunk be opciókat az Aspose.Words for Java‑ban – teljes útmutató](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Hibás DOCX Word dokumentum helyreállítása Aspose.Words LoadOptions használatával – Java útmutató](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [Hogyan konvertáljunk RTF szöveget UTF‑8 kódolással Java-ban az Aspose.Words használatával](/words/hu/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Hogyan állítsunk be opciókat az Aspose.Words for Java‑ban – teljes útmutató](/words/hu/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Hibás DOCX Word dokumentum helyreállítása Aspose.Words LoadOptions használatával – Java útmutató](/words/hu/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

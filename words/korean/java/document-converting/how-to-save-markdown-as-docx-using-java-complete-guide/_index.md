@@ -190,6 +190,6 @@ Happy coding!
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
-- [docx를 markdown으로 변환 – Aspose.Words로 수학 방정식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [수학 내보내기로 DOCX를 Markdown으로 변환 – 전체 Java 가이드](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [Aspose.Words로 docx를 markdown으로 저장 – 완전 가이드](/words/english/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)
+- [docx를 markdown으로 변환 – Aspose.Words로 수학 방정식을 LaTeX로 내보내기](/words/ko/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [수학 내보내기로 DOCX를 Markdown으로 변환 – 전체 Java 가이드](/words/ko/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [Aspose.Words로 docx를 markdown으로 저장 – 완전 가이드](/words/ko/java/document-converting/save-docx-as-markdown-with-aspose-words-complete-guide/)

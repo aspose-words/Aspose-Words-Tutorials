@@ -227,6 +227,6 @@ N'hésitez pas à expérimenter différents niveaux de flou, décalages et coule
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Ajouter une ombre à une forme en Python – Tutoriel complet Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Comment définir une ombre sur une forme dans Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [Comment enregistrer un PNG et ajouter une ombre à une forme avec Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [Ajouter une ombre à une forme en Python – Tutoriel complet Aspose.Words](/words/fr/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Comment définir une ombre sur une forme dans Aspose.Words for Python](/words/fr/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [Comment enregistrer un PNG et ajouter une ombre à une forme avec Aspose.Words](/words/fr/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)

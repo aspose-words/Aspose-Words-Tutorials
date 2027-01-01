@@ -212,6 +212,6 @@ Mindezek a kiegészítések az ugyanazon API felületre épülnek, amelyet a *eg
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Lábjegyzet és végjegyzet pozíció beállítása](/words/hindi/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [LoadOptions beállítása az Aspose.Words for Java-ban](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Lábjegyzet és végjegyzet pozíció beállítása](/words/hu/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [LoadOptions beállítása az Aspose.Words for Java-ban](/words/hu/java/document-loading-and-saving/using-load-options/)

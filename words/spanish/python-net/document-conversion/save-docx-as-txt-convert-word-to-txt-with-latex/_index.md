@@ -200,5 +200,5 @@ Ahora tienes una receta fiable, de extremo a extremo, para **save docx as txt**,
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Save docx as txt – Export Word Math to LaTeX with C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Save docx as txt – Export Word Math to LaTeX with C#](/words/es/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/es/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

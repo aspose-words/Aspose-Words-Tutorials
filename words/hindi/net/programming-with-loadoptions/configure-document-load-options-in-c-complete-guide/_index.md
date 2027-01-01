@@ -261,6 +261,6 @@ Document loaded and saved to C:\Your\Path\output.pdf
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
 
-- [Python में Aspose.Words Markdown Load Options को मास्टर करें उन्नत दस्तावेज़ प्रोसेसिंग के लिए](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [HTML, RTF, और TXT विकल्पों के साथ दस्तावेज़ लोडिंग को ऑप्टिमाइज़ करना](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Aspose.Words for Java में Document Options और Settings का उपयोग](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Python में Aspose.Words Markdown Load Options को मास्टर करें उन्नत दस्तावेज़ प्रोसेसिंग के लिए](/words/hi/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [HTML, RTF, और TXT विकल्पों के साथ दस्तावेज़ लोडिंग को ऑप्टिमाइज़ करना](/words/hi/java/word-processing/optimizing-document-loading-options/)
+- [Aspose.Words for Java में Document Options और Settings का उपयोग](/words/hi/java/document-manipulation/using-document-options-and-settings/)

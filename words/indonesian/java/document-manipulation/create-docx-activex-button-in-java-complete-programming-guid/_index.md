@@ -240,6 +240,6 @@ Silakan bereksperimen dengan ukuran, posisi, dan caption untuk menyesuaikan deng
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/id/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/id/java/)

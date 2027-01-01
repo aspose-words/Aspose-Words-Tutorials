@@ -297,6 +297,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच खोजने में मदद करती हैं।
 
-- [डॉक्यूमेंट को TXT के रूप में सहेजें – DOCX को प्लेन टेक्स्ट में बदलने के लिए पूर्ण C# गाइड](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [डॉक्यूमेंट को Txt के रूप में सहेजें – C# में Word Math को LaTeX में एक्सपोर्ट करें](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [नया Word डॉक्यूमेंट बनाएं](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [डॉक्यूमेंट को TXT के रूप में सहेजें – DOCX को प्लेन टेक्स्ट में बदलने के लिए पूर्ण C# गाइड](/words/hi/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [डॉक्यूमेंट को Txt के रूप में सहेजें – C# में Word Math को LaTeX में एक्सपोर्ट करें](/words/hi/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [नया Word डॉक्यूमेंट बनाएं](/words/hi/net/add-content-using-documentbuilder/create-new-document/)

@@ -222,6 +222,6 @@ Nu je weet hoe je **een Word-document programmatisch kunt maken**, **een command
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak een nieuw Word-document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Maak Word-document met Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Voeg inline afbeelding in Word-document toe met Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Maak een nieuw Word-document](/words/nl/net/add-content-using-documentbuilder/create-new-document/)
+- [Maak Word-document met Aspose.Words for .NET](/words/nl/net/add-content-using-document-builder/insert-paragraph/)
+- [Voeg inline afbeelding in Word-document toe met Aspose.Words](/words/nl/net/add-content-using-document-builder/insert-inline-image/)

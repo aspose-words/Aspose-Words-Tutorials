@@ -223,6 +223,6 @@ namespace WordSdtDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εγγράφου Word με Aspose.Words για .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Δημιουργία εγγράφου Word με Κεφαλίδα και Υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Δημιουργία Στυλιζαρισμένου Πίνακα σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Δημιουργία εγγράφου Word με Aspose.Words για .NET](/words/el/net/add-content-using-document-builder/insert-paragraph/)
+- [Δημιουργία εγγράφου Word με Κεφαλίδα και Υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/el/net/header-footer-formatting/create-header-footer/)
+- [Δημιουργία Στυλιζαρισμένου Πίνακα σε έγγραφο Word χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-table-styles-and-formatting/create-table-style/)

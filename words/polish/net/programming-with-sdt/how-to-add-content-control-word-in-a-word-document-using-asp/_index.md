@@ -145,6 +145,6 @@ Następnie zapoznaj się z powiązanymi tematami, takimi jak **binding content c
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/)
-- [Dodaj pole formularza Combo Box do dokumentu Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Dodaj pole formularza Check Box do dokumentu Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/pl/net/add-content-using-document-builder/)
+- [Dodaj pole formularza Combo Box do dokumentu Word przy użyciu Aspose.Words dla .NET](/words/pl/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Dodaj pole formularza Check Box do dokumentu Word przy użyciu Aspose.Words dla .NET](/words/pl/net/add-content-using-documentbuilder/insert-check-box/)

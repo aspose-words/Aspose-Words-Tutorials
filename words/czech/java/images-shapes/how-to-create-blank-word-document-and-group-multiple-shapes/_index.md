@@ -153,5 +153,5 @@ Neváhejte upravit kód podle vlastních potřeb pro reportování nebo generov�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak vytvořit prázdný dokument Word a seskupit tvary v C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [Jak seskupit tvary ve Wordu a přidat tvary do dokumentu Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [Jak vytvořit prázdný dokument Word a seskupit tvary v C#](/words/cs/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [Jak seskupit tvary ve Wordu a přidat tvary do dokumentu Word](/words/cs/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

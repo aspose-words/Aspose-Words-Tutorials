@@ -227,6 +227,6 @@ Sinta‑se à vontade para experimentar as dimensões, cores e posicionamento pa
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Documento Word Java – Adicionar Forma Retangular com Efeito de Sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Criar Forma Retangular em Documento Word Java – Guia Completo Passo a Passo](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
-- [Criar documento Word java – ocultar forma e definir cor de preenchimento](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Criar Documento Word Java – Adicionar Forma Retangular com Efeito de Sombra](/words/pt/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Criar Forma Retangular em Documento Word Java – Guia Completo Passo a Passo](/words/pt/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
+- [Criar documento Word java – ocultar forma e definir cor de preenchimento](/words/pt/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

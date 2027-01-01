@@ -171,6 +171,6 @@ if __name__ == "__main__":
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在项目中进一步使用这些技巧。每个资源都提供了完整的可运行代码示例和逐步解释，助您掌握更多 API 功能并探索替代实现方案。
 
-- [save docx as txt – Export Word Math to LaTeX with Python](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [Convert docx to txt and export Word equations to LaTeX](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [Save Document as TXT – Export Word Math to LaTeX with Aspose.Words](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [save docx as txt – Export Word Math to LaTeX with Python](/words/zh/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [Convert docx to txt and export Word equations to LaTeX](/words/zh/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [Save Document as TXT – Export Word Math to LaTeX with Aspose.Words](/words/zh/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

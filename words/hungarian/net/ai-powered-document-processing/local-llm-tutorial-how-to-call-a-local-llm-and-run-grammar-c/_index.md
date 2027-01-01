@@ -253,6 +253,6 @@ Ezek az ötletek mind a **local llm tutorial** alapvető koncepcióira épülnek
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Betöltés Kódolással Word Dokumentumban](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Titkosított Betöltés Word Dokumentumban](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Sérült DOCX helyreállítása – Word Dokumentum Megnyitása és Betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Betöltés Kódolással Word Dokumentumban](/words/hu/net/programming-with-loadoptions/load-with-encoding/)
+- [Titkosított Betöltés Word Dokumentumban](/words/hu/net/programming-with-loadoptions/load-encrypted-document/)
+- [Sérült DOCX helyreállítása – Word Dokumentum Megnyitása és Betöltése](/words/hu/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

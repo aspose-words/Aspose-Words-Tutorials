@@ -194,6 +194,6 @@ def convert():
 
 以下教程涵盖与本指南紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。每个资源均提供完整可运行的代码示例和逐步解释。
 
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Save Word as PDF with Aspose Words – Complete C# Guide](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/zh/java/document-converting/using-document-converting/)
+- [Save Word as PDF with Aspose Words – Complete C# Guide](/words/zh/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save PDF To Word Format (Docx)](/words/zh/net/basic-conversions/pdf-to-docx/)

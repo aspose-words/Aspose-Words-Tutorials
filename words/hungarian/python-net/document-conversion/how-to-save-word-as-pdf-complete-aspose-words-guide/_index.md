@@ -238,6 +238,6 @@ Ha elakad vagy van egy okos optimalizációja, ossza meg kommentben alul. Boldog
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan mentse a dokumentumot PDF‑ként Aspose.Words for Java‑val](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Word mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [DOCX mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Hogyan mentse a dokumentumot PDF‑ként Aspose.Words for Java‑val](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Word mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/hu/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [DOCX mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/hu/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

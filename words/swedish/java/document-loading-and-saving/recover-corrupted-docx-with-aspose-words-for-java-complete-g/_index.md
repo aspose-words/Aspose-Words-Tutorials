@@ -211,6 +211,6 @@ Har du frågor eller en knepig fil du inte kan knäcka? Lägg en kommentar nedan
 
 ## Relaterade handledningar
 
-- [Återställ korrupt docx – Komplett guide för att reparera och bearbeta dokument](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Hur man konverterar DOCX till PNG i Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Hur man laddar HTML och sparar som DOCX med Aspose.Words för Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Återställ korrupt docx – Komplett guide för att reparera och bearbeta dokument](/words/sv/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Hur man konverterar DOCX till PNG i Java – Aspose.Words](/words/sv/java/document-converting/converting-documents-images/)
+- [Hur man laddar HTML och sparar som DOCX med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/loading-and-saving-html-documents/)

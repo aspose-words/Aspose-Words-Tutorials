@@ -205,6 +205,6 @@ Ahora sabes cómo **guardar docx como pdf** usando Aspose.Words para Python, des
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar docx como pdf con Aspose.Words – Guía completa de Java](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Guardar docx como pdf con Aspose.Words – Guía completa de C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Cómo guardar documento como pdf con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Guardar docx como pdf con Aspose.Words – Guía completa de Java](/words/es/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Guardar docx como pdf con Aspose.Words – Guía completa de C#](/words/es/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Cómo guardar documento como pdf con Aspose.Words para Java](/words/es/java/document-loading-and-saving/saving-documents-as-pdf/)

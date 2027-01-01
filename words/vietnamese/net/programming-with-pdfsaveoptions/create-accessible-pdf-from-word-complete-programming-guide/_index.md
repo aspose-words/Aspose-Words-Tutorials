@@ -296,5 +296,5 @@ Có câu hỏi hoặc gặp khó khăn? Để lại bình luận bên dưới, c
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Tạo PDF Truy cập được từ Word – Hướng dẫn Toàn diện](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Tạo PDF Truy cập được – Hướng dẫn Từng Bước cho Tuân thủ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Tạo PDF Truy cập được từ Word – Hướng dẫn Toàn diện](/words/vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Tạo PDF Truy cập được – Hướng dẫn Từng Bước cho Tuân thủ PDF/UA](/words/vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

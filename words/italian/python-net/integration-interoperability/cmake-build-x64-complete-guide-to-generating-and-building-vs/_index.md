@@ -211,6 +211,6 @@ Sentiti libero di sperimentare, rompere le cose e poi ricostruire—dopotutto è
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Costruisci tabella](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Costruisci tabella con stile](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Costruisci tabella con bordi](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Costruisci tabella](/words/it/net/add-content-using-documentbuilder/build-table/)
+- [Costruisci tabella con stile](/words/it/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Costruisci tabella con bordi](/words/it/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

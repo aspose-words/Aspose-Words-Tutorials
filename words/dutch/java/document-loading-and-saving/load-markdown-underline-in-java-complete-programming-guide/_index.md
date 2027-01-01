@@ -202,5 +202,5 @@ Verken vervolgens gerelateerde onderwerpen zoals **markdown‑opmaak behouden vo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Beheers Markdown Load Options met Aspose.Words voor Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Beheers Markdown Load Options Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Beheers Markdown Load Options met Aspose.Words voor Java](/words/nl/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Beheers Markdown Load Options Aspose Words Java](/words/nl/java/document-operations/master-markdown-load-options-aspose-words-java/)

@@ -229,6 +229,6 @@ namespace WordSdtExample
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word文書にテキスト入力フォームフィールドを挿入する](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Aspose.Words を使用して表付きの Word 文書を作成する](/words/english/net/add-content-using-document-builder/build-table/)
-- [Aspose.Words を使用してヘッダーとフッター付きの Word 文書を作成する](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Word文書にテキスト入力フォームフィールドを挿入する](/words/ja/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Aspose.Words を使用して表付きの Word 文書を作成する](/words/ja/net/add-content-using-document-builder/build-table/)
+- [Aspose.Words を使用してヘッダーとフッター付きの Word 文書を作成する](/words/ja/net/header-footer-formatting/create-header-footer/)

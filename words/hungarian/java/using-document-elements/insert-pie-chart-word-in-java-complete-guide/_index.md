@@ -216,6 +216,6 @@ Boldog kódolást!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word Chart API használata](/words/english/net/programming-with-charts/)
-- [Buborékdiagram beszúrása Word-be az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Word Chart API használata](/words/hu/net/programming-with-charts/)
+- [Buborékdiagram beszúrása Word-be az Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/insert-bubble-chart/)

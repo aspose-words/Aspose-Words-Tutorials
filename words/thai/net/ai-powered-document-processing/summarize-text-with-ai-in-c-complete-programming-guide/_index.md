@@ -275,6 +275,6 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แหล่งข้อมูลแต่ละรายการรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [เอกสาร Word - ค้นหาและแทนที่ข้อความ](/words/english/net/find-and-replace-text/)
-- [Ranges ดึงข้อความในเอกสาร Word](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [คัดลอกข้อความที่ทำเครื่องหมายในเอกสาร Word](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [เอกสาร Word - ค้นหาและแทนที่ข้อความ](/words/th/net/find-and-replace-text/)
+- [Ranges ดึงข้อความในเอกสาร Word](/words/th/net/programming-with-ranges/ranges-get-text/)
+- [คัดลอกข้อความที่ทำเครื่องหมายในเอกสาร Word](/words/th/net/programming-with-bookmarks/copy-bookmarked-text/)

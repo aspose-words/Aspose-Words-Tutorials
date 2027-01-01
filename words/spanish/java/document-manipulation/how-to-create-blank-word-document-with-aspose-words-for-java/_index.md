@@ -207,6 +207,6 @@ Ahora sabe cómo **crear un documento Word en blanco** con Aspose.Words para Jav
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Cómo crear un archivo de texto plano con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Cómo agregar marca de agua – Conversión y exportación de documentos con Aspose.Words para Java](/words/english/java/document-conversion-and-export/)
+- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/es/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cómo crear un archivo de texto plano con Aspose.Words para Java](/words/es/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Cómo agregar marca de agua – Conversión y exportación de documentos con Aspose.Words para Java](/words/es/java/document-conversion-and-export/)

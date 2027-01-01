@@ -290,5 +290,5 @@ Probeer het, pas de prompts aan, en zie je documenten fout‑vrij worden met sle
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Aspose Load Options – Load DOCX with Custom Font Settings](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
-- [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Aspose Load Options – Load DOCX with Custom Font Settings](/words/nl/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
+- [Convert Docx File To Markdown](/words/nl/net/basic-conversions/docx-to-markdown/)

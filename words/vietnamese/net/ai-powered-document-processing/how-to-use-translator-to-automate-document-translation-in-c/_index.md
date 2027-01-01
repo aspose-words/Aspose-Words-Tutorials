@@ -192,4 +192,4 @@ Hãy thử nghiệm với các ngôn ngữ khác, thêm xử lý lỗi, hoặc t
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
+- [Word Document - How to Remove Content](/words/vi/net/remove-content/)

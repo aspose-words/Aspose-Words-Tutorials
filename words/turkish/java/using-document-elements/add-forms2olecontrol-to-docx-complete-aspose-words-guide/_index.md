@@ -173,6 +173,6 @@ Kodlamaktan keyif alın, ve herhangi bir sorunla karşılaşırsanız yorum bır
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere yakın konuları kapsar ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java ile Word'e Yer İmleri Ekleme – Ekle, Güncelle, Sil](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [Aspose.Words for Java Kullanarak Belgelere Filigran Ekleme](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java ile Word'e Yer İmleri Ekleme – Ekle, Güncelle, Sil](/words/tr/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Aspose.Words for Java Kullanarak Belgelere Filigran Ekleme](/words/tr/java/document-conversion-and-export/using-watermarks-to-documents/)

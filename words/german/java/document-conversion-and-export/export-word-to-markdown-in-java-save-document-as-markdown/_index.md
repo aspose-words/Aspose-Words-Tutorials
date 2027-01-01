@@ -261,6 +261,6 @@ Von hier aus können Sie weiter erkunden—Front‑Matter für statische Site‑
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Markdown mit Aspose.Words für Java exportiert](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [docx nach markdown konvertieren – Mathe‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Bilder in Markdown einbetten – Vollständiger Leitfaden zur Konvertierung von Word‑Dokumenten](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- [Wie man Markdown mit Aspose.Words für Java exportiert](/words/de/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [docx nach markdown konvertieren – Mathe‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/de/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Bilder in Markdown einbetten – Vollständiger Leitfaden zur Konvertierung von Word‑Dokumenten](/words/de/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)

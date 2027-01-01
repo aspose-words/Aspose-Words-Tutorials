@@ -227,6 +227,6 @@ doc.LoadOptions.Password = "docPassword";
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [توقيع مستند Word](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [مستند Word - كيفية إزالة المحتوى](/words/english/net/remove-content/)
-- [توقيع المستند](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [توقيع مستند Word](/words/ar/net/programming-with-digital-signatures/sign-document/)
+- [مستند Word - كيفية إزالة المحتوى](/words/ar/net/remove-content/)
+- [توقيع المستند](/words/ar/net/programming-with-digital-signatures/sign-document/)

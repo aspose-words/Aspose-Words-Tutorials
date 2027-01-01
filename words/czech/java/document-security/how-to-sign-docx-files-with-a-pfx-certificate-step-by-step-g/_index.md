@@ -243,6 +243,6 @@ Dále prozkoumejte související témata jako **sign PDF with a PFX certificate*
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Podepsat Word dokument](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Podepsat dokument](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Podepsat dokument](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Podepsat Word dokument](/words/cs/net/programming-with-digital-signatures/sign-document/)
+- [Podepsat dokument](/words/cs/net/programming-with-digital-signatures/sign-document/)
+- [Podepsat dokument](/words/cs/net/programming-with-digital-signatures/sign-document/)

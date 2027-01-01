@@ -230,6 +230,6 @@ Futtasd a programot, nyisd meg a `vf.pdf`-et, és láthatod, hogy az új betűt�
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Word mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Betűtípusok részhalmazának beágyazása PDF dokumentumba](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Betűtípusok beágyazása PDF dokumentumba](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Word mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/hu/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Betűtípusok részhalmazának beágyazása PDF dokumentumba](/words/hu/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Betűtípusok beágyazása PDF dokumentumba](/words/hu/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

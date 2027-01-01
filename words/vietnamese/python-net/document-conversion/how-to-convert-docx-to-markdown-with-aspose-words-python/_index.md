@@ -205,6 +205,6 @@ Hãy thoải mái thử nghiệm các tùy chọn và điều chỉnh script cho
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xuất markdown từ tài liệu Word với Aspose.Words](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
-- [Cách lưu docx dưới dạng markdown với LaTeX bằng Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [Cách chuyển đổi markdown sang docx với Aspose.Words trong Python](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+- [Cách xuất markdown từ tài liệu Word với Aspose.Words](/words/vi/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
+- [Cách lưu docx dưới dạng markdown với LaTeX bằng Aspose.Words](/words/vi/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [Cách chuyển đổi markdown sang docx với Aspose.Words trong Python](/words/vi/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)

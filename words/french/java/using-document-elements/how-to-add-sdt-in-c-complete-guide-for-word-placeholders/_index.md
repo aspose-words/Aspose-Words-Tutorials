@@ -219,6 +219,6 @@ Bon codage, et n'hésitez pas à expérimenter différents types de SDT pour ré
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Comment créer des plages modifiables dans des documents en lecture seule avec Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Ajouter des signets Word avec Aspose.Words for Java – Insérer, Mettre à jour, Supprimer](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Comment créer des plages modifiables dans des documents en lecture seule avec Aspose.Words for Java](/words/fr/java/security-protection/editable-ranges-aspose-words-java/)
+- [Ajouter des signets Word avec Aspose.Words for Java – Insérer, Mettre à jour, Supprimer](/words/fr/java/content-management/aspose-words-java-manage-bookmarks/)

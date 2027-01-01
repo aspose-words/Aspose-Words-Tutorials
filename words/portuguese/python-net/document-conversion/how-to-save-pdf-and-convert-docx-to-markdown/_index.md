@@ -179,4 +179,4 @@ Em seguida, explore tópicos relacionados como **processamento em lote de múlti
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/pt/java/document-converting/using-document-converting/)

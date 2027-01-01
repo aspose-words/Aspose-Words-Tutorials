@@ -197,6 +197,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Создать пустой документ Word и добавить тень к фигуре – Полное руководство на Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [Как добавить тень к фигуре Word с помощью Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [Добавить тень к фигуре в Word с Python – Полное руководство](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [Создать пустой документ Word и добавить тень к фигуре – Полное руководство на Python](/words/ru/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Как добавить тень к фигуре Word с помощью Python](/words/ru/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [Добавить тень к фигуре в Word с Python – Полное руководство](/words/ru/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

@@ -268,4 +268,4 @@ Har du ett scenario som inte täcks här? Lämna en kommentar så felsöker vi t
 
 ## Vad bör du lära dig härnäst?
 
-- [Konvertera Word‑fil till PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Konvertera Word‑fil till PDF](/words/sv/net/basic-conversions/docx-to-pdf/)

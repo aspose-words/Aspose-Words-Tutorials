@@ -252,4 +252,4 @@ A: `RecoveryMode.Fast` を使用し、ロード後に `NodeType.Shape` タイプ
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [docx の復元方法 – リカバリモード設定と破損した Word ファイルのオープン](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [docx の復元方法 – リカバリモード設定と破損した Word ファイルのオープン](/words/ja/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

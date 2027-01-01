@@ -212,5 +212,5 @@ public class DocxToTxtConverter
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [حفظ docx كـ txt – تصدير معادلات Word إلى LaTeX باستخدام C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [حفظ المستند كـ TXT – دليل C# الكامل لتحويل DOCX إلى نص عادي](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [حفظ docx كـ txt – تصدير معادلات Word إلى LaTeX باستخدام C#](/words/ar/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [حفظ المستند كـ TXT – دليل C# الكامل لتحويل DOCX إلى نص عادي](/words/ar/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

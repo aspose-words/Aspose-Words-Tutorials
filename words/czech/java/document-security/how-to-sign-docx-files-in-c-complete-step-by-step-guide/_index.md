@@ -229,6 +229,6 @@ Nyní, když jste zvládli **how to sign docx**, možná budete chtít prozkouma
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/cs/net/programming-with-digital-signatures/sign-document/)
+- [Word Document - How to Remove Content](/words/cs/net/remove-content/)
+- [Sign Document](/words/cs/net/programming-with-digital-signatures/sign-document/)

@@ -253,5 +253,5 @@ Jangan ragu meninggalkan komentar jika Anda mengalami kendala, atau bagikan baga
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [save docx as pdf dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Save Word as PDF dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [save docx as pdf dengan Aspose.Words – Panduan C# Lengkap](/words/id/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save Word as PDF dengan Aspose.Words – Panduan C# Lengkap](/words/id/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

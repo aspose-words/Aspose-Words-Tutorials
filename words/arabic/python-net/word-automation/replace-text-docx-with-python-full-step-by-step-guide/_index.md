@@ -224,6 +224,6 @@ for filename in os.listdir(folder):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم عرضها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [مستند Word - البحث والاستبدال النصي](/words/english/net/find-and-replace-text/)
-- [بحث واستبدال نص بسيط في Word](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [تحسين مستندات Word باستخدام Aspose.Words للـ Python: دليل كامل لإعدادات التوافق](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [مستند Word - البحث والاستبدال النصي](/words/ar/net/find-and-replace-text/)
+- [بحث واستبدال نص بسيط في Word](/words/ar/net/find-and-replace-text/simple-find-replace/)
+- [تحسين مستندات Word باستخدام Aspose.Words للـ Python: دليل كامل لإعدادات التوافق](/words/ar/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

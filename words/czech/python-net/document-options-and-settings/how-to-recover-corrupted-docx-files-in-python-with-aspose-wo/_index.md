@@ -163,6 +163,6 @@ Dále prozkoumejte související témata, jako je **extrahování textu poškoze
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak obnovit poškozený dokument Word a uložit obnovený soubor Word pomocí Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [Obnovit poškozený DOCX a převést na PDF pomocí Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [Obnovit poškozený DOCX – Kompletní průvodce pomocí Aspose.Words pro Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Jak obnovit poškozený dokument Word a uložit obnovený soubor Word pomocí Aspose.Words](/words/cs/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [Obnovit poškozený DOCX a převést na PDF pomocí Aspose.Words (Python)](/words/cs/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Obnovit poškozený DOCX – Kompletní průvodce pomocí Aspose.Words pro Python](/words/cs/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

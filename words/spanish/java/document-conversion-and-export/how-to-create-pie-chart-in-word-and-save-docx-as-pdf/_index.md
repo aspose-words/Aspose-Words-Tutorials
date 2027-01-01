@@ -188,6 +188,6 @@ Siéntete libre de experimentar con diferentes conjuntos de datos, opciones de e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo insertar un gráfico circular en un documento Word usando Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Cómo guardar Word como PDF y crear PDF accesible en Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [Cómo crear un gráfico en Word con Java y Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [Cómo insertar un gráfico circular en un documento Word usando Java](/words/es/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Cómo guardar Word como PDF y crear PDF accesible en Java](/words/es/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [Cómo crear un gráfico en Word con Java y Aspose.Words](/words/es/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

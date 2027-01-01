@@ -274,6 +274,6 @@ Viel Spaß beim Coden und beim Erstellen mehrsprachiger Word‑Verarbeitungslös
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [How to save Word document with SDT using Aspose.Words in C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [How to save Word document with SDT using Aspose.Words in C#](/words/de/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/de/net/working-with-headers-and-footers/insert-header-date/)
+- [Add Text Watermark in Word Document Using Aspose.Words for .NET](/words/de/net/working-with-watermark/add-text-watermark/)

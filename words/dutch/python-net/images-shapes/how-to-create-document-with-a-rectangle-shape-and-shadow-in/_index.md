@@ -251,4 +251,4 @@ Klaar om meer Word‑documenten te automatiseren? Probeer tabellen, kopteksten o
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/) – *Hoe documentvariabelen te beheren met Aspose.Words in Python: Een volledige gids*
+- [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/nl/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/) – *Hoe documentvariabelen te beheren met Aspose.Words in Python: Een volledige gids*

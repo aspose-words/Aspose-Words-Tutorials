@@ -185,6 +185,6 @@ Artık Java kullanarak bir Word belgesinde **hide image word** nasıl yapılaca�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Gizli bir resimle yeni Word belgesi oluşturma – adım adım kılavuz](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Word Belgesi Java Oluştur – Aspose.Words ile Resim Ekle ve Gizle](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Java kullanarak bir Word belgesinde şekli gizleme](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Gizli bir resimle yeni Word belgesi oluşturma – adım adım kılavuz](/words/tr/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Word Belgesi Java Oluştur – Aspose.Words ile Resim Ekle ve Gizle](/words/tr/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Java kullanarak bir Word belgesinde şekli gizleme](/words/tr/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

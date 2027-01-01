@@ -262,6 +262,6 @@ public class PdfUaHorizontalRule {
 
 ## Σχετικά Tutorials
 
-- [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Πώς να μετατρέψετε Word σε PDF χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Μετατροπή DOCX σε PDF σε Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/el/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Πώς να μετατρέψετε Word σε PDF χρησιμοποιώντας Aspose.Words for Java](/words/el/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Μετατροπή DOCX σε PDF σε Java](/words/el/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

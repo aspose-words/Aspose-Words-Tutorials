@@ -212,6 +212,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Using Word Chart API](/words/english/net/programming-with-charts/)
-- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/de/java/document-conversion-and-export/using-charts/)
+- [Using Word Chart API](/words/de/net/programming-with-charts/)
+- [Insert a Bubble Chart in Word Using Aspose.Words for .NET](/words/de/net/working-with-charts/insert-bubble-chart/)

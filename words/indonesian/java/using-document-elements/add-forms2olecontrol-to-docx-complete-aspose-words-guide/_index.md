@@ -184,6 +184,6 @@ Selamat coding, dan silakan tinggalkan komentar jika Anda mengalami kendala!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Menambahkan Bookmark Word dengan Aspose.Words untuk Java – Sisipkan, Perbarui, Hapus](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [Cara Menambahkan Watermark ke Dokumen Menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Cara membuat bidang formulir dan menambahkan konten menggunakan DocumentBuilder di Aspose.Words untuk Java](/words/id/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Menambahkan Bookmark Word dengan Aspose.Words untuk Java – Sisipkan, Perbarui, Hapus](/words/id/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Cara Menambahkan Watermark ke Dokumen Menggunakan Aspose.Words untuk Java](/words/id/java/document-conversion-and-export/using-watermarks-to-documents/)

@@ -218,6 +218,6 @@ Happy coding, and enjoy the flexibility that programmatic Word manipulation brin
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.Words を使用して Java でプログラム的に Word ドキュメントを作成し、シェイプを追加・非表示にする](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [Java を使用して Word ドキュメントでシェイプを非表示にする方法](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [空白の .docx Word ドキュメントを作成し、Aspose.Words で非表示の長方形シェイプを追加する](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Aspose.Words を使用して Java でプログラム的に Word ドキュメントを作成し、シェイプを追加・非表示にする](/words/ja/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Java を使用して Word ドキュメントでシェイプを非表示にする方法](/words/ja/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [空白の .docx Word ドキュメントを作成し、Aspose.Words で非表示の長方形シェイプを追加する](/words/ja/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)

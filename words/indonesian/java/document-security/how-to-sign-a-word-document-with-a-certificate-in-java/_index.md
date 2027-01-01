@@ -241,6 +241,6 @@ Selanjutnya, jelajahi topik terkait seperti **menambahkan otoritas timestamp**, 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menandatangani file docx dengan sertifikat PFX – panduan langkah demi langkah](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-- [Cara menandatangani dokumen Word secara digital menggunakan Java](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
-- [Menandatangani Dokumen Word di Java dengan Aspose.Words – Panduan Lengkap](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
+- [Cara menandatangani file docx dengan sertifikat PFX – panduan langkah demi langkah](/words/id/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
+- [Cara menandatangani dokumen Word secara digital menggunakan Java](/words/id/java/document-security/how-to-digitally-sign-word-document-using-java/)
+- [Menandatangani Dokumen Word di Java dengan Aspose.Words – Panduan Lengkap](/words/id/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)

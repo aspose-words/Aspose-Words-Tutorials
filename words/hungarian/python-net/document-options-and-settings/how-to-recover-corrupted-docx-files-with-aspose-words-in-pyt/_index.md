@@ -239,6 +239,6 @@ Ezután fedezze fel a kapcsolódó témákat, például a **titkosított docx f�
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Sérült DOCX helyreállítása – Teljes útmutató a helyreállítási mód engedélyezéséhez és az oldal lekéréséhez](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [sérült docx helyreállítása az Aspose.Words segítségével – helyreállítási mód és betöltési opciók beállítása](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/hu/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Sérült DOCX helyreállítása – Teljes útmutató a helyreállítási mód engedélyezéséhez és az oldal lekéréséhez](/words/hu/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [sérült docx helyreállítása az Aspose.Words segítségével – helyreállítási mód és betöltési opciók beállítása](/words/hu/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

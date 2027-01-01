@@ -258,6 +258,6 @@ Document doc = new Document("Template.docx");
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for .NET (C#) を使用して空白の Word ドキュメントを作成し、プレーンテキスト コンテンツ コントロールを挿入する方法](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [Aspose.Words API for .NET (C#) を使用して Word ドキュメントにプレーンテキスト コンテンツ コントロールを挿入する方法](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
-- [Aspose を使用してコンテンツ コントロールを追加し、Word ドキュメントを作成する方法 – 完全版](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Aspose.Words for .NET (C#) を使用して空白の Word ドキュメントを作成し、プレーンテキスト コンテンツ コントロールを挿入する方法](/words/ja/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
+- [Aspose.Words API for .NET (C#) を使用して Word ドキュメントにプレーンテキスト コンテンツ コントロールを挿入する方法](/words/ja/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
+- [Aspose を使用してコンテンツ コントロールを追加し、Word ドキュメントを作成する方法 – 完全版](/words/ja/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

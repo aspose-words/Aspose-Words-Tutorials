@@ -204,6 +204,6 @@ public class StructuredTagExample {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word جديد – دليل خطوة بخطوة لإضافة علامة منسقة](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [إنشاء مستند Word مع عنصر تحكم محتوى نص عادي](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [إضافة عنصر تحكم محتوى في مستند Word باستخدام Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [إنشاء مستند Word جديد – دليل خطوة بخطوة لإضافة علامة منسقة](/words/ar/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
+- [إنشاء مستند Word مع عنصر تحكم محتوى نص عادي](/words/ar/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- [إضافة عنصر تحكم محتوى في مستند Word باستخدام Aspose.Words](/words/ar/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)

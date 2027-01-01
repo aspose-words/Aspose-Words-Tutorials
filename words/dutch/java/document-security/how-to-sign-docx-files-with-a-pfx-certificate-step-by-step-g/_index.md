@@ -243,6 +243,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **sign PDF with a PX
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word‑document ondertekenen](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Document ondertekenen](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Document ondertekenen](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Word‑document ondertekenen](/words/nl/net/programming-with-digital-signatures/sign-document/)
+- [Document ondertekenen](/words/nl/net/programming-with-digital-signatures/sign-document/)
+- [Document ondertekenen](/words/nl/net/programming-with-digital-signatures/sign-document/)

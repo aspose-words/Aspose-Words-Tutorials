@@ -223,6 +223,6 @@ N'hésitez pas à expérimenter avec la taille, la légende et le positionnement
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Intégration d'objets OLE et de contrôles ActiveX dans les documents Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Créer une forme rectangulaire dans Word avec Java – Guide complet](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Intégration d'objets OLE et de contrôles ActiveX dans les documents Word](/words/fr/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Créer une forme rectangulaire dans Word avec Java – Guide complet](/words/fr/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

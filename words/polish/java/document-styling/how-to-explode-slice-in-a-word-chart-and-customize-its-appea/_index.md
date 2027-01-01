@@ -226,6 +226,6 @@ Teraz wiesz, **how to explode slice** w wykresie Word, jak **modify chart in Wor
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak stworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Ukryj oś wykresu w dokumencie Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Wstaw wykres bąbelkowy w dokumencie Word](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [Jak stworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [Ukryj oś wykresu w dokumencie Word](/words/pl/net/programming-with-charts/hide-chart-axis/)
+- [Wstaw wykres bąbelkowy w dokumencie Word](/words/pl/net/programming-with-charts/insert-bubble-chart/)

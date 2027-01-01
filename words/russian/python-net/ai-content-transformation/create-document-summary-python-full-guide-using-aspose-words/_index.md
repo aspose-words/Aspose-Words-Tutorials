@@ -302,6 +302,6 @@ We’ve just **created document summary python** capabilities from scratch, usin
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/ru/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/ru/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python](/words/ru/python-net/security-protection/aspose-words-python-docx-security/)

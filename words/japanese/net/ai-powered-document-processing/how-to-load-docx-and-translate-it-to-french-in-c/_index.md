@@ -259,6 +259,6 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C#でAIを使用してdocxをフランス語に翻訳する方法](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [C#でDOCXをロードする方法 – 完全ガイド](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
+- [C#でAIを使用してdocxをフランス語に翻訳する方法](/words/ja/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [C#でDOCXをロードする方法 – 完全ガイド](/words/ja/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [C#でドキュメントを書き換える方法 – ロード、抽出、編集DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)

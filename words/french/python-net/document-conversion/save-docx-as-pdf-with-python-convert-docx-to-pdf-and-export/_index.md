@@ -179,6 +179,6 @@ Si vous rencontrez un problème ou avez des idées pour étendre ce guide — pe
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer un document en pdf avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Créer un PDF accessible à partir de DOCX – Guide complet](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Comment convertir Word en PDF avec Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Comment enregistrer un document en pdf avec Aspose.Words for Java](/words/fr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Créer un PDF accessible à partir de DOCX – Guide complet](/words/fr/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Comment convertir Word en PDF avec Aspose.Words for Java](/words/fr/java/document-converting/using-document-converting/)

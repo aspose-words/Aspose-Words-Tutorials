@@ -226,5 +226,5 @@ A: 内联标记会保留原始布局；但如果启用 PDF/A 合规，可能会�
 
 ## 接下来你可以学习什么？
 
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/zh/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/zh/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

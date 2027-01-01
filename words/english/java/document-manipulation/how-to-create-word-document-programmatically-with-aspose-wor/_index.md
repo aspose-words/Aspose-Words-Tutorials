@@ -240,6 +240,6 @@ Feel free to experiment with different `SdtType` values, custom XML mappings, or
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Create Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Add a Check Box Form Field to a Word Document with Aspose.Words for .NET](/words/net/add-content-using-documentbuilder/insert-check-box/)
+- [Create Word Document with Aspose.Words for .NET](/words/net/add-content-using-document-builder/insert-paragraph/)

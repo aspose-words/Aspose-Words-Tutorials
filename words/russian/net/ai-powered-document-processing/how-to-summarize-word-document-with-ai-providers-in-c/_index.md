@@ -230,4 +230,4 @@ options.Timeout = TimeSpan.FromMinutes(2);
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/ru/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

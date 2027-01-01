@@ -222,4 +222,4 @@ namespace GroupShapeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words لـ .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words لـ .NET](/words/ar/net/working-with-shapes/add-group-shape/)

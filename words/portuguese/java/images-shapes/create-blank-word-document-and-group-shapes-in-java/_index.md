@@ -231,6 +231,6 @@ Sinta‑se à vontade para modificar as dimensões, cores ou tipos de forma para
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Documento Word Java – Adicionar Forma Retangular com Efeito de Sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Como salvar documento como pdf com Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Usando Formas de Documento no Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
+- [Criar Documento Word Java – Adicionar Forma Retangular com Efeito de Sombra](/words/pt/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Como salvar documento como pdf com Aspose.Words for Java](/words/pt/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Usando Formas de Documento no Aspose.Words for Java](/words/pt/java/document-conversion-and-export/using-document-shapes/)

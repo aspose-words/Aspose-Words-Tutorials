@@ -233,6 +233,6 @@ public class ShapeDemo {
 
 इन ट्यूटोरियल्स में उन विषयों को कवर किया गया है जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में निपुण हो सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Java में आयत आकार डालें – समूह बनाएं और स्थिति निर्धारित करें](/words/english/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
-- [Aspose.Words का उपयोग करके Word दस्तावेज़ में समूह आकार के भीतर दीर्घवृत्त और आयत आकार कैसे बनाएं और डालें](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Java का उपयोग करके Word दस्तावेज़ में आयत आकार बनाएं](/words/english/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)
+- [Java में आयत आकार डालें – समूह बनाएं और स्थिति निर्धारित करें](/words/hi/java/images-shapes/insert-rectangle-shape-in-java-group-and-position-shapes/)
+- [Aspose.Words का उपयोग करके Word दस्तावेज़ में समूह आकार के भीतर दीर्घवृत्त और आयत आकार कैसे बनाएं और डालें](/words/hi/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- [Java का उपयोग करके Word दस्तावेज़ में आयत आकार बनाएं](/words/hi/java/images-shapes/create-rectangle-shape-in-a-word-document-using-java/)

@@ -252,6 +252,6 @@ Hãy thử nghiệm, điều chỉnh bảng thay thế để phù hợp với ph
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Ghi lại Cảnh báo Thay thế Phông chữ trong Java với Aspose.Words – Hướng dẫn đầy đủ](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Cách Đặt LoadOptions trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Cách Tải tài liệu RTF với Cấu hình RTF Load Options trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Ghi lại Cảnh báo Thay thế Phông chữ trong Java với Aspose.Words – Hướng dẫn đầy đủ](/words/vi/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Cách Đặt LoadOptions trong Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/using-load-options/)
+- [Cách Tải tài liệu RTF với Cấu hình RTF Load Options trong Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/configuring-rtf-load-options/)

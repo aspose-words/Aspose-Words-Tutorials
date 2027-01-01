@@ -228,6 +228,6 @@ Viel Spaß beim Coden und genießen Sie den Produktivitätsschub, den KI‑gest�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word-Dokument mit Aspose.Words KI zusammenfassen – Vollständige Anleitung](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [Wie man ein Word-Dokument mit OpenAI in C# zusammenfasst](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
-- [Wie man ein Word-Dokument mit KI-Anbietern in C# zusammenfasst](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [Word-Dokument mit Aspose.Words KI zusammenfassen – Vollständige Anleitung](/words/de/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- [Wie man ein Word-Dokument mit OpenAI in C# zusammenfasst](/words/de/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- [Wie man ein Word-Dokument mit KI-Anbietern in C# zusammenfasst](/words/de/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)

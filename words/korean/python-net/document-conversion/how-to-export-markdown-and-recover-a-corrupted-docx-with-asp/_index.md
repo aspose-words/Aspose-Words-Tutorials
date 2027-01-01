@@ -272,6 +272,6 @@ A: 전혀 문제 없습니다. MathJax는 Markdown 및 Txt 내보내기에서 �
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [DOCX 복구, Markdown 및 PDF/UA 내보내기 – 완전한 Java 가이드](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
-- [Aspose.Words for Python을 사용하여 DOCX에서 마크다운 내보내기](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Word를 PDF로 저장하고 DOCX를 Markdown으로 변환하기](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [DOCX 복구, Markdown 및 PDF/UA 내보내기 – 완전한 Java 가이드](/words/ko/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
+- [Aspose.Words for Python을 사용하여 DOCX에서 마크다운 내보내기](/words/ko/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Word를 PDF로 저장하고 DOCX를 Markdown으로 변환하기](/words/ko/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

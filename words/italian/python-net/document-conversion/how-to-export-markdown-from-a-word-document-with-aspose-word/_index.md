@@ -207,4 +207,4 @@ Sentiti libero di sperimentare con le opzioni di salvataggio aggiuntive, elabora
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come incorporare immagini in Markdown durante la conversione di DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Come incorporare immagini in Markdown durante la conversione di DOCX](/words/it/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

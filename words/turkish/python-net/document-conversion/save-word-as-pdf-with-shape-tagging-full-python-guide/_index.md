@@ -229,5 +229,5 @@ Word'ü **PDF olarak kaydet**irken yüzen şekillerin doğru şekilde etiketlenm
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/tr/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/tr/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

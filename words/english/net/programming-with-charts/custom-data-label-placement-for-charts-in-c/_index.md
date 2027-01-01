@@ -210,6 +210,6 @@ Next, explore other **chart data label positioning** options such as `InsideEnd`
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Customize Chart Data Label](/words/english/net/programming-with-charts/chart-data-label/)
-- [Format Number Of Data Label In A Chart](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
+- [Customize Chart Data Label](/words/net/programming-with-charts/chart-data-label/)
+- [Format Number Of Data Label In A Chart](/words/net/programming-with-charts/format-number-of-data-label/)
+- [Chart Data Label](/words/net/programming-with-charts/chart-data-label/)

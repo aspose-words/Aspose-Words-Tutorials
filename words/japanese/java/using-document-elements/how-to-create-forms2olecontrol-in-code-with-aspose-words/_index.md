@@ -274,6 +274,6 @@ namespace Forms2OleControlDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Java 用 Aspose.Words の DocumentBuilder でフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for .NET を使用して Word ドキュメントにグループ シェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words で Word に矩形シェイプを作成する – ステップバイステップ ガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Java 用 Aspose.Words の DocumentBuilder でフォームフィールドを作成しコンテンツを追加する方法](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for .NET を使用して Word ドキュメントにグループ シェイプを作成する](/words/ja/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words で Word に矩形シェイプを作成する – ステップバイステップ ガイド](/words/ja/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

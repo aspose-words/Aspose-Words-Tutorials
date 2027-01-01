@@ -275,6 +275,6 @@ The quarterly sales increased by 12% YoY, driven primarily by the new product li
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [مستند Word - البحث واستبدال النص](/words/english/net/find-and-replace-text/)
-- [النطاقات الحصول على نص في مستند Word](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [نسخ النص المعلَّم في مستند Word](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [مستند Word - البحث واستبدال النص](/words/ar/net/find-and-replace-text/)
+- [النطاقات الحصول على نص في مستند Word](/words/ar/net/programming-with-ranges/ranges-get-text/)
+- [نسخ النص المعلَّم في مستند Word](/words/ar/net/programming-with-bookmarks/copy-bookmarked-text/)

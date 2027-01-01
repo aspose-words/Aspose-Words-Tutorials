@@ -263,5 +263,5 @@ else
 
 ## 相關教學
 
-- [在 Java 中捕捉字體替換警示 – Aspose.Words 完整指南](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [如何在 Aspose.Words for Java 中設定 LoadOptions](/words/english/java/document-loading-and-saving/using-load-options/)
+- [在 Java 中捕捉字體替換警示 – Aspose.Words 完整指南](/words/zh-hant/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [如何在 Aspose.Words for Java 中設定 LoadOptions](/words/zh-hant/java/document-loading-and-saving/using-load-options/)

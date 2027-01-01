@@ -229,4 +229,4 @@ System.IO.File.WriteAllText(
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [حفظ المستند كملف Txt – تصدير رياضيات Word إلى LaTeX في C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [حفظ المستند كملف Txt – تصدير رياضيات Word إلى LaTeX في C#](/words/ar/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

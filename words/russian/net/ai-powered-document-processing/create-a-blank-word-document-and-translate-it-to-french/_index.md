@@ -223,6 +223,6 @@ namespace AsposeDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать документ Word с помощью Aspose.Words для .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Создать многостраничный документ Word с Aspose.Words](/words/english/net/add-content-using-document-builder/insert-break/)
-- [Создать и оформить документ Word в Aspose.Words для .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [Создать документ Word с помощью Aspose.Words для .NET](/words/ru/net/add-content-using-document-builder/insert-paragraph/)
+- [Создать многостраничный документ Word с Aspose.Words](/words/ru/net/add-content-using-document-builder/insert-break/)
+- [Создать и оформить документ Word в Aspose.Words для .NET](/words/ru/net/document-styling/apply-paragraph-style/)

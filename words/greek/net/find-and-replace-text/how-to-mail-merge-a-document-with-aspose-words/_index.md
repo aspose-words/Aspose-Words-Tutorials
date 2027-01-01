@@ -252,6 +252,6 @@ All operations completed successfully.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αντικαταστήσετε placeholders σε αρχεία docx με το Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [Πώς να κάνετε Mail Merge και να μετατρέψετε DOCX σε PDF σε C# – Πλήρης οδηγός Aspose](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Πώς να συγχωνεύσετε πολλά αρχεία DOCX χρησιμοποιώντας το Aspose.Words για Java](/words/english/java/document-merging/using-document-merging/)
+- [Πώς να αντικαταστήσετε placeholders σε αρχεία docx με το Aspose.Words](/words/el/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [Πώς να κάνετε Mail Merge και να μετατρέψετε DOCX σε PDF σε C# – Πλήρης οδηγός Aspose](/words/el/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Πώς να συγχωνεύσετε πολλά αρχεία DOCX χρησιμοποιώντας το Aspose.Words για Java](/words/el/java/document-merging/using-document-merging/)

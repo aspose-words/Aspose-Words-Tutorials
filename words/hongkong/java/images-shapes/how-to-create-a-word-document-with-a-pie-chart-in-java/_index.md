@@ -211,6 +211,6 @@ chart.getSeries().get(0).getPoints().get(0).getFormat().getFill().setForeColor(C
 
 以下教學涵蓋與本指南緊密相關的主題，建立於本教學所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [How to create column chart using Aspose.Words for Java](/words/zh-hant/java/document-conversion-and-export/using-charts/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/zh-hant/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

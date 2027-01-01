@@ -203,6 +203,6 @@ Boyutları, renkleri veya veri kaynağını (ör. bir veritabanı sorgusu) isted
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for .NET Kullanarak Word'e Sütun Grafiği Ekleme](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET ile Word Belgesine Alan Grafiği Ekleme](/words/english/net/working-with-charts/insert-area-chart/)
-- [Aspose.Words for .NET Kullanarak Word'e Balon Grafiği Ekleme](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Aspose.Words for .NET Kullanarak Word'e Sütun Grafiği Ekleme](/words/tr/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET ile Word Belgesine Alan Grafiği Ekleme](/words/tr/net/working-with-charts/insert-area-chart/)
+- [Aspose.Words for .NET Kullanarak Word'e Balon Grafiği Ekleme](/words/tr/net/working-with-charts/insert-bubble-chart/)

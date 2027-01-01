@@ -208,5 +208,5 @@ Expérimentez avec différentes propriétés de forme, hiérarchies de groupes e
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Insérer des formes dans des documents Word avec Aspose.Words for .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [Créer une forme groupée dans un document Word avec Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Insérer des formes dans des documents Word avec Aspose.Words for .NET](/words/fr/net/working-with-shapes/insert-shape/)
+- [Créer une forme groupée dans un document Word avec Aspose.Words for .NET](/words/fr/net/working-with-shapes/add-group-shape/)

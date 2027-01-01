@@ -176,6 +176,6 @@ Nyugodtan kísérletezz különböző képméretekkel, pozíciókkal és láthat
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Téglalap alakzat létrehozása Wordben Java-val – Teljes útmutató](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Árnyék hozzáadása alakzathoz Wordben – Teljes Aspose.Words útmutató](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilderrel az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Téglalap alakzat létrehozása Wordben Java-val – Teljes útmutató](/words/hu/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Árnyék hozzáadása alakzathoz Wordben – Teljes Aspose.Words útmutató](/words/hu/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilderrel az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)

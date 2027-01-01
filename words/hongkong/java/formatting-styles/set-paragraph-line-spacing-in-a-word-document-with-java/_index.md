@@ -202,6 +202,6 @@ public static void updateSpacing(Path inputPath, Path outputPath) throws Excepti
 
 以下教學涵蓋與本指南密切相關的主題，進一步擴展所示技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 Aspose.Words for Java 中設定選項 – 完整指南](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [如何在 Aspose.Words for Java 中設定 LoadOptions](/words/english/java/document-loading-and-saving/using-load-options/)
-- [變更 Word 文件中亞洲段落間距與縮排](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [如何在 Aspose.Words for Java 中設定選項 – 完整指南](/words/zh-hant/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [如何在 Aspose.Words for Java 中設定 LoadOptions](/words/zh-hant/java/document-loading-and-saving/using-load-options/)
+- [變更 Word 文件中亞洲段落間距與縮排](/words/zh-hant/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

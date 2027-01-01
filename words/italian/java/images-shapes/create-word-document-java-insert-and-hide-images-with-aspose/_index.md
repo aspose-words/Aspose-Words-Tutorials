@@ -273,6 +273,6 @@ Sentiti libero di sperimentare, adattare lo snippet al tuo caso d'uso e lasciare
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Guida completa alla gestione dei documenti Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Come convertire Word in PDF usando Aspose.Words per Java](/words/english/java/document-converting/using-document-converting/)
+- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/it/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Guida completa alla gestione dei documenti Word](/words/it/java/document-operations/aspose-words-java-master-word-processing/)
+- [Come convertire Word in PDF usando Aspose.Words per Java](/words/it/java/document-converting/using-document-converting/)

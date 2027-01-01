@@ -243,6 +243,6 @@ if __name__ == "__main__":
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [สร้าง PDF ที่เข้าถึงได้ – คู่มือขั้นตอนเต็มสำหรับการปฏิบัติตาม PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [การจัดการ PDF ขั้นสูงด้วย Aspose.Words for Python: คู่มือฉบับสมบูรณ์](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [เพิ่มประสิทธิภาพ Bookmarks ใน PDF ด้วย Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [สร้าง PDF ที่เข้าถึงได้ – คู่มือขั้นตอนเต็มสำหรับการปฏิบัติตาม PDF/UA](/words/th/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [การจัดการ PDF ขั้นสูงด้วย Aspose.Words for Python: คู่มือฉบับสมบูรณ์](/words/th/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [เพิ่มประสิทธิภาพ Bookmarks ใน PDF ด้วย Aspose.Words for Python](/words/th/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

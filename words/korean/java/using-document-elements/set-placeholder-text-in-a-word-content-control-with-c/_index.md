@@ -225,6 +225,6 @@ namespace WordPlaceholderDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [프로그램matically Word 문서 만들기 – 콘텐츠 컨트롤 및 자리 표시자 추가](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [프로그램matically Word 문서 만들기 – 콘텐츠 컨트롤 및 자리 표시자 추가](/words/ko/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Aspose.Words에서 자리 표시자 텍스트 설정 – 완전한 C# 가이드](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [새 Word 문서 만들고 C#에서 콘텐츠 컨트롤 삽입](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [새 Word 문서 만들고 C#에서 콘텐츠 컨트롤 삽입](/words/ko/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

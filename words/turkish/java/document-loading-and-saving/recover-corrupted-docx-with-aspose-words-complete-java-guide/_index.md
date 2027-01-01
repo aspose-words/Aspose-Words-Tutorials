@@ -241,6 +241,6 @@ Daha fazla belge kurtarma sorunuz mu var, yoksa kurtarılan dosyayı PDF'e dön�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Bozuk docx kurtarma – Belgeleri Düzeltme ve İşleme İçin Tam Kılavuz](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Aspose.Words for Java ile belgeyi PDF olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Java’da DOCX’i PNG’ye Dönüştürme – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Bozuk docx kurtarma – Belgeleri Düzeltme ve İşleme İçin Tam Kılavuz](/words/tr/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Aspose.Words for Java ile belgeyi PDF olarak kaydetme](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Java’da DOCX’i PNG’ye Dönüştürme – Aspose.Words](/words/tr/java/document-converting/converting-documents-images/)

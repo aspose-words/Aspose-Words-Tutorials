@@ -249,6 +249,6 @@ Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz problemy!
 
 ## Powiązane tutoriale
 
-- [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Jak dodać znak wodny do dokumentów przy użyciu Aspose.Words dla Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Utwórz dokument Word w Javie – Dodaj prostokątny kształt z efektem cienia](/words/pl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Jak tworzyć pola formularza i dodawać treść przy użyciu DocumentBuilder w Aspose.Words dla Java](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Jak dodać znak wodny do dokumentów przy użyciu Aspose.Words dla Java](/words/pl/java/document-conversion-and-export/using-watermarks-to-documents/)

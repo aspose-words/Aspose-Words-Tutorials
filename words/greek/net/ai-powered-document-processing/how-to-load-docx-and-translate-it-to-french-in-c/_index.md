@@ -262,6 +262,6 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μεταφράσετε docx στα Γαλλικά με AI σε C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [Πώς να φορτώσετε DOCX σε C# – Πλήρης Οδηγός](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
+- [Πώς να μεταφράσετε docx στα Γαλλικά με AI σε C#](/words/el/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Πώς να φορτώσετε DOCX σε C# – Πλήρης Οδηγός](/words/el/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Πώς να ξαναγράψετε Έγγραφο σε C# – Φόρτωση, Εξαγωγή και Επεξεργασία DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)

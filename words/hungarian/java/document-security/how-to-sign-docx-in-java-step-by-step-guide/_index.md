@@ -207,6 +207,6 @@ Boldog kódolást, és tartsa dokumentumait manipulációtól védve!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Aspose Words Java Digitális Aláírás Kezelés](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Hogyan hozzunk létre szerkeszthető tartományokat csak olvasható dokumentumokban az Aspose.Words for Java használatával](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Hogyan töltsünk be Word dokumentumokat Aspose.Words Java-val: Átfogó útmutató](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Words Java Digitális Aláírás Kezelés](/words/hu/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Hogyan hozzunk létre szerkeszthető tartományokat csak olvasható dokumentumokban az Aspose.Words for Java használatával](/words/hu/java/security-protection/editable-ranges-aspose-words-java/)
+- [Hogyan töltsünk be Word dokumentumokat Aspose.Words Java-val: Átfogó útmutató](/words/hu/java/document-operations/aspose-words-java-master-word-processing/)

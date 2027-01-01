@@ -249,5 +249,5 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [แทรกรูปทรงในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/insert-shape/)
-- [สร้าง Group Shape ในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [แทรกรูปทรงในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET](/words/th/net/working-with-shapes/insert-shape/)
+- [สร้าง Group Shape ในเอกสาร Word โดยใช้ Aspose.Words สำหรับ .NET](/words/th/net/working-with-shapes/add-group-shape/)

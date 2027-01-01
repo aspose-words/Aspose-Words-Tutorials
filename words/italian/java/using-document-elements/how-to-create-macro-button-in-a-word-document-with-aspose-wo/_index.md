@@ -235,6 +235,6 @@ Sperimenta con didascalie diverse, nomi di macro e dimensioni del pulsante per a
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come inserire un pulsante di comando in un documento Word usando Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Come impostare la posizione del pulsante in un documento Word con Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Come inserire un pulsante ActiveX in Word – Impostare la didascalia del pulsante](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Come inserire un pulsante di comando in un documento Word usando Java](/words/it/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Come impostare la posizione del pulsante in un documento Word con Java](/words/it/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Come inserire un pulsante ActiveX in Word – Impostare la didascalia del pulsante](/words/it/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

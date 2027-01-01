@@ -206,6 +206,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή γραφήματος στήλης σε Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Εισαγωγή απλού γραφήματος στήλης σε Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Εισαγωγή γραφήματος φυσαλίδων σε Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Εισαγωγή γραφήματος στήλης σε Word χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-column-chart/)
+- [Εισαγωγή απλού γραφήματος στήλης σε Word χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-simple-column-chart/)
+- [Εισαγωγή γραφήματος φυσαλίδων σε Word χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-bubble-chart/)

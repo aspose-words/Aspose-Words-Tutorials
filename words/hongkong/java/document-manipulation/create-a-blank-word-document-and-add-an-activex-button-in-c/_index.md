@@ -210,5 +210,5 @@ ActiveX 按鈕的外觀由主機應用程式（Word）及底層 Windows 主題�
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 Word 文件中加入 ActiveX 按鈕（使用 Aspose.Words）](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [使用 C# 建立含 ActiveX 按鈕的 Word 文件 – 教學](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [如何在 Word 文件中加入 ActiveX 按鈕（使用 Aspose.Words）](/words/zh-hant/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [使用 C# 建立含 ActiveX 按鈕的 Word 文件 – 教學](/words/zh-hant/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

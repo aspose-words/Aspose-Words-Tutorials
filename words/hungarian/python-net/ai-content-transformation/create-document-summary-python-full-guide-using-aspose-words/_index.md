@@ -306,6 +306,6 @@ Következő lépések, amelyeket érdemes felfedezni
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Az Aspose.Words Markdown betöltési beállításainak mesteri használata Pythonban a fejlett dokumentumfeldolgozáshoz](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Hogyan kezeljük a dokumentumváltozókat az Aspose.Words Pythonban: Teljes útmutató](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [A dokumentumautomatizálás erejének feloldása: Biztonságos és megfelelõ DOCX fájlok létrehozása az Aspose.Words Pythonban](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Az Aspose.Words Markdown betöltési beállításainak mesteri használata Pythonban a fejlett dokumentumfeldolgozáshoz](/words/hu/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Hogyan kezeljük a dokumentumváltozókat az Aspose.Words Pythonban: Teljes útmutató](/words/hu/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [A dokumentumautomatizálás erejének feloldása: Biztonságos és megfelelõ DOCX fájlok létrehozása az Aspose.Words Pythonban](/words/hu/python-net/security-protection/aspose-words-python-docx-security/)

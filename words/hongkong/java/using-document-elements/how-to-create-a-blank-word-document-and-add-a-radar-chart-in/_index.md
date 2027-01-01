@@ -259,6 +259,6 @@ class RadarChartDemo
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [在 Word 中使用 Aspose.Words for .NET 插入柱狀圖](/words/english/net/working-with-charts/insert-column-chart/)
-- [使用 Aspose.Words for .NET 建立 Word 散點圖](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [在 Word 中使用 Aspose.Words for .NET 插入氣泡圖](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [在 Word 中使用 Aspose.Words for .NET 插入柱狀圖](/words/zh-hant/net/working-with-charts/insert-column-chart/)
+- [使用 Aspose.Words for .NET 建立 Word 散點圖](/words/zh-hant/net/working-with-charts/insert-scatter-chart/)
+- [在 Word 中使用 Aspose.Words for .NET 插入氣泡圖](/words/zh-hant/net/working-with-charts/insert-bubble-chart/)

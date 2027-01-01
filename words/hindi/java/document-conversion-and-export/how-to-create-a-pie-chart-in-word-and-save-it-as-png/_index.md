@@ -166,6 +166,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
-- [Aspose.Words for .NET का उपयोग करके Word स्कैटर चार्ट बनाएं](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट डालें](/words/english/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/hi/java/document-conversion-and-export/using-charts/)
+- [Aspose.Words for .NET का उपयोग करके Word स्कैटर चार्ट बनाएं](/words/hi/net/working-with-charts/insert-scatter-chart/)
+- [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट डालें](/words/hi/net/working-with-charts/insert-column-chart/)

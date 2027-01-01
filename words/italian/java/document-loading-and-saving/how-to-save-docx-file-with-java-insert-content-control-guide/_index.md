@@ -257,6 +257,6 @@ Provalo, modifica il testo del segnaposto e osserva quanto rapidamente puoi gene
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/it/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to save document as pdf with Aspose.Words for Java](/words/it/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/it/java/document-loading-and-saving/loading-and-saving-html-documents/)

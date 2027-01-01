@@ -201,5 +201,5 @@ print(f"Document saved successfully at: {output_file}")
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้. แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [How to Add Shadow in C# – Complete Programming Guide](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/th/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [How to Add Shadow in C# – Complete Programming Guide](/words/th/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)

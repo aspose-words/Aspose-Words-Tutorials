@@ -217,6 +217,6 @@ Siap melangkah lebih jauh? Coba konversi tabel, mempertahankan catatan kaki, ata
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [save docx as markdown – Panduan C# Lengkap dengan Ekstraksi Gambar](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Convert Word to Markdown di C# – Panduan Lengkap dengan Ekstraksi Gambar](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-- [Simpan Gambar Word – Convert Word to Markdown dengan Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [save docx as markdown – Panduan C# Lengkap dengan Ekstraksi Gambar](/words/id/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Convert Word to Markdown di C# – Panduan Lengkap dengan Ekstraksi Gambar](/words/id/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [Simpan Gambar Word – Convert Word to Markdown dengan Aspose](/words/id/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

@@ -191,6 +191,6 @@ Boldog kódolást, és nyugodtan oszd meg változataidat a hozzászólásokban!
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Insert ActiveX Button in Word – Set Button Caption](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [How to set button position in a Word document with Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Create a blank Word document and add an ActiveX button (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [How to Insert ActiveX Button in Word – Set Button Caption](/words/hu/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [How to set button position in a Word document with Java](/words/hu/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Create a blank Word document and add an ActiveX button (Java)](/words/hu/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

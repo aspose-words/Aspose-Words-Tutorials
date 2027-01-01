@@ -219,6 +219,6 @@ Từ đây, bạn có thể khám phá các loại điều khiển bổ sung, t�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Sử dụng OLE Objects và ActiveX Controls trong Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Chuyển đổi Word sang RTF với Hướng dẫn Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
+- [Sử dụng OLE Objects và ActiveX Controls trong Aspose.Words for Java](/words/vi/java/using-document-elements/using-ole-objects-and-activex/)
+- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words cho Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Chuyển đổi Word sang RTF với Hướng dẫn Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/saving-documents-as-rtf-format/)

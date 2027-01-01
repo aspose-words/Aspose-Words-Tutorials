@@ -198,6 +198,6 @@ Odtud můžete prozkoumat další příznaky, jako je `setImportTables`, kombino
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Načíst podtržení markdown v Javě – kompletní programovací průvodce](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
-- [Jak načíst markdown v Javě – kompletní průvodce](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-- [Jak číst a načíst soubor Markdown v Javě s Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Načíst podtržení markdown v Javě – kompletní programovací průvodce](/words/cs/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
+- [Jak načíst markdown v Javě – kompletní průvodce](/words/cs/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Jak číst a načíst soubor Markdown v Javě s Aspose.Words](/words/cs/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)

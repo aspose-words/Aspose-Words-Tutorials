@@ -236,4 +236,4 @@ class Program
 
 以下教學與本指南緊密相關，能幫助您進一步掌握 API 功能，或探索在專案中實作其他方式的可能性。
 
-- [Word 文件轉 PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
+- [Word 文件轉 PDF 1.7](/words/zh-hant/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)

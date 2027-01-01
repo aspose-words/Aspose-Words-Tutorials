@@ -200,6 +200,6 @@ Nyugodtan igazítsa a szkriptet a saját munkafolyamatához, kísérletezzen kü
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
 
-- [docx konvertálása txt-be és egyenletek exportálása Word‑ből LaTeX‑ként – Teljes útmutató](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [docx mentése txt‑ként – Word Math exportálása LaTeX‑be Python‑nal](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [docx mentése txt‑ként – Teljes útmutató a Word egyenletek exportálásához](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [docx konvertálása txt-be és egyenletek exportálása Word‑ből LaTeX‑ként – Teljes útmutató](/words/hu/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [docx mentése txt‑ként – Word Math exportálása LaTeX‑be Python‑nal](/words/hu/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [docx mentése txt‑ként – Teljes útmutató a Word egyenletek exportálásához](/words/hu/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

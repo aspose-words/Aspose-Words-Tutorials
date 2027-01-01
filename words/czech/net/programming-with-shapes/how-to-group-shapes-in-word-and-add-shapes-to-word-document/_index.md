@@ -247,5 +247,5 @@ Tyto rozšíření vám umožní programově vytvářet sofistikované šablony 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvořit skupinový tvar v dokumentu Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Vložit tvary do dokumentů Word pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Vytvořit skupinový tvar v dokumentu Word pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/add-group-shape/)
+- [Vložit tvary do dokumentů Word pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/insert-shape/)

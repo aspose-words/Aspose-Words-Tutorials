@@ -216,6 +216,6 @@ Experimentera med dessa variationer för att bygga en fullutrustad dokumentgener
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Word-dokument - Hitta och ersätt text](/words/english/net/find-and-replace-text/)
-- [Generera Word-dokument](/words/english/java/word-processing/generate-word-document/)
-- [Återställ korrupt DOCX – Öppna & läs Word-dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word-dokument - Hitta och ersätt text](/words/sv/net/find-and-replace-text/)
+- [Generera Word-dokument](/words/sv/java/word-processing/generate-word-document/)
+- [Återställ korrupt DOCX – Öppna & läs Word-dokument](/words/sv/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

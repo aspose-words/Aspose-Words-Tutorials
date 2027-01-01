@@ -245,4 +245,4 @@ Szczęśliwego kodowania i niech Twoje pliki DOCX pozostaną zdrowe!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [jak odzyskać docx – ustawić tryb odzyskiwania i otworzyć uszkodzone pliki Word](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [jak odzyskać docx – ustawić tryb odzyskiwania i otworzyć uszkodzone pliki Word](/words/pl/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

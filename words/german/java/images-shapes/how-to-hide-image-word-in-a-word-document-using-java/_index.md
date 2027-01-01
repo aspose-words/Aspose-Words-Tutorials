@@ -185,6 +185,6 @@ Viel Spaß beim Programmieren!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Neues Word-Dokument mit einem versteckten Bild erstellen – Schritt‑für‑Schritt‑Anleitung](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Word-Dokument mit Java erstellen – Bilder einfügen und mit Aspose.Words ausblenden](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Wie man eine Form in einem Word-Dokument mit Java ausblendet](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Neues Word-Dokument mit einem versteckten Bild erstellen – Schritt‑für‑Schritt‑Anleitung](/words/de/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Word-Dokument mit Java erstellen – Bilder einfügen und mit Aspose.Words ausblenden](/words/de/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Wie man eine Form in einem Word-Dokument mit Java ausblendet](/words/de/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

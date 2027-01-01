@@ -239,6 +239,6 @@ Repaired document saved to: YOUR_DIRECTORY/repaired.docx
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Восстановить повреждённый DOCX – открыть и загрузить документ Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Восстановить повреждённый DOCX и конвертировать Word в Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [восстановить повреждённый docx с Aspose.Words – установить режим восстановления и параметры загрузки](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [Восстановить повреждённый DOCX – открыть и загрузить документ Word](/words/ru/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Восстановить повреждённый DOCX и конвертировать Word в Markdown](/words/ru/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [восстановить повреждённый docx с Aspose.Words – установить режим восстановления и параметры загрузки](/words/ru/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

@@ -219,6 +219,6 @@ Van kérdésed vagy egy nehéz egyenleted, ami nem úgy renderelődött, ahogy v
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan exportáljunk LaTeX-et Word-ből: DOCX konvertálása Markdown-be és mentés PDF-ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [docx konvertálása markdown-re – Matematikai képletek exportálása LaTeX-be Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Hogyan konvertáljunk Word-et PDF-re Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
+- [Hogyan exportáljunk LaTeX-et Word-ből: DOCX konvertálása Markdown-be és mentés PDF-ként](/words/hu/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [docx konvertálása markdown-re – Matematikai képletek exportálása LaTeX-be Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hogyan konvertáljunk Word-et PDF-re Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)

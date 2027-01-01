@@ -236,6 +236,6 @@ Jste připraveni objevovat dál? Zkuste přidat více sérií, aplikovat podmín
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Přizpůsobit popisek grafu](/words/english/net/programming-with-charts/chart-data-label/)
-- [Nastavit výchozí možnosti pro popisky dat v grafu](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-- [Přizpůsobit jeden datový bod v grafu](/words/english/net/programming-with-charts/single-chart-data-point/)
+- [Přizpůsobit popisek grafu](/words/cs/net/programming-with-charts/chart-data-label/)
+- [Nastavit výchozí možnosti pro popisky dat v grafu](/words/cs/net/programming-with-charts/default-options-for-data-labels/)
+- [Přizpůsobit jeden datový bod v grafu](/words/cs/net/programming-with-charts/single-chart-data-point/)

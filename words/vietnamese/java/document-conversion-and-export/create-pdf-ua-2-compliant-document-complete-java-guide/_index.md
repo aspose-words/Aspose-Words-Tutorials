@@ -241,6 +241,6 @@ Tất cả những điều này dựa trên mẫu cốt lõi chúng ta vừa đ�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Tạo PDF Có Khả Năng Truy Cập từ Word – Chuyển Đổi sang PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Cách lưu tài liệu dưới dạng pdf với Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Cách Chuyển Đổi Word sang PDF Sử Dụng Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Tạo PDF Có Khả Năng Truy Cập từ Word – Chuyển Đổi sang PDF/UA](/words/vi/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Cách lưu tài liệu dưới dạng pdf với Aspose.Words for Java](/words/vi/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Cách Chuyển Đổi Word sang PDF Sử Dụng Aspose.Words for Java](/words/vi/java/document-converting/using-document-converting/)

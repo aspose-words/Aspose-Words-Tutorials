@@ -253,6 +253,6 @@ Buon coding e divertiti a creare soluzioni di elaborazione Word multilingue!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come salvare un documento Word con SDT usando Aspose.Words in C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Inserisci data dinamica nell'intestazione in un documento Word usando Aspose.Words per .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Aggiungi filigrana di testo in un documento Word usando Aspose.Words per .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Come salvare un documento Word con SDT usando Aspose.Words in C#](/words/it/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Inserisci data dinamica nell'intestazione in un documento Word usando Aspose.Words per .NET](/words/it/net/working-with-headers-and-footers/insert-header-date/)
+- [Aggiungi filigrana di testo in un documento Word usando Aspose.Words per .NET](/words/it/net/working-with-watermark/add-text-watermark/)

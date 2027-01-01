@@ -197,6 +197,6 @@ Neváhejte upravit skript podle svého pracovního postupu, experimentovat s rů
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [převést docx na txt a exportovat rovnice z Wordu jako LaTeX – Kompletní průvodce](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [uložit docx jako txt – Exportovat Word Math do LaTeXu pomocí Pythonu](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [uložit docx jako txt – Kompletní průvodce exportem rovnic Wordu](/words/english/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)
+- [převést docx na txt a exportovat rovnice z Wordu jako LaTeX – Kompletní průvodce](/words/cs/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [uložit docx jako txt – Exportovat Word Math do LaTeXu pomocí Pythonu](/words/cs/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [uložit docx jako txt – Kompletní průvodce exportem rovnic Wordu](/words/cs/python-net/document-conversion/save-docx-as-txt-complete-guide-to-export-word-equations/)

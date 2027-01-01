@@ -225,5 +225,5 @@ Integrando questi passaggi nel tuo pipeline di elaborazione dei documenti, elimi
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Recupera DOCX corrotto – Apri e carica documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Salva documenti Word come PostScript in Python usando Aspose.Words: Guida completa](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
+- [Recupera DOCX corrotto – Apri e carica documento Word](/words/it/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Salva documenti Word come PostScript in Python usando Aspose.Words: Guida completa](/words/it/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)

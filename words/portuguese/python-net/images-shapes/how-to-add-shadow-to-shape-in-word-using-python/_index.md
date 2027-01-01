@@ -146,6 +146,6 @@ Em seguida, experimente combinar esta técnica com outras opções de formataç�
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Adicionar Sombra a Forma em Python com Aspose.Words – Guia Completo](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [Como aplicar efeito de sombra a uma forma Word com Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [Criar Documento Word Python – Guia de Adição de Sombra a Forma](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [Adicionar Sombra a Forma em Python com Aspose.Words – Guia Completo](/words/pt/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [Como aplicar efeito de sombra a uma forma Word com Aspose.Words](/words/pt/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [Criar Documento Word Python – Guia de Adição de Sombra a Forma](/words/pt/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

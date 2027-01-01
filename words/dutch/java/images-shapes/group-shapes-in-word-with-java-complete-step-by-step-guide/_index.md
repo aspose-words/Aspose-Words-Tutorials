@@ -261,6 +261,6 @@ Verborgen vormen worden standaard **niet** afgedrukt in Word, wat handig kan zij
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Documentvormen gebruiken in Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Word‑document maken met Java – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Vormen renderen in Aspose.Words voor Java](/words/english/java/rendering-documents/rendering-shapes/)
+- [Documentvormen gebruiken in Aspose.Words voor Java](/words/nl/java/document-conversion-and-export/using-document-shapes/)
+- [Word‑document maken met Java – Rechthoekvorm toevoegen met schaduweffect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Vormen renderen in Aspose.Words voor Java](/words/nl/java/rendering-documents/rendering-shapes/)

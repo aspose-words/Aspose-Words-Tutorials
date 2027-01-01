@@ -218,6 +218,6 @@ Innen tovább folytathatod:
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, és a jelen útmutatóban bemutatott technikákra építenek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási módokat fedezhess fel saját projektjeidben.
 
-- [Save DOCX as TXT – Export Word Equations to LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [Convert docx to txt – Export Word Equations as LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [How to Convert Equations in Word to LaTeX – Save as TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Save DOCX as TXT – Export Word Equations to LaTeX](/words/hu/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [Convert docx to txt – Export Word Equations as LaTeX](/words/hu/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [How to Convert Equations in Word to LaTeX – Save as TXT](/words/hu/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

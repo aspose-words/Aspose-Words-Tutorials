@@ -173,6 +173,6 @@ Nếu bất kỳ tệp nào không mở được, hãy chạy lại script với
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách khôi phục tệp docx bị hỏng bằng Aspose.Words cho Python](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
-- [Cách chuyển DOCX sang PDF trong Python bằng Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [Cách lưu Word dưới dạng PDF và chuyển DOCX sang Markdown](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Cách khôi phục tệp docx bị hỏng bằng Aspose.Words cho Python](/words/vi/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
+- [Cách chuyển DOCX sang PDF trong Python bằng Aspose.Words](/words/vi/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Cách lưu Word dưới dạng PDF và chuyển DOCX sang Markdown](/words/vi/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

@@ -238,4 +238,4 @@ Czasami trzeba oznaczyć konkretny akapit jako *uwaga* dla technologii wspomagaj
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertuj dokument Word na PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
+- [Konwertuj dokument Word na PDF 1.7](/words/pl/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)

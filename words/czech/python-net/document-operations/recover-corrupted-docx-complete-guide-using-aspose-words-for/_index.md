@@ -215,5 +215,5 @@ Máte další scénáře, které byste chtěli prozkoumat? Zanechte komentář a
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou ovládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [jak obnovit docx – C# průvodce pro poškozené Word soubory](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [Převod docx do markdown – krok za krokem C# průvodce](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [jak obnovit docx – C# průvodce pro poškozené Word soubory](/words/cs/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Převod docx do markdown – krok za krokem C# průvodce](/words/cs/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

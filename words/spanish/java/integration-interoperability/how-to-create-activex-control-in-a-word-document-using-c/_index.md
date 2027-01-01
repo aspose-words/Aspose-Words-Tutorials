@@ -252,6 +252,6 @@ Siéntase libre de experimentar con diferentes tamaños
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Crear documento Word con imagen flotante en .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Crear documento Word con encabezado y pie de página usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Crear PDF accesible desde Word – Guía completa](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Crear documento Word con imagen flotante en .NET](/words/es/net/add-content-using-document-builder/insert-floating-image/)
+- [Crear documento Word con encabezado y pie de página usando Aspose.Words](/words/es/net/header-footer-formatting/create-header-footer/)
+- [Crear PDF accesible desde Word – Guía completa](/words/es/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

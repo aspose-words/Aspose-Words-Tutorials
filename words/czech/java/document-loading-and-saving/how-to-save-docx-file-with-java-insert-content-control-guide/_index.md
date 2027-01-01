@@ -246,6 +246,6 @@ Nyní víte **how to save docx file** v Javě a zároveň ovládáte **how to ad
 
 Další kroky, které můžete prozkoumat:
 
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Jak uložit dokument jako PDF s Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words for Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Jak uložit dokument jako PDF s Aspose.Words for Java](/words/cs/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Jak načíst HTML a uložit jako DOCX pomocí Aspose.Words for Java](/words/cs/java/document-loading-and-saving/loading-and-saving-html-documents/)

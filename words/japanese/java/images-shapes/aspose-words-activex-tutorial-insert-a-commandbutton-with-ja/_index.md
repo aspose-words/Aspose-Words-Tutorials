@@ -217,6 +217,6 @@ public class ActiveXDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Words for Java における OLE オブジェクトと ActiveX コントロールの使用](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Aspose.Words for Java で DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java チュートリアル：Word を RTF に変換する](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
+- [Aspose.Words for Java における OLE オブジェクトと ActiveX コントロールの使用](/words/ja/java/using-document-elements/using-ole-objects-and-activex/)
+- [Aspose.Words for Java で DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java チュートリアル：Word を RTF に変換する](/words/ja/java/document-loading-and-saving/saving-documents-as-rtf-format/)

@@ -263,6 +263,6 @@ Aspose.Words 抽象了文件格式，因此相同代码同样适用于 `.doc` �
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在项目中进一步使用这些技巧。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方案。
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Set Default Options For Data Labels In A Chart](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [How to create column chart using Aspose.Words for Java](/words/zh/java/document-conversion-and-export/using-charts/)
+- [How to save document as pdf with Aspose.Words for Java](/words/zh/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Set Default Options For Data Labels In A Chart](/words/zh/net/programming-with-charts/default-options-for-data-labels/)

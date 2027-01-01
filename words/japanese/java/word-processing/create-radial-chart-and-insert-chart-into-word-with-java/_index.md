@@ -225,6 +225,6 @@ public class RadialChartExample {
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.Words for Java を使用してコラムチャートを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word Document Java – 影付き長方形シェイプを追加する](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Word ドキュメントにエリアチャートを挿入する](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Aspose.Words for Java を使用してコラムチャートを作成する方法](/words/ja/java/document-conversion-and-export/using-charts/)
+- [Word Document Java – 影付き長方形シェイプを追加する](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Word ドキュメントにエリアチャートを挿入する](/words/ja/net/programming-with-charts/insert-area-chart/)

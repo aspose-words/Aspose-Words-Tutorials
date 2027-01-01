@@ -231,5 +231,5 @@ Masz pytania dotyczące przypadków brzegowych lub licencjonowania? zostaw komen
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/pl/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Convert Docx File To Markdown](/words/pl/net/basic-conversions/docx-to-markdown/)

@@ -194,6 +194,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง.
 
-- [สร้างเอกสาร Word ว่างและเพิ่มเงาให้รูปทรง – คู่มือ Python ฉบับเต็ม](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [วิธีเพิ่มเงาให้รูปทรง Word ด้วย Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [เพิ่มเงาให้รูปทรงใน Word ด้วย Python – คู่มือฉบับสมบูรณ์](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [สร้างเอกสาร Word ว่างและเพิ่มเงาให้รูปทรง – คู่มือ Python ฉบับเต็ม](/words/th/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [วิธีเพิ่มเงาให้รูปทรง Word ด้วย Python](/words/th/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [เพิ่มเงาให้รูปทรงใน Word ด้วย Python – คู่มือฉบับสมบูรณ์](/words/th/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

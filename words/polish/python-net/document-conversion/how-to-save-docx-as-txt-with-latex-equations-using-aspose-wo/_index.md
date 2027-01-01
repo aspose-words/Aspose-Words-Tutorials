@@ -246,5 +246,5 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertuj docx na txt z równaniami LaTeX – przewodnik Aspose.Words](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
-- [Jak konwertować równania w Wordzie do LaTeX – Zapisz jako TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Konwertuj docx na txt z równaniami LaTeX – przewodnik Aspose.Words](/words/pl/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
+- [Jak konwertować równania w Wordzie do LaTeX – Zapisz jako TXT](/words/pl/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

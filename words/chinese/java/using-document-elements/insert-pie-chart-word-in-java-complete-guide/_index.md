@@ -210,6 +210,6 @@ public class PieChartFormattingDemo {
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
-- [使用 Word Chart API](/words/english/net/programming-with-charts/)
-- [在 Word 中使用 Aspose.Words for .NET 插入气泡图](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [如何使用 Aspose.Words for Java 创建柱状图](/words/zh/java/document-conversion-and-export/using-charts/)
+- [使用 Word Chart API](/words/zh/net/programming-with-charts/)
+- [在 Word 中使用 Aspose.Words for .NET 插入气泡图](/words/zh/net/working-with-charts/insert-bubble-chart/)

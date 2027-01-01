@@ -211,4 +211,4 @@ Klasör yapısını özelleştirmek, resim sıkıştırması eklemek veya `Markd
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Word Resimlerini Kaydet – Aspose ile Word'u Markdown'a Dönüştür](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Word Resimlerini Kaydet – Aspose ile Word'u Markdown'a Dönüştür](/words/tr/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

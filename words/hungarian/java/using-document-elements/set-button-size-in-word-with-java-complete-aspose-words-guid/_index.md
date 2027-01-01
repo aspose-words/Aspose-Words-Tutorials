@@ -226,6 +226,6 @@ Ha bármilyen problémába ütközik, hagyjon megjegyzést alább. Boldog kódol
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [How to remove footers from Word documents using Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/hu/java/document-loading-and-saving/using-load-options/)
+- [How to remove footers from Word documents using Aspose.Words for Java](/words/hu/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java&#58; Comprehensive Guide to Word Document Processing](/words/hu/java/document-operations/aspose-words-java-master-word-processing/)

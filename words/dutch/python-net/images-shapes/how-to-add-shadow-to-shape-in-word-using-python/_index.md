@@ -148,6 +148,6 @@ Probeer vervolgens deze techniek te combineren met andere opmaakopties zoals **s
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Schaduw toevoegen aan vorm in Python met Aspose.Words – Volledige gids](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [Hoe een schaduweffect toepassen op een Word‑vorm met Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [Word‑document maken met Python – Schaduw aan vorm toevoegen gids](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [Schaduw toevoegen aan vorm in Python met Aspose.Words – Volledige gids](/words/nl/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [Hoe een schaduweffect toepassen op een Word‑vorm met Aspose.Words](/words/nl/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [Word‑document maken met Python – Schaduw aan vorm toevoegen gids](/words/nl/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

@@ -188,4 +188,4 @@ Bon codage, et que vos PDFs s’affichent toujours avec les polices que vous ave
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer PDF au format Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Enregistrer PDF au format Word (Docx)](/words/fr/net/basic-conversions/pdf-to-docx/)

@@ -234,6 +234,6 @@ Jangan ragu untuk bereksperimen dengan nilai `SdtType` yang berbeda, pemetaan XM
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Tambahkan Form Field Combo Box ke Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Tambahkan Form Field Check Box ke Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Tambahkan Form Field Combo Box ke Dokumen Word dengan Aspose.Words untuk .NET](/words/id/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Tambahkan Form Field Check Box ke Dokumen Word dengan Aspose.Words untuk .NET](/words/id/net/add-content-using-documentbuilder/insert-check-box/)
+- [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/id/net/add-content-using-document-builder/insert-paragraph/)

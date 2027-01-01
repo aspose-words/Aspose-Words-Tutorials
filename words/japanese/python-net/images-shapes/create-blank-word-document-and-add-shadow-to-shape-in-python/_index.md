@@ -194,6 +194,6 @@ Python で **空白のWord文書を作成** し、**図形に影を追加**、**
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [空白のWord文書を作成し、図形に影を追加する – 完全なPythonガイド](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [PythonでWord図形に影を追加する方法](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [PythonでWordの図形に影を追加 – 完全ガイド](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [空白のWord文書を作成し、図形に影を追加する – 完全なPythonガイド](/words/ja/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [PythonでWord図形に影を追加する方法](/words/ja/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [PythonでWordの図形に影を追加 – 完全ガイド](/words/ja/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

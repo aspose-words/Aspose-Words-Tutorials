@@ -175,6 +175,6 @@ doc.save("YOUR_DIRECTORY/accessible.pdf", pdf_opts)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโครงการของคุณเอง.
 
-- [เพิ่มประสิทธิภาพ PDF Bookmarks ด้วย Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [สร้าง PDF ที่เข้าถึงได้ – คู่มือขั้นตอนเต็มสำหรับ PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [สร้าง PDF ที่เข้าถึงได้จาก Word – คู่มือฉบับเต็ม](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [เพิ่มประสิทธิภาพ PDF Bookmarks ด้วย Aspose.Words for Python](/words/th/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [สร้าง PDF ที่เข้าถึงได้ – คู่มือขั้นตอนเต็มสำหรับ PDF/UA Compliance](/words/th/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [สร้าง PDF ที่เข้าถึงได้จาก Word – คู่มือฉบับเต็ม](/words/th/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

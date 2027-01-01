@@ -228,6 +228,6 @@ Sentiti libero di sperimentare con le dimensioni, i colori e il posizionamento p
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Create Rectangle Shape in Java Word Document – Full Step‑by‑Step Guide](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
-- [Create word document java – hide shape and set fill color](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/it/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Create Rectangle Shape in Java Word Document – Full Step‑by‑Step Guide](/words/it/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
+- [Create word document java – hide shape and set fill color](/words/it/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

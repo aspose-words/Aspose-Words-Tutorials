@@ -218,6 +218,6 @@ Boa codificação!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Rich Text Box Content Control](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Rich Text Box Content Control](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/pt/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/pt/net/programming-with-sdt/rich-text-box-content-control/)
+- [Rich Text Box Content Control](/words/pt/net/programming-with-sdt/rich-text-box-content-control/)

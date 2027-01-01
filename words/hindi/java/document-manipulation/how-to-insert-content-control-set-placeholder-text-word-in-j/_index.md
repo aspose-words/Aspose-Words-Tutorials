@@ -182,6 +182,6 @@ Word में *content control* को `StructuredDocumentTag` (SDT) द्व�
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [Add content control in Word document with Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Create blank Word document and insert a plain‑text control](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [How to Save DOCX File with Java – Insert Content Control Guide](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Add content control in Word document with Aspose.Words](/words/hi/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Create blank Word document and insert a plain‑text control](/words/hi/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [How to Save DOCX File with Java – Insert Content Control Guide](/words/hi/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

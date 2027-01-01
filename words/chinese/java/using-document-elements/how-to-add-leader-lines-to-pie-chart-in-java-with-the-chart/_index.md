@@ -200,6 +200,6 @@ public class AddLeaderLinesDemo {
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Aspose.Words for Java 创建柱状图](/words/english/java/document-conversion-and-export/using-charts/)
-- [向图表坐标轴添加日期时间值](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [使用 Aspose.Words for .NET 在 Word 中插入柱状图](/words/english/net/working-with-charts/insert-column-chart/)
+- [如何使用 Aspose.Words for Java 创建柱状图](/words/zh/java/document-conversion-and-export/using-charts/)
+- [向图表坐标轴添加日期时间值](/words/zh/net/programming-with-charts/date-time-values-to-axis/)
+- [使用 Aspose.Words for .NET 在 Word 中插入柱状图](/words/zh/net/working-with-charts/insert-column-chart/)

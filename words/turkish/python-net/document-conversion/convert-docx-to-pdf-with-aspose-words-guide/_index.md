@@ -213,6 +213,6 @@ Paylaşmak istediğiniz bir püf noktası var mı—belki render edilemeyen zor 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java için Aspose.Words kullanarak Word'i PDF'e Dönüştürme](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Java'da DOCX'i PDF'e Dönüştür](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Java için Aspose.Words ile Word'i PDF'e Dönüştür](/words/english/java/document-converting/exporting-documents-to-pdf/)
+- [Java için Aspose.Words kullanarak Word'i PDF'e Dönüştürme](/words/tr/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Java'da DOCX'i PDF'e Dönüştür](/words/tr/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Java için Aspose.Words ile Word'i PDF'e Dönüştür](/words/tr/java/document-converting/exporting-documents-to-pdf/)

@@ -227,6 +227,6 @@ Od tady můžete zkoumat další témata, jako je stylování výstupu, vkládá
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Mistrovství možností načítání Markdown s Aspose.Words pro Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [převod markdown do docx s Aspose.Words pro Java – krok za krokem](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
-- [Mistrovství možností načítání Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Mistrovství možností načítání Markdown s Aspose.Words pro Java](/words/cs/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [převod markdown do docx s Aspose.Words pro Java – krok za krokem](/words/cs/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
+- [Mistrovství možností načítání Markdown Aspose Words Java](/words/cs/java/document-operations/master-markdown-load-options-aspose-words-java/)

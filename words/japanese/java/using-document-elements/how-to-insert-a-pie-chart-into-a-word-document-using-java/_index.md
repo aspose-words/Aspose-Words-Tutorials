@@ -247,6 +247,6 @@ public class PieChartExample {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for Java を使用して縦棒グラフを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word 文書でチャート軸を非表示にする方法](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Aspose.Words for .NET を使用して Word に折れ線グラフを作成する方法](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [Aspose.Words for Java を使用して縦棒グラフを作成する方法](/words/ja/java/document-conversion-and-export/using-charts/)
+- [Word 文書でチャート軸を非表示にする方法](/words/ja/net/programming-with-charts/hide-chart-axis/)
+- [Aspose.Words for .NET を使用して Word に折れ線グラフを作成する方法](/words/ja/net/working-with-charts/create-chart-using-shape/)

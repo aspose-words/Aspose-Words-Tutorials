@@ -227,6 +227,6 @@ Execute o programa com `dotnet run`. Após a execução, abra `output.docx` para
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar documento Word programaticamente – adicionar controle de conteúdo e espaço reservado](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Criar documento Word programaticamente – adicionar controle de conteúdo e espaço reservado](/words/pt/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Definir Texto de Espaço Reservado no Aspose.Words – Guia Completo em C#](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [Criar novo documento Word e inserir controle de conteúdo em C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Criar novo documento Word e inserir controle de conteúdo em C#](/words/pt/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

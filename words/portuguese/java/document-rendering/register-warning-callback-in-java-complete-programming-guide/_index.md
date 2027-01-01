@@ -225,5 +225,5 @@ Boa codificação, e que seus PDFs sempre renderizem exatamente como pretendido!
 
 ## Tutoriais Relacionados
 
-- [Capturar Avisos de Substituição de Fonte em Java com Aspose.Words – Guia Completo](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Callback de Aviso em Documento Word](/words/english/net/programming-with-loadoptions/warning-callback/)
+- [Capturar Avisos de Substituição de Fonte em Java com Aspose.Words – Guia Completo](/words/pt/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Callback de Aviso em Documento Word](/words/pt/net/programming-with-loadoptions/warning-callback/)

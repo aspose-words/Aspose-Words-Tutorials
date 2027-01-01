@@ -202,6 +202,6 @@ Haben Sie Fragen zur Handhabung von Tabellen, Fußnoten oder benutzerdefinierten
 
 ## Verwandte Tutorials
 
-- [Wie man Markdown mit Aspose.Words für Java exportiert](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Wie man LaTeX aus Word exportiert: DOCX in Markdown konvertieren & als PDF speichern](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [docx in markdown konvertieren – Mathe‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Wie man Markdown mit Aspose.Words für Java exportiert](/words/de/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Wie man LaTeX aus Word exportiert: DOCX in Markdown konvertieren & als PDF speichern](/words/de/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [docx in markdown konvertieren – Mathe‑Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/de/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

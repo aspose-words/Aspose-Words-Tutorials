@@ -221,5 +221,5 @@ namespace WordButtonDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [إنشاء مجموعة أشكال في مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-shapes/add-group-shape/)
+- [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/add-content-using-document-builder/insert-paragraph/)

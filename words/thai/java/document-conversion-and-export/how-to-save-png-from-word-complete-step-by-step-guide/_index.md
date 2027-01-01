@@ -215,6 +215,6 @@ PNG รองรับช่อง alpha อยู่แล้ว ดังน�
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [How to Set DPI When Converting Word to PNG – Complete C# Guide](/words/english/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/th/java/document-converting/converting-documents-images/)
+- [How to Set DPI When Converting Word to PNG – Complete C# Guide](/words/th/net/programming-with-imagesaveoptions/how-to-set-dpi-when-converting-word-to-png-complete-c-guide/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/th/java/document-converting/using-document-converting/)

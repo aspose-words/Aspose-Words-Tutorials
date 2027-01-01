@@ -289,5 +289,5 @@ namespace AccessiblePdfDemo
 
 ## आगे आप क्या सीखें?
 
-- [Word से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [एक्सेसिबल PDF बनाएं – PDF/UA अनुपालन के लिए चरण‑दर‑चरण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Word से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [एक्सेसिबल PDF बनाएं – PDF/UA अनुपालन के लिए चरण‑दर‑चरण गाइड](/words/hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

@@ -220,6 +220,6 @@ Ce **tutoriel Aspose.Words ActiveX** montre comment ajouter programmétiquement 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Utilisation des objets OLE et des contrôles ActiveX dans Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Convertir Word en RTF avec le tutoriel Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
+- [Utilisation des objets OLE et des contrôles ActiveX dans Aspose.Words for Java](/words/fr/java/using-document-elements/using-ole-objects-and-activex/)
+- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words for Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Convertir Word en RTF avec le tutoriel Aspose.Words for Java](/words/fr/java/document-loading-and-saving/saving-documents-as-rtf-format/)

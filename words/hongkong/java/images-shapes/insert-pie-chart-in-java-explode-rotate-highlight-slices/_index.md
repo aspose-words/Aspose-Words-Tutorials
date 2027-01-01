@@ -212,6 +212,6 @@ public class PieChartDemo {
 
 以下教學涵蓋與本指南緊密相關的主題，進一步擴充你在本篇示範中學到的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 Aspose.Words for Java 建立柱狀圖](/words/english/java/document-conversion-and-export/using-charts/)
-- [插入散點圖](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [插入區域圖](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [如何使用 Aspose.Words for Java 建立柱狀圖](/words/zh-hant/java/document-conversion-and-export/using-charts/)
+- [插入散點圖](/words/zh-hant/net/programming-with-charts/insert-scatter-chart/)
+- [插入區域圖](/words/zh-hant/net/programming-with-charts/insert-area-chart/)

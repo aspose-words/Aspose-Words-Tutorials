@@ -202,6 +202,6 @@ Chúc bạn lập trình vui vẻ, và tận hưởng khả năng chuyển đổ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã đầy đủ, kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu docx thành pdf với Aspose.Words – Hướng dẫn Java đầy đủ](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [Lưu docx thành pdf với Aspose.Words – Hướng dẫn C# đầy đủ](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Cách lưu tài liệu thành pdf với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Lưu docx thành pdf với Aspose.Words – Hướng dẫn Java đầy đủ](/words/vi/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Lưu docx thành pdf với Aspose.Words – Hướng dẫn C# đầy đủ](/words/vi/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Cách lưu tài liệu thành pdf với Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/saving-documents-as-pdf/)

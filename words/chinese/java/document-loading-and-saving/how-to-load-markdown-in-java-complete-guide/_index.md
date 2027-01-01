@@ -285,6 +285,6 @@ Text : Item 2
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [掌握 Aspose.Words for Java 的 Markdown 加载选项](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [掌握 Aspose Words Java 的 Markdown 加载选项](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [掌握 Aspose Words Java 的 Markdown 加载选项](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [掌握 Aspose.Words for Java 的 Markdown 加载选项](/words/zh/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [掌握 Aspose Words Java 的 Markdown 加载选项](/words/zh/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [掌握 Aspose Words Java 的 Markdown 加载选项](/words/zh/java/document-operations/master-markdown-load-options-aspose-words-java/)

@@ -185,6 +185,6 @@ This tutorial walked you through creating a **blank Word document**, inserting a
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [C#에서 새 Word 문서를 만들고 콘텐츠 컨트롤 삽입하기](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [프로그래밍으로 Word 문서 만들기 – 콘텐츠 컨트롤 및 플레이스홀더 추가](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [Aspose를 사용해 콘텐츠 컨트롤 추가 및 Word 문서 만들기 – 완전 가이드](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [C#에서 새 Word 문서를 만들고 콘텐츠 컨트롤 삽입하기](/words/ko/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [프로그래밍으로 Word 문서 만들기 – 콘텐츠 컨트롤 및 플레이스홀더 추가](/words/ko/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Aspose를 사용해 콘텐츠 컨트롤 추가 및 Word 문서 만들기 – 완전 가이드](/words/ko/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

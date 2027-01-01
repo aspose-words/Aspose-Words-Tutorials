@@ -270,6 +270,6 @@ Bon codage, et profitez de la création de PDF que tout le monde peut lire !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Optimiser les signets PDF avec Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Manipulation avancée de PDF avec Aspose.Words for Python : Guide complet](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Manipulation PDF Aspose Words Python](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimiser les signets PDF avec Aspose.Words for Python](/words/fr/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Manipulation avancée de PDF avec Aspose.Words for Python : Guide complet](/words/fr/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Manipulation PDF Aspose Words Python](/words/fr/python-net/document-operations/aspose-words-python-pdf-manipulation/)

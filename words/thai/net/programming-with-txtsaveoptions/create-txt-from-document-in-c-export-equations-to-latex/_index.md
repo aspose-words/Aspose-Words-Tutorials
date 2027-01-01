@@ -255,6 +255,6 @@ Found 3 equation(s).
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [บันทึกเอกสารเป็น Txt – ส่งออก Word Math เป็น LaTeX ใน C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [บันทึก docx เป็น txt – ส่งออก Word Math เป็น LaTeX ด้วย C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [บันทึกเอกสารเป็น TXT – คู่มือ C# ครบวงจรเพื่อแปลง DOCX เป็น Plain Text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [บันทึกเอกสารเป็น Txt – ส่งออก Word Math เป็น LaTeX ใน C#](/words/th/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [บันทึก docx เป็น txt – ส่งออก Word Math เป็น LaTeX ด้วย C#](/words/th/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [บันทึกเอกสารเป็น TXT – คู่มือ C# ครบวงจรเพื่อแปลง DOCX เป็น Plain Text](/words/th/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

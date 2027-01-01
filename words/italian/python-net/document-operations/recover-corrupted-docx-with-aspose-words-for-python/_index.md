@@ -217,6 +217,6 @@ if __name__ == "__main__":
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Recuperare DOCX Corrotti – Guida Completa con Aspose.Words per Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [Recuperare DOCX Corrotti – Guida Completa per Abilitare la Modalità di Recupero & Ottenere la Pagina](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Recuperare DOCX Corrotti e Convertire in PDF con Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Recuperare DOCX Corrotti – Guida Completa con Aspose.Words per Python](/words/it/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Recuperare DOCX Corrotti – Guida Completa per Abilitare la Modalità di Recupero & Ottenere la Pagina](/words/it/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Recuperare DOCX Corrotti e Convertire in PDF con Aspose.Words (Python)](/words/it/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

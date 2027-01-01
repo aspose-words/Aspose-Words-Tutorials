@@ -320,6 +320,6 @@ Sie sollten eine Konsolenausgabe erhalten, die der zuvor gezeigten Beispielausga
 
 ## Verwandte Tutorials
 
-- [Wie man Richtung festlegt und Textdateien mit Aspose.Words for Java lädt](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [Wie man RTF‑Dokumente mit UTF‑8‑Kodierung in Java mittels Aspose.Words lädt](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java : Umfassender Leitfaden zur Word‑Dokumentenverarbeitung](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Wie man Richtung festlegt und Textdateien mit Aspose.Words for Java lädt](/words/de/java/document-loading-and-saving/loading-text-files/)
+- [Wie man RTF‑Dokumente mit UTF‑8‑Kodierung in Java mittels Aspose.Words lädt](/words/de/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java : Umfassender Leitfaden zur Word‑Dokumentenverarbeitung](/words/de/java/document-operations/aspose-words-java-master-word-processing/)

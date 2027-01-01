@@ -202,6 +202,6 @@ Jika Anda mengalami kendala, tinggalkan komentar di bawah. Selamat coding, dan n
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/english/java/document-converting/using-document-converting/)
-- [simpan docx sebagai pdf dengan Aspose.Words – Panduan C# Lengkap](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Cara Mengekspor LaTeX dari Word: Convert DOCX ke Markdown & Simpan sebagai PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words untuk Java](/words/id/java/document-converting/using-document-converting/)
+- [simpan docx sebagai pdf dengan Aspose.Words – Panduan C# Lengkap](/words/id/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Cara Mengekspor LaTeX dari Word: Convert DOCX ke Markdown & Simpan sebagai PDF](/words/id/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

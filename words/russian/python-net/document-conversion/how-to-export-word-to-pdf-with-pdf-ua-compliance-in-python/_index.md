@@ -152,5 +152,5 @@ print("Is PDF/UA compliant?", pdf_doc.is_compliant(ap.pdf.PdfCompliance.PDF_UA_1
 
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Create Accessible PDF from Word with Python – Step‑by‑Step Guide](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [Create PDF from Word – Complete Python Guide with Aspose.Words](/words/ru/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Create Accessible PDF from Word with Python – Step‑by‑Step Guide](/words/ru/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

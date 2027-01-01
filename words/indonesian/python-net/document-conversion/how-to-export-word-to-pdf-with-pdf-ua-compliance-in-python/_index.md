@@ -148,5 +148,5 @@ Silakan bereksperimen dengan berbagai opsi penyimpanan—seperti menyematkan fon
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat PDF dari Word – Panduan Python Lengkap dengan Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Buat PDF yang Dapat Diakses dari Word dengan Python – Panduan Langkah‑per‑Langkah](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [Buat PDF dari Word – Panduan Python Lengkap dengan Aspose.Words](/words/id/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Buat PDF yang Dapat Diakses dari Word dengan Python – Panduan Langkah‑per‑Langkah](/words/id/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

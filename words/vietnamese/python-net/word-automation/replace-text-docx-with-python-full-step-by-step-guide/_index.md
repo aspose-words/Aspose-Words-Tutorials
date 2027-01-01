@@ -225,6 +225,6 @@ Chúc lập trình vui vẻ, và hy vọng các nhiệm vụ **replace text docx
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tài liệu Word - Tìm và Thay thế Văn bản](/words/english/net/find-and-replace-text/)
-- [Tìm và Thay thế Văn bản Đơn giản trong Word](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [Tối ưu tài liệu Word bằng Aspose.Words cho Python: Hướng dẫn đầy đủ về Cài đặt Tương thích](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [Tài liệu Word - Tìm và Thay thế Văn bản](/words/vi/net/find-and-replace-text/)
+- [Tìm và Thay thế Văn bản Đơn giản trong Word](/words/vi/net/find-and-replace-text/simple-find-replace/)
+- [Tối ưu tài liệu Word bằng Aspose.Words cho Python: Hướng dẫn đầy đủ về Cài đặt Tương thích](/words/vi/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

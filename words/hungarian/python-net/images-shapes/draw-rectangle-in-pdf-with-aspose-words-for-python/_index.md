@@ -198,6 +198,6 @@ Nyugodtan kísérletezz a paraméterekkel, hogy megfeleljenek a márkád vagy a 
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF könyvjelzők optimalizálása Aspose.Words for Python használatával](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [PDF betöltés optimalizálása Pythonban Aspose Words Képek kihagyásával](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-- [Aspose Words Python PDF manipuláció](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [PDF könyvjelzők optimalizálása Aspose.Words for Python használatával](/words/hu/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [PDF betöltés optimalizálása Pythonban Aspose Words Képek kihagyásával](/words/hu/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Aspose Words Python PDF manipuláció](/words/hu/python-net/document-operations/aspose-words-python-pdf-manipulation/)

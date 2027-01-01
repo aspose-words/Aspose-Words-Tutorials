@@ -204,5 +204,5 @@ Boldog kódolást, és nyugodtan írj kommentet, ha elakadsz!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy további API‑funkciókat saját projektjeidben is felfedezhess és alternatív megvalósítási módokat próbálhass ki.
 
-- [Hogyan mentsünk Markdown‑ot Word‑ből – Teljes Python útmutató](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Hogyan adjunk árnyékot C#‑ban – Teljes programozási útmutató](/words/english/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)
+- [Hogyan mentsünk Markdown‑ot Word‑ből – Teljes Python útmutató](/words/hu/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Hogyan adjunk árnyékot C#‑ban – Teljes programozási útmutató](/words/hu/python-net/images-shapes/how-to-add-shadow-in-c-complete-programming-guide/)

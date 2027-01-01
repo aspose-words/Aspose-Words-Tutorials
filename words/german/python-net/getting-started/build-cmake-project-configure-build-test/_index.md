@@ -153,4 +153,4 @@ Viel Spaß beim Bauen, und möge Ihr CMake‑Build immer reproduzierbar sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man die Aspose.Words‑Version in Python und .NET anzeigt : Eine Schritt‑für‑Schritt‑Anleitung](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
+- [Wie man die Aspose.Words‑Version in Python und .NET anzeigt : Eine Schritt‑für‑Schritt‑Anleitung](/words/de/python-net/document-properties-metadata/display-aspose-words-version-python-net/)

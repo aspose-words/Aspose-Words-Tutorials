@@ -244,5 +244,5 @@ Nyugodtan kísérletezzen különböző helyreállítási módokkal, naplózzon 
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Sérült DOCX helyreállítása – Word-dokumentum megnyitása és betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Word-dokumentumok mentése PostScript formátumban Pythonban az Aspose.Words segítségével: Átfogó útmutató](/words/english/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)
+- [Sérült DOCX helyreállítása – Word-dokumentum megnyitása és betöltése](/words/hu/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word-dokumentumok mentése PostScript formátumban Pythonban az Aspose.Words segítségével: Átfogó útmutató](/words/hu/python-net/document-operations/save-docs-as-postscript-using-aspose-words-python/)

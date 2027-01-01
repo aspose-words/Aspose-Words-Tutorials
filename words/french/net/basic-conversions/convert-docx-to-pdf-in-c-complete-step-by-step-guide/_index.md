@@ -269,4 +269,4 @@ Vous avez un scénario qui n’est pas couvert ici ? Laissez un commentaire, e
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Convertir un fichier Word en PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Convertir un fichier Word en PDF](/words/fr/net/basic-conversions/docx-to-pdf/)

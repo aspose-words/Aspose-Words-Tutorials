@@ -272,5 +272,5 @@ Tem alguma variação que gostaria de compartilhar? Talvez você já tenha integ
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Capturar Avisos de Substituição de Fonte em Java com Aspose.Words – Guia Completo](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Usando Opções e Configurações de Documento no Aspose.Words para Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Capturar Avisos de Substituição de Fonte em Java com Aspose.Words – Guia Completo](/words/pt/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Usando Opções e Configurações de Documento no Aspose.Words para Java](/words/pt/java/document-manipulation/using-document-options-and-settings/)

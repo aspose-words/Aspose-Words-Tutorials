@@ -176,6 +176,6 @@ Vad blir nästa? Prova att byta återhämtningsläget till `RECOVER_WITHOUT_WARN
 
 ## Relaterade handledningar
 
-- [Aspose.Words Java&#58; Omfattande guide till Word-dokumenthantering](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Så konverterar du Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-- [Så jämför du två Word-filer med Aspose.Words för Java](/words/english/java/document-manipulation/comparing-documents/)
+- [Aspose.Words Java&#58; Omfattande guide till Word-dokumenthantering](/words/sv/java/document-operations/aspose-words-java-master-word-processing/)
+- [Så konverterar du Word till PDF med Aspose.Words för Java](/words/sv/java/document-converting/using-document-converting/)
+- [Så jämför du två Word-filer med Aspose.Words för Java](/words/sv/java/document-manipulation/comparing-documents/)

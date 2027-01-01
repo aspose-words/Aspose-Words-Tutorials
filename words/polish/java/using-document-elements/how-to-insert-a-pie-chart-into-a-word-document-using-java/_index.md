@@ -251,6 +251,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Ukryj oś wykresu w dokumencie Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Utwórz wykres liniowy w Word przy użyciu Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [Jak utworzyć wykres słupkowy przy użyciu Aspose.Words for Java](/words/pl/java/document-conversion-and-export/using-charts/)
+- [Ukryj oś wykresu w dokumencie Word](/words/pl/net/programming-with-charts/hide-chart-axis/)
+- [Utwórz wykres liniowy w Word przy użyciu Aspose.Words for .NET](/words/pl/net/working-with-charts/create-chart-using-shape/)

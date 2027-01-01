@@ -215,6 +215,6 @@ Készen állsz a Word dokumentumok automatizálására? Próbáld meg kibővíte
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-- [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/insert-shape/)
-- [Téglalap alakzat létrehozása Word-ben az Aspose.Words segítségével – lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/add-group-shape/)
+- [Alakzatok beszúrása Word dokumentumokba az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/insert-shape/)
+- [Téglalap alakzat létrehozása Word-ben az Aspose.Words segítségével – lépésről‑lépésre útmutató](/words/hu/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

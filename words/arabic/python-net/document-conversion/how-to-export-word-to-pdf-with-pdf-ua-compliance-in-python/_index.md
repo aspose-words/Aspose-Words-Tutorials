@@ -149,5 +149,5 @@ print("Is PDF/UA compliant?", pdf_doc.is_compliant(ap.pdf.PdfCompliance.PDF_UA_1
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء PDF من Word – دليل Python كامل مع Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [إنشاء PDF قابل للوصول من Word باستخدام Python – دليل خطوة بخطوة](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [إنشاء PDF من Word – دليل Python كامل مع Aspose.Words](/words/ar/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [إنشاء PDF قابل للوصول من Word باستخدام Python – دليل خطوة بخطوة](/words/ar/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

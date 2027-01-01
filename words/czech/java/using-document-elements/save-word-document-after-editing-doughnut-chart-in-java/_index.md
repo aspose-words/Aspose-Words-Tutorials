@@ -177,6 +177,6 @@ Když otevřete `output.docx`:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit sloupcový graf pomocí Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Jak uložit dokument jako PDF pomocí Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Uložit Word s heslem pomocí Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [Jak vytvořit sloupcový graf pomocí Aspose.Words for Java](/words/cs/java/document-conversion-and-export/using-charts/)
+- [Jak uložit dokument jako PDF pomocí Aspose.Words for Java](/words/cs/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Uložit Word s heslem pomocí Aspose.Words for Java](/words/cs/java/document-loading-and-saving/advance-saving-options/)

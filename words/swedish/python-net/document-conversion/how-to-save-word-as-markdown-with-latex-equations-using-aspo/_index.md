@@ -241,6 +241,6 @@ Känn dig fri att experimentera med de valfria inställningarna, integrera typsn
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara Word som Markdown – Komplett guide för att konvertera DOCX till Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [Spara Word som Markdown – Exportera matematik till LaTeX med Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [Spara docx som Markdown – Exportera Word‑matematik till LaTeX med Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [Spara Word som Markdown – Komplett guide för att konvertera DOCX till Markdown](/words/sv/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [Spara Word som Markdown – Exportera matematik till LaTeX med Java](/words/sv/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [Spara docx som Markdown – Exportera Word‑matematik till LaTeX med Aspose.Words](/words/sv/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

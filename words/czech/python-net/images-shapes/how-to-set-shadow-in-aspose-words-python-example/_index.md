@@ -254,5 +254,5 @@ We’ve covered **
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak implementovat komentáře a odpovědi v dokumentech Word pomocí Aspose.Words pro Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
-- [Jak spravovat proměnné dokumentu s Aspose.Words v Pythonu: Kompletní průvodce](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Jak implementovat komentáře a odpovědi v dokumentech Word pomocí Aspose.Words pro Python](/words/cs/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Jak spravovat proměnné dokumentu s Aspose.Words v Pythonu: Kompletní průvodce](/words/cs/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

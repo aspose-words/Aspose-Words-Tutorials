@@ -212,5 +212,5 @@ A partir daqui você pode explorar a adição de outros tipos de controle, conec
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como adicionar botão ActiveX em um documento Word com Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Criar documento Word com botão ActiveX – Guia C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Como adicionar botão ActiveX em um documento Word com Aspose.Words](/words/pt/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [Criar documento Word com botão ActiveX – Guia C#](/words/pt/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

@@ -234,6 +234,6 @@ Heb je een lastig bestand dat nog steeds niet opent? Laat een reactie achter, de
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Corrupt DOCX herstellen – Openen & Laden van Word‑document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Corrupt DOCX herstellen & Word naar Markdown converteren](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [DOCX naar Fixed‑Form XAML converteren in Python met Aspose.Words: Een uitgebreide gids](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Corrupt DOCX herstellen – Openen & Laden van Word‑document](/words/nl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Corrupt DOCX herstellen & Word naar Markdown converteren](/words/nl/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [DOCX naar Fixed‑Form XAML converteren in Python met Aspose.Words: Een uitgebreide gids](/words/nl/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)

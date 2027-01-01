@@ -251,6 +251,6 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 C# 中使用 Aspose.Words 保存带 SDT 的 Word 文档](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [在 Word 文档中使用 Aspose.Words for .NET 插入动态页眉日期](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [使用 Aspose.Words for .NET 在 Word 文档中添加文字水印](/words/english/net/working-with-watermark/add-text-watermark/)
+- [如何在 C# 中使用 Aspose.Words 保存带 SDT 的 Word 文档](/words/zh/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [在 Word 文档中使用 Aspose.Words for .NET 插入动态页眉日期](/words/zh/net/working-with-headers-and-footers/insert-header-date/)
+- [使用 Aspose.Words for .NET 在 Word 文档中添加文字水印](/words/zh/net/working-with-watermark/add-text-watermark/)

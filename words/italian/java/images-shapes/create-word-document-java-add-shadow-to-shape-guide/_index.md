@@ -189,6 +189,6 @@ Se hai domande sulla licenza, consigli sulle prestazioni per documenti di grandi
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java&#58; Guida completa all'elaborazione di documenti Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Traccia le modifiche nei documenti Word usando Aspose.Words Java: Guida completa alle revisioni dei documenti](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Crea documento Word Java – Aggiungi forma rettangolare con effetto ombra](/words/it/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java&#58; Guida completa all'elaborazione di documenti Word](/words/it/java/document-operations/aspose-words-java-master-word-processing/)
+- [Traccia le modifiche nei documenti Word usando Aspose.Words Java: Guida completa alle revisioni dei documenti](/words/it/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

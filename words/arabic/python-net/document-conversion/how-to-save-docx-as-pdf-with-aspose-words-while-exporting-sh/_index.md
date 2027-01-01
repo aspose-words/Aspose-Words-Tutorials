@@ -191,6 +191,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ docx كـ pdf باستخدام Aspose.Words في Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [حفظ Word كـ PDF في C# – دليل كامل لتحويل DOCX إلى PDF مع تصدير الأشكال](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [حفظ docx كـ pdf واكتشاف الخطوط المفقودة باستخدام Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [كيفية حفظ docx كـ pdf باستخدام Aspose.Words في Python](/words/ar/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [حفظ Word كـ PDF في C# – دليل كامل لتحويل DOCX إلى PDF مع تصدير الأشكال](/words/ar/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [حفظ docx كـ pdf واكتشاف الخطوط المفقودة باستخدام Aspose.Words](/words/ar/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

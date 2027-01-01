@@ -300,6 +300,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法をベースにした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを探求するのに役立ちます。
 
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/ja/net/add-content-using-document-builder/insert-inline-image/)
+- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/ja/net/working-with-headers-and-footers/insert-header-date/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/ja/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

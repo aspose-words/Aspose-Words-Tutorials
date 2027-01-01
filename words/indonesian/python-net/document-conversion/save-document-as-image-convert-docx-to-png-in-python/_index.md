@@ -201,6 +201,6 @@ Eksperimen dengan nilai `layout` dan `resolution` yang berbeda untuk menemukan k
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Optimalkan Penanganan Gambar RTF di Python menggunakan Aspose.Words API: Simpan sebagai WMF dan Pastikan Kompatibilitas](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
-- [Konversi DOCX ke XAML Bentuk Tetap di Python Menggunakan Aspose.Words: Panduan Komprehensif](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Sisipkan Gambar Inline dalam Dokumen Word menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Optimalkan Penanganan Gambar RTF di Python menggunakan Aspose.Words API: Simpan sebagai WMF dan Pastikan Kompatibilitas](/words/id/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
+- [Konversi DOCX ke XAML Bentuk Tetap di Python Menggunakan Aspose.Words: Panduan Komprehensif](/words/id/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Sisipkan Gambar Inline dalam Dokumen Word menggunakan Aspose.Words](/words/id/net/add-content-using-document-builder/insert-inline-image/)

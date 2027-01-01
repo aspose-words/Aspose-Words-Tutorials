@@ -243,6 +243,6 @@ Farklı koordinatlar, boyutlar ve kontrol tipleriyle deneyler yaparak belge düz
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Words for Java'da OLE Nesneleri ve ActiveX Kontrollerinin Kullanımı](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Aspose.Words for Java'da DocumentBuilder ile form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words ile Word'de dikdörtgen şekil oluşturma – Adım Adım Kılavuz](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Aspose.Words for Java'da OLE Nesneleri ve ActiveX Kontrollerinin Kullanımı](/words/tr/java/using-document-elements/using-ole-objects-and-activex/)
+- [Aspose.Words for Java'da DocumentBuilder ile form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words ile Word'de dikdörtgen şekil oluşturma – Adım Adım Kılavuz](/words/tr/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

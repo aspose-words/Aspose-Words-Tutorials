@@ -252,5 +252,5 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un fichier texte brut avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Comment créer un fichier texte brut avec Aspose.Words pour Java](/words/fr/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/fr/java/document-converting/converting-documents-images/)

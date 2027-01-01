@@ -241,5 +241,5 @@ We hebben behandeld **
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe opmerkingen en antwoorden te implementeren in Word‑documenten met Aspose.Words voor Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
-- [Hoe documentvariabelen te beheren met Aspose.Words in Python: Een complete gids](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Hoe opmerkingen en antwoorden te implementeren in Word‑documenten met Aspose.Words voor Python](/words/nl/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Hoe documentvariabelen te beheren met Aspose.Words in Python: Een complete gids](/words/nl/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

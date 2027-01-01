@@ -218,6 +218,6 @@ Ready to go further? Explore these related topics:
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/)
-- [Wstaw obraz inline w dokumencie Word przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Dodaj zawartość przy użyciu Document Builder w Aspose.Words dla .NET](/words/pl/net/add-content-using-document-builder/)
+- [Wstaw obraz inline w dokumencie Word przy użyciu Aspose.Words](/words/pl/net/add-content-using-document-builder/insert-inline-image/)
+- [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/pl/net/add-content-using-document-builder/build-table/)

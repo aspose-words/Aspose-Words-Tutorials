@@ -243,6 +243,6 @@ Ezután fedezd fel a kapcsolódó témákat, például **sign PDF with a PFX cer
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum aláírása](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Dokumentum aláírása](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Dokumentum aláírása](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Word dokumentum aláírása](/words/hu/net/programming-with-digital-signatures/sign-document/)
+- [Dokumentum aláírása](/words/hu/net/programming-with-digital-signatures/sign-document/)
+- [Dokumentum aláírása](/words/hu/net/programming-with-digital-signatures/sign-document/)

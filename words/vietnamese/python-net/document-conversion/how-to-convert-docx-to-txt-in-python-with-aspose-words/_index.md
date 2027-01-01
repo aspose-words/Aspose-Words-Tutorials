@@ -177,5 +177,5 @@ Bằng cách nắm vững các bước trên, bạn có thể **export word docu
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi docx sang txt – Hướng dẫn đầy đủ để lưu Word dưới dạng Plain Text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Hướng dẫn Word sang PDF: Chuyển đổi DOCX sang PDF với Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Chuyển đổi docx sang txt – Hướng dẫn đầy đủ để lưu Word dưới dạng Plain Text](/words/vi/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Hướng dẫn Word sang PDF: Chuyển đổi DOCX sang PDF với Aspose.Words](/words/vi/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

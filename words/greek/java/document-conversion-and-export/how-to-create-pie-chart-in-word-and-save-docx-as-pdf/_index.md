@@ -190,6 +190,6 @@ private static Chart createPieChart(Document doc, Map<String, Double> data, Stri
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [How to save word as pdf and create accessible PDF in Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [How to create chart in Word with Java and Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [How to insert a pie chart into a Word document using Java](/words/el/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [How to save word as pdf and create accessible PDF in Java](/words/el/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [How to create chart in Word with Java and Aspose.Words](/words/el/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

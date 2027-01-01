@@ -209,6 +209,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word 文書のデジタル署名を検出](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Word 文書の署名へのアクセスと検証](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Word 文書の既存署名行に署名](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Word 文書のデジタル署名を検出](/words/ja/net/programming-with-fileformat/detect-document-signatures/)
+- [Word 文書の署名へのアクセスと検証](/words/ja/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Word 文書の既存署名行に署名](/words/ja/net/programming-with-digital-signatures/signing-existing-signature-line/)

@@ -270,6 +270,6 @@ Ahora sabe cómo **reemplazar marcadores de posición en archivos docx** y **lle
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Insertar imagen en línea en documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Insertar fecha de encabezado dinámica en documento Word usando Aspose.Words para .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Crear documento Word en blanco con Aspose.Words – Guía paso a paso](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Insertar imagen en línea en documento Word usando Aspose.Words](/words/es/net/add-content-using-document-builder/insert-inline-image/)
+- [Insertar fecha de encabezado dinámica en documento Word usando Aspose.Words para .NET](/words/es/net/working-with-headers-and-footers/insert-header-date/)
+- [Crear documento Word en blanco con Aspose.Words – Guía paso a paso](/words/es/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

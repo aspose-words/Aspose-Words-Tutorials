@@ -199,6 +199,6 @@ Bạn có thể tự do điều chỉnh kích thước, màu sắc, hoặc ngu�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Chèn biểu đồ khu vực trong tài liệu Word \| Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Chèn biểu đồ bong bóng trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Chèn biểu đồ cột trong Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-column-chart/)
+- [Chèn biểu đồ khu vực trong tài liệu Word \| Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-area-chart/)
+- [Chèn biểu đồ bong bóng trong Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-bubble-chart/)

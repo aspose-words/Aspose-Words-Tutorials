@@ -202,5 +202,5 @@ A continuación, explora temas relacionados como **preservar el formato de markd
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Domina las opciones de carga de Markdown con Aspose.Words para Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Domina las opciones de carga de Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Domina las opciones de carga de Markdown con Aspose.Words para Java](/words/es/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Domina las opciones de carga de Markdown Aspose Words Java](/words/es/java/document-operations/master-markdown-load-options-aspose-words-java/)

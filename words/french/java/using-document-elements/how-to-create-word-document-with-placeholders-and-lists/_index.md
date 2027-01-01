@@ -221,6 +221,6 @@ N’hésitez pas à expérimenter avec différents types de contrôles, options 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un document Word avec Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Créer un document Word avec en-tête et pied de page en utilisant Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Créer un tableau stylisé dans un document Word en utilisant Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Créer un document Word avec Aspose.Words for .NET](/words/fr/net/add-content-using-document-builder/insert-paragraph/)
+- [Créer un document Word avec en-tête et pied de page en utilisant Aspose.Words](/words/fr/net/header-footer-formatting/create-header-footer/)
+- [Créer un tableau stylisé dans un document Word en utilisant Aspose.Words for .NET](/words/fr/net/working-with-table-styles-and-formatting/create-table-style/)

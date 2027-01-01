@@ -239,6 +239,6 @@ if __name__ == "__main__":
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή DOCX σε Fixed-Form XAML σε Python χρησιμοποιώντας Aspose.Words: Ολοκληρωμένος Οδηγός](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Δημιουργία PDF από Word – Πλήρης Python‑οδηγός με Aspose.Words](/words/swedish/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Οδηγός Word σε PDF: Μετατροπή DOCX σε PDF με Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Μετατροπή DOCX σε Fixed-Form XAML σε Python χρησιμοποιώντας Aspose.Words: Ολοκληρωμένος Οδηγός](/words/el/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Δημιουργία PDF από Word – Πλήρης Python‑οδηγός με Aspose.Words](/words/el/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Οδηγός Word σε PDF: Μετατροπή DOCX σε PDF με Aspose.Words](/words/el/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)

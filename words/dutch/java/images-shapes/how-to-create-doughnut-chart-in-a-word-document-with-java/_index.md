@@ -204,6 +204,6 @@ Voel je vrij om te experimenteren met kleuren, segment‑explosies en legendes o
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een kolomgrafiek met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Kolomgrafiek invoegen in een Word‑document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Spreidingsgrafiek invoegen in Word‑document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Hoe maak je een kolomgrafiek met Aspose.Words voor Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Kolomgrafiek invoegen in een Word‑document](/words/nl/net/programming-with-charts/insert-column-chart/)
+- [Spreidingsgrafiek invoegen in Word‑document](/words/nl/net/programming-with-charts/insert-scatter-chart/)

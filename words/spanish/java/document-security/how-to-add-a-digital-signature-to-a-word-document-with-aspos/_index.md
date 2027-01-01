@@ -197,6 +197,6 @@ A continuación, explore temas relacionados como **timestamped signatures**, **s
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Verificar firma digital con Aspose.Words para Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Gestión de firma digital de Aspose Words Java](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Gestión de firma digital de Aspose Words Java](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Verificar firma digital con Aspose.Words para Java](/words/es/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Gestión de firma digital de Aspose Words Java](/words/es/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Gestión de firma digital de Aspose Words Java](/words/es/java/security-protection/aspose-words-java-digital-signature-management/)

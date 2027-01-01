@@ -206,6 +206,6 @@ Van még kérdésed? Nyugodtan hagyj megjegyzést vagy nyiss egy issue-t az Aspo
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre egyszerű szövegfájlt az Aspose.Words for Java segítségével](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Docx konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Hogyan exportáljunk LaTeX-et Wordből: DOCX konvertálása markdownra és mentés PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Hogyan hozzunk létre egyszerű szövegfájlt az Aspose.Words for Java segítségével](/words/hu/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Docx konvertálása markdownra – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hogyan exportáljunk LaTeX-et Wordből: DOCX konvertálása markdownra és mentés PDF‑ként](/words/hu/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

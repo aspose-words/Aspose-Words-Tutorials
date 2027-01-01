@@ -225,6 +225,6 @@ public class AddButtonExample {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [如何使用 DocumentBuilder 在 Aspose.Words for Java 中创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [使用 Aspose.Words 在 Word 文档中插入内联图片](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
+- [如何使用 DocumentBuilder 在 Aspose.Words for Java 中创建表单字段并添加内容](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [使用 Aspose.Words 在 Word 文档中插入内联图片](/words/zh/net/add-content-using-document-builder/insert-inline-image/)
+- [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/zh/net/working-with-shapes/add-group-shape/)

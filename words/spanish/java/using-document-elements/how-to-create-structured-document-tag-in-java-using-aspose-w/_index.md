@@ -209,6 +209,6 @@ Siéntete libre de experimentar con diferentes tipos de etiqueta, títulos y ubi
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear nuevo documento Word – Guía paso a paso para agregar una etiqueta estructurada](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [Crear documento Word con un control de contenido de texto sin formato](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Agregar control de contenido en documento Word con Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Crear nuevo documento Word – Guía paso a paso para agregar una etiqueta estructurada](/words/es/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
+- [Crear documento Word con un control de contenido de texto sin formato](/words/es/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- [Agregar control de contenido en documento Word con Aspose.Words](/words/es/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)

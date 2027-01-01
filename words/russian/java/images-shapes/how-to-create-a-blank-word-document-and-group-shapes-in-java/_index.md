@@ -192,6 +192,6 @@ public class GroupShapeDemo {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать прямоугольную фигуру в Word с Java — Полное руководство](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Создать документ Word Java — Добавить прямоугольную фигуру с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Создать групповую фигуру в документе Word с использованием Aspose.Words для .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Создать прямоугольную фигуру в Word с Java — Полное руководство](/words/ru/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Создать документ Word Java — Добавить прямоугольную фигуру с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Создать групповую фигуру в документе Word с использованием Aspose.Words для .NET](/words/ru/net/working-with-shapes/add-group-shape/)

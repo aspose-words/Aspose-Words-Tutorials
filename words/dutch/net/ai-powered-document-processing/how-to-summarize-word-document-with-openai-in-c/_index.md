@@ -242,4 +242,4 @@ Loaded document: C:\Projects\Summarizer
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Samenvatten van Word-document in C# – stapsgewijze gids met AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Samenvatten van Word-document in C# – stapsgewijze gids met AI](/words/nl/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

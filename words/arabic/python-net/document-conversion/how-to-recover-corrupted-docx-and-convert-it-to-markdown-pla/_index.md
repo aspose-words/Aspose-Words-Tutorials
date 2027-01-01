@@ -237,5 +237,5 @@ doc.save("YOUR_DIRECTORY/shadowed.docx")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصدير LaTeX من Word – تحويل DOCX إلى Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [كيفية استعادة docx – ضبط وضع الاسترداد وفتح ملفات Word التالفة](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [كيفية تصدير LaTeX من Word – تحويل DOCX إلى Markdown](/words/ar/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [كيفية استعادة docx – ضبط وضع الاسترداد وفتح ملفات Word التالفة](/words/ar/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

@@ -240,6 +240,6 @@ Ab hier können Sie die Lösung erweitern, indem Sie Bilder, Tabellen oder bedin
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Inhalt an Word-Dokumenten anhängen und voranstellen mit Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Mehrere Word-Dateien mit Aspose.Words für Java kombinieren](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [Zeilenformatierung in Word-Dokumenten mit Aspose.Words für .NET anwenden](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [Inhalt an Word-Dokumenten anhängen und voranstellen mit Aspose.Words](/words/de/net/document-sections/append-section-content/)
+- [Mehrere Word-Dateien mit Aspose.Words für Java kombinieren](/words/de/java/document-manipulation/cloning-and-combining-documents/)
+- [Zeilenformatierung in Word-Dokumenten mit Aspose.Words für .NET anwenden](/words/de/net/working-with-table-styles-and-formatting/apply-row-formatting/)

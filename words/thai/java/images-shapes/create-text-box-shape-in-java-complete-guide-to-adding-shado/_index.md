@@ -269,4 +269,4 @@ API เหมือนกัน; ความแตกต่างเพีย�
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [สร้างเอกสาร Word ด้วย Java – เพิ่ม Rectangle Shape พร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [สร้างเอกสาร Word ด้วย Java – เพิ่ม Rectangle Shape พร้อมเอฟเฟกต์เงา](/words/th/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

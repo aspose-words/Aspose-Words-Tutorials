@@ -242,6 +242,6 @@ Als Nächstes erkunden Sie verwandte Themen wie **Hinzufügen von Zeitstempel‑
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man docx‑Dateien mit einem PFX‑Zertifikat signiert – Schritt‑für‑Schritt‑Anleitung](/words/english/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
-- [Wie man ein Word‑Dokument digital mit Java signiert](/words/english/java/document-security/how-to-digitally-sign-word-document-using-java/)
-- [Word‑Dokument in Java mit Aspose.Words signieren – Komplett‑Leitfaden](/words/english/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)
+- [Wie man docx‑Dateien mit einem PFX‑Zertifikat signiert – Schritt‑für‑Schritt‑Anleitung](/words/de/java/document-security/how-to-sign-docx-files-with-a-pfx-certificate-step-by-step-g/)
+- [Wie man ein Word‑Dokument digital mit Java signiert](/words/de/java/document-security/how-to-digitally-sign-word-document-using-java/)
+- [Word‑Dokument in Java mit Aspose.Words signieren – Komplett‑Leitfaden](/words/de/java/document-security/sign-word-document-in-java-with-aspose-words-complete-guide/)

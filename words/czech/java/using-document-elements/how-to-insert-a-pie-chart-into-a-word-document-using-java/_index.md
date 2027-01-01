@@ -253,6 +253,6 @@ Neváhejte experimentovat s barvami, pořadím výseků nebo exportem do PDF. Š
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Javu](/words/english/java/document-conversion-and-export/using-charts/)
-- [Skrýt osu grafu v dokumentu Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Vytvořit čárový graf ve Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Javu](/words/cs/java/document-conversion-and-export/using-charts/)
+- [Skrýt osu grafu v dokumentu Word](/words/cs/net/programming-with-charts/hide-chart-axis/)
+- [Vytvořit čárový graf ve Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/create-chart-using-shape/)

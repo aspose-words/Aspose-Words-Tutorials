@@ -258,5 +258,5 @@ Kísérletezz különböző `MaxTokens` és `Temperature` értékekkel, hogy fin
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan összefoglaljunk Word dokumentumot AI szolgáltatókkal C#-ban](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-- [Word dokumentum összefoglalása C#‑ban – lépésről‑lépésre útmutató AI használatával](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Hogyan összefoglaljunk Word dokumentumot AI szolgáltatókkal C#-ban](/words/hu/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [Word dokumentum összefoglalása C#‑ban – lépésről‑lépésre útmutató AI használatával](/words/hu/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

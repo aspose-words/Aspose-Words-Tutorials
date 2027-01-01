@@ -218,6 +218,6 @@ Document saved to ContentControlExample.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إضافة محتوى باستخدام Document Builder في Aspose.Words لـ .NET](/words/english/net/add-content-using-document-builder/)
-- [إدراج صورة مدمجة في مستند Word باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [إضافة محتوى باستخدام Document Builder في Aspose.Words لـ .NET](/words/ar/net/add-content-using-document-builder/)
+- [إدراج صورة مدمجة في مستند Word باستخدام Aspose.Words](/words/ar/net/add-content-using-document-builder/insert-inline-image/)
+- [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/ar/net/add-content-using-document-builder/build-table/)

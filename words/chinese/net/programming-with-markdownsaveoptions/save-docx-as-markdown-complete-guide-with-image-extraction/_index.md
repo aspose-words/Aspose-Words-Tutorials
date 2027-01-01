@@ -288,5 +288,5 @@ namespace DocxToMarkdownDemo
 
 ## 接下来该学习什么？
 
-- [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Save Word Images – Convert Word to Markdown with Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [How to Embed Images in Markdown When Converting DOCX](/words/zh/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Save Word Images – Convert Word to Markdown with Aspose](/words/zh/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

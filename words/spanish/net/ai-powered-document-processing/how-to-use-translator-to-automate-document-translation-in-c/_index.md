@@ -192,4 +192,4 @@ Siéntete libre de experimentar con otros idiomas, añadir manejo de errores o i
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Documento Word - Cómo eliminar contenido](/words/english/net/remove-content/)
+- [Documento Word - Cómo eliminar contenido](/words/es/net/remove-content/)

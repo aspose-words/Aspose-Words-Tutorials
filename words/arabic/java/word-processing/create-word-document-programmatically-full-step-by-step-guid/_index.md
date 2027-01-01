@@ -247,6 +247,6 @@ Document saved successfully to: C:\YourPath\WordAutomationDemo\Output\SDT.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [إنشاء مستند Word مع جدول محتويات في .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [إنشاء مستند Word جديد](/words/ar/net/add-content-using-documentbuilder/create-new-document/)
+- [إنشاء مستند Word مع جدول باستخدام Aspose.Words](/words/ar/net/add-content-using-document-builder/build-table/)
+- [إنشاء مستند Word مع جدول محتويات في .NET](/words/ar/net/add-content-using-document-builder/insert-table-contents/)

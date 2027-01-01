@@ -226,6 +226,6 @@ Bây giờ bạn đã biết **how to save docx** các tệp dưới dạng văn
 
 Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi và Lưu docx dưới dạng txt bằng Aspose.Words cho Java API – Xuất các Phương trình Word sang LaTeX](/words/english/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
+- [Chuyển đổi và Lưu docx dưới dạng txt bằng Aspose.Words cho Java API – Xuất các Phương trình Word sang LaTeX](/words/vi/java/document-conversion-and-export/save-docx-as-txt-export-word-equations-to-latex/)
 - [lưu docx dưới dạng txt – Xuất các phương trình Word sang LaTeX với C#](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex-with-c/)
-- [Cách lưu docx dưới dạng txt với các phương trình LaTeX bằng Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)
+- [Cách lưu docx dưới dạng txt với các phương trình LaTeX bằng Aspose.Words](/words/vi/python-net/document-conversion/how-to-save-docx-as-txt-with-latex-equations-using-aspose-wo/)

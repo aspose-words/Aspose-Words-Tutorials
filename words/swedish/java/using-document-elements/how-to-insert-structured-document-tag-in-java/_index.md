@@ -284,6 +284,6 @@ Nästa steg är att utforska relaterade ämnen som **Java content control**‑va
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Använda Structured Document Tags (SDT) i Aspose.Words för Java](/words/english/java/document-manipulation/using-structured-document-tags/)
-- [Hur man skapar strukturerad dokumenttagg i Java med Aspose.Words](/words/english/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
-- [Hur man lägger till innehållskontroll i ett Word‑dokument med Aspose.Words](/words/english/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)
+- [Använda Structured Document Tags (SDT) i Aspose.Words för Java](/words/sv/java/document-manipulation/using-structured-document-tags/)
+- [Hur man skapar strukturerad dokumenttagg i Java med Aspose.Words](/words/sv/java/using-document-elements/how-to-create-structured-document-tag-in-java-using-aspose-w/)
+- [Hur man lägger till innehållskontroll i ett Word‑dokument med Aspose.Words](/words/sv/net/programming-with-sdt/how-to-add-content-control-word-in-a-word-document-using-asp/)

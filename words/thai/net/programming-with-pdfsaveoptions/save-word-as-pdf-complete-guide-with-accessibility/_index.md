@@ -173,4 +173,4 @@ Console.WriteLine($"Success! PDF saved to {outputPath}");
 
 ## Related Tutorials
 
-- [Save Word as PDF with Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Save Word as PDF with Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/th/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

@@ -140,6 +140,6 @@ doc.Save(@"C:\Temp\EmployeeForm.docx");
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [เพิ่มเนื้อหาโดยใช้ Document Builder ใน Aspose.Words สำหรับ .NET](/words/english/net/add-content-using-document-builder/)
-- [เพิ่มฟิลด์ฟอร์ม Combo Box ไปยังเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [เพิ่มฟิลด์ฟอร์ม Check Box ไปยังเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [เพิ่มเนื้อหาโดยใช้ Document Builder ใน Aspose.Words สำหรับ .NET](/words/th/net/add-content-using-document-builder/)
+- [เพิ่มฟิลด์ฟอร์ม Combo Box ไปยังเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/th/net/add-content-using-documentbuilder/insert-combo-box/)
+- [เพิ่มฟิลด์ฟอร์ม Check Box ไปยังเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/th/net/add-content-using-documentbuilder/insert-check-box/)

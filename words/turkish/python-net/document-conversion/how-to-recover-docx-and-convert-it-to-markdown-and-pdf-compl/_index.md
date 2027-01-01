@@ -209,4 +209,4 @@ PDF hatasız açılır ve Markdown doğru şekilde renderlanırsa, **recovered t
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.Words ile docx'i pdf olarak kaydet – Tam C# Rehberi](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words ile docx'i pdf olarak kaydet – Tam C# Rehberi](/words/tr/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

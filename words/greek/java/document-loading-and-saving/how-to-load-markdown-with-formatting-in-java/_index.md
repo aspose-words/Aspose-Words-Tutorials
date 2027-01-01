@@ -231,6 +231,6 @@ Rendered HTML snippet:
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to load markdown document in Java with custom import options](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [How to load markdown document in Java with custom import options](/words/el/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [How to read and load a Markdown file in Java with Aspose.Words](/words/el/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [How to Load Markdown in Java – Complete Guide](/words/el/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

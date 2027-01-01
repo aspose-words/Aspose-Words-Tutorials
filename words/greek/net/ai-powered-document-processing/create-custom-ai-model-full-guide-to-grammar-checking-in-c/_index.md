@@ -291,5 +291,5 @@ Console.WriteLine("Corrected document saved as output_corrected.docx");
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Aspose Load Options – Load DOCX with Custom Font Settings](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
-- [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Aspose Load Options – Load DOCX with Custom Font Settings](/words/el/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
+- [Convert Docx File To Markdown](/words/el/net/basic-conversions/docx-to-markdown/)

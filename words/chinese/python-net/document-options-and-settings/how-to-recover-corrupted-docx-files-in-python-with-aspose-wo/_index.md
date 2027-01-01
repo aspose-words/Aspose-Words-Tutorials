@@ -161,6 +161,6 @@ Next, explore related topics such as **extracting text from damaged documents**,
 
 以下教程涵盖与本指南技术紧密相关的主题，每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Words 恢复损坏的 Word 文档并保存恢复后的 Word 文件](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [使用 Aspose.Words (Python) 恢复损坏的 DOCX 并转换为 PDF](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [使用 Aspose.Words for Python 完整指南恢复损坏的 DOCX](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [如何使用 Aspose.Words 恢复损坏的 Word 文档并保存恢复后的 Word 文件](/words/zh/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [使用 Aspose.Words (Python) 恢复损坏的 DOCX 并转换为 PDF](/words/zh/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [使用 Aspose.Words for Python 完整指南恢复损坏的 DOCX](/words/zh/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

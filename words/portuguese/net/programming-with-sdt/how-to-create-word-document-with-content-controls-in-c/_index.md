@@ -234,6 +234,6 @@ Experimente diferentes tipos de tag e mensagens de placeholder para adequar ao f
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar documento Word com Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Criar um documento Word com tabela usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Criar documento Word com Aspose.Words para .NET](/words/pt/net/add-content-using-document-builder/insert-paragraph/)
+- [Criar um documento Word com tabela usando Aspose.Words](/words/pt/net/add-content-using-document-builder/build-table/)
+- [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/pt/net/header-footer-formatting/create-header-footer/)

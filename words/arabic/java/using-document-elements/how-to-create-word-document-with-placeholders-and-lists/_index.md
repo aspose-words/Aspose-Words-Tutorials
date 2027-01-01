@@ -221,6 +221,6 @@ SDT نص عادي يعمل كعنصر تحكم يمكن للمستخدم ملؤ�
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [إنشاء مستند Word مع رأس وتذييل باستخدام Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [إنشاء جدول منسق في مستند Word باستخدام Aspose.Words for .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [إنشاء مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/add-content-using-document-builder/insert-paragraph/)
+- [إنشاء مستند Word مع رأس وتذييل باستخدام Aspose.Words](/words/ar/net/header-footer-formatting/create-header-footer/)
+- [إنشاء جدول منسق في مستند Word باستخدام Aspose.Words for .NET](/words/ar/net/working-with-table-styles-and-formatting/create-table-style/)

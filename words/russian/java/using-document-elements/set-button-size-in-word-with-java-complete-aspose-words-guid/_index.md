@@ -226,6 +226,6 @@ If you hit any snags, drop a comment below. Happy coding, and enjoy the power of
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Как установить LoadOptions в Aspose.Words для Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Как удалить нижние колонтитулы из документов Word с помощью Aspose.Words для Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java&#58; Полное руководство по обработке документов Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Как установить LoadOptions в Aspose.Words для Java](/words/ru/java/document-loading-and-saving/using-load-options/)
+- [Как удалить нижние колонтитулы из документов Word с помощью Aspose.Words для Java](/words/ru/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java&#58; Полное руководство по обработке документов Word](/words/ru/java/document-operations/aspose-words-java-master-word-processing/)

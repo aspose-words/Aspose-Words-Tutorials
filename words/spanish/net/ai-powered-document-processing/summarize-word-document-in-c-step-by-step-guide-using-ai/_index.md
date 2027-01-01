@@ -281,6 +281,6 @@ Siguiendo esta guía ahora sabes cómo **resumir documentos Word** de forma efic
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cargar con codificación en documento Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Cargar documento Word encriptado](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Usar carpeta temporal en documento Word](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Cargar con codificación en documento Word](/words/es/net/programming-with-loadoptions/load-with-encoding/)
+- [Cargar documento Word encriptado](/words/es/net/programming-with-loadoptions/load-encrypted-document/)
+- [Usar carpeta temporal en documento Word](/words/es/net/programming-with-loadoptions/use-temp-folder/)

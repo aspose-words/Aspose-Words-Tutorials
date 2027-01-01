@@ -169,6 +169,6 @@ Copie a classe a seguir para o seu projeto, ajuste os caminhos dos arquivos e ex
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar gráfico de colunas usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Criar gráfico de dispersão no Word usando Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Inserir gráfico de colunas no Word usando Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Como criar gráfico de colunas usando Aspose.Words for Java](/words/pt/java/document-conversion-and-export/using-charts/)
+- [Criar gráfico de dispersão no Word usando Aspose.Words for .NET](/words/pt/net/working-with-charts/insert-scatter-chart/)
+- [Inserir gráfico de colunas no Word usando Aspose.Words for .NET](/words/pt/net/working-with-charts/insert-column-chart/)

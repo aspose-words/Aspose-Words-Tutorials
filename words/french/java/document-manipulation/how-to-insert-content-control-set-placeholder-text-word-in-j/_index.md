@@ -184,6 +184,6 @@ L'espace réservé « Enter text here » apparaît en gris clair. Cliquer à
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Ajouter un contrôle de contenu dans un document Word avec Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Créer un document Word vierge et insérer un contrôle en texte brut](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [Comment enregistrer un fichier DOCX avec Java – Guide d'insertion de contrôle de contenu](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Ajouter un contrôle de contenu dans un document Word avec Aspose.Words](/words/fr/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Créer un document Word vierge et insérer un contrôle en texte brut](/words/fr/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [Comment enregistrer un fichier DOCX avec Java – Guide d'insertion de contrôle de contenu](/words/fr/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

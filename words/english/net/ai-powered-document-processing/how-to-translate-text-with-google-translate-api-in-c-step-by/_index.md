@@ -338,4 +338,4 @@ Happy coding, and enjoy building globally accessible applications!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to save translated Word document in C# with Google AI](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
+- [How to save translated Word document in C# with Google AI](/words/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)

@@ -269,4 +269,4 @@ public IActionResult Convert(IFormFile file)
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Μετατροπή Αρχείου Word σε PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Μετατροπή Αρχείου Word σε PDF](/words/el/net/basic-conversions/docx-to-pdf/)

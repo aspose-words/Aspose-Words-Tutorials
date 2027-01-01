@@ -256,6 +256,6 @@ Pruébalo, modifica el texto del marcador de posición y observa lo rápido que 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear campos de formulario y añadir contenido usando DocumentBuilder en Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Cómo guardar un documento como PDF con Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Cómo cargar HTML y guardar como DOCX usando Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cómo crear campos de formulario y añadir contenido usando DocumentBuilder en Aspose.Words for Java](/words/es/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cómo guardar un documento como PDF con Aspose.Words for Java](/words/es/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Cómo cargar HTML y guardar como DOCX usando Aspose.Words for Java](/words/es/java/document-loading-and-saving/loading-and-saving-html-documents/)

@@ -214,6 +214,6 @@ Ora sai come **insert command button** in un documento Word usando Java, come **
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Inserire campo modulo Combo Box in documento Word](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [Inserire campo modulo Check Box in documento Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/it/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Inserire campo modulo Combo Box in documento Word](/words/it/net/working-with-form-fields/insert-form-fields/)
+- [Inserire campo modulo Check Box in documento Word](/words/it/net/add-content-using-documentbuilder/insert-check-box-form-field/)

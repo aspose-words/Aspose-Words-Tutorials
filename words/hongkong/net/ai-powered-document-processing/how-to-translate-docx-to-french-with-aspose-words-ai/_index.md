@@ -195,6 +195,6 @@ Document successfully translated to French.
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何將 DOCX 翻譯成法文並自動化文件翻譯](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [建立空白 Word 文件並翻譯成法文](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [如何在 C# 中使用 AI 將 docx 翻譯成法文](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [如何將 DOCX 翻譯成法文並自動化文件翻譯](/words/zh-hant/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [建立空白 Word 文件並翻譯成法文](/words/zh-hant/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [如何在 C# 中使用 AI 將 docx 翻譯成法文](/words/zh-hant/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

@@ -259,6 +259,6 @@ PDF/UA 준수, 라이선스, 기타 Word 요소 처리에 대한 질문이 있�
 
 ## Related Tutorials
 
-- [Aspose.Words for Java로 문서를 PDF로 저장하는 방법](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java를 사용해 Word를 PDF로 변환하는 방법](/words/english/java/document-converting/using-document-converting/)
-- [aspose word to pdf – Java에서 DOCX를 PDF로 변환](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Aspose.Words for Java로 문서를 PDF로 저장하는 방법](/words/ko/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java를 사용해 Word를 PDF로 변환하는 방법](/words/ko/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Java에서 DOCX를 PDF로 변환](/words/ko/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)

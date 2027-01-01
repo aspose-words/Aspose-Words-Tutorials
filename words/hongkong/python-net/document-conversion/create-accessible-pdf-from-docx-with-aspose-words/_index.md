@@ -208,6 +208,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [從 DOCX 建立可存取 PDF – 完整指南](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [從 Word 建立可存取 PDF – 轉換為 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/english/java/document-converting/using-document-converting/)
+- [從 DOCX 建立可存取 PDF – 完整指南](/words/zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [從 Word 建立可存取 PDF – 轉換為 PDF/UA](/words/zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [如何使用 Aspose.Words for Java 將 Word 轉換為 PDF](/words/zh-hant/java/document-converting/using-document-converting/)

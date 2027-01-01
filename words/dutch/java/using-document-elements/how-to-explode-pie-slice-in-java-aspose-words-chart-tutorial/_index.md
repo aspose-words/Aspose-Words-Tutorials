@@ -236,6 +236,6 @@ public class PieChartDemo {
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een kolomdiagram te maken met Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hoe Word‑documenten te laden met Aspose.Words Java: uitgebreide gids](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hoe een kolomdiagram te maken met Aspose.Words for Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Hoe Word‑documenten te laden met Aspose.Words Java: uitgebreide gids](/words/nl/java/document-operations/aspose-words-java-master-word-processing/)
+- [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words for Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)

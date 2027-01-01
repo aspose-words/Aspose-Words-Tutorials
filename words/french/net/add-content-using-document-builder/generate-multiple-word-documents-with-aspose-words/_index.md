@@ -239,6 +239,6 @@ Vous savez maintenant comment **générer plusieurs documents Word** avec Aspose
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Ajouter et préfixer du contenu dans des documents Word avec Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [Combiner plusieurs fichiers Word avec Aspose.Words pour Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [Appliquer le formatage des lignes dans des documents Word avec Aspose.Words pour .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [Ajouter et préfixer du contenu dans des documents Word avec Aspose.Words](/words/fr/net/document-sections/append-section-content/)
+- [Combiner plusieurs fichiers Word avec Aspose.Words pour Java](/words/fr/java/document-manipulation/cloning-and-combining-documents/)
+- [Appliquer le formatage des lignes dans des documents Word avec Aspose.Words pour .NET](/words/fr/net/working-with-table-styles-and-formatting/apply-row-formatting/)

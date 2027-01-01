@@ -315,6 +315,6 @@ Bon codage, et profitez de la puissance de la synthèse de documents pilotée pa
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Résumer un document Word avec Aspose.Words AI – Guide complet](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [Comment vérifier la grammaire et résumer un document Word avec Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [Comment résumer un document Word avec OpenAI en C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- [Résumer un document Word avec Aspose.Words AI – Guide complet](/words/fr/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- [Comment vérifier la grammaire et résumer un document Word avec Aspose.Words AI](/words/fr/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
+- [Comment résumer un document Word avec OpenAI en C#](/words/fr/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)

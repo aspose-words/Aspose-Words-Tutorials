@@ -288,6 +288,6 @@ PDF generated at: C:\Docs\final.pdf
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Αποθήκευση docx ως pdf με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Mail Merge σε Java με Προσαρμοσμένα Δεδομένα Χρησιμοποιώντας Aspose.Words: Ένας Πλήρης Οδηγός](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
-- [Master Mail Merge με HTML & Images χρησιμοποιώντας Aspose.Words για Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
+- [Αποθήκευση docx ως pdf με Aspose.Words – Πλήρης Οδηγός C#](/words/el/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Mail Merge σε Java με Προσαρμοσμένα Δεδομένα Χρησιμοποιώντας Aspose.Words: Ένας Πλήρης Οδηγός](/words/el/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
+- [Master Mail Merge με HTML & Images χρησιμοποιώντας Aspose.Words για Java](/words/el/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)

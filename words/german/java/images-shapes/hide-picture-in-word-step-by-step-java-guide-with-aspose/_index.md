@@ -170,6 +170,6 @@ Probieren Sie Variationen aus, etwa das Ausblenden von Diagrammen oder SmartArt�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Diagrammachse in einem Word-Dokument ausblenden](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Lesezeicheninhalt in Word-Dokument ein- und ausblenden](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Inline-Bild in Word-Dokument mit Aspose.Words einfügen](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Diagrammachse in einem Word-Dokument ausblenden](/words/de/net/programming-with-charts/hide-chart-axis/)
+- [Lesezeicheninhalt in Word-Dokument ein- und ausblenden](/words/de/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Inline-Bild in Word-Dokument mit Aspose.Words einfügen](/words/de/net/add-content-using-document-builder/insert-inline-image/)

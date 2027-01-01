@@ -217,6 +217,6 @@ Kísérletezz ezekkel a változatokkal, hogy teljes funkcionalitású dokumentum
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum – Szöveg keresése és cseréje](/words/english/net/find-and-replace-text/)
-- [Word dokumentum generálása](/words/english/java/word-processing/generate-word-document/)
-- [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word dokumentum – Szöveg keresése és cseréje](/words/hu/net/find-and-replace-text/)
+- [Word dokumentum generálása](/words/hu/java/word-processing/generate-word-document/)
+- [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/hu/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

@@ -303,6 +303,6 @@ Sıfırdan **create document summary python** yeteneklerini, Aspose.Words ile **
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/tr/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [How to Manage Document Variables with Aspose.Words in Python: A Complete Guide](/words/tr/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Unlock the Power of Document Automation: Creating Secure and Compliant DOCX Files with Aspose.Words in Python](/words/tr/python-net/security-protection/aspose-words-python-docx-security/)

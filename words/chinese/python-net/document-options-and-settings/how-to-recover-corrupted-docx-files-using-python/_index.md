@@ -224,6 +224,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [Enable recovery mode to recover a corrupted Word document](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
-- [How to Recover DOCX Files in Python – Load Document with Recovery Using Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
-- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Enable recovery mode to recover a corrupted Word document](/words/zh/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
+- [How to Recover DOCX Files in Python – Load Document with Recovery Using Aspose.Words](/words/zh/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
+- [Recover Corrupted DOCX and Convert to PDF with Aspose.Words (Python)](/words/zh/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

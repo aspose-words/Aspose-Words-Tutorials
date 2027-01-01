@@ -228,6 +228,6 @@ N'hésitez pas à expérimenter—remplacez `PdfCompliance.PDF_A_1B` par une ver
 
 ### Prochaines étapes & sujets associés
 
-- [Convertir un fichier Word en PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/english/java/document-converting/using-document-converting/)
-- [Créer un PDF accessible à partir de Word – Guide complet](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Convertir un fichier Word en PDF](/words/fr/net/basic-conversions/docx-to-pdf/)
+- [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/fr/java/document-converting/using-document-converting/)
+- [Créer un PDF accessible à partir de Word – Guide complet](/words/fr/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

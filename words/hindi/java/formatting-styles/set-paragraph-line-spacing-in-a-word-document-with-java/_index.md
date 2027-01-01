@@ -209,6 +209,6 @@ public static void updateSpacing(Path inputPath, Path outputPath) throws Excepti
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose.Words for Java में विकल्प सेट करने का तरीका – पूर्ण गाइड](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Aspose.Words for Java में LoadOptions सेट करना](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Word दस्तावेज़ में एशियाई पैराग्राफ स्पेसिंग और इंडेंट बदलें](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Aspose.Words for Java में विकल्प सेट करने का तरीका – पूर्ण गाइड](/words/hi/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Aspose.Words for Java में LoadOptions सेट करना](/words/hi/java/document-loading-and-saving/using-load-options/)
+- [Word दस्तावेज़ में एशियाई पैराग्राफ स्पेसिंग और इंडेंट बदलें](/words/hi/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

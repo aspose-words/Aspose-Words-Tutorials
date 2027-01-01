@@ -192,6 +192,6 @@ public class PieChartInWord {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/english/java/document-conversion-and-export/using-charts/)
-- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड कैसे बनाएं और कंटेंट जोड़ें](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे कनवर्ट करें](/words/english/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java का उपयोग करके कॉलम चार्ट कैसे बनाएं](/words/hi/java/document-conversion-and-export/using-charts/)
+- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड कैसे बनाएं और कंटेंट जोड़ें](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे कनवर्ट करें](/words/hi/java/document-converting/using-document-converting/)

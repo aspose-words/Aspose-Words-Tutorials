@@ -183,6 +183,6 @@ Feliz codificação!
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar novo documento Word com uma imagem oculta – guia passo a passo](/words/english/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
-- [Criar documento Word Java – Inserir e ocultar imagens com Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Como ocultar forma em um documento Word usando Java](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Criar novo documento Word com uma imagem oculta – guia passo a passo](/words/pt/java/images-shapes/create-new-word-document-with-a-hidden-picture-step-by-step/)
+- [Criar documento Word Java – Inserir e ocultar imagens com Aspose.Words](/words/pt/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Como ocultar forma em um documento Word usando Java](/words/pt/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)

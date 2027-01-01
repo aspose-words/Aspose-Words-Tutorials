@@ -229,6 +229,6 @@ Document created successfully: ActiveXExample.docx
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้ทางเลือกในโครงการของคุณ.
 
-- [วิธีเพิ่มคอนโทรล ActiveX ใน Word ด้วย C#](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
+- [วิธีเพิ่มคอนโทรล ActiveX ใน Word ด้วย C#](/words/th/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [วิธีเพิ่มปุ่มคำสั่งโดยโปรแกรมในเอกสาร Word](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
-- [สร้างเอกสาร Word โดยโปรแกรมและเพิ่มปุ่ม ActiveX](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [สร้างเอกสาร Word โดยโปรแกรมและเพิ่มปุ่ม ActiveX](/words/th/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

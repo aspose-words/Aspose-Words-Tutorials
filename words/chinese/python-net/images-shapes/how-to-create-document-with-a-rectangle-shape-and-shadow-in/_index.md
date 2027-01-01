@@ -247,4 +247,4 @@ def apply_shadow(shape, color=aw.drawing.Color.black, offset=5, blur=3):
 
 以下教程涵盖与本指南紧密相关的主题，构建在本指南展示的技术之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [How to Manage Document Variables with Aspose.Words in Python&#58; A Complete Guide](/words/zh/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

@@ -218,6 +218,6 @@ Document created: CommandButton.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [إنشاء مشروع VBA في مستند Word](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [كيفية إنشاء حقول نموذج وإضافة محتوى باستخدام DocumentBuilder في Aspose.Words for Java](/words/ar/java/document-manipulation/adding-content-using-documentbuilder/)
+- [إنشاء مشروع VBA في مستند Word](/words/ar/net/working-with-vba-macros/create-vba-project/)
+- [إنشاء مستند Word جديد](/words/ar/net/add-content-using-documentbuilder/create-new-document/)

@@ -225,6 +225,6 @@ public class InsertCommandButtonDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα επεξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να ορίσετε LoadOptions στο Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Πώς να αφαιρέσετε υποσέλιδα από έγγραφα Word χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java: Πλήρης Οδηγός Επεξεργασίας Εγγράφων Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Πώς να ορίσετε LoadOptions στο Aspose.Words for Java](/words/el/java/document-loading-and-saving/using-load-options/)
+- [Πώς να αφαιρέσετε υποσέλιδα από έγγραφα Word χρησιμοποιώντας Aspose.Words for Java](/words/el/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java: Πλήρης Οδηγός Επεξεργασίας Εγγράφων Word](/words/el/java/document-operations/aspose-words-java-master-word-processing/)

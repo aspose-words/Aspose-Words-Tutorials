@@ -237,6 +237,6 @@ Sinta‑se à vontade para experimentar tamanhos, posições e legendas para ate
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Como carregar HTML e salvar como DOCX usando Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Como criar documentos PDF com Aspose.Words for Java | API de Processamento de Documentos](/words/english/java/)
+- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words for Java](/words/pt/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Como carregar HTML e salvar como DOCX usando Aspose.Words for Java](/words/pt/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Como criar documentos PDF com Aspose.Words for Java | API de Processamento de Documentos](/words/pt/java/)

@@ -277,6 +277,6 @@ Je weet nu hoe je **forms2olecontrol in code** kunt **maken** met Aspose.Words, 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Groep‑vorm maken in Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Rechthoek‑vorm maken in Word met Aspose.Words – Stap‑voor‑stap‑gids](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Hoe formulier‑velden te maken en inhoud toe te voegen met DocumentBuilder in Aspose.Words voor Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Groep‑vorm maken in Word‑document met Aspose.Words voor .NET](/words/nl/net/working-with-shapes/add-group-shape/)
+- [Rechthoek‑vorm maken in Word met Aspose.Words – Stap‑voor‑stap‑gids](/words/nl/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

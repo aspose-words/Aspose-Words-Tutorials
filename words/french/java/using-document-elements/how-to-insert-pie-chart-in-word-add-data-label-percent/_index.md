@@ -200,6 +200,6 @@ N'hésitez pas à ajuster les dimensions, les couleurs ou la source de données 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Insérer un graphique en colonnes dans Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Insérer un graphique en aires dans un document Word | Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Insérer un graphique à bulles dans Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Insérer un graphique en colonnes dans Word en utilisant Aspose.Words pour .NET](/words/fr/net/working-with-charts/insert-column-chart/)
+- [Insérer un graphique en aires dans un document Word | Aspose.Words pour .NET](/words/fr/net/working-with-charts/insert-area-chart/)
+- [Insérer un graphique à bulles dans Word en utilisant Aspose.Words pour .NET](/words/fr/net/working-with-charts/insert-bubble-chart/)

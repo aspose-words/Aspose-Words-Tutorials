@@ -267,6 +267,6 @@ Selamat coding, dan silakan bereksperimen dengan pengaturan diagram lainnya untu
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Cara menyimpan dokumen sebagai PDF dengan Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Atur Opsi Default untuk Label Data dalam Diagram](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/id/java/document-conversion-and-export/using-charts/)
+- [Cara menyimpan dokumen sebagai PDF dengan Aspose.Words for Java](/words/id/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Atur Opsi Default untuk Label Data dalam Diagram](/words/id/net/programming-with-charts/default-options-for-data-labels/)

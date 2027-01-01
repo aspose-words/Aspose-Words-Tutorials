@@ -171,6 +171,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [docx를 txt로 저장 – Python으로 Word Math을 LaTeX로 내보내기](/words/english/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
-- [docx를 txt로 변환하고 Word 방정식을 LaTeX로 내보내기](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
-- [문서를 TXT로 저장 – Aspose.Words로 Word Math을 LaTeX로 내보내기](/words/english/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)
+- [docx를 txt로 저장 – Python으로 Word Math을 LaTeX로 내보내기](/words/ko/python-net/document-conversion/save-docx-as-txt-export-word-math-to-latex-with-python/)
+- [docx를 txt로 변환하고 Word 방정식을 LaTeX로 내보내기](/words/ko/python-net/document-conversion/convert-docx-to-txt-and-export-word-equations-to-latex/)
+- [문서를 TXT로 저장 – Aspose.Words로 Word Math을 LaTeX로 내보내기](/words/ko/python-net/document-conversion/save-document-as-txt-export-word-math-to-latex-with-aspose-w/)

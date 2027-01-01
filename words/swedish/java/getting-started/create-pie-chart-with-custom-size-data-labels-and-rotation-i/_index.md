@@ -239,6 +239,6 @@ Känn dig fri att experimentera med färger, legender och animationseffekter—d
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [hur man infogar pie chart i Word – lägg till dataetikett procent](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Hur man exploderar pie slice i Java – Aspose.Words diagramhandledning](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Infoga Pie Chart i Java – Explodera, Rotera & Markera Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [hur man infogar pie chart i Word – lägg till dataetikett procent](/words/sv/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Hur man exploderar pie slice i Java – Aspose.Words diagramhandledning](/words/sv/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Infoga Pie Chart i Java – Explodera, Rotera & Markera Slices](/words/sv/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

@@ -242,6 +242,6 @@ Summary written to YOUR_DIRECTORY/summary_20230817_143200.txt
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [การสรุปข้อความและแปลภาษา Java ด้วย Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [การสรุปและแปลด้วย AI ใน Python: คู่มือ Aspose.Words และ OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [วิธีสร้างไฟล์ข้อความธรรมดาด้วย Aspose.Words สำหรับ Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [การสรุปข้อความและแปลภาษา Java ด้วย Aspose.Words & AI](/words/th/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [การสรุปและแปลด้วย AI ใน Python: คู่มือ Aspose.Words และ OpenAI](/words/th/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [วิธีสร้างไฟล์ข้อความธรรมดาด้วย Aspose.Words สำหรับ Java](/words/th/java/document-loading-and-saving/saving-documents-as-text-files/)

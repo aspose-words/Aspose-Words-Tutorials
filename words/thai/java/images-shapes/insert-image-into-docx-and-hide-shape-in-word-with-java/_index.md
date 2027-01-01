@@ -256,6 +256,6 @@ for (Node node : (Iterable<Node>) shapes) {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to hide image word in a Word document using Java](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Create Word Document Java – Insert and Hide Images with Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Hide picture in Word – step‑by‑step Java guide with Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [How to hide image word in a Word document using Java](/words/th/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Create Word Document Java – Insert and Hide Images with Aspose.Words](/words/th/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Hide picture in Word – step‑by‑step Java guide with Aspose](/words/th/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

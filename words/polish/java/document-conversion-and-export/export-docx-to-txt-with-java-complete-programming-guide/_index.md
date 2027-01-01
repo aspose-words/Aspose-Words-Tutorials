@@ -224,6 +224,6 @@ Miłego kodowania i niech Twoje pliki tekstowe zawsze pozostają bogate w Unicod
 
 ## Powiązane tutoriale
 
-- [Konwertuj Docx na Txt](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – Konwertuj DOCX do PDF w Javie](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Konwertuj docx na markdown – Eksportuj równania matematyczne do LaTeX przy użyciu Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Konwertuj Docx na Txt](/words/pl/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – Konwertuj DOCX do PDF w Javie](/words/pl/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Konwertuj docx na markdown – Eksportuj równania matematyczne do LaTeX przy użyciu Aspose.Words](/words/pl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

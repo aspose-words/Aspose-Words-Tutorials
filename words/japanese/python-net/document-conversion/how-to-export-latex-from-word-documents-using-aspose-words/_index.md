@@ -216,6 +216,6 @@ for i, eq in enumerate(eqs, 1):
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの説明と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [DOCX を TXT として保存 – Word の数式を LaTeX にエクスポート](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [docx を txt に変換 – Word の数式を LaTeX としてエクスポート](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [Word の数式を LaTeX に変換する方法 – TXT として保存](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [DOCX を TXT として保存 – Word の数式を LaTeX にエクスポート](/words/ja/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [docx を txt に変換 – Word の数式を LaTeX としてエクスポート](/words/ja/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Word の数式を LaTeX に変換する方法 – TXT として保存](/words/ja/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

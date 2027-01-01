@@ -239,6 +239,6 @@ public class MacroButtonDemo {
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを探求したりするのに役立ちます。
 
-- [Java を使用して Word 文書にコマンドボタンを挿入する方法](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Java で Word 文書のボタン位置を設定する方法](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [ActiveX ボタンを Word に挿入 – ボタンキャプションを設定する方法](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Java を使用して Word 文書にコマンドボタンを挿入する方法](/words/ja/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Java で Word 文書のボタン位置を設定する方法](/words/ja/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [ActiveX ボタンを Word に挿入 – ボタンキャプションを設定する方法](/words/ja/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

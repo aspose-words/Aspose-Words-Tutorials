@@ -266,6 +266,6 @@ Text from stream:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μετατρέψετε κείμενο RTF με κωδικοποίηση UTF-8 σε Java χρησιμοποιώντας το Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Πώς να ορίσετε επιλογές στο Aspose.Words for Java – πλήρης οδηγός](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Ανάκτηση κατεστραμμένου εγγράφου DOCX Word χρησιμοποιώντας Aspose.Words LoadOptions – Οδηγός Java](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [Πώς να μετατρέψετε κείμενο RTF με κωδικοποίηση UTF-8 σε Java χρησιμοποιώντας το Aspose.Words](/words/el/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Πώς να ορίσετε επιλογές στο Aspose.Words for Java – πλήρης οδηγός](/words/el/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Ανάκτηση κατεστραμμένου εγγράφου DOCX Word χρησιμοποιώντας Aspose.Words LoadOptions – Οδηγός Java](/words/el/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

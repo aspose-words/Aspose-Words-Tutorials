@@ -264,4 +264,4 @@ Chúng tôi vừa đi qua một ví dụ hoàn chỉnh, từ đầu đến cuố
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Tạo Tài Liệu Word Java – Thêm Hình Chữ Nhật với Hiệu Ứng Bóng](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Tạo Tài Liệu Word Java – Thêm Hình Chữ Nhật với Hiệu Ứng Bóng](/words/vi/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

@@ -306,6 +306,6 @@ Prêt pour l’étape suivante ? Essayez d’ajouter des balises de langue per
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer un document au format pdf avec Aspose.Words pour Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/english/java/document-converting/using-document-converting/)
-- [Comment créer des documents PDF avec Aspose.Words pour Java | Document Processing API](/words/english/java/)
+- [Comment enregistrer un document au format pdf avec Aspose.Words pour Java](/words/fr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Comment convertir Word en PDF avec Aspose.Words pour Java](/words/fr/java/document-converting/using-document-converting/)
+- [Comment créer des documents PDF avec Aspose.Words pour Java | Document Processing API](/words/fr/java/)

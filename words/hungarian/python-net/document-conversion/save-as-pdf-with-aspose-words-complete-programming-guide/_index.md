@@ -249,6 +249,6 @@ A szkript futtatása három fájlt hoz létre:
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan exportáljunk LaTeX‑et Word‑ből: DOCX konvertálása Markdown‑ra és mentés PDF‑ként](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Hogyan menthetünk dokumentumot PDF‑ként az Aspose.Words for Java‑val](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [docx mentése PDF‑ként az Aspose.Words‑szal – Teljes C# útmutató](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Hogyan exportáljunk LaTeX‑et Word‑ből: DOCX konvertálása Markdown‑ra és mentés PDF‑ként](/words/hu/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Hogyan menthetünk dokumentumot PDF‑ként az Aspose.Words for Java‑val](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [docx mentése PDF‑ként az Aspose.Words‑szal – Teljes C# útmutató](/words/hu/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

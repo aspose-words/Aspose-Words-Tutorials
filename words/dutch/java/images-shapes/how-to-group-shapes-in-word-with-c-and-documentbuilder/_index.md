@@ -282,5 +282,5 @@ Je kunt vervolgens de `new Document()`‑regel in het hoofdprogramma vervangen d
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Groepvorm maken in Word‑document met Aspose.Words voor .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Vormen invoegen in Word‑documenten met Aspose.Words voor .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Groepvorm maken in Word‑document met Aspose.Words voor .NET](/words/nl/net/working-with-shapes/add-group-shape/)
+- [Vormen invoegen in Word‑documenten met Aspose.Words voor .NET](/words/nl/net/working-with-shapes/insert-shape/)

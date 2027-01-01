@@ -217,6 +217,6 @@ if __name__ == "__main__":
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Corrupte DOCX herstellen – Complete gids met gebruik van Aspose.Words voor Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [Corrupte DOCX herstellen – Complete gids om herstelmodus in te schakelen & pagina te krijgen](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Corrupte DOCX herstellen en converteren naar PDF met Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Corrupte DOCX herstellen – Complete gids met gebruik van Aspose.Words voor Python](/words/nl/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Corrupte DOCX herstellen – Complete gids om herstelmodus in te schakelen & pagina te krijgen](/words/nl/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Corrupte DOCX herstellen en converteren naar PDF met Aspose.Words (Python)](/words/nl/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

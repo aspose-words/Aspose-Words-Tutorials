@@ -225,6 +225,6 @@ doc.LoadOptions.Password = "docPassword";
 
 以下のチュートリアルは本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/ja/net/programming-with-digital-signatures/sign-document/)
+- [Word Document - How to Remove Content](/words/ja/net/remove-content/)
+- [Sign Document](/words/ja/net/programming-with-digital-signatures/sign-document/)

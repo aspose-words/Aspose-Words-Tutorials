@@ -243,6 +243,6 @@ Prova det, justera alternativen efter ditt projekt, och låt dina PDF‑filer ta
 
 ## Vad bör du lära dig härnäst?
 
-- [Skapa tillgänglig PDF – Steg‑för‑steg‑guide för PDF/UA‑efterlevnad](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Avancerad PDF‑manipulering med Aspose.Words för Python: En omfattande guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Optimera PDF‑bokmärken med Aspose.Words för Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Skapa tillgänglig PDF – Steg‑för‑steg‑guide för PDF/UA‑efterlevnad](/words/sv/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Avancerad PDF‑manipulering med Aspose.Words för Python: En omfattande guide](/words/sv/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimera PDF‑bokmärken med Aspose.Words för Python](/words/sv/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

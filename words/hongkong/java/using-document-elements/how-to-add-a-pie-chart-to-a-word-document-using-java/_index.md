@@ -309,5 +309,5 @@ public class AddPieChart {
 
 以下教學與本指南所示技巧密切相關，能幫助您進一步掌握 API 的其他功能，並在專案中探索替代實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
+- [How to explode pie slice in Java – Aspose.Words chart tutorial](/words/zh-hant/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Create Pie Chart with Aspose.Words Java – Full Step‑by‑Step Guide](/words/zh-hant/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)

@@ -181,6 +181,6 @@ A „Enter text here” helyőrző világosszürke színben jelenik meg. A doboz
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Tartalomvezérlő hozzáadása Word dokumentumhoz Aspose.Words segítségével](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Üres Word dokumentum létrehozása és egyszerű szöveges vezérlő beszúrása](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [Hogyan mentsünk DOCX fájlt Java-val – Tartalomvezérlő beszúrási útmutató](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Tartalomvezérlő hozzáadása Word dokumentumhoz Aspose.Words segítségével](/words/hu/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Üres Word dokumentum létrehozása és egyszerű szöveges vezérlő beszúrása](/words/hu/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [Hogyan mentsünk DOCX fájlt Java-val – Tartalomvezérlő beszúrási útmutató](/words/hu/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

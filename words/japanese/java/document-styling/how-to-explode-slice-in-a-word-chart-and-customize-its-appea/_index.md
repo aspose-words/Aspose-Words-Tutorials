@@ -227,6 +227,6 @@ Feel free to experiment with different explosion values or doughnut hole percent
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words for Java を使用した縦棒チャートの作成方法](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word 文書でチャート軸を非表示にする方法](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Word 文書にバブルチャートを挿入する方法](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [Aspose.Words for Java を使用した縦棒チャートの作成方法](/words/ja/java/document-conversion-and-export/using-charts/)
+- [Word 文書でチャート軸を非表示にする方法](/words/ja/net/programming-with-charts/hide-chart-axis/)
+- [Word 文書にバブルチャートを挿入する方法](/words/ja/net/programming-with-charts/insert-bubble-chart/)

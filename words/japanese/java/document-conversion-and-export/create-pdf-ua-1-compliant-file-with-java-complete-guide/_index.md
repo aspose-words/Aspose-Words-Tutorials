@@ -226,6 +226,6 @@ public class PdfUaDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word からアクセシブルな PDF を作成 – PDF/UA に変換](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [DOCX からアクセシブルな PDF を作成 – 完全ガイド](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/english/java/document-converting/using-document-converting/)
+- [Word からアクセシブルな PDF を作成 – PDF/UA に変換](/words/ja/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [DOCX からアクセシブルな PDF を作成 – 完全ガイド](/words/ja/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Aspose.Words for Java を使用して Word を PDF に変換する方法](/words/ja/java/document-converting/using-document-converting/)

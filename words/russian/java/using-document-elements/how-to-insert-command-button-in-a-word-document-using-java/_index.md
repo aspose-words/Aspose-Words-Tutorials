@@ -212,6 +212,6 @@ public class InsertCommandButtonDemo {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создавать поля формы и добавлять содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Вставить поле формы Combo Box в документ Word](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [Вставить поле формы Check Box в документ Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [Как создавать поля формы и добавлять содержимое с помощью DocumentBuilder в Aspose.Words for Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Вставить поле формы Combo Box в документ Word](/words/ru/net/working-with-form-fields/insert-form-fields/)
+- [Вставить поле формы Check Box в документ Word](/words/ru/net/add-content-using-documentbuilder/insert-check-box-form-field/)

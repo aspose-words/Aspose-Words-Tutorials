@@ -232,6 +232,6 @@ Sinta‑se à vontade para experimentar outros tipos de controle, combinar múlt
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Inserir campo de formulário de entrada de texto em documento Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Criar um documento Word com tabela usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Inserir campo de formulário de entrada de texto em documento Word](/words/pt/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Criar um documento Word com tabela usando Aspose.Words](/words/pt/net/add-content-using-document-builder/build-table/)
+- [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/pt/net/header-footer-formatting/create-header-footer/)

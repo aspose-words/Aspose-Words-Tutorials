@@ -284,6 +284,6 @@ Boldog kódolást, és élvezze a Word dokumentumok Java‑val történő automa
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Add a Combo Box Form Field to a Word Document with Aspose.Words for .NET](/words/hu/net/add-content-using-documentbuilder/insert-combo-box/)
+- [How to Load Word Documents with Aspose.Words Java: Comprehensive Guide](/words/hu/java/document-operations/aspose-words-java-master-word-processing/)

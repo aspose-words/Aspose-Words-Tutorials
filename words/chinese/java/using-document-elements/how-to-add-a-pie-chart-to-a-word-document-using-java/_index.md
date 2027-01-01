@@ -307,5 +307,5 @@ public class AddPieChart {
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何在 Java 中突出饼图切片 – Aspose.Words 图表教程](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [使用 Aspose.Words Java 创建饼图 – 完整分步指南](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
+- [如何在 Java 中突出饼图切片 – Aspose.Words 图表教程](/words/zh/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [使用 Aspose.Words Java 创建饼图 – 完整分步指南](/words/zh/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)

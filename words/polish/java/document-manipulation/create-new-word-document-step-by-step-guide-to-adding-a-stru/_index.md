@@ -209,6 +209,6 @@ Jeśli ten przewodnik okazał się przydatny, rozważ dalsze tematy, takie jak *
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, pomagając Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy dokument Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Utwórz dokument Word przy użyciu Aspose.Words dla .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Utwórz nowy dokument Word](/words/pl/net/add-content-using-documentbuilder/create-new-document/)
+- [Utwórz dokument Word przy użyciu Aspose.Words dla .NET](/words/pl/net/add-content-using-document-builder/insert-paragraph/)
+- [Utwórz dokument Word z tabelą przy użyciu Aspose.Words](/words/pl/net/add-content-using-document-builder/build-table/)

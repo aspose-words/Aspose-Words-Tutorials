@@ -205,6 +205,6 @@ string TranslateWithCache(string text)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση Εγγράφου ως TXT – Πλήρης Οδηγός C# για Μετατροπή DOCX σε Απλό Κείμενο](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Χρήση Θεμάτων και Στυλ σε Έγγραφο Word](/words/english/net/programming-with-styles-and-themes/)
-- [Ορισμός Ιδιοτήτων Θέματος σε Έγγραφο Word](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [Αποθήκευση Εγγράφου ως TXT – Πλήρης Οδηγός C# για Μετατροπή DOCX σε Απλό Κείμενο](/words/el/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Χρήση Θεμάτων και Στυλ σε Έγγραφο Word](/words/el/net/programming-with-styles-and-themes/)
+- [Ορισμός Ιδιοτήτων Θέματος σε Έγγραφο Word](/words/el/net/programming-with-styles-and-themes/set-theme-properties/)

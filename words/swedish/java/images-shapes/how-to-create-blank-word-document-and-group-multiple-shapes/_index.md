@@ -153,5 +153,5 @@ Känn dig fri att anpassa koden för dina egna rapporterings- eller diagramgener
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar ett tomt Word-dokument och grupperar former i C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [Hur man grupperar former i Word och lägger till former i Word-dokument](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [Hur man skapar ett tomt Word-dokument och grupperar former i C#](/words/sv/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [Hur man grupperar former i Word och lägger till former i Word-dokument](/words/sv/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

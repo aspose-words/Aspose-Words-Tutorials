@@ -206,6 +206,6 @@ foreach (var mdFile in Directory.GetFiles(@"C:\Docs\MarkdownBatch", "*.md"))
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [ドキュメントを DOCX として保存 – Java で Markdown を Word に変換](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Aspose.Words for Java を使用して docx を markdown に変換する方法](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-- [Word を PDF として保存し、DOCX を Markdown に変換する方法](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [ドキュメントを DOCX として保存 – Java で Markdown を Word に変換](/words/ja/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Aspose.Words for Java を使用して docx を markdown に変換する方法](/words/ja/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Word を PDF として保存し、DOCX を Markdown に変換する方法](/words/ja/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

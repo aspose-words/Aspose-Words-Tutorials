@@ -181,6 +181,6 @@ Daha fazlasını keşfetmeye hazır mısınız? Gruba bir resim şekli ekleyin, 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words for .NET Kullanarak Word Belgelerine Şekil Ekleme](/words/english/net/working-with-shapes/insert-shape/)
-- [Aspose.Words ile Boş Word Belgesi Oluşturma – Adım Adım Kılavuz](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/tr/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET Kullanarak Word Belgelerine Şekil Ekleme](/words/tr/net/working-with-shapes/insert-shape/)
+- [Aspose.Words ile Boş Word Belgesi Oluşturma – Adım Adım Kılavuz](/words/tr/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

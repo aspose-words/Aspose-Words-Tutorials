@@ -259,6 +259,6 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как перевести docx на французский с помощью ИИ в C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [Как загрузить DOCX в C# – Полное руководство](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
+- [Как перевести docx на французский с помощью ИИ в C#](/words/ru/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Как загрузить DOCX в C# – Полное руководство](/words/ru/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Как переписать документ в C# – Загрузка, извлечение и редактирование DOCX](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)

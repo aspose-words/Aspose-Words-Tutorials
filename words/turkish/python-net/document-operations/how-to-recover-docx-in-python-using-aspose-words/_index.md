@@ -249,6 +249,6 @@ Farklı load seçenekleriyle, örneğin `LoadFormat` veya özel `LoadOptions` ba
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Bozuk DOCX Kurtarma – Word Belgesini Aç ve Yükle](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Bozuk DOCX Kurtar & Word'ı Markdown'a Dönüştür](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Python'da Aspose.Words Markdown Yükleme Seçeneklerinde Uzmanlaşarak Gelişmiş Belge İşleme](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Bozuk DOCX Kurtarma – Word Belgesini Aç ve Yükle](/words/tr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Bozuk DOCX Kurtar & Word'ı Markdown'a Dönüştür](/words/tr/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Python'da Aspose.Words Markdown Yükleme Seçeneklerinde Uzmanlaşarak Gelişmiş Belge İşleme](/words/tr/python-net/document-operations/aspose-words-markdown-load-options-python/)

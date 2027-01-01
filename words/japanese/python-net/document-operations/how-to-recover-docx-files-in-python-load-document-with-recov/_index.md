@@ -206,6 +206,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [破損した DOCX の復元 – Word 文書を開いてロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [破損した DOCX を復元し Word を Markdown に変換](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [docx を復元する – C# での破損 Word ファイルガイド](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [破損した DOCX の復元 – Word 文書を開いてロード](/words/ja/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [破損した DOCX を復元し Word を Markdown に変換](/words/ja/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [docx を復元する – C# での破損 Word ファイルガイド](/words/ja/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)

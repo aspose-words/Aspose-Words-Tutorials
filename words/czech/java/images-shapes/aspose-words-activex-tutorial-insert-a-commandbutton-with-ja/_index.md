@@ -220,6 +220,6 @@ Odtud můžete zkoumat další typy ovládacích prvků, automatizovat injekci V
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Používání OLE objektů a ActiveX ovládacích prvků v Aspose.Words pro Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Převod Wordu na RTF s tutoriálem Aspose.Words pro Java](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
+- [Používání OLE objektů a ActiveX ovládacích prvků v Aspose.Words pro Java](/words/cs/java/using-document-elements/using-ole-objects-and-activex/)
+- [Jak vytvořit formulářová pole a přidat obsah pomocí DocumentBuilder v Aspose.Words pro Java](/words/cs/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Převod Wordu na RTF s tutoriálem Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/saving-documents-as-rtf-format/)

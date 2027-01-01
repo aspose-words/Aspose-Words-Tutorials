@@ -231,5 +231,5 @@ print(f"Document contains {paragraphs} paragraphs.")
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Docx फ़ाइल को Markdown में बदलें](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Aspose.Words for Python में महारत: Markdown टेबल्स और लिस्ट्स का फॉर्मेटिंग](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
+- [Docx फ़ाइल को Markdown में बदलें](/words/hi/net/basic-conversions/docx-to-markdown/)
+- [Aspose.Words for Python में महारत: Markdown टेबल्स और लिस्ट्स का फॉर्मेटिंग](/words/hi/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)

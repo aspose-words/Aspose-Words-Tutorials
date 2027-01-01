@@ -240,6 +240,6 @@ try:
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Recuperare DOCX Corrotti – Aprire e Caricare Documento Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Recuperare DOCX Corrotti & Convertire Word in Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [come recuperare docx – impostare modalità di recupero & aprire file Word corrotti](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Recuperare DOCX Corrotti – Aprire e Caricare Documento Word](/words/it/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Recuperare DOCX Corrotti & Convertire Word in Markdown](/words/it/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [come recuperare docx – impostare modalità di recupero & aprire file Word corrotti](/words/it/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

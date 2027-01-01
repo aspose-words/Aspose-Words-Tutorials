@@ -206,6 +206,6 @@ Eksperimen dengan nilai‑nilai tersebut, gabungkan dengan opsi pemformatan lain
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara mengatur opsi di Aspose.Words untuk Java – panduan lengkap](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Ubah Jarak Paragraf Asia dan Inden dalam Dokumen Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Cara mengatur opsi di Aspose.Words untuk Java – panduan lengkap](/words/id/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Cara Mengatur LoadOptions di Aspose.Words untuk Java](/words/id/java/document-loading-and-saving/using-load-options/)
+- [Ubah Jarak Paragraf Asia dan Inden dalam Dokumen Word](/words/id/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

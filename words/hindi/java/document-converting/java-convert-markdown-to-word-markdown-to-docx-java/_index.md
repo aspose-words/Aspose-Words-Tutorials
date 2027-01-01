@@ -204,6 +204,6 @@ markdownDocument.save("custom_styled.docx");
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/english/java/document-converting/using-document-converting/)
-- [Aspose.Words for Java के साथ HTML को DOCX में बदलें](/words/english/java/document-converting/converting-html-documents/)
-- [Java में DOCX को PNG में कैसे बदलें – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/hi/java/document-converting/using-document-converting/)
+- [Aspose.Words for Java के साथ HTML को DOCX में बदलें](/words/hi/java/document-converting/converting-html-documents/)
+- [Java में DOCX को PNG में कैसे बदलें – Aspose.Words](/words/hi/java/document-converting/converting-documents-images/)

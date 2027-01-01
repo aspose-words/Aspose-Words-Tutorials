@@ -247,6 +247,6 @@ Bạn có thể thoải mái thử nghiệm với các giá trị `MaxSentences`
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lấy Văn bản trong Tài liệu Word bằng Ranges](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Lưu Tài liệu dưới dạng TXT – Hướng dẫn C# đầy đủ để Chuyển DOCX sang Văn bản Thuần](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Tải với Mã hóa trong Tài liệu Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Lấy Văn bản trong Tài liệu Word bằng Ranges](/words/vi/net/programming-with-ranges/ranges-get-text/)
+- [Lưu Tài liệu dưới dạng TXT – Hướng dẫn C# đầy đủ để Chuyển DOCX sang Văn bản Thuần](/words/vi/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Tải với Mã hóa trong Tài liệu Word](/words/vi/net/programming-with-loadoptions/load-with-encoding/)

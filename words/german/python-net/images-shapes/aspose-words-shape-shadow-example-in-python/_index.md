@@ -227,6 +227,6 @@ Fühlen Sie sich frei, mit verschiedenen Unschärfe‑Werten, Versätzen und Far
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Schatten zu Form in Python hinzufügen – Komplettes Aspose.Words Tutorial](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Wie man einen Schatten auf eine Form in Aspose.Words für Python setzt](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [Wie man PNG speichert und einen Schatten zu einer Form mit Aspose.Words hinzufügt](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [Schatten zu Form in Python hinzufügen – Komplettes Aspose.Words Tutorial](/words/de/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Wie man einen Schatten auf eine Form in Aspose.Words für Python setzt](/words/de/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [Wie man PNG speichert und einen Schatten zu einer Form mit Aspose.Words hinzufügt](/words/de/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)

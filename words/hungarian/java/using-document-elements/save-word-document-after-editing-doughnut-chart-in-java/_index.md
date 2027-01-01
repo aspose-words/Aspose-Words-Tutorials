@@ -178,6 +178,6 @@ Mindkét vizuális változás azonnal megjelenik Wordben.
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hogyan mentsünk dokumentumot PDF-ként az Aspose.Words for Java-val](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Word mentése jelszóval az Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [Hogyan hozzunk létre oszlopdiagramot az Aspose.Words for Java használatával](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Hogyan mentsünk dokumentumot PDF-ként az Aspose.Words for Java-val](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Word mentése jelszóval az Aspose.Words for Java használatával](/words/hu/java/document-loading-and-saving/advance-saving-options/)

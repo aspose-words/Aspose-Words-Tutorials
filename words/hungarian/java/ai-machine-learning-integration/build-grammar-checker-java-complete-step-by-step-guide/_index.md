@@ -318,6 +318,6 @@ You should see the console output similar to the sample shown earlier.
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan állítsuk be az irányt és töltsünk be szövegfájlokat az Aspose.Words for Java segítségével](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [Hogyan töltsünk be RTF dokumentumokat UTF-8 kódolással Java-ban az Aspose.Words használatával](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java&#58; Átfogó útmutató a Word dokumentumok feldolgozásához](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Hogyan állítsuk be az irányt és töltsünk be szövegfájlokat az Aspose.Words for Java segítségével](/words/hu/java/document-loading-and-saving/loading-text-files/)
+- [Hogyan töltsünk be RTF dokumentumokat UTF-8 kódolással Java-ban az Aspose.Words használatával](/words/hu/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java&#58; Átfogó útmutató a Word dokumentumok feldolgozásához](/words/hu/java/document-operations/aspose-words-java-master-word-processing/)

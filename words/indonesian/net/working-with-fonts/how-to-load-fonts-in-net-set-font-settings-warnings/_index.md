@@ -241,5 +241,5 @@ Kami telah membahas **cara memuat font** di .NET dengan:
 
 Tutorial berikutnya membahas topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Set Fonts Folders System And Custom Folder](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Set Fonts Folders System And Custom Folder](/words/id/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/id/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

@@ -265,6 +265,6 @@ Voel je vrij het patroon aan te passen voor jouw eigen document‑generatiebehoe
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe formulier‑velden maken en inhoud toevoegen met DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Docx opslaan als PDF met Java – Complete stapsgewijze gids](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
-- [Docx opslaan als markdown in Java – Complete stapsgewijze gids](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
+- [Hoe formulier‑velden maken en inhoud toevoegen met DocumentBuilder in Aspose.Words for Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Docx opslaan als PDF met Java – Complete stapsgewijze gids](/words/nl/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
+- [Docx opslaan als markdown in Java – Complete stapsgewijze gids](/words/nl/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)

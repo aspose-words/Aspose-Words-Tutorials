@@ -197,6 +197,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Δημιουργία κενής εγγράφου Word και προσθήκη σκιάς σε σχήμα – Πλήρης Οδηγός Python](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [Πώς να προσθέσετε σκιά σε σχήμα Word χρησιμοποιώντας Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [Προσθήκη σκιάς σε σχήμα στο Word με Python – Πλήρης Οδηγός](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [Δημιουργία κενής εγγράφου Word και προσθήκη σκιάς σε σχήμα – Πλήρης Οδηγός Python](/words/el/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Πώς να προσθέσετε σκιά σε σχήμα Word χρησιμοποιώντας Python](/words/el/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [Προσθήκη σκιάς σε σχήμα στο Word με Python – Πλήρης Οδηγός](/words/el/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

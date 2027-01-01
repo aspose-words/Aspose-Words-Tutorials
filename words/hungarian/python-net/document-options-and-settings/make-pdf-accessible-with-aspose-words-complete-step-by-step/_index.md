@@ -246,6 +246,6 @@ Próbáld ki, finomítsd a beállításokat a projektedhez, és engedd, hogy a P
 
 ## Mit érdemes még tanulni?
 
-- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Advanced PDF Manipulation with Aspose.Words for Python: A Comprehensive Guide](/words/hu/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimize PDF Bookmarks Using Aspose.Words for Python](/words/hu/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

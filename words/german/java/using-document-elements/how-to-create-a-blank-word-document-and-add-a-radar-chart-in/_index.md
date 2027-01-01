@@ -263,6 +263,6 @@ Experimentieren Sie gern mit dem Code, passen Sie die Abmessungen an oder ersetz
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Spalten‑Diagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-column-chart/)
-- [Streudiagramm in Word mit Aspose.Words für .NET erstellen](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Blasendiagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Spalten‑Diagramm in Word mit Aspose.Words für .NET einfügen](/words/de/net/working-with-charts/insert-column-chart/)
+- [Streudiagramm in Word mit Aspose.Words für .NET erstellen](/words/de/net/working-with-charts/insert-scatter-chart/)
+- [Blasendiagramm in Word mit Aspose.Words für .NET einfügen](/words/de/net/working-with-charts/insert-bubble-chart/)

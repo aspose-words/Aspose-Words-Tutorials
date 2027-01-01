@@ -219,4 +219,4 @@ Kodlamaktan keyif alın, ve LaTeX'inizin her zaman ilk denemede derlenmesi dile�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Belgeyi Txt Olarak Kaydet – Word Matematiklerini LaTeX'e Aktar (C#)](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Belgeyi Txt Olarak Kaydet – Word Matematiklerini LaTeX'e Aktar (C#)](/words/tr/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

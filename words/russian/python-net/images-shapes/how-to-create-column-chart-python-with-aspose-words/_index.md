@@ -177,6 +177,6 @@ print(f"Chart saved to {output_path}")
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать столбчатую диаграмму с помощью Aspose.Words для Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Вставить столбчатую диаграмму в Word, используя Aspose.Words для .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Вставить простую столбчатую диаграмму в Word, используя Aspose.Words для .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [Как создать столбчатую диаграмму с помощью Aspose.Words для Java](/words/ru/java/document-conversion-and-export/using-charts/)
+- [Вставить столбчатую диаграмму в Word, используя Aspose.Words для .NET](/words/ru/net/working-with-charts/insert-column-chart/)
+- [Вставить простую столбчатую диаграмму в Word, используя Aspose.Words для .NET](/words/ru/net/working-with-charts/insert-simple-column-chart/)

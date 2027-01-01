@@ -177,6 +177,6 @@ Dále prozkoumejte **API grafů Aspose.Words**, abyste přidali legendy, názvy 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Vložení sloupcového grafu do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Vložení jednoduchého sloupcového grafu do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/cs/java/document-conversion-and-export/using-charts/)
+- [Vložení sloupcového grafu do Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-column-chart/)
+- [Vložení jednoduchého sloupcového grafu do Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-simple-column-chart/)

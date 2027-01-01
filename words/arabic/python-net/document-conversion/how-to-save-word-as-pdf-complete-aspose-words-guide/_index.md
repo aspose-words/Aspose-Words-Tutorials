@@ -264,6 +264,6 @@ for filename in os.listdir(source_folder):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ المستند كـ pdf باستخدام Aspose.Words للـ Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [حفظ Word كـ PDF باستخدام Aspose.Words – دليل C# الكامل](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [حفظ docx كـ pdf باستخدام Aspose.Words – دليل C# الكامل](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [كيفية حفظ المستند كـ pdf باستخدام Aspose.Words للـ Java](/words/ar/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [حفظ Word كـ PDF باستخدام Aspose.Words – دليل C# الكامل](/words/ar/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [حفظ docx كـ pdf باستخدام Aspose.Words – دليل C# الكامل](/words/ar/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

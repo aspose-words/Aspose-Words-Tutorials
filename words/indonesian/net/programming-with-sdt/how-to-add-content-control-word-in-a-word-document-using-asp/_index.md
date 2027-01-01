@@ -144,6 +144,6 @@ Selanjutnya, jelajahi topik terkait seperti **mengikat content control ke data X
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menambahkan Konten Menggunakan Document Builder di Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/)
-- [Menambahkan Form Field Combo Box ke Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Menambahkan Form Field Check Box ke Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Menambahkan Konten Menggunakan Document Builder di Aspose.Words untuk .NET](/words/id/net/add-content-using-document-builder/)
+- [Menambahkan Form Field Combo Box ke Dokumen Word dengan Aspose.Words untuk .NET](/words/id/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Menambahkan Form Field Check Box ke Dokumen Word dengan Aspose.Words untuk .NET](/words/id/net/add-content-using-documentbuilder/insert-check-box/)

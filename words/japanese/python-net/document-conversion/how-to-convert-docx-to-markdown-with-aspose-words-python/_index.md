@@ -202,6 +202,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words を使用して Word 文書から markdown をエクスポートする方法](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
-- [Aspose.Words を使用して LaTeX 付きで docx を markdown として保存する方法](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [Aspose.Words を使用して Python で markdown を docx に変換する方法](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+- [Aspose.Words を使用して Word 文書から markdown をエクスポートする方法](/words/ja/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
+- [Aspose.Words を使用して LaTeX 付きで docx を markdown として保存する方法](/words/ja/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [Aspose.Words を使用して Python で markdown を docx に変換する方法](/words/ja/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)

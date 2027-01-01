@@ -218,6 +218,6 @@ Připraveni jít dál? Prozkoumejte tato související témata:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidání obsahu pomocí Document Builder v Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/)
-- [Vložení vloženého obrázku do dokumentu Word pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Vytvoření dokumentu Word s tabulkou pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Přidání obsahu pomocí Document Builder v Aspose.Words pro .NET](/words/cs/net/add-content-using-document-builder/)
+- [Vložení vloženého obrázku do dokumentu Word pomocí Aspose.Words](/words/cs/net/add-content-using-document-builder/insert-inline-image/)
+- [Vytvoření dokumentu Word s tabulkou pomocí Aspose.Words](/words/cs/net/add-content-using-document-builder/build-table/)

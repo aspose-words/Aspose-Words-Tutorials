@@ -201,6 +201,6 @@ A partir de aquí puedes explorar banderas adicionales como `setImportTables`, c
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cargar subrayado markdown en Java – guía de programación completa](/words/english/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
-- [Cómo cargar Markdown en Java – Guía completa](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
-- [Cómo leer y cargar un archivo Markdown en Java con Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Cargar subrayado markdown en Java – guía de programación completa](/words/es/java/document-loading-and-saving/load-markdown-underline-in-java-complete-programming-guide/)
+- [Cómo cargar Markdown en Java – Guía completa](/words/es/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Cómo leer y cargar un archivo Markdown en Java con Aspose.Words](/words/es/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)

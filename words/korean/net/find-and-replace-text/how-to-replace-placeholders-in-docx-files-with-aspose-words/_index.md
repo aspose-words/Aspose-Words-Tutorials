@@ -266,6 +266,6 @@ Aspose.Words는 저장 시 스트리밍 방식으로 문서를 처리합니다. 
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Words를 사용하여 워드 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Aspose.Words for .NET을 사용하여 워드 문서에 동적 머리글 날짜 삽입](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Aspose.Words로 빈 워드 문서 만들기 – 단계별 가이드](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Aspose.Words를 사용하여 워드 문서에 인라인 이미지 삽입](/words/ko/net/add-content-using-document-builder/insert-inline-image/)
+- [Aspose.Words for .NET을 사용하여 워드 문서에 동적 머리글 날짜 삽입](/words/ko/net/working-with-headers-and-footers/insert-header-date/)
+- [Aspose.Words로 빈 워드 문서 만들기 – 단계별 가이드](/words/ko/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

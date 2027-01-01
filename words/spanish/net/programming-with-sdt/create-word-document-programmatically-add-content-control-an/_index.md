@@ -229,6 +229,6 @@ A continuación, podrías explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear nuevo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Crear documento Word con encabezado y pie de página usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Crear un documento Word con tabla usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Crear nuevo documento Word](/words/es/net/add-content-using-documentbuilder/create-new-document/)
+- [Crear documento Word con encabezado y pie de página usando Aspose.Words](/words/es/net/header-footer-formatting/create-header-footer/)
+- [Crear un documento Word con tabla usando Aspose.Words](/words/es/net/add-content-using-document-builder/build-table/)

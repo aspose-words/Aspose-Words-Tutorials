@@ -193,6 +193,6 @@ Dưới đây là một script tự chứa tích hợp tất cả các bước �
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi Word sang PDF bằng Aspose.Words cho Java](/words/english/java/document-converting/using-document-converting/)
-- [Lưu Word dưới dạng PDF với Aspose Words – Hướng dẫn C# hoàn chỉnh](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Lưu PDF sang định dạng Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Cách chuyển đổi Word sang PDF bằng Aspose.Words cho Java](/words/vi/java/document-converting/using-document-converting/)
+- [Lưu Word dưới dạng PDF với Aspose Words – Hướng dẫn C# hoàn chỉnh](/words/vi/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Lưu PDF sang định dạng Word (Docx)](/words/vi/net/basic-conversions/pdf-to-docx/)

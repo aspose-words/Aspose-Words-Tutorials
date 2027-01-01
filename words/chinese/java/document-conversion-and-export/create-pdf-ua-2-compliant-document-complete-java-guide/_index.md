@@ -241,6 +241,6 @@ saveOptions.setUserPassword("userSecret");
 
 ## 接下来您应该学习什么？
 
-- [从 Word 创建可访问 PDF – 转换为 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
+- [从 Word 创建可访问 PDF – 转换为 PDF/UA](/words/zh/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/zh/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/zh/java/document-converting/using-document-converting/)

@@ -194,6 +194,6 @@ Sonuç dosyasını Microsoft Word veya LibreOffice Writer’da açarak değişik
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım adım açıklamalar ve çalışan kod örnekleri sunar; böylece ek API özelliklerini kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Words Processing with Footnote and Endnote](/words/english/net/working-with-footnote-and-endnote/)
-- [Set Footnote And End Note Position](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Words Processing with Footnote and Endnote](/words/tr/net/working-with-footnote-and-endnote/)
+- [Set Footnote And End Note Position](/words/tr/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [How to Display Aspose.Words Version Info in Java: A Comprehensive Guide](/words/tr/java/getting-started/aspose-words-java-version-info/)

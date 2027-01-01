@@ -230,4 +230,4 @@ Anda kini tahu cara **mengekspor Word ke PDF** dan menghasilkan file yang mematu
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekspor Struktur Dokumen Word ke Dokumen PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Ekspor Struktur Dokumen Word ke Dokumen PDF](/words/id/net/programming-with-pdfsaveoptions/export-document-structure/)

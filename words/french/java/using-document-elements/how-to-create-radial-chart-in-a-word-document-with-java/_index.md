@@ -185,6 +185,6 @@ Explorez des sujets connexes tels que **how to insert chart** à partir de sourc
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un graphique en colonnes avec Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Créer un document Word Java – Ajouter une forme rectangle avec effet d’ombre](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Définir les options par défaut pour les étiquettes de données dans un graphique](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Comment créer un graphique en colonnes avec Aspose.Words for Java](/words/fr/java/document-conversion-and-export/using-charts/)
+- [Créer un document Word Java – Ajouter une forme rectangle avec effet d’ombre](/words/fr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Définir les options par défaut pour les étiquettes de données dans un graphique](/words/fr/net/programming-with-charts/default-options-for-data-labels/)

@@ -228,4 +228,4 @@ Boldog kódolást, és legyen a markdownod mindig tiszta és képgazdag!
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Hogyan ágyazz be képeket a markdownba DOCX konvertálásakor](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Hogyan ágyazz be képeket a markdownba DOCX konvertálásakor](/words/hu/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

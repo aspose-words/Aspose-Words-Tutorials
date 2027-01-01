@@ -207,6 +207,6 @@ Buradan şu konuları keşfedebilirsiniz:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Docx'i markdown'a dönüştür – Matematik denklemlerini LaTeX'e dışa aktar Aspose.Words ile](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Matematik dışa aktarımıyla DOCX'i Markdown'a dönüştür – Tam Java Rehberi](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [Aspose.Words for Java ile Word'ü Markdown'a dönüştür](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Docx'i markdown'a dönüştür – Matematik denklemlerini LaTeX'e dışa aktar Aspose.Words ile](/words/tr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Matematik dışa aktarımıyla DOCX'i Markdown'a dönüştür – Tam Java Rehberi](/words/tr/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [Aspose.Words for Java ile Word'ü Markdown'a dönüştür](/words/tr/java/document-loading-and-saving/saving-documents-as-markdown/)

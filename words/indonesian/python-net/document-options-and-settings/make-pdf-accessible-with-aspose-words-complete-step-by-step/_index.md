@@ -245,6 +245,6 @@ Cobalah, sesuaikan opsi sesuai proyek Anda, dan biarkan PDF Anda dapat dibaca ol
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Buat PDF yang Dapat Diakses – Panduan Langkah‑per‑Langkah untuk Kepatuhan PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Manipulasi PDF Lanjutan dengan Aspose.Words untuk Python: Panduan Komprehensif](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Optimalkan Bookmark PDF Menggunakan Aspose.Words untuk Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Buat PDF yang Dapat Diakses – Panduan Langkah‑per‑Langkah untuk Kepatuhan PDF/UA](/words/id/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Manipulasi PDF Lanjutan dengan Aspose.Words untuk Python: Panduan Komprehensif](/words/id/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimalkan Bookmark PDF Menggunakan Aspose.Words untuk Python](/words/id/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

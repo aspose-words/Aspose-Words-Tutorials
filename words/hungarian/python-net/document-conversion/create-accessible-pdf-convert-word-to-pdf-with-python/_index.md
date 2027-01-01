@@ -228,6 +228,6 @@ Ne feledd, a valóban akadálymentes PDF kulcsa egy jól strukturált forrásdok
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek a további API‑funkciók elsajátításában és alternatív megvalósítási módok felfedezésében saját projektjeidben.
 
-- [Akadálymentes PDF létrehozása Word‑ből – Konvertálás PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Akadálymentes PDF – Lépésről‑lépésre útmutató a PDF/UA megfeleléshez](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Hogyan konvertáljunk Word-et PDF-be az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
+- [Akadálymentes PDF létrehozása Word‑ből – Konvertálás PDF/UA](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Akadálymentes PDF – Lépésről‑lépésre útmutató a PDF/UA megfeleléshez](/words/hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Hogyan konvertáljunk Word-et PDF-be az Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)

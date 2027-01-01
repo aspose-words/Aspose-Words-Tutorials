@@ -263,4 +263,4 @@ class Program
 
 ## Tutoriels associés
 
-- [Créer un PDF accessible – Guide étape par étape pour la conformité PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Créer un PDF accessible – Guide étape par étape pour la conformité PDF/UA](/words/fr/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

@@ -270,6 +270,6 @@ Masz więcej pytań o **convert word document to pdf python** lub chcesz zobaczy
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Convert Word to PDF Using Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Create Accessible PDF from Word – Convert to PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [How to Convert Word to PDF Using Aspose.Words for Java](/words/pl/java/document-converting/using-document-converting/)
+- [Convert Word File to PDF](/words/pl/net/basic-conversions/docx-to-pdf/)
+- [Create Accessible PDF from Word – Convert to PDF/UA](/words/pl/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)

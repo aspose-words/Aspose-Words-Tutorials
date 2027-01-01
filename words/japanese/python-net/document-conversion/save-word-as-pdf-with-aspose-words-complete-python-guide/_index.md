@@ -218,6 +218,6 @@ Python で Aspose.Words を使用して **save Word as PDF** するために必�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for Java を使用した Word から PDF への変換方法](/words/english/java/document-converting/using-document-converting/)
-- [Aspose.Words で Word を PDF に保存 – 完全な C# ガイド](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Word から LaTeX をエクスポートする方法：DOCX を Markdown に変換し PDF として保存](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Aspose.Words for Java を使用した Word から PDF への変換方法](/words/ja/java/document-converting/using-document-converting/)
+- [Aspose.Words で Word を PDF に保存 – 完全な C# ガイド](/words/ja/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word から LaTeX をエクスポートする方法：DOCX を Markdown に変換し PDF として保存](/words/ja/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

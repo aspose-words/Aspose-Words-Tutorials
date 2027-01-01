@@ -255,6 +255,6 @@ Found 3 equation(s).
 
 以下教程涵盖与本指南紧密相关的主题，基于演示的技术构建。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [将文档保存为 Txt – 在 C# 中将 Word 公式导出为 LaTeX](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [将 docx 保存为 txt – 使用 C# 将 Word 公式导出为 LaTeX](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [将文档保存为 TXT – 完整的 C# 指南，将 DOCX 转换为纯文本](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [将文档保存为 Txt – 在 C# 中将 Word 公式导出为 LaTeX](/words/zh/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [将 docx 保存为 txt – 使用 C# 将 Word 公式导出为 LaTeX](/words/zh/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [将文档保存为 TXT – 完整的 C# 指南，将 DOCX 转换为纯文本](/words/zh/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

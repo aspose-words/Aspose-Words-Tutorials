@@ -226,5 +226,5 @@ Abbiamo coperto **how to use aspose** per eseguire una correzione grammaticale c
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Riepilogo e traduzione AI in Python&#58; Guida Aspose.Words e OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Come gestire le variabili di documento con Aspose.Words in Python&#58; Guida completa](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Riepilogo e traduzione AI in Python&#58; Guida Aspose.Words e OpenAI](/words/it/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Come gestire le variabili di documento con Aspose.Words in Python&#58; Guida completa](/words/it/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

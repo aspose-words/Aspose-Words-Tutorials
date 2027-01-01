@@ -219,6 +219,6 @@ A: Используйте `pdf_opts.font_embedding_mode = aw.saving.FontEmbeddin
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как конвертировать Word в PDF с помощью Aspose.Words для Java](/words/english/java/document-converting/using-document-converting/)
-- [Сохранить Word как PDF с Aspose.Words – Полное руководство на C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Как экспортировать LaTeX из Word: конвертировать DOCX в Markdown и сохранить как PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Как конвертировать Word в PDF с помощью Aspose.Words для Java](/words/ru/java/document-converting/using-document-converting/)
+- [Сохранить Word как PDF с Aspose.Words – Полное руководство на C#](/words/ru/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Как экспортировать LaTeX из Word: конвертировать DOCX в Markdown и сохранить как PDF](/words/ru/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

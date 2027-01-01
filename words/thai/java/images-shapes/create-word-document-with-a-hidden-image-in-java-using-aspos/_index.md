@@ -172,6 +172,6 @@ public class HiddenShapeDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [แทรกรูปภาพแบบ Inline ในเอกสาร Word ด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [แทรกรูปภาพแบบ Floating ในเอกสาร Word](/words/english/net/add-content-using-documentbuilder/insert-floating-image/)
-- [สร้างเอกสาร Word ด้วย Java – เพิ่ม Rectangle Shape พร้อมเอฟเฟกต์เงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [แทรกรูปภาพแบบ Inline ในเอกสาร Word ด้วย Aspose.Words](/words/th/net/add-content-using-document-builder/insert-inline-image/)
+- [แทรกรูปภาพแบบ Floating ในเอกสาร Word](/words/th/net/add-content-using-documentbuilder/insert-floating-image/)
+- [สร้างเอกสาร Word ด้วย Java – เพิ่ม Rectangle Shape พร้อมเอฟเฟกต์เงา](/words/th/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

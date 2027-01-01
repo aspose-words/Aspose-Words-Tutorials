@@ -223,6 +223,6 @@ A program futtatása létrehozza a `BlankDocument_WithFrenchText.docx` Word fáj
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Word dokumentum létrehozása Aspose.Words segítségével .NET-hez](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Többoldalas Word dokumentum létrehozása Aspose.Words-szal](/words/english/net/add-content-using-document-builder/insert-break/)
-- [Word dokumentum létrehozása és stílusozása Aspose.Words .NET-ben](/words/english/net/document-styling/apply-paragraph-style/)
+- [Word dokumentum létrehozása Aspose.Words segítségével .NET-hez](/words/hu/net/add-content-using-document-builder/insert-paragraph/)
+- [Többoldalas Word dokumentum létrehozása Aspose.Words-szal](/words/hu/net/add-content-using-document-builder/insert-break/)
+- [Word dokumentum létrehozása és stílusozása Aspose.Words .NET-ben](/words/hu/net/document-styling/apply-paragraph-style/)

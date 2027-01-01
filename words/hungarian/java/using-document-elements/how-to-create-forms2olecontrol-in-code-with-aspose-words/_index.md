@@ -275,6 +275,6 @@ Most már tudod, hogyan **hozz létre forms2olecontrol-t kódból** az Aspose.Wo
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozhatunk létre űrlapmezőket és adhatunk hozzá tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
-- [Téglalap alakzat létrehozása Wordben az Aspose.Words‑szal – lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Hogyan hozhatunk létre űrlapmezőket és adhatunk hozzá tartalmat a DocumentBuilder segítségével az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Csoport alakzat létrehozása Word dokumentumban az Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/add-group-shape/)
+- [Téglalap alakzat létrehozása Wordben az Aspose.Words‑szal – lépésről‑lépésre útmutató](/words/hu/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

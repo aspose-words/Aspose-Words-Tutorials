@@ -198,6 +198,6 @@ public class AddLeaderLinesDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for Java を使用して縦棒グラフを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
-- [チャートの軸に日付時刻値を追加する](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [Aspose.Words for .NET を使用して Word に縦棒グラフを挿入する](/words/english/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for Java を使用して縦棒グラフを作成する方法](/words/ja/java/document-conversion-and-export/using-charts/)
+- [チャートの軸に日付時刻値を追加する](/words/ja/net/programming-with-charts/date-time-values-to-axis/)
+- [Aspose.Words for .NET を使用して Word に縦棒グラフを挿入する](/words/ja/net/working-with-charts/insert-column-chart/)

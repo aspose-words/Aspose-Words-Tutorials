@@ -252,6 +252,6 @@ Artık Aspose.Words ile veri **mail merge** (posta birleştirme) yapmayı, **bir
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [How to replace placeholders in docx files with Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [How to Merge Multiple DOCX Files Using Aspose.Words for Java](/words/english/java/document-merging/using-document-merging/)
+- [How to replace placeholders in docx files with Aspose.Words](/words/tr/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [How to Mail Merge and Convert DOCX to PDF in C# – Complete Aspose Guide](/words/tr/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [How to Merge Multiple DOCX Files Using Aspose.Words for Java](/words/tr/java/document-merging/using-document-merging/)

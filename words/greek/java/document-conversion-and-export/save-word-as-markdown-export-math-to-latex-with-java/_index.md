@@ -218,6 +218,6 @@ public class MathToLatexMarkdown {
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να εξάγετε LaTeX από το Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Μετατροπή docx σε markdown – Εξαγωγή εξισώσεων μαθηματικών σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Πώς να μετατρέψετε το Word σε PDF χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
+- [Πώς να εξάγετε LaTeX από το Word: Μετατροπή DOCX σε Markdown & Αποθήκευση ως PDF](/words/el/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Μετατροπή docx σε markdown – Εξαγωγή εξισώσεων μαθηματικών σε LaTeX με Aspose.Words](/words/el/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Πώς να μετατρέψετε το Word σε PDF χρησιμοποιώντας Aspose.Words για Java](/words/el/java/document-converting/using-document-converting/)

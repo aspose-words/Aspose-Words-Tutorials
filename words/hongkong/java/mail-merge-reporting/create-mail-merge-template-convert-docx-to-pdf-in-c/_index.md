@@ -259,4 +259,4 @@ class Program
 
 ## 相關教學
 
-- [建立可存取的 PDF – PDF/UA 合規步驟指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [建立可存取的 PDF – PDF/UA 合規步驟指南](/words/zh-hant/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

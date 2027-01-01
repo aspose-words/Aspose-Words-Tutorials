@@ -197,4 +197,4 @@ Document processed and saved successfully.
 
 ## 接下来你应该学习什么？
 
-- [如何检测 Aspose.Words 中的字体 – 处理警告与设置](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [如何检测 Aspose.Words 中的字体 – 处理警告与设置](/words/zh/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

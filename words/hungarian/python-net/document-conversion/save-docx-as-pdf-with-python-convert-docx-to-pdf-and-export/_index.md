@@ -182,6 +182,6 @@ Ha elakadsz, vagy ötleteid vannak a tutorial bővítésére – például **sav
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan menthetünk dokumentumot pdf‑ként Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Hozzáférhető PDF létrehozása DOCX‑ből – Teljes útmutató](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Hogyan konvertáljunk Word‑et PDF‑re Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
+- [Hogyan menthetünk dokumentumot pdf‑ként Aspose.Words for Java használatával](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hozzáférhető PDF létrehozása DOCX‑ből – Teljes útmutató](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Hogyan konvertáljunk Word‑et PDF‑re Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)

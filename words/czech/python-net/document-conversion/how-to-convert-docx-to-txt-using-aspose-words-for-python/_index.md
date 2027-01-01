@@ -213,6 +213,6 @@ Jste připraveni automatizovat svůj pipeline dokumentace? Zkuste převést dáv
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést docx na txt v Pythonu s Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [convert docx to txt a export rovnic z Word jako LaTeX – Kompletní průvodce](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [Převést docx na txt – Kompletní průvodce ukládáním Word jako prostý text](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Jak převést docx na txt v Pythonu s Aspose.Words](/words/cs/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [convert docx to txt a export rovnic z Word jako LaTeX – Kompletní průvodce](/words/cs/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [Převést docx na txt – Kompletní průvodce ukládáním Word jako prostý text](/words/cs/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

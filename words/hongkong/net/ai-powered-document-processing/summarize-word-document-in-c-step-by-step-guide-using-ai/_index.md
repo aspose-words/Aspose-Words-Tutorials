@@ -279,6 +279,6 @@ dotnet run
 
 以下教學與本指南所示技巧密切相關，能幫助您進一步精通 API 功能並探索其他實作方式：
 
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Load Encrypted In Word Document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Use Temp Folder In Word Document](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Load With Encoding In Word Document](/words/zh-hant/net/programming-with-loadoptions/load-with-encoding/)
+- [Load Encrypted In Word Document](/words/zh-hant/net/programming-with-loadoptions/load-encrypted-document/)
+- [Use Temp Folder In Word Document](/words/zh-hant/net/programming-with-loadoptions/use-temp-folder/)

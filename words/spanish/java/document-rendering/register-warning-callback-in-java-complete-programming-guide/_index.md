@@ -233,5 +233,5 @@ Con este conocimiento puedes proteger tus pipelines de procesamiento de document
 
 ## Tutoriales Relacionados
 
-- [Capturar Advertencias de Sustitución de Fuentes en Java con Aspose.Words – Guía Completa](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Callback de Advertencia en Documento Word](/words/english/net/programming-with-loadoptions/warning-callback/)
+- [Capturar Advertencias de Sustitución de Fuentes en Java con Aspose.Words – Guía Completa](/words/es/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Callback de Advertencia en Documento Word](/words/es/net/programming-with-loadoptions/warning-callback/)

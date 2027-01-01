@@ -177,6 +177,6 @@ Qual é o próximo passo? Experimente trocar o modo de recuperação para `RECOV
 
 ## Tutoriais Relacionados
 
-- [Aspose.Words Java&#58; Guia Abrangente para Processamento de Documentos Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Como Converter Word para PDF Usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-- [Como Comparar Dois Arquivos Word com Aspose.Words para Java](/words/english/java/document-manipulation/comparing-documents/)
+- [Aspose.Words Java&#58; Guia Abrangente para Processamento de Documentos Word](/words/pt/java/document-operations/aspose-words-java-master-word-processing/)
+- [Como Converter Word para PDF Usando Aspose.Words para Java](/words/pt/java/document-converting/using-document-converting/)
+- [Como Comparar Dois Arquivos Word com Aspose.Words para Java](/words/pt/java/document-manipulation/comparing-documents/)

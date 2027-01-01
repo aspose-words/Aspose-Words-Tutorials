@@ -195,6 +195,6 @@ public class SignWord {
 
 以下教學與本指南所示技術緊密相關，能在此基礎上進一步深化。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索替代實作方式。
 
-- [使用 Aspose.Words for Java 驗證數位簽章](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Aspose Words Java 數位簽章管理](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Aspose Words Java 數位簽章管理](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
+- [使用 Aspose.Words for Java 驗證數位簽章](/words/zh-hant/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Aspose Words Java 數位簽章管理](/words/zh-hant/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Aspose Words Java 數位簽章管理](/words/zh-hant/java/security-protection/aspose-words-java-digital-signature-management/)

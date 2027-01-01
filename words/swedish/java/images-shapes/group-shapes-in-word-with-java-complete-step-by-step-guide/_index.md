@@ -261,6 +261,6 @@ Dolda former **skrivs inte** ut som standard i Word, vilket kan vara användbart
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Använda dokumentformer i Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Skapa Word-dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Rendera former i Aspose.Words för Java](/words/english/java/rendering-documents/rendering-shapes/)
+- [Använda dokumentformer i Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-document-shapes/)
+- [Skapa Word-dokument Java – Lägg till rektangel‑form med skuggeffekt](/words/sv/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Rendera former i Aspose.Words för Java](/words/sv/java/rendering-documents/rendering-shapes/)

@@ -169,6 +169,6 @@ Kopiera följande klass till ditt projekt, justera filsökvägarna och kör den.
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Skapa Word spridningsdiagram med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Hur man skapar stapeldiagram med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-charts/)
+- [Skapa Word spridningsdiagram med Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-scatter-chart/)
+- [Infoga stapeldiagram i Word med Aspose.Words för .NET](/words/sv/net/working-with-charts/insert-column-chart/)

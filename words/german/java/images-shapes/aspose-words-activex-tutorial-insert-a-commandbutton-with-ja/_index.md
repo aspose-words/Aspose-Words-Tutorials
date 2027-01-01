@@ -220,6 +220,6 @@ Ab hier können Sie weitere Steuerelementtypen erkunden, die VBA‑Makro‑Einf�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Verwendung von OLE‑Objekten und ActiveX‑Steuerelementen in Aspose.Words für Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Erstellen von Formularfeldern und Hinzufügen von Inhalten mit DocumentBuilder in Aspose.Words für Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Word nach RTF konvertieren mit Aspose.Words für Java Tutorial](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
+- [Verwendung von OLE‑Objekten und ActiveX‑Steuerelementen in Aspose.Words für Java](/words/de/java/using-document-elements/using-ole-objects-and-activex/)
+- [Erstellen von Formularfeldern und Hinzufügen von Inhalten mit DocumentBuilder in Aspose.Words für Java](/words/de/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Word nach RTF konvertieren mit Aspose.Words für Java Tutorial](/words/de/java/document-loading-and-saving/saving-documents-as-rtf-format/)

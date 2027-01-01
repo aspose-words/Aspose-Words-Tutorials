@@ -208,6 +208,6 @@ Teraz wiesz, jak **utworzyć pusty dokument Word** przy użyciu Aspose.Words for
 
 Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to create plain text file with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/english/java/document-conversion-and-export/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/pl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to create plain text file with Aspose.Words for Java](/words/pl/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [How to Add Watermark – Document Conversion and Export with Aspose.Words for Java](/words/pl/java/document-conversion-and-export/)

@@ -216,6 +216,6 @@ Menjalankan program akan membuat file bernama **fruit-pie.png**. Buka file terse
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Sisipkan Diagram Sebar](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [Sisipkan Diagram Area](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [Cara membuat diagram kolom menggunakan Aspose.Words untuk Java](/words/id/java/document-conversion-and-export/using-charts/)
+- [Sisipkan Diagram Sebar](/words/id/net/programming-with-charts/insert-scatter-chart/)
+- [Sisipkan Diagram Area](/words/id/net/programming-with-charts/insert-area-chart/)

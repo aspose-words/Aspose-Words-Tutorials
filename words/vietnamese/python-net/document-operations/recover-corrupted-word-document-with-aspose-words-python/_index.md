@@ -208,6 +208,6 @@ Nếu bạn gặp bất kỳ khó khăn nào—có thể là một đoạn XML l
 
 ## Bạn nên học gì tiếp theo?
 
-- [Khôi phục DOCX bị hỏng – Mở & Tải tài liệu Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Khôi phục DOCX bị hỏng & Chuyển đổi Word sang Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Cách triển khai Bình luận và Trả lời trong tài liệu Word bằng Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Khôi phục DOCX bị hỏng – Mở & Tải tài liệu Word](/words/vi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Khôi phục DOCX bị hỏng & Chuyển đổi Word sang Markdown](/words/vi/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Cách triển khai Bình luận và Trả lời trong tài liệu Word bằng Aspose.Words for Python](/words/vi/python-net/annotations-comments/aspose-words-python-comments-replies/)

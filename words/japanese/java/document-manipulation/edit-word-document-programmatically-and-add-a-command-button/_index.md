@@ -247,4 +247,4 @@ public class WordButtonDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [プログラムで Word 文書を作成し、ActiveX ボタンを追加する](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [プログラムで Word 文書を作成し、ActiveX ボタンを追加する](/words/ja/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

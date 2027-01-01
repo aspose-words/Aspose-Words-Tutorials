@@ -195,5 +195,5 @@ Har du frågor om kantfall—som hantering av makron, krypterade Word‑filer el
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Exportera Word‑dokumentets sidhuvud/sidfot bokmärken till PDF‑dokument](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Spara Word som PDF med Aspose.Words – Komplett C#‑guide](/words/sv/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Exportera Word‑dokumentets sidhuvud/sidfot bokmärken till PDF‑dokument](/words/sv/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

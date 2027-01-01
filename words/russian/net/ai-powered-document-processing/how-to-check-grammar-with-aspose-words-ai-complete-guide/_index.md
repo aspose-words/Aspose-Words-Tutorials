@@ -248,5 +248,5 @@ Issues found: 3 (processed in 1.42s)
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как интегрировать AI с Aspose.Words для Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words для Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Как интегрировать AI с Aspose.Words для Java – AI & ML](/words/ru/java/ai-machine-learning-integration/)
+- [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words для Java](/words/ru/java/document-loading-and-saving/loading-and-saving-html-documents/)

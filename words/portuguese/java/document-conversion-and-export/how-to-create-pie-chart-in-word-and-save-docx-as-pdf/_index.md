@@ -186,6 +186,6 @@ Sinta‑se à vontade para experimentar diferentes conjuntos de dados, opções 
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [How to insert a pie chart into a Word document using Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [How to save word as pdf and create accessible PDF in Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [How to create chart in Word with Java and Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [How to insert a pie chart into a Word document using Java](/words/pt/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [How to save word as pdf and create accessible PDF in Java](/words/pt/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [How to create chart in Word with Java and Aspose.Words](/words/pt/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

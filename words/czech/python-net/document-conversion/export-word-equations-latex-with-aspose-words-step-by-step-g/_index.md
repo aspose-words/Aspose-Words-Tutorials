@@ -208,4 +208,4 @@ Neváhejte experimentovat s nastavením a integrovat skript do vašeho pipeline 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou ovládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit docx jako txt – export Word Math do LaTeX s C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Uložit docx jako txt – export Word Math do LaTeX s C#](/words/cs/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

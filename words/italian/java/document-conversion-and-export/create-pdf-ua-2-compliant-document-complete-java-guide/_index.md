@@ -241,6 +241,6 @@ Tutti questi si basano sul modello di base appena mostrato: carica → configura
 
 ## Cosa dovresti imparare dopo?
 
-- [Crea PDF accessibile da Word – Converti a PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Come salvare un documento come PDF con Aspose.Words per Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Come convertire Word in PDF usando Aspose.Words per Java](/words/english/java/document-converting/using-document-converting/)
+- [Crea PDF accessibile da Word – Converti a PDF/UA](/words/it/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Come salvare un documento come PDF con Aspose.Words per Java](/words/it/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Come convertire Word in PDF usando Aspose.Words per Java](/words/it/java/document-converting/using-document-converting/)

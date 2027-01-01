@@ -231,6 +231,6 @@ Känn dig fri att experimentera med andra kontrolltyper, kombinera flera placeho
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Infoga textinmatningsformulärfält i Word-dokument](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Skapa ett Word-dokument med tabell med Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Skapa Word-dokument med sidhuvud och sidfot med Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Infoga textinmatningsformulärfält i Word-dokument](/words/sv/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Skapa ett Word-dokument med tabell med Aspose.Words](/words/sv/net/add-content-using-document-builder/build-table/)
+- [Skapa Word-dokument med sidhuvud och sidfot med Aspose.Words](/words/sv/net/header-footer-formatting/create-header-footer/)

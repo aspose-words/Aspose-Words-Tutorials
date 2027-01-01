@@ -227,6 +227,6 @@ for shp in doc.get_child_nodes(aw.NodeType.SHAPE, True):
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Προσθήκη σκιάς σε σχήμα σε Python – Πλήρες tutorial Aspose.Words](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Πώς να ορίσετε σκιά σε σχήμα στο Aspose.Words for Python](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [Πώς να αποθηκεύσετε PNG και να προσθέσετε σκιά σε σχήμα με Aspose.Words](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [Προσθήκη σκιάς σε σχήμα σε Python – Πλήρες tutorial Aspose.Words](/words/el/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Πώς να ορίσετε σκιά σε σχήμα στο Aspose.Words for Python](/words/el/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [Πώς να αποθηκεύσετε PNG και να προσθέσετε σκιά σε σχήμα με Aspose.Words](/words/el/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)

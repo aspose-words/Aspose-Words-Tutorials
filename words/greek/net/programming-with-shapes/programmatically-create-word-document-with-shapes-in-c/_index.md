@@ -168,5 +168,5 @@ Console.WriteLine($"Document saved to {outputPath}");
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Δημιουργία Εγγράφου Word – Εισαγωγή Σχήματος Ορθογωνίου & Σκιά σε C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
-- [Δημιουργία εγγράφου Word προγραμματιστικά και ομαδοποίηση σχημάτων σε C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
+- [Δημιουργία εγγράφου Word προγραμματιστικά και ομαδοποίηση σχημάτων σε C#](/words/el/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Δημιουργία εγγράφου Word προγραμματιστικά με ομαδικό σχήμα](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)

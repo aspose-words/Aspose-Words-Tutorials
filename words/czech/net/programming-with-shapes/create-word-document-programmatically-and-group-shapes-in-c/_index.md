@@ -241,4 +241,4 @@ Všechny seskupené tvary a SDT (zobrazený jako textové pole) se objeví v PDF
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit skupinový tvar ve Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [Vytvořit skupinový tvar ve Word dokumentu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-shapes/add-group-shape/)

@@ -142,6 +142,6 @@ Next, explore related topics such as **binding content controls to XML data**, *
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words for .NET에서 Document Builder를 사용하여 콘텐츠 추가](/words/english/net/add-content-using-document-builder/)
-- [Aspose.Words for .NET으로 Word 문서에 콤보 박스 폼 필드 추가](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Aspose.Words for .NET으로 Word 문서에 체크 박스 폼 필드 추가](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Aspose.Words for .NET에서 Document Builder를 사용하여 콘텐츠 추가](/words/ko/net/add-content-using-document-builder/)
+- [Aspose.Words for .NET으로 Word 문서에 콤보 박스 폼 필드 추가](/words/ko/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Aspose.Words for .NET으로 Word 문서에 체크 박스 폼 필드 추가](/words/ko/net/add-content-using-documentbuilder/insert-check-box/)

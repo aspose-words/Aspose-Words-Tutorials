@@ -181,6 +181,6 @@ Verken gerelateerde onderwerpen zoals **hoe diagram in te voegen** vanuit extern
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
-- [Hoe maak je een kolomdiagram met Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word‑document maken met Java – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Standaardopties instellen voor datatags in een diagram](/words/english/net/programming-with-charts/default-options-for-data-labels/)
+- [Hoe maak je een kolomdiagram met Aspose.Words for Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Word‑document maken met Java – Rechthoekvorm toevoegen met schaduweffect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Standaardopties instellen voor datatags in een diagram](/words/nl/net/programming-with-charts/default-options-for-data-labels/)

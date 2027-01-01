@@ -268,6 +268,6 @@ Feel free to experiment with additional placeholders, conditional sections, or i
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/net/add-content-using-document-builder/insert-inline-image/)
+- [Insert Dynamic Header Date in Word Document Using Aspose.Words for .NET](/words/net/working-with-headers-and-footers/insert-header-date/)
+- [Create blank word document with Aspose.Words – Step‑by‑Step Guide](/words/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

@@ -222,6 +222,6 @@ public class FontConfig {
 
 ## Связанные руководства
 
-- [Set Font Fallback Settings](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Set Font Fallback Settings](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Set Font Fallback Settings](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Set Font Fallback Settings](/words/ru/net/working-with-fonts/set-font-fallback-settings/)
+- [Set Font Fallback Settings](/words/ru/net/working-with-fonts/set-font-fallback-settings/)
+- [Set Font Fallback Settings](/words/ru/net/working-with-fonts/set-font-fallback-settings/)

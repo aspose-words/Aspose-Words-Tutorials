@@ -148,5 +148,5 @@ print("Is PDF/UA compliant?", pdf_doc.is_compliant(ap.pdf.PdfCompliance.PDF_UA_1
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説とともに完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word から PDF を作成 – Aspose.Words を使用した完全な Python ガイド](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Python で Word からアクセシブル PDF を作成 – ステップバイステップガイド](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [Word から PDF を作成 – Aspose.Words を使用した完全な Python ガイド](/words/ja/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Python で Word からアクセシブル PDF を作成 – ステップバイステップガイド](/words/ja/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

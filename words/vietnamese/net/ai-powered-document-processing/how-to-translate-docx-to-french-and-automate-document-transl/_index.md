@@ -249,6 +249,6 @@ Hãy thoải mái thử nghiệm với mã, điều chỉnh nó cho cấu trúc 
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tóm tắt văn bản & Dịch Java với Aspose.Words & AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [Tóm tắt & Dịch AI trong Python: Hướng dẫn Aspose.Words và OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Cách tạo tệp văn bản thuần với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Tóm tắt văn bản & Dịch Java với Aspose.Words & AI](/words/vi/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [Tóm tắt & Dịch AI trong Python: Hướng dẫn Aspose.Words và OpenAI](/words/vi/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Cách tạo tệp văn bản thuần với Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/saving-documents-as-text-files/)

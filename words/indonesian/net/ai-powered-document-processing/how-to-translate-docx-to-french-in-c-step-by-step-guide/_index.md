@@ -235,6 +235,6 @@ Selamat coding, dan silakan bereksperimen dengan bahasa lain atau menambahkan la
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menerjemahkan DOCX ke Perancis dan mengotomatisasi terjemahan dokumen](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Buat dokumen Word kosong dan terjemahkan ke Perancis](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [Cara menerjemahkan docx ke Perancis dengan AI di C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Cara menerjemahkan DOCX ke Perancis dan mengotomatisasi terjemahan dokumen](/words/id/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Buat dokumen Word kosong dan terjemahkan ke Perancis](/words/id/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [Cara menerjemahkan docx ke Perancis dengan AI di C#](/words/id/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

@@ -297,6 +297,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ المستند كـ TXT – دليل C# الكامل لتحويل DOCX إلى نص عادي](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [حفظ المستند كـ Txt – تصدير معادلات Word إلى LaTeX في C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [إنشاء مستند Word جديد](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [حفظ المستند كـ TXT – دليل C# الكامل لتحويل DOCX إلى نص عادي](/words/ar/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [حفظ المستند كـ Txt – تصدير معادلات Word إلى LaTeX في C#](/words/ar/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [إنشاء مستند Word جديد](/words/ar/net/add-content-using-documentbuilder/create-new-document/)

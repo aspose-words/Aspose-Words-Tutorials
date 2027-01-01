@@ -229,6 +229,6 @@ Nu när du har bemästrat **how to sign docx**, kanske du vill utforska:
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Signera Word-dokument](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word-dokument – Hur man tar bort innehåll](/words/english/net/remove-content/)
-- [Signera dokument](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Signera Word-dokument](/words/sv/net/programming-with-digital-signatures/sign-document/)
+- [Word-dokument – Hur man tar bort innehåll](/words/sv/net/remove-content/)
+- [Signera dokument](/words/sv/net/programming-with-digital-signatures/sign-document/)

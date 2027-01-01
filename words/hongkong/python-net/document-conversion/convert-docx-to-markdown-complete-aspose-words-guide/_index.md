@@ -216,6 +216,6 @@ convert_folder("YOUR_DIRECTORY/docx_batch", "YOUR_DIRECTORY/markdown_batch")
 
 以下教學涵蓋與本指南密切相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [將 docx 儲存為 markdown – 完整 C# 指南與圖像抽取](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [在 C# 中將 Word 轉換為 Markdown – 完整指南與圖像抽取](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-- [儲存 Word 圖像 – 使用 Aspose 將 Word 轉換為 Markdown](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [將 docx 儲存為 markdown – 完整 C# 指南與圖像抽取](/words/zh-hant/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [在 C# 中將 Word 轉換為 Markdown – 完整指南與圖像抽取](/words/zh-hant/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [儲存 Word 圖像 – 使用 Aspose 將 Word 轉換為 Markdown](/words/zh-hant/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

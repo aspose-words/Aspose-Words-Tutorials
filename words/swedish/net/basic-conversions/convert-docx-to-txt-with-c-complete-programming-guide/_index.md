@@ -236,6 +236,6 @@ Känn dig fri att experimentera—ändra kodningen, slå på/av `PreserveTableLa
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara docx som txt – Exportera Word‑matematik till LaTeX med C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
-- [Spara dokument som Txt – Exportera Word‑matematik till LaTeX i C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Spara dokument som TXT – Komplett C#‑guide för att konvertera DOCX till ren text](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Spara docx som txt – Exportera Word‑matematik till LaTeX med C#](/words/sv/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Spara dokument som Txt – Exportera Word‑matematik till LaTeX i C#](/words/sv/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Spara dokument som TXT – Komplett C#‑guide för att konvertera DOCX till ren text](/words/sv/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)

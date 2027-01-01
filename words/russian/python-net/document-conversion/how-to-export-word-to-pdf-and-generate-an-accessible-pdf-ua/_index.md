@@ -227,4 +227,4 @@ Saved plain PDF to 'YOUR_DIRECTORY\plain.pdf'.
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Экспорт структуры документа Word в PDF документ](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Экспорт структуры документа Word в PDF документ](/words/ru/net/programming-with-pdfsaveoptions/export-document-structure/)

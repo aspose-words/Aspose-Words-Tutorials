@@ -176,6 +176,6 @@ När du öppnar `output.docx`:
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar stapeldiagram med Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hur man sparar dokument som PDF med Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Spara Word med lösenord med Aspose.Words for Java](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [Hur man skapar stapeldiagram med Aspose.Words for Java](/words/sv/java/document-conversion-and-export/using-charts/)
+- [Hur man sparar dokument som PDF med Aspose.Words for Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Spara Word med lösenord med Aspose.Words for Java](/words/sv/java/document-loading-and-saving/advance-saving-options/)

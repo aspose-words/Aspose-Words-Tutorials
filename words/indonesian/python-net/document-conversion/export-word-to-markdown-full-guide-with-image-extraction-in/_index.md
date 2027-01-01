@@ -286,6 +286,6 @@ Ada masukan atau mengalami masalah? Tinggalkan komentar di bawah—selamat codin
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Pulihkan DOCX Rusak & Konversi Word ke Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Simpan Gambar Word – Konversi Word ke Markdown dengan Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Cara Menyimpan Markdown dari Word – Panduan Python Lengkap](/words/id/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Pulihkan DOCX Rusak & Konversi Word ke Markdown](/words/id/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Simpan Gambar Word – Konversi Word ke Markdown dengan Aspose](/words/id/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

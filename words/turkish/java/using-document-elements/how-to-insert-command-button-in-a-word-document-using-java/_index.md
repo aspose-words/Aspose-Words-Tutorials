@@ -214,6 +214,6 @@ Artık Java kullanarak bir Word belgesine **komut düğmesi eklemeyi**, **form d
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Word Belgesine Combo Box Form Alanı Ekleme](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [Word Belgesine Check Box Form Alanı Ekleme](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [Aspose.Words for Java'da DocumentBuilder kullanarak form alanları oluşturma ve içerik ekleme](/words/tr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Word Belgesine Combo Box Form Alanı Ekleme](/words/tr/net/working-with-form-fields/insert-form-fields/)
+- [Word Belgesine Check Box Form Alanı Ekleme](/words/tr/net/add-content-using-documentbuilder/insert-check-box-form-field/)

@@ -197,6 +197,6 @@ Il flag `export_floating_shapes_as_inline_tag` determina se le forme diventano p
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come esportare LaTeX da Word: Convertire DOCX in Markdown e salvare come PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Salva Word come PDF in C# – Guida completa per convertire DOCX in PDF con esportazione forme](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Come esportare LaTeX da Word e convertire DOCX in Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)
+- [Come esportare LaTeX da Word: Convertire DOCX in Markdown e salvare come PDF](/words/it/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Salva Word come PDF in C# – Guida completa per convertire DOCX in PDF con esportazione forme](/words/it/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Come esportare LaTeX da Word e convertire DOCX in Markdown](/words/it/python-net/document-conversion/how-to-export-latex-from-word-and-convert-docx-to-markdown/)

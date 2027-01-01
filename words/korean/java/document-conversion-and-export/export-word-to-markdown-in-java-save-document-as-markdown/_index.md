@@ -263,6 +263,6 @@ public class WordToMarkdown {
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
 
-- [Aspose.Words for Java로 Markdown 내보내기 방법](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [docx를 markdown으로 변환 – Aspose.Words로 수식(LaTeX) 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [markdown에 이미지 삽입 – Word 문서 변환 완전 가이드](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- [Aspose.Words for Java로 Markdown 내보내기 방법](/words/ko/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [docx를 markdown으로 변환 – Aspose.Words로 수식(LaTeX) 내보내기](/words/ko/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [markdown에 이미지 삽입 – Word 문서 변환 완전 가이드](/words/ko/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)

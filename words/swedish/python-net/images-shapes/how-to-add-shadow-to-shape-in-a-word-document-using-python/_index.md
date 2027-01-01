@@ -184,6 +184,6 @@ Lycka till med kodandet, och njut av den visuella djupet som en enkel skugga kan
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar rektangel‑form i ett Word‑dokument med Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [Lägg till skugga på form i Python – Komplett Aspose.Words‑handledning](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Skapa tomt Word‑dokument och lägg till skugga på form – Fullständig Python‑guide](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Hur man skapar rektangel‑form i ett Word‑dokument med Python](/words/sv/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [Lägg till skugga på form i Python – Komplett Aspose.Words‑handledning](/words/sv/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Skapa tomt Word‑dokument och lägg till skugga på form – Fullständig Python‑guide](/words/sv/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

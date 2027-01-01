@@ -238,6 +238,6 @@ public class InsertSDTDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมผืนผ้าพร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [เพิ่มประสิทธิภาพการแปลงเอกสารเป็นข้อความด้วย Aspose.Words Java: เชี่ยวชาญประสิทธิภาพและประสิทธิผล](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
-- [แทรกฟิลด์แบบฟอร์มการป้อนข้อความในเอกสาร Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [สร้างเอกสาร Word ด้วย Java – เพิ่มรูปสี่เหลี่ยมผืนผ้าพร้อมเงา](/words/th/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [เพิ่มประสิทธิภาพการแปลงเอกสารเป็นข้อความด้วย Aspose.Words Java: เชี่ยวชาญประสิทธิภาพและประสิทธิผล](/words/th/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
+- [แทรกฟิลด์แบบฟอร์มการป้อนข้อความในเอกสาร Word](/words/th/net/add-content-using-documentbuilder/insert-text-input-form-field/)

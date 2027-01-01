@@ -214,6 +214,6 @@ Buradan, dipnot metin stilini değiştirme, özel ayırıcılar ekleme veya bird
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word Belgesinde Asya Paragraf Boşluğu ve Girintilerini Değiştir](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Word Belgesinde Asya Paragraf Boşluğu ve Girintilerini Değiştir](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Word Belgesinde Asya Paragraf Boşluğu ve Girintilerini Değiştir](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Word Belgesinde Asya Paragraf Boşluğu ve Girintilerini Değiştir](/words/tr/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Word Belgesinde Asya Paragraf Boşluğu ve Girintilerini Değiştir](/words/tr/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Word Belgesinde Asya Paragraf Boşluğu ve Girintilerini Değiştir](/words/tr/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

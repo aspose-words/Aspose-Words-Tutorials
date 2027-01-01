@@ -178,6 +178,6 @@ Ahora sabes exactamente **how to recover corrupted word file** usando Aspose.Wor
 
 ## Tutoriales relacionados
 
-- [Aspose.Words Java: Guía completa para el procesamiento de documentos Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-- [Cómo comparar dos archivos Word con Aspose.Words para Java](/words/english/java/document-manipulation/comparing-documents/)
+- [Aspose.Words Java: Guía completa para el procesamiento de documentos Word](/words/es/java/document-operations/aspose-words-java-master-word-processing/)
+- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/es/java/document-converting/using-document-converting/)
+- [Cómo comparar dos archivos Word con Aspose.Words para Java](/words/es/java/document-manipulation/comparing-documents/)

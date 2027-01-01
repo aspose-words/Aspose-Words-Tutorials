@@ -252,6 +252,6 @@ MEUCIQDa1b... (truncated for brevity)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [إضافة توقيع رقمي إلى PDF باستخدام Certificate Holder](/words/english/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
-- [اكتشاف توقيع رقمي على مستند Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [إدارة التوقيع الرقمي في Aspose Words Java](/words/english/java/security-protection/aspose-words-java-digital-signature-management/)
+- [إضافة توقيع رقمي إلى PDF باستخدام Certificate Holder](/words/ar/net/programming-with-pdfsaveoptions/digitally-signed-pdf-using-certificate-holder/)
+- [اكتشاف توقيع رقمي على مستند Word](/words/ar/net/programming-with-fileformat/detect-document-signatures/)
+- [إدارة التوقيع الرقمي في Aspose Words Java](/words/ar/java/security-protection/aspose-words-java-digital-signature-management/)

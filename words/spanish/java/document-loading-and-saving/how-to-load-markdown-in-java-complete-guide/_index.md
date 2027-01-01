@@ -276,6 +276,6 @@ Recuerda, la idea central detrás de **load markdown file java** es proporcionar
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Domina las opciones de carga de Markdown con Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Domina las opciones de carga de Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Domina las opciones de carga de Markdown Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Domina las opciones de carga de Markdown con Aspose.Words for Java](/words/es/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Domina las opciones de carga de Markdown Aspose Words Java](/words/es/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Domina las opciones de carga de Markdown Aspose Words Java](/words/es/java/document-operations/master-markdown-load-options-aspose-words-java/)

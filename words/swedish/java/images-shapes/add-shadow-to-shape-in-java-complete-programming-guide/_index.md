@@ -249,6 +249,6 @@ Lycka till med kodandet, och känn dig fri att lämna en kommentar om du stöter
 
 ## Relaterade handledningar
 
-- [Skapa Word-dokument Java – Lägg till rektangelform med skuggeffekt](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Hur man lägger till vattenstämpel i dokument med Aspose.Words för Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Skapa Word-dokument Java – Lägg till rektangelform med skuggeffekt](/words/sv/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Hur man lägger till vattenstämpel i dokument med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/using-watermarks-to-documents/)

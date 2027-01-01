@@ -209,4 +209,4 @@ Ha a PDF hibamentesen megnyílik, és a Markdown helyesen renderelődik, sikeres
 
 ## What Should You Learn Next?
 
-- [DOCX mentése pdf‑ként az Aspose.Words‑szal – Teljes C# útmutató](/words/english/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [DOCX mentése pdf‑ként az Aspose.Words‑szal – Teljes C# útmutató](/words/hu/net/programming-with-pdfsaveoptions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

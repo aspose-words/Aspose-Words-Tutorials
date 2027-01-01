@@ -211,6 +211,6 @@ Successfully recovered and saved to: YOUR_DIRECTORY/Recovered.docx
 
 ## 관련 튜토리얼
 
-- [손상된 docx 복구 – 문서 수정 및 처리 완전 가이드](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Java에서 DOCX를 PNG로 변환하는 방법 – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Aspose.Words for Java를 사용해 HTML을 로드하고 DOCX로 저장하는 방법](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [손상된 docx 복구 – 문서 수정 및 처리 완전 가이드](/words/ko/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Java에서 DOCX를 PNG로 변환하는 방법 – Aspose.Words](/words/ko/java/document-converting/converting-documents-images/)
+- [Aspose.Words for Java를 사용해 HTML을 로드하고 DOCX로 저장하는 방법](/words/ko/java/document-loading-and-saving/loading-and-saving-html-documents/)

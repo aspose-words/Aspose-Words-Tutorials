@@ -199,6 +199,6 @@ Sie wissen jetzt, wie man ein **Radar‑Diagramm erstellt** und **Diagramme zu W
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Scatter-Diagramm in Word-Dokument einfügen](/words/english/net/programming-with-charts/insert-scatter-chart/)
-- [Spalten‑Diagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-column-chart/)
-- [Diagrammachse in einem Word-Dokument ausblenden](/words/english/net/programming-with-charts/hide-chart-axis/)
+- [Scatter-Diagramm in Word-Dokument einfügen](/words/de/net/programming-with-charts/insert-scatter-chart/)
+- [Spalten‑Diagramm in Word mit Aspose.Words für .NET einfügen](/words/de/net/working-with-charts/insert-column-chart/)
+- [Diagrammachse in einem Word-Dokument ausblenden](/words/de/net/programming-with-charts/hide-chart-axis/)

@@ -251,6 +251,6 @@ N’hésitez pas à adapter l’exemple à vos propres modèles, modèles de don
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment remplacer des espaces réservés dans des fichiers docx avec Aspose.Words](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [Comment faire un Mail Merge et convertir DOCX en PDF en C# – Guide complet Aspose](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Comment fusionner plusieurs fichiers DOCX en utilisant Aspose.Words pour Java](/words/english/java/document-merging/using-document-merging/)
+- [Comment remplacer des espaces réservés dans des fichiers docx avec Aspose.Words](/words/fr/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [Comment faire un Mail Merge et convertir DOCX en PDF en C# – Guide complet Aspose](/words/fr/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Comment fusionner plusieurs fichiers DOCX en utilisant Aspose.Words pour Java](/words/fr/java/document-merging/using-document-merging/)

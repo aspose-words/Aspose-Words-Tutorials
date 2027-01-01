@@ -217,5 +217,5 @@ Document saved to: YOUR_DIRECTORY\output.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσθήκη περιεχομένου χρησιμοποιώντας Document Builder στο Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
-- [Έγγραφο Word - Πώς να αφαιρέσετε περιεχόμενο](/words/english/net/remove-content/)
+- [Προσθήκη περιεχομένου χρησιμοποιώντας Document Builder στο Aspose.Words for .NET](/words/el/net/add-content-using-document-builder/)
+- [Έγγραφο Word - Πώς να αφαιρέσετε περιεχόμενο](/words/el/net/remove-content/)

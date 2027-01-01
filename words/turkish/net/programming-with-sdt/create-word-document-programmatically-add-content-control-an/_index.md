@@ -223,6 +223,6 @@ Farklı etiket türleri, stil ve veri bağlama teknikleriyle denemeler yapmaktan
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Create New Word Document](/words/tr/net/add-content-using-documentbuilder/create-new-document/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/tr/net/header-footer-formatting/create-header-footer/)
+- [Create a Word Document with Table Using Aspose.Words](/words/tr/net/add-content-using-document-builder/build-table/)

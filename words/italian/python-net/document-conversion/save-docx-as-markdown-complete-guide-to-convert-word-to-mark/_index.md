@@ -198,4 +198,4 @@ Hai un file Word difficile da gestire? Lascia un commento qui sotto, e risolviam
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva immagini Word – Converti Word in Markdown con Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Salva immagini Word – Converti Word in Markdown con Aspose](/words/it/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

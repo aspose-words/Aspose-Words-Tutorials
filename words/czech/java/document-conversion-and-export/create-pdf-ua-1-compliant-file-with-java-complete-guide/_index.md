@@ -227,6 +227,6 @@ Ukázali jsme vám, jak **vytvořit soubor kompatibilní s PDF/UA‑1** v Javě 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvořit přístupné PDF z Wordu – Převod na PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Vytvořit přístupné PDF z DOCX – Kompletní průvodce](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Jak převést Word do PDF pomocí Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Vytvořit přístupné PDF z Wordu – Převod na PDF/UA](/words/cs/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Vytvořit přístupné PDF z DOCX – Kompletní průvodce](/words/cs/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Jak převést Word do PDF pomocí Aspose.Words for Java](/words/cs/java/document-converting/using-document-converting/)

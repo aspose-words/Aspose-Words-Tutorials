@@ -288,6 +288,6 @@ Text : Item 2
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Освойте параметры загрузки Markdown с Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Освойте параметры загрузки Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Освойте параметры загрузки Markdown Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Освойте параметры загрузки Markdown с Aspose.Words for Java](/words/ru/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Освойте параметры загрузки Markdown Aspose Words Java](/words/ru/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Освойте параметры загрузки Markdown Aspose Words Java](/words/ru/java/document-operations/master-markdown-load-options-aspose-words-java/)

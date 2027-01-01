@@ -253,6 +253,6 @@ doc.Save(@"C:\Projects\GrammarDemo\output_corrected.docx", result.CorrectedText)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Φόρτωση με Κωδικοποίηση σε Έγγραφο Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Φόρτωση Κρυπτογραφημένου σε Έγγραφο Word](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Ανάκτηση Κατεστραμμένου DOCX – Άνοιγμα & Φόρτωση Εγγράφου Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Φόρτωση με Κωδικοποίηση σε Έγγραφο Word](/words/el/net/programming-with-loadoptions/load-with-encoding/)
+- [Φόρτωση Κρυπτογραφημένου σε Έγγραφο Word](/words/el/net/programming-with-loadoptions/load-encrypted-document/)
+- [Ανάκτηση Κατεστραμμένου DOCX – Άνοιγμα & Φόρτωση Εγγράφου Word](/words/el/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

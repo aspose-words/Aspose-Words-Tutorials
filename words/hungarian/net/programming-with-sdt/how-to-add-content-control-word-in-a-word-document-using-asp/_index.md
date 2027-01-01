@@ -146,6 +146,6 @@ Ezután fedezze fel a kapcsolódó témákat, például a **content control-ok X
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Tartalom hozzáadása a Document Builder segítségével az Aspose.Words for .NET-ben](/words/english/net/add-content-using-document-builder/)
-- [Combo Box űrlapmező hozzáadása egy Word dokumentumhoz az Aspose.Words for .NET segítségével](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Check Box űrlapmező hozzáadása egy Word dokumentumhoz az Aspose.Words for .NET segítségével](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Tartalom hozzáadása a Document Builder segítségével az Aspose.Words for .NET-ben](/words/hu/net/add-content-using-document-builder/)
+- [Combo Box űrlapmező hozzáadása egy Word dokumentumhoz az Aspose.Words for .NET segítségével](/words/hu/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Check Box űrlapmező hozzáadása egy Word dokumentumhoz az Aspose.Words for .NET segítségével](/words/hu/net/add-content-using-documentbuilder/insert-check-box/)

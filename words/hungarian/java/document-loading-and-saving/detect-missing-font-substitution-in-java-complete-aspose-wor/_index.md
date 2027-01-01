@@ -264,5 +264,5 @@ Próbáld ki, finomhangold a naplót, és hagyd, hogy az alkalmazásaid szóljan
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Betűkészlet helyettesítési figyelmeztetések rögzítése Java-ban az Aspose.Words segítségével – Teljes útmutató](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Dokumentum opciók és beállítások használata az Aspose.Words for Java-ban](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Betűkészlet helyettesítési figyelmeztetések rögzítése Java-ban az Aspose.Words segítségével – Teljes útmutató](/words/hu/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Dokumentum opciók és beállítások használata az Aspose.Words for Java-ban](/words/hu/java/document-manipulation/using-document-options-and-settings/)

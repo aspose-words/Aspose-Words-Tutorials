@@ -234,6 +234,6 @@ Experimentieren Sie mit verschiedenen Tag‑Typen und Platzhalternachrichten, um
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Word-Dokument mit Tabelle mit Aspose.Words erstellen](/words/english/net/add-content-using-document-builder/build-table/)
-- [Word-Dokument mit Kopf‑ und Fußzeile mit Aspose.Words erstellen](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/de/net/add-content-using-document-builder/insert-paragraph/)
+- [Word-Dokument mit Tabelle mit Aspose.Words erstellen](/words/de/net/add-content-using-document-builder/build-table/)
+- [Word-Dokument mit Kopf‑ und Fußzeile mit Aspose.Words erstellen](/words/de/net/header-footer-formatting/create-header-footer/)

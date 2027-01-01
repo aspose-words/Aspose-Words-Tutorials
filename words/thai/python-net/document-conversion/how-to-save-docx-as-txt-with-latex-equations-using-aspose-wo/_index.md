@@ -242,5 +242,5 @@ Happy coding!
 
 ## สิ่งที่คุณควรเรียนต่อ
 
-- [แปลง docx เป็น txt พร้อมสมการ LaTeX – คู่มือ Aspose.Words](/words/english/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
-- [วิธีแปลงสมการใน Word เป็น LaTeX – บันทึกเป็น TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [แปลง docx เป็น txt พร้อมสมการ LaTeX – คู่มือ Aspose.Words](/words/th/net/basic-conversions/convert-docx-to-txt-with-latex-equations-aspose-words-guide/)
+- [วิธีแปลงสมการใน Word เป็น LaTeX – บันทึกเป็น TXT](/words/th/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

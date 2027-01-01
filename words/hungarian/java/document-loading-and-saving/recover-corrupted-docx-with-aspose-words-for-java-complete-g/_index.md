@@ -232,6 +232,6 @@ Van kérdésed vagy egy nehezen feltörhető fájlod? Írj egy megjegyzést alá
 
 ## Kapcsolódó bemutatók
 
-- [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Recover corrupted docx – Complete Guide to Fix and Process Documents](/words/hu/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [How to Convert DOCX to PNG in Java – Aspose.Words](/words/hu/java/document-converting/converting-documents-images/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/hu/java/document-loading-and-saving/loading-and-saving-html-documents/)

@@ -225,6 +225,6 @@ Falls einer dieser Punkte fehlt, überprüfen Sie die obigen Schritte erneut –
 
 ## Verwandte Tutorials
 
-- [Erstelle barrierefreies PDF aus Word – Konvertiere zu PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Erstelle barrierefreies PDF aus DOCX – Komplettanleitung](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Wie man ein Dokument als PDF mit Aspose.Words für Java speichert](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Erstelle barrierefreies PDF aus Word – Konvertiere zu PDF/UA](/words/de/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Erstelle barrierefreies PDF aus DOCX – Komplettanleitung](/words/de/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Wie man ein Dokument als PDF mit Aspose.Words für Java speichert](/words/de/java/document-loading-and-saving/saving-documents-as-pdf/)

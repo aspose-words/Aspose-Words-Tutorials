@@ -190,6 +190,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南演示的技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何在 Python 中使用 Aspose.Words 将 docx 保存为 pdf](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [在 C# 中将 Word 保存为 PDF – 完整指南：使用形状导出将 DOCX 转换为 PDF](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [使用 Aspose.Words 将 docx 保存为 pdf 并检测缺失字体](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [如何在 Python 中使用 Aspose.Words 将 docx 保存为 pdf](/words/zh/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [在 C# 中将 Word 保存为 PDF – 完整指南：使用形状导出将 DOCX 转换为 PDF](/words/zh/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [使用 Aspose.Words 将 docx 保存为 pdf 并检测缺失字体](/words/zh/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

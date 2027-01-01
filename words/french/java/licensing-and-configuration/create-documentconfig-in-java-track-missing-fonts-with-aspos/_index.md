@@ -220,6 +220,6 @@ Bon codage, et que vos PDFs s’affichent toujours avec les polices attendues 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Utiliser les polices dans Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
-- [Personnaliser les couleurs de thème et les polices dans Aspose.Words Java : Guide complet](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Comment créer des documents PDF avec Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [Utiliser les polices dans Aspose.Words for Java](/words/fr/java/using-document-elements/using-fonts/)
+- [Personnaliser les couleurs de thème et les polices dans Aspose.Words Java : Guide complet](/words/fr/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Comment créer des documents PDF avec Aspose.Words for Java | Document Processing API](/words/fr/java/)

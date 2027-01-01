@@ -317,5 +317,5 @@ Sla het bestand op als `Program.cs`, plaats een `
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Nieuw Word‑document maken](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Een Word‑document maken en opmaken in Aspose.Words voor .NET](/words/english/net/document-styling/apply-paragraph-style/)
+- [Nieuw Word‑document maken](/words/nl/net/add-content-using-documentbuilder/create-new-document/)
+- [Een Word‑document maken en opmaken in Aspose.Words voor .NET](/words/nl/net/document-styling/apply-paragraph-style/)

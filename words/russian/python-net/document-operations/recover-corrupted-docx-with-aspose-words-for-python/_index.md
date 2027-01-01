@@ -220,6 +220,6 @@ if __name__ == "__main__":
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Восстановление повреждённого DOCX – Полное руководство с использованием Aspose.Words for Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [Восстановление повреждённого DOCX – Полное руководство по включению режима восстановления и получению страниц](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Восстановление повреждённого DOCX и конвертация в PDF с помощью Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Восстановление повреждённого DOCX – Полное руководство с использованием Aspose.Words for Python](/words/ru/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Восстановление повреждённого DOCX – Полное руководство по включению режима восстановления и получению страниц](/words/ru/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Восстановление повреждённого DOCX и конвертация в PDF с помощью Aspose.Words (Python)](/words/ru/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

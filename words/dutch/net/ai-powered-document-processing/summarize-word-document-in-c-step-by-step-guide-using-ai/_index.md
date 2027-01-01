@@ -283,6 +283,6 @@ Door deze gids te volgen weet je nu hoe je **word document**‑bestanden effici�
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Laad met codering in Word-document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Laad versleuteld in Word-document](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Gebruik tijdelijke map in Word-document](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Laad met codering in Word-document](/words/nl/net/programming-with-loadoptions/load-with-encoding/)
+- [Laad versleuteld in Word-document](/words/nl/net/programming-with-loadoptions/load-encrypted-document/)
+- [Gebruik tijdelijke map in Word-document](/words/nl/net/programming-with-loadoptions/use-temp-folder/)

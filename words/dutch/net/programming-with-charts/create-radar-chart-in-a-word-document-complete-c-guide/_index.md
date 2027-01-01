@@ -215,6 +215,6 @@ Happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Area‑chart invoegen in Word‑document | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Kolom‑chart invoegen in Word met Aspose.Words for .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Scatter‑chart maken in Word met Aspose.Words for .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Area‑chart invoegen in Word‑document | Aspose.Words for .NET](/words/nl/net/working-with-charts/insert-area-chart/)
+- [Kolom‑chart invoegen in Word met Aspose.Words for .NET](/words/nl/net/working-with-charts/insert-column-chart/)
+- [Scatter‑chart maken in Word met Aspose.Words for .NET](/words/nl/net/working-with-charts/insert-scatter-chart/)

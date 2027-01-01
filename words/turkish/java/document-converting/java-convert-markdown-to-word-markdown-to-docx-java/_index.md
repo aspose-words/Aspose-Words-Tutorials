@@ -225,6 +225,6 @@ public class Main {
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve bunları genişleten konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java için Aspose.Words kullanarak Word'ü PDF'ye Dönüştürme](/words/english/java/document-converting/using-document-converting/)
-- [Java için Aspose.Words ile HTML'yi DOCX'e Dönüştürme](/words/english/java/document-converting/converting-html-documents/)
-- [Java’da DOCX'i PNG'ye Dönüştürme – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Java için Aspose.Words kullanarak Word'ü PDF'ye Dönüştürme](/words/tr/java/document-converting/using-document-converting/)
+- [Java için Aspose.Words ile HTML'yi DOCX'e Dönüştürme](/words/tr/java/document-converting/converting-html-documents/)
+- [Java’da DOCX'i PNG'ye Dönüştürme – Aspose.Words](/words/tr/java/document-converting/converting-documents-images/)

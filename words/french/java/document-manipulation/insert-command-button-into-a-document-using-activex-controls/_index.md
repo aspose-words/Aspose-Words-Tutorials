@@ -193,6 +193,6 @@ Bon codage, et n’hésitez pas à partager vos variantes dans les commentaires�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment insérer un bouton ActiveX dans Word – définir la légende du bouton](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [Comment définir la position du bouton dans un document Word avec Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Créer un document Word vierge et ajouter un bouton ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Comment insérer un bouton ActiveX dans Word – définir la légende du bouton](/words/fr/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Comment définir la position du bouton dans un document Word avec Java](/words/fr/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Créer un document Word vierge et ajouter un bouton ActiveX (Java)](/words/fr/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

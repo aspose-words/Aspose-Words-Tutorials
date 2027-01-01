@@ -199,6 +199,6 @@ Nyugodtan igazítsd a kódot a saját dokumentációs folyamatodhoz, CI/CD felad
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Dokumentum mentése DOCX‑ként – Markdown Word-re konvertálása Java-val](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Hogyan menthetünk Markdown‑t DOCX‑ként Java-val – teljes útmutató](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [DOCX konvertálása Markdown‑ra Aspose.Words for Java‑val – DOCX mentése Markdown‑ként](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Dokumentum mentése DOCX‑ként – Markdown Word-re konvertálása Java-val](/words/hu/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Hogyan menthetünk Markdown‑t DOCX‑ként Java-val – teljes útmutató](/words/hu/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [DOCX konvertálása Markdown‑ra Aspose.Words for Java‑val – DOCX mentése Markdown‑ként](/words/hu/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)

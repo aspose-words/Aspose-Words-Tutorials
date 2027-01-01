@@ -221,6 +221,6 @@ Sinta‑se à vontade para experimentar o tamanho, a posição e a legenda do bo
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Criar Projeto Vba em Documento Word](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Criar Novo Documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Como criar campos de formulário e adicionar conteúdo usando DocumentBuilder no Aspose.Words for Java](/words/pt/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Criar Projeto Vba em Documento Word](/words/pt/net/working-with-vba-macros/create-vba-project/)
+- [Criar Novo Documento Word](/words/pt/net/add-content-using-documentbuilder/create-new-document/)

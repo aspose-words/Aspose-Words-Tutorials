@@ -179,6 +179,6 @@ Farklı kaynak dosyalarla deney yapın, tablolar ekleyin ya da multimedya gömü
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, ek API özelliklerini öğrenmeniz ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Python ile PDF Yer İmlerini Optimize Etme](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Erişilebilir PDF Oluştur – PDF/UA Uyumluluğu İçin Adım‑Adım Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Word'den Erişilebilir PDF Oluştur – Tam Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Aspose.Words for Python ile PDF Yer İmlerini Optimize Etme](/words/tr/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Erişilebilir PDF Oluştur – PDF/UA Uyumluluğu İçin Adım‑Adım Kılavuz](/words/tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Word'den Erişilebilir PDF Oluştur – Tam Kılavuz](/words/tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

@@ -227,4 +227,4 @@ Happy coding, en moge je markdown altijd schoon en rijk aan afbeeldingen blijven
 
 ## Wat moet je hierna leren?
 
-- [Hoe afbeeldingen in Markdown inbedden bij het converteren van DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Hoe afbeeldingen in Markdown inbedden bij het converteren van DOCX](/words/nl/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

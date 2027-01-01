@@ -229,5 +229,5 @@ class Program
 
 以下教學與本指南緊密相關，能進一步擴充您的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，或在專案中探索其他實作方式。
 
-- [將 Word 另存為 PDF（Aspose.Words）– 完整 C# 教學](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [使用 Aspose.Words 在 Word 文件中插入行內圖片](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [將 Word 另存為 PDF（Aspose.Words）– 完整 C# 教學](/words/zh-hant/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [使用 Aspose.Words 在 Word 文件中插入行內圖片](/words/zh-hant/net/add-content-using-document-builder/insert-inline-image/)

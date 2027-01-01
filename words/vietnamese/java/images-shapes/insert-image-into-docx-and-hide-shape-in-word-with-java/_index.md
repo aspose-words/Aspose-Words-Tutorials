@@ -254,6 +254,6 @@ Bảng điều khiển sẽ in `hidden: true` cho logo, chứng minh cờ đã �
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách ẩn hình ảnh word trong tài liệu Word bằng Java](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Tạo Tài liệu Word Java – Chèn và Ẩn Hình ảnh với Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Ẩn hình ảnh trong Word – hướng dẫn Java từng bước với Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Cách ẩn hình ảnh word trong tài liệu Word bằng Java](/words/vi/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Tạo Tài liệu Word Java – Chèn và Ẩn Hình ảnh với Aspose.Words](/words/vi/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Ẩn hình ảnh trong Word – hướng dẫn Java từng bước với Aspose](/words/vi/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

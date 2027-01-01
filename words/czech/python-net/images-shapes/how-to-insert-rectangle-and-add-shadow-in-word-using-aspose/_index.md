@@ -220,4 +220,4 @@ Spuštění tohoto skriptu vytvoří přesně stejný dokument, o kterém jsme m
 
 ## Co byste se měli naučit dál?
 
-- [Vytvořit Word dokument v Java – Přidat obdélníkový tvar se stínem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Vytvořit Word dokument v Java – Přidat obdélníkový tvar se stínem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

@@ -175,6 +175,6 @@ Aspose.Words を使用して Python で縦棒グラフを作成し、正確な�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Words for Java で縦棒グラフを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
-- [Aspose.Words for .NET で Word に縦棒グラフを挿入する](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET でシンプルな縦棒グラフを Word に挿入する](/words/english/net/working-with-charts/insert-simple-column-chart/)
+- [Aspose.Words for Java で縦棒グラフを作成する方法](/words/ja/java/document-conversion-and-export/using-charts/)
+- [Aspose.Words for .NET で Word に縦棒グラフを挿入する](/words/ja/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET でシンプルな縦棒グラフを Word に挿入する](/words/ja/net/working-with-charts/insert-simple-column-chart/)

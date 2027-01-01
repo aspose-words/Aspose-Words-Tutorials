@@ -244,6 +244,6 @@ for (String f : files) {
 
 ## Что вам стоит изучить дальше?
 
-- [aspose word to pdf – Конвертировать DOCX в PDF на Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Конвертировать Word в PDF с помощью Aspose.Words для Java](/words/english/java/document-converting/)
-- [Как конвертировать Word в PDF с помощью Aspose.Words для Java](/words/english/java/document-converting/using-document-converting/)
+- [aspose word to pdf – Конвертировать DOCX в PDF на Java](/words/ru/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Конвертировать Word в PDF с помощью Aspose.Words для Java](/words/ru/java/document-converting/)
+- [Как конвертировать Word в PDF с помощью Aspose.Words для Java](/words/ru/java/document-converting/using-document-converting/)

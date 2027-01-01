@@ -207,5 +207,5 @@ namespace GroupShapeDemo
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.Words for .NET 在 Word 文档中插入形状](/words/english/net/working-with-shapes/insert-shape/)
-- [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
+- [使用 Aspose.Words for .NET 在 Word 文档中插入形状](/words/zh/net/working-with-shapes/insert-shape/)
+- [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/zh/net/working-with-shapes/add-group-shape/)

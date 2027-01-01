@@ -147,6 +147,6 @@ Ensuite, essayez de combiner cette technique avec d’autres options de formatag
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Ajouter une ombre à une forme en Python avec Aspose.Words – Guide complet](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
-- [Comment appliquer un effet d’ombre à une forme Word avec Aspose.Words](/words/english/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
-- [Créer un document Word en Python – Guide d’ajout d’ombre à une forme](/words/english/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)
+- [Ajouter une ombre à une forme en Python avec Aspose.Words – Guide complet](/words/fr/python-net/images-shapes/add-shadow-to-shape-in-python-with-aspose-words-full-guide/)
+- [Comment appliquer un effet d’ombre à une forme Word avec Aspose.Words](/words/fr/python-net/images-shapes/how-to-apply-shadow-effect-to-a-word-shape-with-aspose-words/)
+- [Créer un document Word en Python – Guide d’ajout d’ombre à une forme](/words/fr/python-net/images-shapes/create-word-document-python-add-shadow-to-shape-guide/)

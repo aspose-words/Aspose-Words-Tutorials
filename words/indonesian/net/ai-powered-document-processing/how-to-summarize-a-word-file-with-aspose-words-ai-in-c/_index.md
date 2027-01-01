@@ -317,6 +317,6 @@ Selamat coding, dan nikmati kekuatan rangkuman dokumen berbasis AI!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ringkas Dokumen Word dengan Aspose.Words AI – Panduan Lengkap](/words/english/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
-- [Cara memeriksa tata bahasa dan merangkum dokumen Word dengan Aspose.Words AI](/words/english/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
-- [Cara merangkum dokumen Word dengan OpenAI di C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)
+- [Ringkas Dokumen Word dengan Aspose.Words AI – Panduan Lengkap](/words/id/net/ai-powered-document-processing/summarize-word-document-with-aspose-words-ai-full-guide/)
+- [Cara memeriksa tata bahasa dan merangkum dokumen Word dengan Aspose.Words AI](/words/id/net/ai-powered-document-processing/how-to-check-grammar-and-summarize-word-document-with-aspose/)
+- [Cara merangkum dokumen Word dengan OpenAI di C#](/words/id/net/ai-powered-document-processing/how-to-summarize-word-document-with-openai-in-c/)

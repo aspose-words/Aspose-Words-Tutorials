@@ -317,5 +317,5 @@ Mentse a fájlt `Program.cs` néven, helyezzen egy `
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Új Word dokumentum létrehozása](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Word dokumentum létrehozása és formázása Aspose.Words for .NET-ben](/words/english/net/document-styling/apply-paragraph-style/)
+- [Új Word dokumentum létrehozása](/words/hu/net/add-content-using-documentbuilder/create-new-document/)
+- [Word dokumentum létrehozása és formázása Aspose.Words for .NET-ben](/words/hu/net/document-styling/apply-paragraph-style/)

@@ -203,5 +203,5 @@ Ensuite, explorez des sujets connexes comme **preserve markdown formatting for t
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Maîtriser les options de chargement Markdown avec Aspose.Words pour Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Maîtriser les options de chargement Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Maîtriser les options de chargement Markdown avec Aspose.Words pour Java](/words/fr/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Maîtriser les options de chargement Markdown Aspose Words Java](/words/fr/java/document-operations/master-markdown-load-options-aspose-words-java/)

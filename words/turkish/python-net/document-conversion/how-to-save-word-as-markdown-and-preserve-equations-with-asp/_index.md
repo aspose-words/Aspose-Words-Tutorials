@@ -187,5 +187,5 @@ Artık Aspose.Words for Python kullanarak **Word'ü markdown olarak kaydetme**, 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word'den Markdown Kaydetme – Tam Python Kılavuzu](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Aspose.Words API for .NET ile MarkdownSaveOptions kullanarak Word Belgelerini Markdown'a Dışa Aktarma](/words/english/net/programming-with-markdownsaveoptions/)
+- [Word'den Markdown Kaydetme – Tam Python Kılavuzu](/words/tr/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Aspose.Words API for .NET ile MarkdownSaveOptions kullanarak Word Belgelerini Markdown'a Dışa Aktarma](/words/tr/net/programming-with-markdownsaveoptions/)

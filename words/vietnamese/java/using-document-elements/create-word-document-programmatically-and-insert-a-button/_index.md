@@ -220,6 +220,6 @@ Bây giờ bạn đã biết cách **tạo tài liệu Word bằng chương trì
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Tài liệu Word Mới](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Tạo Tài liệu Word với Aspose.Words cho .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Chèn Hình ảnh Inline trong Tài liệu Word bằng Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Tạo Tài liệu Word Mới](/words/vi/net/add-content-using-documentbuilder/create-new-document/)
+- [Tạo Tài liệu Word với Aspose.Words cho .NET](/words/vi/net/add-content-using-document-builder/insert-paragraph/)
+- [Chèn Hình ảnh Inline trong Tài liệu Word bằng Aspose.Words](/words/vi/net/add-content-using-document-builder/insert-inline-image/)

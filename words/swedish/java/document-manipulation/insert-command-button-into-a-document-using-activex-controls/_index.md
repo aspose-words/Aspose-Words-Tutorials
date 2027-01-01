@@ -193,6 +193,6 @@ Lycka till med kodandet, och dela gärna dina varianter i kommentarerna!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man infogar ActiveX‑knapp i Word – Ställ in knappens rubrik](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [Hur man sätter knappens position i ett Word‑dokument med Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Skapa ett tomt Word‑dokument och lägg till en ActiveX‑knapp (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Hur man infogar ActiveX‑knapp i Word – Ställ in knappens rubrik](/words/sv/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Hur man sätter knappens position i ett Word‑dokument med Java](/words/sv/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Skapa ett tomt Word‑dokument och lägg till en ActiveX‑knapp (Java)](/words/sv/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

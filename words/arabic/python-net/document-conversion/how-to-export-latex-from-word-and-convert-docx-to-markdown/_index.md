@@ -196,4 +196,4 @@ for filename in os.listdir(input_folder):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [How to Export LaTeX from Word – Convert Word to TXT](/words/english/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)
+- [How to Export LaTeX from Word – Convert Word to TXT](/words/ar/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)

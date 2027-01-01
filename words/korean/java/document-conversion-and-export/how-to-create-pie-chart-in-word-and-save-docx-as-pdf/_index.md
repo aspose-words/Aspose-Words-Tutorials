@@ -186,6 +186,6 @@ private static Chart createPieChart(Document doc, Map<String, Double> data, Stri
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java를 사용하여 Word 문서에 파이 차트 삽입하기](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Java에서 Word를 PDF로 저장하고 접근 가능한 PDF 만들기](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [Java와 Aspose.Words를 사용하여 Word에서 차트 만들기](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [Java를 사용하여 Word 문서에 파이 차트 삽입하기](/words/ko/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Java에서 Word를 PDF로 저장하고 접근 가능한 PDF 만들기](/words/ko/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [Java와 Aspose.Words를 사용하여 Word에서 차트 만들기](/words/ko/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

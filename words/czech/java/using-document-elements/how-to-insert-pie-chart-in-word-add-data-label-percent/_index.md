@@ -198,6 +198,6 @@ Klidně upravte rozměry, barvy nebo zdroj dat (např. dotaz do databáze) a sle
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Vložit plošný graf do Word dokumentu | Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Vložit bublinový graf do Wordu pomocí Aspose.Words pro .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Vložit sloupcový graf do Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-column-chart/)
+- [Vložit plošný graf do Word dokumentu | Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-area-chart/)
+- [Vložit bublinový graf do Wordu pomocí Aspose.Words pro .NET](/words/cs/net/working-with-charts/insert-bubble-chart/)

@@ -204,6 +204,6 @@ if __name__ == "__main__":
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [भ्रष्ट DOCX को रिकवर करें – Word दस्तावेज़ खोलें और लोड करें](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [भ्रष्ट DOCX को रिकवर करें और Word को Markdown में बदलें](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [DOCX को रिकवर करने का तरीका – रिकवरी मोड सेट करें और भ्रष्ट Word फ़ाइलें खोलें](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [भ्रष्ट DOCX को रिकवर करें – Word दस्तावेज़ खोलें और लोड करें](/words/hi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [भ्रष्ट DOCX को रिकवर करें और Word को Markdown में बदलें](/words/hi/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [DOCX को रिकवर करने का तरीका – रिकवरी मोड सेट करें और भ्रष्ट Word फ़ाइलें खोलें](/words/hi/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

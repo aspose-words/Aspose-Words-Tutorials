@@ -262,4 +262,4 @@ class Program
 
 ## İlgili Öğreticiler
 
-- [Erişilebilir PDF Oluşturma – PDF/UA Uyumluluğu için Adım Adım Kılavuz](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Erişilebilir PDF Oluşturma – PDF/UA Uyumluluğu için Adım Adım Kılavuz](/words/tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

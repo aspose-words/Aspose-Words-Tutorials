@@ -248,6 +248,6 @@ Lycka till med kodandet, och njut av produktivitetsökningen som AI‑driven sam
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa nytt Word‑dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Skapa Word‑dokument med Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Skapa ett Word‑dokument med innehållsförteckning i .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Skapa nytt Word‑dokument](/words/sv/net/add-content-using-documentbuilder/create-new-document/)
+- [Skapa Word‑dokument med Aspose.Words för .NET](/words/sv/net/add-content-using-document-builder/insert-paragraph/)
+- [Skapa ett Word‑dokument med innehållsförteckning i .NET](/words/sv/net/add-content-using-document-builder/insert-table-contents/)

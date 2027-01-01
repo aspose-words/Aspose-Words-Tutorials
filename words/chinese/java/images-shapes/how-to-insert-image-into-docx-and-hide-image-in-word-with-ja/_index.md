@@ -223,6 +223,6 @@ Document saved to output/HiddenShape.docx
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [使用 Java 在 Word 中创建矩形形状 – 完整指南](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [使用 Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [使用 Aspose.Words 在 Word 文档中插入内联图像](/words/zh/net/add-content-using-document-builder/insert-inline-image/)
+- [使用 Java 在 Word 中创建矩形形状 – 完整指南](/words/zh/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [使用 Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/zh/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

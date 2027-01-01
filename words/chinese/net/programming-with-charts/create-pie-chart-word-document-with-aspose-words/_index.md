@@ -223,6 +223,6 @@ namespace PieChartWordDemo
 
 以下教程与本指南紧密相关，帮助您在已有技术基础上进一步深入。每篇资源均提供完整可运行的代码示例，并配有逐步解释，助您掌握更多 API 功能或在项目中尝试替代实现方案。
 
-- [使用 Aspose.Words for .NET 在 Word 中插入柱形图](/words/english/net/working-with-charts/insert-column-chart/)
-- [在 Word 文档中插入面积图 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [使用 Aspose.Words for .NET 创建 Word 散点图](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [使用 Aspose.Words for .NET 在 Word 中插入柱形图](/words/zh/net/working-with-charts/insert-column-chart/)
+- [在 Word 文档中插入面积图 | Aspose.Words for .NET](/words/zh/net/working-with-charts/insert-area-chart/)
+- [使用 Aspose.Words for .NET 创建 Word 散点图](/words/zh/net/working-with-charts/insert-scatter-chart/)

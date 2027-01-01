@@ -303,6 +303,6 @@ A: 可以，将逻辑包装在循环中，例如 `File[] files = new File("input
 
 以下教程与本指南所示技术紧密相关，帮助您进一步掌握 API 功能并探索替代实现方式。
 
-- [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/english/java/document-converting/using-document-converting/)
-- [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/english/java/)
+- [如何使用 Aspose.Words for Java 将文档保存为 PDF](/words/zh/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [如何使用 Aspose.Words for Java 将 Word 转换为 PDF](/words/zh/java/document-converting/using-document-converting/)
+- [如何使用 Aspose.Words for Java 创建 PDF 文档 | 文档处理 API](/words/zh/java/)

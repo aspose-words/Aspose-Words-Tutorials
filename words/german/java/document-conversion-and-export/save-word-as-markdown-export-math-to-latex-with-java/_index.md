@@ -204,6 +204,6 @@ Haben Sie Fragen oder eine knifflige Gleichung, die nicht wie erwartet gerendert
 
 ## Verwandte Tutorials
 
-- [Wie man LaTeX aus Word exportiert: DOCX zu Markdown konvertieren & als PDF speichern](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [DOCX zu Markdown konvertieren – Mathematische Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Wie man Word zu PDF konvertiert mit Aspose.Words für Java](/words/english/java/document-converting/using-document-converting/)
+- [Wie man LaTeX aus Word exportiert: DOCX zu Markdown konvertieren & als PDF speichern](/words/de/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [DOCX zu Markdown konvertieren – Mathematische Gleichungen nach LaTeX exportieren mit Aspose.Words](/words/de/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Wie man Word zu PDF konvertiert mit Aspose.Words für Java](/words/de/java/document-converting/using-document-converting/)

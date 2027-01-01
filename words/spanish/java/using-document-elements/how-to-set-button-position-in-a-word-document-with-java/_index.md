@@ -284,6 +284,6 @@ Ahora sabe cómo **establecer la posición del botón** en un documento Word usa
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Agregar un campo de formulario Combo Box a un documento Word con Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Cómo cargar documentos Word con Aspose.Words Java: Guía completa](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words for Java](/words/es/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Agregar un campo de formulario Combo Box a un documento Word con Aspose.Words for .NET](/words/es/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Cómo cargar documentos Word con Aspose.Words Java: Guía completa](/words/es/java/document-operations/aspose-words-java-master-word-processing/)

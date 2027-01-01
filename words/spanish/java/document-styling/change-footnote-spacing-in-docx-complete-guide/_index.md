@@ -216,6 +216,6 @@ Desde aquí puedes explorar ajustes relacionados, como modificar el estilo del t
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Change Asian Paragraph Spacing And Indents](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Change Asian Paragraph Spacing And Indents](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents In Word Document](/words/es/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents](/words/es/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Change Asian Paragraph Spacing And Indents](/words/es/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

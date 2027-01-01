@@ -231,4 +231,4 @@ System.IO.File.WriteAllText(
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースは、完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [ドキュメントを Txt として保存 – C# で Word の数式を LaTeX にエクスポート](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [ドキュメントを Txt として保存 – C# で Word の数式を LaTeX にエクスポート](/words/ja/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

@@ -292,6 +292,6 @@ Viel Spaß beim Programmieren und möge Ihre Dokumente unbeschädigt bleiben!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Beschädigtes docx wiederherstellen – Vollständiger Leitfaden zum Reparieren und Verarbeiten von Dokumenten](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Wie man mehrere DOCX‑Dateien mit Aspose.Words für Java zusammenführt](/words/english/java/document-merging/using-document-merging/)
+- [Beschädigtes docx wiederherstellen – Vollständiger Leitfaden zum Reparieren und Verarbeiten von Dokumenten](/words/de/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Wie man DOCX in PNG in Java konvertiert – Aspose.Words](/words/de/java/document-converting/converting-documents-images/)
+- [Wie man mehrere DOCX‑Dateien mit Aspose.Words für Java zusammenführt](/words/de/java/document-merging/using-document-merging/)

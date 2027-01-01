@@ -238,6 +238,6 @@ Parallel.ForEach(mergedDocument.Split(), (singleInvoice, state, index) =>
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [เพิ่มและต่อท้ายเนื้อหาในเอกสาร Word ด้วย Aspose.Words](/words/english/net/document-sections/append-section-content/)
-- [รวมไฟล์ Word หลายไฟล์ด้วย Aspose.Words สำหรับ Java](/words/english/java/document-manipulation/cloning-and-combining-documents/)
-- [ใช้การจัดรูปแบบแถวในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/working-with-table-styles-and-formatting/apply-row-formatting/)
+- [เพิ่มและต่อท้ายเนื้อหาในเอกสาร Word ด้วย Aspose.Words](/words/th/net/document-sections/append-section-content/)
+- [รวมไฟล์ Word หลายไฟล์ด้วย Aspose.Words สำหรับ Java](/words/th/java/document-manipulation/cloning-and-combining-documents/)
+- [ใช้การจัดรูปแบบแถวในเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/th/net/working-with-table-styles-and-formatting/apply-row-formatting/)

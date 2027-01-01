@@ -211,6 +211,6 @@ cmake -G "Visual Studio 17 2022" -Thost=x64 -Ax64 \
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Πίνακα](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Δημιουργία Πίνακα Με Στυλ](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Δημιουργία Πίνακα Με Περιγράμματα](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Δημιουργία Πίνακα](/words/el/net/add-content-using-documentbuilder/build-table/)
+- [Δημιουργία Πίνακα Με Στυλ](/words/el/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Δημιουργία Πίνακα Με Περιγράμματα](/words/el/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

@@ -219,6 +219,6 @@ Eksperymentuj z tymi wariantami, aby zbudować w pełni funkcjonalny silnik gene
 
 Następujące samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Generate Word Document](/words/english/java/word-processing/generate-word-document/)
-- [Recover Corrupted DOCX – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word Document - Find And Replace Text](/words/pl/net/find-and-replace-text/)
+- [Generate Word Document](/words/pl/java/word-processing/generate-word-document/)
+- [Recover Corrupted DOCX – Open & Load Word Document](/words/pl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

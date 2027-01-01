@@ -219,6 +219,6 @@ public class FontSubstitutionDiagnostics {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [استخدام الخطوط في Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
-- [تخصيص ألوان السمات والخطوط في Aspose.Words Java: دليل شامل](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [كيفية إنشاء مستندات PDF باستخدام Aspose.Words for Java | واجهة برمجة معالجة المستندات](/words/english/java/)
+- [استخدام الخطوط في Aspose.Words for Java](/words/ar/java/using-document-elements/using-fonts/)
+- [تخصيص ألوان السمات والخطوط في Aspose.Words Java: دليل شامل](/words/ar/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [كيفية إنشاء مستندات PDF باستخدام Aspose.Words for Java | واجهة برمجة معالجة المستندات](/words/ar/java/)

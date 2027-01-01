@@ -214,6 +214,6 @@ Passen Sie den Code gerne an Ihre Projektstruktur an und viel Spaß beim Signier
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Digitale Signatur in Word-Dokument erkennen](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Zugriff und Verifizierung der Signatur in Word-Dokument](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Vorhandene Signaturzeile in Word-Dokument signieren](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Digitale Signatur in Word-Dokument erkennen](/words/de/net/programming-with-fileformat/detect-document-signatures/)
+- [Zugriff und Verifizierung der Signatur in Word-Dokument](/words/de/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Vorhandene Signaturzeile in Word-Dokument signieren](/words/de/net/programming-with-digital-signatures/signing-existing-signature-line/)

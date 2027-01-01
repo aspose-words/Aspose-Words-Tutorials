@@ -229,5 +229,5 @@ Voel je vrij om de afmetingen, kleuren of zelfs meerdere objecten te verbergen a
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Word-document Java – Rechthoekvorm toevoegen met schaduweffect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Uitgebreide gids voor Word-documentverwerking](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Maak Word-document Java – Rechthoekvorm toevoegen met schaduweffect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Uitgebreide gids voor Word-documentverwerking](/words/nl/java/document-operations/aspose-words-java-master-word-processing/)

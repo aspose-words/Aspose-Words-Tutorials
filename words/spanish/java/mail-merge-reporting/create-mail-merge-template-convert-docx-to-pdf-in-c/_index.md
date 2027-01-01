@@ -265,4 +265,4 @@ class Program
 
 ## Tutoriales relacionados
 
-- [Crear PDF accesible – Guía paso a paso para cumplimiento PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Crear PDF accesible – Guía paso a paso para cumplimiento PDF/UA](/words/es/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

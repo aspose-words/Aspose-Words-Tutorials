@@ -189,6 +189,6 @@ Als je vragen hebt over licenties, prestatietips voor grote documenten, of wilt 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Word Document Java – Voeg Rechthoekige Vorm toe met Schaduw Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Uitgebreide Gids voor Word Documentverwerking](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Wijzigingen Bijhouden in Word-documenten met Aspose.Words Java: Een Complete Gids voor Documentrevisies](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Maak Word Document Java – Voeg Rechthoekige Vorm toe met Schaduw Effect](/words/nl/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Uitgebreide Gids voor Word Documentverwerking](/words/nl/java/document-operations/aspose-words-java-master-word-processing/)
+- [Wijzigingen Bijhouden in Word-documenten met Aspose.Words Java: Een Complete Gids voor Documentrevisies](/words/nl/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

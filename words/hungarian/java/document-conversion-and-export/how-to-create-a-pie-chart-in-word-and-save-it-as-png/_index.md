@@ -167,6 +167,6 @@ Másold a következő osztályt a projektedbe, állítsd be a fájl útvonalakat
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Hogyan készítsünk oszlopdiagramot az Aspose.Words for Java használatával](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word szórásdiagram létrehozása az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Oszlopdiagram beszúrása Wordbe az Aspose.Words for .NET használatával](/words/english/net/working-with-charts/insert-column-chart/)
+- [Hogyan készítsünk oszlopdiagramot az Aspose.Words for Java használatával](/words/hu/java/document-conversion-and-export/using-charts/)
+- [Word szórásdiagram létrehozása az Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/insert-scatter-chart/)
+- [Oszlopdiagram beszúrása Wordbe az Aspose.Words for .NET használatával](/words/hu/net/working-with-charts/insert-column-chart/)

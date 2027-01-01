@@ -219,6 +219,6 @@ Expérimentez ces variantes pour créer un moteur de génération de documents c
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Document Word - Rechercher et remplacer du texte](/words/english/net/find-and-replace-text/)
-- [Générer un document Word](/words/english/java/word-processing/generate-word-document/)
-- [Récupérer un DOCX corrompu – Ouvrir & charger un document Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Document Word - Rechercher et remplacer du texte](/words/fr/net/find-and-replace-text/)
+- [Générer un document Word](/words/fr/java/word-processing/generate-word-document/)
+- [Récupérer un DOCX corrompu – Ouvrir & charger un document Word](/words/fr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

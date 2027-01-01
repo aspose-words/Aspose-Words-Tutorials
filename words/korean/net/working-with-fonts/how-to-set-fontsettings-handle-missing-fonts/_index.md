@@ -199,4 +199,4 @@ Document processed and saved successfully.
 
 ## 다음에 배울 내용은?
 
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/ko/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

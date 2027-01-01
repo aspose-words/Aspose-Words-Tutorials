@@ -190,6 +190,6 @@ Diğer grafik türleri—sütun, çubuk, çizgi—ile ilgileniyorsanız sadece `
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Java için Aspose.Words kullanarak sütun grafiği nasıl oluşturulur](/words/english/java/document-conversion-and-export/using-charts/)
-- [Java için Aspose.Words ile PDF Belgeleri Nasıl Oluşturulur | Document Processing API](/words/english/java/)
-- [Java için Aspose.Words Kullanarak Belgelere Filigran Ekleme](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Java için Aspose.Words kullanarak sütun grafiği nasıl oluşturulur](/words/tr/java/document-conversion-and-export/using-charts/)
+- [Java için Aspose.Words ile PDF Belgeleri Nasıl Oluşturulur | Document Processing API](/words/tr/java/)
+- [Java için Aspose.Words Kullanarak Belgelere Filigran Ekleme](/words/tr/java/document-conversion-and-export/using-watermarks-to-documents/)

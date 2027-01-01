@@ -219,6 +219,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Create a Word Document with Table Using Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Create New Word Document](/words/ar/net/add-content-using-documentbuilder/create-new-document/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/ar/net/header-footer-formatting/create-header-footer/)
+- [Create a Word Document with Table Using Aspose.Words](/words/ar/net/add-content-using-document-builder/build-table/)

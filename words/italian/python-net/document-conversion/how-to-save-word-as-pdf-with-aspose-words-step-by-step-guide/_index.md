@@ -205,5 +205,5 @@ Da qui puoi esplorare argomenti correlati come il batch processing **aspose word
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva Word come PDF con Aspose.Words – Guida completa C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Salva Word come PDF con Aspose Words – Guida completa C#](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Salva Word come PDF con Aspose.Words – Guida completa C#](/words/it/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Salva Word come PDF con Aspose Words – Guida completa C#](/words/it/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

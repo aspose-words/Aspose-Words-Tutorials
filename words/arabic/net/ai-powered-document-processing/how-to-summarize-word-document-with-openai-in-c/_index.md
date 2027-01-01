@@ -235,4 +235,4 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تلخيص مستند Word في C# – دليل خطوة بخطوة باستخدام AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [تلخيص مستند Word في C# – دليل خطوة بخطوة باستخدام AI](/words/ar/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

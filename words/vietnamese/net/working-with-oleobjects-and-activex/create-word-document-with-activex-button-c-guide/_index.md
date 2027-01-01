@@ -250,6 +250,6 @@ Hãy thoải mái thử nghiệm, và nếu gặp khó khăn, hãy để lại b
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Tài liệu Word với Aspose.Words cho .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Tạo Nhóm Hình dạng trong Tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Chèn Hình ảnh Inline trong Tài liệu Word bằng Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Tạo Tài liệu Word với Aspose.Words cho .NET](/words/vi/net/add-content-using-document-builder/insert-paragraph/)
+- [Tạo Nhóm Hình dạng trong Tài liệu Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-shapes/add-group-shape/)
+- [Chèn Hình ảnh Inline trong Tài liệu Word bằng Aspose.Words](/words/vi/net/add-content-using-document-builder/insert-inline-image/)

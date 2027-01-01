@@ -204,6 +204,6 @@ Se hai trovato utile questa guida, considera di esplorare argomenti correlati co
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea nuovo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Crea documento Word con Aspose.Words per .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Crea un documento Word con tabella usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Crea nuovo documento Word](/words/it/net/add-content-using-documentbuilder/create-new-document/)
+- [Crea documento Word con Aspose.Words per .NET](/words/it/net/add-content-using-document-builder/insert-paragraph/)
+- [Crea un documento Word con tabella usando Aspose.Words](/words/it/net/add-content-using-document-builder/build-table/)

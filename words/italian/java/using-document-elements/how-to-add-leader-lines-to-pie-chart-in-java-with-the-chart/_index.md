@@ -206,6 +206,6 @@ Sentiti libero di sperimentare con diversi indici di fetta, colori e stili di li
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Aggiungere valori data/ora all'asse di un grafico](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/it/java/document-conversion-and-export/using-charts/)
+- [Aggiungere valori data/ora all'asse di un grafico](/words/it/net/programming-with-charts/date-time-values-to-axis/)
+- [Inserire un grafico a colonne in Word usando Aspose.Words per .NET](/words/it/net/working-with-charts/insert-column-chart/)

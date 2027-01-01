@@ -226,5 +226,5 @@ Om du stöter på problem eller har idéer för förbättringar, lämna en komme
 
 ## Relaterade handledningar
 
-- [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
-- [Konvertera Word till Markdown i C# – Full guide med bildextraktion](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [Spara Word‑bilder – Konvertera Word till Markdown med Aspose](/words/sv/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Konvertera Word till Markdown i C# – Full guide med bildextraktion](/words/sv/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)

@@ -208,4 +208,4 @@ Ayarlarla denemeler yapmaktan ve betiği belge‑oluşturma hattınıza entegre 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [docx'i txt olarak kaydet – Word Math'i C# ile LaTeX'e Dışa Aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [docx'i txt olarak kaydet – Word Math'i C# ile LaTeX'e Dışa Aktar](/words/tr/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

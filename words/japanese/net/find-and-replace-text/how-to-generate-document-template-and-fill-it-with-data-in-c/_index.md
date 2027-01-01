@@ -248,6 +248,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word ドキュメント - テキストの検索と置換](/words/english/net/find-and-replace-text/)
-- [Word ドキュメントの生成](/words/english/java/word-processing/generate-word-document/)
-- [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word ドキュメント - テキストの検索と置換](/words/ja/net/find-and-replace-text/)
+- [Word ドキュメントの生成](/words/ja/java/word-processing/generate-word-document/)
+- [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/ja/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

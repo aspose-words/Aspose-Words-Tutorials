@@ -227,6 +227,6 @@ Marka yönergelerinize uygun farklı bulanıklık seviyeleri, ofsetler ve renkle
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Python'da Şekle Gölge Ekle – Tam Aspose.Words Öğreticisi](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [Aspose.Words for Python'da bir şekle gölge ayarlama](/words/english/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
-- [PNG kaydetme ve Aspose.Words ile şekle gölge ekleme](/words/english/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)
+- [Python'da Şekle Gölge Ekle – Tam Aspose.Words Öğreticisi](/words/tr/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [Aspose.Words for Python'da bir şekle gölge ayarlama](/words/tr/python-net/images-shapes/how-to-set-shadow-on-a-shape-in-aspose-words-for-python/)
+- [PNG kaydetme ve Aspose.Words ile şekle gölge ekleme](/words/tr/python-net/images-shapes/how-to-save-png-and-add-shadow-to-shape-with-aspose-words/)

@@ -202,6 +202,6 @@ print(f"Document successfully saved as image: {output_path}")
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Python에서 Aspose.Words API를 사용한 RTF 이미지 처리 최적화: WMF로 저장하고 호환성 보장](/words/english/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
-- [Python에서 Aspose.Words를 사용하여 DOCX를 고정형 XAML으로 변환: 종합 가이드](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
-- [Aspose.Words를 사용하여 Word 문서에 인라인 이미지 삽입](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Python에서 Aspose.Words API를 사용한 RTF 이미지 처리 최적화: WMF로 저장하고 호환성 보장](/words/ko/python-net/images-shapes/optimize-rtf-image-handling-aspose-words-python/)
+- [Python에서 Aspose.Words를 사용하여 DOCX를 고정형 XAML으로 변환: 종합 가이드](/words/ko/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Aspose.Words를 사용하여 Word 문서에 인라인 이미지 삽입](/words/ko/net/add-content-using-document-builder/insert-inline-image/)

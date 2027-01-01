@@ -259,4 +259,4 @@ class Program
 
 ## 関連チュートリアル
 
-- [アクセシブル PDF の作成 – PDF/UA コンプライアンス向けステップバイステップガイド](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [アクセシブル PDF の作成 – PDF/UA コンプライアンス向けステップバイステップガイド](/words/ja/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

@@ -214,6 +214,6 @@ Word ドキュメントの自動化を始めませんか？ 例を拡張して�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Words for .NET を使用して Word 文書にグループシェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words for .NET を使用して Word 文書にシェイプを挿入する](/words/english/net/working-with-shapes/insert-shape/)
-- [Aspose.Words で Word に長方形シェイプを作成する – ステップバイステップガイド](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Aspose.Words for .NET を使用して Word 文書にグループシェイプを作成する](/words/ja/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET を使用して Word 文書にシェイプを挿入する](/words/ja/net/working-with-shapes/insert-shape/)
+- [Aspose.Words で Word に長方形シェイプを作成する – ステップバイステップガイド](/words/ja/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

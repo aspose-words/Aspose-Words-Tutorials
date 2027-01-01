@@ -257,6 +257,6 @@ callback ทำงานบนเธรดเดียวกับที่โ�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [เชี่ยวชาญ Aspose.Words Markdown Load Options ใน Python เพื่อการประมวลผลเอกสารที่ดียิ่งขึ้น](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [เพิ่มประสิทธิภาพการโหลดเอกสารด้วยตัวเลือก HTML, RTF, และ TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [การใช้ Document Options และ Settings ใน Aspose.Words สำหรับ Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [เชี่ยวชาญ Aspose.Words Markdown Load Options ใน Python เพื่อการประมวลผลเอกสารที่ดียิ่งขึ้น](/words/th/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [เพิ่มประสิทธิภาพการโหลดเอกสารด้วยตัวเลือก HTML, RTF, และ TXT](/words/th/java/word-processing/optimizing-document-loading-options/)
+- [การใช้ Document Options และ Settings ใน Aspose.Words สำหรับ Java](/words/th/java/document-manipulation/using-document-options-and-settings/)

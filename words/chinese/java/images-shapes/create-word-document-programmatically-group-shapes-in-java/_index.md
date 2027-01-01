@@ -178,6 +178,6 @@ public class GroupShapeExample {
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 的其他功能，并在自己的项目中探索替代实现方式。每个资源都提供了完整的可运行代码示例和逐步解释。
 
-- [使用 Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [使用 Java 在 Word 中创建矩形形状 – 完整指南](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
+- [使用 Java 创建 Word 文档 – 添加带阴影效果的矩形形状](/words/zh/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [使用 Java 在 Word 中创建矩形形状 – 完整指南](/words/zh/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/zh/net/working-with-shapes/add-group-shape/)

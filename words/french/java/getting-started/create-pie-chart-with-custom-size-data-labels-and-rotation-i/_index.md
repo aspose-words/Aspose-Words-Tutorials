@@ -241,6 +241,6 @@ N’hésitez pas à expérimenter avec les couleurs, les légendes et les effets
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [comment insérer un diagramme circulaire dans Word – ajouter le pourcentage d’étiquette de données](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Comment éclater une tranche de diagramme circulaire en Java – tutoriel de graphique Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Insérer un diagramme circulaire en Java – éclater, pivoter et mettre en évidence les tranches](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [comment insérer un diagramme circulaire dans Word – ajouter le pourcentage d’étiquette de données](/words/fr/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Comment éclater une tranche de diagramme circulaire en Java – tutoriel de graphique Aspose.Words](/words/fr/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Insérer un diagramme circulaire en Java – éclater, pivoter et mettre en évidence les tranches](/words/fr/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

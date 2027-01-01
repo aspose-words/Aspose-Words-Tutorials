@@ -198,6 +198,6 @@ if (args.getResourceFileName().endsWith(".jpg")) {
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να Ενσωματώσετε Εικόνες σε Markdown Κατά τη Μετατροπή DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Αποθήκευση Εικόνων από Word – Οδηγός Aspose.Words for Java](/words/english/java/document-loading-and-saving/)
+- [Πώς να Ενσωματώσετε Εικόνες σε Markdown Κατά τη Μετατροπή DOCX](/words/el/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/el/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Αποθήκευση Εικόνων από Word – Οδηγός Aspose.Words for Java](/words/el/java/document-loading-and-saving/)

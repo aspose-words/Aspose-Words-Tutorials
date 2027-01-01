@@ -181,6 +181,6 @@ commandButton.setCaption("Accept Terms");
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Aspose.Words for Java에서 DocumentBuilder를 사용하여 양식 필드 생성 및 콘텐츠 추가 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java로 워드에 책갈피 추가 – 삽입, 업데이트, 삭제](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [Aspose.Words for Java를 사용하여 문서에 워터마크 추가 방법](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Aspose.Words for Java에서 DocumentBuilder를 사용하여 양식 필드 생성 및 콘텐츠 추가 방법](/words/ko/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java로 워드에 책갈피 추가 – 삽입, 업데이트, 삭제](/words/ko/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Aspose.Words for Java를 사용하여 문서에 워터마크 추가 방법](/words/ko/java/document-conversion-and-export/using-watermarks-to-documents/)

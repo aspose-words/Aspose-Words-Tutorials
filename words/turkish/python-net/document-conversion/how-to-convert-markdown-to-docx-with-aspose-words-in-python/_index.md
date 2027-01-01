@@ -231,5 +231,5 @@ Kodlamanın tadını çıkar!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Mastering Aspose.Words for Python: Formatting Markdown Tables and Lists](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
+- [Convert Docx File To Markdown](/words/tr/net/basic-conversions/docx-to-markdown/)
+- [Mastering Aspose.Words for Python: Formatting Markdown Tables and Lists](/words/tr/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)

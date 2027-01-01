@@ -212,4 +212,4 @@ Tyto rozšíření následují stejný vzor: vytvořte tvar, nakonfigurujte jeho
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit dokument jako PDF s Aspose.Words – kompletní C# průvodce](/words/english/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)
+- [Uložit dokument jako PDF s Aspose.Words – kompletní C# průvodce](/words/cs/net/programming-with-pdfsaveoptions/save-document-as-pdf-with-aspose-words-complete-c-guide/)

@@ -183,5 +183,5 @@ Jó kódolást!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Árnyék hozzáadása alakzathoz Word‑ben – Teljes Aspose.Words útmutató](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [Téglalap alakzat létrehozása Word‑ben az Aspose.Words‑szal – Lépésről‑lépésre útmutató](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Árnyék hozzáadása alakzathoz Word‑ben – Teljes Aspose.Words útmutató](/words/hu/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- [Téglalap alakzat létrehozása Word‑ben az Aspose.Words‑szal – Lépésről‑lépésre útmutató](/words/hu/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

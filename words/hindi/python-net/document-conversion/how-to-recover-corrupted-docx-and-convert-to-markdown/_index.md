@@ -174,6 +174,6 @@ doc.save("YOUR_DIRECTORY/sample_modified.docx")
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose.Words for Python का उपयोग करके भ्रष्ट docx फ़ाइलों को पुनर्प्राप्त करने का तरीका](/words/english/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
-- [Aspose.Words का उपयोग करके Python में DOCX को PDF में बदलने का तरीका](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [Word को PDF के रूप में सहेजें और DOCX को Markdown में बदलें](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Aspose.Words for Python का उपयोग करके भ्रष्ट docx फ़ाइलों को पुनर्प्राप्त करने का तरीका](/words/hi/python-net/document-operations/how-to-recover-corrupted-docx-files-using-aspose-words-for-p/)
+- [Aspose.Words का उपयोग करके Python में DOCX को PDF में बदलने का तरीका](/words/hi/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Word को PDF के रूप में सहेजें और DOCX को Markdown में बदलें](/words/hi/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

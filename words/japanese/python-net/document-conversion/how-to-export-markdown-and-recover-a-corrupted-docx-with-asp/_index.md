@@ -355,6 +355,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [DOCX の復元、Markdown と PDF/UA へのエクスポート – 完全な Java ガイド](/words/english/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
-- [Aspose.Words for Python を使用して DOCX から Markdown をエクスポートする方法](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
-- [Word を PDF として保存し、DOCX を Markdown に変換する方法](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [DOCX の復元、Markdown と PDF/UA へのエクスポート – 完全な Java ガイド](/words/ja/java/document-conversion-and-export/how-to-recover-docx-export-to-markdown-pdf-ua-complete-java/)
+- [Aspose.Words for Python を使用して DOCX から Markdown をエクスポートする方法](/words/ja/python-net/document-conversion/how-to-export-markdown-from-a-docx-using-aspose-words-for-py/)
+- [Word を PDF として保存し、DOCX を Markdown に変換する方法](/words/ja/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

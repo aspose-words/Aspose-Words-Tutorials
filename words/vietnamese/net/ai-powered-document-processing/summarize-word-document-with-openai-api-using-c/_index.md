@@ -256,5 +256,5 @@ Thử nghiệm với các giá trị `MaxTokens` và `Temperature` khác nhau đ
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tóm tắt tài liệu Word với các nhà cung cấp AI trong C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-- [Tóm tắt tài liệu Word trong C# – hướng dẫn từng bước sử dụng AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Cách tóm tắt tài liệu Word với các nhà cung cấp AI trong C#](/words/vi/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [Tóm tắt tài liệu Word trong C# – hướng dẫn từng bước sử dụng AI](/words/vi/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

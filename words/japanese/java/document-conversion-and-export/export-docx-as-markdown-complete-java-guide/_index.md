@@ -225,4 +225,4 @@ Happy coding, and may your markdown always stay clean and image‑rich!
 
 ## What Should You Learn Next?
 
-- [DOCX を変換する際の Markdown への画像埋め込み方法](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [DOCX を変換する際の Markdown への画像埋め込み方法](/words/ja/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

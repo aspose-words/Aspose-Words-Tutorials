@@ -171,4 +171,4 @@ print(f"PDF saved to {pdf_output}")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [استعادة DOCX تالف وتحويل Word إلى Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [استعادة DOCX تالف وتحويل Word إلى Markdown](/words/ar/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)

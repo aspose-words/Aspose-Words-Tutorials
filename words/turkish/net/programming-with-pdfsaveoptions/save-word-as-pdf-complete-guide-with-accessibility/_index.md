@@ -173,4 +173,4 @@ Give it a try, tweak the options, and let your PDFs speak to everyone—screen r
 
 ## İlgili Öğreticiler
 
-- [Aspose.Words ile Word'ü PDF Olarak Kaydet – Tam C# Kılavuzu](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Aspose.Words ile Word'ü PDF Olarak Kaydet – Tam C# Kılavuzu](/words/tr/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

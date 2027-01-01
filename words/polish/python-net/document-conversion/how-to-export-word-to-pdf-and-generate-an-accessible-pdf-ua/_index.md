@@ -230,4 +230,4 @@ Teraz wiesz, jak **export Word to PDF** i wygenerować plik zgodny z PDF/UA przy
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z instrukcjami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Eksport struktury dokumentu Word do dokumentu PDF](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Eksport struktury dokumentu Word do dokumentu PDF](/words/pl/net/programming-with-pdfsaveoptions/export-document-structure/)

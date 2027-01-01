@@ -196,6 +196,6 @@ Successfully saved accessible PDF to YOUR_DIRECTORY/accessible.pdf
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [สร้าง PDF ที่เข้าถึงได้ด้วย Python – คู่มือขั้นตอนเต็ม](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-- [วิธีส่งออก Word เป็น PDF และสร้าง PDF/UA ที่เข้าถึงได้](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-- [สร้าง PDF จากเอกสาร Word ใน Python – คู่มือขั้นตอน](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
+- [สร้าง PDF ที่เข้าถึงได้ด้วย Python – คู่มือขั้นตอนเต็ม](/words/th/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
+- [วิธีส่งออก Word เป็น PDF และสร้าง PDF/UA ที่เข้าถึงได้](/words/th/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
+- [สร้าง PDF จากเอกสาร Word ใน Python – คู่มือขั้นตอน](/words/th/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)

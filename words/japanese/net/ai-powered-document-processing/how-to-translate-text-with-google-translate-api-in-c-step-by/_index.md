@@ -297,4 +297,4 @@ A: Googleは翻訳された文字数ごとに課金します。料金ページ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースは、ステップバイステップの解説と完全な動作コード例を含み、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [How to save translated Word document in C# with Google AI](/words/english/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)
+- [How to save translated Word document in C# with Google AI](/words/ja/net/ai-powered-document-processing/how-to-save-translated-word-document-in-c-with-google-ai/)

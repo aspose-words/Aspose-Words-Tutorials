@@ -234,6 +234,6 @@ Có tệp khó mở vẫn còn? Hãy để lại bình luận, chia sẻ stack t
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Khôi phục DOCX Bị Hỏng – Mở & Tải Tài liệu Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Khôi phục DOCX Bị Hỏng & Chuyển Word sang Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Chuyển DOCX sang XAML Dạng Cố Định trong Python bằng Aspose.Words: Hướng Dẫn Toàn Diện](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Khôi phục DOCX Bị Hỏng – Mở & Tải Tài liệu Word](/words/vi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Khôi phục DOCX Bị Hỏng & Chuyển Word sang Markdown](/words/vi/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Chuyển DOCX sang XAML Dạng Cố Định trong Python bằng Aspose.Words: Hướng Dẫn Toàn Diện](/words/vi/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)

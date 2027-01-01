@@ -292,5 +292,5 @@ Diese Erweiterungen ermöglichen den Aufbau vollständig automatisierter Dokumen
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erstelle Group Shape in Word-Dokument mit Aspose.Words für .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Erstelle Markdown aus Word – Vollständiger C#‑Leitfaden](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [Erstelle Group Shape in Word-Dokument mit Aspose.Words für .NET](/words/de/net/working-with-shapes/add-group-shape/)
+- [Erstelle Markdown aus Word – Vollständiger C#‑Leitfaden](/words/de/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

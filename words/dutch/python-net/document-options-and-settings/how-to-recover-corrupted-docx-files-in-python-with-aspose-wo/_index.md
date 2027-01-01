@@ -163,6 +163,6 @@ Verken vervolgens gerelateerde onderwerpen zoals **extracting text from damaged 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een corrupt Word‑document te herstellen en het herstelde Word‑bestand op te slaan met Aspose.Words](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [Corrupt DOCX herstellen en converteren naar PDF met Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [Corrupt DOCX herstellen – Complete gids met Aspose.Words voor Python](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Hoe een corrupt Word‑document te herstellen en het herstelde Word‑bestand op te slaan met Aspose.Words](/words/nl/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [Corrupt DOCX herstellen en converteren naar PDF met Aspose.Words (Python)](/words/nl/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Corrupt DOCX herstellen – Complete gids met Aspose.Words voor Python](/words/nl/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

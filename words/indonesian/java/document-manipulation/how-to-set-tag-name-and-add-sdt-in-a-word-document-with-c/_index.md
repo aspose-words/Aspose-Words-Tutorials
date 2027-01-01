@@ -216,5 +216,5 @@ Dari sini
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Tambahkan Konten Menggunakan Document Builder di Aspose.Words untuk .NET](/words/english/net/add-content-using-document-builder/)
-- [Dokumen Word - Cara Menghapus Konten](/words/english/net/remove-content/)
+- [Tambahkan Konten Menggunakan Document Builder di Aspose.Words untuk .NET](/words/id/net/add-content-using-document-builder/)
+- [Dokumen Word - Cara Menghapus Konten](/words/id/net/remove-content/)

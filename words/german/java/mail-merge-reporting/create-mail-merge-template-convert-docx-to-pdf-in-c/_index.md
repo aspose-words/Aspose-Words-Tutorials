@@ -263,4 +263,4 @@ class Program
 
 ## Verwandte Tutorials
 
-- [Barrierefreies PDF erstellen – Schritt‑für‑Schritt‑Anleitung für PDF/UA‑Konformität](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Barrierefreies PDF erstellen – Schritt‑für‑Schritt‑Anleitung für PDF/UA‑Konformität](/words/de/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

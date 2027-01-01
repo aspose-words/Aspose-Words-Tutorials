@@ -258,5 +258,5 @@ Experiment with different `MaxTokens` and `Temperature` values to fine‑tune th
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Как суммировать Word‑документ с помощью AI‑провайдеров в C#](/words/english/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
-- [Сводка Word‑документа в C# – пошаговое руководство с использованием AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Как суммировать Word‑документ с помощью AI‑провайдеров в C#](/words/ru/net/ai-powered-document-processing/how-to-summarize-word-document-with-ai-providers-in-c/)
+- [Сводка Word‑документа в C# – пошаговое руководство с использованием AI](/words/ru/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

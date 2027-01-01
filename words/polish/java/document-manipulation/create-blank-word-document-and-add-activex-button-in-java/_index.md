@@ -188,6 +188,6 @@ Postępując zgodnie z tym samouczkiem, teraz wiesz, jak **utworzyć pusty dokum
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Utwórz pusty dokument Word i dodaj przycisk ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [Jak wstawić przycisk polecenia w dokumencie Word przy użyciu Javy](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Jak utworzyć pusty dokument Word przy użyciu Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Utwórz pusty dokument Word i dodaj przycisk ActiveX (Java)](/words/pl/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Jak wstawić przycisk polecenia w dokumencie Word przy użyciu Javy](/words/pl/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Jak utworzyć pusty dokument Word przy użyciu Aspose.Words for Java](/words/pl/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

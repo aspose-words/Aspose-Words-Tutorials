@@ -259,6 +259,6 @@ Chúc lập trình vui vẻ, và mong tài liệu của bạn luôn hiển thị
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Làm chủ Aspose.Words Markdown Load Options trong Python để Nâng cao Xử lý Tài liệu](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Tối ưu hoá Tải Tài liệu với Các Tùy chọn HTML, RTF và TXT](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Sử dụng Document Options và Settings trong Aspose.Words cho Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Làm chủ Aspose.Words Markdown Load Options trong Python để Nâng cao Xử lý Tài liệu](/words/vi/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Tối ưu hoá Tải Tài liệu với Các Tùy chọn HTML, RTF và TXT](/words/vi/java/word-processing/optimizing-document-loading-options/)
+- [Sử dụng Document Options và Settings trong Aspose.Words cho Java](/words/vi/java/document-manipulation/using-document-options-and-settings/)

@@ -160,6 +160,6 @@ Lycka till med kodandet, och dela gärna dina resultat eller ställ följdfrågo
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Infoga kolumndiagram i ett Word-dokument](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Infoga områdesdiagram i ett Word-dokument](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Infoga spridningsdiagram i Word-dokument](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Infoga kolumndiagram i ett Word-dokument](/words/sv/net/programming-with-charts/insert-column-chart/)
+- [Infoga områdesdiagram i ett Word-dokument](/words/sv/net/programming-with-charts/insert-area-chart/)
+- [Infoga spridningsdiagram i Word-dokument](/words/sv/net/programming-with-charts/insert-scatter-chart/)

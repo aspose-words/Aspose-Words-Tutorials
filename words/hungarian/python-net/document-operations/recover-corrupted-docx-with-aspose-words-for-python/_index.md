@@ -219,6 +219,6 @@ if __name__ == "__main__":
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Sérült DOCX helyreállítása – Teljes útmutató az Aspose.Words for Python használatával](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
-- [Sérült DOCX helyreállítása – Teljes útmutató a helyreállítási mód engedélyezéséhez és az oldal lekéréséhez](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [Sérült DOCX helyreállítása és PDF-be konvertálása az Aspose.Words (Python) segítségével](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Sérült DOCX helyreállítása – Teljes útmutató az Aspose.Words for Python használatával](/words/hu/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [Sérült DOCX helyreállítása – Teljes útmutató a helyreállítási mód engedélyezéséhez és az oldal lekéréséhez](/words/hu/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [Sérült DOCX helyreállítása és PDF-be konvertálása az Aspose.Words (Python) segítségével](/words/hu/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

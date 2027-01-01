@@ -193,6 +193,6 @@ def convert():
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
-- [Αποθήκευση Word ως PDF με Aspose Words – Πλήρης Οδηγός C#](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Αποθήκευση PDF σε Μορφή Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words για Java](/words/el/java/document-converting/using-document-converting/)
+- [Αποθήκευση Word ως PDF με Aspose Words – Πλήρης Οδηγός C#](/words/el/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Αποθήκευση PDF σε Μορφή Word (Docx)](/words/el/net/basic-conversions/pdf-to-docx/)

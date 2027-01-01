@@ -217,6 +217,6 @@ Hai altre domande su **regolare il separatore delle note a piè di pagina** o al
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Modifica la spaziatura e i rientri dei paragrafi asiatici in un documento Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Modifica la spaziatura e i rientri dei paragrafi asiatici](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Modifica la spaziatura e i rientri dei paragrafi asiatici](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Modifica la spaziatura e i rientri dei paragrafi asiatici in un documento Word](/words/it/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Modifica la spaziatura e i rientri dei paragrafi asiatici](/words/it/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Modifica la spaziatura e i rientri dei paragrafi asiatici](/words/it/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

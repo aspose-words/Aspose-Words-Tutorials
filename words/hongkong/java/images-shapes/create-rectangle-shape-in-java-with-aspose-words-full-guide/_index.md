@@ -231,6 +231,6 @@ public class RectangleShadowDemo {
 
 以下教學與本篇內容緊密相關，能進一步擴展你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，或在專案中探索不同的實作方式。
 
-- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [How to save document as pdf with Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create Word Document Java – Add Rectangle Shape with Shadow Effect](/words/zh-hant/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [How to save document as pdf with Aspose.Words for Java](/words/zh-hant/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/zh-hant/java/document-manipulation/adding-content-using-documentbuilder/)

@@ -263,6 +263,6 @@ Experimentieren Sie gern mit dem Code, passen Sie die Titel an und integrieren S
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
-- [Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
-- [How to Add Content Control and Create Word Document with Aspose – Complete](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Create a blank Word document and insert a plain text content control with Aspose.Words for .NET (C#)](/words/de/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
+- [How to insert a plain text content control in a Word document using the Aspose.Words API for .NET (C#)](/words/de/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
+- [How to Add Content Control and Create Word Document with Aspose – Complete](/words/de/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

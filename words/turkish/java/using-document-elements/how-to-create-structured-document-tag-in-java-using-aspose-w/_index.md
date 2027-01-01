@@ -207,6 +207,6 @@ Farklı etiket tipleri, başlıklar ve dosya konumlarıyla denemeler yapmaktan �
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Yeni Word Belgesi Oluştur – Structured Tag Eklemek İçin Adım‑Adım Kılavuz](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [Plain text content control ile Word belgesi oluştur](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Aspose.Words ile Word belgesine content control ekle](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Yeni Word Belgesi Oluştur – Structured Tag Eklemek İçin Adım‑Adım Kılavuz](/words/tr/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
+- [Plain text content control ile Word belgesi oluştur](/words/tr/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- [Aspose.Words ile Word belgesine content control ekle](/words/tr/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)

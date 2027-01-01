@@ -237,6 +237,6 @@ chart.setFirstSliceAngle(45);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إدراج مخطط دائري في Word – إضافة نسبة تسمية البيانات](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [كيفية تفجير شريحة مخطط دائري في Java – دليل مخطط Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [إدراج مخطط دائري في Java – تفجير، تدوير وتحديد الشرائح](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [كيفية إدراج مخطط دائري في Word – إضافة نسبة تسمية البيانات](/words/ar/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [كيفية تفجير شريحة مخطط دائري في Java – دليل مخطط Aspose.Words](/words/ar/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [إدراج مخطط دائري في Java – تفجير، تدوير وتحديد الشرائح](/words/ar/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

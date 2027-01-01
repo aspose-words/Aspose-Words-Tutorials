@@ -261,4 +261,4 @@ class Program
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Tạo PDF Truy Cập Được – Hướng Dẫn Từng Bước cho Tuân Thủ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Tạo PDF Truy Cập Được – Hướng Dẫn Từng Bước cho Tuân Thủ PDF/UA](/words/vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

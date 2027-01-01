@@ -268,6 +268,6 @@ Remember, accessibility isn’t a one‑time checkbox; it’s an ongoing commitm
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words for Python을 사용한 PDF 북마크 최적화](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Aspose.Words for Python을 활용한 고급 PDF 조작: 종합 가이드](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python PDF 조작](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose.Words for Python을 사용한 PDF 북마크 최적화](/words/ko/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Aspose.Words for Python을 활용한 고급 PDF 조작: 종합 가이드](/words/ko/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python PDF 조작](/words/ko/python-net/document-operations/aspose-words-python-pdf-manipulation/)

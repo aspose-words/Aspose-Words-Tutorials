@@ -204,6 +204,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [破損した DOCX の復元 – リカバリーモードを有効にしページ取得までの完全ガイド](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [破損した docx を Aspose.Words で復元 – リカバリーモードとロードオプションの設定](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [破損した DOCX の復元 – リカバリーモードを有効にしページ取得までの完全ガイド](/words/ja/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [破損した DOCX の復元 – Word ドキュメントのオープンとロード](/words/ja/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [破損した docx を Aspose.Words で復元 – リカバリーモードとロードオプションの設定](/words/ja/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

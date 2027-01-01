@@ -237,5 +237,5 @@ We’ve covered **how to load fonts** in .NET by:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Set Fonts Folders System And Custom Folder](/words/english/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
-- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Set Fonts Folders System And Custom Folder](/words/net/working-with-fonts/set-fonts-folders-system-and-custom-folder/)
+- [How to Detect Fonts in Aspose.Words – Handle Warnings & Settings](/words/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

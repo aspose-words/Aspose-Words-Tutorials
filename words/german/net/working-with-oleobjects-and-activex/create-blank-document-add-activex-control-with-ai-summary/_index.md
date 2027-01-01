@@ -80,5 +80,5 @@ class Program
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, die Ihnen helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Neues Word‑Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Ein Word‑Dokument mit Tabelle mit Aspose.Words erstellen](/words/english/net/add-content-using-document-builder/build-table/)
+- [Neues Word‑Dokument erstellen](/words/de/net/add-content-using-documentbuilder/create-new-document/)
+- [Ein Word‑Dokument mit Tabelle mit Aspose.Words erstellen](/words/de/net/add-content-using-document-builder/build-table/)

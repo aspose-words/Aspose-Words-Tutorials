@@ -186,6 +186,6 @@ Je weet nu hoe je **Word als markdown** kunt opslaan in Java terwijl je **tabell
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe LaTeX te exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Word naar HTML converteren en documenten splitsen in HTML‑pagina's met Aspose.Words for Java](/words/english/java/document-manipulation/splitting-documents-into-html-pages/)
-- [Hoe HTML te laden en op te slaan als DOCX met Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Hoe LaTeX te exporteren vanuit Word: DOCX naar Markdown converteren & opslaan als PDF](/words/nl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Word naar HTML converteren en documenten splitsen in HTML‑pagina's met Aspose.Words for Java](/words/nl/java/document-manipulation/splitting-documents-into-html-pages/)
+- [Hoe HTML te laden en op te slaan als DOCX met Aspose.Words for Java](/words/nl/java/document-loading-and-saving/loading-and-saving-html-documents/)

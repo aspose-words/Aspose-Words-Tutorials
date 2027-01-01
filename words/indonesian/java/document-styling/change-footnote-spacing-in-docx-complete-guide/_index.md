@@ -216,6 +216,6 @@ Punya pertanyaan lebih lanjut tentang **menyesuaikan pemisah catatan kaki** atau
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ubah Jarak dan Inden Paragraf Asia di Dokumen Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Ubah Jarak dan Inden Paragraf Asia](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Ubah Jarak dan Inden Paragraf Asia](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Ubah Jarak dan Inden Paragraf Asia di Dokumen Word](/words/id/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Ubah Jarak dan Inden Paragraf Asia](/words/id/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Ubah Jarak dan Inden Paragraf Asia](/words/id/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

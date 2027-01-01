@@ -182,6 +182,6 @@ Conversion complete. File saved as FromMarkdown.docx
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Java'da Aspose.Words ile Markdown dosyasını okuma ve yükleme](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Java ve Aspose.Words ile markdown'ı docx'e dönüştürme](/words/english/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
-- [Aspose.Words for Java kullanarak Markdown'ı DOCX olarak kaydetme](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [Java'da Aspose.Words ile Markdown dosyasını okuma ve yükleme](/words/tr/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Java ve Aspose.Words ile markdown'ı docx'e dönüştürme](/words/tr/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
+- [Aspose.Words for Java kullanarak Markdown'ı DOCX olarak kaydetme](/words/tr/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)

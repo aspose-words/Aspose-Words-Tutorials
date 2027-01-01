@@ -274,5 +274,5 @@ Cobalah, sesuaikan prompt, dan saksikan dokumen Anda menjadi bebas error dengan 
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Aspose Load Options – Muat DOCX dengan Pengaturan Font Kustom](/words/english/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
-- [Konversi File Docx ke Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Aspose Load Options – Muat DOCX dengan Pengaturan Font Kustom](/words/id/net/programming-with-loadoptions/aspose-load-options-load-docx-with-custom-font-settings/)
+- [Konversi File Docx ke Markdown](/words/id/net/basic-conversions/docx-to-markdown/)

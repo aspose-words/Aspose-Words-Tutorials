@@ -188,6 +188,6 @@ Bu öğreticiyi izleyerek artık Java kullanarak **boş bir Word belgesi oluştu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Boş bir Word belgesi oluşturun ve ActiveX düğmesi ekleyin (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [Java kullanarak bir Word belgesine komut düğmesi nasıl eklenir](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Aspose.Words for Java ile boş Word belgesi nasıl oluşturulur](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Boş bir Word belgesi oluşturun ve ActiveX düğmesi ekleyin (Java)](/words/tr/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Java kullanarak bir Word belgesine komut düğmesi nasıl eklenir](/words/tr/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Aspose.Words for Java ile boş Word belgesi nasıl oluşturulur](/words/tr/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

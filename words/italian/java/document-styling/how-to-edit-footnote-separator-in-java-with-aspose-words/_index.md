@@ -255,6 +255,6 @@ Sentiti libero di sperimentare con altri caratteri o parole per adattarle al bra
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Inserisci separatore di stile del documento in Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Ottieni separatore di stile del paragrafo in documento Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [Come caricare documenti Word con Aspose.Words Java: Guida completa](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Inserisci separatore di stile del documento in Word](/words/it/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Ottieni separatore di stile del paragrafo in documento Word](/words/it/net/document-formatting/get-paragraph-style-separator/)
+- [Come caricare documenti Word con Aspose.Words Java: Guida completa](/words/it/java/document-operations/aspose-words-java-master-word-processing/)

@@ -236,4 +236,4 @@ Van visszajelzésed, szélsőséges esetekkel kapcsolatos történeted, vagy má
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/hu/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

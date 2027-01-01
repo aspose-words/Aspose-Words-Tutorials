@@ -244,6 +244,6 @@ Hãy thoải mái thử nghiệm các biến thể đã nêu ở trên, và tíc
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo kiểm soát nội dung trong C# với Aspose.Words](/words/english/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
-- [Tạo tài liệu Word mới và chèn kiểm soát nội dung trong C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Thêm nội dung bằng Document Builder trong Aspose.Words for .NET](/words/english/net/add-content-using-document-builder/)
+- [Cách tạo kiểm soát nội dung trong C# với Aspose.Words](/words/vi/net/programming-with-sdt/how-to-create-content-control-in-c-with-aspose-words/)
+- [Tạo tài liệu Word mới và chèn kiểm soát nội dung trong C#](/words/vi/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Thêm nội dung bằng Document Builder trong Aspose.Words for .NET](/words/vi/net/add-content-using-document-builder/)

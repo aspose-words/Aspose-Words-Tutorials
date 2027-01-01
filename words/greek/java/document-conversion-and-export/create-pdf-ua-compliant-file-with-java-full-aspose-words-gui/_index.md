@@ -297,6 +297,6 @@ A: Τυλίξτε τη λογική μέσα σε έναν βρόχο που ε�
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Πώς να μετατρέψετε Word σε PDF χρησιμοποιώντας Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Πώς να δημιουργήσετε έγγραφα PDF με Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [Πώς να αποθηκεύσετε έγγραφο ως pdf με Aspose.Words for Java](/words/el/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Πώς να μετατρέψετε Word σε PDF χρησιμοποιώντας Aspose.Words for Java](/words/el/java/document-converting/using-document-converting/)
+- [Πώς να δημιουργήσετε έγγραφα PDF με Aspose.Words for Java | Document Processing API](/words/el/java/)

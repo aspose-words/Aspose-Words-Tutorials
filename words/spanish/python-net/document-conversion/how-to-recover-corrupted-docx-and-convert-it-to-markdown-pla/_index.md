@@ -239,5 +239,5 @@ Experimenta con las opciones que ofrece Aspose.Words para afinar el manejo de im
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo exportar LaTeX desde Word – Convertir DOCX a Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [Cómo recuperar docx – establecer modo de recuperación y abrir archivos Word corruptos](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [Cómo exportar LaTeX desde Word – Convertir DOCX a Markdown](/words/es/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Cómo recuperar docx – establecer modo de recuperación y abrir archivos Word corruptos](/words/es/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

@@ -196,5 +196,5 @@ Kodlamaktan keyif alın, ve betiği kendi belge‑işleme hattınıza uyacak şe
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [docx’i txt’ye dönüştür – Word’ü Düz Metin Olarak Kaydetme Tam Kılavuzu](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [docx’i txt olarak kaydet – Word Math’i C# ile LaTeX’e Dışa Aktar](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [docx’i txt’ye dönüştür – Word’ü Düz Metin Olarak Kaydetme Tam Kılavuzu](/words/tr/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [docx’i txt olarak kaydet – Word Math’i C# ile LaTeX’e Dışa Aktar](/words/tr/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

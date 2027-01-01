@@ -234,6 +234,6 @@ Máte složitý scénář? Zanechte komentář nebo otevřete issue na fórech A
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Pokročilá manipulace s PDF pomocí Aspose.Words pro Python: komplexní průvodce](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Optimalizace PDF záložek pomocí Aspose.Words pro Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Optimalizace načítání PDF v Pythonu s Aspose Words – přeskočit obrázky](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Pokročilá manipulace s PDF pomocí Aspose.Words pro Python: komplexní průvodce](/words/cs/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Optimalizace PDF záložek pomocí Aspose.Words pro Python](/words/cs/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Optimalizace načítání PDF v Pythonu s Aspose Words – přeskočit obrázky](/words/cs/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)

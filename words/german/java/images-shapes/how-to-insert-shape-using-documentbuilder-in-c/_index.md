@@ -251,6 +251,6 @@ Sie wissen jetzt, wie Sie **eine Form mit DocumentBuilder** einfügen, um gruppi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Formen einfügt und mehrere Formen mit Aspose.Words DocumentBuilder in C# gruppiert](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [GroupShape in Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/working-with-shapes/add-group-shape/)
-- [Inhalte mit DocumentBuilder in Aspose.Words für .NET einfügen](/words/english/net/add-content-using-document-builder/)
+- [Wie man Formen einfügt und mehrere Formen mit Aspose.Words DocumentBuilder in C# gruppiert](/words/de/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [GroupShape in Word-Dokument mit Aspose.Words für .NET erstellen](/words/de/net/working-with-shapes/add-group-shape/)
+- [Inhalte mit DocumentBuilder in Aspose.Words für .NET einfügen](/words/de/net/add-content-using-document-builder/)

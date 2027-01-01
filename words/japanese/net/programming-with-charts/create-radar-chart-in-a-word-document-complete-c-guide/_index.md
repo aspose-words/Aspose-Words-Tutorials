@@ -209,6 +209,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Word ドキュメントにエリアチャートを挿入 | Aspose.Words for .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Aspose.Words for .NET を使用して Word に列チャートを挿入](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET を使用して Word 散布図チャートを作成](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Word ドキュメントにエリアチャートを挿入 | Aspose.Words for .NET](/words/ja/net/working-with-charts/insert-area-chart/)
+- [Aspose.Words for .NET を使用して Word に列チャートを挿入](/words/ja/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET を使用して Word 散布図チャートを作成](/words/ja/net/working-with-charts/insert-scatter-chart/)

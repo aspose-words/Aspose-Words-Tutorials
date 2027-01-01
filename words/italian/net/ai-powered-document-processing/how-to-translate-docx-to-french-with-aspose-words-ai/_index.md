@@ -198,6 +198,6 @@ Pronto a automatizzare la generazione di report multilingue? Inizia integrando q
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come tradurre DOCX in francese e automatizzare la traduzione dei documenti](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Crea un documento Word vuoto e traducilo in francese](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [Come tradurre docx in francese con AI in C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Come tradurre DOCX in francese e automatizzare la traduzione dei documenti](/words/it/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Crea un documento Word vuoto e traducilo in francese](/words/it/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [Come tradurre docx in francese con AI in C#](/words/it/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

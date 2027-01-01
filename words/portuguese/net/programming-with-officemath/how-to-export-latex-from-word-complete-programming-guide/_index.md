@@ -214,4 +214,4 @@ Tem perguntas sobre casos extremos, como lidar com equações aninhadas ou macro
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Salvar Documento como Txt – Exportar Word Math para LaTeX em C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Salvar Documento como Txt – Exportar Word Math para LaTeX em C#](/words/pt/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

@@ -226,5 +226,5 @@ Kami telah membahas **bagaimana cara menggunakan aspose** untuk melakukan koreks
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [AI Summarization & Translation in Python&#58; Panduan Aspose.Words dan OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [Cara Mengelola Variabel Dokumen dengan Aspose.Words di Python&#58; Panduan Lengkap](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [AI Summarization & Translation in Python&#58; Panduan Aspose.Words dan OpenAI](/words/id/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [Cara Mengelola Variabel Dokumen dengan Aspose.Words di Python&#58; Panduan Lengkap](/words/id/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

@@ -261,5 +261,5 @@ Most már magabiztosan **convert docx to markdown**, kiválaszthatod a megfelel�
 
 ## Mi legyen a következő tanulnivalód?
 
-- [Hogyan mentsünk Markdown-t Word‑ből – Teljes Python útmutató](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [DOCX konvertálása markdownra – Math képletek exportálása LaTeX‑be Aspose.Words‑szal](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Hogyan mentsünk Markdown-t Word‑ből – Teljes Python útmutató](/words/hu/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [DOCX konvertálása markdownra – Math képletek exportálása LaTeX‑be Aspose.Words‑szal](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

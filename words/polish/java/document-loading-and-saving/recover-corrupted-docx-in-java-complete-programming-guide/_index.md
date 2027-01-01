@@ -276,6 +276,6 @@ Miłego kodowania i niech Twoje dokumenty pozostaną nieuszkodzone!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Odzyskiwanie uszkodzonych docx – Kompletny przewodnik naprawy i przetwarzania dokumentów](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Jak konwertować DOCX na PNG w Javie – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Jak scalić wiele plików DOCX przy użyciu Aspose.Words dla Javy](/words/english/java/document-merging/using-document-merging/)
+- [Odzyskiwanie uszkodzonych docx – Kompletny przewodnik naprawy i przetwarzania dokumentów](/words/pl/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Jak konwertować DOCX na PNG w Javie – Aspose.Words](/words/pl/java/document-converting/converting-documents-images/)
+- [Jak scalić wiele plików DOCX przy użyciu Aspose.Words dla Javy](/words/pl/java/document-merging/using-document-merging/)

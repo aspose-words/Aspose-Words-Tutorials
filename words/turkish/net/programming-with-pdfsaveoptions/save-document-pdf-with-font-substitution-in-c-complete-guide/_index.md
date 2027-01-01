@@ -231,6 +231,6 @@ Programı çalıştırın, `vf.pdf` dosyasını açın; orijinal *MyFont* kullan
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Embed Subset Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Embed Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/tr/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Embed Subset Fonts in PDF Document](/words/tr/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Embed Fonts in PDF Document](/words/tr/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

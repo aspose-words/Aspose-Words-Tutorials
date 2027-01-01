@@ -286,6 +286,6 @@ Punya skenario yang belum tercakup? Tinggalkan komentar, dan kami akan membahasn
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplor pendekatan implementasi alternatif dalam proyek Anda.
 
-- [simpan docx sebagai pdf dengan Aspose.Words – Panduan Lengkap C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Mail Merge di Java dengan Data Kustom Menggunakan Aspose.Words: Panduan Komprehensif](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
-- [Menguasai Mail Merge dengan HTML & Gambar menggunakan Aspose.Words untuk Java](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
+- [simpan docx sebagai pdf dengan Aspose.Words – Panduan Lengkap C#](/words/id/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Mail Merge di Java dengan Data Kustom Menggunakan Aspose.Words: Panduan Komprehensif](/words/id/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
+- [Menguasai Mail Merge dengan HTML & Gambar menggunakan Aspose.Words untuk Java](/words/id/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)

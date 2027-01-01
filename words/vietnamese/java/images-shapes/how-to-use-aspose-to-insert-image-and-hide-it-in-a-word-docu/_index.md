@@ -206,6 +206,6 @@ Khám phá các biến thể này sẽ giúp bạn xây dựng quy trình tài l
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to insert image into docx and hide image in Word with Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Create word document with a hidden image in Java using Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Hide picture in Word – step‑by‑step Java guide with Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [How to insert image into docx and hide image in Word with Java](/words/vi/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Create word document with a hidden image in Java using Aspose.Words](/words/vi/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Hide picture in Word – step‑by‑step Java guide with Aspose](/words/vi/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

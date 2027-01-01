@@ -206,6 +206,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εξάγετε markdown από ένα έγγραφο Word με Aspose.Words](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
-- [Πώς να αποθηκεύσετε docx ως markdown με LaTeX χρησιμοποιώντας Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [Πώς να μετατρέψετε markdown σε docx με Aspose.Words σε Python](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+- [Πώς να εξάγετε markdown από ένα έγγραφο Word με Aspose.Words](/words/el/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
+- [Πώς να αποθηκεύσετε docx ως markdown με LaTeX χρησιμοποιώντας Aspose.Words](/words/el/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [Πώς να μετατρέψετε markdown σε docx με Aspose.Words σε Python](/words/el/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)

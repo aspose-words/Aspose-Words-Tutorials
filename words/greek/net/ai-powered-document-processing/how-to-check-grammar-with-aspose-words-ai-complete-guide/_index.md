@@ -248,5 +248,5 @@ Issues found: 3 (processed in 1.42s)
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Ενσωματώσετε AI με το Aspose.Words για Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [Πώς να Φορτώσετε HTML και να Αποθηκεύσετε ως DOCX χρησιμοποιώντας το Aspose.Words για Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Πώς να Ενσωματώσετε AI με το Aspose.Words για Java – AI & ML](/words/el/java/ai-machine-learning-integration/)
+- [Πώς να Φορτώσετε HTML και να Αποθηκεύσετε ως DOCX χρησιμοποιώντας το Aspose.Words για Java](/words/el/java/document-loading-and-saving/loading-and-saving-html-documents/)

@@ -263,6 +263,6 @@ Skryté tvary **nejsou** ve výchozím nastavení tištěny ve Wordu, což můž
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Používání tvarů dokumentu v Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru s efektem stínu](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Vykreslování tvarů v Aspose.Words pro Java](/words/english/java/rendering-documents/rendering-shapes/)
+- [Používání tvarů dokumentu v Aspose.Words pro Java](/words/cs/java/document-conversion-and-export/using-document-shapes/)
+- [Vytvoření Word dokumentu v Javě – Přidání obdélníkového tvaru s efektem stínu](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Vykreslování tvarů v Aspose.Words pro Java](/words/cs/java/rendering-documents/rendering-shapes/)

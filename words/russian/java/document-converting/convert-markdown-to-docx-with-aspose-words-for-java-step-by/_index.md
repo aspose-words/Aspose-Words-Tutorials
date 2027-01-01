@@ -253,5 +253,5 @@ public class MarkdownImportDemo {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Конвертировать docx в markdown – экспортировать математические уравнения в LaTeX с помощью Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Конвертировать файл Docx в Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [Конвертировать docx в markdown – экспортировать математические уравнения в LaTeX с помощью Aspose.Words](/words/ru/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Конвертировать файл Docx в Markdown](/words/ru/net/basic-conversions/docx-to-markdown/)

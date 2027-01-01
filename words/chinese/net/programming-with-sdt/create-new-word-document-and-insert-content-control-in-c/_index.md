@@ -220,6 +220,6 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [创建新 Word 文档](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [在 Word 文档中插入文本输入表单字段](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [使用 Aspose.Words for .NET 创建 Word 文档](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [创建新 Word 文档](/words/zh/net/add-content-using-documentbuilder/create-new-document/)
+- [在 Word 文档中插入文本输入表单字段](/words/zh/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [使用 Aspose.Words for .NET 创建 Word 文档](/words/zh/net/add-content-using-documentbuilder/insert-paragraph/)

@@ -223,6 +223,6 @@ Aspose.Words はシェイプごとに単一の影しかサポートしていま�
 
 ## 関連チュートリアル
 
-- [Create Word Document Java – 影効果付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java の DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java でバーコード生成付き Word から PDF を作成](/words/english/java/document-conversion-and-export/using-barcode-generation/)
+- [Create Word Document Java – 影効果付き矩形シェイプの追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java の DocumentBuilder を使用してフォームフィールドを作成しコンテンツを追加する方法](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java でバーコード生成付き Word から PDF を作成](/words/ja/java/document-conversion-and-export/using-barcode-generation/)

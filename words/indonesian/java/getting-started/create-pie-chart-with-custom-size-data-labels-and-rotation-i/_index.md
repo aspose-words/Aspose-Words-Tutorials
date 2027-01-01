@@ -239,6 +239,6 @@ Silakan bereksperimen dengan warna, legenda, dan efek animasi—visualisasi data
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [cara menyisipkan diagram lingkaran di Word – tambahkan label data persen](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Cara meledakkan irisan diagram lingkaran di Java – tutorial chart Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Sisipkan Diagram Lingkaran di Java – Meledakkan, Memutar & Menyorot Irisan](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [cara menyisipkan diagram lingkaran di Word – tambahkan label data persen](/words/id/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Cara meledakkan irisan diagram lingkaran di Java – tutorial chart Aspose.Words](/words/id/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Sisipkan Diagram Lingkaran di Java – Meledakkan, Memutar & Menyorot Irisan](/words/id/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

@@ -214,5 +214,5 @@ Ahora tienes una receta sólida y lista para producción para **guardar Word com
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar Word como PDF con Aspose.Words – Guía Completa C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Cómo Convertir Word a PDF Usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
+- [Guardar Word como PDF con Aspose.Words – Guía Completa C#](/words/es/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Cómo Convertir Word a PDF Usando Aspose.Words para Java](/words/es/java/document-converting/using-document-converting/)

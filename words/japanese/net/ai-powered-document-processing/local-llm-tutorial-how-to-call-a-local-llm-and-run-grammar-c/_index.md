@@ -248,6 +248,6 @@ doc.Save(@"C:\Projects\GrammarDemo\output_corrected.docx", result.CorrectedText)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Word ドキュメントでエンコーディングを指定して読み込む](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Word ドキュメントを暗号化された状態で読み込む](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [破損した DOCX の復元 – Word ドキュメントを開いて読み込む](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word ドキュメントでエンコーディングを指定して読み込む](/words/ja/net/programming-with-loadoptions/load-with-encoding/)
+- [Word ドキュメントを暗号化された状態で読み込む](/words/ja/net/programming-with-loadoptions/load-encrypted-document/)
+- [破損した DOCX の復元 – Word ドキュメントを開いて読み込む](/words/ja/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

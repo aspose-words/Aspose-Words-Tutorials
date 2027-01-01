@@ -209,6 +209,6 @@ Experimentieren Sie mit den Werten, kombinieren Sie sie mit anderen Formatierung
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to set options in Aspose.Words for Java – complete guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [How to Set LoadOptions in Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Change Asian Paragraph Spacing And Indents In Word Document](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [How to set options in Aspose.Words for Java – complete guide](/words/de/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [How to Set LoadOptions in Aspose.Words for Java](/words/de/java/document-loading-and-saving/using-load-options/)
+- [Change Asian Paragraph Spacing And Indents In Word Document](/words/de/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

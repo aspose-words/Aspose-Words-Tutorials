@@ -212,6 +212,6 @@ Anda kini memiliki skrip lengkap yang siap produksi untuk **save word as pdf** m
 
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat PDF dari Word – Panduan Python Lengkap dengan Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Tutorial Word ke PDF: Mengonversi DOCX ke PDF dengan Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Simpan Word sebagai PDF dengan Aspose.Words – Panduan Java Langkah‑demi‑Langkah](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [Buat PDF dari Word – Panduan Python Lengkap dengan Aspose.Words](/words/id/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Tutorial Word ke PDF: Mengonversi DOCX ke PDF dengan Aspose.Words](/words/id/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Simpan Word sebagai PDF dengan Aspose.Words – Panduan Java Langkah‑demi‑Langkah](/words/id/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

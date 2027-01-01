@@ -207,6 +207,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ Word كملف PDF – تحويل الأشكال إلى مضمنة باستخدام Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-- [كيفية حفظ Word كملف PDF باستخدام Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
-- [كيفية تحويل DOCX إلى PDF في Python باستخدام Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [حفظ Word كملف PDF – تحويل الأشكال إلى مضمنة باستخدام Aspose.Words](/words/ar/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
+- [كيفية حفظ Word كملف PDF باستخدام Aspose.Words for Python](/words/ar/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
+- [كيفية تحويل DOCX إلى PDF في Python باستخدام Aspose.Words](/words/ar/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)

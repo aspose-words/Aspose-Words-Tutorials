@@ -212,5 +212,5 @@ Da qui puoi esplorare l'aggiunta di altri tipi di controlli, collegare macro VBA
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come aggiungere un pulsante ActiveX in un documento Word con Aspose.Words](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Crea documento Word con pulsante ActiveX – Guida C#](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Come aggiungere un pulsante ActiveX in un documento Word con Aspose.Words](/words/it/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [Crea documento Word con pulsante ActiveX – Guida C#](/words/it/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

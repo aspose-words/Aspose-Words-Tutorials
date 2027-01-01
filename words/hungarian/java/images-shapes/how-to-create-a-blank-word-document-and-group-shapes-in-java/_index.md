@@ -196,6 +196,6 @@ Nyugodtan adaptáld a kódot a saját projektjeidhez, és oszd meg az eredménye
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Téglalap alakzat létrehozása Wordben Java-val – Teljes útmutató](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Word dokumentum létrehozása Java-val – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Csoport alakzat létrehozása Word dokumentumban Aspose.Words for .NET használatával](/words/english/net/working-with-shapes/add-group-shape/)
+- [Téglalap alakzat létrehozása Wordben Java-val – Teljes útmutató](/words/hu/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Word dokumentum létrehozása Java-val – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Csoport alakzat létrehozása Word dokumentumban Aspose.Words for .NET használatával](/words/hu/net/working-with-shapes/add-group-shape/)

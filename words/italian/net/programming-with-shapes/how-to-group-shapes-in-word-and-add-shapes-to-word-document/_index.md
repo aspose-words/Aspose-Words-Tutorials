@@ -247,5 +247,5 @@ Queste estensioni ti consentono di creare template Word sofisticati in modo prog
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea una forma di gruppo in un documento Word usando Aspose.Words per .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Inserisci forme nei documenti Word usando Aspose.Words per .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Crea una forma di gruppo in un documento Word usando Aspose.Words per .NET](/words/it/net/working-with-shapes/add-group-shape/)
+- [Inserisci forme nei documenti Word usando Aspose.Words per .NET](/words/it/net/working-with-shapes/insert-shape/)

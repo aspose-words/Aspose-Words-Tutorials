@@ -209,6 +209,6 @@ Successfully created new word document with a control at: C:\YourProject\output.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Νέου Εγγράφου Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Δημιουργία Εγγράφου Word με Aspose.Words για .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας το Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Δημιουργία Νέου Εγγράφου Word](/words/el/net/add-content-using-documentbuilder/create-new-document/)
+- [Δημιουργία Εγγράφου Word με Aspose.Words για .NET](/words/el/net/add-content-using-document-builder/insert-paragraph/)
+- [Δημιουργία Εγγράφου Word με Πίνακα Χρησιμοποιώντας το Aspose.Words](/words/el/net/add-content-using-document-builder/build-table/)

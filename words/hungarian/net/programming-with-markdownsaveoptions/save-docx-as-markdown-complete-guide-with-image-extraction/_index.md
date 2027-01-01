@@ -291,5 +291,5 @@ Innen tovább:
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Hogyan ágyazzunk be képeket a Markdownba DOCX konvertálásakor](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Word képek mentése – Word konvertálása markdownra Aspose‑szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Hogyan ágyazzunk be képeket a Markdownba DOCX konvertálásakor](/words/hu/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Word képek mentése – Word konvertálása markdownra Aspose‑szal](/words/hu/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

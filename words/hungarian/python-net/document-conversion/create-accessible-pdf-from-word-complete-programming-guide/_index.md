@@ -163,5 +163,5 @@ Van kérdésed a széljegyekkel kapcsolatban, vagy segítségre van szükséged 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hozzon létre akadálymentes PDF-et Wordből – Teljes útmutató](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Word fájl konvertálása PDF‑be](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Hozzon létre akadálymentes PDF-et Wordből – Teljes útmutató](/words/hu/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Word fájl konvertálása PDF‑be](/words/hu/net/basic-conversions/docx-to-pdf/)

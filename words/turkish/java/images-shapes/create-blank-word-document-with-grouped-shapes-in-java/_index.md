@@ -190,6 +190,6 @@ Bundan sonra, grafik gruplama, tek tek şekillere stil uygulama veya belgeyi PDF
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve birbirleriyle yakından ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/english/net/working-with-shapes/add-group-shape/)
-- [Java ile Word Belgesi Oluşturma – Gölgelendirme Efektiyle Dikdörtgen Şekil Ekleme](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for .NET Kullanarak Word Belgelerine Şekil Ekleme](/words/english/net/working-with-shapes/insert-shape/)
+- [Aspose.Words for .NET Kullanarak Word Belgesinde Grup Şekli Oluşturma](/words/tr/net/working-with-shapes/add-group-shape/)
+- [Java ile Word Belgesi Oluşturma – Gölgelendirme Efektiyle Dikdörtgen Şekil Ekleme](/words/tr/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for .NET Kullanarak Word Belgelerine Şekil Ekleme](/words/tr/net/working-with-shapes/insert-shape/)

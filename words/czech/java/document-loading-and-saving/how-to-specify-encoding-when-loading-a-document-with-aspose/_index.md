@@ -263,6 +263,6 @@ Prozkoumejte související témata, jako jsou **možnosti načítání dokumentu
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést RTF text s kódováním UTF-8 v Javě pomocí Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Jak nastavit možnosti v Aspose.Words pro Java – kompletní průvodce](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Obnovení poškozeného DOCX dokumentu Word pomocí Aspose.Words LoadOptions – průvodce pro Javu](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [Jak převést RTF text s kódováním UTF-8 v Javě pomocí Aspose.Words](/words/cs/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Jak nastavit možnosti v Aspose.Words pro Java – kompletní průvodce](/words/cs/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Obnovení poškozeného DOCX dokumentu Word pomocí Aspose.Words LoadOptions – průvodce pro Javu](/words/cs/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

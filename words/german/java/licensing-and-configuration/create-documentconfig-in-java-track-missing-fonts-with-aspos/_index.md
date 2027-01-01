@@ -220,6 +220,6 @@ Viel Spaß beim Coden, und mögen Ihre PDFs stets mit den erwarteten Schriftarte
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Schriftarten in Aspose.Words für Java verwenden](/words/english/java/using-document-elements/using-fonts/)
-- [Themenfarben & Schriftarten in Aspose.Words Java anpassen: Ein umfassender Leitfaden](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Wie man PDF‑Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/english/java/)
+- [Schriftarten in Aspose.Words für Java verwenden](/words/de/java/using-document-elements/using-fonts/)
+- [Themenfarben & Schriftarten in Aspose.Words Java anpassen: Ein umfassender Leitfaden](/words/de/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Wie man PDF‑Dokumente mit Aspose.Words für Java erstellt | Document Processing API](/words/de/java/)

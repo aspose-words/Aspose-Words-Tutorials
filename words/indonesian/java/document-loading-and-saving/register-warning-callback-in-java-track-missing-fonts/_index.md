@@ -246,6 +246,6 @@ Selamat coding, dan semoga dokumen Anda selalu ditampilkan persis seperti yang A
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Callback Peringatan di Dokumen Word](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Sesuaikan Warna Tema & Font di Aspose.Words Java: Panduan Komprehensif](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Lacak Perubahan dalam Dokumen Word Menggunakan Aspose.Words Java: Panduan Lengkap Revisi Dokumen](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Callback Peringatan di Dokumen Word](/words/id/net/programming-with-loadoptions/warning-callback/)
+- [Sesuaikan Warna Tema & Font di Aspose.Words Java: Panduan Komprehensif](/words/id/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Lacak Perubahan dalam Dokumen Word Menggunakan Aspose.Words Java: Panduan Lengkap Revisi Dokumen](/words/id/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

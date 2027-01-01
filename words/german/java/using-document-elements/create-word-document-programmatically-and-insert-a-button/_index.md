@@ -222,6 +222,6 @@ Jetzt, da Sie wissen, wie man **Word-Dokument programmgesteuert erstellt**, **Co
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Neues Word-Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Inline‑Bild in Word-Dokument mit Aspose.Words einfügen](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Neues Word-Dokument erstellen](/words/de/net/add-content-using-documentbuilder/create-new-document/)
+- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/de/net/add-content-using-document-builder/insert-paragraph/)
+- [Inline‑Bild in Word-Dokument mit Aspose.Words einfügen](/words/de/net/add-content-using-document-builder/insert-inline-image/)

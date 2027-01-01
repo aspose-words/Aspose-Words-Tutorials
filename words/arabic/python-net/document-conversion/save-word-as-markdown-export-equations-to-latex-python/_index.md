@@ -170,4 +170,4 @@ for filename in os.listdir(source_dir):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية حفظ Markdown من Word – دليل Python كامل](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [كيفية حفظ Markdown من Word – دليل Python كامل](/words/ar/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

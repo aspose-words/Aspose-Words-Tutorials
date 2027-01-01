@@ -204,6 +204,6 @@ Silakan bereksperimen dengan nilai `ChartStyle` yang berbeda dan integrasikan sk
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Masukkan Chart Kolom ke Dokumen Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Masukkan Chart Kolom Sederhana ke Dokumen Word](/words/english/net/programming-with-charts/insert-simple-column-chart/)
-- [Masukkan Chart Area ke Dokumen Word](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Masukkan Chart Kolom ke Dokumen Word](/words/id/net/programming-with-charts/insert-column-chart/)
+- [Masukkan Chart Kolom Sederhana ke Dokumen Word](/words/id/net/programming-with-charts/insert-simple-column-chart/)
+- [Masukkan Chart Area ke Dokumen Word](/words/id/net/programming-with-charts/insert-area-chart/)

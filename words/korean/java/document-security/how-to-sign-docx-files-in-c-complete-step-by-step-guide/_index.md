@@ -229,6 +229,6 @@ doc.LoadOptions.Password = "docPassword";
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 대체 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [워드 문서 서명](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [워드 문서 - 내용 제거 방법](/words/english/net/remove-content/)
-- [문서 서명](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [워드 문서 서명](/words/ko/net/programming-with-digital-signatures/sign-document/)
+- [워드 문서 - 내용 제거 방법](/words/ko/net/remove-content/)
+- [문서 서명](/words/ko/net/programming-with-digital-signatures/sign-document/)

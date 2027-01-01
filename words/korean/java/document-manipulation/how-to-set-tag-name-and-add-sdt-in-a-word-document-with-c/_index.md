@@ -215,5 +215,5 @@ From here
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Document Builder를 사용한 콘텐츠 추가 (Aspose.Words for .NET)](/words/english/net/add-content-using-document-builder/)
-- [Word 문서 - 콘텐츠 제거 방법](/words/english/net/remove-content/)
+- [Document Builder를 사용한 콘텐츠 추가 (Aspose.Words for .NET)](/words/ko/net/add-content-using-document-builder/)
+- [Word 문서 - 콘텐츠 제거 방법](/words/ko/net/remove-content/)

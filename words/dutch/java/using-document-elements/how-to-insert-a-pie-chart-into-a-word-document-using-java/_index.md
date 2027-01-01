@@ -253,6 +253,6 @@ Voel je vrij om te experimenteren met kleuren, slice‑volgorde of exporteren na
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Create a Line Chart in Word using Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [How to create column chart using Aspose.Words for Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Hide Chart Axis In A Word Document](/words/nl/net/programming-with-charts/hide-chart-axis/)
+- [Create a Line Chart in Word using Aspose.Words for .NET](/words/nl/net/working-with-charts/create-chart-using-shape/)

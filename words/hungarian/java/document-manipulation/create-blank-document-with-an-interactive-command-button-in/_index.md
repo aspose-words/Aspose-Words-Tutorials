@@ -220,6 +220,6 @@ Nyugodtan kísérletezz a gomb méretével, pozíciójával és feliratával, ho
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Create Vba Project in Word Document](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Create New Word Document](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Create Vba Project in Word Document](/words/hu/net/working-with-vba-macros/create-vba-project/)
+- [Create New Word Document](/words/hu/net/add-content-using-documentbuilder/create-new-document/)

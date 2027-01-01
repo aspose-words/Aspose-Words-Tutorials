@@ -205,6 +205,6 @@ Fühlen Sie sich frei, mit Farben, Segment‑Explosionen und Legenden zu experim
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
-- [Spaltendiagramm in ein Word‑Dokument einfügen](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Scatter‑Diagramm in ein Word‑Dokument einfügen](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/de/java/document-conversion-and-export/using-charts/)
+- [Spaltendiagramm in ein Word‑Dokument einfügen](/words/de/net/programming-with-charts/insert-column-chart/)
+- [Scatter‑Diagramm in ein Word‑Dokument einfügen](/words/de/net/programming-with-charts/insert-scatter-chart/)

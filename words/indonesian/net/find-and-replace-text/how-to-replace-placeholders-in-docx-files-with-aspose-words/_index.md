@@ -267,6 +267,6 @@ Silakan bereksperimen dengan placeholder tambahan, bagian kondisional, atau peny
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Sisipkan Gambar Inline dalam Dokumen Word menggunakan Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Sisipkan Tanggal Header Dinamis dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Buat dokumen Word kosong dengan Aspose.Words – Panduan Langkah‑per‑Langkah](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Sisipkan Gambar Inline dalam Dokumen Word menggunakan Aspose.Words](/words/id/net/add-content-using-document-builder/insert-inline-image/)
+- [Sisipkan Tanggal Header Dinamis dalam Dokumen Word Menggunakan Aspose.Words untuk .NET](/words/id/net/working-with-headers-and-footers/insert-header-date/)
+- [Buat dokumen Word kosong dengan Aspose.Words – Panduan Langkah‑per‑Langkah](/words/id/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

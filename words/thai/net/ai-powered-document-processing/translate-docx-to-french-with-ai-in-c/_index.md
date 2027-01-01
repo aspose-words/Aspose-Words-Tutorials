@@ -203,6 +203,6 @@ string TranslateWithCache(string text)
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [บันทึกเอกสารเป็น TXT – คู่มือ C# ฉบับสมบูรณ์เพื่อแปลง DOCX เป็นข้อความธรรมดา](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [การใช้ธีมและสไตล์ในเอกสาร Word](/words/english/net/programming-with-styles-and-themes/)
-- [ตั้งค่าคุณสมบัติธีมในเอกสาร Word](/words/english/net/programming-with-styles-and-themes/set-theme-properties/)
+- [บันทึกเอกสารเป็น TXT – คู่มือ C# ฉบับสมบูรณ์เพื่อแปลง DOCX เป็นข้อความธรรมดา](/words/th/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [การใช้ธีมและสไตล์ในเอกสาร Word](/words/th/net/programming-with-styles-and-themes/)
+- [ตั้งค่าคุณสมบัติธีมในเอกสาร Word](/words/th/net/programming-with-styles-and-themes/set-theme-properties/)

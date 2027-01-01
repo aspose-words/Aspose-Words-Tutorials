@@ -204,5 +204,5 @@ Từ đây bạn có thể khám phá các chủ đề liên quan như xử lý 
 
 Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu Word thành PDF với Aspose.Words – Hướng dẫn C# đầy đủ](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Lưu Word thành PDF với Aspose Words – Hướng dẫn C# đầy đủ](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Lưu Word thành PDF với Aspose.Words – Hướng dẫn C# đầy đủ](/words/vi/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Lưu Word thành PDF với Aspose Words – Hướng dẫn C# đầy đủ](/words/vi/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

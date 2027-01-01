@@ -250,6 +250,6 @@ Probeer het, pas de opties aan, en je zult snel zien waarom deze aanpak de voork
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [aspose word to pdf – Converteer DOCX naar PDF in Java](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Hoe Word naar PDF te converteren met Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [docx opslaan als pdf met Aspose.Words – Complete C#‑gids](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [aspose word to pdf – Converteer DOCX naar PDF in Java](/words/nl/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Hoe Word naar PDF te converteren met Aspose.Words for Java](/words/nl/java/document-converting/using-document-converting/)
+- [docx opslaan als pdf met Aspose.Words – Complete C#‑gids](/words/nl/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)

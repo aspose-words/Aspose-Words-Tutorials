@@ -320,6 +320,6 @@ Bạn sẽ thấy đầu ra console tương tự như mẫu đã trình bày ở
 
 ## Các hướng dẫn liên quan
 
-- [Cách đặt hướng và tải tệp văn bản với Aspose.Words cho Java](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [Cách tải tài liệu RTF với mã hóa UTF-8 trong Java bằng Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java&#58; Hướng dẫn toàn diện về xử lý tài liệu Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Cách đặt hướng và tải tệp văn bản với Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/loading-text-files/)
+- [Cách tải tài liệu RTF với mã hóa UTF-8 trong Java bằng Aspose.Words](/words/vi/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java&#58; Hướng dẫn toàn diện về xử lý tài liệu Word](/words/vi/java/document-operations/aspose-words-java-master-word-processing/)

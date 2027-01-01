@@ -190,6 +190,6 @@ Buona programmazione, e che i tuoi documenti vengano sempre renderizzati con i f
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Utilizzare i Font in Aspose.Words per Java](/words/english/java/using-document-elements/using-fonts/)
-- [Catturare gli Avvisi di Sostituzione dei Font in Java con Aspose.Words – Guida Completa](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Come Rilevare i Font in Aspose.Words – Gestire Avvisi & Impostazioni](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Utilizzare i Font in Aspose.Words per Java](/words/it/java/using-document-elements/using-fonts/)
+- [Catturare gli Avvisi di Sostituzione dei Font in Java con Aspose.Words – Guida Completa](/words/it/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Come Rilevare i Font in Aspose.Words – Gestire Avvisi & Impostazioni](/words/it/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

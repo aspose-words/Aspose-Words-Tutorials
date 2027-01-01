@@ -282,5 +282,5 @@ static Document CreateBlankWordFile()
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में ग्रुप शैप बनाएं](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में शैप्स डालें](/words/english/net/working-with-shapes/insert-shape/)
+- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में ग्रुप शैप बनाएं](/words/hi/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET का उपयोग करके Word दस्तावेज़ में शैप्स डालें](/words/hi/net/working-with-shapes/insert-shape/)

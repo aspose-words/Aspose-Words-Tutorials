@@ -263,4 +263,4 @@ class Program
 
 ## Další související tutoriály
 
-- [Vytvořte přístupný PDF – krok za krokem pro shodu s PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Vytvořte přístupný PDF – krok za krokem pro shodu s PDF/UA](/words/cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

@@ -160,6 +160,6 @@ Kodlamaktan keyif alın, sonuçlarınızı paylaşmaktan veya yorumlarda takip s
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word Belgesine Sütun Grafiği Ekleme](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Word Belgesine Alan Grafiği Ekleme](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Word Belgesine Dağılım Grafiği Ekleme](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Word Belgesine Sütun Grafiği Ekleme](/words/tr/net/programming-with-charts/insert-column-chart/)
+- [Word Belgesine Alan Grafiği Ekleme](/words/tr/net/programming-with-charts/insert-area-chart/)
+- [Word Belgesine Dağılım Grafiği Ekleme](/words/tr/net/programming-with-charts/insert-scatter-chart/)

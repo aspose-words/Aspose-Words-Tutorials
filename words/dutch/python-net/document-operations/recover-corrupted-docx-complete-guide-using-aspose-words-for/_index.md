@@ -228,5 +228,5 @@ Heb je meer scenario’s die je wilt verkennen? Laat een reactie achter, en late
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [hoe herstel je docx – C# gids voor beschadigde Word‑bestanden](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [Docx naar markdown converteren – Stapsgewijze C#‑gids](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [hoe herstel je docx – C# gids voor beschadigde Word‑bestanden](/words/nl/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Docx naar markdown converteren – Stapsgewijze C#‑gids](/words/nl/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

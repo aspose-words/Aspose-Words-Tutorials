@@ -231,4 +231,4 @@ Pruébalo, ajusta las opciones y deja que el código haga el trabajo pesado. ¡F
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar documento como Txt – Exportar matemáticas de Word a LaTeX en C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Guardar documento como Txt – Exportar matemáticas de Word a LaTeX en C#](/words/es/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

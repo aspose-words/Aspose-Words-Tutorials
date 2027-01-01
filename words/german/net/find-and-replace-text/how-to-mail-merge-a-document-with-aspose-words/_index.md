@@ -252,6 +252,6 @@ Passen Sie das Beispiel gern an Ihre eigenen Vorlagen, Datenmodelle und Ordnerst
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Platzhalter in docx‑Dateien mit Aspose.Words ersetzt](/words/english/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
-- [Wie man Mail‑Merge durchführt und DOCX in PDF in C# konvertiert – Vollständiger Aspose‑Leitfaden](/words/english/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
-- [Wie man mehrere DOCX‑Dateien mit Aspose.Words für Java zusammenführt](/words/english/java/document-merging/using-document-merging/)
+- [Wie man Platzhalter in docx‑Dateien mit Aspose.Words ersetzt](/words/de/net/find-and-replace-text/how-to-replace-placeholders-in-docx-files-with-aspose-words/)
+- [Wie man Mail‑Merge durchführt und DOCX in PDF in C# konvertiert – Vollständiger Aspose‑Leitfaden](/words/de/net/basic-conversions/how-to-mail-merge-and-convert-docx-to-pdf-in-c-complete-aspo/)
+- [Wie man mehrere DOCX‑Dateien mit Aspose.Words für Java zusammenführt](/words/de/java/document-merging/using-document-merging/)

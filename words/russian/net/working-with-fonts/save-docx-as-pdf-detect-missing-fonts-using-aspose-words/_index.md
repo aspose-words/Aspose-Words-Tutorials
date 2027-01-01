@@ -202,4 +202,4 @@ namespace WordToPdfWithFontTracking
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Save PDF To Word Format (Docx)](/words/ru/net/basic-conversions/pdf-to-docx/)

@@ -213,6 +213,6 @@ Készen állsz arra, hogy beépítsd ezt a dokumentum‑feldolgozó csővezeték
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan mentsünk docx‑et markdownba LaTeX‑szel az Aspose.Words használatával](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [Hogyan exportáljunk LaTeX‑et Word‑ből – DOCX konvertálása markdownba](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [Hogyan mentsünk PDF‑et és konvertáljunk DOCX‑et markdownba](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
+- [Hogyan mentsünk docx‑et markdownba LaTeX‑szel az Aspose.Words használatával](/words/hu/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [Hogyan exportáljunk LaTeX‑et Word‑ből – DOCX konvertálása markdownba](/words/hu/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Hogyan mentsünk PDF‑et és konvertáljunk DOCX‑et markdownba](/words/hu/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)

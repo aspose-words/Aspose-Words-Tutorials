@@ -266,6 +266,6 @@ Accessible PDF saved to: C:\MyFiles\Accessible.pdf
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء PDF قابل للوصول – دليل خطوة بخطوة لتوافق PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [إنشاء PDF قابل للوصول من Word – دليل كامل](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [حفظ Word كـ PDF باستخدام Aspose.Words – دليل C# كامل](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [إنشاء PDF قابل للوصول – دليل خطوة بخطوة لتوافق PDF/UA](/words/ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [إنشاء PDF قابل للوصول من Word – دليل كامل](/words/ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [حفظ Word كـ PDF باستخدام Aspose.Words – دليل C# كامل](/words/ar/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

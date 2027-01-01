@@ -204,6 +204,6 @@ A continuación, explora temas relacionados como **convertir markdown a PDF**, *
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo guardar Markdown como DOCX usando Java – guía completa](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Cómo guardar Markdown como DOCX usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-- [Cómo convertir docx a markdown usando Aspose.Words for Java](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Cómo guardar Markdown como DOCX usando Java – guía completa](/words/es/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Cómo guardar Markdown como DOCX usando Aspose.Words for Java](/words/es/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [Cómo convertir docx a markdown usando Aspose.Words for Java](/words/es/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)

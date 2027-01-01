@@ -299,6 +299,6 @@ Dans `SummaryOutput` vous trouverez :
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer le document en TXT – Guide complet C# pour convertir DOCX en texte brut](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [Enregistrer le document en Txt – Exporter les formules Word en LaTeX en C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [Créer un nouveau document Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Enregistrer le document en TXT – Guide complet C# pour convertir DOCX en texte brut](/words/fr/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [Enregistrer le document en Txt – Exporter les formules Word en LaTeX en C#](/words/fr/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Créer un nouveau document Word](/words/fr/net/add-content-using-documentbuilder/create-new-document/)

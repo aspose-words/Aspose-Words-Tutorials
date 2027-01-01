@@ -290,5 +290,5 @@ Vanaf hier kun je:
 
 ## Wat moet je hierna leren?
 
-- [Hoe afbeeldingen in te sluiten in Markdown bij het converteren van DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Word‑afbeeldingen opslaan – Word naar Markdown converteren met Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Hoe afbeeldingen in te sluiten in Markdown bij het converteren van DOCX](/words/nl/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Word‑afbeeldingen opslaan – Word naar Markdown converteren met Aspose](/words/nl/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

@@ -218,5 +218,5 @@ shape = doc.inline_shapes[0]._inline
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος Rectangle με εφέ σκιάς](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Πώς να αποθηκεύσετε Markdown από Word – Πλήρης οδηγός Python](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος Rectangle με εφέ σκιάς](/words/el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Πώς να αποθηκεύσετε Markdown από Word – Πλήρης οδηγός Python](/words/el/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

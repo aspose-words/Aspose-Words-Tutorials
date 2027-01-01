@@ -207,4 +207,4 @@ Neváhejte experimentovat s dalšími možnostmi uložení, zpracovávat více s
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vložit obrázky do Markdownu při konverzi DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Jak vložit obrázky do Markdownu při konverzi DOCX](/words/cs/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)

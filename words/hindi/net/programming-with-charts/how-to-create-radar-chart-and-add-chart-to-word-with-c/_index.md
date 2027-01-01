@@ -197,6 +197,6 @@ namespace RadarChartDemo
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Word दस्तावेज़ में स्कैटर चार्ट डालें](/words/english/net/programming-with-charts/insert-scatter-chart/)
-- [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट डालें](/words/english/net/working-with-charts/insert-column-chart/)
-- [Word दस्तावेज़ में चार्ट एक्सिस छुपाएँ](/words/english/net/programming-with-charts/hide-chart-axis/)
+- [Word दस्तावेज़ में स्कैटर चार्ट डालें](/words/hi/net/programming-with-charts/insert-scatter-chart/)
+- [Aspose.Words for .NET का उपयोग करके Word में कॉलम चार्ट डालें](/words/hi/net/working-with-charts/insert-column-chart/)
+- [Word दस्तावेज़ में चार्ट एक्सिस छुपाएँ](/words/hi/net/programming-with-charts/hide-chart-axis/)

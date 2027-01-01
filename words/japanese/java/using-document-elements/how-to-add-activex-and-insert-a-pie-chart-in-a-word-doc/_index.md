@@ -204,6 +204,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for .NET を使用して Word に列グラフを挿入する](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET を使用して Word にシンプルな列グラフを挿入する](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Aspose.Words for .NET を使用して Word にバブルチャートを挿入する](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Aspose.Words for .NET を使用して Word に列グラフを挿入する](/words/ja/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET を使用して Word にシンプルな列グラフを挿入する](/words/ja/net/working-with-charts/insert-simple-column-chart/)
+- [Aspose.Words for .NET を使用して Word にバブルチャートを挿入する](/words/ja/net/working-with-charts/insert-bubble-chart/)

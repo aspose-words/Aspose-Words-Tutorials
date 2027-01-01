@@ -259,4 +259,4 @@ class Program
 
 ## 相关教程
 
-- [创建可访问的 PDF – PDF/UA 合规的步骤指南](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [创建可访问的 PDF – PDF/UA 合规的步骤指南](/words/zh/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

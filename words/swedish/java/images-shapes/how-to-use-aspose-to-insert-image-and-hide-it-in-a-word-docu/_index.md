@@ -206,6 +206,6 @@ Genom att utforska dessa varianter kan du bygga sofistikerade dokumentarbetsflö
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man infogar bild i docx och döljer bild i Word med Java](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Skapa Word‑dokument med en dold bild i Java med Aspose.Words](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Dölj bild i Word – steg‑för‑steg Java‑guide med Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Hur man infogar bild i docx och döljer bild i Word med Java](/words/sv/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Skapa Word‑dokument med en dold bild i Java med Aspose.Words](/words/sv/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Dölj bild i Word – steg‑för‑steg Java‑guide med Aspose](/words/sv/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

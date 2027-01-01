@@ -166,6 +166,6 @@ public class HidePictureExample {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إخفاء محور المخطط في مستند Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [إظهار/إخفاء المحتوى المعلم في مستند Word](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [إدراج صورة مدمجة في مستند Word باستخدام Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [إخفاء محور المخطط في مستند Word](/words/ar/net/programming-with-charts/hide-chart-axis/)
+- [إظهار/إخفاء المحتوى المعلم في مستند Word](/words/ar/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [إدراج صورة مدمجة في مستند Word باستخدام Aspose.Words](/words/ar/net/add-content-using-document-builder/insert-inline-image/)

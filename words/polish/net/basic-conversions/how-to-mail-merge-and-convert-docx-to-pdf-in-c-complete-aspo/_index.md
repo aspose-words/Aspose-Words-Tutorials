@@ -288,6 +288,6 @@ Masz scenariusz, którego nie omówiliśmy? Dodaj komentarz, a zanurzymy się g�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [zapisz docx jako pdf przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Mail Merge w Javie z danymi niestandardowymi przy użyciu Aspose.Words: Kompletny przewodnik](/words/english/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
-- [Mistrzowskie scalanie korespondencji z HTML i obrazami przy użyciu Aspose.Words dla Javy](/words/english/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)
+- [zapisz docx jako pdf przy użyciu Aspose.Words – Kompletny przewodnik C#](/words/pl/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Mail Merge w Javie z danymi niestandardowymi przy użyciu Aspose.Words: Kompletny przewodnik](/words/pl/java/mail-merge-reporting/aspose-words-java-custom-mail-merge/)
+- [Mistrzowskie scalanie korespondencji z HTML i obrazami przy użyciu Aspose.Words dla Javy](/words/pl/java/mail-merge-reporting/master-mail-merge-html-images-aspose-words-java/)

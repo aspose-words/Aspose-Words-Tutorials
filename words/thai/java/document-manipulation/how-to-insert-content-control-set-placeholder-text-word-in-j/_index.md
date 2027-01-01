@@ -180,6 +180,6 @@ public class ContentControlDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [เพิ่มคอนเทนต์คอนโทรลในเอกสาร Word ด้วย Aspose.Words](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [สร้างเอกสาร Word เปล่าและแทรกคอนเทนต์คอนโทรลแบบข้อความธรรมดา](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [วิธีบันทึกไฟล์ DOCX ด้วย Java – คู่มือแทรกคอนเทนต์คอนโทรล](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [เพิ่มคอนเทนต์คอนโทรลในเอกสาร Word ด้วย Aspose.Words](/words/th/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [สร้างเอกสาร Word เปล่าและแทรกคอนเทนต์คอนโทรลแบบข้อความธรรมดา](/words/th/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [วิธีบันทึกไฟล์ DOCX ด้วย Java – คู่มือแทรกคอนเทนต์คอนโทรล](/words/th/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

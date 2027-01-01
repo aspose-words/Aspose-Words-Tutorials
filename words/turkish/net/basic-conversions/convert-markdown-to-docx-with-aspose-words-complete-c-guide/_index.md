@@ -235,4 +235,4 @@ Deneyin, seçenekleri ayarlayın ve kütüphanenin ağır işi yapmasına izin v
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [DOCX'i markdown'a dönüştür – Adım Adım C# Kılavuzu](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [DOCX'i markdown'a dönüştür – Adım Adım C# Kılavuzu](/words/tr/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

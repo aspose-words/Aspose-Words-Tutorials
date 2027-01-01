@@ -222,6 +222,6 @@ Boldog kódolást, és legyenek a PDF‑jei mindig a várt betűkkel renderelve!
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak a jelen útmutatóban bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket kínálnak saját projektjeihez.
 
-- [Using Fonts in Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
-- [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [Using Fonts in Aspose.Words for Java](/words/hu/java/using-document-elements/using-fonts/)
+- [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/hu/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/hu/java/)

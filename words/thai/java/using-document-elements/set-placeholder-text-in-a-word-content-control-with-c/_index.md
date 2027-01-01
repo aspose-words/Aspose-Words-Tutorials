@@ -223,6 +223,6 @@ namespace WordPlaceholderDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [สร้างเอกสาร Word ด้วยโปรแกรม – เพิ่ม content control และ placeholder](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [สร้างเอกสาร Word ด้วยโปรแกรม – เพิ่ม content control และ placeholder](/words/th/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [ตั้งค่าข้อความ Placeholder ใน Aspose.Words – คู่มือ C# ฉบับสมบูรณ์](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [สร้างเอกสาร Word ใหม่และแทรก content control ด้วย C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [สร้างเอกสาร Word ใหม่และแทรก content control ด้วย C#](/words/th/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

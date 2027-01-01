@@ -167,6 +167,6 @@ Kopieer de volgende klasse naar je project, pas de bestands‑paden aan en voer 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een kolomdiagram met Aspose.Words voor Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Maak een Word Scatter Chart met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Voeg een kolomdiagram in Word in met Aspose.Words voor .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Hoe maak je een kolomdiagram met Aspose.Words voor Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [Maak een Word Scatter Chart met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-scatter-chart/)
+- [Voeg een kolomdiagram in Word in met Aspose.Words voor .NET](/words/nl/net/working-with-charts/insert-column-chart/)

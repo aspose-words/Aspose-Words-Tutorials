@@ -226,6 +226,6 @@ Neváhejte skript přizpůsobit pro hromadné operace, integrovat jej do systém
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Povolit režim obnovy pro obnovení poškozeného dokumentu Word](/words/english/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
-- [Jak obnovit soubory DOCX v Pythonu – Načíst dokument s obnovou pomocí Aspose.Words](/words/english/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
-- [Obnovit poškozený DOCX a převést do PDF pomocí Aspose.Words (Python)](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Povolit režim obnovy pro obnovení poškozeného dokumentu Word](/words/cs/python-net/document-options-and-settings/enable-recovery-mode-to-recover-a-corrupted-word-document/)
+- [Jak obnovit soubory DOCX v Pythonu – Načíst dokument s obnovou pomocí Aspose.Words](/words/cs/python-net/document-operations/how-to-recover-docx-files-in-python-load-document-with-recov/)
+- [Obnovit poškozený DOCX a převést do PDF pomocí Aspose.Words (Python)](/words/cs/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)

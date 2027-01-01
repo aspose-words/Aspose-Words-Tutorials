@@ -241,6 +241,6 @@ Experimenteer met verschillende bijschriften, macro‑namen en knopgroottes om a
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een command button in een Word-document in te voegen met Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Hoe de knoppositie in een Word-document in te stellen met Java](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Hoe een ActiveX‑knop in Word in te voegen – Knopbijschrift instellen](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Hoe een command button in een Word-document in te voegen met Java](/words/nl/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Hoe de knoppositie in een Word-document in te stellen met Java](/words/nl/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Hoe een ActiveX‑knop in Word in te voegen – Knopbijschrift instellen](/words/nl/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)

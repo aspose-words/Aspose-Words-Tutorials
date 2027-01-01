@@ -228,4 +228,4 @@ Je weet nu hoe je **export Word to PDF** kunt doen en een PDF/UA‑conform besta
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Export Word Document Structure to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Export Word Document Structure to PDF Document](/words/nl/net/programming-with-pdfsaveoptions/export-document-structure/)

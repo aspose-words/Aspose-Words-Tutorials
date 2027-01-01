@@ -182,6 +182,6 @@ Der Platzhalter „Enter text here“ erscheint in hellem Grau. Ein Klick in das
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Inhaltssteuerelement in Word-Dokument mit Aspose.Words hinzufügen](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
-- [Leeres Word-Dokument erstellen und ein Nur‑Text‑Steuerelement einfügen](/words/english/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
-- [Wie man DOCX-Datei mit Java speichert – Leitfaden zum Einfügen von Inhaltssteuerelementen](/words/english/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)
+- [Inhaltssteuerelement in Word-Dokument mit Aspose.Words hinzufügen](/words/de/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Leeres Word-Dokument erstellen und ein Nur‑Text‑Steuerelement einfügen](/words/de/java/using-document-elements/create-blank-word-document-and-insert-a-plain-text-control/)
+- [Wie man DOCX-Datei mit Java speichert – Leitfaden zum Einfügen von Inhaltssteuerelementen](/words/de/java/document-loading-and-saving/how-to-save-docx-file-with-java-insert-content-control-guide/)

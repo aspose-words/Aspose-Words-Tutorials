@@ -165,5 +165,5 @@ Kenara takıldığınız bir durum ya da iş akışınıza göre betiği özelle
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Create Accessible PDF from Word – Complete Guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
+- [Create Accessible PDF from Word – Complete Guide](/words/tr/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Convert Word File to PDF](/words/tr/net/basic-conversions/docx-to-pdf/)

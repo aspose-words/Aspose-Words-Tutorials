@@ -266,6 +266,6 @@ Aspose.Words ประมวลผลเอกสารแบบสตรีม�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [แทรกรูปภาพในบรรทัดในเอกสาร Word ด้วย Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [แทรกวันที่ไดนามิกในส่วนหัวของเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [สร้างเอกสาร Word เปล่าด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [แทรกรูปภาพในบรรทัดในเอกสาร Word ด้วย Aspose.Words](/words/th/net/add-content-using-document-builder/insert-inline-image/)
+- [แทรกวันที่ไดนามิกในส่วนหัวของเอกสาร Word ด้วย Aspose.Words สำหรับ .NET](/words/th/net/working-with-headers-and-footers/insert-header-date/)
+- [สร้างเอกสาร Word เปล่าด้วย Aspose.Words – คู่มือขั้นตอนโดยละเอียด](/words/th/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

@@ -229,5 +229,5 @@ Nous venons de couvrir comment **enregistrer Word en PDF** tout en veillant à c
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Créer un PDF accessible à partir de Word – Convertir en PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Créer un PDF accessible à partir de Word – Convertir en PDF/UA](/words/fr/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Enregistrer Word en PDF avec Aspose.Words – Guide complet C#](/words/fr/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

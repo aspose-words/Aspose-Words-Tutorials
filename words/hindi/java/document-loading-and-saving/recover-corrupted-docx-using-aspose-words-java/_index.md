@@ -180,6 +180,6 @@ System.out.println("Recovered document saved to: " + outPath);
 
 ## आगे आप क्या सीखें?
 
-- [Recover corrupted docx – दस्तावेज़ को ठीक करने और प्रोसेस करने के लिए पूर्ण गाइड](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Aspose.Words for Java का उपयोग करके HTML लोड करना और DOCX के रूप में सहेजना](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Java में DOCX को PNG में बदलना – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Recover corrupted docx – दस्तावेज़ को ठीक करने और प्रोसेस करने के लिए पूर्ण गाइड](/words/hi/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Aspose.Words for Java का उपयोग करके HTML लोड करना और DOCX के रूप में सहेजना](/words/hi/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Java में DOCX को PNG में बदलना – Aspose.Words](/words/hi/java/document-converting/converting-documents-images/)

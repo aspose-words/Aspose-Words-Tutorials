@@ -286,6 +286,6 @@ Text : Item 2
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Words for Java로 마크다운 로드 옵션 마스터](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Aspose Words Java 마크다운 로드 옵션 마스터 (독일어)](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Aspose Words Java 마크다운 로드 옵션 마스터 (프랑스어)](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose.Words for Java로 마크다운 로드 옵션 마스터](/words/ko/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose Words Java 마크다운 로드 옵션 마스터 (독일어)](/words/ko/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose Words Java 마크다운 로드 옵션 마스터 (프랑스어)](/words/ko/java/document-operations/master-markdown-load-options-aspose-words-java/)

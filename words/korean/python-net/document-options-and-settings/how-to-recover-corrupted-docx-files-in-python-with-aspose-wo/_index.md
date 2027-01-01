@@ -161,6 +161,6 @@ for filename in os.listdir(source_folder):
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [손상된 Word 문서를 복구하고 Aspose.Words로 복구된 Word 파일 저장하기](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [손상된 DOCX 복구 및 Aspose.Words (Python)로 PDF 변환](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [Aspose.Words for Python을 사용한 손상된 DOCX 완전 가이드](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [손상된 Word 문서를 복구하고 Aspose.Words로 복구된 Word 파일 저장하기](/words/ko/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [손상된 DOCX 복구 및 Aspose.Words (Python)로 PDF 변환](/words/ko/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [Aspose.Words for Python을 사용한 손상된 DOCX 완전 가이드](/words/ko/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

@@ -222,5 +222,5 @@ Corrected document saved to YOUR_DIRECTORY/GrammarFixed.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تلخيص وترجمة AI في Python: دليل Aspose.Words وOpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [كيفية إدارة متغيرات المستند باستخدام Aspose.Words في Python: دليل كامل](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [تلخيص وترجمة AI في Python: دليل Aspose.Words وOpenAI](/words/ar/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [كيفية إدارة متغيرات المستند باستخدام Aspose.Words في Python: دليل كامل](/words/ar/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)

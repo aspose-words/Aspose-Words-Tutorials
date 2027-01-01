@@ -186,6 +186,6 @@ private static Chart createPieChart(Document doc, Map<String, Double> data, Stri
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إدراج مخطط دائري في مستند Word باستخدام Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [كيفية حفظ Word كـ PDF وإنشاء PDF قابل للوصول في Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [كيفية إنشاء مخطط في Word باستخدام Java و Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [كيفية إدراج مخطط دائري في مستند Word باستخدام Java](/words/ar/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [كيفية حفظ Word كـ PDF وإنشاء PDF قابل للوصول في Java](/words/ar/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [كيفية إنشاء مخطط في Word باستخدام Java و Aspose.Words](/words/ar/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

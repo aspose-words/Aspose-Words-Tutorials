@@ -250,4 +250,4 @@ Känn dig fri att justera exemplet, lägga till loggning, eller paketera logiken
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [hur man återställer docx – ställ in återhämtningsläge & öppna korrupta Word-filer](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [hur man återställer docx – ställ in återhämtningsläge & öppna korrupta Word-filer](/words/sv/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

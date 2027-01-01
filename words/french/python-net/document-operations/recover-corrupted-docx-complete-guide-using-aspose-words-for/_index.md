@@ -227,5 +227,5 @@ Vous avez d’autres scénarios à explorer ? Laissez un commentaire, et conti
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [comment récupérer docx – guide C# pour fichiers Word corrompus](/words/english/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
-- [Convertir docx en markdown – guide C# étape par étape](/words/english/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)
+- [comment récupérer docx – guide C# pour fichiers Word corrompus](/words/fr/net/programming-with-loadoptions/how-to-recover-docx-c-guide-for-corrupted-word-files/)
+- [Convertir docx en markdown – guide C# étape par étape](/words/fr/net/programming-with-markdownsaveoptions/convert-docx-to-markdown-step-by-step-c-guide/)

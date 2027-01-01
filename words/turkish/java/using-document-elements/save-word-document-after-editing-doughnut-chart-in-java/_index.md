@@ -179,6 +179,6 @@ Her iki görsel değişiklik de Word'de anında yansıtılır.
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.Words for Java kullanarak sütun grafiği oluşturma](/words/english/java/document-conversion-and-export/using-charts/)
-- [Aspose.Words for Java ile belgeyi PDF olarak kaydetme](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java kullanarak Word belgesini şifreyle kaydetme](/words/english/java/document-loading-and-saving/advance-saving-options/)
+- [Aspose.Words for Java kullanarak sütun grafiği oluşturma](/words/tr/java/document-conversion-and-export/using-charts/)
+- [Aspose.Words for Java ile belgeyi PDF olarak kaydetme](/words/tr/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java kullanarak Word belgesini şifreyle kaydetme](/words/tr/java/document-loading-and-saving/advance-saving-options/)

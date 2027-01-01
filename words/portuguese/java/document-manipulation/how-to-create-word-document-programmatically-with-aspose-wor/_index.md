@@ -234,6 +234,6 @@ Sinta‑se à vontade para experimentar diferentes valores de `SdtType`, mapeame
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Adicionar um campo de formulário Combo Box a um documento Word com Aspose.Words para .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Adicionar um campo de formulário Check Box a um documento Word com Aspose.Words para .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Criar documento Word com Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Adicionar um campo de formulário Combo Box a um documento Word com Aspose.Words para .NET](/words/pt/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Adicionar um campo de formulário Check Box a um documento Word com Aspose.Words para .NET](/words/pt/net/add-content-using-documentbuilder/insert-check-box/)
+- [Criar documento Word com Aspose.Words para .NET](/words/pt/net/add-content-using-document-builder/insert-paragraph/)

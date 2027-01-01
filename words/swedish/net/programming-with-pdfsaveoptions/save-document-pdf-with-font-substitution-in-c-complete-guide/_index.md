@@ -231,6 +231,6 @@ Kör programmet, öppna `vf.pdf`, och du kommer att se det nya teckensnittet til
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Embed Subset Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
-- [Embed Fonts in PDF Document](/words/english/net/programming-with-pdfsaveoptions/embedded-all-fonts/)
+- [Save Word as PDF with Aspose.Words – Complete C# Guide](/words/sv/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Embed Subset Fonts in PDF Document](/words/sv/net/programming-with-pdfsaveoptions/embedded-subset-fonts/)
+- [Embed Fonts in PDF Document](/words/sv/net/programming-with-pdfsaveoptions/embedded-all-fonts/)

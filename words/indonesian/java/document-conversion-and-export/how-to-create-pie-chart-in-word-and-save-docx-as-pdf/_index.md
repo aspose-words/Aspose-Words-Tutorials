@@ -188,6 +188,6 @@ Silakan bereksperimen dengan set data yang berbeda, opsi styling, atau bahkan me
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menyisipkan diagram pai ke dalam dokumen Word menggunakan Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Cara menyimpan word sebagai pdf dan membuat PDF yang dapat diakses di Java](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
-- [Cara membuat diagram di Word dengan Java dan Aspose.Words](/words/english/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)
+- [Cara menyisipkan diagram pai ke dalam dokumen Word menggunakan Java](/words/id/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Cara menyimpan word sebagai pdf dan membuat PDF yang dapat diakses di Java](/words/id/java/document-conversion-and-export/create-accessible-pdf-from-docx-in-java-full-guide/)
+- [Cara membuat diagram di Word dengan Java dan Aspose.Words](/words/id/java/using-document-elements/how-to-create-chart-in-word-with-java-and-aspose-words/)

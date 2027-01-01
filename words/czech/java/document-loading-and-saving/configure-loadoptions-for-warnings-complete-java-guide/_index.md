@@ -251,6 +251,6 @@ Vyzkoušejte to, upravte tabulku substituce tak, aby odpovídala vašim firemní
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Zachycení varování o substituci fontů v Javě s Aspose.Words – Kompletní průvodce](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Jak nastavit LoadOptions v Aspose.Words pro Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Jak načíst RTF dokumenty s konfigurací RTF Load Options v Aspose.Words pro Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Zachycení varování o substituci fontů v Javě s Aspose.Words – Kompletní průvodce](/words/cs/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Jak nastavit LoadOptions v Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/using-load-options/)
+- [Jak načíst RTF dokumenty s konfigurací RTF Load Options v Aspose.Words pro Java](/words/cs/java/document-loading-and-saving/configuring-rtf-load-options/)

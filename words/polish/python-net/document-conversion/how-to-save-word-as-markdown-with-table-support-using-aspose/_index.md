@@ -164,4 +164,4 @@ Teraz wiesz, jak **zapisać Word jako markdown**, skonfigurować eksport **tabel
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny działający kod wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz obrazy Word – Konwertuj Word na Markdown z Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Zapisz obrazy Word – Konwertuj Word na Markdown z Aspose](/words/pl/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

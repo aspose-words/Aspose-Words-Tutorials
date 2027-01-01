@@ -239,6 +239,6 @@ Hãy thoải mái thử nghiệm với kích thước, vị trí và chú thích
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Cách tải HTML và lưu dưới dạng DOCX bằng Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Cách tạo tài liệu PDF với Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cách tải HTML và lưu dưới dạng DOCX bằng Aspose.Words for Java](/words/vi/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cách tạo tài liệu PDF với Aspose.Words for Java | Document Processing API](/words/vi/java/)

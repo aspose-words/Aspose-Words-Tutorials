@@ -210,6 +210,6 @@ cmake -G "Visual Studio 17 2022" -Thost=x64 -Ax64 \
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы реализации в ваших проектах.
 
-- [Создать таблицу](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Создать таблицу со стилем](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Создать таблицу с границами](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Создать таблицу](/words/ru/net/add-content-using-documentbuilder/build-table/)
+- [Создать таблицу со стилем](/words/ru/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Создать таблицу с границами](/words/ru/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

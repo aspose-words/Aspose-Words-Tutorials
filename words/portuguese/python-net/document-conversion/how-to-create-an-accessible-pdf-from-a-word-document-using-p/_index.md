@@ -203,6 +203,6 @@ Em seguida, explore tópicos relacionados como **extrair texto de PDFs acessíve
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar PDF Acessível a partir de DOCX – Guia Completo da Aspose](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [Criar PDF Acessível a partir de DOCX – Guia Completo](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Criar PDF Acessível – Guia Passo a Passo para Conformidade PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Criar PDF Acessível a partir de DOCX – Guia Completo da Aspose](/words/pt/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [Criar PDF Acessível a partir de DOCX – Guia Completo](/words/pt/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Criar PDF Acessível – Guia Passo a Passo para Conformidade PDF/UA](/words/pt/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

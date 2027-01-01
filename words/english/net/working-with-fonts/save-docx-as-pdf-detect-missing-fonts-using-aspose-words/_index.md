@@ -199,4 +199,4 @@ Happy coding, and may your PDFs always render with the fonts you intended!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Save PDF To Word Format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Save PDF To Word Format (Docx)](/words/net/basic-conversions/pdf-to-docx/)

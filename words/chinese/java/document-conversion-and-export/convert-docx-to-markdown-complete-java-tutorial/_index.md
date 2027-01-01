@@ -246,6 +246,6 @@ A: 完全可以。将 `Document` 的加载与保存逻辑放入循环中，每�
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并在项目中尝试替代实现方式，每篇都附有完整可运行的代码示例和逐步解释。
 
-- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [How to Embed Images in Markdown When Converting DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Convert docx to markdown – Export Math Equations to LaTeX with Aspose.Words](/words/zh/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [How to Embed Images in Markdown When Converting DOCX](/words/zh/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/zh/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

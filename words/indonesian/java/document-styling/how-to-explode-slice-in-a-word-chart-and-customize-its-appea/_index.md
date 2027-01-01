@@ -213,6 +213,6 @@ Silakan bereksperimen dengan nilai ledakan atau persentase lubang doughnut yang 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Sembunyikan Sumbu Diagram dalam Dokumen Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Sisipkan Diagram Buih dalam Dokumen Word](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [Cara membuat diagram kolom menggunakan Aspose.Words for Java](/words/id/java/document-conversion-and-export/using-charts/)
+- [Sembunyikan Sumbu Diagram dalam Dokumen Word](/words/id/net/programming-with-charts/hide-chart-axis/)
+- [Sisipkan Diagram Buih dalam Dokumen Word](/words/id/net/programming-with-charts/insert-bubble-chart/)

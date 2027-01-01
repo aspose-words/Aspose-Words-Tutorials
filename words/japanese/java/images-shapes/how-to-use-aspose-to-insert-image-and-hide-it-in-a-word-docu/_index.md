@@ -203,6 +203,6 @@ public class InsertAndHideImage {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java で docx に画像を挿入し、Word で画像を非表示にする方法](/words/english/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
-- [Aspose.Words を使用して Java で非表示画像付きの Word 文書を作成する](/words/english/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
-- [Word で画像を非表示にする – Aspose を使用したステップバイステップ Java ガイド](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Java で docx に画像を挿入し、Word で画像を非表示にする方法](/words/ja/java/images-shapes/how-to-insert-image-into-docx-and-hide-image-in-word-with-ja/)
+- [Aspose.Words を使用して Java で非表示画像付きの Word 文書を作成する](/words/ja/java/images-shapes/create-word-document-with-a-hidden-image-in-java-using-aspos/)
+- [Word で画像を非表示にする – Aspose を使用したステップバイステップ Java ガイド](/words/ja/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

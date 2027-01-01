@@ -266,5 +266,5 @@ else
 
 ## Σχετικά Tutorials
 
-- [Καταγραφή Προειδοποιήσεων Αντικατάστασης Γραμματοσειρών σε Java με Aspose.Words – Πλήρης Οδηγός](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Πώς να Ορίσετε LoadOptions στο Aspose.Words για Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [Καταγραφή Προειδοποιήσεων Αντικατάστασης Γραμματοσειρών σε Java με Aspose.Words – Πλήρης Οδηγός](/words/el/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Πώς να Ορίσετε LoadOptions στο Aspose.Words για Java](/words/el/java/document-loading-and-saving/using-load-options/)

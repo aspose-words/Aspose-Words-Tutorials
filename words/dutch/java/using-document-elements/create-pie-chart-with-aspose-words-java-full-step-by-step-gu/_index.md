@@ -192,6 +192,6 @@ Ben je benieuwd naar andere diagramtypen — kolom, balk, lijn — vervang dan s
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [How to create column chart using Aspose.Words for Java](/words/nl/java/document-conversion-and-export/using-charts/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/nl/java/)
+- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/nl/java/document-conversion-and-export/using-watermarks-to-documents/)

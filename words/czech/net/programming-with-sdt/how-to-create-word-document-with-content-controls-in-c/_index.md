@@ -235,6 +235,6 @@ Experimentujte s různými typy značek a zástupnými zprávami, aby odpovídal
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvořit Word dokument pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Vytvořit Word dokument s tabulkou pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Vytvořit Word dokument s hlavičkou a patičkou pomocí Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Vytvořit Word dokument pomocí Aspose.Words pro .NET](/words/cs/net/add-content-using-document-builder/insert-paragraph/)
+- [Vytvořit Word dokument s tabulkou pomocí Aspose.Words](/words/cs/net/add-content-using-document-builder/build-table/)
+- [Vytvořit Word dokument s hlavičkou a patičkou pomocí Aspose.Words](/words/cs/net/header-footer-formatting/create-header-footer/)

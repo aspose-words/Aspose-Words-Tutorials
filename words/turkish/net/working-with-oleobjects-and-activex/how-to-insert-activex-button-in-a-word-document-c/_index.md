@@ -236,5 +236,5 @@ Artık **ActiveX ekleme**'i bildiğinize ve çalışan bir **Word belgesi düğm
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words ile Word belgesine ActiveX düğmesi ekleme](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [ActiveX Düğmeli Word Belgesi Oluşturma – C# Kılavuzu](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Aspose.Words ile Word belgesine ActiveX düğmesi ekleme](/words/tr/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [ActiveX Düğmeli Word Belgesi Oluşturma – C# Kılavuzu](/words/tr/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

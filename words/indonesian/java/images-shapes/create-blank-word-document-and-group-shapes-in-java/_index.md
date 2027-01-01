@@ -233,6 +233,6 @@ Silakan ubah dimensi, warna, atau tipe bentuk untuk menyesuaikan merek proyek An
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Menggunakan Bentuk Dokumen di Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
+- [Buat Dokumen Word Java – Tambahkan Bentuk Persegi Panjang dengan Efek Bayangan](/words/id/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Cara menyimpan dokumen sebagai pdf dengan Aspose.Words for Java](/words/id/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Menggunakan Bentuk Dokumen di Aspose.Words for Java](/words/id/java/document-conversion-and-export/using-document-shapes/)

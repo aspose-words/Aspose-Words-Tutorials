@@ -218,6 +218,6 @@ Bạn có thể tự do thử nghiệm kích thước, vị trí và chú thích
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Tạo dự án Vba trong tài liệu Word](/words/english/net/working-with-vba-macros/create-vba-project/)
-- [Tạo tài liệu Word mới](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Tạo dự án Vba trong tài liệu Word](/words/vi/net/working-with-vba-macros/create-vba-project/)
+- [Tạo tài liệu Word mới](/words/vi/net/add-content-using-documentbuilder/create-new-document/)

@@ -175,6 +175,6 @@ Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je formuliervelden maakt en inhoud toevoegt met DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Bladwijzers toevoegen in Word met Aspose.Words for Java – Invoegen, bijwerken, verwijderen](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [Hoe je een watermerk toevoegt aan documenten met Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Hoe je formuliervelden maakt en inhoud toevoegt met DocumentBuilder in Aspose.Words for Java](/words/nl/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Bladwijzers toevoegen in Word met Aspose.Words for Java – Invoegen, bijwerken, verwijderen](/words/nl/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Hoe je een watermerk toevoegt aan documenten met Aspose.Words for Java](/words/nl/java/document-conversion-and-export/using-watermarks-to-documents/)

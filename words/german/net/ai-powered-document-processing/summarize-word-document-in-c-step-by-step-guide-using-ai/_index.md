@@ -283,6 +283,6 @@ Indem Sie diesem Leitfaden folgen, wissen Sie jetzt, wie man **Word‑Dokumente*
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Laden mit Kodierung in Word-Dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Laden von verschlüsselten Word-Dokumenten](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Verwendung eines temporären Ordners in Word-Dokumenten](/words/english/net/programming-with-loadoptions/use-temp-folder/)
+- [Laden mit Kodierung in Word-Dokument](/words/de/net/programming-with-loadoptions/load-with-encoding/)
+- [Laden von verschlüsselten Word-Dokumenten](/words/de/net/programming-with-loadoptions/load-encrypted-document/)
+- [Verwendung eines temporären Ordners in Word-Dokumenten](/words/de/net/programming-with-loadoptions/use-temp-folder/)

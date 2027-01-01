@@ -217,6 +217,6 @@ Se il pulsante non appare, assicurati che le impostazioni di sicurezza di Word c
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea una forma di gruppo in un documento Word usando Aspose.Words per .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Crea un documento Word con intestazione e piè di pagina usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Inserisci immagine in linea in un documento Word usando Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Crea una forma di gruppo in un documento Word usando Aspose.Words per .NET](/words/it/net/working-with-shapes/add-group-shape/)
+- [Crea un documento Word con intestazione e piè di pagina usando Aspose.Words](/words/it/net/header-footer-formatting/create-header-footer/)
+- [Inserisci immagine in linea in un documento Word usando Aspose.Words](/words/it/net/add-content-using-document-builder/insert-inline-image/)

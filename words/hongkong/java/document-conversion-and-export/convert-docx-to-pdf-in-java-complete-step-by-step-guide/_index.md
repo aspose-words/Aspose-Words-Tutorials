@@ -202,6 +202,6 @@ public class DocxToPdfConverter {
 
 ## 相關教學
 
-- [如何從 Word 匯出 LaTeX：將 DOCX 轉為 Markdown 並儲存為 PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [aspose word to pdf – 在 Java 中將 DOCX 轉為 PDF](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [如何使用 Aspose.Words for Java 將 Word 轉為 PDF](/words/english/java/document-converting/using-document-converting/)
+- [如何從 Word 匯出 LaTeX：將 DOCX 轉為 Markdown 並儲存為 PDF](/words/zh-hant/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [aspose word to pdf – 在 Java 中將 DOCX 轉為 PDF](/words/zh-hant/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [如何使用 Aspose.Words for Java 將 Word 轉為 PDF](/words/zh-hant/java/document-converting/using-document-converting/)

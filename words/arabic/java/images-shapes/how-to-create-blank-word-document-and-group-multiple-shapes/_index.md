@@ -151,5 +151,5 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء مستند Word فارغ وتجميع الأشكال في C#](/words/english/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
-- [كيفية تجميع الأشكال في Word وإضافة أشكال إلى مستند Word](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)
+- [كيفية إنشاء مستند Word فارغ وتجميع الأشكال في C#](/words/ar/net/programming-with-shapes/how-to-create-blank-word-document-and-group-shapes-in-c/)
+- [كيفية تجميع الأشكال في Word وإضافة أشكال إلى مستند Word](/words/ar/net/programming-with-shapes/how-to-group-shapes-in-word-and-add-shapes-to-word-document/)

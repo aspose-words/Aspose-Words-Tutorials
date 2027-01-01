@@ -207,6 +207,6 @@ Experimentera med värdena, kombinera dem med andra formateringsalternativ, så 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur du ställer in alternativ i Aspose.Words för Java – komplett guide](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Hur du ställer in LoadOptions i Aspose.Words för Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Ändra asiatisk styckeavstånd och indrag i Word‑dokument](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Hur du ställer in alternativ i Aspose.Words för Java – komplett guide](/words/sv/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Hur du ställer in LoadOptions i Aspose.Words för Java](/words/sv/java/document-loading-and-saving/using-load-options/)
+- [Ändra asiatisk styckeavstånd och indrag i Word‑dokument](/words/sv/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

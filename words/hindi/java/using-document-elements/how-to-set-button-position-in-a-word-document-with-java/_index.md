@@ -284,6 +284,6 @@ A: `insertForms2OleControl` कॉल करने से पहले `Document
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करेंगे।
 
-- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना कैसे करें](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for .NET के साथ Word दस्तावेज़ में कॉम्बो बॉक्स फ़ॉर्म फ़ील्ड जोड़ें](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Aspose.Words Java के साथ Word दस्तावेज़ लोड करना कैसे करें: व्यापक गाइड](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose.Words for Java में DocumentBuilder का उपयोग करके फ़ॉर्म फ़ील्ड बनाना और सामग्री जोड़ना कैसे करें](/words/hi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for .NET के साथ Word दस्तावेज़ में कॉम्बो बॉक्स फ़ॉर्म फ़ील्ड जोड़ें](/words/hi/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Aspose.Words Java के साथ Word दस्तावेज़ लोड करना कैसे करें: व्यापक गाइड](/words/hi/java/document-operations/aspose-words-java-master-word-processing/)

@@ -197,6 +197,6 @@ Voel je vrij om te experimenteren met de parameters om ze af te stemmen op je me
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [PDF-bladwijzers optimaliseren met Aspose.Words voor Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [PDF-laden optimaliseren Python Aspose Words Sla afbeeldingen over](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-- [Aspose Words Python PDF-manipulatie](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [PDF-bladwijzers optimaliseren met Aspose.Words voor Python](/words/nl/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [PDF-laden optimaliseren Python Aspose Words Sla afbeeldingen over](/words/nl/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Aspose Words Python PDF-manipulatie](/words/nl/python-net/document-operations/aspose-words-python-pdf-manipulation/)

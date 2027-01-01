@@ -254,6 +254,6 @@ Executar o programa demonstra como **carregar um arquivo de diretório**, **defi
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
-- [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
-- [Master Markdown Load Options with Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [recover damaged docx with Aspose.Words – set recovery mode and load options](/words/pt/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [How to Load RTF Documents with Configuring RTF Load Options in Aspose.Words for Java](/words/pt/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Master Markdown Load Options with Aspose.Words for Java](/words/pt/java/document-operations/master-markdown-load-options-aspose-words-java/)

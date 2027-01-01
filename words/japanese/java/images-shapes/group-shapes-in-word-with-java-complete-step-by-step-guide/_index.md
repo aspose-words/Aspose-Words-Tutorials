@@ -262,6 +262,6 @@ groupShape.setTop(200);
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Words for Java でのドキュメント図形の使用](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Java で Word 文書を作成 – 影効果付き矩形形状の追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java での図形のレンダリング](/words/english/java/rendering-documents/rendering-shapes/)
+- [Aspose.Words for Java でのドキュメント図形の使用](/words/ja/java/document-conversion-and-export/using-document-shapes/)
+- [Java で Word 文書を作成 – 影効果付き矩形形状の追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java での図形のレンダリング](/words/ja/java/rendering-documents/rendering-shapes/)

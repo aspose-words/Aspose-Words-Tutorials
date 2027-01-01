@@ -216,6 +216,6 @@ public class ShadowEffectDemo {
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装方法を探求するのに役立ちます。
 
-- [Word ドキュメントを Java で作成 – 影効果付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words for Java で PDF ドキュメントを作成する方法 | Document Processing API](/words/english/java/)
-- [Aspose.Words Java: Word ドキュメント処理の包括的ガイド](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Word ドキュメントを Java で作成 – 影効果付き矩形シェイプの追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java で PDF ドキュメントを作成する方法 | Document Processing API](/words/ja/java/)
+- [Aspose.Words Java: Word ドキュメント処理の包括的ガイド](/words/ja/java/document-operations/aspose-words-java-master-word-processing/)

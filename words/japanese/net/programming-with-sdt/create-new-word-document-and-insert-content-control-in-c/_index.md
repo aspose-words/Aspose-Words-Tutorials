@@ -222,6 +222,6 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [新しい Word ドキュメントの作成](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Word ドキュメントにテキスト入力フォームフィールドを挿入](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [新しい Word ドキュメントの作成](/words/ja/net/add-content-using-documentbuilder/create-new-document/)
+- [Word ドキュメントにテキスト入力フォームフィールドを挿入](/words/ja/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/ja/net/add-content-using-documentbuilder/insert-paragraph/)

@@ -317,6 +317,6 @@ You should see the console output similar to the sample shown earlier.
 
 ## 相关教程
 
-- [如何设置方向并使用 Aspose.Words for Java 加载文本文件](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [如何在 Java 中使用 Aspose.Words 加载 UTF-8 编码的 RTF 文档](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java：Word 文档处理综合指南](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [如何设置方向并使用 Aspose.Words for Java 加载文本文件](/words/zh/java/document-loading-and-saving/loading-text-files/)
+- [如何在 Java 中使用 Aspose.Words 加载 UTF-8 编码的 RTF 文档](/words/zh/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java：Word 文档处理综合指南](/words/zh/java/document-operations/aspose-words-java-master-word-processing/)

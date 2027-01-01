@@ -187,6 +187,6 @@ Podle tohoto tutoriálu nyní umíte **vytvořit prázdný dokument Word**, **vl
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvořte prázdný dokument Word a přidejte ActiveX tlačítko (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [Jak vložit příkazové tlačítko do dokumentu Word pomocí Javy](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Jak vytvořit prázdný dokument Word s Aspose.Words pro Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Vytvořte prázdný dokument Word a přidejte ActiveX tlačítko (Java)](/words/cs/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Jak vložit příkazové tlačítko do dokumentu Word pomocí Javy](/words/cs/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Jak vytvořit prázdný dokument Word s Aspose.Words pro Java](/words/cs/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

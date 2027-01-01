@@ -167,6 +167,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [save docx as pdf with Python – convert docx to pdf and export shapes](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [Convert docx to pdf – Complete Guide for Accessible PDFs](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [Convert DOCX to PDF – Generate Accessible PDF (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [save docx as pdf with Python – convert docx to pdf and export shapes](/words/ja/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [Convert docx to pdf – Complete Guide for Accessible PDFs](/words/ja/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [Convert DOCX to PDF – Generate Accessible PDF (PDF/UA)](/words/ja/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

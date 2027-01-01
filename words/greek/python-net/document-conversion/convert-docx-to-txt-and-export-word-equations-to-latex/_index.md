@@ -177,5 +177,5 @@ print("Conversion complete: DOCX → TXT with LaTeX equations.")
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
-- [Μετατροπή docx σε txt – Πλήρης Οδηγός για την Αποθήκευση Word ως Απλό Κείμενο](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Μετατροπή docx σε txt – Πλήρης Οδηγός για την Αποθήκευση Word ως Απλό Κείμενο](/words/el/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Μετατροπή docx σε markdown – Εξαγωγή Μαθηματικών Εξισώσεων σε LaTeX με Aspose.Words](/words/el/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

@@ -202,6 +202,6 @@ Dále prozkoumejte související témata, jako je **převod markdown na PDF**, *
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak uložit Markdown jako DOCX pomocí Javy – kompletní průvodce](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Jak uložit Markdown jako DOCX pomocí Aspose.Words pro Javu](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
-- [Jak převést docx na markdown pomocí Aspose.Words pro Javu](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Jak uložit Markdown jako DOCX pomocí Javy – kompletní průvodce](/words/cs/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Jak uložit Markdown jako DOCX pomocí Aspose.Words pro Javu](/words/cs/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [Jak převést docx na markdown pomocí Aspose.Words pro Javu](/words/cs/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)

@@ -260,6 +260,6 @@ Document successfully translated and saved to: C:\Docs\translated.docx
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 프로젝트에서 대안 구현 방식을 탐색하도록 돕습니다.
 
-- [C#에서 AI를 사용해 docx를 프랑스어로 번역하는 방법](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [C#에서 DOCX 로드하기 – 완전 가이드](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
+- [C#에서 AI를 사용해 docx를 프랑스어로 번역하는 방법](/words/ko/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [C#에서 DOCX 로드하기 – 완전 가이드](/words/ko/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [C#에서 문서 재작성 – 로드, 추출 및 DOCX 편집](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)

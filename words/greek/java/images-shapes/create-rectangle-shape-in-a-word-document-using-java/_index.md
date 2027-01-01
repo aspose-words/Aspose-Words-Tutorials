@@ -226,6 +226,6 @@ public class RectangleShapeDemo {
 
 Οι παρακάτω εκπαιδευτικές ενότητες καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιά](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Δημιουργία σχήματος ορθογωνίου σε έγγραφο Word Java – Πλήρης οδηγός βήμα‑βήμα](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
-- [Δημιουργία εγγράφου Word java – απόκρυψη σχήματος και ορισμός χρώματος γεμίσματος](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Δημιουργία εγγράφου Word Java – Προσθήκη σχήματος ορθογωνίου με εφέ σκιά](/words/el/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Δημιουργία σχήματος ορθογωνίου σε έγγραφο Word Java – Πλήρης οδηγός βήμα‑βήμα](/words/el/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
+- [Δημιουργία εγγράφου Word java – απόκρυψη σχήματος και ορισμός χρώματος γεμίσματος](/words/el/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

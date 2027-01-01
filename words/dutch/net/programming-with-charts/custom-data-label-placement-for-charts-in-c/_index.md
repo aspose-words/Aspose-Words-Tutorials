@@ -212,6 +212,6 @@ Verken vervolgens andere **chart data label positioning**‑opties zoals `Inside
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Grafiekgegevenslabel aanpassen](/words/english/net/programming-with-charts/chart-data-label/)
-- [Aantal gegevenslabels in een diagram opmaken](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Diagramgegevenslabel](/words/german/net/programming-with-charts/chart-data-label/)
+- [Grafiekgegevenslabel aanpassen](/words/nl/net/programming-with-charts/chart-data-label/)
+- [Aantal gegevenslabels in een diagram opmaken](/words/nl/net/programming-with-charts/format-number-of-data-label/)
+- [Diagramgegevenslabel](/words/nl/net/programming-with-charts/chart-data-label/)

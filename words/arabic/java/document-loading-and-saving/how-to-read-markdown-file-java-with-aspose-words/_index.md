@@ -228,6 +228,6 @@ loadOptions.setEncoding(java.nio.charset.StandardCharsets.ISO_8859_1);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إتقان خيارات تحميل Markdown مع Aspose.Words for Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [تحويل markdown إلى docx باستخدام Aspose.Words for Java – دليل خطوة بخطوة](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
-- [إتقان خيارات تحميل Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [إتقان خيارات تحميل Markdown مع Aspose.Words for Java](/words/ar/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [تحويل markdown إلى docx باستخدام Aspose.Words for Java – دليل خطوة بخطوة](/words/ar/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
+- [إتقان خيارات تحميل Markdown Aspose Words Java](/words/ar/java/document-operations/master-markdown-load-options-aspose-words-java/)

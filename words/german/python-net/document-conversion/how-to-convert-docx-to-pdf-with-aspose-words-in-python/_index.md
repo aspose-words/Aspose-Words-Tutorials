@@ -197,5 +197,5 @@ Experimentieren Sie mit diesen Varianten, um den Konvertierungsprozess an die sp
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [aspose word to pdf – DOCX nach PDF in Java konvertieren](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Word nach PDF konvertieren mit Aspose.Words für Java](/words/english/java/document-converting/)
+- [aspose word to pdf – DOCX nach PDF in Java konvertieren](/words/de/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Word nach PDF konvertieren mit Aspose.Words für Java](/words/de/java/document-converting/)

@@ -228,5 +228,5 @@ Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar oder prüf
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Word als PDF speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Barrierefreies PDF aus Word erstellen – Vollständiger Leitfaden](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Word als PDF speichern mit Aspose.Words – Vollständiger C#‑Leitfaden](/words/de/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Barrierefreies PDF aus Word erstellen – Vollständiger Leitfaden](/words/de/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

@@ -217,6 +217,6 @@ Następnie rozważ eksplorację:
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodaj prostokąt i grupuj kształty w Javie](/words/english/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
-- [Jak tworzyć i wstawiać elipsy oraz prostokąty wewnątrz grupy kształtów w dokumencie Word przy użyciu Aspose.Words](/words/english/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
-- [Utwórz dokument Word w Javie – ukryj kształt i ustaw kolor wypełnienia](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Dodaj prostokąt i grupuj kształty w Javie](/words/pl/java/images-shapes/add-rectangle-shape-and-group-shapes-in-java/)
+- [Jak tworzyć i wstawiać elipsy oraz prostokąty wewnątrz grupy kształtów w dokumencie Word przy użyciu Aspose.Words](/words/pl/java/images-shapes/how-to-insert-ellipse-and-rectangle-shapes-inside-a-group-sh/)
+- [Utwórz dokument Word w Javie – ukryj kształt i ustaw kolor wypełnienia](/words/pl/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

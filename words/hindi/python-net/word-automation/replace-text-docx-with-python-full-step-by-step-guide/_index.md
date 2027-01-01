@@ -212,6 +212,6 @@ for filename in os.listdir(folder):
 
 ## अगले कदम और संबंधित विषय
 
-* [Word दस्तावेज़ - Find And Replace Text](/words/english/net/find-and-replace-text/)
-* [Word में Simple Text Find And Replace](/words/english/net/find-and-replace-text/simple-find-replace/)
-* [Aspose.Words for Python का उपयोग करके Word दस्तावेज़ों को अनुकूलित करना: संगतता सेटिंग्स पर पूर्ण गाइड](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+* [Word दस्तावेज़ - Find And Replace Text](/words/hi/net/find-and-replace-text/)
+* [Word में Simple Text Find And Replace](/words/hi/net/find-and-replace-text/simple-find-replace/)
+* [Aspose.Words for Python का उपयोग करके Word दस्तावेज़ों को अनुकूलित करना: संगतता सेटिंग्स पर पूर्ण गाइड](/words/hi/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

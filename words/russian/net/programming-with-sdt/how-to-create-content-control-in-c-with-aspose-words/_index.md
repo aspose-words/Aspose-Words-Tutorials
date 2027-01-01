@@ -218,6 +218,6 @@ Aspose.Words поддерживает выпадающие списки, выб�
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Элемент управления Rich Text Box](/words/hindi/net/programming-with-sdt/rich-text-box-content-control/)
-- [Элемент управления Rich Text Box](/words/hongkong/net/programming-with-sdt/rich-text-box-content-control/)
-- [Элемент управления Rich Text Box](/words/spanish/net/programming-with-sdt/rich-text-box-content-control/)
+- [Элемент управления Rich Text Box](/words/ru/net/programming-with-sdt/rich-text-box-content-control/)
+- [Элемент управления Rich Text Box](/words/ru/net/programming-with-sdt/rich-text-box-content-control/)
+- [Элемент управления Rich Text Box](/words/ru/net/programming-with-sdt/rich-text-box-content-control/)

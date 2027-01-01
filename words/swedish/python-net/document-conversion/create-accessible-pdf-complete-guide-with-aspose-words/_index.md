@@ -176,6 +176,6 @@ Känn dig fri att experimentera med olika källfiler, prova att lägga till tabe
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Optimera PDF‑bokmärken med Aspose.Words för Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Skapa tillgänglig PDF – Steg‑för‑steg‑guide för PDF/UA‑kompatibilitet](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Skapa tillgänglig PDF från Word – Komplett guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Optimera PDF‑bokmärken med Aspose.Words för Python](/words/sv/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Skapa tillgänglig PDF – Steg‑för‑steg‑guide för PDF/UA‑kompatibilitet](/words/sv/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Skapa tillgänglig PDF från Word – Komplett guide](/words/sv/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

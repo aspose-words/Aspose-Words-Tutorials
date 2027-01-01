@@ -249,6 +249,6 @@ Aspose.Words for Java における **configure LoadOptions for warnings** の方
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java で Aspose.Words を使用したフォント置換警告の捕捉 – 完全ガイド](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Aspose.Words for Java で LoadOptions を設定する方法](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Aspose.Words for Java で RTF ドキュメントをロードする際の RTF Load Options の設定方法](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Java で Aspose.Words を使用したフォント置換警告の捕捉 – 完全ガイド](/words/ja/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Aspose.Words for Java で LoadOptions を設定する方法](/words/ja/java/document-loading-and-saving/using-load-options/)
+- [Aspose.Words for Java で RTF ドキュメントをロードする際の RTF Load Options の設定方法](/words/ja/java/document-loading-and-saving/configuring-rtf-load-options/)

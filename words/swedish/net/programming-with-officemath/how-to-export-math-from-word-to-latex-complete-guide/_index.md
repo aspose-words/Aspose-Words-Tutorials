@@ -231,4 +231,4 @@ Ge det ett försök, justera alternativen, och låt koden göra det tunga lyftet
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara dokument som Txt – Exportera Word‑matematik till LaTeX i C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Spara dokument som Txt – Exportera Word‑matematik till LaTeX i C#](/words/sv/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

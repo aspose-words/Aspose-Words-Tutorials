@@ -206,6 +206,6 @@ Nyugodtan kísérletezz a beállításokkal, és igazítsd a szkriptet a saját 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási módok felfedezésében saját projektjeidben.
 
-- [How to export markdown from a Word document with Aspose.Words](/words/english/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
-- [How to save docx as markdown with LaTeX using Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [How to convert markdown to docx with Aspose.Words in Python](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+- [How to export markdown from a Word document with Aspose.Words](/words/hu/python-net/document-conversion/how-to-export-markdown-from-a-word-document-with-aspose-word/)
+- [How to save docx as markdown with LaTeX using Aspose.Words](/words/hu/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [How to convert markdown to docx with Aspose.Words in Python](/words/hu/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)

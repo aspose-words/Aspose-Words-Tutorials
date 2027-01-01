@@ -270,6 +270,6 @@ A: Αντικαταστήστε το `PdfSaveOptions` με `PngSaveOptions` ή `
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words για Java](/words/english/java/document-converting/using-document-converting/)
-- [Μετατροπή Αρχείου Word σε PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Δημιουργία Προσβάσιμου PDF από Word – Μετατροπή σε PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Πώς να Μετατρέψετε Word σε PDF Χρησιμοποιώντας Aspose.Words για Java](/words/el/java/document-converting/using-document-converting/)
+- [Μετατροπή Αρχείου Word σε PDF](/words/el/net/basic-conversions/docx-to-pdf/)
+- [Δημιουργία Προσβάσιμου PDF από Word – Μετατροπή σε PDF/UA](/words/el/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)

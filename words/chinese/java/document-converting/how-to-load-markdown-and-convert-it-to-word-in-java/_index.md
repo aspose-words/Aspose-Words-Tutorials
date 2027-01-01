@@ -180,6 +180,6 @@ Conversion complete. File saved as FromMarkdown.docx
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步使用 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步说明。
 
-- [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [How to convert markdown to docx with Java and Aspose.Words](/words/english/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
-- [How to save Markdown as DOCX using Aspose.Words for Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [How to read and load a Markdown file in Java with Aspose.Words](/words/zh/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [How to convert markdown to docx with Java and Aspose.Words](/words/zh/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
+- [How to save Markdown as DOCX using Aspose.Words for Java](/words/zh/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)

@@ -199,6 +199,6 @@ Document created successfully.
 
 以下のチュートリアルは本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for Java を使用して空白の Word 文書を作成する方法](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
-- [Java を使用して Word 文書でシェイプを非表示にする方法](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Java で Word 文書を作成 – 影効果付き長方形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words for Java を使用して空白の Word 文書を作成する方法](/words/ja/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Java を使用して Word 文書でシェイプを非表示にする方法](/words/ja/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Java で Word 文書を作成 – 影効果付き長方形シェイプの追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

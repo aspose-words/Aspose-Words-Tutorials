@@ -187,6 +187,6 @@ public class ActiveXButtonDemo {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать документ Word Java – Добавить прямоугольную форму с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words для Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Добавить водяной знак в документ с помощью Aspose.Words для Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Создать документ Word Java – Добавить прямоугольную форму с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words для Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Добавить водяной знак в документ с помощью Aspose.Words для Java](/words/ru/java/document-conversion-and-export/using-watermarks-to-documents/)

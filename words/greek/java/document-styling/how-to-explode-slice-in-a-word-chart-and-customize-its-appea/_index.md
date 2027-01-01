@@ -215,6 +215,6 @@ public class ChartExploder {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Insert Bubble Chart In Word Document](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Hide Chart Axis In A Word Document](/words/el/net/programming-with-charts/hide-chart-axis/)
+- [Insert Bubble Chart In Word Document](/words/el/net/programming-with-charts/insert-bubble-chart/)

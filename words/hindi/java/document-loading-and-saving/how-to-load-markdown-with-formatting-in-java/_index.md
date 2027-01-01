@@ -228,6 +228,6 @@ Rendered HTML snippet:
 
 निम्नलिखित ट्यूटोरियल्स उन निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Java में कस्टम इम्पोर्ट विकल्पों के साथ markdown दस्तावेज़ लोड करने का तरीका](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [Aspose.Words के साथ Java में Markdown फ़ाइल पढ़ने और लोड करने का तरीका](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Java में Markdown लोड करने का तरीका – पूर्ण गाइड](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Java में कस्टम इम्पोर्ट विकल्पों के साथ markdown दस्तावेज़ लोड करने का तरीका](/words/hi/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [Aspose.Words के साथ Java में Markdown फ़ाइल पढ़ने और लोड करने का तरीका](/words/hi/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Java में Markdown लोड करने का तरीका – पूर्ण गाइड](/words/hi/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

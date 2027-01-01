@@ -236,6 +236,6 @@ public class InsertSDTDemo {
 
 以下のチュートリアルは本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word文書をJavaで作成 – 影効果付き矩形シェイプを追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Javaで文書からテキストへの変換を最適化 – 効率とパフォーマンスのマスター](/words/english/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
-- [Word文書にテキスト入力フォームフィールドを挿入](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Word文書をJavaで作成 – 影効果付き矩形シェイプを追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Javaで文書からテキストへの変換を最適化 – 効率とパフォーマンスのマスター](/words/ja/java/performance-optimization/aspose-words-java-document-to-text-conversion/)
+- [Word文書にテキスト入力フォームフィールドを挿入](/words/ja/net/add-content-using-documentbuilder/insert-text-input-form-field/)

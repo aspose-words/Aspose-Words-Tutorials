@@ -236,4 +236,4 @@ När du kör programmet (t.ex. `dotnet run`) bör du se något liknande:
 
 De följande tutorialerna behandlar närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta, fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Summarize word document in C# – step‑by‑step guide using AI](/words/english/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)
+- [Summarize word document in C# – step‑by‑step guide using AI](/words/sv/net/ai-powered-document-processing/summarize-word-document-in-c-step-by-step-guide-using-ai/)

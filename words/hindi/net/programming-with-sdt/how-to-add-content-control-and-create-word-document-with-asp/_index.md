@@ -288,6 +288,6 @@ if (existing.Title == "CustomerName")
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [Aspose.Words for .NET में Document Builder का उपयोग करके सामग्री जोड़ें](/words/english/net/add-content-using-document-builder/)
-- [Aspose.Words का उपयोग करके Word दस्तावेज़ों में सामग्री जोड़ना और पहले लगाना](/words/english/net/document-sections/append-section-content/)
-- [Word दस्तावेज़ में नया सेक्शन जोड़ें | Aspose.Words for .NET](/words/english/net/document-sections/add-section/)
+- [Aspose.Words for .NET में Document Builder का उपयोग करके सामग्री जोड़ें](/words/hi/net/add-content-using-document-builder/)
+- [Aspose.Words का उपयोग करके Word दस्तावेज़ों में सामग्री जोड़ना और पहले लगाना](/words/hi/net/document-sections/append-section-content/)
+- [Word दस्तावेज़ में नया सेक्शन जोड़ें | Aspose.Words for .NET](/words/hi/net/document-sections/add-section/)

@@ -211,6 +211,6 @@ Ha bármelyik elem hiányzik, ellenőrizze újra a fenti lépéseket – külön
 
 ## Kapcsolódó útmutatók
 
-- [Hozzon létre hozzáférhető PDF-et Word-ből – PDF/UA konvertálás](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Hozzon létre hozzáférhető PDF-et DOCX-ből – Teljes útmutató](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Hogyan mentse a dokumentumot PDF-ként az Aspose.Words for Java segítségével](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Hozzon létre hozzáférhető PDF-et Word-ből – PDF/UA konvertálás](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Hozzon létre hozzáférhető PDF-et DOCX-ből – Teljes útmutató](/words/hu/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Hogyan mentse a dokumentumot PDF-ként az Aspose.Words for Java segítségével](/words/hu/java/document-loading-and-saving/saving-documents-as-pdf/)

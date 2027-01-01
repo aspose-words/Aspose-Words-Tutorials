@@ -267,6 +267,6 @@ Experimente em seu próprio projeto, ajuste as opções conforme suas necessidad
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar PDF Acessível – Guia Passo a Passo para Conformidade PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Criar PDF Acessível a partir do Word – Guia Completo](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Salvar Word como PDF com Aspose.Words – Guia Completo C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Criar PDF Acessível – Guia Passo a Passo para Conformidade PDF/UA](/words/pt/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Criar PDF Acessível a partir do Word – Guia Completo](/words/pt/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Salvar Word como PDF com Aspose.Words – Guia Completo C#](/words/pt/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

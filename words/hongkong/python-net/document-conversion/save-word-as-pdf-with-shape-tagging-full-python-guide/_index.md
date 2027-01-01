@@ -225,5 +225,5 @@ A: inline 標籤會保留原始版面；但若啟用 PDF/A 合規，可能會自
 
 ## 接下來可以學什麼？
 
-- [從 Word 建立可存取的 PDF – 轉換為 PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [使用 Aspose.Words 儲存 Word 為 PDF – 完整 C# 指南](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [從 Word 建立可存取的 PDF – 轉換為 PDF/UA](/words/zh-hant/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [使用 Aspose.Words 儲存 Word 為 PDF – 完整 C# 指南](/words/zh-hant/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

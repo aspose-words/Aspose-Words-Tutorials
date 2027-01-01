@@ -231,6 +231,6 @@ Nu je **hoe je docx ondertekent** onder de knie hebt, kun je wellicht het volgen
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word‑document ondertekenen](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Word‑document – Inhoud verwijderen](/words/english/net/remove-content/)
-- [Document ondertekenen](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Word‑document ondertekenen](/words/nl/net/programming-with-digital-signatures/sign-document/)
+- [Word‑document – Inhoud verwijderen](/words/nl/net/remove-content/)
+- [Document ondertekenen](/words/nl/net/programming-with-digital-signatures/sign-document/)

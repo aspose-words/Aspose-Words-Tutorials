@@ -206,6 +206,6 @@ Odtud můžete zkoumat další témata, jako je **programové podepisování wor
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Správa digitálního podpisu Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Jak vytvořit editovatelné oblasti v dokumentech jen pro čtení pomocí Aspose.Words pro Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Jak načíst Word dokumenty pomocí Aspose.Words Java: komplexní průvodce](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Správa digitálního podpisu Aspose Words Java](/words/cs/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Jak vytvořit editovatelné oblasti v dokumentech jen pro čtení pomocí Aspose.Words pro Java](/words/cs/java/security-protection/editable-ranges-aspose-words-java/)
+- [Jak načíst Word dokumenty pomocí Aspose.Words Java: komplexní průvodce](/words/cs/java/document-operations/aspose-words-java-master-word-processing/)

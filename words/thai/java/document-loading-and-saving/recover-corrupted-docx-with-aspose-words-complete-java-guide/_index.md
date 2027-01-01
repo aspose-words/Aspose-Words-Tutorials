@@ -239,6 +239,6 @@ A: ใส่ตรรกะไว้ในลูป ใช้ `LoadOptions` ต�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [กู้ไฟล์ docx ที่เสียหาย – คู่มือฉบับเต็มเพื่อแก้ไขและประมวลผลเอกสาร](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [วิธีบันทึกเอกสารเป็น PDF ด้วย Aspose.Words สำหรับ Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [วิธีแปลง DOCX เป็น PNG ใน Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [กู้ไฟล์ docx ที่เสียหาย – คู่มือฉบับเต็มเพื่อแก้ไขและประมวลผลเอกสาร](/words/th/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [วิธีบันทึกเอกสารเป็น PDF ด้วย Aspose.Words สำหรับ Java](/words/th/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [วิธีแปลง DOCX เป็น PNG ใน Java – Aspose.Words](/words/th/java/document-converting/converting-documents-images/)

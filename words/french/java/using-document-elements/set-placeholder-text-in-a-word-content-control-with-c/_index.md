@@ -228,6 +228,6 @@ Exécutez le programme avec `dotnet run`. Après l'exécution, ouvrez `output.do
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un document Word programmatique – ajouter un contrôle de contenu et un espace réservé](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Créer un document Word programmatique – ajouter un contrôle de contenu et un espace réservé](/words/fr/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
 - [Définir le texte d'espace réservé dans Aspose.Words – Guide complet C#](/words/english/net/programming-with-sdt/set-placeholder-text-in-aspose-words-complete-c-guide/)
-- [Créer un nouveau document Word et insérer un contrôle de contenu en C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Créer un nouveau document Word et insérer un contrôle de contenu en C#](/words/fr/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)

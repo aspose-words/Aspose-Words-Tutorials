@@ -186,6 +186,6 @@ Il tutorial ti ha guidato nella creazione di un **documento Word vuoto**, nell'i
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea nuovo documento Word e inserisci controllo di contenuto in C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Crea documento Word programmaticamente – aggiungi controllo di contenuto e segnaposto](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [Come aggiungere un controllo di contenuto e creare un documento Word con Aspose – Completo](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Crea nuovo documento Word e inserisci controllo di contenuto in C#](/words/it/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Crea documento Word programmaticamente – aggiungi controllo di contenuto e segnaposto](/words/it/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Come aggiungere un controllo di contenuto e creare un documento Word con Aspose – Completo](/words/it/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

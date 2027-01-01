@@ -249,6 +249,6 @@ Acabamos de **añadir sombra a una forma** en un documento Word usando Java, cub
 
 ## Tutoriales relacionados
 
-- [Crear documento Word Java – Añadir forma rectangular con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Cómo crear campos de formulario y añadir contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Cómo añadir marca de agua a documentos usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Crear documento Word Java – Añadir forma rectangular con efecto de sombra](/words/es/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Cómo crear campos de formulario y añadir contenido usando DocumentBuilder en Aspose.Words para Java](/words/es/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Cómo añadir marca de agua a documentos usando Aspose.Words para Java](/words/es/java/document-conversion-and-export/using-watermarks-to-documents/)

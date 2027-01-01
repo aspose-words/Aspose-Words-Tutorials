@@ -219,5 +219,5 @@ Vous savez maintenant comment **définir le nom de balise**, **créer un contrô
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Ajouter du contenu avec Document Builder dans Aspose.Words pour .NET](/words/english/net/add-content-using-document-builder/)
-- [Document Word – Comment supprimer du contenu](/words/english/net/remove-content/)
+- [Ajouter du contenu avec Document Builder dans Aspose.Words pour .NET](/words/fr/net/add-content-using-document-builder/)
+- [Document Word – Comment supprimer du contenu](/words/fr/net/remove-content/)

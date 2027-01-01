@@ -238,6 +238,6 @@ Sentiti libero di sperimentare con dimensioni, posizioni e didascalie per soddis
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [How to create form fields and add content using DocumentBuilder in Aspose.Words for Java](/words/it/java/document-manipulation/adding-content-using-documentbuilder/)
+- [How to Load HTML and Save as DOCX using Aspose.Words for Java](/words/it/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/it/java/)

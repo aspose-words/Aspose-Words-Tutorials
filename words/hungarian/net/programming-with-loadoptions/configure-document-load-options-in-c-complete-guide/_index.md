@@ -261,6 +261,6 @@ Boldog kódolást, és legyenek a dokumentumaid mindig pontosan úgy megjelenít
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Mesteri Aspose.Words Markdown betöltési beállítások Pythonban a fejlett dokumentumfeldolgozáshoz](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Dokumentum betöltés optimalizálása HTML, RTF és TXT opciókkal](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Dokumentum opciók és beállítások használata Aspose.Words for Java-ban](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Mesteri Aspose.Words Markdown betöltési beállítások Pythonban a fejlett dokumentumfeldolgozáshoz](/words/hu/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Dokumentum betöltés optimalizálása HTML, RTF és TXT opciókkal](/words/hu/java/word-processing/optimizing-document-loading-options/)
+- [Dokumentum opciók és beállítások használata Aspose.Words for Java-ban](/words/hu/java/document-manipulation/using-document-options-and-settings/)

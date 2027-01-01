@@ -259,5 +259,5 @@ Nyní můžete s jistotou **convert docx to markdown**, vybrat správnou strateg
 
 ## Co byste se měli naučit dál?
 
-- [Jak uložit Markdown z Wordu – Kompletní průvodce v Pythonu](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Převod docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Jak uložit Markdown z Wordu – Kompletní průvodce v Pythonu](/words/cs/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Převod docx na markdown – Export matematických rovnic do LaTeXu s Aspose.Words](/words/cs/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

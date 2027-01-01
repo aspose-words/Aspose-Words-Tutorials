@@ -225,4 +225,4 @@ Saved plain PDF to 'YOUR_DIRECTORY\plain.pdf'.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Word 文書構造を PDF 文書にエクスポート](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Word 文書構造を PDF 文書にエクスポート](/words/ja/net/programming-with-pdfsaveoptions/export-document-structure/)

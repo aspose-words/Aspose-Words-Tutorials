@@ -201,6 +201,6 @@ Siap mengotomatisasi pelaporan multibahasa? Mulailah dengan mengintegrasikan cup
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menerjemahkan DOCX ke Prancis dan mengotomatisasi terjemahan dokumen](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Buat dokumen Word kosong dan terjemahkan ke Prancis](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [Cara menerjemahkan docx ke Prancis dengan AI dalam C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Cara menerjemahkan DOCX ke Prancis dan mengotomatisasi terjemahan dokumen](/words/id/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Buat dokumen Word kosong dan terjemahkan ke Prancis](/words/id/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [Cara menerjemahkan docx ke Prancis dengan AI dalam C#](/words/id/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

@@ -247,6 +247,6 @@ Summary written to YOUR_DIRECTORY/summary_20230817_143200.txt
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تلخيص النصوص والترجمة بجافا باستخدام Aspose.Words و AI](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [تلخيص وترجمة AI في بايثون: دليل Aspose.Words و OpenAI](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [كيفية إنشاء ملف نص عادي باستخدام Aspose.Words لجافا](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [تلخيص النصوص والترجمة بجافا باستخدام Aspose.Words و AI](/words/ar/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [تلخيص وترجمة AI في بايثون: دليل Aspose.Words و OpenAI](/words/ar/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [كيفية إنشاء ملف نص عادي باستخدام Aspose.Words لجافا](/words/ar/java/document-loading-and-saving/saving-documents-as-text-files/)

@@ -230,6 +230,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to load markdown document in Java with custom import options](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [How to read and load a Markdown file in Java with Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [How to Load Markdown in Java – Complete Guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [How to load markdown document in Java with custom import options](/words/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [How to read and load a Markdown file in Java with Aspose.Words](/words/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [How to Load Markdown in Java – Complete Guide](/words/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

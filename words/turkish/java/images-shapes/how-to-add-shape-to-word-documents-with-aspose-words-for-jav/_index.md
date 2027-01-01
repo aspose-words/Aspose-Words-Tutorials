@@ -218,6 +218,6 @@ Kodlamaktan keyif alın ve programlı Word manipülasyonunun Java uygulamaların
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Aspose.Words kullanarak Java'da programlı olarak Word belgesi oluşturma, şekil ekleme ve gizleme](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [Java kullanarak Word belgesinde şekli gizleme](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Aspose.Words ile boş bir .docx Word belgesi oluşturma ve gizli bir dikdörtgen şekil ekleme](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Aspose.Words kullanarak Java'da programlı olarak Word belgesi oluşturma, şekil ekleme ve gizleme](/words/tr/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Java kullanarak Word belgesinde şekli gizleme](/words/tr/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Aspose.Words ile boş bir .docx Word belgesi oluşturma ve gizli bir dikdörtgen şekil ekleme](/words/tr/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)

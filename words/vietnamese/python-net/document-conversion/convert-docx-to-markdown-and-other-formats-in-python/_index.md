@@ -195,6 +195,6 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách **convert do
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi docx sang markdown với Aspose.Words (Python)](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [Cách chuyển đổi DOCX sang PDF trong Python bằng Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [Cách chuyển đổi markdown sang docx với Aspose.Words trong Python](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+- [Cách chuyển đổi docx sang markdown với Aspose.Words (Python)](/words/vi/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [Cách chuyển đổi DOCX sang PDF trong Python bằng Aspose.Words](/words/vi/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Cách chuyển đổi markdown sang docx với Aspose.Words trong Python](/words/vi/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)

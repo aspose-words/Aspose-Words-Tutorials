@@ -289,5 +289,5 @@ Desde aquí puedes:
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Cómo incrustar imágenes en Markdown al convertir DOCX](/words/english/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
-- [Guardar imágenes de Word – Convertir Word a Markdown con Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Cómo incrustar imágenes en Markdown al convertir DOCX](/words/es/java/document-conversion-and-export/how-to-embed-images-in-markdown-when-converting-docx/)
+- [Guardar imágenes de Word – Convertir Word a Markdown con Aspose](/words/es/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

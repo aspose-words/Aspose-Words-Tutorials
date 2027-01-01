@@ -250,6 +250,6 @@ Každý z těchto nápadů staví na základních konceptech pokrytých v tomto 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Načíst s kódováním ve Word dokumentu](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Načíst šifrovaný Word dokument](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Načíst s kódováním ve Word dokumentu](/words/cs/net/programming-with-loadoptions/load-with-encoding/)
+- [Načíst šifrovaný Word dokument](/words/cs/net/programming-with-loadoptions/load-encrypted-document/)
+- [Obnovit poškozený DOCX – Otevřít a načíst Word dokument](/words/cs/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

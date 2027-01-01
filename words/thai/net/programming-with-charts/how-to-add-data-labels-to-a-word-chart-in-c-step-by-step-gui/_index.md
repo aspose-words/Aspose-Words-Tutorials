@@ -236,6 +236,6 @@ chart.Title.Font.Size = 14;
 
 บทแนะนำต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ ทุกแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [ปรับแต่งป้ายข้อมูลของแผนภูมิ](/words/english/net/programming-with-charts/chart-data-label/)
-- [ตั้งค่าตัวเลือกเริ่มต้นสำหรับป้ายข้อมูลในแผนภูมิ](/words/english/net/programming-with-charts/default-options-for-data-labels/)
-- [ปรับแต่งจุดข้อมูลเดียวในแผนภูมิ](/words/english/net/programming-with-charts/single-chart-data-point/)
+- [ปรับแต่งป้ายข้อมูลของแผนภูมิ](/words/th/net/programming-with-charts/chart-data-label/)
+- [ตั้งค่าตัวเลือกเริ่มต้นสำหรับป้ายข้อมูลในแผนภูมิ](/words/th/net/programming-with-charts/default-options-for-data-labels/)
+- [ปรับแต่งจุดข้อมูลเดียวในแผนภูมิ](/words/th/net/programming-with-charts/single-chart-data-point/)

@@ -219,6 +219,6 @@ Härifrån kan du utforska ytterligare kontrolltyper, automatisera VBA‑makro�
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Använda OLE‑objekt och ActiveX‑kontroller i Aspose.Words för Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Konvertera Word till RTF med Aspose.Words för Java‑handledning](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
+- [Använda OLE‑objekt och ActiveX‑kontroller i Aspose.Words för Java](/words/sv/java/using-document-elements/using-ole-objects-and-activex/)
+- [Hur man skapar formulärfält och lägger till innehåll med DocumentBuilder i Aspose.Words för Java](/words/sv/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Konvertera Word till RTF med Aspose.Words för Java‑handledning](/words/sv/java/document-loading-and-saving/saving-documents-as-rtf-format/)

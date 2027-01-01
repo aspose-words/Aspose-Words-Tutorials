@@ -249,4 +249,4 @@ Wypróbuj, dostosuj opcje i pozwól kodowi wykonać ciężką pracę. Powodzenia
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkryć alternatywne podejścia w własnych projektach.
 
-- [Zapisz dokument jako Txt – Eksportuj równania Worda do LaTeX w C#](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [Zapisz dokument jako Txt – Eksportuj równania Worda do LaTeX w C#](/words/pl/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

@@ -245,6 +245,6 @@ Als Nächstes können Sie verwandte Themen erkunden, wie **PDF mit einem PFX‑Z
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Word‑Dokument signieren](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Dokument signieren](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Documento firmar](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Word‑Dokument signieren](/words/de/net/programming-with-digital-signatures/sign-document/)
+- [Dokument signieren](/words/de/net/programming-with-digital-signatures/sign-document/)
+- [Documento firmar](/words/de/net/programming-with-digital-signatures/sign-document/)

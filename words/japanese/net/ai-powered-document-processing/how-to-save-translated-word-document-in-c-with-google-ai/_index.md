@@ -270,6 +270,6 @@ Happy coding, and enjoy building multilingual Word processing solutions!
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [C# で Aspose.Words を使用して SDT 付き Word ドキュメントを保存する方法](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Aspose.Words for .NET で Word ドキュメントに動的ヘッダー日付を挿入する](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Aspose.Words for .NET で Word ドキュメントにテキスト透かしを追加する](/words/english/net/working-with-watermark/add-text-watermark/)
+- [C# で Aspose.Words を使用して SDT 付き Word ドキュメントを保存する方法](/words/ja/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Aspose.Words for .NET で Word ドキュメントに動的ヘッダー日付を挿入する](/words/ja/net/working-with-headers-and-footers/insert-header-date/)
+- [Aspose.Words for .NET で Word ドキュメントにテキスト透かしを追加する](/words/ja/net/working-with-watermark/add-text-watermark/)

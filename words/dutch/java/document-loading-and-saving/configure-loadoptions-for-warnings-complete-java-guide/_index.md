@@ -252,6 +252,6 @@ Probeer het, pas de substitutietabel aan om bij je merklettertypen te passen, en
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Lettertype‑vervangingswaarschuwingen vastleggen in Java met Aspose.Words – Complete gids](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Hoe LoadOptions in te stellen in Aspose.Words voor Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Hoe RTF‑documenten te laden met het configureren van RTF‑Load‑Options in Aspose.Words voor Java](/words/english/java/document-loading-and-saving/configuring-rtf-load-options/)
+- [Lettertype‑vervangingswaarschuwingen vastleggen in Java met Aspose.Words – Complete gids](/words/nl/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Hoe LoadOptions in te stellen in Aspose.Words voor Java](/words/nl/java/document-loading-and-saving/using-load-options/)
+- [Hoe RTF‑documenten te laden met het configureren van RTF‑Load‑Options in Aspose.Words voor Java](/words/nl/java/document-loading-and-saving/configuring-rtf-load-options/)

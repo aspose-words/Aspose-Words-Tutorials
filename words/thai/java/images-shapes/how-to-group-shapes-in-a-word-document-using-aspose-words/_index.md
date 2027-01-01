@@ -222,6 +222,6 @@ GroupShape ทำหน้าที่เหมือนคอนเทนเน
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แหล่งข้อมูลแต่ละรายการมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ
 
-- [สร้างเอกสาร Word ด้วย Java – เพิ่ม Rectangle Shape พร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [การใช้ Document Shapes ใน Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
+- [สร้างเอกสาร Word ด้วย Java – เพิ่ม Rectangle Shape พร้อมเงา](/words/th/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [การใช้ Document Shapes ใน Aspose.Words for Java](/words/th/java/document-conversion-and-export/using-document-shapes/)
+- [สร้าง Group Shape ในเอกสาร Word ด้วย Aspose.Words for .NET](/words/th/net/working-with-shapes/add-group-shape/)

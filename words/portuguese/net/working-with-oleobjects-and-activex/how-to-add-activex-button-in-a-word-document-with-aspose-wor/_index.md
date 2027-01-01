@@ -213,6 +213,6 @@ Feliz codificação!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Criar forma de grupo em documento Word usando Aspose.Words para .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Criar um documento Word com tabela usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Criar documento Word com cabeçalho e rodapé usando Aspose.Words](/words/pt/net/header-footer-formatting/create-header-footer/)
+- [Criar forma de grupo em documento Word usando Aspose.Words para .NET](/words/pt/net/working-with-shapes/add-group-shape/)
+- [Criar um documento Word com tabela usando Aspose.Words](/words/pt/net/add-content-using-document-builder/build-table/)

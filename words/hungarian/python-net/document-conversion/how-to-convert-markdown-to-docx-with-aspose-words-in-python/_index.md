@@ -219,5 +219,5 @@ Boldog kódolást!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Convert Docx File To Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
-- [Mastering Aspose.Words for Python: Formatting Markdown Tables and Lists](/words/english/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)
+- [Convert Docx File To Markdown](/words/hu/net/basic-conversions/docx-to-markdown/)
+- [Mastering Aspose.Words for Python: Formatting Markdown Tables and Lists](/words/hu/python-net/tables-lists/aspose-words-python-markdown-table-list-guide/)

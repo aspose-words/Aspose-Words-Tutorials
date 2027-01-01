@@ -204,6 +204,6 @@ Fique à vontade para experimentar diferentes índices de fatia, cores e estilos
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como criar gráfico de colunas usando Aspose.Words para Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Adicionar valores de data e hora ao eixo de um gráfico](/words/english/net/programming-with-charts/date-time-values-to-axis/)
-- [Inserir gráfico de colunas no Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
+- [Como criar gráfico de colunas usando Aspose.Words para Java](/words/pt/java/document-conversion-and-export/using-charts/)
+- [Adicionar valores de data e hora ao eixo de um gráfico](/words/pt/net/programming-with-charts/date-time-values-to-axis/)
+- [Inserir gráfico de colunas no Word usando Aspose.Words para .NET](/words/pt/net/working-with-charts/insert-column-chart/)

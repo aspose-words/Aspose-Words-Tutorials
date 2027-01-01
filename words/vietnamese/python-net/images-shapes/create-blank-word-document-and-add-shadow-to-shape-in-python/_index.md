@@ -198,6 +198,6 @@ Hãy thoải mái thử nghiệm các tham số và tích hợp kỹ thuật nà
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Tài liệu Word Trống và Thêm Bóng cho Hình Dạng – Hướng Dẫn Python Đầy Đủ](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [Cách thêm bóng vào hình dạng Word bằng Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [Thêm Bóng vào Hình Dạng trong Word với Python – Hướng Dẫn Toàn Diện](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [Tạo Tài liệu Word Trống và Thêm Bóng cho Hình Dạng – Hướng Dẫn Python Đầy Đủ](/words/vi/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [Cách thêm bóng vào hình dạng Word bằng Python](/words/vi/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [Thêm Bóng vào Hình Dạng trong Word với Python – Hướng Dẫn Toàn Diện](/words/vi/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

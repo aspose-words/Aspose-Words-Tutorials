@@ -161,6 +161,6 @@ Boldog kódolást, és nyugodtan oszd meg az eredményeidet vagy tegyél fel tov
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Insert Column Chart In A Word Document](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Insert Area Chart Into A Word Document](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Insert Scatter Chart in Word Document](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Insert Column Chart In A Word Document](/words/hu/net/programming-with-charts/insert-column-chart/)
+- [Insert Area Chart Into A Word Document](/words/hu/net/programming-with-charts/insert-area-chart/)
+- [Insert Scatter Chart in Word Document](/words/hu/net/programming-with-charts/insert-scatter-chart/)

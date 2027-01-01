@@ -272,6 +272,6 @@ Lycka till med kodningen, och njut av att bygga flerspråkiga Word‑bearbetning
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sparar Word-dokument med SDT med Aspose.Words i C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Infoga dynamiskt rubrikdatum i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Lägg till textvattenstämpel i Word-dokument med Aspose.Words för .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Hur man sparar Word-dokument med SDT med Aspose.Words i C#](/words/sv/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Infoga dynamiskt rubrikdatum i Word-dokument med Aspose.Words för .NET](/words/sv/net/working-with-headers-and-footers/insert-header-date/)
+- [Lägg till textvattenstämpel i Word-dokument med Aspose.Words för .NET](/words/sv/net/working-with-watermark/add-text-watermark/)

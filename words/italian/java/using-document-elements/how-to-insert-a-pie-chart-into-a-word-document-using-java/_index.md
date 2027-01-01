@@ -253,6 +253,6 @@ Sentiti libero di sperimentare con colori, ordine delle fette o esportazione in 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API ed esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [Come creare un grafico a colonne usando Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Nascondere l’asse del grafico in un documento Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Creare un grafico a linee in Word usando Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [Come creare un grafico a colonne usando Aspose.Words for Java](/words/it/java/document-conversion-and-export/using-charts/)
+- [Nascondere l’asse del grafico in un documento Word](/words/it/net/programming-with-charts/hide-chart-axis/)
+- [Creare un grafico a linee in Word usando Aspose.Words for .NET](/words/it/net/working-with-charts/create-chart-using-shape/)

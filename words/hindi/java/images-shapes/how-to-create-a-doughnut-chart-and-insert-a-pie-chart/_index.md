@@ -170,6 +170,6 @@ public class DoughnutAndPieDemo {
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में प्रदर्शित तकनीकों पर आधारित निकटतम संबंधित विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Java के साथ Word दस्तावेज़ में डोनट चार्ट कैसे बनाएं](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Java में डोनट चार्ट संपादित करने के बाद Word दस्तावेज़ सहेजें](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Java में पाई चार्ट सम्मिलित करें – एक्सप्लोड, रोटेट और स्लाइस को हाइलाइट करें](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Java के साथ Word दस्तावेज़ में डोनट चार्ट कैसे बनाएं](/words/hi/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Java में डोनट चार्ट संपादित करने के बाद Word दस्तावेज़ सहेजें](/words/hi/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Java में पाई चार्ट सम्मिलित करें – एक्सप्लोड, रोटेट और स्लाइस को हाइलाइट करें](/words/hi/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

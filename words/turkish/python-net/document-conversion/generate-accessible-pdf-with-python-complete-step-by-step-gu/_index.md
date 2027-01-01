@@ -269,6 +269,6 @@ Kodlamaktan keyif alın ve herkesin okuyabileceği PDF'ler oluşturmaktan zevk a
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Words for Python Kullanarak PDF Yer İmlerini Optimize Et](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Aspose.Words for Python ile Gelişmiş PDF Manipülasyonu: Kapsamlı Bir Kılavuz](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python PDF Manipülasyonu](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose.Words for Python Kullanarak PDF Yer İmlerini Optimize Et](/words/tr/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Aspose.Words for Python ile Gelişmiş PDF Manipülasyonu: Kapsamlı Bir Kılavuz](/words/tr/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python PDF Manipülasyonu](/words/tr/python-net/document-operations/aspose-words-python-pdf-manipulation/)

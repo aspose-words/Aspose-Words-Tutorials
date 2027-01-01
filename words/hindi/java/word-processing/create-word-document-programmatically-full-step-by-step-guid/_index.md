@@ -266,6 +266,6 @@ Document saved successfully to: C:\YourPath\WordAutomationDemo\Output\SDT.docx
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [नया Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Aspose.Words का उपयोग करके टेबल के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/build-table/)
-- [.NET में टेबल ऑफ कंटेंट्स के साथ Word दस्तावेज़ बनाएं](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [नया Word दस्तावेज़ बनाएं](/words/hi/net/add-content-using-documentbuilder/create-new-document/)
+- [Aspose.Words का उपयोग करके टेबल के साथ Word दस्तावेज़ बनाएं](/words/hi/net/add-content-using-document-builder/build-table/)
+- [.NET में टेबल ऑफ कंटेंट्स के साथ Word दस्तावेज़ बनाएं](/words/hi/net/add-content-using-document-builder/insert-table-contents/)

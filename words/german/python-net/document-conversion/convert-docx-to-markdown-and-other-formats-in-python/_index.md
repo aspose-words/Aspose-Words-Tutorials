@@ -197,6 +197,6 @@ Durch das Befolgen dieses Leitfadens wissen Sie jetzt, wie man **docx in markdow
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man docx in markdown mit Aspose.Words (Python) konvertiert](/words/english/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
-- [Wie man DOCX in PDF in Python mit Aspose.Words konvertiert](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
-- [Wie man markdown in docx mit Aspose.Words in Python konvertiert](/words/english/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)
+- [Wie man docx in markdown mit Aspose.Words (Python) konvertiert](/words/de/python-net/document-conversion/how-to-convert-docx-to-markdown-with-aspose-words-python/)
+- [Wie man DOCX in PDF in Python mit Aspose.Words konvertiert](/words/de/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Wie man markdown in docx mit Aspose.Words in Python konvertiert](/words/de/python-net/document-conversion/how-to-convert-markdown-to-docx-with-aspose-words-in-python/)

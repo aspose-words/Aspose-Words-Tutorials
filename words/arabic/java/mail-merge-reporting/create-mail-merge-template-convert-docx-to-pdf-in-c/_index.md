@@ -261,4 +261,4 @@ class Program
 
 ## دروس ذات صلة
 
-- [إنشاء PDF قابل للوصول – دليل خطوة بخطوة للامتثال لـ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [إنشاء PDF قابل للوصول – دليل خطوة بخطوة للامتثال لـ PDF/UA](/words/ar/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

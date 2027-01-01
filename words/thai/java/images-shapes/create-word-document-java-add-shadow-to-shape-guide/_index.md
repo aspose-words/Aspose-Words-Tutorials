@@ -193,6 +193,6 @@ public class ShadowEffectDemo {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [สร้างเอกสาร Word ด้วย Java – เพิ่มสี่เหลี่ยมพร้อมเงา](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: คู่มือครบวงจรสำหรับการประมวลผลเอกสาร Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [ติดตามการเปลี่ยนแปลงในเอกสาร Word ด้วย Aspose.Words Java: คู่มือเต็มสำหรับการตรวจสอบฉบับแก้ไข](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [สร้างเอกสาร Word ด้วย Java – เพิ่มสี่เหลี่ยมพร้อมเงา](/words/th/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: คู่มือครบวงจรสำหรับการประมวลผลเอกสาร Word](/words/th/java/document-operations/aspose-words-java-master-word-processing/)
+- [ติดตามการเปลี่ยนแปลงในเอกสาร Word ด้วย Aspose.Words Java: คู่มือเต็มสำหรับการตรวจสอบฉบับแก้ไข](/words/th/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

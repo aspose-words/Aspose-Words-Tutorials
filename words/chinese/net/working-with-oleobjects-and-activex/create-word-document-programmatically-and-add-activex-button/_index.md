@@ -213,6 +213,6 @@ namespace WordActiveXDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步深入。每篇资源都提供完整的可运行代码示例，并配有逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Create Word Document with Header and Footer Using Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Insert Inline Image in Word Document using Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Create Group Shape in Word Document Using Aspose.Words for .NET](/words/zh/net/working-with-shapes/add-group-shape/)
+- [Create Word Document with Header and Footer Using Aspose.Words](/words/zh/net/header-footer-formatting/create-header-footer/)
+- [Insert Inline Image in Word Document using Aspose.Words](/words/zh/net/add-content-using-document-builder/insert-inline-image/)

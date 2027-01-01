@@ -188,6 +188,6 @@ Viel Spaß beim Coden, und mögen Ihre Dokumente stets mit den gewünschten Schr
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Verwendung von Schriftarten in Aspose.Words für Java](/words/english/java/using-document-elements/using-fonts/)
-- [Erfassung von Schriftart‑Ersetzungswarnungen in Java mit Aspose.Words – Komplettanleitung](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Wie man Schriftarten in Aspose.Words erkennt – Warnungen & Einstellungen handhaben](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Verwendung von Schriftarten in Aspose.Words für Java](/words/de/java/using-document-elements/using-fonts/)
+- [Erfassung von Schriftart‑Ersetzungswarnungen in Java mit Aspose.Words – Komplettanleitung](/words/de/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Wie man Schriftarten in Aspose.Words erkennt – Warnungen & Einstellungen handhaben](/words/de/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

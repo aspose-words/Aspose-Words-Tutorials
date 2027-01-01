@@ -209,6 +209,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [チャート データ ラベルのカスタマイズ](/words/english/net/programming-with-charts/chart-data-label/)
-- [チャート内データ ラベルの数値書式設定](/words/english/net/programming-with-charts/format-number-of-data-label/)
-- [Chart Data Label](/words/german/net/programming-with-charts/chart-data-label/)
+- [チャート データ ラベルのカスタマイズ](/words/ja/net/programming-with-charts/chart-data-label/)
+- [チャート内データ ラベルの数値書式設定](/words/ja/net/programming-with-charts/format-number-of-data-label/)
+- [Chart Data Label](/words/ja/net/programming-with-charts/chart-data-label/)

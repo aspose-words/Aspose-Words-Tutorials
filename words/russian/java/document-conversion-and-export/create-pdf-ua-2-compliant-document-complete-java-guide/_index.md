@@ -242,6 +242,6 @@ saveOptions.setUserPassword("userSecret");
 
 ## Что стоит изучить дальше?
 
-- [Создать доступный PDF из Word – Конвертировать в PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Как сохранить документ как PDF с помощью Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Как конвертировать Word в PDF с использованием Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Создать доступный PDF из Word – Конвертировать в PDF/UA](/words/ru/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Как сохранить документ как PDF с помощью Aspose.Words for Java](/words/ru/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Как конвертировать Word в PDF с использованием Aspose.Words for Java](/words/ru/java/document-converting/using-document-converting/)

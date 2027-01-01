@@ -229,6 +229,6 @@ print(f"PDF page count: {pdf_doc.pages.count}")
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Как экспортировать LaTeX из Word: конвертировать DOCX в Markdown и сохранить как PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
-- [Как конвертировать Word в PDF с помощью Aspose.Words для Java](/words/english/java/document-converting/using-document-converting/)
-- [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words для Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Как экспортировать LaTeX из Word: конвертировать DOCX в Markdown и сохранить как PDF](/words/ru/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Как конвертировать Word в PDF с помощью Aspose.Words для Java](/words/ru/java/document-converting/using-document-converting/)
+- [Как загрузить HTML и сохранить как DOCX с помощью Aspose.Words для Java](/words/ru/java/document-loading-and-saving/loading-and-saving-html-documents/)

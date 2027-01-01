@@ -185,6 +185,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء شكل مستطيل في مستند Word باستخدام Python](/words/english/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
-- [إضافة ظل إلى الشكل في Python – دليل Aspose.Words الكامل](/words/english/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
-- [إنشاء مستند Word فارغ وإضافة ظل إلى الشكل – دليل Python كامل](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [كيفية إنشاء شكل مستطيل في مستند Word باستخدام Python](/words/ar/python-net/images-shapes/how-to-create-rectangle-shape-in-a-word-document-using-pytho/)
+- [إضافة ظل إلى الشكل في Python – دليل Aspose.Words الكامل](/words/ar/python-net/images-shapes/add-shadow-to-shape-in-python-complete-aspose-words-tutorial/)
+- [إنشاء مستند Word فارغ وإضافة ظل إلى الشكل – دليل Python كامل](/words/ar/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)

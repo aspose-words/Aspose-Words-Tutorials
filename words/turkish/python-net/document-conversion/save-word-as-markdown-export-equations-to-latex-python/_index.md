@@ -168,4 +168,4 @@ Farklı LaTeX paketleri veya Markdown renderlayıcılarıyla denemeler yapmaktan
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Word'den Markdown Kaydetme – Tam Python Kılavuzu](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Word'den Markdown Kaydetme – Tam Python Kılavuzu](/words/tr/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

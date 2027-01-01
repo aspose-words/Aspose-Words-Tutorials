@@ -180,6 +180,6 @@ Des questions ou un fichier récalcitrant qui ne s’ouvre toujours pas ? Lais
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Récupérer un docx corrompu – Guide complet pour réparer et traiter les documents](/words/english/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
-- [Comment charger du HTML et enregistrer en DOCX avec Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Récupérer un docx corrompu – Guide complet pour réparer et traiter les documents](/words/fr/java/document-loading-and-saving/recover-corrupted-docx-complete-guide-to-fix-and-process-doc/)
+- [Comment charger du HTML et enregistrer en DOCX avec Aspose.Words for Java](/words/fr/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Comment convertir DOCX en PNG en Java – Aspose.Words](/words/fr/java/document-converting/converting-documents-images/)

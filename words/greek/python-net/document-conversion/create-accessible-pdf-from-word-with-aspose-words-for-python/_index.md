@@ -244,6 +244,6 @@ print(f"Accessible PDF saved to: {output_path}")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία προσβάσιμου PDF από DOCX με Aspose.Words](/words/english/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
-- [Πώς να δημιουργήσετε ένα προσβάσιμο PDF από έγγραφο Word χρησιμοποιώντας Python](/words/english/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
-- [Καταστήστε το PDF προσβάσιμο με Aspose.Words – Πλήρης οδηγός βήμα‑βήμα](/words/english/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)
+- [Δημιουργία προσβάσιμου PDF από DOCX με Aspose.Words](/words/el/python-net/document-conversion/create-accessible-pdf-from-docx-with-aspose-words/)
+- [Πώς να δημιουργήσετε ένα προσβάσιμο PDF από έγγραφο Word χρησιμοποιώντας Python](/words/el/python-net/document-conversion/how-to-create-an-accessible-pdf-from-a-word-document-using-p/)
+- [Καταστήστε το PDF προσβάσιμο με Aspose.Words – Πλήρης οδηγός βήμα‑βήμα](/words/el/python-net/document-options-and-settings/make-pdf-accessible-with-aspose-words-complete-step-by-step/)

@@ -193,6 +193,6 @@ Nedan är ett fristående skript som innehåller alla steg som diskuterats. Kopi
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/english/java/document-converting/using-document-converting/)
-- [Spara Word som PDF med Aspose Words – Komplett C#‑guide](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Spara PDF till Word‑format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Hur man konverterar Word till PDF med Aspose.Words för Java](/words/sv/java/document-converting/using-document-converting/)
+- [Spara Word som PDF med Aspose Words – Komplett C#‑guide](/words/sv/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Spara PDF till Word‑format (Docx)](/words/sv/net/basic-conversions/pdf-to-docx/)

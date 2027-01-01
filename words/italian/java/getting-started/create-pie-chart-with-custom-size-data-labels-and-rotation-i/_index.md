@@ -241,6 +241,6 @@ Sentiti libero di sperimentare con colori, legende ed effetti di animazione—le
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [come inserire un grafico a torta in Word – aggiungere etichetta dati percentuale](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Come esplodere una fetta di torta in Java – tutorial grafico Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Inserire un grafico a torta in Java – Esplodi, ruota e evidenzia le fette](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [come inserire un grafico a torta in Word – aggiungere etichetta dati percentuale](/words/it/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Come esplodere una fetta di torta in Java – tutorial grafico Aspose.Words](/words/it/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Inserire un grafico a torta in Java – Esplodi, ruota e evidenzia le fette](/words/it/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

@@ -220,6 +220,6 @@ A continuación, podrías explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear documento Word con Aspose.Words para .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Crear documento Word con encabezado y pie de página usando Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Crear tabla con estilo en documento Word usando Aspose.Words para .NET](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Crear documento Word con Aspose.Words para .NET](/words/es/net/add-content-using-document-builder/insert-paragraph/)
+- [Crear documento Word con encabezado y pie de página usando Aspose.Words](/words/es/net/header-footer-formatting/create-header-footer/)
+- [Crear tabla con estilo en documento Word usando Aspose.Words para .NET](/words/es/net/working-with-table-styles-and-formatting/create-table-style/)

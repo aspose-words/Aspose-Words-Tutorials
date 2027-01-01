@@ -216,6 +216,6 @@ Dari sini Anda dapat menjelajahi:
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Simpan DOCX sebagai TXT – Ekspor Persamaan Word ke LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [Konversi docx ke txt – Ekspor Persamaan Word sebagai LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [Cara Mengonversi Persamaan di Word ke LaTeX – Simpan sebagai TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Simpan DOCX sebagai TXT – Ekspor Persamaan Word ke LaTeX](/words/id/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [Konversi docx ke txt – Ekspor Persamaan Word sebagai LaTeX](/words/id/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Cara Mengonversi Persamaan di Word ke LaTeX – Simpan sebagai TXT](/words/id/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

@@ -185,6 +185,6 @@ Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez des
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words pour Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Ajouter des signets Word avec Aspose.Words pour Java – Insérer, Mettre à jour, Supprimer](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [Comment ajouter un filigrane aux documents avec Aspose.Words pour Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Comment créer des champs de formulaire et ajouter du contenu avec DocumentBuilder dans Aspose.Words pour Java](/words/fr/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Ajouter des signets Word avec Aspose.Words pour Java – Insérer, Mettre à jour, Supprimer](/words/fr/java/content-management/aspose-words-java-manage-bookmarks/)
+- [Comment ajouter un filigrane aux documents avec Aspose.Words pour Java](/words/fr/java/document-conversion-and-export/using-watermarks-to-documents/)

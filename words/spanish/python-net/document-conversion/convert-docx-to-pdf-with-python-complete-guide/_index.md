@@ -270,6 +270,6 @@ Ejecuta el script por lotes, experimenta con PDF/A y considera ampliarlo a otros
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-- [Convertir archivo Word a PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Crear PDF accesible desde Word – Convertir a PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Cómo convertir Word a PDF usando Aspose.Words para Java](/words/es/java/document-converting/using-document-converting/)
+- [Convertir archivo Word a PDF](/words/es/net/basic-conversions/docx-to-pdf/)
+- [Crear PDF accesible desde Word – Convertir a PDF/UA](/words/es/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)

@@ -241,5 +241,5 @@ Jetzt, wo Sie **wie man ActiveX einfügt** kennen und ein funktionierendes **Cre
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man eine ActiveX‑Schaltfläche in ein Word‑Dokument mit Aspose.Words einfügt](/words/english/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
-- [Word‑Dokument mit ActiveX‑Button erstellen – C#‑Leitfaden](/words/english/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)
+- [Wie man eine ActiveX‑Schaltfläche in ein Word‑Dokument mit Aspose.Words einfügt](/words/de/net/working-with-oleobjects-and-activex/how-to-add-activex-button-in-a-word-document-with-aspose-wor/)
+- [Word‑Dokument mit ActiveX‑Button erstellen – C#‑Leitfaden](/words/de/net/working-with-oleobjects-and-activex/create-word-document-with-activex-button-c-guide/)

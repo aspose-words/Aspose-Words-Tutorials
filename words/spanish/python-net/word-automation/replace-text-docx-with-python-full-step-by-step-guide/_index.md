@@ -226,6 +226,6 @@ Siéntete libre de experimentar: cambia las cadenas de búsqueda, prueba diferen
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Documento Word - Buscar y Reemplazar Texto](/words/english/net/find-and-replace-text/)
-- [Buscar y Reemplazar Texto Simple en Word](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [Optimizar documentos Word usando Aspose.Words para Python: Guía completa de configuraciones de compatibilidad](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [Documento Word - Buscar y Reemplazar Texto](/words/es/net/find-and-replace-text/)
+- [Buscar y Reemplazar Texto Simple en Word](/words/es/net/find-and-replace-text/simple-find-replace/)
+- [Optimizar documentos Word usando Aspose.Words para Python: Guía completa de configuraciones de compatibilidad](/words/es/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

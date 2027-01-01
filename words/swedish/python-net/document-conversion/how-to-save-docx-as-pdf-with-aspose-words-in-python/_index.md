@@ -202,6 +202,6 @@ Lycka till med kodandet, och njut av den pålitliga PDF‑konverteringen som Asp
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara docx som pdf med Aspose.Words – Komplett Java‑guide](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
-- [spara docx som pdf med Aspose.Words – Komplett C#‑guide](/words/english/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
-- [Hur man sparar dokument som pdf med Aspose.Words för Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Spara docx som pdf med Aspose.Words – Komplett Java‑guide](/words/sv/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [spara docx som pdf med Aspose.Words – Komplett C#‑guide](/words/sv/net/basic-conversions/save-docx-as-pdf-with-aspose-words-complete-c-guide/)
+- [Hur man sparar dokument som pdf med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/saving-documents-as-pdf/)

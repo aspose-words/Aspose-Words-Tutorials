@@ -240,6 +240,6 @@ A: डॉक्यूमेंट को सहेजने और पुनः 
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Aspose.Words for .NET के साथ Word डॉक्यूमेंट में कॉम्बो बॉक्स फ़ॉर्म फ़ील्ड जोड़ें](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Aspose.Words for .NET के साथ Word डॉक्यूमेंट में चेक बॉक्स फ़ॉर्म फ़ील्ड जोड़ें](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Aspose.Words for .NET के साथ Word डॉक्यूमेंट बनाएं](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words for .NET के साथ Word डॉक्यूमेंट में कॉम्बो बॉक्स फ़ॉर्म फ़ील्ड जोड़ें](/words/hi/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Aspose.Words for .NET के साथ Word डॉक्यूमेंट में चेक बॉक्स फ़ॉर्म फ़ील्ड जोड़ें](/words/hi/net/add-content-using-documentbuilder/insert-check-box/)
+- [Aspose.Words for .NET के साथ Word डॉक्यूमेंट बनाएं](/words/hi/net/add-content-using-document-builder/insert-paragraph/)

@@ -199,6 +199,6 @@ Valósítsa meg ezeket a lépéseket projektjeiben, hogy minden közzétett PDF 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hozzáférhető PDF generálása Python‑ban – Teljes lépésről‑lépésre útmutató](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-- [Hogyan exportáljunk Word‑ot PDF‑be és generáljunk hozzáférhető PDF/UA‑t](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-- [PDF létrehozása Word dokumentumból Python‑ban – Lépésről‑lépésre útmutató](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
+- [Hozzáférhető PDF generálása Python‑ban – Teljes lépésről‑lépésre útmutató](/words/hu/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
+- [Hogyan exportáljunk Word‑ot PDF‑be és generáljunk hozzáférhető PDF/UA‑t](/words/hu/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
+- [PDF létrehozása Word dokumentumból Python‑ban – Lépésről‑lépésre útmutató](/words/hu/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)

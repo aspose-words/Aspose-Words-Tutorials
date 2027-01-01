@@ -229,6 +229,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Создать новый Word‑документ](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Создать Word‑документ с верхним и нижним колонтитулом с помощью Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Создать Word‑документ с таблицей с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Создать новый Word‑документ](/words/ru/net/add-content-using-documentbuilder/create-new-document/)
+- [Создать Word‑документ с верхним и нижним колонтитулом с помощью Aspose.Words](/words/ru/net/header-footer-formatting/create-header-footer/)
+- [Создать Word‑документ с таблицей с помощью Aspose.Words](/words/ru/net/add-content-using-document-builder/build-table/)

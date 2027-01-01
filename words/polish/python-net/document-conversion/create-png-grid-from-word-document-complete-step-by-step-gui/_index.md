@@ -219,6 +219,6 @@ Omówiliśmy wszystko, co potrzebne, aby **create PNG grid** z dokumentu Word: w
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/spanish/java/document-converting/converting-documents-images/)
-- [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/german/java/document-converting/converting-documents-images/)
+- [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/pl/java/document-converting/converting-documents-images/)
+- [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/pl/java/document-converting/converting-documents-images/)
+- [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/pl/java/document-converting/converting-documents-images/)

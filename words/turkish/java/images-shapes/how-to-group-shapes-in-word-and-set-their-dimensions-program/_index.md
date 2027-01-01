@@ -246,5 +246,5 @@ Farklı şekil türleri, boyutları ve konumlarla denemeler yapmaktan çekinmeyi
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Java'da boş bir Word belgesi oluşturma ve şekilleri gruplama](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Java ile Word'de şekilleri gruplama – tam kılavuz](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
+- [Java'da boş bir Word belgesi oluşturma ve şekilleri gruplama](/words/tr/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- [Java ile Word'de şekilleri gruplama – tam kılavuz](/words/tr/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)

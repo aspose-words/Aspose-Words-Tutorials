@@ -209,4 +209,4 @@ Masz teraz kompletną, działającą rozwiązanie do **export word equations lat
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz docx jako txt – Eksportuj Word Math do LaTeX przy użyciu C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Zapisz docx jako txt – Eksportuj Word Math do LaTeX przy użyciu C#](/words/pl/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

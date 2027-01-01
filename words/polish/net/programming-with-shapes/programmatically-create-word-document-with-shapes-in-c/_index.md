@@ -167,5 +167,5 @@ Gdy otworzysz `GroupShape.docx` w programie Microsoft Word, zobaczysz prostokąt
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Utwórz dokument Word — wstaw prostokąt i cień w C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
-- [Utwórz dokument Word programowo i grupuj kształty w C#](/words/english/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
+- [Utwórz dokument Word programowo i grupuj kształty w C#](/words/pl/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
 - [Programowo utwórz dokument Word z grupowym kształtem](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)

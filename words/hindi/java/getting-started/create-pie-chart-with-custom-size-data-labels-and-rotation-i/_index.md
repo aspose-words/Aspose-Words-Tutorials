@@ -237,6 +237,6 @@ chart.setFirstSliceAngle(45);
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Word में पाई चार्ट कैसे सम्मिलित करें – डेटा लेबल प्रतिशत जोड़ें](/words/english/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
-- [Java में पाई स्लाइस को एक्सप्लोड कैसे करें – Aspose.Words चार्ट ट्यूटोरियल](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Java में पाई चार्ट सम्मिलित करें – एक्सप्लोड, रोटेट और स्लाइस हाइलाइट करें](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Word में पाई चार्ट कैसे सम्मिलित करें – डेटा लेबल प्रतिशत जोड़ें](/words/hi/java/using-document-elements/how-to-insert-pie-chart-in-word-add-data-label-percent/)
+- [Java में पाई स्लाइस को एक्सप्लोड कैसे करें – Aspose.Words चार्ट ट्यूटोरियल](/words/hi/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Java में पाई चार्ट सम्मिलित करें – एक्सप्लोड, रोटेट और स्लाइस हाइलाइट करें](/words/hi/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

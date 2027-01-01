@@ -215,6 +215,6 @@ Siap mengotomatisasi pipeline dokumentasi Anda? Cobalah mengonversi sekumpulan f
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara mengonversi docx ke txt di Python dengan Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [mengonversi docx ke txt dan mengekspor persamaan dari Word sebagai LaTeX – Panduan Lengkap](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [Mengonversi docx ke txt – Panduan Lengkap Menyimpan Word sebagai Teks Biasa](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Cara mengonversi docx ke txt di Python dengan Aspose.Words](/words/id/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [mengonversi docx ke txt dan mengekspor persamaan dari Word sebagai LaTeX – Panduan Lengkap](/words/id/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [Mengonversi docx ke txt – Panduan Lengkap Menyimpan Word sebagai Teks Biasa](/words/id/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

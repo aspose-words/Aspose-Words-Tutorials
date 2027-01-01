@@ -218,6 +218,6 @@ Miłego kodowania i ciesz się elastycznością, jaką programowa manipulacja Wo
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz dokument Word programowo, dodaj i ukryj kształt w Javie przy użyciu Aspose.Words](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [Jak ukryć kształt w dokumencie Word przy użyciu Javy](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [Utwórz pusty dokument .docx Word i dodaj ukryty prostokątny kształt przy użyciu Aspose.Words](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [Utwórz dokument Word programowo, dodaj i ukryj kształt w Javie przy użyciu Aspose.Words](/words/pl/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [Jak ukryć kształt w dokumencie Word przy użyciu Javy](/words/pl/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [Utwórz pusty dokument .docx Word i dodaj ukryty prostokątny kształt przy użyciu Aspose.Words](/words/pl/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)

@@ -196,6 +196,6 @@ namespace RadarChartDemo
 
 以下教學與本指南緊密相關，能進一步深化您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索替代實作方式。
 
-- [在 Word 文件中插入散佈圖](/words/english/net/programming-with-charts/insert-scatter-chart/)
-- [使用 Aspose.Words for .NET 在 Word 中插入直條圖](/words/english/net/working-with-charts/insert-column-chart/)
-- [在 Word 文件中隱藏圖表軸](/words/english/net/programming-with-charts/hide-chart-axis/)
+- [在 Word 文件中插入散佈圖](/words/zh-hant/net/programming-with-charts/insert-scatter-chart/)
+- [使用 Aspose.Words for .NET 在 Word 中插入直條圖](/words/zh-hant/net/working-with-charts/insert-column-chart/)
+- [在 Word 文件中隱藏圖表軸](/words/zh-hant/net/programming-with-charts/hide-chart-axis/)

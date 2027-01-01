@@ -188,6 +188,6 @@ Door deze tutorial te volgen weet je nu hoe je **een leeg Word‑document maakt*
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak een leeg Word‑document en voeg een ActiveX‑knop toe (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [Hoe een commandoknop in een Word‑document in te voegen met Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Hoe een leeg Word‑document te maken met Aspose.Words voor Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Maak een leeg Word‑document en voeg een ActiveX‑knop toe (Java)](/words/nl/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Hoe een commandoknop in een Word‑document in te voegen met Java](/words/nl/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Hoe een leeg Word‑document te maken met Aspose.Words voor Java](/words/nl/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

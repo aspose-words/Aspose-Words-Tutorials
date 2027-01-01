@@ -169,6 +169,6 @@ public class HidePictureExample {
 
 Следующие руководства охватывают смежные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Скрыть ось диаграммы в документе Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Показать/скрыть содержимое закладки в документе Word](/words/english/net/programming-with-bookmarks/show-hide-bookmarked-content/)
-- [Вставить встроенное изображение в документ Word с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
+- [Скрыть ось диаграммы в документе Word](/words/ru/net/programming-with-charts/hide-chart-axis/)
+- [Показать/скрыть содержимое закладки в документе Word](/words/ru/net/programming-with-bookmarks/show-hide-bookmarked-content/)
+- [Вставить встроенное изображение в документ Word с помощью Aspose.Words](/words/ru/net/add-content-using-document-builder/insert-inline-image/)

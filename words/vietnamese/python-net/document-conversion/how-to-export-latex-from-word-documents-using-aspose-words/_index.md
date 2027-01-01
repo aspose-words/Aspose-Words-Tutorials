@@ -218,6 +218,6 @@ Từ đây, bạn có thể khám phá:
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu DOCX dưới dạng TXT – Xuất Phương trình Word sang LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [Chuyển đổi docx sang txt – Xuất Phương trình Word dưới dạng LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [Cách Chuyển Đổi Phương Trình trong Word sang LaTeX – Lưu dưới dạng TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Lưu DOCX dưới dạng TXT – Xuất Phương trình Word sang LaTeX](/words/vi/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [Chuyển đổi docx sang txt – Xuất Phương trình Word dưới dạng LaTeX](/words/vi/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Cách Chuyển Đổi Phương Trình trong Word sang LaTeX – Lưu dưới dạng TXT](/words/vi/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

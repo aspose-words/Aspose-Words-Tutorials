@@ -303,6 +303,6 @@ Langkah selanjutnya yang dapat Anda jelajahi
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menguasai Opsi Memuat Markdown Aspose.Words di Python untuk Pemrosesan Dokumen yang Ditingkatkan](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Cara Mengelola Variabel Dokumen dengan Aspose.Words di Python: Panduan Lengkap](/words/english/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
-- [Membuka Potensi Otomasi Dokumen: Membuat File DOCX yang Aman dan Mematuhi Regulasi dengan Aspose.Words di Python](/words/english/python-net/security-protection/aspose-words-python-docx-security/)
+- [Menguasai Opsi Memuat Markdown Aspose.Words di Python untuk Pemrosesan Dokumen yang Ditingkatkan](/words/id/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Cara Mengelola Variabel Dokumen dengan Aspose.Words di Python: Panduan Lengkap](/words/id/python-net/document-properties-metadata/aspose-words-python-manage-document-variables/)
+- [Membuka Potensi Otomasi Dokumen: Membuat File DOCX yang Aman dan Mematuhi Regulasi dengan Aspose.Words di Python](/words/id/python-net/security-protection/aspose-words-python-docx-security/)

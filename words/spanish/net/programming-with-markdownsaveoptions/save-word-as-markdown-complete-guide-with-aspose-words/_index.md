@@ -288,5 +288,5 @@ A partir de aquí puedes experimentar con opciones adicionales—manejo de imág
 
 ## Tutoriales Relacionados
 
-- [Convertir Word a Markdown en C# – Guía Completa con Extracción de Imágenes](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-- [Convertir docx a markdown – Exportar Ecuaciones Matemáticas a LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Convertir Word a Markdown en C# – Guía Completa con Extracción de Imágenes](/words/es/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [Convertir docx a markdown – Exportar Ecuaciones Matemáticas a LaTeX con Aspose.Words](/words/es/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

@@ -192,6 +192,6 @@ Abra o arquivo resultante no Microsoft Word ou no LibreOffice Writer para verifi
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Processamento de Texto com Nota de Rodapé e Nota de Fim](/words/english/net/working-with-footnote-and-endnote/)
-- [Definir Posição da Nota de Rodapé e da Nota de Fim](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Como Exibir Informações da Versão do Aspose.Words em Java: Um Guia Abrangente](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Processamento de Texto com Nota de Rodapé e Nota de Fim](/words/pt/net/working-with-footnote-and-endnote/)
+- [Definir Posição da Nota de Rodapé e da Nota de Fim](/words/pt/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Como Exibir Informações da Versão do Aspose.Words em Java: Um Guia Abrangente](/words/pt/java/getting-started/aspose-words-java-version-info/)

@@ -174,4 +174,4 @@ Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a PDF-jeid mindenki
 
 ## Kapcsolódó útmutatók
 
-- [Word mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Word mentése PDF‑ként Aspose.Words‑szal – Teljes C# útmutató](/words/hu/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

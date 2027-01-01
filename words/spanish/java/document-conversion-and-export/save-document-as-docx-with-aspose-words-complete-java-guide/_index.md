@@ -253,6 +253,6 @@ Ejecuta el programa, abre el archivo generado y admira el resultado. 🎉
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear documento Word Java – Añadir forma de rectángulo con efecto de sombra](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Cómo cargar HTML y guardar como DOCX usando Aspose.Words para Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Cómo guardar documento como PDF con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Crear documento Word Java – Añadir forma de rectángulo con efecto de sombra](/words/es/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Cómo cargar HTML y guardar como DOCX usando Aspose.Words para Java](/words/es/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Cómo guardar documento como PDF con Aspose.Words para Java](/words/es/java/document-loading-and-saving/saving-documents-as-pdf/)

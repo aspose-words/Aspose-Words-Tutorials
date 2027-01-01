@@ -187,5 +187,5 @@ Silakan ubah data, indeks irisan, atau sudut rotasi untuk menyesuaikan kebutuhan
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menyisipkan diagram pai ke dalam dokumen Word menggunakan Java](/words/english/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
-- [Cara meledakkan irisan diagram pai di Java – tutorial chart Aspose.Words](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Cara menyisipkan diagram pai ke dalam dokumen Word menggunakan Java](/words/id/java/using-document-elements/how-to-insert-a-pie-chart-into-a-word-document-using-java/)
+- [Cara meledakkan irisan diagram pai di Java – tutorial chart Aspose.Words](/words/id/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)

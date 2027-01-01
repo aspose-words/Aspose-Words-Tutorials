@@ -204,5 +204,5 @@ Odtud můžete zkoumat související témata, jako je **aspose word to pdf** dá
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit Word jako PDF s Aspose.Words – Kompletní průvodce pro C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Uložit Word jako PDF s Aspose Words – Kompletní průvodce pro C#](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Uložit Word jako PDF s Aspose.Words – Kompletní průvodce pro C#](/words/cs/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Uložit Word jako PDF s Aspose Words – Kompletní průvodce pro C#](/words/cs/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

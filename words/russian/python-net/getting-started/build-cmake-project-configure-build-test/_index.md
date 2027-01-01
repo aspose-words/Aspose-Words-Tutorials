@@ -155,4 +155,4 @@ cmake -E chdir "$BUILD" ctest --verbose
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Display Aspose.Words Version in Python and .NET&#58; A Step-by-Step Guide](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
+- [How to Display Aspose.Words Version in Python and .NET&#58; A Step-by-Step Guide](/words/ru/python-net/document-properties-metadata/display-aspose-words-version-python-net/)

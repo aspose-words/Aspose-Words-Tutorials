@@ -205,6 +205,6 @@ Eksperymentuj z wartościami, łącz je z innymi opcjami formatowania i będzies
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić opcje w Aspose.Words for Java – kompletny przewodnik](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Jak ustawić LoadOptions w Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Zmiana odstępów i wcięć azjatyckich akapitów w dokumencie Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Jak ustawić opcje w Aspose.Words for Java – kompletny przewodnik](/words/pl/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Jak ustawić LoadOptions w Aspose.Words for Java](/words/pl/java/document-loading-and-saving/using-load-options/)
+- [Zmiana odstępów i wcięć azjatyckich akapitów w dokumencie Word](/words/pl/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

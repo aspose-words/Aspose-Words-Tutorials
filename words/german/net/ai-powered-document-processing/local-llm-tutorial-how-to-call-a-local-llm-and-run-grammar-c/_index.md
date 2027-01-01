@@ -251,6 +251,6 @@ Jede dieser Ideen baut auf den Kernkonzepten dieses **local llm tutorial** auf, 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Laden mit Kodierung in Word‑Dokument](/words/english/net/programming-with-loadoptions/load-with-encoding/)
-- [Laden verschlüsselter Word‑Dokumente](/words/english/net/programming-with-loadoptions/load-encrypted-document/)
-- [Beschädigtes DOCX wiederherstellen – Öffnen & Laden von Word‑Dokumenten](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Laden mit Kodierung in Word‑Dokument](/words/de/net/programming-with-loadoptions/load-with-encoding/)
+- [Laden verschlüsselter Word‑Dokumente](/words/de/net/programming-with-loadoptions/load-encrypted-document/)
+- [Beschädigtes DOCX wiederherstellen – Öffnen & Laden von Word‑Dokumenten](/words/de/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

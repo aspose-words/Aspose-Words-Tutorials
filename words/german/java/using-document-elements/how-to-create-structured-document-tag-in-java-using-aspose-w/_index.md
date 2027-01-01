@@ -206,6 +206,6 @@ Fühlen Sie sich frei, mit verschiedenen Tag‑Typen, Titeln und Dateipfaden zu 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Neues Word‑Dokument erstellen – Schritt‑für‑Schritt‑Anleitung zum Hinzufügen eines Structured Tag](/words/english/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
-- [Word‑Dokument mit einem plain text content control erstellen](/words/english/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
-- [Content control in Word‑Dokument mit Aspose.Words hinzufügen](/words/english/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)
+- [Neues Word‑Dokument erstellen – Schritt‑für‑Schritt‑Anleitung zum Hinzufügen eines Structured Tag](/words/de/java/document-manipulation/create-new-word-document-step-by-step-guide-to-adding-a-stru/)
+- [Word‑Dokument mit einem plain text content control erstellen](/words/de/java/document-manipulation/create-word-document-with-a-plain-text-content-control/)
+- [Content control in Word‑Dokument mit Aspose.Words hinzufügen](/words/de/java/document-manipulation/add-content-control-in-word-document-with-aspose-words/)

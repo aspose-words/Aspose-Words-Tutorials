@@ -244,6 +244,6 @@ Summary written to YOUR_DIRECTORY/summary_20230817_143200.txt
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [Java 文本摘要与翻译（使用 Aspose.Words 与 AI）](/words/english/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
-- [Python 中的 AI 摘要与翻译：Aspose.Words 与 OpenAI 指南](/words/english/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
-- [如何使用 Aspose.Words for Java 创建纯文本文件](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Java 文本摘要与翻译（使用 Aspose.Words 与 AI）](/words/zh/java/ai-machine-learning-integration/java-aspose-words-text-processing/)
+- [Python 中的 AI 摘要与翻译：Aspose.Words 与 OpenAI 指南](/words/zh/python-net/ai-content-transformation/ai-summarization-translation-aspose-openai-python/)
+- [如何使用 Aspose.Words for Java 创建纯文本文件](/words/zh/java/document-loading-and-saving/saving-documents-as-text-files/)

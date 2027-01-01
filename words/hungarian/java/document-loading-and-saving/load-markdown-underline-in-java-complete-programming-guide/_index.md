@@ -200,5 +200,5 @@ Ezután fedezze fel a kapcsolódó témákat, mint a **preserve markdown formatt
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Markdown betöltési beállítások elsajátítása az Aspose.Words for Java segítségével](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Markdown betöltési beállítások elsajátítása Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Markdown betöltési beállítások elsajátítása az Aspose.Words for Java segítségével](/words/hu/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Markdown betöltési beállítások elsajátítása Aspose Words Java](/words/hu/java/document-operations/master-markdown-load-options-aspose-words-java/)

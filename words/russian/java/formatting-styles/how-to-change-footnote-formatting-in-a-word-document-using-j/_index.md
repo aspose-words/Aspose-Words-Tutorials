@@ -192,6 +192,6 @@ footnoteSeparator.appendChild(customRun);
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Обработка слов с сносками и концевыми сносками](/words/english/net/working-with-footnote-and-endnote/)
-- [Установить позицию сноски и концевой сноски](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Как отобразить информацию о версии Aspose.Words в Java: Полное руководство](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Обработка слов с сносками и концевыми сносками](/words/ru/net/working-with-footnote-and-endnote/)
+- [Установить позицию сноски и концевой сноски](/words/ru/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Как отобразить информацию о версии Aspose.Words в Java: Полное руководство](/words/ru/java/getting-started/aspose-words-java-version-info/)

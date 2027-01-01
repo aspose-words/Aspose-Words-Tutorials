@@ -228,4 +228,4 @@ Van egy saját megoldásod? Oszd meg a hozzászólásokban, és jó kódolást!
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word képek mentése – Word konvertálása Markdown-re Aspose-szal](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [Word képek mentése – Word konvertálása Markdown-re Aspose-szal](/words/hu/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

@@ -181,6 +181,6 @@ Selamat membuat diagram!
 
 Tutorial berikut mencakup topik terkait yang erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat diagram donat dalam dokumen Word dengan Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Simpan dokumen Word setelah mengedit diagram donat di Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Sisipkan Diagram Pai di Java – Ekspansi, Rotasi & Sorot Irisan](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Cara membuat diagram donat dalam dokumen Word dengan Java](/words/id/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Simpan dokumen Word setelah mengedit diagram donat di Java](/words/id/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Sisipkan Diagram Pai di Java – Ekspansi, Rotasi & Sorot Irisan](/words/id/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

@@ -248,6 +248,6 @@ Aspose.Words は `ShapeType.Line`、`ShapeType.Arrow`、`ShapeType.Picture` な�
 
 以下のチュートリアルは、本ガイドで扱ったテクニックを踏まえてさらに深く学べる内容です。各リソースには完全なコード例とステップバイステップの解説が含まれています。
 
-- [C# で Aspose.Words DocumentBuilder を使用してシェイプを挿入し、複数シェイプをグループ化する方法](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Aspose.Words for .NET を使用した Word 文書へのグループシェイプ作成](/words/english/net/working-with-shapes/add-group-shape/)
-- [Aspose.Words for .NET の DocumentBuilder を使用したコンテンツ挿入](/words/english/net/add-content-using-document-builder/)
+- [C# で Aspose.Words DocumentBuilder を使用してシェイプを挿入し、複数シェイプをグループ化する方法](/words/ja/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Aspose.Words for .NET を使用した Word 文書へのグループシェイプ作成](/words/ja/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET の DocumentBuilder を使用したコンテンツ挿入](/words/ja/net/add-content-using-document-builder/)

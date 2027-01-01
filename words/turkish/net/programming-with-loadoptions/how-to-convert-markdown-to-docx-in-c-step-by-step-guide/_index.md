@@ -208,6 +208,6 @@ Kodla denemeler yapmaktan, projenizin mimarisine uyarlamaktan ve sonuçlarınız
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Belgeyi DOCX Olarak Kaydet – Markdown'ı Java ile Word'e Dönüştür](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Aspose.Words for Java kullanarak docx'i markdown'a nasıl dönüştürürsünüz](/words/english/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
-- [Word'ü PDF olarak kaydetme ve DOCX'i Markdown'a dönüştürme](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Belgeyi DOCX Olarak Kaydet – Markdown'ı Java ile Word'e Dönüştür](/words/tr/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Aspose.Words for Java kullanarak docx'i markdown'a nasıl dönüştürürsünüz](/words/tr/java/document-converting/how-to-convert-docx-to-markdown-using-aspose-words-for-java/)
+- [Word'ü PDF olarak kaydetme ve DOCX'i Markdown'a dönüştürme](/words/tr/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)

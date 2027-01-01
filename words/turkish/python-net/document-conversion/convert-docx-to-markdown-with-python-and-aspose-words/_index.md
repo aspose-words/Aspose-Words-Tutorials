@@ -251,6 +251,6 @@ Kodlamaktan keyif alın ve Word dosyalarınızı temiz, paylaşım‑hazır mark
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Docx'i markdown olarak kaydet – Word'ü Markdown'a Dönüştürme Tam Kılavuzu](/words/english/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
-- [Word'ü PDF olarak kaydetme ve DOCX'i Markdown'a dönüştürme](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
-- [Word'ü LaTeX denklemleriyle Markdown olarak kaydetme – Aspose.Words for Python kullanarak](/words/english/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)
+- [Docx'i markdown olarak kaydet – Word'ü Markdown'a Dönüştürme Tam Kılavuzu](/words/tr/python-net/document-conversion/save-docx-as-markdown-complete-guide-to-convert-word-to-mark/)
+- [Word'ü PDF olarak kaydetme ve DOCX'i Markdown'a dönüştürme](/words/tr/python-net/document-conversion/how-to-save-word-as-pdf-and-convert-docx-to-markdown/)
+- [Word'ü LaTeX denklemleriyle Markdown olarak kaydetme – Aspose.Words for Python kullanarak](/words/tr/python-net/document-conversion/how-to-save-word-as-markdown-with-latex-equations-using-aspo/)

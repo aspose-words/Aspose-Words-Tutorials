@@ -212,6 +212,6 @@ Sie besitzen nun ein komplettes, produktionsreifes Skript, das **save word as pd
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [PDF aus Word erstellen – Vollständiger Python‑Leitfaden mit Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Word‑zu‑PDF‑Tutorial: DOCX in PDF konvertieren mit Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Word als PDF speichern mit Aspose.Words – Schritt‑für‑Schritt‑Java‑Leitfaden](/words/english/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)
+- [PDF aus Word erstellen – Vollständiger Python‑Leitfaden mit Aspose.Words](/words/de/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Word‑zu‑PDF‑Tutorial: DOCX in PDF konvertieren mit Aspose.Words](/words/de/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Word als PDF speichern mit Aspose.Words – Schritt‑für‑Schritt‑Java‑Leitfaden](/words/de/java/document-conversion-and-export/save-word-as-pdf-with-aspose-words-step-by-step-java-guide/)

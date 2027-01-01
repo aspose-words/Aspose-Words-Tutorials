@@ -215,5 +215,5 @@ Od tego momentu możesz eksplorować:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć pusty dokument Word i grupować kształty w Javie](/words/english/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
-- [Jak grupować kształty w Wordzie przy użyciu Javy – kompletny przewodnik](/words/english/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)
+- [Jak utworzyć pusty dokument Word i grupować kształty w Javie](/words/pl/java/images-shapes/how-to-create-a-blank-word-document-and-group-shapes-in-java/)
+- [Jak grupować kształty w Wordzie przy użyciu Javy – kompletny przewodnik](/words/pl/java/images-shapes/how-to-group-shapes-in-word-with-java-complete-guide/)

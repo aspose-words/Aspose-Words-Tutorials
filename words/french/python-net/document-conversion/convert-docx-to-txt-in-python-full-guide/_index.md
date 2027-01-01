@@ -198,5 +198,5 @@ Bon codage, et n’hésitez pas à adapter le script pour l’intégrer à votre
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir docx en txt – Guide complet pour enregistrer Word en texte brut](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
-- [Enregistrer docx en txt – Exporter les mathématiques Word en LaTeX avec C#](/words/english/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)
+- [Convertir docx en txt – Guide complet pour enregistrer Word en texte brut](/words/fr/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Enregistrer docx en txt – Exporter les mathématiques Word en LaTeX avec C#](/words/fr/net/programming-with-officemath/save-docx-as-txt-export-word-math-to-latex-with-c/)

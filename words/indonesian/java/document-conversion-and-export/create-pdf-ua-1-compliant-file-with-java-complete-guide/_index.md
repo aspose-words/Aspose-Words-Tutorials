@@ -227,6 +227,6 @@ Kami menunjukkan cara **membuat file yang mematuhi PDF/UA‑1** di Java dengan A
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat PDF yang Dapat Diakses dari Word – Konversi ke PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
+- [Buat PDF yang Dapat Diakses dari Word – Konversi ke PDF/UA](/words/id/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Buat PDF yang Dapat Diakses dari DOCX – Panduan Lengkap](/words/id/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Cara Mengonversi Word ke PDF Menggunakan Aspose.Words for Java](/words/id/java/document-converting/using-document-converting/)

@@ -217,6 +217,6 @@ Thử nghiệm các biến thể này để xây dựng một engine tạo tài 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tài liệu Word - Tìm và Thay thế Văn bản](/words/english/net/find-and-replace-text/)
-- [Tạo Tài liệu Word](/words/english/java/word-processing/generate-word-document/)
-- [Khôi phục DOCX bị hỏng – Mở & Tải Tài liệu Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Tài liệu Word - Tìm và Thay thế Văn bản](/words/vi/net/find-and-replace-text/)
+- [Tạo Tài liệu Word](/words/vi/java/word-processing/generate-word-document/)
+- [Khôi phục DOCX bị hỏng – Mở & Tải Tài liệu Word](/words/vi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

@@ -233,6 +233,6 @@ Experimentera med olika taggtyper och platshållarmeddelanden för att matcha di
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Word-dokument med Aspose.Words för .NET](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Skapa ett Word-dokument med tabell med Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Skapa Word-dokument med sidhuvud och sidfot med Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Skapa Word-dokument med Aspose.Words för .NET](/words/sv/net/add-content-using-document-builder/insert-paragraph/)
+- [Skapa ett Word-dokument med tabell med Aspose.Words](/words/sv/net/add-content-using-document-builder/build-table/)
+- [Skapa Word-dokument med sidhuvud och sidfot med Aspose.Words](/words/sv/net/header-footer-formatting/create-header-footer/)

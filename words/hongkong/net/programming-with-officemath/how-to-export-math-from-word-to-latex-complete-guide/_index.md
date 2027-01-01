@@ -227,4 +227,4 @@ System.IO.File.WriteAllText(
 
 以下教學涵蓋與本指南密切相關的主題，建立在所示技巧之上。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [將文件儲存為 Txt – 在 C# 中將 Word 數學公式匯出為 LaTeX](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [將文件儲存為 Txt – 在 C# 中將 Word 數學公式匯出為 LaTeX](/words/zh-hant/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)

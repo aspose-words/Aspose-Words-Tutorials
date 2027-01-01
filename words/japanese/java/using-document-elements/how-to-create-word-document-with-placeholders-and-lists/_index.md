@@ -221,6 +221,6 @@ namespace WordSdtDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/english/net/add-content-using-document-builder/insert-paragraph/)
-- [Aspose.Words を使用した ヘッダーとフッター付き Word ドキュメントの作成](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Aspose.Words for .NET を使用した Word ドキュメントのスタイル付きテーブル作成](/words/english/net/working-with-table-styles-and-formatting/create-table-style/)
+- [Aspose.Words for .NET を使用した Word ドキュメントの作成](/words/ja/net/add-content-using-document-builder/insert-paragraph/)
+- [Aspose.Words を使用した ヘッダーとフッター付き Word ドキュメントの作成](/words/ja/net/header-footer-formatting/create-header-footer/)
+- [Aspose.Words for .NET を使用した Word ドキュメントのスタイル付きテーブル作成](/words/ja/net/working-with-table-styles-and-formatting/create-table-style/)

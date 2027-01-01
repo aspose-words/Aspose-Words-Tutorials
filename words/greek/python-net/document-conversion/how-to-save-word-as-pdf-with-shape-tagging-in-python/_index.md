@@ -207,6 +207,6 @@ if __name__ == "__main__":
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση Word ως PDF – Μετατροπή Σχημάτων σε Inline με Aspose.Words](/words/english/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
-- [Πώς να αποθηκεύσετε το Word ως PDF με Aspose.Words for Python](/words/english/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
-- [Πώς να μετατρέψετε DOCX σε PDF σε Python χρησιμοποιώντας Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)
+- [Αποθήκευση Word ως PDF – Μετατροπή Σχημάτων σε Inline με Aspose.Words](/words/el/python-net/document-conversion/save-word-as-pdf-convert-shapes-to-inline-with-aspose-words/)
+- [Πώς να αποθηκεύσετε το Word ως PDF με Aspose.Words for Python](/words/el/python-net/document-conversion/how-to-save-word-as-pdf-with-aspose-words-for-python/)
+- [Πώς να μετατρέψετε DOCX σε PDF σε Python χρησιμοποιώντας Aspose.Words](/words/el/python-net/document-conversion/how-to-convert-docx-to-pdf-in-python-using-aspose-words/)

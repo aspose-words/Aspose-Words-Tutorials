@@ -210,6 +210,6 @@ Silakan bereksperimen, pecahkan masalah, lalu bangun kembali—karena itulah car
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Build Table](/words/hindi/net/add-content-using-documentbuilder/build-table/)
-- [Build Table With Style](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-style/)
-- [Build Table With Borders](/words/hindi/net/programming-with-table-styles-and-formatting/build-table-with-borders/)
+- [Build Table](/words/id/net/add-content-using-documentbuilder/build-table/)
+- [Build Table With Style](/words/id/net/programming-with-table-styles-and-formatting/build-table-with-style/)
+- [Build Table With Borders](/words/id/net/programming-with-table-styles-and-formatting/build-table-with-borders/)

@@ -273,6 +273,6 @@ Bonne programmation, et profitez de la création de solutions de traitement Word
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer un document Word avec SDT en utilisant Aspose.Words en C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Insérer une date d’en-tête dynamique dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Ajouter un filigrane texte dans un document Word en utilisant Aspose.Words pour .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Comment enregistrer un document Word avec SDT en utilisant Aspose.Words en C#](/words/fr/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Insérer une date d’en-tête dynamique dans un document Word en utilisant Aspose.Words pour .NET](/words/fr/net/working-with-headers-and-footers/insert-header-date/)
+- [Ajouter un filigrane texte dans un document Word en utilisant Aspose.Words pour .NET](/words/fr/net/working-with-watermark/add-text-watermark/)

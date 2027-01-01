@@ -255,6 +255,6 @@ Máte otázky ohledně konkrétního okrajového případu, například převodu
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převést soubor Word na PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/english/java/document-converting/using-document-converting/)
-- [Vytvořit přístupné PDF z Wordu – Kompletní průvodce](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Převést soubor Word na PDF](/words/cs/net/basic-conversions/docx-to-pdf/)
+- [Jak převést Word na PDF pomocí Aspose.Words pro Java](/words/cs/java/document-converting/using-document-converting/)
+- [Vytvořit přístupné PDF z Wordu – Kompletní průvodce](/words/cs/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

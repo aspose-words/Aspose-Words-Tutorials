@@ -180,6 +180,6 @@ Genom att behärska **how to load markdown** och **convert markdown to word** ka
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man läser och laddar en Markdown‑fil i Java med Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Hur man konverterar markdown till docx med Java och Aspose.Words](/words/english/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
-- [Hur man sparar Markdown som DOCX med Aspose.Words för Java](/words/english/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)
+- [Hur man läser och laddar en Markdown‑fil i Java med Aspose.Words](/words/sv/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Hur man konverterar markdown till docx med Java och Aspose.Words](/words/sv/java/document-converting/how-to-convert-markdown-to-docx-with-java-and-aspose-words/)
+- [Hur man sparar Markdown som DOCX med Aspose.Words för Java](/words/sv/java/document-conversion-and-export/how-to-save-markdown-as-docx-using-aspose-words-for-java/)

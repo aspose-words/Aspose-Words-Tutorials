@@ -229,5 +229,5 @@ python convert_to_accessible_pdf.py
 
 ## Τι Θα Μάθετε Στη Σύντομη Μελλοντική
 
-- [Δημιουργία Προσβάσιμου PDF από Word – Μετατροπή σε PDF/UA](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
-- [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης Οδηγός C#](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Δημιουργία Προσβάσιμου PDF από Word – Μετατροπή σε PDF/UA](/words/el/java/document-conversion-and-export/create-accessible-pdf-from-word-convert-to-pdf-ua/)
+- [Αποθήκευση Word ως PDF με Aspose.Words – Πλήρης Οδηγός C#](/words/el/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

@@ -248,6 +248,6 @@ Nyugodtan kísérletezz különböző betöltési beállításokkal, például `
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Sérült DOCX helyreállítása és Word konvertálása Markdownra](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Az Aspose.Words Markdown betöltési beállítások elsajátítása Pythonban a fejlett dokumentumfeldolgozáshoz](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Sérült DOCX helyreállítása – Word dokumentum megnyitása és betöltése](/words/hu/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Sérült DOCX helyreállítása és Word konvertálása Markdownra](/words/hu/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Az Aspose.Words Markdown betöltési beállítások elsajátítása Pythonban a fejlett dokumentumfeldolgozáshoz](/words/hu/python-net/document-operations/aspose-words-markdown-load-options-python/)

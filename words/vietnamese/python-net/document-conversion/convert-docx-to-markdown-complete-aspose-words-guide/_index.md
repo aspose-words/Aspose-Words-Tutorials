@@ -219,6 +219,6 @@ Sẵn sàng tiến xa hơn? Hãy thử chuyển đổi bảng, giữ footnote, h
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích từng bước giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [save docx as markdown – Hướng dẫn đầy đủ C# với trích xuất ảnh](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Convert Word to Markdown trong C# – Hướng dẫn đầy đủ với trích xuất ảnh](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-- [Save Word Images – Chuyển Word sang Markdown với Aspose](/words/english/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)
+- [save docx as markdown – Hướng dẫn đầy đủ C# với trích xuất ảnh](/words/vi/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Convert Word to Markdown trong C# – Hướng dẫn đầy đủ với trích xuất ảnh](/words/vi/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [Save Word Images – Chuyển Word sang Markdown với Aspose](/words/vi/net/programming-with-markdownsaveoptions/save-word-images-convert-word-to-markdown-with-aspose/)

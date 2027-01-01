@@ -267,6 +267,6 @@ Hãy thử trong dự án của bạn, điều chỉnh các tùy chọn cho phù
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo PDF có thể truy cập – Hướng dẫn từng bước cho tuân thủ PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Tạo PDF có thể truy cập từ Word – Hướng dẫn đầy đủ](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
-- [Lưu Word dưới dạng PDF với Aspose.Words – Hướng dẫn C# đầy đủ](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Tạo PDF có thể truy cập – Hướng dẫn từng bước cho tuân thủ PDF/UA](/words/vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Tạo PDF có thể truy cập từ Word – Hướng dẫn đầy đủ](/words/vi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Lưu Word dưới dạng PDF với Aspose.Words – Hướng dẫn C# đầy đủ](/words/vi/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)

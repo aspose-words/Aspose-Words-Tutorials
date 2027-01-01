@@ -203,5 +203,5 @@ A partir daqui, você pode explorar tópicos adicionais como **convert markdown 
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Dominar as Opções de Carregamento Markdown do Aspose.Words em Python para Processamento de Documentos Aprimorado](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Como Exportar LaTeX do Word: Converter DOCX para Markdown e Salvar como PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Dominar as Opções de Carregamento Markdown do Aspose.Words em Python para Processamento de Documentos Aprimorado](/words/pt/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Como Exportar LaTeX do Word: Converter DOCX para Markdown e Salvar como PDF](/words/pt/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

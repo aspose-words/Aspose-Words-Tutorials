@@ -259,4 +259,4 @@ Heb je een lastig font‑substitutie‑scenario waar je mee worstelt? Laat een r
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe lettertypen detecteren in Aspose.Words – Waarschuwingen & instellingen afhandelen](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Hoe lettertypen detecteren in Aspose.Words – Waarschuwingen & instellingen afhandelen](/words/nl/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

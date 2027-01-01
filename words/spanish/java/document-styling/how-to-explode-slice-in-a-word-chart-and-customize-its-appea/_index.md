@@ -214,6 +214,6 @@ Ahora sabes **cómo explotar una porción** en un gráfico de Word, cómo **modi
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Hide Chart Axis In A Word Document](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Insert Bubble Chart In Word Document](/words/english/net/programming-with-charts/insert-bubble-chart/)
+- [How to create column chart using Aspose.Words for Java](/words/es/java/document-conversion-and-export/using-charts/)
+- [Hide Chart Axis In A Word Document](/words/es/net/programming-with-charts/hide-chart-axis/)
+- [Insert Bubble Chart In Word Document](/words/es/net/programming-with-charts/insert-bubble-chart/)

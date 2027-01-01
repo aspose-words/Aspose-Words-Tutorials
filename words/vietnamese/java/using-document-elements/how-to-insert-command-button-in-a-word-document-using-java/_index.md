@@ -212,6 +212,6 @@ Bây giờ bạn đã biết cách **chèn nút lệnh** vào tài liệu Word b
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với hướng dẫn từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Chèn trường biểu mẫu Combo Box trong tài liệu Word](/words/english/net/working-with-form-fields/insert-form-fields/)
-- [Chèn trường biểu mẫu Check Box trong tài liệu Word](/words/english/net/add-content-using-documentbuilder/insert-check-box-form-field/)
+- [Cách tạo trường biểu mẫu và thêm nội dung bằng DocumentBuilder trong Aspose.Words for Java](/words/vi/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Chèn trường biểu mẫu Combo Box trong tài liệu Word](/words/vi/net/working-with-form-fields/insert-form-fields/)
+- [Chèn trường biểu mẫu Check Box trong tài liệu Word](/words/vi/net/add-content-using-documentbuilder/insert-check-box-form-field/)

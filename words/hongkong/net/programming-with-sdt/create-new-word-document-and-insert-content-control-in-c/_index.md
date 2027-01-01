@@ -218,6 +218,6 @@ Document saved to C:\YourProject\bin\Debug\net6.0\output.docx
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技術之上。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [建立新 Word 文件](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [在 Word 文件中插入文字輸入表單欄位](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [使用 Aspose.Words for .NET 建立 Word 文件](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [建立新 Word 文件](/words/zh-hant/net/add-content-using-documentbuilder/create-new-document/)
+- [在 Word 文件中插入文字輸入表單欄位](/words/zh-hant/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [使用 Aspose.Words for .NET 建立 Word 文件](/words/zh-hant/net/add-content-using-documentbuilder/insert-paragraph/)

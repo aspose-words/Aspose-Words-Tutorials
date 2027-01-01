@@ -221,6 +221,6 @@ Ready to go further? Explore these related topics:
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Добавить контент с помощью Document Builder в Aspose.Words для .NET](/words/english/net/add-content-using-document-builder/)
-- [Вставить встроенное изображение в документ Word с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/insert-inline-image/)
-- [Создать документ Word с таблицей с помощью Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Добавить контент с помощью Document Builder в Aspose.Words для .NET](/words/ru/net/add-content-using-document-builder/)
+- [Вставить встроенное изображение в документ Word с помощью Aspose.Words](/words/ru/net/add-content-using-document-builder/insert-inline-image/)
+- [Создать документ Word с таблицей с помощью Aspose.Words](/words/ru/net/add-content-using-document-builder/build-table/)

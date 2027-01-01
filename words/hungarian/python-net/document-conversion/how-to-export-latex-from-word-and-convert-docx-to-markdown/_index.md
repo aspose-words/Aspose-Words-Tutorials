@@ -198,4 +198,4 @@ A **how to export latex** elsajátításával egy gyors, megbízható módot nyi
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan exportáljunk LaTeX-et Wordből – Word konvertálása TXT‑be](/words/english/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)
+- [Hogyan exportáljunk LaTeX-et Wordből – Word konvertálása TXT‑be](/words/hu/net/programming-with-txtsaveoptions/how-to-export-latex-from-word-convert-word-to-txt/)

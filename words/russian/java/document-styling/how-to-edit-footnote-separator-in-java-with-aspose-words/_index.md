@@ -252,6 +252,6 @@ public class EditFootnoteSeparator {
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Вставка разделителя стилей документа в Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Получение разделителя стиля абзаца в документе Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [Как загрузить документы Word с Aspose.Words Java: Полное руководство](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Вставка разделителя стилей документа в Word](/words/ru/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Получение разделителя стиля абзаца в документе Word](/words/ru/net/document-formatting/get-paragraph-style-separator/)
+- [Как загрузить документы Word с Aspose.Words Java: Полное руководство](/words/ru/java/document-operations/aspose-words-java-master-word-processing/)

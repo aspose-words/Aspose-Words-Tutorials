@@ -261,5 +261,5 @@ Teraz możesz pewnie **convert docx to markdown**, wybrać odpowiednią strategi
 
 ## Co powinieneś się nauczyć dalej?
 
-- [Jak zapisać Markdown z Word – Kompletny przewodnik w Pythonie](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
-- [Konwersja docx do markdown – Eksport równań matematycznych do LaTeX z Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Jak zapisać Markdown z Word – Kompletny przewodnik w Pythonie](/words/pl/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [Konwersja docx do markdown – Eksport równań matematycznych do LaTeX z Aspose.Words](/words/pl/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

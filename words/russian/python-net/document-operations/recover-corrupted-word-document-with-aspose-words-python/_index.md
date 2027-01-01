@@ -208,6 +208,6 @@ if __name__ == "__main__":
 
 ## Что стоит изучить дальше?
 
-- [Восстановление повреждённого DOCX – открытие и загрузка Word документа](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Как реализовать комментарии и ответы в документах Word с помощью Aspose.Words for Python](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Восстановление повреждённого DOCX – открытие и загрузка Word документа](/words/ru/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Восстановление повреждённого DOCX и конвертация Word в Markdown](/words/ru/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Как реализовать комментарии и ответы в документах Word с помощью Aspose.Words for Python](/words/ru/python-net/annotations-comments/aspose-words-python-comments-replies/)

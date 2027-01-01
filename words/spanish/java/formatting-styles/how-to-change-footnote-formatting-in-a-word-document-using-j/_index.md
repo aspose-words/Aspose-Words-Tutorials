@@ -193,6 +193,6 @@ Abre el archivo resultante en Microsoft Word o LibreOffice Writer para verificar
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Procesamiento de palabras con notas al pie y notas finales](/words/english/net/working-with-footnote-and-endnote/)
-- [Establecer la posición de la nota al pie y la nota final](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Cómo mostrar la información de versión de Aspose.Words en Java: Guía completa](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [Procesamiento de palabras con notas al pie y notas finales](/words/es/net/working-with-footnote-and-endnote/)
+- [Establecer la posición de la nota al pie y la nota final](/words/es/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Cómo mostrar la información de versión de Aspose.Words en Java: Guía completa](/words/es/java/getting-started/aspose-words-java-version-info/)

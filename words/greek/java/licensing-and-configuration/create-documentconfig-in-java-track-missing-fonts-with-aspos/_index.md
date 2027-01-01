@@ -222,6 +222,6 @@ public class FontSubstitutionDiagnostics {
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Χρήση Γραμματοσειρών στο Aspose.Words for Java](/words/english/java/using-document-elements/using-fonts/)
-- [Προσαρμογή Χρωμάτων Θέματος & Γραμματοσειρών στο Aspose.Words Java: Ένας Πλήρης Οδηγός](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Πώς να Δημιουργήσετε PDF Έγγραφα με Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [Χρήση Γραμματοσειρών στο Aspose.Words for Java](/words/el/java/using-document-elements/using-fonts/)
+- [Προσαρμογή Χρωμάτων Θέματος & Γραμματοσειρών στο Aspose.Words Java: Ένας Πλήρης Οδηγός](/words/el/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Πώς να Δημιουργήσετε PDF Έγγραφα με Aspose.Words for Java | Document Processing API](/words/el/java/)

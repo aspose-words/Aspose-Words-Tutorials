@@ -199,6 +199,6 @@ namespace ActiveXControlWordDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ενσωμάτωση αντικειμένων OLE και ελέγχων ActiveX σε έγγραφα Word](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Προσθήκη πεδίου φόρμας Combo Box σε έγγραφο Word με Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Προσθήκη πεδίου φόρμας Check Box σε έγγραφο Word με Aspose.Words for .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Ενσωμάτωση αντικειμένων OLE και ελέγχων ActiveX σε έγγραφα Word](/words/el/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Προσθήκη πεδίου φόρμας Combo Box σε έγγραφο Word με Aspose.Words for .NET](/words/el/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Προσθήκη πεδίου φόρμας Check Box σε έγγραφο Word με Aspose.Words for .NET](/words/el/net/add-content-using-documentbuilder/insert-check-box/)

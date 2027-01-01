@@ -209,6 +209,6 @@ Redo att integrera detta i din dokument‑processpipeline? Prova att byta ut utd
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sparar docx som markdown med LaTeX med Aspose.Words](/words/english/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
-- [Hur man exporterar LaTeX från Word – Konvertera DOCX till Markdown](/words/english/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
-- [Hur man sparar PDF och konverterar DOCX till Markdown](/words/english/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)
+- [Hur man sparar docx som markdown med LaTeX med Aspose.Words](/words/sv/python-net/document-conversion/how-to-save-docx-as-markdown-with-latex-using-aspose-words/)
+- [Hur man exporterar LaTeX från Word – Konvertera DOCX till Markdown](/words/sv/python-net/document-conversion/how-to-export-latex-from-word-convert-docx-to-markdown/)
+- [Hur man sparar PDF och konverterar DOCX till Markdown](/words/sv/python-net/document-conversion/how-to-save-pdf-and-convert-docx-to-markdown/)

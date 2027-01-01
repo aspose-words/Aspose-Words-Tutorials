@@ -263,6 +263,6 @@ Desde aquí podrías explorar más—añadir front‑matter para generadores de 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo exportar Markdown con Aspose.Words para Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [Incrustar imágenes markdown – Guía completa para convertir documentos Word](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- [Cómo exportar Markdown con Aspose.Words para Java](/words/es/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Convertir docx a markdown – Exportar ecuaciones matemáticas a LaTeX con Aspose.Words](/words/es/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Incrustar imágenes markdown – Guía completa para convertir documentos Word](/words/es/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)

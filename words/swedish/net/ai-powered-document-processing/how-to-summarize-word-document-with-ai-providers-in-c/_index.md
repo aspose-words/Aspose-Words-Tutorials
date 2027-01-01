@@ -230,4 +230,4 @@ Lycka till med kodandet, och njut av kraften i AI‑driven dokument‑sammanfatt
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa tomt Word-dokument med Aspose.Words – Steg‑för‑steg guide](/words/english/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)
+- [Skapa tomt Word-dokument med Aspose.Words – Steg‑för‑steg guide](/words/sv/net/programming-with-shapes/create-blank-word-document-with-aspose-words-step-by-step-gu/)

@@ -263,6 +263,6 @@ Most már tudod, hogyan kell **how to load docx** fájlokat betölteni, végreha
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan fordítsuk le a docx-et franciára AI‑val C#‑ban](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
-- [Hogyan töltsük be a DOCX-et C#‑ban – Teljes útmutató](/words/english/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
+- [Hogyan fordítsuk le a docx-et franciára AI‑val C#‑ban](/words/hu/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Hogyan töltsük be a DOCX-et C#‑ban – Teljes útmutató](/words/hu/net/working-with-fonts/how-to-load-docx-in-c-complete-guide/)
 - [Hogyan írjuk át a dokumentumot C#‑ban – Betöltés, kinyerés és DOCX szerkesztése](/words/english/net/add-content-using-document-builder/how-to-rewrite-document-in-c-load-extract-and-edit-docx/)

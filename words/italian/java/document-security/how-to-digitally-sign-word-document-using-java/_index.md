@@ -263,6 +263,6 @@ Sentiti libero di sperimentare con diversi tipi di certificato, politiche di fir
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Rileva firma digitale su documento Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Accedi e verifica la firma in documento Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Firma la linea di firma esistente in documento Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Rileva firma digitale su documento Word](/words/it/net/programming-with-fileformat/detect-document-signatures/)
+- [Accedi e verifica la firma in documento Word](/words/it/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Firma la linea di firma esistente in documento Word](/words/it/net/programming-with-digital-signatures/signing-existing-signature-line/)

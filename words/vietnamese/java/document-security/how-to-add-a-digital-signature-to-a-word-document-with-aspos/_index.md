@@ -197,6 +197,6 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **timestamped sign
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xác minh chữ ký số với Aspose.Words cho Java](/words/english/java/document-operations/aspose-words-java-handling-exceptions-formats/)
-- [Quản lý chữ ký số Aspose Words Java](/words/german/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Quản lý chữ ký số Aspose Words Java](/words/french/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Xác minh chữ ký số với Aspose.Words cho Java](/words/vi/java/document-operations/aspose-words-java-handling-exceptions-formats/)
+- [Quản lý chữ ký số Aspose Words Java](/words/vi/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Quản lý chữ ký số Aspose Words Java](/words/vi/java/security-protection/aspose-words-java-digital-signature-management/)

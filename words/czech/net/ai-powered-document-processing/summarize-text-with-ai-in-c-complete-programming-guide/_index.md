@@ -289,6 +289,6 @@ Pokud přepnete `options.Model` na `SummarizationModel.Google`, uvidíte podobn�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Word Dokument – Najít a nahradit text](/words/english/net/find-and-replace-text/)
-- [Rozsahy – Získat text ve Word dokumentu](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [Kopírovat text ze záložky ve Word dokumentu](/words/english/net/programming-with-bookmarks/copy-bookmarked-text/)
+- [Word Dokument – Najít a nahradit text](/words/cs/net/find-and-replace-text/)
+- [Rozsahy – Získat text ve Word dokumentu](/words/cs/net/programming-with-ranges/ranges-get-text/)
+- [Kopírovat text ze záložky ve Word dokumentu](/words/cs/net/programming-with-bookmarks/copy-bookmarked-text/)

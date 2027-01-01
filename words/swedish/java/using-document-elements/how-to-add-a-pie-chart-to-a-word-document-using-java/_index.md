@@ -311,5 +311,5 @@ Var gärna experimentera med olika diagramtyper, datakällor och stilalternativ.
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man exploderar en pajskiva i Java – Aspose.Words diagramhandledning](/words/english/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
-- [Skapa cirkeldiagram med Aspose.Words Java – Full steg‑för‑steg‑guide](/words/english/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)
+- [Hur man exploderar en pajskiva i Java – Aspose.Words diagramhandledning](/words/sv/java/using-document-elements/how-to-explode-pie-slice-in-java-aspose-words-chart-tutorial/)
+- [Skapa cirkeldiagram med Aspose.Words Java – Full steg‑för‑steg‑guide](/words/sv/java/using-document-elements/create-pie-chart-with-aspose-words-java-full-step-by-step-gu/)

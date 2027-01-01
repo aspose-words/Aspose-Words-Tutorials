@@ -240,6 +240,6 @@ Hãy tự do thử nghiệm các loại điều khiển khác, kết hợp nhi�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chèn trường biểu mẫu nhập văn bản trong tài liệu Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Tạo tài liệu Word với bảng bằng Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Tạo tài liệu Word với Header và Footer bằng Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
+- [Chèn trường biểu mẫu nhập văn bản trong tài liệu Word](/words/vi/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Tạo tài liệu Word với bảng bằng Aspose.Words](/words/vi/net/add-content-using-document-builder/build-table/)
+- [Tạo tài liệu Word với Header và Footer bằng Aspose.Words](/words/vi/net/header-footer-formatting/create-header-footer/)

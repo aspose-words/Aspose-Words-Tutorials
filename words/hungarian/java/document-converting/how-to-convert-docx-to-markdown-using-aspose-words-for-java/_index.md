@@ -209,6 +209,6 @@ Próbálja ki a példát, finomítsa a beállításokat a saját munkafolyamatá
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Docx konvertálása markdown formátumba – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [DOCX konvertálása Markdown-be matematikai exporttal – Teljes Java útmutató](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
-- [Word konvertálása Markdown-be az Aspose.Words for Java használatával](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [Docx konvertálása markdown formátumba – Matematikai egyenletek exportálása LaTeX-be az Aspose.Words segítségével](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [DOCX konvertálása Markdown-be matematikai exporttal – Teljes Java útmutató](/words/hu/java/document-conversion-and-export/convert-docx-to-markdown-with-math-export-full-java-guide/)
+- [Word konvertálása Markdown-be az Aspose.Words for Java használatával](/words/hu/java/document-loading-and-saving/saving-documents-as-markdown/)

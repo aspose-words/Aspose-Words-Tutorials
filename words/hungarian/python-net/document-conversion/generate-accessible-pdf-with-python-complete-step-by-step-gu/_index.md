@@ -270,6 +270,6 @@ Boldog kódolást, és élvezze a mindenki számára olvasható PDF-ek építés
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [PDF könyvjelzők optimalizálása Aspose.Words for Python használatával](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [Haladó PDF manipuláció Aspose.Words for Python‑nal: átfogó útmutató](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose Words Python PDF manipuláció](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [PDF könyvjelzők optimalizálása Aspose.Words for Python használatával](/words/hu/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [Haladó PDF manipuláció Aspose.Words for Python‑nal: átfogó útmutató](/words/hu/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose Words Python PDF manipuláció](/words/hu/python-net/document-operations/aspose-words-python-pdf-manipulation/)

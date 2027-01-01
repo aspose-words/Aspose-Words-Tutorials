@@ -205,6 +205,6 @@ Fühlen Sie sich frei, mit verschiedenen `ChartStyle`‑Werten zu experimentiere
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Spalten‑Diagramm in ein Word‑Dokument einfügen](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Einfaches Spalten‑Diagramm in ein Word‑Dokument einfügen](/words/english/net/programming-with-charts/insert-simple-column-chart/)
-- [Flächen‑Diagramm in ein Word‑Dokument einfügen](/words/english/net/programming-with-charts/insert-area-chart/)
+- [Spalten‑Diagramm in ein Word‑Dokument einfügen](/words/de/net/programming-with-charts/insert-column-chart/)
+- [Einfaches Spalten‑Diagramm in ein Word‑Dokument einfügen](/words/de/net/programming-with-charts/insert-simple-column-chart/)
+- [Flächen‑Diagramm in ein Word‑Dokument einfügen](/words/de/net/programming-with-charts/insert-area-chart/)

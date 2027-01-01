@@ -208,6 +208,6 @@ Herhangi bir sorunla karşılaşırsanız—örneğin yüklenmeyi reddeden garip
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Bozuk DOCX'i Kurtar – Word Belgesini Aç ve Yükle](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Bozuk DOCX'i Kurtar ve Word'ü Markdown'a Dönüştür](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Aspose.Words for Python kullanarak Word Belgelerinde Yorum ve Yanıtları Nasıl Uygularsınız](/words/english/python-net/annotations-comments/aspose-words-python-comments-replies/)
+- [Bozuk DOCX'i Kurtar – Word Belgesini Aç ve Yükle](/words/tr/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Bozuk DOCX'i Kurtar ve Word'ü Markdown'a Dönüştür](/words/tr/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Aspose.Words for Python kullanarak Word Belgelerinde Yorum ve Yanıtları Nasıl Uygularsınız](/words/tr/python-net/annotations-comments/aspose-words-python-comments-replies/)

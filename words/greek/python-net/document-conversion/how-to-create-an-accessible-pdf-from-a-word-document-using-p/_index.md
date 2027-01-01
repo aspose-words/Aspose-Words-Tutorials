@@ -206,6 +206,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία προσβάσιμου PDF από DOCX – Πλήρης Οδηγός Aspose](/words/english/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
-- [Δημιουργία προσβάσιμου PDF από DOCX – Πλήρης Οδηγός](/words/english/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
-- [Δημιουργία προσβάσιμου PDF – Οδηγός βήμα‑βήμα για συμμόρφωση PDF/UA](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Δημιουργία προσβάσιμου PDF από DOCX – Πλήρης Οδηγός Aspose](/words/el/net/basic-conversions/create-accessible-pdf-from-docx-complete-aspose-guide/)
+- [Δημιουργία προσβάσιμου PDF από DOCX – Πλήρης Οδηγός](/words/el/java/document-conversion-and-export/create-accessible-pdf-from-docx-complete-guide/)
+- [Δημιουργία προσβάσιμου PDF – Οδηγός βήμα‑βήμα για συμμόρφωση PDF/UA](/words/el/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)

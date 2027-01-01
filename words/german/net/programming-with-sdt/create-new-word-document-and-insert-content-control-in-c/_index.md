@@ -222,6 +222,6 @@ Fühlen Sie sich frei, mit verschiedenen SDT‑Typen, Sperreinstellungen und Sti
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Neues Word-Dokument erstellen](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Text‑Eingabe‑Formularfeld in Word-Dokument einfügen](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Neues Word-Dokument erstellen](/words/de/net/add-content-using-documentbuilder/create-new-document/)
+- [Text‑Eingabe‑Formularfeld in Word-Dokument einfügen](/words/de/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Word-Dokument mit Aspose.Words für .NET erstellen](/words/de/net/add-content-using-documentbuilder/insert-paragraph/)

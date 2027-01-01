@@ -226,5 +226,5 @@ print(f"✅ PDF generated: {output}")
 
 以下教程与本指南紧密相关，帮助你进一步掌握相关 API 并探索替代实现方式：
 
-- [Set Up Aspose.Words License in Python](/words/english/python-net/getting-started/aspose-words-license-python-setup/)
-- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Set Up Aspose.Words License in Python](/words/zh/python-net/getting-started/aspose-words-license-python-setup/)
+- [Create rectangle shape in Word with Aspose.Words – Step‑by‑step guide](/words/zh/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

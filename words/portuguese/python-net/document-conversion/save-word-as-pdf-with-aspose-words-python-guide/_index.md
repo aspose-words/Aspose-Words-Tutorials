@@ -193,6 +193,6 @@ Abaixo está um script autônomo que incorpora todas as etapas discutidas. Copie
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como converter Word para PDF usando Aspose.Words para Java](/words/english/java/document-converting/using-document-converting/)
-- [Salvar Word como PDF com Aspose Words – Guia completo em C#](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [Salvar PDF para formato Word (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Como converter Word para PDF usando Aspose.Words para Java](/words/pt/java/document-converting/using-document-converting/)
+- [Salvar Word como PDF com Aspose Words – Guia completo em C#](/words/pt/net/programming-with-pdfsaveoptions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [Salvar PDF para formato Word (Docx)](/words/pt/net/basic-conversions/pdf-to-docx/)

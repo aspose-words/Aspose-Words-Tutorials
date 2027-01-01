@@ -259,6 +259,6 @@ A: もちろんです。復元後に `doc.save("output.pdf")` を呼び出して
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [破損したDOCXを復元 – Word文書のオープンとロード](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [破損したDOCXを復元 & WordをMarkdownに変換](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [docxを復元する方法 – リカバリモード設定と破損したWordファイルのオープン](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [破損したDOCXを復元 – Word文書のオープンとロード](/words/ja/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [破損したDOCXを復元 & WordをMarkdownに変換](/words/ja/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [docxを復元する方法 – リカバリモード設定と破損したWordファイルのオープン](/words/ja/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

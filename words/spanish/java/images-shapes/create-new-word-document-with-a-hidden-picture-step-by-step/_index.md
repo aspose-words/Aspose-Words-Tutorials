@@ -176,6 +176,6 @@ Siéntete libre de experimentar con diferentes tamaños, posiciones y configurac
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear forma rectangular en Word con Java – Guía completa](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Agregar sombra a una forma en Word – Guía completa de Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Crear forma rectangular en Word con Java – Guía completa](/words/es/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Agregar sombra a una forma en Word – Guía completa de Aspose.Words](/words/es/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- [Cómo crear campos de formulario y agregar contenido usando DocumentBuilder en Aspose.Words para Java](/words/es/java/document-manipulation/adding-content-using-documentbuilder/)

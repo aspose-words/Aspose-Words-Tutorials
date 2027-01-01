@@ -207,6 +207,6 @@ public static void updateSpacing(Path inputPath, Path outputPath) throws Excepti
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية ضبط الخيارات في Aspose.Words for Java – دليل كامل](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [كيفية ضبط LoadOptions في Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [تغيير تباعد الفقرات الآسيوية والمسافات البادئة في مستند Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [كيفية ضبط الخيارات في Aspose.Words for Java – دليل كامل](/words/ar/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [كيفية ضبط LoadOptions في Aspose.Words for Java](/words/ar/java/document-loading-and-saving/using-load-options/)
+- [تغيير تباعد الفقرات الآسيوية والمسافات البادئة في مستند Word](/words/ar/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

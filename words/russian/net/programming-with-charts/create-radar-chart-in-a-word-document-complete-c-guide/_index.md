@@ -213,6 +213,6 @@ document.Save("RadialChartGraduations.docx");
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Вставить диаграмму области в документ Word | Aspose.Words для .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Вставить столбчатую диаграмму в Word с помощью Aspose.Words для .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Создать точечную диаграмму Word с использованием Aspose.Words для .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Вставить диаграмму области в документ Word | Aspose.Words для .NET](/words/ru/net/working-with-charts/insert-area-chart/)
+- [Вставить столбчатую диаграмму в Word с помощью Aspose.Words для .NET](/words/ru/net/working-with-charts/insert-column-chart/)
+- [Создать точечную диаграмму Word с использованием Aspose.Words для .NET](/words/ru/net/working-with-charts/insert-scatter-chart/)

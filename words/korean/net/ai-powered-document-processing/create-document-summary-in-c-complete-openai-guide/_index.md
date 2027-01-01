@@ -297,6 +297,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 도와줍니다.
 
-- [문서를 TXT로 저장 – DOCX를 일반 텍스트로 변환하는 완전한 C# 가이드](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [문서를 Txt로 저장 – Word 수식을 C#에서 LaTeX로 내보내기](/words/english/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
-- [새 Word 문서 만들기](/words/english/net/add-content-using-documentbuilder/create-new-document/)
+- [문서를 TXT로 저장 – DOCX를 일반 텍스트로 변환하는 완전한 C# 가이드](/words/ko/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [문서를 Txt로 저장 – Word 수식을 C#에서 LaTeX로 내보내기](/words/ko/net/programming-with-officemath/save-document-as-txt-export-word-math-to-latex-in-c/)
+- [새 Word 문서 만들기](/words/ko/net/add-content-using-documentbuilder/create-new-document/)

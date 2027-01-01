@@ -216,6 +216,6 @@ builder.write("Confidential");
 
 以下教學涵蓋與本指南密切相關的主題，建立在所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [以程式方式建立 Word 文件，於 Java 中使用 Aspose.Words 新增與隱藏 shape](/words/english/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
-- [如何在 Word 文件中使用 Java 隱藏 shape](/words/english/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
-- [建立空白 .docx Word 文件，並使用 Aspose.Words 新增隱藏的矩形 shape](/words/english/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)
+- [以程式方式建立 Word 文件，於 Java 中使用 Aspose.Words 新增與隱藏 shape](/words/zh-hant/java/images-shapes/create-word-document-programmatically-and-add-a-shape-in-jav/)
+- [如何在 Word 文件中使用 Java 隱藏 shape](/words/zh-hant/java/images-shapes/how-to-hide-shape-in-a-word-document-using-java/)
+- [建立空白 .docx Word 文件，並使用 Aspose.Words 新增隱藏的矩形 shape](/words/zh-hant/java/images-shapes/create-a-blank-word-document-and-add-a-rectangle-shape/)

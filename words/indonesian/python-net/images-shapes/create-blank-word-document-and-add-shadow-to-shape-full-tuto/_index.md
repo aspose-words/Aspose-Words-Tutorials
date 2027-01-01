@@ -245,4 +245,4 @@ Ada modifikasi yang Anda coba? Tinggalkan komentar di bawah—berbagi tip dunia 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Bentuk Persegi Panjang di Word dengan Aspose.Words – Panduan Langkah‑ demi‑Langkah](/words/english/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)
+- [Buat Bentuk Persegi Panjang di Word dengan Aspose.Words – Panduan Langkah‑ demi‑Langkah](/words/id/net/programming-with-shapes/create-rectangle-shape-in-word-with-aspose-words-step-by-ste/)

@@ -230,4 +230,4 @@ Artık **Word'ü PDF'ye dışa aktarma** ve Aspose.Words ile PDF/UA‑uyumlu bir
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları kapsayan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Export Word Document Structure to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-document-structure/)
+- [Export Word Document Structure to PDF Document](/words/tr/net/programming-with-pdfsaveoptions/export-document-structure/)

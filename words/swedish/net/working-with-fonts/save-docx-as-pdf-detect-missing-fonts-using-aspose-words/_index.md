@@ -200,4 +200,4 @@ Lycka till med kodandet, och må dina PDF‑filer alltid renderas med de teckens
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara PDF till Word‑format (Docx)](/words/english/net/basic-conversions/pdf-to-docx/)
+- [Spara PDF till Word‑format (Docx)](/words/sv/net/basic-conversions/pdf-to-docx/)

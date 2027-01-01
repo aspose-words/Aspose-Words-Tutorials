@@ -213,6 +213,6 @@ Ahora sabes cómo **crear un gráfico de radar** en un archivo Word usando Aspos
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Insertar gráfico de área en documento Word | Aspose.Words para .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Crear gráfico de dispersión en Word usando Aspose.Words para .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Insertar gráfico de área en documento Word | Aspose.Words para .NET](/words/es/net/working-with-charts/insert-area-chart/)
+- [Insertar gráfico de columnas en Word usando Aspose.Words para .NET](/words/es/net/working-with-charts/insert-column-chart/)
+- [Crear gráfico de dispersión en Word usando Aspose.Words para .NET](/words/es/net/working-with-charts/insert-scatter-chart/)

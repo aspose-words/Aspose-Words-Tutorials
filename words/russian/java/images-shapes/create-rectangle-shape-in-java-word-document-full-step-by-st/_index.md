@@ -246,6 +246,6 @@ Aspose.Words поддерживает только одну тень на фор
 
 ## Похожие руководства
 
-- [Создать документ Word на Java – Добавить прямоугольную форму с эффектом тени](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words для Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Создать PDF из Word с генерацией штрихкода – Aspose.Words для Java](/words/english/java/document-conversion-and-export/using-barcode-generation/)
+- [Создать документ Word на Java – Добавить прямоугольную форму с эффектом тени](/words/ru/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Как создать поля формы и добавить содержимое с помощью DocumentBuilder в Aspose.Words для Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Создать PDF из Word с генерацией штрихкода – Aspose.Words для Java](/words/ru/java/document-conversion-and-export/using-barcode-generation/)

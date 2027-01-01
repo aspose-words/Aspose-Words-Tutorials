@@ -234,6 +234,6 @@ Har du en knepig fil som fortfarande inte går att öppna? Lämna en kommentar, 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Återställ korrupt DOCX – Öppna & ladda Word-dokument](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [Återställ korrupt DOCX & konvertera Word till Markdown](/words/english/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
-- [Konvertera DOCX till Fixed-Form XAML i Python med Aspose.Words: En omfattande guide](/words/english/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)
+- [Återställ korrupt DOCX – Öppna & ladda Word-dokument](/words/sv/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Återställ korrupt DOCX & konvertera Word till Markdown](/words/sv/python-net/document-conversion/recover-corrupted-docx-convert-word-to-markdown/)
+- [Konvertera DOCX till Fixed-Form XAML i Python med Aspose.Words: En omfattande guide](/words/sv/python-net/document-operations/python-docx-to-xaml-aspose-tutorial/)

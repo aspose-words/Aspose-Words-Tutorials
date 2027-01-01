@@ -216,6 +216,6 @@ Spuštěním programu se vytvoří soubor s názvem **fruit-pie.png**. Otevřete
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Vložit rozptylový graf](/words/hindi/net/programming-with-charts/insert-scatter-chart/)
-- [Vložit plošný graf](/words/hindi/net/programming-with-charts/insert-area-chart/)
+- [Jak vytvořit sloupcový graf pomocí Aspose.Words pro Java](/words/cs/java/document-conversion-and-export/using-charts/)
+- [Vložit rozptylový graf](/words/cs/net/programming-with-charts/insert-scatter-chart/)
+- [Vložit plošný graf](/words/cs/net/programming-with-charts/insert-area-chart/)

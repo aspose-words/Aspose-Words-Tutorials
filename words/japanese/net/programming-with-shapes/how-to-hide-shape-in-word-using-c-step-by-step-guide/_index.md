@@ -196,4 +196,4 @@ Microsoft Word で `ShapeHidden.docx` を開くと、元々表示されていた
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Words for .NET を使用して Word ドキュメントにグループシェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
+- [Aspose.Words for .NET を使用して Word ドキュメントにグループシェイプを作成する](/words/ja/net/working-with-shapes/add-group-shape/)

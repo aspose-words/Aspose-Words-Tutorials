@@ -250,5 +250,5 @@ Gotowy na kolejne wyzwanie? Spróbuj dodać interfejs wiersza poleceń, aby uży
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć plik tekstowy z Aspose.Words dla Javy](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
+- [Jak utworzyć plik tekstowy z Aspose.Words dla Javy](/words/pl/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Jak przekonwertować DOCX na PNG w Javie – Aspose.Words](/words/pl/java/document-converting/converting-documents-images/)

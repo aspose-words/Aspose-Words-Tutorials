@@ -224,6 +224,6 @@ public class RectangleShapeDemo {
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深く掘り下げたものです。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Word ドキュメント Java 作成 – 影効果付き矩形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Java Word ドキュメントで矩形シェイプを作成 – 完全ステップバイステップガイド](/words/english/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
-- [Word ドキュメント Java 作成 – シェイプを非表示にして塗りつぶし色を設定](/words/english/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)
+- [Word ドキュメント Java 作成 – 影効果付き矩形シェイプの追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Java Word ドキュメントで矩形シェイプを作成 – 完全ステップバイステップガイド](/words/ja/java/images-shapes/create-rectangle-shape-in-java-word-document-full-step-by-st/)
+- [Word ドキュメント Java 作成 – シェイプを非表示にして塗りつぶし色を設定](/words/ja/java/images-shapes/create-word-document-java-hide-shape-and-set-fill-color/)

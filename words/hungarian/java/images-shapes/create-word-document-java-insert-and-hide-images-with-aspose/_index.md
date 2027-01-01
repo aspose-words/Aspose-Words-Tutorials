@@ -276,6 +276,6 @@ Nyugodtan kísérletezz, igazítsd a kódrészletet a saját felhasználási ese
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [Aspose.Words Java: Átfogó útmutató a Word dokumentum feldolgozásához](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/english/java/document-converting/using-document-converting/)
+- [Word dokumentum létrehozása Java – Téglalap alakzat hozzáadása árnyékhatással](/words/hu/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Aspose.Words Java: Átfogó útmutató a Word dokumentum feldolgozásához](/words/hu/java/document-operations/aspose-words-java-master-word-processing/)
+- [Hogyan konvertáljunk Word‑ot PDF‑re az Aspose.Words for Java használatával](/words/hu/java/document-converting/using-document-converting/)

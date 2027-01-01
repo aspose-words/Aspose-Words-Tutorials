@@ -188,6 +188,6 @@ Word ファイルを開くと、チャートは概ね以下のようになりま
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能をマスターし、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [How to create column chart using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [How to create column chart using Aspose.Words for Java](/words/ja/java/document-conversion-and-export/using-charts/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/ja/java/)
+- [How to Add Watermark to Documents Using Aspose.Words for Java](/words/ja/java/document-conversion-and-export/using-watermarks-to-documents/)

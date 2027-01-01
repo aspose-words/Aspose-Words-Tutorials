@@ -262,6 +262,6 @@ public class DocxBuilderDemo {
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方式。
 
-- [如何使用 DocumentBuilder 在 Aspose.Words for Java 中创建表单字段并添加内容](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [使用 Java 将 docx 保存为 pdf – 完整分步指南](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
-- [使用 Java 将 docx 保存为 markdown – 完整分步指南](/words/english/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)
+- [如何使用 DocumentBuilder 在 Aspose.Words for Java 中创建表单字段并添加内容](/words/zh/java/document-manipulation/adding-content-using-documentbuilder/)
+- [使用 Java 将 docx 保存为 pdf – 完整分步指南](/words/zh/java/document-conversion-and-export/save-docx-as-pdf-with-java-complete-step-by-step-guide/)
+- [使用 Java 将 docx 保存为 markdown – 完整分步指南](/words/zh/java/document-conversion-and-export/save-docx-as-markdown-in-java-complete-step-by-step-guide/)

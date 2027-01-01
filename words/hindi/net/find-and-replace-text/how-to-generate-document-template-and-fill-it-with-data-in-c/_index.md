@@ -216,6 +216,6 @@ Verification – name found: True
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करेंगे।
 
-- [Word Document - पाठ खोजें और बदलें](/words/english/net/find-and-replace-text/)
-- [Word Document जनरेट करें](/words/english/java/word-processing/generate-word-document/)
-- [Corrupted DOCX पुनर्प्राप्त करें – Open & Load Word Document](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word Document - पाठ खोजें और बदलें](/words/hi/net/find-and-replace-text/)
+- [Word Document जनरेट करें](/words/hi/java/word-processing/generate-word-document/)
+- [Corrupted DOCX पुनर्प्राप्त करें – Open & Load Word Document](/words/hi/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

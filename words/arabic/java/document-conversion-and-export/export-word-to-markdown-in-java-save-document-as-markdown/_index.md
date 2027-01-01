@@ -263,6 +263,6 @@ public class WordToMarkdown {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي استعرضناها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصدير Markdown باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-markdown/)
-- [تحويل docx إلى markdown – تصدير المعادلات الرياضية إلى LaTeX باستخدام Aspose.Words](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
-- [إدراج صور markdown – دليل كامل لتحويل مستندات Word](/words/english/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)
+- [كيفية تصدير Markdown باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/saving-documents-as-markdown/)
+- [تحويل docx إلى markdown – تصدير المعادلات الرياضية إلى LaTeX باستخدام Aspose.Words](/words/ar/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [إدراج صور markdown – دليل كامل لتحويل مستندات Word](/words/ar/java/document-conversion-and-export/embed-images-markdown-complete-guide-to-converting-word-docs/)

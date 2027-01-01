@@ -223,6 +223,6 @@ Van kérdésed vagy egy bonyolult betűtípus‑helyettesítési helyzet? Hagyj 
 
 ## Kapcsolódó oktatóanyagok
 
-- [Betűtípus tartalékbeállítások megadása](/words/english/net/working-with-fonts/set-font-fallback-settings/)
-- [Betűtípus tartalékbeállítások megadása](/words/chinese/net/working-with-fonts/set-font-fallback-settings/)
-- [Betűtípus tartalékbeállítások megadása](/words/arabic/net/working-with-fonts/set-font-fallback-settings/)
+- [Betűtípus tartalékbeállítások megadása](/words/hu/net/working-with-fonts/set-font-fallback-settings/)
+- [Betűtípus tartalékbeállítások megadása](/words/hu/net/working-with-fonts/set-font-fallback-settings/)
+- [Betűtípus tartalékbeállítások megadása](/words/hu/net/working-with-fonts/set-font-fallback-settings/)

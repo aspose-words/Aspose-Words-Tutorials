@@ -229,5 +229,5 @@ Các bước tiếp theo bao gồm khám phá các định dạng đầu ra khá
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thiết lập LoadOptions trong Aspose.Words cho Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Sử dụng Document Options và Settings trong Aspose.Words cho Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Cách thiết lập LoadOptions trong Aspose.Words cho Java](/words/vi/java/document-loading-and-saving/using-load-options/)
+- [Sử dụng Document Options và Settings trong Aspose.Words cho Java](/words/vi/java/document-manipulation/using-document-options-and-settings/)

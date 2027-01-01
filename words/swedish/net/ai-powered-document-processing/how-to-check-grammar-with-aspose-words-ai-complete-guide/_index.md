@@ -246,5 +246,5 @@ Lycka till med kodandet, och må dina dokument vara felfria för alltid!
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man integrerar AI med Aspose.Words för Java – AI & ML](/words/english/java/ai-machine-learning-integration/)
-- [Hur man laddar HTML och sparar som DOCX med Aspose.Words för Java](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Hur man integrerar AI med Aspose.Words för Java – AI & ML](/words/sv/java/ai-machine-learning-integration/)
+- [Hur man laddar HTML och sparar som DOCX med Aspose.Words för Java](/words/sv/java/document-loading-and-saving/loading-and-saving-html-documents/)

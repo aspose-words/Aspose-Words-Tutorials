@@ -244,6 +244,6 @@ doc.custom_document_properties.add("ProjectID", "12345")
 
 ### अगले कदम और संबंधित विषय
 
-- [Word फ़ाइल को PDF में बदलें](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/english/java/document-converting/using-document-converting/)
-- [Word से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Word फ़ाइल को PDF में बदलें](/words/hi/net/basic-conversions/docx-to-pdf/)
+- [Aspose.Words for Java का उपयोग करके Word को PDF में कैसे बदलें](/words/hi/java/document-converting/using-document-converting/)
+- [Word से एक्सेसिबल PDF बनाएं – पूर्ण गाइड](/words/hi/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

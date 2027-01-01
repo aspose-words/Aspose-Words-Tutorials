@@ -288,5 +288,5 @@ Kendi projenize eklemeye hazır mısınız? Kodu alın, dosya yollarını ayarla
 
 ## İlgili Öğreticiler
 
-- [C# ile Word'ü Markdown'a Dönüştürme – Görsel Çıkarma İçeren Tam Kılavuz](/words/english/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
-- [docx'i markdown'a Dönüştür – Matematik Denklemlerini LaTeX'e Aktararak Aspose.Words Kullanma](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [C# ile Word'ü Markdown'a Dönüştürme – Görsel Çıkarma İçeren Tam Kılavuz](/words/tr/net/programming-with-markdownsaveoptions/convert-word-to-markdown-in-c-full-guide-with-image-extracti/)
+- [docx'i markdown'a Dönüştür – Matematik Denklemlerini LaTeX'e Aktararak Aspose.Words Kullanma](/words/tr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

@@ -241,6 +241,6 @@ A: 물론 가능합니다. 자동 태깅이 충분하지 않을 경우 `pdf_save
 
 ## 다음에 배울 내용
 
-- [접근 가능한 PDF 만들기 – PDF/UA 준수를 위한 단계별 가이드](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [Aspose.Words for Python을 활용한 고급 PDF 조작: 종합 가이드](/words/english/python-net/document-operations/aspose-words-python-pdf-manipulation/)
-- [Aspose.Words for Python으로 PDF 북마크 최적화](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [접근 가능한 PDF 만들기 – PDF/UA 준수를 위한 단계별 가이드](/words/ko/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [Aspose.Words for Python을 활용한 고급 PDF 조작: 종합 가이드](/words/ko/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [Aspose.Words for Python으로 PDF 북마크 최적화](/words/ko/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)

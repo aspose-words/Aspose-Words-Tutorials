@@ -247,6 +247,6 @@ Bon codage, et que vos documents s’affichent toujours exactement comme vous le
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Warning Callback In Word Document](/words/english/net/programming-with-loadoptions/warning-callback/)
-- [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/english/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)
+- [Warning Callback In Word Document](/words/fr/net/programming-with-loadoptions/warning-callback/)
+- [Customize Theme Colors & Fonts in Aspose.Words Java: A Comprehensive Guide](/words/fr/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Track Changes in Word Documents Using Aspose.Words Java: A Complete Guide to Document Revisions](/words/fr/java/document-comparison-tracking/aspose-words-java-track-changes-revisions/)

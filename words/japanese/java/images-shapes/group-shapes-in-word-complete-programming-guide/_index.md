@@ -220,6 +220,6 @@ public class GroupShapesDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java 用 Aspose.Words でドキュメントシェイプを使用する](/words/english/java/document-conversion-and-export/using-document-shapes/)
-- [Word 文書を Java で作成 – 影効果付き長方形シェイプの追加](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
-- [.NET 用 Aspose.Words で Word 文書にグループシェイプを作成する](/words/english/net/working-with-shapes/add-group-shape/)
+- [Java 用 Aspose.Words でドキュメントシェイプを使用する](/words/ja/java/document-conversion-and-export/using-document-shapes/)
+- [Word 文書を Java で作成 – 影効果付き長方形シェイプの追加](/words/ja/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [.NET 用 Aspose.Words で Word 文書にグループシェイプを作成する](/words/ja/net/working-with-shapes/add-group-shape/)

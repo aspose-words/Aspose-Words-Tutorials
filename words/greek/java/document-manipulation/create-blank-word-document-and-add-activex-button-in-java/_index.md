@@ -189,6 +189,6 @@ public class InsertCommandButtonDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία κενής εγγράφου Word και προσθήκη κουμπιού ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [Πώς να εισάγετε κουμπί εντολής σε έγγραφο Word χρησιμοποιώντας Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Πώς να δημιουργήσετε κενό έγγραφο Word με Aspose.Words for Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Δημιουργία κενής εγγράφου Word και προσθήκη κουμπιού ActiveX (Java)](/words/el/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Πώς να εισάγετε κουμπί εντολής σε έγγραφο Word χρησιμοποιώντας Java](/words/el/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Πώς να δημιουργήσετε κενό έγγραφο Word με Aspose.Words for Java](/words/el/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

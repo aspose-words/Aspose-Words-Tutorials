@@ -224,6 +224,6 @@ Farklı SDT tipleri, kilit ayarları ve stil seçenekleriyle projenizin gereksin
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Yeni Word Belgesi Oluştur](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Word Belgesine Metin Girişi Form Alanı Ekle](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Yeni Word Belgesi Oluştur](/words/tr/net/add-content-using-documentbuilder/create-new-document/)
+- [Word Belgesine Metin Girişi Form Alanı Ekle](/words/tr/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Aspose.Words for .NET ile Word Belgesi Oluştur](/words/tr/net/add-content-using-documentbuilder/insert-paragraph/)

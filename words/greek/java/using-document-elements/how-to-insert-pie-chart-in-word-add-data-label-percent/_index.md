@@ -201,6 +201,6 @@ public class PieChartExample {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας projects.
 
-- [Εισαγωγή Διάγραμμα Στήλης στο Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Εισαγωγή Διάγραμμα Περιοχής σε Έγγραφο Word | Aspose.Words για .NET](/words/english/net/working-with-charts/insert-area-chart/)
-- [Εισαγωγή Διάγραμμα Φούσκας σε Word χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Εισαγωγή Διάγραμμα Στήλης στο Word χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-column-chart/)
+- [Εισαγωγή Διάγραμμα Περιοχής σε Έγγραφο Word | Aspose.Words για .NET](/words/el/net/working-with-charts/insert-area-chart/)
+- [Εισαγωγή Διάγραμμα Φούσκας σε Word χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-bubble-chart/)

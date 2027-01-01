@@ -254,6 +254,6 @@ public class EditFootnoteSeparator {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή Διαχωριστικού Στυλ Εγγράφου σε Word](/words/english/net/programming-with-styles-and-themes/insert-style-separator/)
-- [Λήψη Διαχωριστικού Στυλ Παραγράφου σε Έγγραφο Word](/words/english/net/document-formatting/get-paragraph-style-separator/)
-- [Πώς να Φορτώσετε Έγγραφα Word με Aspose.Words Java: Αναλυτικός Οδηγός](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Εισαγωγή Διαχωριστικού Στυλ Εγγράφου σε Word](/words/el/net/programming-with-styles-and-themes/insert-style-separator/)
+- [Λήψη Διαχωριστικού Στυλ Παραγράφου σε Έγγραφο Word](/words/el/net/document-formatting/get-paragraph-style-separator/)
+- [Πώς να Φορτώσετε Έγγραφα Word με Aspose.Words Java: Αναλυτικός Οδηγός](/words/el/java/document-operations/aspose-words-java-master-word-processing/)

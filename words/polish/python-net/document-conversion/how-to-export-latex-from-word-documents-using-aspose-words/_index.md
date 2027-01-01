@@ -216,6 +216,6 @@ Od tego miejsca możesz eksplorować:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz DOCX jako TXT – Eksportuj równania Word do LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [Konwertuj docx do txt – Eksportuj równania Word jako LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [Jak konwertować równania w Word do LaTeX – Zapisz jako TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Zapisz DOCX jako TXT – Eksportuj równania Word do LaTeX](/words/pl/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [Konwertuj docx do txt – Eksportuj równania Word jako LaTeX](/words/pl/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Jak konwertować równania w Word do LaTeX – Zapisz jako TXT](/words/pl/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

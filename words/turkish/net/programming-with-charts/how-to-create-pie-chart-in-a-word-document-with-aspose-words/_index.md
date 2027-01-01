@@ -281,6 +281,6 @@ Sonraki adımda, **grafiklerde yüzde gösterimi**, grafik renklerini özelleşt
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Words for .NET ile Word’e Sütun Grafiği Ekleme](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET ile Word Scatter Grafiği Oluşturma](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Aspose.Words for .NET ile Word Belgesine Alan Grafiği Ekleme](/words/english/net/working-with-charts/insert-area-chart/)
+- [Aspose.Words for .NET ile Word’e Sütun Grafiği Ekleme](/words/tr/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET ile Word Scatter Grafiği Oluşturma](/words/tr/net/working-with-charts/insert-scatter-chart/)
+- [Aspose.Words for .NET ile Word Belgesine Alan Grafiği Ekleme](/words/tr/net/working-with-charts/insert-area-chart/)

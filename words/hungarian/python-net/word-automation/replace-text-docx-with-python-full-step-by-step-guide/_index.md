@@ -230,6 +230,6 @@ Happy coding, and may your **replace text docx** tasks be swift and error‑free
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Word Document - Find And Replace Text](/words/english/net/find-and-replace-text/)
-- [Simple Text Find And Replace In Word](/words/english/net/find-and-replace-text/simple-find-replace/)
-- [Optimize Word Documents Using Aspose.Words for Python: A Complete Guide to Compatibility Settings](/words/english/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)
+- [Word Document - Find And Replace Text](/words/hu/net/find-and-replace-text/)
+- [Simple Text Find And Replace In Word](/words/hu/net/find-and-replace-text/simple-find-replace/)
+- [Optimize Word Documents Using Aspose.Words for Python: A Complete Guide to Compatibility Settings](/words/hu/python-net/performance-optimization/optimize-word-docs-aspose-words-python/)

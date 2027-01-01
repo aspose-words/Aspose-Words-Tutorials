@@ -214,6 +214,6 @@ Sinta-se à vontade para adaptar o código à sua própria estrutura de projeto,
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Detectar assinatura digital em documento Word](/words/english/net/programming-with-fileformat/detect-document-signatures/)
-- [Acessar e verificar assinatura em documento Word](/words/english/net/programming-with-digital-signatures/access-and-verify-signature/)
-- [Assinando linha de assinatura existente em documento Word](/words/english/net/programming-with-digital-signatures/signing-existing-signature-line/)
+- [Detectar assinatura digital em documento Word](/words/pt/net/programming-with-fileformat/detect-document-signatures/)
+- [Acessar e verificar assinatura em documento Word](/words/pt/net/programming-with-digital-signatures/access-and-verify-signature/)
+- [Assinando linha de assinatura existente em documento Word](/words/pt/net/programming-with-digital-signatures/signing-existing-signature-line/)

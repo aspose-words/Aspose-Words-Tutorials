@@ -79,5 +79,5 @@ class Program
 
 Následující návody se zabývají úzce souvisejícími tématy, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Vytvořte nový Word dokument](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Vytvořte Word dokument s tabulkou pomocí Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Vytvořte nový Word dokument](/words/cs/net/add-content-using-documentbuilder/create-new-document/)
+- [Vytvořte Word dokument s tabulkou pomocí Aspose.Words](/words/cs/net/add-content-using-document-builder/build-table/)

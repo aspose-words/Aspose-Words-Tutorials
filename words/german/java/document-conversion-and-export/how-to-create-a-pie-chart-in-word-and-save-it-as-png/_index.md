@@ -169,6 +169,6 @@ Kopieren Sie die folgende Klasse in Ihr Projekt, passen Sie die Dateipfade an un
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/english/java/document-conversion-and-export/using-charts/)
-- [Word‑Streudiagramm mit Aspose.Words für .NET erstellen](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Säulendiagramm in Word mit Aspose.Words für .NET einfügen](/words/english/net/working-with-charts/insert-column-chart/)
+- [Wie man ein Säulendiagramm mit Aspose.Words für Java erstellt](/words/de/java/document-conversion-and-export/using-charts/)
+- [Word‑Streudiagramm mit Aspose.Words für .NET erstellen](/words/de/net/working-with-charts/insert-scatter-chart/)
+- [Säulendiagramm in Word mit Aspose.Words für .NET einfügen](/words/de/net/working-with-charts/insert-column-chart/)

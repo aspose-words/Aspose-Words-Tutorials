@@ -239,6 +239,6 @@ Feel free to experiment with sizes, positions, and captions to match your specif
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Words for Java에서 DocumentBuilder를 사용하여 폼 필드 생성 및 콘텐츠 추가 방법](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java를 사용하여 HTML 로드 및 DOCX 저장 방법](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Aspose.Words for Java로 PDF 문서 만들기 | Document Processing API](/words/english/java/)
+- [Aspose.Words for Java에서 DocumentBuilder를 사용하여 폼 필드 생성 및 콘텐츠 추가 방법](/words/ko/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java를 사용하여 HTML 로드 및 DOCX 저장 방법](/words/ko/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Aspose.Words for Java로 PDF 문서 만들기 | Document Processing API](/words/ko/java/)

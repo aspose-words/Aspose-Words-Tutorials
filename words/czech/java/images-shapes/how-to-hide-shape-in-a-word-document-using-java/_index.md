@@ -212,6 +212,6 @@ Prozkoumání těchto rozšíření prohloubí vaši kontrolu nad automatizací 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit obdélníkový tvar ve Wordu pomocí Javy – Kompletní průvodce](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
-- [Přidat stín k tvaru ve Wordu – Kompletní průvodce Aspose.Words](/words/english/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
-- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/english/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)
+- [Vytvořit obdélníkový tvar ve Wordu pomocí Javy – Kompletní průvodce](/words/cs/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [Přidat stín k tvaru ve Wordu – Kompletní průvodce Aspose.Words](/words/cs/java/images-shapes/add-shadow-to-shape-in-word-complete-aspose-words-guide/)
+- [Vytvořit Word dokument v Javě – Přidat obdélníkový tvar se stínovým efektem](/words/cs/java/images-shapes/create-word-document-java-add-rectangle-shape-with-shadow-ef/)

@@ -221,6 +221,6 @@ Silakan bereksperimen dengan berbagai tipe SDT, pengaturan kunci, dan gaya untuk
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Dokumen Word Baru](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Sisipkan Formulir Input Teks di Dokumen Word](/words/english/net/add-content-using-documentbuilder/insert-text-input-form-field/)
-- [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/english/net/add-content-using-documentbuilder/insert-paragraph/)
+- [Buat Dokumen Word Baru](/words/id/net/add-content-using-documentbuilder/create-new-document/)
+- [Sisipkan Formulir Input Teks di Dokumen Word](/words/id/net/add-content-using-documentbuilder/insert-text-input-form-field/)
+- [Buat Dokumen Word dengan Aspose.Words untuk .NET](/words/id/net/add-content-using-documentbuilder/insert-paragraph/)

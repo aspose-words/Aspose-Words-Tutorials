@@ -272,6 +272,6 @@ Feliz codificação, e aproveite a construção de soluções de processamento d
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como salvar documento Word com SDT usando Aspose.Words em C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Inserir Data de Cabeçalho Dinâmica em Documento Word Usando Aspose.Words para .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Adicionar Marca d'água de Texto em Documento Word Usando Aspose.Words para .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Como salvar documento Word com SDT usando Aspose.Words em C#](/words/pt/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Inserir Data de Cabeçalho Dinâmica em Documento Word Usando Aspose.Words para .NET](/words/pt/net/working-with-headers-and-footers/insert-header-date/)
+- [Adicionar Marca d'água de Texto em Documento Word Usando Aspose.Words para .NET](/words/pt/net/working-with-watermark/add-text-watermark/)

@@ -225,6 +225,6 @@ Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej. Szczęśliweg
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić LoadOptions w Aspose.Words for Java](/words/english/java/document-loading-and-saving/using-load-options/)
-- [Jak usunąć stopki z dokumentów Word przy użyciu Aspose.Words for Java](/words/english/java/document-manipulation/removing-content-from-documents/)
-- [Aspose.Words Java&#58; Kompletny przewodnik po przetwarzaniu dokumentów Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Jak ustawić LoadOptions w Aspose.Words for Java](/words/pl/java/document-loading-and-saving/using-load-options/)
+- [Jak usunąć stopki z dokumentów Word przy użyciu Aspose.Words for Java](/words/pl/java/document-manipulation/removing-content-from-documents/)
+- [Aspose.Words Java&#58; Kompletny przewodnik po przetwarzaniu dokumentów Word](/words/pl/java/document-operations/aspose-words-java-master-word-processing/)

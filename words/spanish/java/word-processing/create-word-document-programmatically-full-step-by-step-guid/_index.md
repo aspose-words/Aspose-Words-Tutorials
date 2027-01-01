@@ -249,6 +249,6 @@ Ahora sabes cómo **create word document programmatically**, incrustar un **cont
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear nuevo documento Word](/words/english/net/add-content-using-documentbuilder/create-new-document/)
-- [Crear un documento Word con tabla usando Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
-- [Crear un documento Word con tabla de contenido en .NET](/words/english/net/add-content-using-document-builder/insert-table-contents/)
+- [Crear nuevo documento Word](/words/es/net/add-content-using-documentbuilder/create-new-document/)
+- [Crear un documento Word con tabla usando Aspose.Words](/words/es/net/add-content-using-document-builder/build-table/)
+- [Crear un documento Word con tabla de contenido en .NET](/words/es/net/add-content-using-document-builder/insert-table-contents/)

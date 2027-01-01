@@ -273,6 +273,6 @@ Document saved successfully to YOUR_DIRECTORY\translated.docx
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранить документ Word с SDT, используя Aspose.Words в C#](/words/english/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
-- [Вставить динамическую дату в заголовок документа Word с помощью Aspose.Words for .NET](/words/english/net/working-with-headers-and-footers/insert-header-date/)
-- [Добавить текстовый водяной знак в документ Word с помощью Aspose.Words for .NET](/words/english/net/working-with-watermark/add-text-watermark/)
+- [Как сохранить документ Word с SDT, используя Aspose.Words в C#](/words/ru/net/programming-with-sdt/how-to-save-word-document-with-sdt-using-aspose-words-in-c/)
+- [Вставить динамическую дату в заголовок документа Word с помощью Aspose.Words for .NET](/words/ru/net/working-with-headers-and-footers/insert-header-date/)
+- [Добавить текстовый водяной знак в документ Word с помощью Aspose.Words for .NET](/words/ru/net/working-with-watermark/add-text-watermark/)

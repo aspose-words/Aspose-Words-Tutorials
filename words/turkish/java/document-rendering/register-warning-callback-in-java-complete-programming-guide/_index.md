@@ -231,5 +231,5 @@ Happy coding, and may your PDFs always render exactly as intended!
 
 ## Related Tutorials
 
-- [Java’da Font İkame Uyarılarını Yakalama – Aspose.Words ile Tam Kılavuz](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Word Belgesinde Uyarı Geri Çağrısı](/words/english/net/programming-with-loadoptions/warning-callback/)
+- [Java’da Font İkame Uyarılarını Yakalama – Aspose.Words ile Tam Kılavuz](/words/tr/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Word Belgesinde Uyarı Geri Çağrısı](/words/tr/net/programming-with-loadoptions/warning-callback/)

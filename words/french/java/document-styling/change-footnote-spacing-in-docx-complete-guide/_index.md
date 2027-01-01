@@ -213,6 +213,6 @@ Vous avez d'autres questions sur **ajuster le séparateur de note de bas de page
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Modifier l'espacement et les retraits des paragraphes asiatiques dans un document Word](/words/english/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Modifier l'espacement et les retraits des paragraphes asiatiques](/words/german/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
-- [Modifier l'espacement et les retraits des paragraphes asiatiques](/words/french/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Modifier l'espacement et les retraits des paragraphes asiatiques dans un document Word](/words/fr/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Modifier l'espacement et les retraits des paragraphes asiatiques](/words/fr/net/document-formatting/change-asian-paragraph-spacing-and-indents/)
+- [Modifier l'espacement et les retraits des paragraphes asiatiques](/words/fr/net/document-formatting/change-asian-paragraph-spacing-and-indents/)

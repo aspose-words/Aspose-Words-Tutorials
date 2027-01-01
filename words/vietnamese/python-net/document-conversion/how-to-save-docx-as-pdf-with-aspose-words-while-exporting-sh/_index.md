@@ -191,6 +191,6 @@ Chúc lập trình vui vẻ, và tận hưởng kết quả PDF liền mạch!
 
 Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu docx thành pdf với Aspose.Words trong Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [Lưu Word thành PDF trong C# – Hướng dẫn đầy đủ chuyển DOCX sang PDF với xuất hình dạng](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Lưu docx thành pdf & phát hiện phông chữ thiếu bằng Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [Cách lưu docx thành pdf với Aspose.Words trong Python](/words/vi/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [Lưu Word thành PDF trong C# – Hướng dẫn đầy đủ chuyển DOCX sang PDF với xuất hình dạng](/words/vi/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Lưu docx thành pdf & phát hiện phông chữ thiếu bằng Aspose.Words](/words/vi/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)

@@ -199,6 +199,6 @@ Experimentieren Sie gern mit den Parametern, um Ihre Marken‑ oder Designrichtl
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [PDF-Lesezeichen optimieren mit Aspose.Words für Python](/words/english/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
-- [PDF‑Laden optimieren – Bilder überspringen mit Aspose.Words für Python](/words/hindi/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
-- [Aspose Words Python PDF‑Manipulation](/words/hongkong/python-net/document-operations/aspose-words-python-pdf-manipulation/)
+- [PDF-Lesezeichen optimieren mit Aspose.Words für Python](/words/de/python-net/performance-optimization/optimize-pdf-bookmarks-aspose-words-python/)
+- [PDF‑Laden optimieren – Bilder überspringen mit Aspose.Words für Python](/words/de/python-net/performance-optimization/optimize-pdf-loading-python-aspose-words-skip-images/)
+- [Aspose Words Python PDF‑Manipulation](/words/de/python-net/document-operations/aspose-words-python-pdf-manipulation/)

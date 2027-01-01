@@ -169,6 +169,6 @@ Lycka till med diagrammen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar doughnut‑diagram i ett Word‑dokument med Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Spara Word‑dokument efter redigering av doughnut‑diagram i Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Infoga pie‑diagram i Java – Explodera, rotera och markera skivor](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Hur man skapar doughnut‑diagram i ett Word‑dokument med Java](/words/sv/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Spara Word‑dokument efter redigering av doughnut‑diagram i Java](/words/sv/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Infoga pie‑diagram i Java – Explodera, rotera och markera skivor](/words/sv/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

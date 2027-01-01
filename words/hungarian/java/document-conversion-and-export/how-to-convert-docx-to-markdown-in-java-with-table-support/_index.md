@@ -227,6 +227,6 @@ Boldog kódolást, és élvezd a zökkenőmentes átmenetet a Word‑ról markdo
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd, illetve alternatív megvalósítási megközelítéseket felfedezhess.
 
-- [Word képek kinyerése és mentése – DOCX konvertálása markdownra az Aspose.Words for Java API‑val](/words/english/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
-- [DOCX konvertálása markdownra az Aspose.Words for Java‑val – DOCX mentése markdownként](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
-- [Word mentése markdownként – Táblázatok exportálása HTML‑ként az Aspose.Words‑szal](/words/english/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)
+- [Word képek kinyerése és mentése – DOCX konvertálása markdownra az Aspose.Words for Java API‑val](/words/hu/java/document-conversion-and-export/save-word-images-convert-docx-to-markdown-with-java/)
+- [DOCX konvertálása markdownra az Aspose.Words for Java‑val – DOCX mentése markdownként](/words/hu/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Word mentése markdownként – Táblázatok exportálása HTML‑ként az Aspose.Words‑szal](/words/hu/net/programming-with-markdownsaveoptions/save-word-as-markdown-export-tables-to-html-with-aspose-word/)

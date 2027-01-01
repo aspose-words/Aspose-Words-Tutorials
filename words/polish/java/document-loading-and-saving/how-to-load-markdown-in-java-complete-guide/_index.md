@@ -288,6 +288,6 @@ Masz pytania, scenariusze brzegowe lub pomysły na kolejny krok? Zostaw komentar
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Opanuj opcje ładowania Markdown w Aspose.Words dla Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Opanuj opcje ładowania Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Opanuj opcje ładowania Markdown Aspose Words Java](/words/french/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Opanuj opcje ładowania Markdown w Aspose.Words dla Java](/words/pl/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Opanuj opcje ładowania Markdown Aspose Words Java](/words/pl/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Opanuj opcje ładowania Markdown Aspose Words Java](/words/pl/java/document-operations/master-markdown-load-options-aspose-words-java/)

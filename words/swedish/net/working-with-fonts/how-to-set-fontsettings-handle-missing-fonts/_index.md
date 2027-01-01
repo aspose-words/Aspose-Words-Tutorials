@@ -200,4 +200,4 @@ Har du frågor om kantfall, som att hantera höger‑till‑vänster‑skript el
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man upptäcker teckensnitt i Aspose.Words – Hantera varningar & inställningar](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Hur man upptäcker teckensnitt i Aspose.Words – Hantera varningar & inställningar](/words/sv/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

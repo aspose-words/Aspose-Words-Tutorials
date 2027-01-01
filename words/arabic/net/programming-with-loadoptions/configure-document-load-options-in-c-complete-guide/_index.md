@@ -259,6 +259,6 @@ Document loaded and saved to C:\Your\Path\output.pdf
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/english/python-net/document-operations/aspose-words-markdown-load-options-python/)
-- [Optimizing Document Loading with HTML, RTF, and TXT Options](/words/english/java/word-processing/optimizing-document-loading-options/)
-- [Using Document Options and Settings in Aspose.Words for Java](/words/english/java/document-manipulation/using-document-options-and-settings/)
+- [Master Aspose.Words Markdown Load Options in Python for Enhanced Document Processing](/words/ar/python-net/document-operations/aspose-words-markdown-load-options-python/)
+- [Optimizing Document Loading with HTML, RTF, and TXT Options](/words/ar/java/word-processing/optimizing-document-loading-options/)
+- [Using Document Options and Settings in Aspose.Words for Java](/words/ar/java/document-manipulation/using-document-options-and-settings/)

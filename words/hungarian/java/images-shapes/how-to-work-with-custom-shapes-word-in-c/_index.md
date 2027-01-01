@@ -265,6 +265,6 @@ Nyugodtan kísérletezzen a kóddal, módosítsa a méreteket, vagy adjon szöve
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan szúrjon be alakzatot és csoportosítson több alakzatot az Aspose.Words DocumentBuilder segítségével C#‑ban](/words/english/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
-- [Téglalap alakzat létrehozása és több alakzat csoportosítása C#‑ban](/words/english/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
-- [Hogyan csoportosítsunk alakzatokat a Wordben C# és Aspose.Words használatával](/words/english/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)
+- [Hogyan szúrjon be alakzatot és csoportosítson több alakzatot az Aspose.Words DocumentBuilder segítségével C#‑ban](/words/hu/net/add-content-using-document-builder/how-to-insert-shape-and-group-multiple-shapes-using-document/)
+- [Téglalap alakzat létrehozása és több alakzat csoportosítása C#‑ban](/words/hu/net/programming-with-shapes/create-rectangle-shape-and-group-multiple-shapes-in-c/)
+- [Hogyan csoportosítsunk alakzatokat a Wordben C# és Aspose.Words használatával](/words/hu/net/programming-with-shapes/how-to-group-shapes-in-word-using-c-and-aspose-words/)

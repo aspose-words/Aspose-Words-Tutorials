@@ -195,5 +195,5 @@ foreach (string file in Directory.GetFiles(sourceFolder, "*.docx"))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ Word كـ PDF باستخدام Aspose.Words – دليل C# كامل](/words/english/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
-- [تصدير علامات مرجعية رأس وتذييل مستند Word إلى مستند PDF](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [حفظ Word كـ PDF باستخدام Aspose.Words – دليل C# كامل](/words/ar/net/basic-conversions/save-word-as-pdf-with-aspose-words-complete-c-guide/)
+- [تصدير علامات مرجعية رأس وتذييل مستند Word إلى مستند PDF](/words/ar/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

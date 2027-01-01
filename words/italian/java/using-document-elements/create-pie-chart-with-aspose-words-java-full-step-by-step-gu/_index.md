@@ -190,6 +190,6 @@ Se sei curioso di altri tipi di grafico—colonna, barra, linea—basta sostitui
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Come creare documenti PDF con Aspose.Words per Java | Document Processing API](/words/english/java/)
-- [Come aggiungere filigrana ai documenti usando Aspose.Words per Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Come creare un grafico a colonne usando Aspose.Words per Java](/words/it/java/document-conversion-and-export/using-charts/)
+- [Come creare documenti PDF con Aspose.Words per Java | Document Processing API](/words/it/java/)
+- [Come aggiungere filigrana ai documenti usando Aspose.Words per Java](/words/it/java/document-conversion-and-export/using-watermarks-to-documents/)

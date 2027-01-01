@@ -214,6 +214,6 @@ Prêt à automatiser votre pipeline de documentation ? Essayez de convertir un
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir docx en txt en Python avec Aspose.Words](/words/english/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
-- [convertir docx en txt et exporter les équations de Word en LaTeX – Guide complet](/words/english/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
-- [Convertir docx en txt – Guide complet pour enregistrer Word en texte brut](/words/english/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)
+- [Comment convertir docx en txt en Python avec Aspose.Words](/words/fr/python-net/document-conversion/how-to-convert-docx-to-txt-in-python-with-aspose-words/)
+- [convertir docx en txt et exporter les équations de Word en LaTeX – Guide complet](/words/fr/python-net/document-conversion/convert-docx-to-txt-and-export-equations-from-word-as-latex/)
+- [Convertir docx en txt – Guide complet pour enregistrer Word en texte brut](/words/fr/net/programming-with-txtsaveoptions/convert-docx-to-txt-complete-guide-to-saving-word-as-plain-t/)

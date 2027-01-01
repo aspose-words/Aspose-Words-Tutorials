@@ -254,6 +254,6 @@ public class PieChartExample {
 
 Οι παρακάτω οδηγοί καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας το Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-charts/)
-- [Απόκρυψη άξονα διαγράμματος σε έγγραφο Word](/words/english/net/programming-with-charts/hide-chart-axis/)
-- [Δημιουργία γραμμικού διαγράμματος σε Word χρησιμοποιώντας το Aspose.Words for .NET](/words/english/net/working-with-charts/create-chart-using-shape/)
+- [Πώς να δημιουργήσετε διάγραμμα στήλης χρησιμοποιώντας το Aspose.Words for Java](/words/el/java/document-conversion-and-export/using-charts/)
+- [Απόκρυψη άξονα διαγράμματος σε έγγραφο Word](/words/el/net/programming-with-charts/hide-chart-axis/)
+- [Δημιουργία γραμμικού διαγράμματος σε Word χρησιμοποιώντας το Aspose.Words for .NET](/words/el/net/working-with-charts/create-chart-using-shape/)

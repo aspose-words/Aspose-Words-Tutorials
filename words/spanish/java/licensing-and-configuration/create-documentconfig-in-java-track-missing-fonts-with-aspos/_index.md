@@ -220,6 +220,6 @@ Ahora dispones de un patrón sólido, listo para copiar y pegar, para **crear un
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Uso de fuentes en Aspose.Words para Java](/words/english/java/using-document-elements/using-fonts/)
-- [Personalizar colores de tema y fuentes en Aspose.Words Java: Guía completa](/words/english/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
-- [Cómo crear documentos PDF con Aspose.Words para Java | API de procesamiento de documentos](/words/english/java/)
+- [Uso de fuentes en Aspose.Words para Java](/words/es/java/using-document-elements/using-fonts/)
+- [Personalizar colores de tema y fuentes en Aspose.Words Java: Guía completa](/words/es/java/formatting-styles/customize-theme-colors-fonts-aspose-words-java/)
+- [Cómo crear documentos PDF con Aspose.Words para Java | API de procesamiento de documentos](/words/es/java/)

@@ -229,6 +229,6 @@ Buradan itibaren çıktıyı stilize etme, resim ekleme veya süreci bir web ser
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsamaktadır. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Words for Java ile Markdown Yükleme Seçeneklerini Ustalaşın](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [Aspose.Words for Java ile markdown'ı docx'e dönüştür – adım adım rehber](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
-- [Aspose.Words for Java ile Markdown Yükleme Seçeneklerini Ustalaşın](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose.Words for Java ile Markdown Yükleme Seçeneklerini Ustalaşın](/words/tr/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Aspose.Words for Java ile markdown'ı docx'e dönüştür – adım adım rehber](/words/tr/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
+- [Aspose.Words for Java ile Markdown Yükleme Seçeneklerini Ustalaşın](/words/tr/java/document-operations/master-markdown-load-options-aspose-words-java/)

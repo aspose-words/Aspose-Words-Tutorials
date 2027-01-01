@@ -161,6 +161,6 @@ Selamat coding, dan silakan bagikan hasil Anda atau ajukan pertanyaan lanjutan d
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Sisipkan Diagram Kolom dalam Dokumen Word](/words/english/net/programming-with-charts/insert-column-chart/)
-- [Sisipkan Diagram Area ke dalam Dokumen Word](/words/english/net/programming-with-charts/insert-area-chart/)
-- [Sisipkan Diagram Sebar dalam Dokumen Word](/words/english/net/programming-with-charts/insert-scatter-chart/)
+- [Sisipkan Diagram Kolom dalam Dokumen Word](/words/id/net/programming-with-charts/insert-column-chart/)
+- [Sisipkan Diagram Area ke dalam Dokumen Word](/words/id/net/programming-with-charts/insert-area-chart/)
+- [Sisipkan Diagram Sebar dalam Dokumen Word](/words/id/net/programming-with-charts/insert-scatter-chart/)

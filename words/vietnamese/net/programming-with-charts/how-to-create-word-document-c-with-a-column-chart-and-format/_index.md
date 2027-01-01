@@ -199,6 +199,6 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **cách chèn hìn
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chèn Biểu Đồ Cột trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Chèn Biểu Đồ Cột Đơn Giản trong Word bằng Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-simple-column-chart/)
-- [Chèn Biểu Đồ Khu Vực trong Tài Liệu Word | Aspose.Words cho .NET](/words/english/net/working-with-charts/insert-area-chart/)
+- [Chèn Biểu Đồ Cột trong Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-column-chart/)
+- [Chèn Biểu Đồ Cột Đơn Giản trong Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-simple-column-chart/)
+- [Chèn Biểu Đồ Khu Vực trong Tài Liệu Word | Aspose.Words cho .NET](/words/vi/net/working-with-charts/insert-area-chart/)

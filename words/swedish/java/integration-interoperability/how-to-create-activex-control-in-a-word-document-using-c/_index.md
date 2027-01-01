@@ -242,6 +242,6 @@ Känn dig fri att experimentera med olika storlekar
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Word‑dokument med flytande bild i .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Skapa Word‑dokument med sidhuvud och sidfot med Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Skapa tillgänglig PDF från Word – Komplett guide](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Skapa Word‑dokument med flytande bild i .NET](/words/sv/net/add-content-using-document-builder/insert-floating-image/)
+- [Skapa Word‑dokument med sidhuvud och sidfot med Aspose.Words](/words/sv/net/header-footer-formatting/create-header-footer/)
+- [Skapa tillgänglig PDF från Word – Komplett guide](/words/sv/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

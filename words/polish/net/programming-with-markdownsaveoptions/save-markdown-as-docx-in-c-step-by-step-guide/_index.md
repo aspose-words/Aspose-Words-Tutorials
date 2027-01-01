@@ -223,5 +223,5 @@ Gotowy, aby zautomatyzować przepływ pracy dokumentacji? Spróbuj skonwertować
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [zapisz docx jako markdown – Pełny przewodnik C# z ekstrakcją obrazów](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
-- [Konwertuj plik Docx na Markdown](/words/english/net/basic-conversions/docx-to-markdown/)
+- [zapisz docx jako markdown – Pełny przewodnik C# z ekstrakcją obrazów](/words/pl/net/programming-with-markdownsaveoptions/save-docx-as-markdown-full-c-guide-with-image-extraction/)
+- [Konwertuj plik Docx na Markdown](/words/pl/net/basic-conversions/docx-to-markdown/)

@@ -183,6 +183,6 @@ commandButton.setCaption("Accept Terms");
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [เพิ่ม Bookmarks ใน Word ด้วย Aspose.Words for Java – แทรก, ปรับปรุง, ลบ](/words/english/java/content-management/aspose-words-java-manage-bookmarks/)
-- [วิธีเพิ่ม Watermark ให้กับเอกสารโดยใช้ Aspose.Words for Java](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [วิธีสร้างฟิลด์ฟอร์มและเพิ่มเนื้อหาโดยใช้ DocumentBuilder ใน Aspose.Words for Java](/words/th/java/document-manipulation/adding-content-using-documentbuilder/)
+- [เพิ่ม Bookmarks ใน Word ด้วย Aspose.Words for Java – แทรก, ปรับปรุง, ลบ](/words/th/java/content-management/aspose-words-java-manage-bookmarks/)
+- [วิธีเพิ่ม Watermark ให้กับเอกสารโดยใช้ Aspose.Words for Java](/words/th/java/document-conversion-and-export/using-watermarks-to-documents/)

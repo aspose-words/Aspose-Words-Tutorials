@@ -204,6 +204,6 @@ Nyní máte kompletní
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Word to PDF tutoriál: převod DOCX na PDF pomocí Aspose.Words](/words/english/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
-- [Uložení Wordu jako PDF v C# – Kompletní průvodce převodem DOCX na PDF s exportem tvarů](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Uložení docx jako pdf s Aspose.Words – Kompletní Java průvodce](/words/english/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)
+- [Word to PDF tutoriál: převod DOCX na PDF pomocí Aspose.Words](/words/cs/net/basic-conversions/word-to-pdf-tutorial-convert-docx-to-pdf-with-aspose-words/)
+- [Uložení Wordu jako PDF v C# – Kompletní průvodce převodem DOCX na PDF s exportem tvarů](/words/cs/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Uložení docx jako pdf s Aspose.Words – Kompletní Java průvodce](/words/cs/java/document-conversion-and-export/save-docx-as-pdf-with-aspose-words-complete-java-guide/)

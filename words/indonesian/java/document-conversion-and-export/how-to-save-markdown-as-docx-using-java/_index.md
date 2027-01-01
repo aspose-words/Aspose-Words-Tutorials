@@ -199,6 +199,6 @@ Silakan sesuaikan kode untuk pipeline dokumentasi Anda sendiri, pekerjaan CI/CD,
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Simpan Dokumen sebagai DOCX – Konversi Markdown ke Word dengan Java](/words/english/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
-- [Cara menyimpan Markdown sebagai DOCX menggunakan Java – panduan lengkap](/words/english/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
-- [Konversi DOCX ke Markdown dengan Aspose.Words for Java – Simpan DOCX sebagai Markdown](/words/english/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)
+- [Simpan Dokumen sebagai DOCX – Konversi Markdown ke Word dengan Java](/words/id/java/document-conversion-and-export/save-document-as-docx-convert-markdown-to-word-with-java/)
+- [Cara menyimpan Markdown sebagai DOCX menggunakan Java – panduan lengkap](/words/id/java/document-converting/how-to-save-markdown-as-docx-using-java-complete-guide/)
+- [Konversi DOCX ke Markdown dengan Aspose.Words for Java – Simpan DOCX sebagai Markdown](/words/id/java/document-conversion-and-export/save-docx-as-markdown-convert-docx-to-markdown-using-aspose/)

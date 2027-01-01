@@ -288,5 +288,5 @@ A: 있습니다. `Converter.Convert(Stream source, Stream destination, PdfSaveOp
 
 ## 관련 튜토리얼
 
-- [Word 파일을 PDF로 변환](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Word 문서 헤더/푸터/북마크를 PDF 문서로 내보내기](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Word 파일을 PDF로 변환](/words/ko/net/basic-conversions/docx-to-pdf/)
+- [Word 문서 헤더/푸터/북마크를 PDF 문서로 내보내기](/words/ko/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

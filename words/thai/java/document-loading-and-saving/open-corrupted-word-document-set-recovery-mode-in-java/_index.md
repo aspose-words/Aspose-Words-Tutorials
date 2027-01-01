@@ -176,6 +176,6 @@ try {
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [Aspose.Words Java: คู่มือครอบคลุมการประมวลผลเอกสาร Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
-- [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [วิธีเปรียบเทียบไฟล์ Word สองไฟล์ด้วย Aspose.Words for Java](/words/english/java/document-manipulation/comparing-documents/)
+- [Aspose.Words Java: คู่มือครอบคลุมการประมวลผลเอกสาร Word](/words/th/java/document-operations/aspose-words-java-master-word-processing/)
+- [วิธีแปลง Word เป็น PDF ด้วย Aspose.Words for Java](/words/th/java/document-converting/using-document-converting/)
+- [วิธีเปรียบเทียบไฟล์ Word สองไฟล์ด้วย Aspose.Words for Java](/words/th/java/document-manipulation/comparing-documents/)

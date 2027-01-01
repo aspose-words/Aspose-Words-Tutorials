@@ -208,6 +208,6 @@ Heb je vragen of wil je je eigen toegankelijkheidssuccesverhaal delen? Laat een 
 
 ## Gerelateerde Tutorials
 
-- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
-- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/english/java/)
-- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/english/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)
+- [Create Accessible PDF – Step‑by‑Step Guide for PDF/UA Compliance](/words/nl/net/programming-with-pdfsaveoptions/create-accessible-pdf-step-by-step-guide-for-pdf-ua-complian/)
+- [How to Create PDF Documents with Aspose.Words for Java | Document Processing API](/words/nl/java/)
+- [How to Export LaTeX from Word: Convert DOCX to Markdown & Save as PDF](/words/nl/java/document-conversion-and-export/how-to-export-latex-from-word-convert-docx-to-markdown-save/)

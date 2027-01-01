@@ -198,6 +198,6 @@ Microsoft Word 2016 以降で生成されたファイルを開くと、1 ペー�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作サンプルコードが含まれているので、API の追加機能を習得したり、プロジェクトで代替実装アプローチを検討したりする際に役立ちます。
 
-- [Aspose.Words for Java で DocumentBuilder を使用してフォームフィールドを作成し、コンテンツを追加する方法](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Aspose.Words for Java でドキュメントを PDF として保存する方法](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Aspose.Words for Java を使用してドキュメントに透かしを追加する方法](/words/english/java/document-conversion-and-export/using-watermarks-to-documents/)
+- [Aspose.Words for Java で DocumentBuilder を使用してフォームフィールドを作成し、コンテンツを追加する方法](/words/ja/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Aspose.Words for Java でドキュメントを PDF として保存する方法](/words/ja/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Aspose.Words for Java を使用してドキュメントに透かしを追加する方法](/words/ja/java/document-conversion-and-export/using-watermarks-to-documents/)

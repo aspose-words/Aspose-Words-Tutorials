@@ -229,6 +229,6 @@ Dari sini Anda dapat menjelajahi topik lebih lanjut seperti menata output, menye
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menguasai Opsi Muat Markdown dengan Aspose.Words untuk Java](/words/english/java/document-operations/master-markdown-load-options-aspose-words-java/)
-- [mengonversi markdown ke docx dengan Aspose.Words untuk Java – panduan langkah‑demi‑langkah](/words/english/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
-- [Menguasai Opsi Muat Markdown Aspose Words Java](/words/german/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [Menguasai Opsi Muat Markdown dengan Aspose.Words untuk Java](/words/id/java/document-operations/master-markdown-load-options-aspose-words-java/)
+- [mengonversi markdown ke docx dengan Aspose.Words untuk Java – panduan langkah‑demi‑langkah](/words/id/java/document-converting/convert-markdown-to-docx-with-aspose-words-for-java-step-by/)
+- [Menguasai Opsi Muat Markdown Aspose Words Java](/words/id/java/document-operations/master-markdown-load-options-aspose-words-java/)

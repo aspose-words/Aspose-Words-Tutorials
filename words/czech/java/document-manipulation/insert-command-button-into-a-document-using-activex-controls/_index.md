@@ -191,6 +191,6 @@ Nyní víte, jak **vložit příkazové tlačítko** do dokumentu, **přidat fun
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vložit ActiveX tlačítko do Wordu – nastavit popisek tlačítka](/words/english/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
-- [Jak nastavit pozici tlačítka ve Word dokumentu pomocí Javy](/words/english/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
-- [Vytvořit prázdný Word dokument a přidat ActiveX tlačítko (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Jak vložit ActiveX tlačítko do Wordu – nastavit popisek tlačítka](/words/cs/java/using-document-elements/how-to-insert-activex-button-in-word-set-button-caption/)
+- [Jak nastavit pozici tlačítka ve Word dokumentu pomocí Javy](/words/cs/java/using-document-elements/how-to-set-button-position-in-a-word-document-with-java/)
+- [Vytvořit prázdný Word dokument a přidat ActiveX tlačítko (Java)](/words/cs/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)

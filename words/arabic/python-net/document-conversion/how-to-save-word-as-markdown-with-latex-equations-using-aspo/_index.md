@@ -239,6 +239,6 @@ python convert_to_md.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ Word كملف Markdown – دليل كامل لتحويل DOCX إلى Markdown](/words/english/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
-- [حفظ Word كملف markdown – تصدير الرياضيات إلى LaTeX باستخدام Java](/words/english/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
-- [حفظ docx كملف markdown – تصدير رياضيات Word إلى LaTeX باستخدام Aspose.Words](/words/english/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)
+- [حفظ Word كملف Markdown – دليل كامل لتحويل DOCX إلى Markdown](/words/ar/java/document-conversion-and-export/save-word-as-markdown-complete-guide-to-convert-docx-to-mark/)
+- [حفظ Word كملف markdown – تصدير الرياضيات إلى LaTeX باستخدام Java](/words/ar/java/document-conversion-and-export/save-word-as-markdown-export-math-to-latex-with-java/)
+- [حفظ docx كملف markdown – تصدير رياضيات Word إلى LaTeX باستخدام Aspose.Words](/words/ar/net/programming-with-markdownsaveoptions/save-docx-as-markdown-export-word-math-to-latex-with-aspose/)

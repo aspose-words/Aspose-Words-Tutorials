@@ -188,6 +188,6 @@ Seguendo questo tutorial ora sai come **creare un documento Word vuoto**, **inse
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea un documento Word vuoto e aggiungi un pulsante ActiveX (Java)](/words/english/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
-- [Come inserire un pulsante di comando in un documento Word usando Java](/words/english/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
-- [Come creare un documento Word vuoto con Aspose.Words per Java](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)
+- [Crea un documento Word vuoto e aggiungi un pulsante ActiveX (Java)](/words/it/java/using-document-elements/create-a-blank-word-document-and-add-an-activex-button-java/)
+- [Come inserire un pulsante di comando in un documento Word usando Java](/words/it/java/using-document-elements/how-to-insert-command-button-in-a-word-document-using-java/)
+- [Come creare un documento Word vuoto con Aspose.Words per Java](/words/it/java/document-manipulation/how-to-create-blank-word-document-with-aspose-words-for-java/)

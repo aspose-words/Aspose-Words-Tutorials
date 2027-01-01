@@ -215,6 +215,6 @@ Denemekten çekinmeyin: `SaveFormat`'ı PDF'ye değiştirin, sayfa kenar boşluk
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Words for Java Kullanarak HTML'yi Yükleme ve DOCX Olarak Kaydetme](/words/english/java/document-loading-and-saving/loading-and-saving-html-documents/)
-- [Java'da DOCX'i PNG'ye Dönüştürme – Aspose.Words](/words/english/java/document-converting/converting-documents-images/)
-- [docx'i markdown'e Dönüştürme – Matematik Denklemlerini LaTeX'e Aktarma Aspose.Words ile](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Aspose.Words for Java Kullanarak HTML'yi Yükleme ve DOCX Olarak Kaydetme](/words/tr/java/document-loading-and-saving/loading-and-saving-html-documents/)
+- [Java'da DOCX'i PNG'ye Dönüştürme – Aspose.Words](/words/tr/java/document-converting/converting-documents-images/)
+- [docx'i markdown'e Dönüştürme – Matematik Denklemlerini LaTeX'e Aktarma Aspose.Words ile](/words/tr/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

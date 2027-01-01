@@ -230,6 +230,6 @@ Document created successfully: ActiveXExample.docx
 
 以下教程涵盖与本指南技术紧密相关的主题，每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何在 Word 中使用 C# 添加 ActiveX 控件](/words/english/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
+- [如何在 Word 中使用 C# 添加 ActiveX 控件](/words/zh/net/working-with-oleobjects-and-activex/how-to-add-an-activex-control-word-in-word-with-c/)
 - [如何在 Word 文档中以编程方式添加命令按钮](/words/english/net/working-with-oleobjects-and-activex/how-to-add-a-command-button-programmatically-in-a-word-docum/)
-- [以编程方式创建 Word 文档并添加 ActiveX 按钮](/words/english/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)
+- [以编程方式创建 Word 文档并添加 ActiveX 按钮](/words/zh/net/working-with-oleobjects-and-activex/create-word-document-programmatically-and-add-activex-button/)

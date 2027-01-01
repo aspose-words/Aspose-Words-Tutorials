@@ -239,4 +239,4 @@ Parfois, vous devez marquer un paragraphe spécifique comme une *note* pour les 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir un document Word en PDF 1.7](/words/english/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)
+- [Convertir un document Word en PDF 1.7](/words/fr/net/programming-with-pdfsaveoptions/conversion-to-pdf-17/)

@@ -163,6 +163,6 @@ chart.getChart().save("YOUR_DIRECTORY/pie_only.png",
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java 用 Aspose.Words で縦棒グラフを作成する方法](/words/english/java/document-conversion-and-export/using-charts/)
-- [.NET 用 Aspose.Words で Word 散布図チャートを作成する](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [.NET 用 Aspose.Words で Word 縦棒グラフを挿入する](/words/english/net/working-with-charts/insert-column-chart/)
+- [Java 用 Aspose.Words で縦棒グラフを作成する方法](/words/ja/java/document-conversion-and-export/using-charts/)
+- [.NET 用 Aspose.Words で Word 散布図チャートを作成する](/words/ja/net/working-with-charts/insert-scatter-chart/)
+- [.NET 用 Aspose.Words で Word 縦棒グラフを挿入する](/words/ja/net/working-with-charts/insert-column-chart/)

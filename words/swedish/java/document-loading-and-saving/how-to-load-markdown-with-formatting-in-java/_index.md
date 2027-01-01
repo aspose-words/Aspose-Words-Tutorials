@@ -230,6 +230,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man laddar markdown‑dokument i Java med anpassade importalternativ](/words/english/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
-- [Hur man läser och laddar en Markdown‑fil i Java med Aspose.Words](/words/english/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
-- [Hur man laddar Markdown i Java – Komplett guide](/words/english/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)
+- [Hur man laddar markdown‑dokument i Java med anpassade importalternativ](/words/sv/java/document-loading-and-saving/how-to-load-markdown-document-in-java-with-custom-import-opt/)
+- [Hur man läser och laddar en Markdown‑fil i Java med Aspose.Words](/words/sv/java/document-loading-and-saving/how-to-read-markdown-file-java-with-aspose-words/)
+- [Hur man laddar Markdown i Java – Komplett guide](/words/sv/java/document-loading-and-saving/how-to-load-markdown-in-java-complete-guide/)

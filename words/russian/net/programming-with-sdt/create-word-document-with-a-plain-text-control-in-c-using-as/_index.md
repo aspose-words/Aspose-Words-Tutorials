@@ -262,6 +262,6 @@ Document doc = new Document("Template.docx");
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать пустой документ Word и вставить plain‑text элемент управления с Aspose.Words для .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [Как вставить plain‑text элемент управления в документ Word, используя Aspose.Words API для .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
-- [Как добавить элемент управления и создать документ Word с Aspose – Полный пример](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Создать пустой документ Word и вставить plain‑text элемент управления с Aspose.Words для .NET (C#)](/words/ru/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
+- [Как вставить plain‑text элемент управления в документ Word, используя Aspose.Words API для .NET (C#)](/words/ru/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
+- [Как добавить элемент управления и создать документ Word с Aspose – Полный пример](/words/ru/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

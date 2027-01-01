@@ -182,6 +182,6 @@ public class DoughnutAndPieDemo {
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Java로 Word 문서에 도넛 차트 만들기](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Java에서 도넛 차트를 편집한 후 Word 문서 저장하기](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Java에서 파이 차트 삽입 – 슬라이스 분리, 회전 및 강조](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Java로 Word 문서에 도넛 차트 만들기](/words/ko/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Java에서 도넛 차트를 편집한 후 Word 문서 저장하기](/words/ko/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Java에서 파이 차트 삽입 – 슬라이스 분리, 회전 및 강조](/words/ko/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

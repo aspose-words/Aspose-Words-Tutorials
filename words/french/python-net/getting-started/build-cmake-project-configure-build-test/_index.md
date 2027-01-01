@@ -155,4 +155,4 @@ Bonne construction, et que vos builds CMake soient toujours reproductibles !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment afficher la version d’Aspose.Words en Python et .NET&#58; Guide étape par étape](/words/english/python-net/document-properties-metadata/display-aspose-words-version-python-net/)
+- [Comment afficher la version d’Aspose.Words en Python et .NET&#58; Guide étape par étape](/words/fr/python-net/document-properties-metadata/display-aspose-words-version-python-net/)

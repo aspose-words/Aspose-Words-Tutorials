@@ -218,6 +218,6 @@ for i, eq in enumerate(eqs, 1):
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση DOCX ως TXT – Εξαγωγή εξισώσεων Word σε LaTeX](/words/english/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
-- [Μετατροπή docx σε txt – Εξαγωγή εξισώσεων Word ως LaTeX](/words/english/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
-- [Πώς να μετατρέψετε εξισώσεις στο Word σε LaTeX – Αποθήκευση ως TXT](/words/english/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)
+- [Αποθήκευση DOCX ως TXT – Εξαγωγή εξισώσεων Word σε LaTeX](/words/el/net/programming-with-txtsaveoptions/save-docx-as-txt-export-word-equations-to-latex/)
+- [Μετατροπή docx σε txt – Εξαγωγή εξισώσεων Word ως LaTeX](/words/el/net/basic-conversions/convert-docx-to-txt-export-word-equations-as-latex/)
+- [Πώς να μετατρέψετε εξισώσεις στο Word σε LaTeX – Αποθήκευση ως TXT](/words/el/net/programming-with-officemath/how-to-convert-equations-in-word-to-latex-save-as-txt/)

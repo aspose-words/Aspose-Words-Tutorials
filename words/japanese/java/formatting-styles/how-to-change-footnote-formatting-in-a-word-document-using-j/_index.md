@@ -188,6 +188,6 @@ footnoteSeparator.appendChild(customRun);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [フットノートとエンドノートを使用したワード処理](/words/english/net/working-with-footnote-and-endnote/)
-- [フットノートとエンドノートの位置設定](/words/english/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
-- [Java で Aspose.Words のバージョン情報を表示する方法：包括的ガイド](/words/english/java/getting-started/aspose-words-java-version-info/)
+- [フットノートとエンドノートを使用したワード処理](/words/ja/net/working-with-footnote-and-endnote/)
+- [フットノートとエンドノートの位置設定](/words/ja/net/working-with-footnote-and-endnote/set-footnote-and-end-note-position/)
+- [Java で Aspose.Words のバージョン情報を表示する方法：包括的ガイド](/words/ja/java/getting-started/aspose-words-java-version-info/)

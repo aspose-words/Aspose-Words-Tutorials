@@ -252,6 +252,6 @@ for (int i = 0; i < 3; i++)
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εγγράφου Word με αιωρούμενη εικόνα σε .NET](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Δημιουργία εγγράφου Word με κεφαλίδα και υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Δημιουργία προσβάσιμου PDF από Word – Πλήρης οδηγός](/words/english/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)
+- [Δημιουργία εγγράφου Word με αιωρούμενη εικόνα σε .NET](/words/el/net/add-content-using-document-builder/insert-floating-image/)
+- [Δημιουργία εγγράφου Word με κεφαλίδα και υποσέλιδο χρησιμοποιώντας Aspose.Words](/words/el/net/header-footer-formatting/create-header-footer/)
+- [Δημιουργία προσβάσιμου PDF από Word – Πλήρης οδηγός](/words/el/net/programming-with-pdfsaveoptions/create-accessible-pdf-from-word-complete-guide/)

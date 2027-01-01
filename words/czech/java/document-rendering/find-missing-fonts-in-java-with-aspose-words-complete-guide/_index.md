@@ -188,6 +188,6 @@ Neváhejte experimentovat s různými typy dokumentů a rodinami písem. Pokud n
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Používání písem v Aspose.Words pro Java](/words/english/java/using-document-elements/using-fonts/)
-- [Zachycení varování o výměně písem v Javě s Aspose.Words – Kompletní průvodce](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Jak detekovat písma v Aspose.Words – Zpracování varování a nastavení](/words/english/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)
+- [Používání písem v Aspose.Words pro Java](/words/cs/java/using-document-elements/using-fonts/)
+- [Zachycení varování o výměně písem v Javě s Aspose.Words – Kompletní průvodce](/words/cs/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Jak detekovat písma v Aspose.Words – Zpracování varování a nastavení](/words/cs/net/working-with-fonts/how-to-detect-fonts-in-aspose-words-handle-warnings-settings/)

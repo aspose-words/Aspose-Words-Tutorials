@@ -185,6 +185,6 @@ Happy charting!
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη, λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε doughnut chart σε έγγραφο Word με Java](/words/english/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
-- [Αποθήκευση εγγράφου Word μετά την επεξεργασία doughnut chart σε Java](/words/english/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
-- [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/english/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)
+- [Πώς να δημιουργήσετε doughnut chart σε έγγραφο Word με Java](/words/el/java/images-shapes/how-to-create-doughnut-chart-in-a-word-document-with-java/)
+- [Αποθήκευση εγγράφου Word μετά την επεξεργασία doughnut chart σε Java](/words/el/java/using-document-elements/save-word-document-after-editing-doughnut-chart-in-java/)
+- [Insert Pie Chart in Java – Explode, Rotate & Highlight Slices](/words/el/java/images-shapes/insert-pie-chart-in-java-explode-rotate-highlight-slices/)

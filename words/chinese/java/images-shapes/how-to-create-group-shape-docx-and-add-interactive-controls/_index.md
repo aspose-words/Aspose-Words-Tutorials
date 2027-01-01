@@ -288,5 +288,5 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/english/net/working-with-shapes/add-group-shape/)
-- [从 Word 创建 Markdown – 完整 C# 指南](/words/english/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)
+- [使用 Aspose.Words for .NET 在 Word 文档中创建组形状](/words/zh/net/working-with-shapes/add-group-shape/)
+- [从 Word 创建 Markdown – 完整 C# 指南](/words/zh/java/document-conversion-and-export/create-markdown-from-word-complete-c-guide/)

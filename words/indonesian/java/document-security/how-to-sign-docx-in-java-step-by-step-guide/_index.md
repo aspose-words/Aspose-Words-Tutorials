@@ -207,6 +207,6 @@ Selamat coding, dan jaga dokumen Anda tetap tahan gangguan!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Manajemen Tanda Tangan Digital Aspose Words Java](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Cara Membuat Rentang yang Dapat Diedit dalam Dokumen Hanya-Baca Menggunakan Aspose.Words for Java](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Manajemen Tanda Tangan Digital Aspose Words Java](/words/id/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Cara Membuat Rentang yang Dapat Diedit dalam Dokumen Hanya-Baca Menggunakan Aspose.Words for Java](/words/id/java/security-protection/editable-ranges-aspose-words-java/)
+- [Cara Memuat Dokumen Word dengan Aspose.Words Java: Panduan Komprehensif](/words/id/java/document-operations/aspose-words-java-master-word-processing/)

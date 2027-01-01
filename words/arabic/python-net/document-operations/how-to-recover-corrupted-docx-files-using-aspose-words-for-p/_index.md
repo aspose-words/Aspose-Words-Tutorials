@@ -201,4 +201,4 @@ Recovery complete. Files saved to YOUR_DIRECTORY.
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [كيفية استعادة docx – ضبط وضع الاستعادة وفتح ملفات Word التالفة](/words/english/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)
+- [كيفية استعادة docx – ضبط وضع الاستعادة وفتح ملفات Word التالفة](/words/ar/net/programming-with-loadoptions/how-to-recover-docx-set-recovery-mode-open-corrupted-word-fi/)

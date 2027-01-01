@@ -306,6 +306,6 @@ Acabamos de demostrar cómo **crear un archivo pdf/ua compatible** en Java usand
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo guardar un documento como PDF con Aspose.Words for Java](/words/english/java/document-loading-and-saving/saving-documents-as-pdf/)
-- [Cómo convertir Word a PDF usando Aspose.Words for Java](/words/english/java/document-converting/using-document-converting/)
-- [Cómo crear documentos PDF con Aspose.Words for Java | Document Processing API](/words/english/java/)
+- [Cómo guardar un documento como PDF con Aspose.Words for Java](/words/es/java/document-loading-and-saving/saving-documents-as-pdf/)
+- [Cómo convertir Word a PDF usando Aspose.Words for Java](/words/es/java/document-converting/using-document-converting/)
+- [Cómo crear documentos PDF con Aspose.Words for Java | Document Processing API](/words/es/java/)

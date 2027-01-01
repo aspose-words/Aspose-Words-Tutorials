@@ -204,6 +204,6 @@ Nedan är den kompletta, fristående Java‑klassen som du kan kopiera‑klistra
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Infoga inbäddad bild i Word‑dokument](/words/english/net/add-content-using-documentbuilder/insert-inline-image/)
-- [Infoga flytande bild i Word‑dokument](/words/english/net/add-content-using-document-builder/insert-floating-image/)
-- [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/english/net/working-with-shapes/insert-shape/)
+- [Infoga inbäddad bild i Word‑dokument](/words/sv/net/add-content-using-documentbuilder/insert-inline-image/)
+- [Infoga flytande bild i Word‑dokument](/words/sv/net/add-content-using-document-builder/insert-floating-image/)
+- [Infoga former i Word‑dokument med Aspose.Words för .NET](/words/sv/net/working-with-shapes/insert-shape/)

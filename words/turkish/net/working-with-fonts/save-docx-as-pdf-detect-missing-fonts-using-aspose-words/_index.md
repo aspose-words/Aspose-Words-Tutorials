@@ -202,4 +202,4 @@ Happy coding, and may your PDFs always render with the fonts you intended!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [PDF'i Word Formatına (Docx) Kaydet](/words/english/net/basic-conversions/pdf-to-docx/)
+- [PDF'i Word Formatına (Docx) Kaydet](/words/tr/net/basic-conversions/pdf-to-docx/)

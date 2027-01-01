@@ -206,6 +206,6 @@ Sentiti libero di sperimentare con il codice, regolare il segnaposto o concatena
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Come creare un file di testo semplice con Aspose.Words per Java](/words/english/java/document-loading-and-saving/saving-documents-as-text-files/)
-- [Come aggiungere una filigrana – Conversione e esportazione di documenti con Aspose.Words per Java](/words/english/java/document-conversion-and-export/)
+- [Come creare campi modulo e aggiungere contenuto usando DocumentBuilder in Aspose.Words per Java](/words/it/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Come creare un file di testo semplice con Aspose.Words per Java](/words/it/java/document-loading-and-saving/saving-documents-as-text-files/)
+- [Come aggiungere una filigrana – Conversione e esportazione di documenti con Aspose.Words per Java](/words/it/java/document-conversion-and-export/)

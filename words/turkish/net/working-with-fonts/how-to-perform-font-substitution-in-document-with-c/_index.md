@@ -228,5 +228,5 @@ Farklı hedef yazı tipleriyle denemeler yapmaktan veya tam taşınabilirlik iç
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/english/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
-- [Load With Encoding In Word Document](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [Log Font Substitution Warnings – Complete Aspose.Words Guide](/words/tr/net/working-with-fonts/log-font-substitution-warnings-complete-aspose-words-guide/)
+- [Load With Encoding In Word Document](/words/tr/net/programming-with-loadoptions/load-with-encoding/)

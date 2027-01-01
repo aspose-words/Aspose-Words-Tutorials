@@ -206,6 +206,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استعادة DOCX تالف – دليل كامل لتمكين وضع الاسترداد والحصول على الصفحة](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
-- [استعادة DOCX تالف – فتح وتحميل مستند Word](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
-- [استعادة docx تالف باستخدام Aspose.Words – ضبط وضع الاسترداد وخيارات التحميل](/words/english/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)
+- [استعادة DOCX تالف – دليل كامل لتمكين وضع الاسترداد والحصول على الصفحة](/words/ar/python-net/document-operations/recover-corrupted-docx-complete-guide-to-enable-recovery-mod/)
+- [استعادة DOCX تالف – فتح وتحميل مستند Word](/words/ar/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [استعادة docx تالف باستخدام Aspose.Words – ضبط وضع الاسترداد وخيارات التحميل](/words/ar/net/programming-with-loadoptions/recover-damaged-docx-with-aspose-words-set-recovery-mode-and/)

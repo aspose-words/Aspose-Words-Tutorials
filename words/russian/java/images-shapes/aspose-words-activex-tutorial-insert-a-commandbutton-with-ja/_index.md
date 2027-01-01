@@ -220,6 +220,6 @@ public class ActiveXDemo {
 
 Следующие руководства охватывают тесно связанные темы, которые расширяют техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Использование OLE‑объектов и ActiveX‑элементов в Aspose.Words for Java](/words/english/java/using-document-elements/using-ole-objects-and-activex/)
-- [Как создавать поля формы и добавлять контент с помощью DocumentBuilder в Aspose.Words for Java](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Конвертация Word в RTF с помощью Aspose.Words for Java Tutorial](/words/english/java/document-loading-and-saving/saving-documents-as-rtf-format/)
+- [Использование OLE‑объектов и ActiveX‑элементов в Aspose.Words for Java](/words/ru/java/using-document-elements/using-ole-objects-and-activex/)
+- [Как создавать поля формы и добавлять контент с помощью DocumentBuilder в Aspose.Words for Java](/words/ru/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Конвертация Word в RTF с помощью Aspose.Words for Java Tutorial](/words/ru/java/document-loading-and-saving/saving-documents-as-rtf-format/)

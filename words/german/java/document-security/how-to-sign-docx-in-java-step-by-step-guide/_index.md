@@ -207,6 +207,6 @@ Viel Spaß beim Coden und halten Sie Ihre Dokumente manipulationssicher!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Aspose Words Java Digital Signature Management](/words/hindi/java/security-protection/aspose-words-java-digital-signature-management/)
-- [Wie man bearbeitbare Bereiche in schreibgeschützten Dokumenten mit Aspose.Words für Java erstellt](/words/english/java/security-protection/editable-ranges-aspose-words-java/)
-- [Wie man Word‑Dokumente mit Aspose.Words Java lädt: Umfassender Leitfaden](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [Aspose Words Java Digital Signature Management](/words/de/java/security-protection/aspose-words-java-digital-signature-management/)
+- [Wie man bearbeitbare Bereiche in schreibgeschützten Dokumenten mit Aspose.Words für Java erstellt](/words/de/java/security-protection/editable-ranges-aspose-words-java/)
+- [Wie man Word‑Dokumente mit Aspose.Words Java lädt: Umfassender Leitfaden](/words/de/java/document-operations/aspose-words-java-master-word-processing/)

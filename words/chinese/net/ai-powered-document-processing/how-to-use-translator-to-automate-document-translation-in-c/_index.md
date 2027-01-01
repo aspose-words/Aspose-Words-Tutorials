@@ -190,4 +190,4 @@ Translation complete. Output saved to output.docx
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [Word Document - How to Remove Content](/words/english/net/remove-content/)
+- [Word Document - How to Remove Content](/words/zh/net/remove-content/)

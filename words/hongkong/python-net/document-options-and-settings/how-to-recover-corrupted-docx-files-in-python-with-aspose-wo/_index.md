@@ -161,6 +161,6 @@ for filename in os.listdir(source_folder):
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何使用 Aspose.Words 復原損毀的 Word 文件並儲存復原的 Word 檔案](/words/english/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
-- [使用 Aspose.Words (Python) 復原損毀的 DOCX 並轉換為 PDF](/words/english/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
-- [復原損毀的 DOCX – 使用 Aspose.Words for Python 的完整指南](/words/english/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)
+- [如何使用 Aspose.Words 復原損毀的 Word 文件並儲存復原的 Word 檔案](/words/zh-hant/python-net/document-operations/how-to-recover-corrupted-word-document-and-save-recovered-wo/)
+- [使用 Aspose.Words (Python) 復原損毀的 DOCX 並轉換為 PDF](/words/zh-hant/python-net/document-conversion/recover-corrupted-docx-and-convert-to-pdf-with-aspose-words/)
+- [復原損毀的 DOCX – 使用 Aspose.Words for Python 的完整指南](/words/zh-hant/python-net/document-operations/recover-corrupted-docx-complete-guide-using-aspose-words-for/)

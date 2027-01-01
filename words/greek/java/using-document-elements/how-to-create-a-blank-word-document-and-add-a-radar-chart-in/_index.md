@@ -264,6 +264,6 @@ class RadarChartDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή Στήλης Γραφήματος στο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-column-chart/)
-- [Δημιουργία Scatter Γραφήματος Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-scatter-chart/)
-- [Εισαγωγή Bubble Γραφήματος στο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/english/net/working-with-charts/insert-bubble-chart/)
+- [Εισαγωγή Στήλης Γραφήματος στο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-column-chart/)
+- [Δημιουργία Scatter Γραφήματος Word Χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-scatter-chart/)
+- [Εισαγωγή Bubble Γραφήματος στο Word Χρησιμοποιώντας Aspose.Words για .NET](/words/el/net/working-with-charts/insert-bubble-chart/)

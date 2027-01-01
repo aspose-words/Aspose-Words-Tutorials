@@ -210,6 +210,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo tài liệu Word với Header và Footer bằng Aspose.Words](/words/english/net/header-footer-formatting/create-header-footer/)
-- [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Tạo tài liệu Word với Table bằng Aspose.Words](/words/english/net/add-content-using-document-builder/build-table/)
+- [Tạo tài liệu Word với Header và Footer bằng Aspose.Words](/words/vi/net/header-footer-formatting/create-header-footer/)
+- [Tạo Group Shape trong tài liệu Word bằng Aspose.Words cho .NET](/words/vi/net/working-with-shapes/add-group-shape/)
+- [Tạo tài liệu Word với Table bằng Aspose.Words](/words/vi/net/add-content-using-document-builder/build-table/)

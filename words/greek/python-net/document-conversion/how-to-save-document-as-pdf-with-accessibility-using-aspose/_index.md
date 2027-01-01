@@ -199,6 +199,6 @@ Successfully saved accessible PDF to YOUR_DIRECTORY/accessible.pdf
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία προσβάσιμου PDF με Python – Πλήρης Οδηγός Βήμα‑Βήμα](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-- [Πώς να εξάγετε Word σε PDF και να δημιουργήσετε ένα προσβάσιμο PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-- [Δημιουργία PDF από έγγραφο Word σε Python – Οδηγός Βήμα‑Βήμα](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
+- [Δημιουργία προσβάσιμου PDF με Python – Πλήρης Οδηγός Βήμα‑Βήμα](/words/el/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
+- [Πώς να εξάγετε Word σε PDF και να δημιουργήσετε ένα προσβάσιμο PDF/UA](/words/el/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
+- [Δημιουργία PDF από έγγραφο Word σε Python – Οδηγός Βήμα‑Βήμα](/words/el/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)

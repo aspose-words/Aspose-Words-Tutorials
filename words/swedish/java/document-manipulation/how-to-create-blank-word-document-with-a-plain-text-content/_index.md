@@ -185,6 +185,6 @@ Denna handledning gick igenom hur du skapar ett **tomt Word-dokument**, infogar 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa nytt Word-dokument och infoga innehållskontroll i C#](/words/english/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
-- [Skapa Word-dokument programatiskt – lägg till innehållskontroll och platshållare](/words/english/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
-- [Hur man lägger till innehållskontroll och skapar Word-dokument med Aspose – Komplett](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Skapa nytt Word-dokument och infoga innehållskontroll i C#](/words/sv/net/programming-with-sdt/create-new-word-document-and-insert-content-control-in-c/)
+- [Skapa Word-dokument programatiskt – lägg till innehållskontroll och platshållare](/words/sv/net/programming-with-sdt/create-word-document-programmatically-add-content-control-an/)
+- [Hur man lägger till innehållskontroll och skapar Word-dokument med Aspose – Komplett](/words/sv/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

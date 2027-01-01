@@ -194,6 +194,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند Word فارغ وإضافة ظل إلى الشكل – دليل Python كامل](/words/english/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
-- [كيفية إضافة ظل إلى شكل Word باستخدام Python](/words/english/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
-- [إضافة ظل إلى الشكل في Word باستخدام Python – دليل كامل](/words/english/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)
+- [إنشاء مستند Word فارغ وإضافة ظل إلى الشكل – دليل Python كامل](/words/ar/python-net/images-shapes/create-blank-word-document-and-add-shadow-to-shape-full-pyth/)
+- [كيفية إضافة ظل إلى شكل Word باستخدام Python](/words/ar/python-net/images-shapes/how-to-add-shadow-to-a-word-shape-using-python/)
+- [إضافة ظل إلى الشكل في Word باستخدام Python – دليل كامل](/words/ar/python-net/images-shapes/add-shadow-to-shape-in-word-with-python-complete-guide/)

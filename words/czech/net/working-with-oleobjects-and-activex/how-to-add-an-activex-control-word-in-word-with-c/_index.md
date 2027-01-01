@@ -199,6 +199,6 @@ Nyní víte, jak přidat **ActiveX control word** do Word dokumentu pomocí C#. 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vkládání OLE objektů a ActiveX ovládacích prvků do Word dokumentů](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Přidání Combo Box formulářového pole do Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Přidání Check Box formulářového pole do Word dokumentu pomocí Aspose.Words pro .NET](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [Vkládání OLE objektů a ActiveX ovládacích prvků do Word dokumentů](/words/cs/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Přidání Combo Box formulářového pole do Word dokumentu pomocí Aspose.Words pro .NET](/words/cs/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Přidání Check Box formulářového pole do Word dokumentu pomocí Aspose.Words pro .NET](/words/cs/net/add-content-using-documentbuilder/insert-check-box/)

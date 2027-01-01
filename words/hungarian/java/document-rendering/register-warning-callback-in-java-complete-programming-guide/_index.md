@@ -231,5 +231,5 @@ Boldog kódolást, és legyenek a PDF-jeid mindig pontosan úgy megjelenítve, a
 
 ## Kapcsolódó tutorialok
 
-- [Betűkészlet helyettesítési figyelmeztetések rögzítése Java-ban az Aspose.Words segítségével – Teljes útmutató](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [Figyelmeztető visszahívás Word dokumentumban](/words/english/net/programming-with-loadoptions/warning-callback/)
+- [Betűkészlet helyettesítési figyelmeztetések rögzítése Java-ban az Aspose.Words segítségével – Teljes útmutató](/words/hu/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [Figyelmeztető visszahívás Word dokumentumban](/words/hu/net/programming-with-loadoptions/warning-callback/)

@@ -255,6 +255,6 @@ Konsol akan mencetak `hidden: true` untuk logo, membuktikan bahwa flag telah dit
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menyembunyikan gambar word dalam dokumen Word menggunakan Java](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Buat Dokumen Word Java – Sisipkan dan Sembunyikan Gambar dengan Aspose.Words](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Sembunyikan gambar di Word – panduan Java langkah demi langkah dengan Aspose](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Cara menyembunyikan gambar word dalam dokumen Word menggunakan Java](/words/id/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Buat Dokumen Word Java – Sisipkan dan Sembunyikan Gambar dengan Aspose.Words](/words/id/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Sembunyikan gambar di Word – panduan Java langkah demi langkah dengan Aspose](/words/id/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

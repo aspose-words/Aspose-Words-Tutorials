@@ -195,6 +195,6 @@ Successfully saved accessible PDF to YOUR_DIRECTORY/accessible.pdf
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Создать доступный PDF с Python — Полное пошаговое руководство](/words/english/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
-- [Как экспортировать Word в PDF и создать доступный PDF/UA](/words/english/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
-- [Создать PDF из документа Word в Python — Пошаговое руководство](/words/english/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)
+- [Создать доступный PDF с Python — Полное пошаговое руководство](/words/ru/python-net/document-conversion/generate-accessible-pdf-with-python-complete-step-by-step-gu/)
+- [Как экспортировать Word в PDF и создать доступный PDF/UA](/words/ru/python-net/document-conversion/how-to-export-word-to-pdf-and-generate-an-accessible-pdf-ua/)
+- [Создать PDF из документа Word в Python — Пошаговое руководство](/words/ru/python-net/document-conversion/create-pdf-from-word-document-in-python-step-by-step-guide/)

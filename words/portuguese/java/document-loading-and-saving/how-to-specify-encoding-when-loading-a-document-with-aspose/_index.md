@@ -264,6 +264,6 @@ Boa codificação!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como converter texto RTF com codificação UTF-8 em Java usando Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Como definir opções no Aspose.Words for Java – guia completo](/words/english/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
-- [Recuperar documento Word DOCX corrompido usando Aspose.Words LoadOptions – Guia Java](/words/english/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)
+- [Como converter texto RTF com codificação UTF-8 em Java usando Aspose.Words](/words/pt/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Como definir opções no Aspose.Words for Java – guia completo](/words/pt/java/document-loading-and-saving/how-to-set-options-in-aspose-words-for-java-complete-guide/)
+- [Recuperar documento Word DOCX corrompido usando Aspose.Words LoadOptions – Guia Java](/words/pt/java/document-loading-and-saving/recover-corrupted-word-document-using-aspose-words-guide/)

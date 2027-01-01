@@ -291,5 +291,5 @@ Kendi projenizde deneyin, `PdfSaveOptions`'ı kalite/boyut ihtiyaçlarınıza g�
 
 ## İlgili Eğitimler
 
-- [Convert Word File to PDF](/words/english/net/basic-conversions/docx-to-pdf/)
-- [Export Word Document Header Footer Bookmarks to PDF Document](/words/english/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)
+- [Convert Word File to PDF](/words/tr/net/basic-conversions/docx-to-pdf/)
+- [Export Word Document Header Footer Bookmarks to PDF Document](/words/tr/net/programming-with-pdfsaveoptions/export-header-footer-bookmarks/)

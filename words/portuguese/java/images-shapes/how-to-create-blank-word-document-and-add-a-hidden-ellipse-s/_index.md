@@ -223,5 +223,5 @@ Feliz codificação!
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar forma de grupo em documento Word usando Aspose.Words for .NET](/words/english/net/working-with-shapes/add-group-shape/)
-- [Criar documento Word com um retângulo sombreado – Guia passo a passo](/words/english/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)
+- [Criar forma de grupo em documento Word usando Aspose.Words for .NET](/words/pt/net/working-with-shapes/add-group-shape/)
+- [Criar documento Word com um retângulo sombreado – Guia passo a passo](/words/pt/net/programming-with-shapes/create-word-document-with-a-shadowed-rectangle-step-by-step/)

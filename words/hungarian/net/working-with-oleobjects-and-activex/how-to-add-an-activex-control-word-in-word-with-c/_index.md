@@ -200,6 +200,6 @@ Most már tudja, hogyan adjon hozzá egy **ActiveX vezérlő szót** egy Word do
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [OLE objektumok és ActiveX vezérlők beágyazása Word dokumentumokba](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Combo Box űrlapmező hozzáadása Word dokumentumhoz Aspose.Words for .NET‑el](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Check Box űrlapmező hozzáadása Word dokumentumhoz Aspose.Words for .NET‑el](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
+- [OLE objektumok és ActiveX vezérlők beágyazása Word dokumentumokba](/words/hu/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Combo Box űrlapmező hozzáadása Word dokumentumhoz Aspose.Words for .NET‑el](/words/hu/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Check Box űrlapmező hozzáadása Word dokumentumhoz Aspose.Words for .NET‑el](/words/hu/net/add-content-using-documentbuilder/insert-check-box/)

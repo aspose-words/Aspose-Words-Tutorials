@@ -200,6 +200,6 @@ Document successfully translated to French.
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как переводить DOCX на французский и автоматизировать перевод документов](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
-- [Создать пустой документ Word и перевести его на французский](/words/english/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
-- [Как переводить docx на французский с помощью AI в C#](/words/english/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)
+- [Как переводить DOCX на французский и автоматизировать перевод документов](/words/ru/net/ai-powered-document-processing/how-to-translate-docx-to-french-and-automate-document-transl/)
+- [Создать пустой документ Word и перевести его на французский](/words/ru/net/ai-powered-document-processing/create-a-blank-word-document-and-translate-it-to-french/)
+- [Как переводить docx на французский с помощью AI в C#](/words/ru/net/ai-powered-document-processing/how-to-translate-docx-to-french-with-ai-in-c/)

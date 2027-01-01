@@ -277,5 +277,5 @@ else
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [จับคำเตือนการแทนที่ฟอนต์ใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์](/words/english/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
-- [วิธีตั้งค่า LoadOptions ใน Aspose.Words สำหรับ Java](/words/english/java/document-loading-and-saving/using-load-options/)
+- [จับคำเตือนการแทนที่ฟอนต์ใน Java ด้วย Aspose.Words – คู่มือฉบับสมบูรณ์](/words/th/java/document-loading-and-saving/capture-font-substitution-warnings-in-java-with-aspose-words/)
+- [วิธีตั้งค่า LoadOptions ใน Aspose.Words สำหรับ Java](/words/th/java/document-loading-and-saving/using-load-options/)

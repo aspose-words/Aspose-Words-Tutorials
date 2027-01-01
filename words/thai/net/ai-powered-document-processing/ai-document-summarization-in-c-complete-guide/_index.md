@@ -245,6 +245,6 @@ namespace DocumentSummarizerDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
 
-- [ดึงข้อความจากช่วงในเอกสาร Word](/words/english/net/programming-with-ranges/ranges-get-text/)
-- [บันทึกเอกสารเป็น TXT – คู่มือ C# ครบถ้วนสำหรับแปลง DOCX เป็นข้อความธรรมดา](/words/english/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
-- [โหลดด้วยการเข้ารหัสในเอกสาร Word](/words/english/net/programming-with-loadoptions/load-with-encoding/)
+- [ดึงข้อความจากช่วงในเอกสาร Word](/words/th/net/programming-with-ranges/ranges-get-text/)
+- [บันทึกเอกสารเป็น TXT – คู่มือ C# ครบถ้วนสำหรับแปลง DOCX เป็นข้อความธรรมดา](/words/th/net/programming-with-txtsaveoptions/save-document-as-txt-complete-c-guide-to-convert-docx-to-pla/)
+- [โหลดด้วยการเข้ารหัสในเอกสาร Word](/words/th/net/programming-with-loadoptions/load-with-encoding/)

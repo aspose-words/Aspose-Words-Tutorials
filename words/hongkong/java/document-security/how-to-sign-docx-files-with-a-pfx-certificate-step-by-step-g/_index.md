@@ -240,6 +240,6 @@ Both signatures created successfully.
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [Sign Word Document](/words/english/net/programming-with-digital-signatures/sign-document/)
-- [Sign Document](/words/hindi/net/programming-with-digital-signatures/sign-document/)
-- [Sign Document](/words/spanish/net/programming-with-digital-signatures/sign-document/)
+- [Sign Word Document](/words/zh-hant/net/programming-with-digital-signatures/sign-document/)
+- [Sign Document](/words/zh-hant/net/programming-with-digital-signatures/sign-document/)
+- [Sign Document](/words/zh-hant/net/programming-with-digital-signatures/sign-document/)

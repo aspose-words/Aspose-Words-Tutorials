@@ -171,4 +171,4 @@ Klidně experimentujte s různými LaTeX balíčky nebo Markdown renderery a nec
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [How to Save Markdown from Word – Complete Python Guide](/words/english/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)
+- [How to Save Markdown from Word – Complete Python Guide](/words/cs/python-net/document-conversion/how-to-save-markdown-from-word-complete-python-guide/)

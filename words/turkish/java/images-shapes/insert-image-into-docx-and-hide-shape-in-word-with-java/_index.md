@@ -257,6 +257,6 @@ Konsol, logo için `hidden: true` yazdıracak ve bayrağın doğru uygulandığ�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java kullanarak bir Word belgesinde resmi nasıl gizlersiniz](/words/english/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
-- [Word Belgesi Java Oluştur – Aspose.Words ile Resim Ekleme ve Gizleme](/words/english/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
-- [Word'de resmi gizleme – Aspose ile adım adım Java rehberi](/words/english/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)
+- [Java kullanarak bir Word belgesinde resmi nasıl gizlersiniz](/words/tr/java/images-shapes/how-to-hide-image-word-in-a-word-document-using-java/)
+- [Word Belgesi Java Oluştur – Aspose.Words ile Resim Ekleme ve Gizleme](/words/tr/java/images-shapes/create-word-document-java-insert-and-hide-images-with-aspose/)
+- [Word'de resmi gizleme – Aspose ile adım adım Java rehberi](/words/tr/java/images-shapes/hide-picture-in-word-step-by-step-java-guide-with-aspose/)

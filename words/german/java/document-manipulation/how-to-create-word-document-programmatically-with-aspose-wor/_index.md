@@ -238,6 +238,6 @@ Fühlen Sie sich frei, mit verschiedenen `SdtType`‑Werten, benutzerdefinierten
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Ein Kombinationsfeld‑Formularfeld zu einem Word‑Dokument mit Aspose.Words für .NET hinzufügen](/words/english/net/add-content-using-documentbuilder/insert-combo-box/)
-- [Ein Kontrollkästchen‑Formularfeld zu einem Word‑Dokument mit Aspose.Words für .NET hinzufügen](/words/english/net/add-content-using-documentbuilder/insert-check-box/)
-- [Word‑Dokument mit Aspose.Words für .NET erstellen](/words/english/net/add-content-using-document-builder/insert-paragraph/)
+- [Ein Kombinationsfeld‑Formularfeld zu einem Word‑Dokument mit Aspose.Words für .NET hinzufügen](/words/de/net/add-content-using-documentbuilder/insert-combo-box/)
+- [Ein Kontrollkästchen‑Formularfeld zu einem Word‑Dokument mit Aspose.Words für .NET hinzufügen](/words/de/net/add-content-using-documentbuilder/insert-check-box/)
+- [Word‑Dokument mit Aspose.Words für .NET erstellen](/words/de/net/add-content-using-document-builder/insert-paragraph/)

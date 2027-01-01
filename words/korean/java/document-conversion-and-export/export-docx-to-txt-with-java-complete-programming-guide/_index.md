@@ -222,6 +222,6 @@ public class BatchExport {
 
 ## 관련 튜토리얼
 
-- [Docx를 Txt로 변환](/words/english/net/basic-conversions/docx-to-txt/)
-- [aspose word to pdf – Java에서 DOCX를 PDF로 변환](/words/english/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
-- [Docx를 마크다운으로 변환 – Aspose.Words로 수학 방정식을 LaTeX로 내보내기](/words/english/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)
+- [Docx를 Txt로 변환](/words/ko/net/basic-conversions/docx-to-txt/)
+- [aspose word to pdf – Java에서 DOCX를 PDF로 변환](/words/ko/java/document-conversion-and-export/aspose-word-to-pdf-convert-docx-to-pdf-in-java/)
+- [Docx를 마크다운으로 변환 – Aspose.Words로 수학 방정식을 LaTeX로 내보내기](/words/ko/java/document-conversion-and-export/convert-docx-to-markdown-export-math-equations-to-latex-with/)

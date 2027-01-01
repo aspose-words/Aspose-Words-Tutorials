@@ -225,6 +225,6 @@ Kísérletezz a mérettel, felirattal és pozicionálással, hogy a UI‑d terve
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [OLE objektumok és ActiveX vezérlők beágyazása Word dokumentumokba](/words/english/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
-- [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilderrel az Aspose.Words for Java‑ban](/words/english/java/document-manipulation/adding-content-using-documentbuilder/)
-- [Téglalap alakzat létrehozása Word‑ben Java‑val – Teljes útmutató](/words/english/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)
+- [OLE objektumok és ActiveX vezérlők beágyazása Word dokumentumokba](/words/hu/python-net/document-structure-and-content-manipulation/document-ole-objects-active-x/)
+- [Űrlapmezők létrehozása és tartalom hozzáadása DocumentBuilderrel az Aspose.Words for Java‑ban](/words/hu/java/document-manipulation/adding-content-using-documentbuilder/)
+- [Téglalap alakzat létrehozása Word‑ben Java‑val – Teljes útmutató](/words/hu/java/images-shapes/create-rectangle-shape-in-word-with-java-full-guide/)

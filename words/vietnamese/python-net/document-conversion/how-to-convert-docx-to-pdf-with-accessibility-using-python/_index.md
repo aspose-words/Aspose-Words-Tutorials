@@ -168,6 +168,6 @@ Chúc lập trình vui vẻ!
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, hoạt động cùng với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [lưu docx thành pdf với Python – chuyển đổi docx sang pdf và xuất hình dạng](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [Chuyển đổi docx sang pdf – Hướng dẫn đầy đủ cho PDF có khả năng truy cập](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [Chuyển đổi DOCX sang PDF – Tạo PDF có khả năng truy cập (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [lưu docx thành pdf với Python – chuyển đổi docx sang pdf và xuất hình dạng](/words/vi/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [Chuyển đổi docx sang pdf – Hướng dẫn đầy đủ cho PDF có khả năng truy cập](/words/vi/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [Chuyển đổi DOCX sang PDF – Tạo PDF có khả năng truy cập (PDF/UA)](/words/vi/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

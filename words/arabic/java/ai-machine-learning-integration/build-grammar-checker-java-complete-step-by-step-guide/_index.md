@@ -319,6 +319,6 @@ mvn compile exec:java -Dexec.mainClass=GrammarCheckerDemo
 
 ## دروس ذات صلة
 
-- [كيفية ضبط الاتجاه وتحميل ملفات النص باستخدام Aspose.Words for Java](/words/english/java/document-loading-and-saving/loading-text-files/)
-- [كيفية تحميل مستندات RTF بترميز UTF-8 في Java باستخدام Aspose.Words](/words/english/java/document-operations/load-rtf-with-utf8-java-asposewords/)
-- [Aspose.Words Java&#58; دليل شامل لمعالجة مستندات Word](/words/english/java/document-operations/aspose-words-java-master-word-processing/)
+- [كيفية ضبط الاتجاه وتحميل ملفات النص باستخدام Aspose.Words for Java](/words/ar/java/document-loading-and-saving/loading-text-files/)
+- [كيفية تحميل مستندات RTF بترميز UTF-8 في Java باستخدام Aspose.Words](/words/ar/java/document-operations/load-rtf-with-utf8-java-asposewords/)
+- [Aspose.Words Java&#58; دليل شامل لمعالجة مستندات Word](/words/ar/java/document-operations/aspose-words-java-master-word-processing/)

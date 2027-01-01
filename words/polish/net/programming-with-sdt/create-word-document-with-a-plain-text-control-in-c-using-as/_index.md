@@ -260,6 +260,6 @@ Teraz wiesz, jak **create word document** programowo i **insert plain text contr
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz pusty dokument Word i wstaw kontrolę treści tekstu zwykłego przy użyciu Aspose.Words dla .NET (C#)](/words/english/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
-- [Jak wstawić kontrolę treści tekstu zwykłego w dokumencie Word przy użyciu API Aspose.Words dla .NET (C#)](/words/english/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
-- [Jak dodać kontrolę treści i utworzyć dokument Word z Aspose – kompletny przewodnik](/words/english/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)
+- [Utwórz pusty dokument Word i wstaw kontrolę treści tekstu zwykłego przy użyciu Aspose.Words dla .NET (C#)](/words/pl/java/document-manipulation/how-to-create-blank-word-document-with-a-plain-text-content/)
+- [Jak wstawić kontrolę treści tekstu zwykłego w dokumencie Word przy użyciu API Aspose.Words dla .NET (C#)](/words/pl/java/document-manipulation/how-to-insert-plain-text-content-control-in-a-word-document/)
+- [Jak dodać kontrolę treści i utworzyć dokument Word z Aspose – kompletny przewodnik](/words/pl/net/programming-with-sdt/how-to-add-content-control-and-create-word-document-with-asp/)

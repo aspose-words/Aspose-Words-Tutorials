@@ -150,5 +150,5 @@ Neváhejte experimentovat s různými možnostmi uložení – například vlož
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit PDF z Wordu – Kompletní průvodce Pythonem s Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
-- [Vytvořit přístupné PDF z Wordu s Pythonem – Krok za krokem](/words/english/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)
+- [Vytvořit PDF z Wordu – Kompletní průvodce Pythonem s Aspose.Words](/words/cs/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Vytvořit přístupné PDF z Wordu s Pythonem – Krok za krokem](/words/cs/python-net/document-conversion/create-accessible-pdf-from-word-with-python-step-by-step-gui/)

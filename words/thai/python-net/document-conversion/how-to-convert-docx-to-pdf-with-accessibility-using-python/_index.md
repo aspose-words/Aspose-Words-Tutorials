@@ -166,6 +166,6 @@ Converted 'YOUR_DIRECTORY/sample.docx' to accessible PDF at 'YOUR_DIRECTORY/ua_c
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ.
 
-- [บันทึก docx เป็น pdf ด้วย Python – แปลง docx เป็น pdf และส่งออก shapes](/words/english/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
-- [แปลง docx เป็น pdf – คู่มือฉบับเต็มสำหรับ PDF ที่เข้าถึงได้](/words/english/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
-- [แปลง DOCX เป็น PDF – สร้าง PDF ที่เข้าถึงได้ (PDF/UA)](/words/english/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)
+- [บันทึก docx เป็น pdf ด้วย Python – แปลง docx เป็น pdf และส่งออก shapes](/words/th/python-net/document-conversion/save-docx-as-pdf-with-python-convert-docx-to-pdf-and-export/)
+- [แปลง docx เป็น pdf – คู่มือฉบับเต็มสำหรับ PDF ที่เข้าถึงได้](/words/th/net/programming-with-pdfsaveoptions/convert-docx-to-pdf-complete-guide-for-accessible-pdfs/)
+- [แปลง DOCX เป็น PDF – สร้าง PDF ที่เข้าถึงได้ (PDF/UA)](/words/th/net/basic-conversions/convert-docx-to-pdf-generate-accessible-pdf-pdf-ua/)

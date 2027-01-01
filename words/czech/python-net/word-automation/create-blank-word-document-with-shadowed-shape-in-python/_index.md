@@ -188,4 +188,4 @@ Odtud můžete zkoumat pokročilejší možnosti stylování, přidat text uvnit
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořte PDF z Wordu – Kompletní průvodce Pythonem s Aspose.Words](/words/english/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)
+- [Vytvořte PDF z Wordu – Kompletní průvodce Pythonem s Aspose.Words](/words/cs/python-net/document-conversion/create-pdf-from-word-complete-python-guide-with-aspose-words/)

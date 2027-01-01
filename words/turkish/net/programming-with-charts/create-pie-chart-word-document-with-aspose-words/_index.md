@@ -227,6 +227,6 @@ Bundan sonra, **pasta dışındaki grafik türlerini ekleme**, lejand ekleme vey
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Words for .NET kullanarak Word'e Sütun Grafiği Ekle](/words/english/net/working-with-charts/insert-column-chart/)
-- [Aspose.Words for .NET ile Word Belgesine Alan Grafiği Ekle](/words/english/net/working-with-charts/insert-area-chart/)
-- [Aspose.Words for .NET kullanarak Word'e Dağılım Grafiği Oluştur](/words/english/net/working-with-charts/insert-scatter-chart/)
+- [Aspose.Words for .NET kullanarak Word'e Sütun Grafiği Ekle](/words/tr/net/working-with-charts/insert-column-chart/)
+- [Aspose.Words for .NET ile Word Belgesine Alan Grafiği Ekle](/words/tr/net/working-with-charts/insert-area-chart/)
+- [Aspose.Words for .NET kullanarak Word'e Dağılım Grafiği Oluştur](/words/tr/net/working-with-charts/insert-scatter-chart/)

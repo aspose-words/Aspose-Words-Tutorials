@@ -217,6 +217,6 @@ Experimenteer met deze variaties om een volledig uitgeruste documentgeneratie‑
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Word‑document - Tekst zoeken en vervangen](/words/english/net/find-and-replace-text/)
-- [Word‑document genereren](/words/english/java/word-processing/generate-word-document/)
-- [Beschadigde DOCX herstellen – Word‑document openen en laden](/words/english/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)
+- [Word‑document - Tekst zoeken en vervangen](/words/nl/net/find-and-replace-text/)
+- [Word‑document genereren](/words/nl/java/word-processing/generate-word-document/)
+- [Beschadigde DOCX herstellen – Word‑document openen en laden](/words/nl/python-net/document-operations/recover-corrupted-docx-open-load-word-document/)

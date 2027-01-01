@@ -193,6 +193,6 @@ Happy coding, and enjoy the seamless PDF results!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como salvar docx como pdf com Aspose.Words em Python](/words/english/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
-- [Salvar Word como PDF em C# – Guia completo para converter DOCX em PDF com exportação de formas](/words/english/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
-- [Salvar docx como pdf e detectar fontes ausentes usando Aspose.Words](/words/english/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
+- [Como salvar docx como pdf com Aspose.Words em Python](/words/pt/python-net/document-conversion/how-to-save-docx-as-pdf-with-aspose-words-in-python/)
+- [Salvar Word como PDF em C# – Guia completo para converter DOCX em PDF com exportação de formas](/words/pt/net/programming-with-pdfsaveoptions/save-word-as-pdf-in-c-full-guide-to-convert-docx-to-pdf-with/)
+- [Salvar docx como pdf e detectar fontes ausentes usando Aspose.Words](/words/pt/net/working-with-fonts/save-docx-as-pdf-detect-missing-fonts-using-aspose-words/)
