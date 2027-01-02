@@ -165,6 +165,6 @@ When you open `GroupShape.docx` in Microsoft Word, you’ll see a rectangle and 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Word Document – Insert Rectangle Shape & Shadow in C#](/words/english/net/programming-with-shapes/create-word-document-insert-rectangle-shape-shadow-in-c/)
+- Create Word Document – Insert Rectangle Shape & Shadow in C#
 - [Create word document programmatically and group shapes in C#](/words/net/programming-with-shapes/create-word-document-programmatically-and-group-shapes-in-c/)
-- [Programmatically create a Word document with a group shape](/words/english/net/programming-with-shapes/programmatically-create-a-word-document-with-a-group-shape/)
+- Programmatically create a Word document with a group shape
